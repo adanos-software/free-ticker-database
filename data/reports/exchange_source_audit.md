@@ -1,10 +1,10 @@
 # Exchange Source Audit
 
-Generated at: `2026-11-28T15:39:51Z`
+Generated at: `2026-11-28T15:51:22Z`
 
 - Venues: `88`
 - Venue status: `{"missing": 5, "official_full": 50, "official_partial": 33}`
-- Audit outcomes: `{"denominator_missing": 20, "maintain": 21, "official_source_required": 5, "refresh_required": 15, "refresh_unavailable": 27}`
+- Audit outcomes: `{"denominator_missing": 20, "maintain": 22, "official_source_required": 5, "refresh_required": 14, "refresh_unavailable": 27}`
 
 | Exchange | Status | Sources | Missing products | Denominator | Recall | Nonfresh | Outcome | Promotion |
 |---|---|---|---|---:|---:|---|---|---|
@@ -52,7 +52,7 @@ Generated at: `2026-11-28T15:39:51Z`
 | MSE_MW | official_partial | mse_mw_listed_companies |  | 0 |  | mse_mw_listed_companies | refresh_unavailable | blocked_source_unavailable |
 | MSX | official_full | muscat_securities_companies |  | 109 | 86.24 | muscat_securities_companies | refresh_required | not_applicable |
 | Munich | missing |  | ETF|Stock | 0 |  |  | official_source_required | not_applicable |
-| NASDAQ | official_full | nasdaq_listed|nasdaq_trading_system_adds_deletes|sec_company_tickers_exchange |  | 5633 | 81.61 | nasdaq_listed | refresh_required | not_applicable |
+| NASDAQ | official_full | nasdaq_listed|nasdaq_trading_system_adds_deletes|sec_company_tickers_exchange |  | 5634 | 81.59 |  | maintain | not_applicable |
 | NEO | official_full | cboe_canada_listing_directory |  | 442 | 46.38 |  | maintain | not_applicable |
 | NGX | official_full | ngx_company_profile_directory|ngx_equities_price_list | ETF | 130 | 100.0 | ngx_company_profile_directory | refresh_unavailable | not_applicable |
 | NMFQS | official_partial | nasdaq_mutual_fund_quotes |  | 0 |  | nasdaq_mutual_fund_quotes | denominator_missing | blocked_nonfresh_source |
