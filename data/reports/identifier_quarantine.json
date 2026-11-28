@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-11-27T16:35:54Z",
+  "generated_at": "2026-11-28T15:35:44Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
-  "conflict_count": 2085,
-  "decision_rows": 6835,
+  "conflict_count": 2084,
+  "decision_rows": 6833,
   "action_counts": {
-    "kept_listing_keyed_identifier": 1341,
-    "proposed_clear_conflicting_identifier": 1077,
-    "quarantined_unresolved_identifier": 4417
+    "kept_listing_keyed_identifier": 1339,
+    "proposed_clear_conflicting_identifier": 1078,
+    "quarantined_unresolved_identifier": 4416
   },
   "cleared_rows": 0,
-  "proposed_clear_rows": 1077,
-  "quarantined_rows": 4417,
-  "retained_rows": 1341,
+  "proposed_clear_rows": 1078,
+  "quarantined_rows": 4416,
+  "retained_rows": 1339,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
     {
@@ -20087,32 +20087,6 @@
       "retained_isin": "ES0182870214"
     },
     {
-      "conflict_id": "2c7455fecf070ff57b66",
-      "isin": "FI0009000251",
-      "listing_key": "HEL::LINDEX",
-      "ticker": "LINDEX",
-      "exchange": "HEL",
-      "name": "Lindex Group",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "FI0009000251"
-    },
-    {
-      "conflict_id": "2c7455fecf070ff57b66",
-      "isin": "FI0009000251",
-      "listing_key": "LSE::0MW2",
-      "ticker": "0MW2",
-      "exchange": "LSE",
-      "name": "Stockmann Oyj Series B",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "FI0009000251"
-    },
-    {
       "conflict_id": "f8456e6836ccffdf3724",
       "isin": "FI0009000459",
       "listing_key": "FSX::HUKI",
@@ -26867,9 +26841,9 @@
       "exchange": "XETRA",
       "name": "CoinShares Toncoin Staking ETP",
       "asset_type": "ETF",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
+      "action": "proposed_clear_conflicting_identifier",
+      "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
+      "evidence_status": "official_exact_listing_match",
       "retained_isin": "GB00BVBM1L91"
     },
     {
@@ -26880,9 +26854,9 @@
       "exchange": "XETRA",
       "name": "COINSHARES DIG.SEC.OEND",
       "asset_type": "ETF",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
+      "action": "kept_listing_keyed_identifier",
+      "reason": "One coherent identity family has decisive listing-keyed evidence.",
+      "evidence_status": "official_exact_listing_match",
       "retained_isin": "GB00BVBM1L91"
     },
     {
@@ -30923,9 +30897,9 @@
       "exchange": "BSE_HU",
       "name": "Waberer's International Nyrt.",
       "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "no_decisive_listing_keyed_evidence",
       "retained_isin": "HU0000120720"
     },
     {
@@ -30938,7 +30912,7 @@
       "asset_type": "Stock",
       "action": "quarantined_unresolved_identifier",
       "reason": "The listing identity is unresolved; the existing assertion is quarantined without mutation.",
-      "evidence_status": "official_exact_listing_match",
+      "evidence_status": "no_decisive_listing_keyed_evidence",
       "retained_isin": "HU0000120720"
     },
     {
@@ -30949,9 +30923,9 @@
       "exchange": "FSX",
       "name": "Waberer's International Nyrt",
       "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "no_decisive_listing_keyed_evidence",
       "retained_isin": "HU0000120720"
     },
     {
@@ -30962,9 +30936,9 @@
       "exchange": "XSTU",
       "name": "Waberer's International Nyrt",
       "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "no_decisive_listing_keyed_evidence",
       "retained_isin": "HU0000120720"
     },
     {

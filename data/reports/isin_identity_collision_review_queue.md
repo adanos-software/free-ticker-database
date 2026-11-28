@@ -1,6 +1,6 @@
 # ISIN Identity Collision Review Queue
 
-Generated: `2026-11-27T16:40:02Z`
+Generated: `2026-11-28T15:38:48Z`
 
 Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by distinct issuer names (a provable anomaly) and applies no ISIN, country, or name change without official listing-keyed evidence.
 
@@ -8,18 +8,18 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 
 | Metric | Value |
 | --- | ---: |
-| Collision groups | 121 |
-| Listings involved | 349 |
+| Collision groups | 120 |
+| Listings involved | 347 |
 | Ticker-collision groups | 30 |
 | Open groups | 13 |
-| Closed same-issuer reviewed | 108 |
+| Closed same-issuer reviewed | 107 |
 | Direct identifier apply allowed rows | 0 |
 
 ## Decision Candidates
 
 | Decision candidate | Groups |
 | --- | ---: |
-| isin_shared_by_distinct_issuers | 91 |
+| isin_shared_by_distinct_issuers | 90 |
 | ticker_collision_isin_misassignment_suspected | 30 |
 
 ## Next Review Batches
@@ -50,7 +50,7 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 | ticker_collision_isin_misassignment_suspected | United Kingdom | 2 |
 | isin_shared_by_distinct_issuers | Belgium | 1 |
 | isin_shared_by_distinct_issuers | Denmark | 1 |
-| isin_shared_by_distinct_issuers | Finland | 1 |
+| isin_shared_by_distinct_issuers | Greece | 1 |
 
 ## Highest-Risk Groups
 
