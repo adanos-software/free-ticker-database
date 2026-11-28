@@ -1,20 +1,20 @@
 {
   "summary": {
-    "active_official_reference_rows": 171909,
-    "source_specific_reference_keys": 171908,
+    "active_official_reference_rows": 171906,
+    "source_specific_reference_keys": 171905,
     "classification_counts": {
       "alternate_listing_line": 3398,
       "ambiguous_same_venue_identifier": 194,
-      "exact_identity_conflict": 12537,
-      "exact_match": 100478,
-      "missing_from_database": 45232,
+      "exact_identity_conflict": 12539,
+      "exact_match": 100473,
+      "missing_from_database": 45233,
       "normalization_candidate": 1896,
-      "out_of_scope": 8173
+      "out_of_scope": 8172
     },
-    "coverage_credited_keys": 100478,
+    "coverage_credited_keys": 100473,
     "unclassified_rows": 0,
-    "in_scope_missing_rows": 45232,
-    "identity_conflict_rows": 12537,
+    "in_scope_missing_rows": 45233,
+    "identity_conflict_rows": 12539,
     "mapping_candidate_rows": 1896
   },
   "rows": [
@@ -1550297,7 +1550297,7 @@
       "exchange": "NASDAQ",
       "ticker": "GRDX",
       "asset_types": "Stock",
-      "names": "GridAI Technologies Corp.  - Common Stock",
+      "names": "GridAI Power Corp. - Common Stock",
       "isins": "",
       "reference_scopes": "exchange_directory",
       "source_row_count": 1,
@@ -1552035,22 +1552035,6 @@
       "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
-      "reconciliation_key": "nasdaq_listed::NASDAQ::HCTI",
-      "source_key": "nasdaq_listed",
-      "reference_key": "NASDAQ::HCTI",
-      "exchange": "NASDAQ",
-      "ticker": "HCTI",
-      "asset_types": "Stock",
-      "names": "Healthcare Triangle, Inc. - Common Stock",
-      "isins": "",
-      "reference_scopes": "exchange_directory",
-      "source_row_count": 1,
-      "classification": "exact_match",
-      "coverage_credit": "true",
-      "matched_listing_keys": "NASDAQ::HCTI",
-      "evidence": "Venue, symbol, and instrument identity match exactly."
-    },
-    {
       "reconciliation_key": "nasdaq_listed::NASDAQ::HCWB",
       "source_key": "nasdaq_listed",
       "reference_key": "NASDAQ::HCWB",
@@ -1553553,6 +1553537,22 @@
       "coverage_credit": "true",
       "matched_listing_keys": "NASDAQ::HTO",
       "evidence": "Venue, symbol, and instrument identity match exactly."
+    },
+    {
+      "reconciliation_key": "nasdaq_listed::NASDAQ::HTOEU",
+      "source_key": "nasdaq_listed",
+      "reference_key": "NASDAQ::HTOEU",
+      "exchange": "NASDAQ",
+      "ticker": "HTOEU",
+      "asset_types": "Stock",
+      "names": "H2O America  - Equity Units",
+      "isins": "",
+      "reference_scopes": "exchange_directory",
+      "source_row_count": 1,
+      "classification": "missing_from_database",
+      "coverage_credit": "false",
+      "matched_listing_keys": "",
+      "evidence": "No venue-specific identity-compatible listing was found."
     },
     {
       "reconciliation_key": "nasdaq_listed::NASDAQ::HTOO",
@@ -1587257,14 +1587257,14 @@
       "exchange": "NASDAQ",
       "ticker": "SGLY",
       "asset_types": "Stock",
-      "names": "Singularity Future Technology Ltd. - Common Stock",
+      "names": "Compower Ltd. - Common Stock",
       "isins": "",
       "reference_scopes": "exchange_directory",
       "source_row_count": 1,
-      "classification": "out_of_scope",
+      "classification": "exact_identity_conflict",
       "coverage_credit": "false",
-      "matched_listing_keys": "",
-      "evidence": "name indicates non-target instrument: future"
+      "matched_listing_keys": "NASDAQ::SGLY",
+      "evidence": "official and current names do not form one conservative identity family"
     },
     {
       "reconciliation_key": "nasdaq_listed::NASDAQ::SGML",
@@ -1600577,22 +1600577,6 @@
       "coverage_credit": "false",
       "matched_listing_keys": "NASDAQ::VUZI",
       "evidence": "official and current names do not form one conservative identity family"
-    },
-    {
-      "reconciliation_key": "nasdaq_listed::NASDAQ::VVOS",
-      "source_key": "nasdaq_listed",
-      "reference_key": "NASDAQ::VVOS",
-      "exchange": "NASDAQ",
-      "ticker": "VVOS",
-      "asset_types": "Stock",
-      "names": "Vivos Therapeutics, Inc. - Common Stock",
-      "isins": "",
-      "reference_scopes": "exchange_directory",
-      "source_row_count": 1,
-      "classification": "exact_match",
-      "coverage_credit": "true",
-      "matched_listing_keys": "NASDAQ::VVOS",
-      "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
       "reconciliation_key": "nasdaq_listed::NASDAQ::VWAV",
@@ -1651059,6 +1651043,22 @@
       "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
+      "reconciliation_key": "nasdaq_other_listed::NYSE ARCA::AFLR",
+      "source_key": "nasdaq_other_listed",
+      "reference_key": "NYSE ARCA::AFLR",
+      "exchange": "NYSE ARCA",
+      "ticker": "AFLR",
+      "asset_types": "ETF",
+      "names": "Aligned Pathway Flourishing ETF",
+      "isins": "",
+      "reference_scopes": "exchange_directory",
+      "source_row_count": 1,
+      "classification": "exact_match",
+      "coverage_credit": "true",
+      "matched_listing_keys": "NYSE ARCA::AFLR",
+      "evidence": "Venue, symbol, and instrument identity match exactly."
+    },
+    {
       "reconciliation_key": "nasdaq_other_listed::NYSE ARCA::AFMC",
       "source_key": "nasdaq_other_listed",
       "reference_key": "NYSE ARCA::AFMC",
@@ -1686003,22 +1686003,6 @@
       "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
-      "reconciliation_key": "nasdaq_other_listed::NYSE ARCA::SOVF",
-      "source_key": "nasdaq_other_listed",
-      "reference_key": "NYSE ARCA::SOVF",
-      "exchange": "NYSE ARCA",
-      "ticker": "SOVF",
-      "asset_types": "ETF",
-      "names": "Sovereign's Capital Flourish Fund",
-      "isins": "",
-      "reference_scopes": "exchange_directory",
-      "source_row_count": 1,
-      "classification": "exact_match",
-      "coverage_credit": "true",
-      "matched_listing_keys": "NYSE ARCA::SOVF",
-      "evidence": "Venue, symbol, and instrument identity match exactly."
-    },
-    {
       "reconciliation_key": "nasdaq_other_listed::NYSE ARCA::SOXL",
       "source_key": "nasdaq_other_listed",
       "reference_key": "NYSE ARCA::SOXL",
@@ -1706659,22 +1706643,6 @@
       "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
-      "reconciliation_key": "nasdaq_other_listed::NYSE::BOW",
-      "source_key": "nasdaq_other_listed",
-      "reference_key": "NYSE::BOW",
-      "exchange": "NYSE",
-      "ticker": "BOW",
-      "asset_types": "Stock",
-      "names": "Bowhead Specialty Holdings Inc. Common Stock",
-      "isins": "",
-      "reference_scopes": "exchange_directory",
-      "source_row_count": 1,
-      "classification": "exact_match",
-      "coverage_credit": "true",
-      "matched_listing_keys": "NYSE::BOW",
-      "evidence": "Venue, symbol, and instrument identity match exactly."
-    },
-    {
       "reconciliation_key": "nasdaq_other_listed::NYSE::BOX",
       "source_key": "nasdaq_other_listed",
       "reference_key": "NYSE::BOX",
@@ -1711161,14 +1711129,14 @@
       "exchange": "NYSE",
       "ticker": "CWT",
       "asset_types": "Stock",
-      "names": "California Water Service Group Common Stock",
+      "names": "Watermark Utilities Common Stock",
       "isins": "",
       "reference_scopes": "exchange_directory",
       "source_row_count": 1,
-      "classification": "exact_match",
-      "coverage_credit": "true",
+      "classification": "exact_identity_conflict",
+      "coverage_credit": "false",
       "matched_listing_keys": "NYSE::CWT",
-      "evidence": "Venue, symbol, and instrument identity match exactly."
+      "evidence": "official and current names do not form one conservative identity family"
     },
     {
       "reconciliation_key": "nasdaq_other_listed::NYSE::CX",
@@ -1712801,22 +1712769,6 @@
       "coverage_credit": "false",
       "matched_listing_keys": "",
       "evidence": "No venue-specific identity-compatible listing was found."
-    },
-    {
-      "reconciliation_key": "nasdaq_other_listed::NYSE::DV",
-      "source_key": "nasdaq_other_listed",
-      "reference_key": "NYSE::DV",
-      "exchange": "NYSE",
-      "ticker": "DV",
-      "asset_types": "Stock",
-      "names": "DoubleVerify Holdings, Inc. Common Stock",
-      "isins": "",
-      "reference_scopes": "exchange_directory",
-      "source_row_count": 1,
-      "classification": "exact_match",
-      "coverage_credit": "true",
-      "matched_listing_keys": "NYSE::DV",
-      "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
       "reconciliation_key": "nasdaq_other_listed::NYSE::DVA",
@@ -1728009,7 +1727961,7 @@
       "exchange": "NYSE",
       "ticker": "NCA",
       "asset_types": "Stock",
-      "names": "Nuveen California Municipal Value Fund",
+      "names": "Nuveen California Municipal Income Fund Common Stock",
       "isins": "",
       "reference_scopes": "exchange_directory",
       "source_row_count": 1,
@@ -1728985,7 +1728937,7 @@
       "exchange": "NYSE",
       "ticker": "NNY",
       "asset_types": "Stock",
-      "names": "Nuveen New York Municipal Value Fund Common Stock",
+      "names": "Nuveen New York Municipal Income Fund Common Stock",
       "isins": "",
       "reference_scopes": "exchange_directory",
       "source_row_count": 1,

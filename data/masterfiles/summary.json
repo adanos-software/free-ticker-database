@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28T15:24:41Z",
-  "rows": 172038,
+  "generated_at": "2026-11-28T15:47:15Z",
+  "rows": 172035,
   "exchanges": [
     "ADX",
     "AMS",
@@ -98,7 +98,7 @@
     "b3_instruments_equities": 1998,
     "b3_listed_etfs": 236,
     "b3_bdr_etfs": 321,
-    "nasdaq_other_listed": 7703,
+    "nasdaq_other_listed": 7701,
     "byma_equity_details": 92,
     "bahrain_bourse_listed_companies": 41,
     "bist_kap_mkk_listed_securities": 663,
@@ -150,7 +150,7 @@
     "luse_listed_companies": 15,
     "mse_mw_listed_companies": 8,
     "muscat_securities_companies": 109,
-    "nasdaq_listed": 5609,
+    "nasdaq_listed": 5608,
     "sec_company_tickers_exchange": 10185,
     "nasdaq_trading_system_adds_deletes": 4,
     "cboe_canada_listing_directory": 442,
@@ -225,16 +225,16 @@
       "reference_scope": "exchange_directory",
       "official": true,
       "mode": "network",
-      "rows": 5609,
-      "generated_at": "2026-11-25T17:24:20Z"
+      "rows": 5608,
+      "generated_at": "2026-11-28T15:47:15Z"
     },
     "nasdaq_other_listed": {
       "provider": "Nasdaq Trader",
       "reference_scope": "exchange_directory",
       "official": true,
       "mode": "network",
-      "rows": 7703,
-      "generated_at": "2026-11-26T16:46:04Z"
+      "rows": 7701,
+      "generated_at": "2026-11-28T15:47:15Z"
     },
     "nasdaq_trading_system_adds_deletes": {
       "provider": "Nasdaq Trader",
@@ -1345,7 +1345,7 @@
       "official": true,
       "mode": "network",
       "rows": 10185,
-      "generated_at": "2026-11-26T16:46:04Z"
+      "generated_at": "2026-11-28T15:47:15Z"
     },
     "otc_markets_security_profile": {
       "provider": "OTC Markets",
@@ -1668,50 +1668,16 @@
     }
   ],
   "last_refresh": {
-    "generated_at": "2026-11-28T15:24:41Z",
+    "generated_at": "2026-11-28T15:47:15Z",
     "selected_source_keys": [
-      "asx_investment_products",
-      "athex_sector_classification",
-      "bme_growth_prices",
-      "bmv_etf_search",
-      "bolsa_santiago_instruments",
-      "bse_bw_listed_companies",
-      "bse_hu_listed_companies",
-      "bvb_fund_units_directory",
-      "bvl_issuers_directory",
-      "byma_equity_details",
-      "cse_ma_listed_companies",
-      "deutsche_boerse_etfs_etps",
-      "deutsche_boerse_listed_companies",
-      "nasdaq_nordic_stockholm_trackers",
-      "nasdaq_trading_system_adds_deletes",
-      "newconnect_listed_companies",
-      "ngm_companies_page",
-      "ngx_equities_price_list",
-      "otc_markets_security_profile",
-      "otc_markets_stock_screener"
+      "nasdaq_listed",
+      "nasdaq_other_listed",
+      "sec_company_tickers_exchange"
     ],
     "source_modes": {
-      "asx_investment_products": "network",
-      "athex_sector_classification": "network",
-      "bme_growth_prices": "network",
-      "bmv_etf_search": "unavailable",
-      "bolsa_santiago_instruments": "unavailable",
-      "bse_bw_listed_companies": "network",
-      "bse_hu_listed_companies": "network",
-      "bvb_fund_units_directory": "network",
-      "bvl_issuers_directory": "network",
-      "byma_equity_details": "network",
-      "cse_ma_listed_companies": "unavailable",
-      "deutsche_boerse_etfs_etps": "network",
-      "deutsche_boerse_listed_companies": "network",
-      "nasdaq_nordic_stockholm_trackers": "network",
-      "nasdaq_trading_system_adds_deletes": "network",
-      "newconnect_listed_companies": "network",
-      "ngm_companies_page": "network",
-      "ngx_equities_price_list": "network",
-      "otc_markets_security_profile": "network",
-      "otc_markets_stock_screener": "unavailable"
+      "nasdaq_listed": "network",
+      "nasdaq_other_listed": "network",
+      "sec_company_tickers_exchange": "network"
     }
   }
 }
