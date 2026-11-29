@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-11-28T15:49:03Z",
+  "generated_at": "2026-11-29T15:35:24Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
-  "conflict_count": 2084,
-  "decision_rows": 6833,
+  "conflict_count": 2086,
+  "decision_rows": 6839,
   "action_counts": {
     "kept_listing_keyed_identifier": 1339,
     "proposed_clear_conflicting_identifier": 1078,
-    "quarantined_unresolved_identifier": 4416
+    "quarantined_unresolved_identifier": 4422
   },
   "cleared_rows": 0,
   "proposed_clear_rows": 1078,
-  "quarantined_rows": 4416,
+  "quarantined_rows": 4422,
   "retained_rows": 1339,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
@@ -36051,6 +36051,45 @@
       "retained_isin": "INE364A01020"
     },
     {
+      "conflict_id": "8637aae89e26387f9ad5",
+      "isin": "INE398B01018",
+      "listing_key": "BSE_IN::UMIYA-MRO",
+      "ticker": "UMIYA-MRO",
+      "exchange": "BSE_IN",
+      "name": "Umiya Buildcon Ltd",
+      "asset_type": "Stock",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "INE398B01018"
+    },
+    {
+      "conflict_id": "8637aae89e26387f9ad5",
+      "isin": "INE398B01018",
+      "listing_key": "NSE_IN::MROTEK",
+      "ticker": "MROTEK",
+      "exchange": "NSE_IN",
+      "name": "MRO-TEK Networks Limited",
+      "asset_type": "Stock",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "INE398B01018"
+    },
+    {
+      "conflict_id": "8637aae89e26387f9ad5",
+      "isin": "INE398B01018",
+      "listing_key": "NSE_IN::UMIYA-MRO",
+      "ticker": "UMIYA-MRO",
+      "exchange": "NSE_IN",
+      "name": "UMIYA BUILDCON LIMITED",
+      "asset_type": "Stock",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "INE398B01018"
+    },
+    {
       "conflict_id": "89bd4acba10324a5ca87",
       "isin": "INE426Z01016",
       "listing_key": "BSE_IN::OBCL",
@@ -36244,6 +36283,45 @@
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
       "evidence_status": "conflicting_official_exact_matches",
       "retained_isin": "INE695B01025"
+    },
+    {
+      "conflict_id": "3a821ee10b8b2f04bb7f",
+      "isin": "INE740X01023",
+      "listing_key": "BSE_IN::LAL",
+      "ticker": "LAL",
+      "exchange": "BSE_IN",
+      "name": "Lorenzini Apparels Ltd",
+      "asset_type": "Stock",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "INE740X01023"
+    },
+    {
+      "conflict_id": "3a821ee10b8b2f04bb7f",
+      "isin": "INE740X01023",
+      "listing_key": "NSE_IN::LAL",
+      "ticker": "LAL",
+      "exchange": "NSE_IN",
+      "name": "Lorenzini Apparels Limited",
+      "asset_type": "Stock",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "INE740X01023"
+    },
+    {
+      "conflict_id": "3a821ee10b8b2f04bb7f",
+      "isin": "INE740X01023",
+      "listing_key": "NSE_IN::MONTEIL",
+      "ticker": "MONTEIL",
+      "exchange": "NSE_IN",
+      "name": "MONTEIL LIMITED",
+      "asset_type": "Stock",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "INE740X01023"
     },
     {
       "conflict_id": "1857990c7753e8f75bfe",
