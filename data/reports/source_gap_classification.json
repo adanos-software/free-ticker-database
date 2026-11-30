@@ -1,12 +1,12 @@
 {
   "summary": {
-    "generated_at": "2026-11-30T10:29:30Z",
-    "rows": 7848,
+    "generated_at": "2026-11-30T11:23:24Z",
+    "rows": 7836,
     "field_totals": {
-      "missing_etf_category": 80,
-      "missing_isin_primary": 641,
+      "missing_etf_category": 79,
+      "missing_isin_primary": 635,
       "missing_sector_stock": 575,
-      "official_reference_gap": 6552
+      "official_reference_gap": 6547
     },
     "class_totals": {
       "adr_cdr_or_depositary_identifier_gap": 13,
@@ -16,8 +16,8 @@
       "debt_or_securitized_identifier_gap": 88,
       "equity_etf_category_gap": 19,
       "exchange_industry_source_gap": 40,
-      "fixed_income_etf_category_gap": 5,
-      "fund_or_trust_identifier_gap": 341,
+      "fixed_income_etf_category_gap": 4,
+      "fund_or_trust_identifier_gap": 335,
       "fundlike_stock_sector_gap": 30,
       "inactive_or_legacy_identifier_gap": 17,
       "official_current_directory_absent_identifier_gap": 2,
@@ -27,19 +27,19 @@
       "official_industry_taxonomy_unavailable_gap": 406,
       "official_product_taxonomy_unavailable_gap": 51,
       "official_reference_symbol_collision_gap": 1198,
-      "official_reference_unmatched_source_gap": 5354,
+      "official_reference_unmatched_source_gap": 5349,
       "otc_sector_source_gap": 87,
       "shell_or_cpc_sector_gap": 7
     },
     "class_by_field": {
       "missing_etf_category:commodity_etf_category_gap": 5,
       "missing_etf_category:equity_etf_category_gap": 19,
-      "missing_etf_category:fixed_income_etf_category_gap": 5,
+      "missing_etf_category:fixed_income_etf_category_gap": 4,
       "missing_etf_category:official_product_taxonomy_unavailable_gap": 51,
       "missing_isin_primary:adr_cdr_or_depositary_identifier_gap": 13,
       "missing_isin_primary:capital_pool_or_halted_identifier_gap": 29,
       "missing_isin_primary:debt_or_securitized_identifier_gap": 88,
-      "missing_isin_primary:fund_or_trust_identifier_gap": 341,
+      "missing_isin_primary:fund_or_trust_identifier_gap": 335,
       "missing_isin_primary:inactive_or_legacy_identifier_gap": 17,
       "missing_isin_primary:official_current_directory_absent_identifier_gap": 2,
       "missing_isin_primary:official_identifier_not_exposed_source_gap": 135,
@@ -52,7 +52,7 @@
       "missing_sector_stock:otc_sector_source_gap": 87,
       "missing_sector_stock:shell_or_cpc_sector_gap": 7,
       "official_reference_gap:official_reference_symbol_collision_gap": 1198,
-      "official_reference_gap:official_reference_unmatched_source_gap": 5354
+      "official_reference_gap:official_reference_unmatched_source_gap": 5349
     },
     "top_exchanges_by_field": {
       "missing_etf_category": [
@@ -74,7 +74,7 @@
         },
         {
           "exchange": "BATS",
-          "rows": 11
+          "rows": 10
         },
         {
           "exchange": "TSE",
@@ -96,7 +96,7 @@
       "missing_isin_primary": [
         {
           "exchange": "NYSE ARCA",
-          "rows": 111
+          "rows": 108
         },
         {
           "exchange": "ASX",
@@ -104,7 +104,7 @@
         },
         {
           "exchange": "NASDAQ",
-          "rows": 86
+          "rows": 84
         },
         {
           "exchange": "TSX",
@@ -112,7 +112,7 @@
         },
         {
           "exchange": "BATS",
-          "rows": 56
+          "rows": 55
         },
         {
           "exchange": "TSXV",
@@ -200,7 +200,7 @@
         },
         {
           "exchange": "NASDAQ",
-          "rows": 188
+          "rows": 186
         },
         {
           "exchange": "AMS",
@@ -289,7 +289,7 @@
         "field": "official_reference_gap",
         "gap_class": "official_reference_unmatched_source_gap",
         "exchange": "NASDAQ",
-        "rows": 124,
+        "rows": 122,
         "recommended_next_source": "Fresh official exchange directory, scoped alias review, or source-of-truth decision.",
         "source_gate": "Require an active official reference match for the listing key, or a documented blocker/out-of-scope decision."
       },
@@ -297,7 +297,7 @@
         "field": "missing_isin_primary",
         "gap_class": "fund_or_trust_identifier_gap",
         "exchange": "NYSE ARCA",
-        "rows": 105,
+        "rows": 102,
         "recommended_next_source": "Official fund/trust masterfile, prospectus, or reviewed identifier feed.",
         "source_gate": "Exact fund/trust symbol and product name with checksum."
       },
@@ -812,23 +812,6 @@
       "source_gap_context": "listing_key=BATS::CLAU;exchange=BATS;ticker=CLAU;asset_type=ETF;field=missing_etf_category;target_field=etf_category",
       "classification_context": "gap_class=official_product_taxonomy_unavailable_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=etf_category;gap_class=official_product_taxonomy_unavailable_gap"
-    },
-    {
-      "field": "missing_etf_category",
-      "target_field": "etf_category",
-      "listing_key": "BATS::IBLY",
-      "ticker": "IBLY",
-      "exchange": "BATS",
-      "asset_type": "ETF",
-      "name": "FT Vest Equity Target Income Plus 0-3 Month Treasury ETF",
-      "gap_class": "fixed_income_etf_category_gap",
-      "review_needed": "true",
-      "confidence_policy": "Require official fund asset class or deterministic bond/treasury product evidence.",
-      "recommended_next_source": "Official fund asset class or reviewed product profile.",
-      "source_gate": "Exact ETF symbol/name and deterministic fixed-income exposure evidence.",
-      "source_gap_context": "listing_key=BATS::IBLY;exchange=BATS;ticker=IBLY;asset_type=ETF;field=missing_etf_category;target_field=etf_category",
-      "classification_context": "gap_class=fixed_income_etf_category_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=etf_category;gap_class=fixed_income_etf_category_gap"
     },
     {
       "field": "missing_etf_category",
@@ -4148,23 +4131,6 @@
     {
       "field": "missing_isin_primary",
       "target_field": "isin",
-      "listing_key": "BATS::IBLY",
-      "ticker": "IBLY",
-      "exchange": "BATS",
-      "asset_type": "ETF",
-      "name": "FT Vest Equity Target Income Plus 0-3 Month Treasury ETF",
-      "gap_class": "fund_or_trust_identifier_gap",
-      "review_needed": "true",
-      "confidence_policy": "Require fund/trust prospectus, exchange fund masterfile, or reviewed identifier feed; do not propagate from manager or parent-company ISINs.",
-      "recommended_next_source": "Official fund/trust masterfile, prospectus, or reviewed identifier feed.",
-      "source_gate": "Exact fund/trust symbol and product name with checksum.",
-      "source_gap_context": "listing_key=BATS::IBLY;exchange=BATS;ticker=IBLY;asset_type=ETF;field=missing_isin_primary;target_field=isin",
-      "classification_context": "gap_class=fund_or_trust_identifier_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=fund_or_trust_identifier_gap"
-    },
-    {
-      "field": "missing_isin_primary",
-      "target_field": "isin",
       "listing_key": "BATS::IGB",
       "ticker": "IGB",
       "exchange": "BATS",
@@ -4543,7 +4509,7 @@
       "ticker": "WTAI",
       "exchange": "BATS",
       "asset_type": "ETF",
-      "name": "WisdomTree Trust - WisdomTree Artificial Intelligence and Innovation Fund",
+      "name": "WisdomTree Artificial Intelligence and Innovation Fund",
       "gap_class": "fund_or_trust_identifier_gap",
       "review_needed": "true",
       "confidence_policy": "Require fund/trust prospectus, exchange fund masterfile, or reviewed identifier feed; do not propagate from manager or parent-company ISINs.",
@@ -4941,40 +4907,6 @@
       "recommended_next_source": "Official fund/trust masterfile, prospectus, or reviewed identifier feed.",
       "source_gate": "Exact fund/trust symbol and product name with checksum.",
       "source_gap_context": "listing_key=NASDAQ::ACHP;exchange=NASDAQ;ticker=ACHP;asset_type=ETF;field=missing_isin_primary;target_field=isin",
-      "classification_context": "gap_class=fund_or_trust_identifier_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=fund_or_trust_identifier_gap"
-    },
-    {
-      "field": "missing_isin_primary",
-      "target_field": "isin",
-      "listing_key": "NASDAQ::AFDM",
-      "ticker": "AFDM",
-      "exchange": "NASDAQ",
-      "asset_type": "ETF",
-      "name": "First Trust Active Factor International ETF",
-      "gap_class": "fund_or_trust_identifier_gap",
-      "review_needed": "true",
-      "confidence_policy": "Require fund/trust prospectus, exchange fund masterfile, or reviewed identifier feed; do not propagate from manager or parent-company ISINs.",
-      "recommended_next_source": "Official fund/trust masterfile, prospectus, or reviewed identifier feed.",
-      "source_gate": "Exact fund/trust symbol and product name with checksum.",
-      "source_gap_context": "listing_key=NASDAQ::AFDM;exchange=NASDAQ;ticker=AFDM;asset_type=ETF;field=missing_isin_primary;target_field=isin",
-      "classification_context": "gap_class=fund_or_trust_identifier_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=fund_or_trust_identifier_gap"
-    },
-    {
-      "field": "missing_isin_primary",
-      "target_field": "isin",
-      "listing_key": "NASDAQ::AFEM",
-      "ticker": "AFEM",
-      "exchange": "NASDAQ",
-      "asset_type": "ETF",
-      "name": "First Trust Active Factor Emerging Markets ETF",
-      "gap_class": "fund_or_trust_identifier_gap",
-      "review_needed": "true",
-      "confidence_policy": "Require fund/trust prospectus, exchange fund masterfile, or reviewed identifier feed; do not propagate from manager or parent-company ISINs.",
-      "recommended_next_source": "Official fund/trust masterfile, prospectus, or reviewed identifier feed.",
-      "source_gate": "Exact fund/trust symbol and product name with checksum.",
-      "source_gap_context": "listing_key=NASDAQ::AFEM;exchange=NASDAQ;ticker=AFEM;asset_type=ETF;field=missing_isin_primary;target_field=isin",
       "classification_context": "gap_class=fund_or_trust_identifier_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=fund_or_trust_identifier_gap"
     },
@@ -7242,23 +7174,6 @@
     {
       "field": "missing_isin_primary",
       "target_field": "isin",
-      "listing_key": "NYSE ARCA::ACYB",
-      "ticker": "ACYB",
-      "exchange": "NYSE ARCA",
-      "asset_type": "ETF",
-      "name": "FT Vest Laddered Autocallable Buffer & Resilient Income ETF",
-      "gap_class": "fund_or_trust_identifier_gap",
-      "review_needed": "true",
-      "confidence_policy": "Require fund/trust prospectus, exchange fund masterfile, or reviewed identifier feed; do not propagate from manager or parent-company ISINs.",
-      "recommended_next_source": "Official fund/trust masterfile, prospectus, or reviewed identifier feed.",
-      "source_gate": "Exact fund/trust symbol and product name with checksum.",
-      "source_gap_context": "listing_key=NYSE ARCA::ACYB;exchange=NYSE ARCA;ticker=ACYB;asset_type=ETF;field=missing_isin_primary;target_field=isin",
-      "classification_context": "gap_class=fund_or_trust_identifier_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=fund_or_trust_identifier_gap"
-    },
-    {
-      "field": "missing_isin_primary",
-      "target_field": "isin",
       "listing_key": "NYSE ARCA::AFLR",
       "ticker": "AFLR",
       "exchange": "NYSE ARCA",
@@ -7389,23 +7304,6 @@
       "recommended_next_source": "Official fund/trust masterfile, prospectus, or reviewed identifier feed.",
       "source_gate": "Exact fund/trust symbol and product name with checksum.",
       "source_gap_context": "listing_key=NYSE ARCA::BCPL;exchange=NYSE ARCA;ticker=BCPL;asset_type=ETF;field=missing_isin_primary;target_field=isin",
-      "classification_context": "gap_class=fund_or_trust_identifier_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=fund_or_trust_identifier_gap"
-    },
-    {
-      "field": "missing_isin_primary",
-      "target_field": "isin",
-      "listing_key": "NYSE ARCA::BFOC",
-      "ticker": "BFOC",
-      "exchange": "NYSE ARCA",
-      "asset_type": "ETF",
-      "name": "FT Vest Bitcoin Strat Floor15 ETF - Oct",
-      "gap_class": "fund_or_trust_identifier_gap",
-      "review_needed": "true",
-      "confidence_policy": "Require fund/trust prospectus, exchange fund masterfile, or reviewed identifier feed; do not propagate from manager or parent-company ISINs.",
-      "recommended_next_source": "Official fund/trust masterfile, prospectus, or reviewed identifier feed.",
-      "source_gate": "Exact fund/trust symbol and product name with checksum.",
-      "source_gap_context": "listing_key=NYSE ARCA::BFOC;exchange=NYSE ARCA;ticker=BFOC;asset_type=ETF;field=missing_isin_primary;target_field=isin",
       "classification_context": "gap_class=fund_or_trust_identifier_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=fund_or_trust_identifier_gap"
     },
@@ -7814,23 +7712,6 @@
       "recommended_next_source": "Official fund/trust masterfile, prospectus, or reviewed identifier feed.",
       "source_gate": "Exact fund/trust symbol and product name with checksum.",
       "source_gap_context": "listing_key=NYSE ARCA::FNGB;exchange=NYSE ARCA;ticker=FNGB;asset_type=ETF;field=missing_isin_primary;target_field=isin",
-      "classification_context": "gap_class=fund_or_trust_identifier_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=fund_or_trust_identifier_gap"
-    },
-    {
-      "field": "missing_isin_primary",
-      "target_field": "isin",
-      "listing_key": "NYSE ARCA::FPWR",
-      "ticker": "FPWR",
-      "exchange": "NYSE ARCA",
-      "asset_type": "ETF",
-      "name": "First Trust EIP Power Solutions ETF",
-      "gap_class": "fund_or_trust_identifier_gap",
-      "review_needed": "true",
-      "confidence_policy": "Require fund/trust prospectus, exchange fund masterfile, or reviewed identifier feed; do not propagate from manager or parent-company ISINs.",
-      "recommended_next_source": "Official fund/trust masterfile, prospectus, or reviewed identifier feed.",
-      "source_gate": "Exact fund/trust symbol and product name with checksum.",
-      "source_gap_context": "listing_key=NYSE ARCA::FPWR;exchange=NYSE ARCA;ticker=FPWR;asset_type=ETF;field=missing_isin_primary;target_field=isin",
       "classification_context": "gap_class=fund_or_trust_identifier_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=fund_or_trust_identifier_gap"
     },
@@ -29975,7 +29856,7 @@
       "ticker": "FDN",
       "exchange": "BMV",
       "asset_type": "ETF",
-      "name": "First Trust Exchange-Traded Fund - First Trust Dow Jones Internet Index Fund",
+      "name": "First Trust Dow Jones Internet Index Fund",
       "gap_class": "official_reference_symbol_collision_gap",
       "review_needed": "true",
       "confidence_policy": "The ticker exists in official evidence for a different exchange or security; do not resolve by symbol alone. Require listing-keyed official evidence or keep the row as a documented collision-hidden gap.",
@@ -30910,7 +30791,7 @@
       "ticker": "QTEC",
       "exchange": "BMV",
       "asset_type": "ETF",
-      "name": "First Trust Exchange-Traded Fund - First Trust NASDAQ-100-Technology Sector Index Fund",
+      "name": "First Trust NASDAQ-100-Technology Sector Index Fund",
       "gap_class": "official_reference_symbol_collision_gap",
       "review_needed": "true",
       "confidence_policy": "The ticker exists in official evidence for a different exchange or security; do not resolve by symbol alone. Require listing-keyed official evidence or keep the row as a documented collision-hidden gap.",
@@ -57154,40 +57035,6 @@
     {
       "field": "official_reference_gap",
       "target_field": "official_reference",
-      "listing_key": "NASDAQ::RFDI",
-      "ticker": "RFDI",
-      "exchange": "NASDAQ",
-      "asset_type": "ETF",
-      "name": "First Trust RiverFront Dynamic Developed International ETF",
-      "gap_class": "official_reference_unmatched_source_gap",
-      "review_needed": "true",
-      "confidence_policy": "An official venue source exists, but the row has no active exact official reference match; require refreshed official directory evidence, a scoped alias mapping, or a documented out-of-scope decision before changing the row.",
-      "recommended_next_source": "Fresh official exchange directory, scoped alias review, or source-of-truth decision.",
-      "source_gate": "Require an active official reference match for the listing key, or a documented blocker/out-of-scope decision.",
-      "source_gap_context": "listing_key=NASDAQ::RFDI;exchange=NASDAQ;ticker=RFDI;asset_type=ETF;field=official_reference_gap;target_field=official_reference",
-      "classification_context": "gap_class=official_reference_unmatched_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=official_reference;gap_class=official_reference_unmatched_source_gap"
-    },
-    {
-      "field": "official_reference_gap",
-      "target_field": "official_reference",
-      "listing_key": "NASDAQ::RFEM",
-      "ticker": "RFEM",
-      "exchange": "NASDAQ",
-      "asset_type": "ETF",
-      "name": "First Trust RiverFront Dynamic Emerging Markets ETF",
-      "gap_class": "official_reference_unmatched_source_gap",
-      "review_needed": "true",
-      "confidence_policy": "An official venue source exists, but the row has no active exact official reference match; require refreshed official directory evidence, a scoped alias mapping, or a documented out-of-scope decision before changing the row.",
-      "recommended_next_source": "Fresh official exchange directory, scoped alias review, or source-of-truth decision.",
-      "source_gate": "Require an active official reference match for the listing key, or a documented blocker/out-of-scope decision.",
-      "source_gap_context": "listing_key=NASDAQ::RFEM;exchange=NASDAQ;ticker=RFEM;asset_type=ETF;field=official_reference_gap;target_field=official_reference",
-      "classification_context": "gap_class=official_reference_unmatched_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=official_reference;gap_class=official_reference_unmatched_source_gap"
-    },
-    {
-      "field": "official_reference_gap",
-      "target_field": "official_reference",
       "listing_key": "NASDAQ::RKLZ",
       "ticker": "RKLZ",
       "exchange": "NASDAQ",
@@ -63750,23 +63597,6 @@
     {
       "field": "official_reference_gap",
       "target_field": "official_reference",
-      "listing_key": "NYSE ARCA::ECLN",
-      "ticker": "ECLN",
-      "exchange": "NYSE ARCA",
-      "asset_type": "ETF",
-      "name": "First Trust EIP Carbon Impact ETF",
-      "gap_class": "official_reference_unmatched_source_gap",
-      "review_needed": "true",
-      "confidence_policy": "An official venue source exists, but the row has no active exact official reference match; require refreshed official directory evidence, a scoped alias mapping, or a documented out-of-scope decision before changing the row.",
-      "recommended_next_source": "Fresh official exchange directory, scoped alias review, or source-of-truth decision.",
-      "source_gate": "Require an active official reference match for the listing key, or a documented blocker/out-of-scope decision.",
-      "source_gap_context": "listing_key=NYSE ARCA::ECLN;exchange=NYSE ARCA;ticker=ECLN;asset_type=ETF;field=official_reference_gap;target_field=official_reference",
-      "classification_context": "gap_class=official_reference_unmatched_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=official_reference;gap_class=official_reference_unmatched_source_gap"
-    },
-    {
-      "field": "official_reference_gap",
-      "target_field": "official_reference",
       "listing_key": "NYSE ARCA::EQWM",
       "ticker": "EQWM",
       "exchange": "NYSE ARCA",
@@ -64073,23 +63903,6 @@
     {
       "field": "official_reference_gap",
       "target_field": "official_reference",
-      "listing_key": "NYSE ARCA::MARB",
-      "ticker": "MARB",
-      "exchange": "NYSE ARCA",
-      "asset_type": "ETF",
-      "name": "First Trust Vivaldi Merger Arbitrage ETF",
-      "gap_class": "official_reference_unmatched_source_gap",
-      "review_needed": "true",
-      "confidence_policy": "An official venue source exists, but the row has no active exact official reference match; require refreshed official directory evidence, a scoped alias mapping, or a documented out-of-scope decision before changing the row.",
-      "recommended_next_source": "Fresh official exchange directory, scoped alias review, or source-of-truth decision.",
-      "source_gate": "Require an active official reference match for the listing key, or a documented blocker/out-of-scope decision.",
-      "source_gap_context": "listing_key=NYSE ARCA::MARB;exchange=NYSE ARCA;ticker=MARB;asset_type=ETF;field=official_reference_gap;target_field=official_reference",
-      "classification_context": "gap_class=official_reference_unmatched_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=official_reference;gap_class=official_reference_unmatched_source_gap"
-    },
-    {
-      "field": "official_reference_gap",
-      "target_field": "official_reference",
       "listing_key": "NYSE ARCA::MBSX",
       "ticker": "MBSX",
       "exchange": "NYSE ARCA",
@@ -64137,23 +63950,6 @@
       "source_gap_context": "listing_key=NYSE ARCA::MLPB;exchange=NYSE ARCA;ticker=MLPB;asset_type=ETF;field=official_reference_gap;target_field=official_reference",
       "classification_context": "gap_class=official_reference_symbol_collision_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=official_reference;gap_class=official_reference_symbol_collision_gap"
-    },
-    {
-      "field": "official_reference_gap",
-      "target_field": "official_reference",
-      "listing_key": "NYSE ARCA::MMLG",
-      "ticker": "MMLG",
-      "exchange": "NYSE ARCA",
-      "asset_type": "ETF",
-      "name": "First Trust Multi-Manager Large Growth ETF",
-      "gap_class": "official_reference_unmatched_source_gap",
-      "review_needed": "true",
-      "confidence_policy": "An official venue source exists, but the row has no active exact official reference match; require refreshed official directory evidence, a scoped alias mapping, or a documented out-of-scope decision before changing the row.",
-      "recommended_next_source": "Fresh official exchange directory, scoped alias review, or source-of-truth decision.",
-      "source_gate": "Require an active official reference match for the listing key, or a documented blocker/out-of-scope decision.",
-      "source_gap_context": "listing_key=NYSE ARCA::MMLG;exchange=NYSE ARCA;ticker=MMLG;asset_type=ETF;field=official_reference_gap;target_field=official_reference",
-      "classification_context": "gap_class=official_reference_unmatched_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=official_reference;gap_class=official_reference_unmatched_source_gap"
     },
     {
       "field": "official_reference_gap",
