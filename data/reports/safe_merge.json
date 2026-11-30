@@ -6,518 +6,86 @@
     "large_evidenced_removal_override": false
   },
   "summary": {
-    "before_rows": 97760,
-    "after_rows": 97772,
+    "before_rows": 97753,
+    "after_rows": 97760,
     "overall_shrink_pct": 0.0,
-    "removed_rows": 5,
-    "evidenced_removed_rows": 5,
+    "removed_rows": 0,
+    "evidenced_removed_rows": 0,
     "unevidenced_removed_rows": 0,
-    "critical_field_changes": 58,
+    "critical_field_changes": 4,
     "unevidenced_critical_field_changes": 0,
     "before_duplicate_listing_keys": 0,
     "after_duplicate_listing_keys": 0,
-    "generated_official_change_evidence_rows": 0,
-    "generated_reviewed_transition_evidence_rows": 8
+    "generated_official_change_evidence_rows": 2,
+    "generated_reviewed_transition_evidence_rows": 0
   },
   "failures": [],
   "unevidenced_removed_listing_keys": [],
-  "evidenced_removed_listing_keys": [
-    "NASDAQ::RFDI",
-    "NASDAQ::RFEM",
-    "NYSE ARCA::ECLN",
-    "NYSE ARCA::MARB",
-    "NYSE ARCA::MMLG"
-  ],
+  "evidenced_removed_listing_keys": [],
   "unevidenced_critical_field_changes": [],
   "critical_field_changes": [
     {
-      "listing_key": "BATS::BGLD",
-      "field_name": "name",
-      "old_value": "FT Cboe Vest Gold Tactical Buffer ETF",
-      "new_value": "FT Vest Gold Strategy Quarterly Buffer ETF"
-    },
-    {
-      "listing_key": "BATS::BUFD",
-      "field_name": "name",
-      "old_value": "FT Cboe Vest Fund of Deep Buffer ETFs",
-      "new_value": "FT Vest Laddered Deep Buffer ETF"
-    },
-    {
-      "listing_key": "BATS::BUFQ",
-      "field_name": "name",
-      "old_value": "FT Cboe Vest Fund of Nasdaq-100 Buffer ETFs",
-      "new_value": "FT Vest Laddered Nasdaq Buffer ETF"
-    },
-    {
-      "listing_key": "BATS::BUFR",
-      "field_name": "name",
-      "old_value": "First Trust Cboe Vest Fund of Buffer ETFs",
-      "new_value": "FT Vest Laddered Buffer ETF"
-    },
-    {
-      "listing_key": "BATS::BUFZ",
-      "field_name": "name",
-      "old_value": "FT Cboe Vest Laddered Moderate Buffer ETF",
-      "new_value": "FT Vest Laddered Moderate Buffer ETF"
-    },
-    {
-      "listing_key": "BATS::GDEC",
-      "field_name": "name",
-      "old_value": "First Trust Exchange Traded Fund VIII - FT Cboe Vest U.S. Equity Moderate Buffer ETF - December",
-      "new_value": "FT Vest U.S. Equity Moderate Buffer ETF - December"
-    },
-    {
-      "listing_key": "BATS::GDT",
-      "field_name": "name",
-      "old_value": "WisdomTree Trust - WisdomTree Efficient TIPS Plus Gold Fund",
-      "new_value": "WisdomTree Efficient TIPS Plus Gold Fund"
-    },
-    {
-      "listing_key": "BATS::IBLY",
+      "listing_key": "HKEX::08297",
       "field_name": "isin",
-      "old_value": "",
-      "new_value": "US33738D4401"
+      "old_value": "KYG6381M1006",
+      "new_value": "KYG6381M1345"
     },
     {
-      "listing_key": "BATS::IBLY",
-      "field_name": "etf_category",
-      "old_value": "",
-      "new_value": "Alternative"
-    },
-    {
-      "listing_key": "BATS::IGLD",
-      "field_name": "name",
-      "old_value": "FT Cboe Vest Gold Target Income ETF",
-      "new_value": "FT Vest Gold Strategy Target Income ETF"
-    },
-    {
-      "listing_key": "BATS::KNG",
-      "field_name": "name",
-      "old_value": "FT Cboe Vest S&P 500® Dividend Aristocrats Target Income ETF",
-      "new_value": "FT Vest S&P 500 Dividend Aristocrats Target Income ETF"
-    },
-    {
-      "listing_key": "BATS::QDEC",
-      "field_name": "name",
-      "old_value": "First Trust Exchange - Traded Fund VIII - FT Cboe Vest Growth-100 Buffer ETF - December",
-      "new_value": "FT Vest Nasdaq-100 Buffer ETF - December"
-    },
-    {
-      "listing_key": "BATS::QMAR",
-      "field_name": "name",
-      "old_value": "FT Cboe Vest Growth-100 Buffer ETF - March",
-      "new_value": "FT Vest Nasdaq-100 Buffer ETF - March"
-    },
-    {
-      "listing_key": "BATS::RDVI",
-      "field_name": "name",
-      "old_value": "FT Cboe Vest Rising Dividend Achievers Target Income ETF",
-      "new_value": "FT Vest Rising Dividend Achievers Target Income ETF"
-    },
-    {
-      "listing_key": "BATS::TSEP",
-      "field_name": "name",
-      "old_value": "FT Vest Emerging Market Buffer ETF - September",
-      "new_value": "FT Vest Emerging Markets Buffer ETF - September"
-    },
-    {
-      "listing_key": "BATS::WTAI",
-      "field_name": "name",
-      "old_value": "WisdomTree Trust - WisdomTree Artificial Intelligence and Innovation Fund",
-      "new_value": "WisdomTree Artificial Intelligence and Innovation Fund"
-    },
-    {
-      "listing_key": "BATS::WTLS",
-      "field_name": "name",
-      "old_value": "WisdomTree Trust - WisdomTree Efficient Long/Short US Equity Fund",
-      "new_value": "WisdomTree Efficient Long/Short U.S. Equity Fund"
-    },
-    {
-      "listing_key": "BATS::XISE",
-      "field_name": "name",
-      "old_value": "FT Cboe Vest U.S. Equity Buffer & Premium Income ETF – September",
-      "new_value": "FT Vest U.S. Equity Buffer & Premium Income ETF - September"
-    },
-    {
-      "listing_key": "BATS::XJUN",
-      "field_name": "name",
-      "old_value": "First Trust Exchange Traded Fund VIII - FT Cboe Vest U.S. Equity Enhance & Moderate Buffer ETF - Jun",
-      "new_value": "FT Vest U.S. Equity Enhance & Moderate Buffer ETF - June"
-    },
-    {
-      "listing_key": "BATS::XMAR",
-      "field_name": "name",
-      "old_value": "First Trust Exchange Traded Fund VIII - Cboe Vest US Equity Enhance and Moderate Buffer ETF",
-      "new_value": "FT Vest U.S. Equity Enhance & Moderate Buffer ETF - March"
-    },
-    {
-      "listing_key": "BATS::XVAP",
-      "field_name": "etf_category",
-      "old_value": "Other",
-      "new_value": "Alternative"
-    },
-    {
-      "listing_key": "BATS::XVNV",
-      "field_name": "etf_category",
-      "old_value": "Other",
-      "new_value": "Alternative"
-    },
-    {
-      "listing_key": "BATS::XVTS",
-      "field_name": "etf_category",
-      "old_value": "Other",
-      "new_value": "Alternative"
-    },
-    {
-      "listing_key": "BATS::YSEP",
-      "field_name": "name",
-      "old_value": "FT Vest International Equity Buffer ETF - September",
-      "new_value": "FT Vest International Equity Moderate Buffer ETF - September"
-    },
-    {
-      "listing_key": "BMV::FDN",
-      "field_name": "name",
-      "old_value": "First Trust Exchange-Traded Fund - First Trust Dow Jones Internet Index Fund",
-      "new_value": "First Trust Dow Jones Internet Index Fund"
-    },
-    {
-      "listing_key": "BMV::QTEC",
-      "field_name": "name",
-      "old_value": "First Trust Exchange-Traded Fund - First Trust NASDAQ-100-Technology Sector Index Fund",
-      "new_value": "First Trust NASDAQ-100-Technology Sector Index Fund"
-    },
-    {
-      "listing_key": "NASDAQ::AFDM",
+      "listing_key": "NSE_IN::VGL",
       "field_name": "isin",
-      "old_value": "",
-      "new_value": "US33739P6088"
+      "old_value": "INE273D01027",
+      "new_value": "INE273D01035"
     },
     {
-      "listing_key": "NASDAQ::AFEM",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "US33739P7078"
-    },
-    {
-      "listing_key": "NASDAQ::DALI",
-      "field_name": "name",
-      "old_value": "First Trust Dorsey Wright DALI 1 ETF",
-      "new_value": "First Trust Dorsey Wright DALI Equity ETF"
-    },
-    {
-      "listing_key": "NASDAQ::DDIV",
-      "field_name": "name",
-      "old_value": "First Trust RBA Quality Income",
-      "new_value": "First Trust Dorsey Wright Momentum & Dividend ETF"
-    },
-    {
-      "listing_key": "NASDAQ::FCEF",
-      "field_name": "name",
-      "old_value": "First Trust Income Opportunity ETF",
-      "new_value": "First Trust Income Opportunities ETF"
-    },
-    {
-      "listing_key": "NASDAQ::FEMB",
+      "listing_key": "XETRA::O630",
       "field_name": "etf_category",
-      "old_value": "Equity",
+      "old_value": "",
       "new_value": "Fixed Income"
     },
     {
-      "listing_key": "NASDAQ::FICS",
-      "field_name": "name",
-      "old_value": "First Trust International Developed Cap Strength ETF",
-      "new_value": "First Trust International Developed Capital Strength ETF"
-    },
-    {
-      "listing_key": "NASDAQ::FID",
-      "field_name": "name",
-      "old_value": "First Trust Intl Multi-Asset Diversified Inc",
-      "new_value": "First Trust S&P International Dividend Aristocrats ETF"
-    },
-    {
-      "listing_key": "NASDAQ::FIXD",
-      "field_name": "name",
-      "old_value": "First Trust TCW Opportunistic Fixed Income ETF",
-      "new_value": "First Trust Smith Opportunistic Fixed Income ETF"
-    },
-    {
-      "listing_key": "NASDAQ::FTSM",
+      "listing_key": "XETRA::QDV7",
       "field_name": "etf_category",
-      "old_value": "Money Market",
+      "old_value": "",
       "new_value": "Fixed Income"
-    },
-    {
-      "listing_key": "NASDAQ::FTXN",
-      "field_name": "etf_category",
-      "old_value": "Commodity",
-      "new_value": "Equity"
-    },
-    {
-      "listing_key": "NASDAQ::ISHP",
-      "field_name": "name",
-      "old_value": "First Trust S-Network Global E-Commerce ETF",
-      "new_value": "First Trust S-Network E-Commerce ETF"
-    },
-    {
-      "listing_key": "NASDAQ::LDSF",
-      "field_name": "name",
-      "old_value": "First Trust Low Duration Strategic Focus",
-      "new_value": "First Trust Low Duration Strategic Focus ETF"
-    },
-    {
-      "listing_key": "NASDAQ::MDIV",
-      "field_name": "name",
-      "old_value": "First Trust Multi-Asset Diversified Income Index Fund",
-      "new_value": "Multi-Asset Diversified Income Index Fund"
-    },
-    {
-      "listing_key": "NASDAQ::QQEW",
-      "field_name": "name",
-      "old_value": "First Trust NASDAQ-100 Equal Weighted Index Fund",
-      "new_value": "First Trust Nasdaq-100 Select Equal Weight ETF"
-    },
-    {
-      "listing_key": "NASDAQ::RNEM",
-      "field_name": "name",
-      "old_value": "First Trust Emerging Markets Equity Select ETF",
-      "new_value": "Emerging Markets Equity Select ETF"
-    },
-    {
-      "listing_key": "NASDAQ::UNIY",
-      "field_name": "name",
-      "old_value": "WisdomTree Voya Yield Enchanced USD Universal Bond Fund",
-      "new_value": "WisdomTree Voya Yield Enhanced USD Universal Bond Fund"
-    },
-    {
-      "listing_key": "NYSE ARCA::ACYB",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "US33733E6178"
-    },
-    {
-      "listing_key": "NYSE ARCA::AIVI",
-      "field_name": "name",
-      "old_value": "WisdomTree International Al Enhanced Value Fund",
-      "new_value": "WisdomTree International AI Enhanced Value Fund"
-    },
-    {
-      "listing_key": "NYSE ARCA::AIVL",
-      "field_name": "name",
-      "old_value": "WisdomTree Trust - WisdomTree U.S. AI Enhanced Value Fund",
-      "new_value": "WisdomTree U.S. AI Enhanced Value Fund"
-    },
-    {
-      "listing_key": "NYSE ARCA::BFOC",
-      "field_name": "name",
-      "old_value": "FT Vest Bitcoin Strat Floor15 ETF - Oct",
-      "new_value": "FT Vest Bitcoin Strategy Floor15 ETF - October"
-    },
-    {
-      "listing_key": "NYSE ARCA::BFOC",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "US33733E6749"
-    },
-    {
-      "listing_key": "NYSE ARCA::DEED",
-      "field_name": "name",
-      "old_value": "First Trust TCW Securitized Plus ETF",
-      "new_value": "First Trust Securitized Plus ETF"
-    },
-    {
-      "listing_key": "NYSE ARCA::FCFY",
-      "field_name": "etf_category",
-      "old_value": "Money Market",
-      "new_value": "Equity"
-    },
-    {
-      "listing_key": "NYSE ARCA::FPWR",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "US33738D7057"
-    },
-    {
-      "listing_key": "NYSE ARCA::FUMB",
-      "field_name": "name",
-      "old_value": "First Trust Ultra Short Duration Municipal",
-      "new_value": "First Trust Ultra Short Duration Municipal ETF"
-    },
-    {
-      "listing_key": "NYSE ARCA::LALT",
-      "field_name": "name",
-      "old_value": "Invesco Multi-Strategy Alternative ETF",
-      "new_value": "First Trust Multi-Strategy Alternative ETF"
-    },
-    {
-      "listing_key": "NYSE ARCA::LALT",
-      "field_name": "isin",
-      "old_value": "US73935B8708",
-      "new_value": "US33740F4900"
-    },
-    {
-      "listing_key": "NYSE ARCA::QGRW",
-      "field_name": "name",
-      "old_value": "WisdomTree Trust - WisdomTree U.S. Quality Growth Fund",
-      "new_value": "WisdomTree U.S. Quality Growth Fund"
-    },
-    {
-      "listing_key": "NYSE ARCA::RSSE",
-      "field_name": "isin",
-      "old_value": "US33740F2276",
-      "new_value": "US33740F1856"
-    },
-    {
-      "listing_key": "NYSE ARCA::SCIO",
-      "field_name": "isin",
-      "old_value": "US8089051036",
-      "new_value": "US33738D7701"
-    },
-    {
-      "listing_key": "NYSE ARCA::UCON",
-      "field_name": "name",
-      "old_value": "First Trust TCW Unconstrained Plus Bond ETF",
-      "new_value": "First Trust Smith Unconstrained Bond ETF"
     }
   ],
-  "generated_official_change_evidence": [],
-  "generated_reviewed_transition_evidence": [
+  "generated_official_change_evidence": [
     {
-      "listing_key": "NYSE ARCA::MMLG",
-      "ticker": "MMLG",
-      "exchange": "NYSE ARCA",
-      "event_type": "symbol_changed",
-      "field_name": "ticker",
-      "old_value": "MMLG",
-      "new_value": "AFGR",
-      "before_row_sha256": "48739c2acd4a7112744cd25203b6ff04748fa281adb69163920b7ccd47cc0074",
-      "effective_at": "",
-      "observed_at": "2026-11-30T08:16:49Z",
-      "source_key": "sec_edgar_497",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1667919/000144554626004314/exhibit_g2.htm",
-      "source_report": "data/review_overrides/listing_transitions.csv",
-      "observation_id": "558ae8710343dd981efb4140",
-      "evidence_status": "reviewed"
-    },
-    {
-      "listing_key": "NYSE ARCA::MARB",
-      "ticker": "MARB",
-      "exchange": "NYSE ARCA",
-      "event_type": "symbol_changed",
-      "field_name": "ticker",
-      "old_value": "MARB",
-      "new_value": "NTRL",
-      "before_row_sha256": "d378a6a2e81ff076b1988ec5c7f9f2fc34b89d10468c067d2c19ae7d06f1e895",
-      "effective_at": "",
-      "observed_at": "2026-11-30T08:16:49Z",
-      "source_key": "sec_edgar_497",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1424212/000144554626000636/etf3_497e.htm",
-      "source_report": "data/review_overrides/listing_transitions.csv",
-      "observation_id": "29f248fa8dbfe322dc8f5450",
-      "evidence_status": "reviewed"
-    },
-    {
-      "listing_key": "NYSE ARCA::ECLN",
-      "ticker": "ECLN",
-      "exchange": "NYSE ARCA",
-      "event_type": "symbol_changed",
-      "field_name": "ticker",
-      "old_value": "ECLN",
-      "new_value": "FPWR",
-      "before_row_sha256": "53bc9b5d62dc2d960e8ebe11ca8918c673e40ef435b6343ae85fe2c10d941112",
-      "effective_at": "",
-      "observed_at": "2026-11-30T08:16:49Z",
-      "source_key": "sec_edgar_497",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1517936/000144554626001606/exhibit_d19.htm",
-      "source_report": "data/review_overrides/listing_transitions.csv",
-      "observation_id": "d04ebc1729835430f9250a7a",
-      "evidence_status": "reviewed"
-    },
-    {
-      "listing_key": "NYSE ARCA::FPWR",
-      "ticker": "FPWR",
-      "exchange": "NYSE ARCA",
-      "event_type": "identifier_changed",
-      "field_name": "isin",
+      "listing_key": "XETRA::O630",
+      "ticker": "O630",
+      "exchange": "XETRA",
+      "event_type": "taxonomy_changed",
+      "field_name": "etf_category",
       "old_value": "",
-      "new_value": "US33738D7057",
-      "before_row_sha256": "a19bdb675c8f63a19996d410a9a60cde32cb0e295dab1a3a996c0ed7af653f46",
+      "new_value": "Fixed Income",
+      "before_row_sha256": "50de93db9e6888244e239a4f19a4aa92c12a13b289258b490f8e85017715cd7c",
       "effective_at": "",
-      "observed_at": "2026-11-30T08:16:49Z",
-      "source_key": "sec_edgar_497",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1517936/000144554626001606/exhibit_d19.htm",
-      "source_report": "data/review_overrides/listing_transitions.csv",
-      "observation_id": "f0ef01d45ba068c97b9e81a7",
-      "evidence_status": "reviewed"
+      "observed_at": "2026-11-29T15:35:24Z",
+      "source_key": "deutsche_boerse_xetra_all_tradable_equities",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/1528/b52ea43a2edac92e8283d40645d1c076/data/t7-xetr-allTradableInstruments.csv",
+      "source_report": "data/masterfiles/reference.csv",
+      "observation_id": "e6439c8e6a9c8294cfa0c040",
+      "evidence_status": "official"
     },
     {
-      "listing_key": "NASDAQ::RFEM",
-      "ticker": "RFEM",
-      "exchange": "NASDAQ",
-      "event_type": "symbol_changed",
-      "field_name": "ticker",
-      "old_value": "RFEM",
-      "new_value": "AFEM",
-      "before_row_sha256": "6b04d93c900e9972243f8b9927ca72fffc68b4047e0e3397f0ba76b640a697a2",
-      "effective_at": "",
-      "observed_at": "2026-11-30T08:16:49Z",
-      "source_key": "sec_edgar_497",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1424212/000144554626006703/exhibit_j.htm",
-      "source_report": "data/review_overrides/listing_transitions.csv",
-      "observation_id": "da5fde3c4edc836f05d39e50",
-      "evidence_status": "reviewed"
-    },
-    {
-      "listing_key": "NASDAQ::AFEM",
-      "ticker": "AFEM",
-      "exchange": "NASDAQ",
-      "event_type": "identifier_changed",
-      "field_name": "isin",
+      "listing_key": "XETRA::QDV7",
+      "ticker": "QDV7",
+      "exchange": "XETRA",
+      "event_type": "taxonomy_changed",
+      "field_name": "etf_category",
       "old_value": "",
-      "new_value": "US33739P7078",
-      "before_row_sha256": "0b49decefdc9b7f08c650f0a68e643070845fa7e8f8bb9d828850fd5f6d62776",
+      "new_value": "Fixed Income",
+      "before_row_sha256": "0b516fb57a39f07213bcf90dd4dbff62a1b263e5d00af9bb2fa8c81d1bf8d483",
       "effective_at": "",
-      "observed_at": "2026-11-30T08:16:49Z",
-      "source_key": "sec_edgar_497",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1424212/000144554626006703/exhibit_j.htm",
-      "source_report": "data/review_overrides/listing_transitions.csv",
-      "observation_id": "88521a1e1eba81b05cf6f621",
-      "evidence_status": "reviewed"
-    },
-    {
-      "listing_key": "NASDAQ::RFDI",
-      "ticker": "RFDI",
-      "exchange": "NASDAQ",
-      "event_type": "symbol_changed",
-      "field_name": "ticker",
-      "old_value": "RFDI",
-      "new_value": "AFDM",
-      "before_row_sha256": "1fd2f2ac09aaf4751b145a29bcecb6809609241f224eb0a14de0595672d954d3",
-      "effective_at": "",
-      "observed_at": "2026-11-30T08:16:49Z",
-      "source_key": "sec_edgar_497",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1424212/000144554626006701/exhibit_j.htm",
-      "source_report": "data/review_overrides/listing_transitions.csv",
-      "observation_id": "4e6c3302a13f934ec6899780",
-      "evidence_status": "reviewed"
-    },
-    {
-      "listing_key": "NASDAQ::AFDM",
-      "ticker": "AFDM",
-      "exchange": "NASDAQ",
-      "event_type": "identifier_changed",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "US33739P6088",
-      "before_row_sha256": "5d3a55a3d6aa0399c4fb043cdf99d083762e19e3c55c999626c881410450628f",
-      "effective_at": "",
-      "observed_at": "2026-11-30T08:16:49Z",
-      "source_key": "sec_edgar_497",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1424212/000144554626006701/exhibit_j.htm",
-      "source_report": "data/review_overrides/listing_transitions.csv",
-      "observation_id": "beac896fad191fd3c1898277",
-      "evidence_status": "reviewed"
+      "observed_at": "2026-11-29T15:35:24Z",
+      "source_key": "deutsche_boerse_xetra_all_tradable_equities",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/1528/b52ea43a2edac92e8283d40645d1c076/data/t7-xetr-allTradableInstruments.csv",
+      "source_report": "data/masterfiles/reference.csv",
+      "observation_id": "89e08dec1817552805b0be1c",
+      "evidence_status": "official"
     }
   ],
+  "generated_reviewed_transition_evidence": [],
   "venue_findings": [
     {
       "exchange": "ADX",
@@ -567,7 +135,7 @@
     {
       "exchange": "BATS",
       "before_rows": 1357,
-      "after_rows": 1365,
+      "after_rows": 1357,
       "shrink_pct": 0.0,
       "removed_rows": 0,
       "unevidenced_removed_rows": 0,
@@ -791,7 +359,7 @@
     },
     {
       "exchange": "HKEX",
-      "before_rows": 3272,
+      "before_rows": 3271,
       "after_rows": 3272,
       "shrink_pct": 0.0,
       "removed_rows": 0,
@@ -920,7 +488,7 @@
       "before_rows": 4784,
       "after_rows": 4784,
       "shrink_pct": 0.0,
-      "removed_rows": 2,
+      "removed_rows": 0,
       "unevidenced_removed_rows": 0,
       "status": "pass"
     },
@@ -953,7 +521,7 @@
     },
     {
       "exchange": "NSE_IN",
-      "before_rows": 3555,
+      "before_rows": 3549,
       "after_rows": 3555,
       "shrink_pct": 0.0,
       "removed_rows": 0,
@@ -981,9 +549,9 @@
     {
       "exchange": "NYSE ARCA",
       "before_rows": 2707,
-      "after_rows": 2711,
+      "after_rows": 2707,
       "shrink_pct": 0.0,
-      "removed_rows": 3,
+      "removed_rows": 0,
       "unevidenced_removed_rows": 0,
       "status": "pass"
     },

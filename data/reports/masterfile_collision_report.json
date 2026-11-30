@@ -1,9 +1,9 @@
 {
   "global": {
     "official_symbols": 101089,
-    "matched": 70584,
-    "collisions": 11773,
-    "missing": 18732
+    "matched": 70567,
+    "collisions": 11777,
+    "missing": 18745
   },
   "exchanges": [
     {
@@ -282,9 +282,9 @@
     {
       "exchange": "BATS",
       "official_symbols": 1681,
-      "matched": 1343,
-      "collisions": 57,
-      "missing": 281,
+      "matched": 1335,
+      "collisions": 58,
+      "missing": 288,
       "collision_examples": [
         {
           "ticker": "ALA",
@@ -2335,8 +2335,8 @@
       "exchange": "LSE",
       "official_symbols": 11184,
       "matched": 6814,
-      "collisions": 870,
-      "missing": 3500,
+      "collisions": 869,
+      "missing": 3501,
       "collision_examples": [
         {
           "ticker": "0GZJ",
@@ -2576,8 +2576,8 @@
     {
       "exchange": "NASDAQ",
       "official_symbols": 5634,
-      "matched": 4599,
-      "collisions": 57,
+      "matched": 4597,
+      "collisions": 59,
       "missing": 978,
       "collision_examples": [
         {
@@ -3226,9 +3226,9 @@
     {
       "exchange": "NYSE ARCA",
       "official_symbols": 2779,
-      "matched": 2655,
-      "collisions": 25,
-      "missing": 99,
+      "matched": 2648,
+      "collisions": 27,
+      "missing": 104,
       "collision_examples": [
         {
           "ticker": "AIQU",
@@ -3282,6 +3282,26 @@
           ]
         },
         {
+          "ticker": "FBT",
+          "name": "First Trust Amex Biotech Index Fund",
+          "target_exchange": "NYSE ARCA",
+          "existing_exchanges": [
+            "LSE",
+            "TSX"
+          ]
+        },
+        {
+          "ticker": "FDN",
+          "name": "First Trust DJ Internet Index Fund",
+          "target_exchange": "NYSE ARCA",
+          "existing_exchanges": [
+            "BMV",
+            "FSX",
+            "LSE",
+            "TSX"
+          ]
+        },
+        {
           "ticker": "FECM",
           "name": "First Eagle Core Municipal ETF",
           "target_exchange": "NYSE ARCA",
@@ -3295,23 +3315,6 @@
           "target_exchange": "NYSE ARCA",
           "existing_exchanges": [
             "TSXV"
-          ]
-        },
-        {
-          "ticker": "GINC",
-          "name": "Goldman Sachs Income ETF",
-          "target_exchange": "NYSE ARCA",
-          "existing_exchanges": [
-            "AMS",
-            "LSE"
-          ]
-        },
-        {
-          "ticker": "HBIL",
-          "name": "Harbor Short Term Treasury ETF",
-          "target_exchange": "NYSE ARCA",
-          "existing_exchanges": [
-            "TSX"
           ]
         }
       ],
@@ -3332,6 +3335,21 @@
           "exchange": "NYSE ARCA"
         },
         {
+          "ticker": "ACYQ",
+          "name": "FT Vest Autocallable Barrier & High Income ETF",
+          "exchange": "NYSE ARCA"
+        },
+        {
+          "ticker": "ACYS",
+          "name": "FT Vest Laddered Autocallable Barrier & Resilient Income ETF",
+          "exchange": "NYSE ARCA"
+        },
+        {
+          "ticker": "AFGR",
+          "name": "First Trust Multi-Manager Large Growth ETF",
+          "exchange": "NYSE ARCA"
+        },
+        {
           "ticker": "AIBN",
           "name": "Defiance AI Infrastructure Bond ETF",
           "exchange": "NYSE ARCA"
@@ -3349,21 +3367,6 @@
         {
           "ticker": "AMHI",
           "name": "American Beacon Aberdeen Municipal High Income ETF",
-          "exchange": "NYSE ARCA"
-        },
-        {
-          "ticker": "AVUC",
-          "name": "Avantis U.S. Core Equity ETF",
-          "exchange": "NYSE ARCA"
-        },
-        {
-          "ticker": "BD",
-          "name": "Russell Investments Core Plus Bond ETF",
-          "exchange": "NYSE ARCA"
-        },
-        {
-          "ticker": "BITW",
-          "name": "Common Shares of Beneficial Interest",
           "exchange": "NYSE ARCA"
         }
       ]
