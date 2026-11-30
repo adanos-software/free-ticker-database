@@ -1,11 +1,11 @@
 {
   "summary": {
-    "generated_at": "2026-11-30T19:09:32Z",
-    "rows": 7837,
+    "generated_at": "2026-11-30T21:31:53Z",
+    "rows": 7831,
     "field_totals": {
-      "missing_etf_category": 79,
-      "missing_isin_primary": 634,
-      "missing_sector_stock": 575,
+      "missing_etf_category": 78,
+      "missing_isin_primary": 630,
+      "missing_sector_stock": 574,
       "official_reference_gap": 6549
     },
     "class_totals": {
@@ -13,18 +13,18 @@
       "adr_cdr_or_depositary_sector_gap": 5,
       "capital_pool_or_halted_identifier_gap": 29,
       "commodity_etf_category_gap": 5,
-      "debt_or_securitized_identifier_gap": 88,
+      "debt_or_securitized_identifier_gap": 87,
       "equity_etf_category_gap": 19,
       "exchange_industry_source_gap": 40,
-      "fixed_income_etf_category_gap": 4,
-      "fund_or_trust_identifier_gap": 334,
+      "fixed_income_etf_category_gap": 3,
+      "fund_or_trust_identifier_gap": 331,
       "fundlike_stock_sector_gap": 30,
       "inactive_or_legacy_identifier_gap": 17,
       "official_current_directory_absent_identifier_gap": 2,
       "official_identifier_not_exposed_source_gap": 135,
       "official_identifier_reference_unmatched_gap": 15,
       "official_identifier_source_gap": 1,
-      "official_industry_taxonomy_unavailable_gap": 406,
+      "official_industry_taxonomy_unavailable_gap": 405,
       "official_product_taxonomy_unavailable_gap": 51,
       "official_reference_symbol_collision_gap": 1198,
       "official_reference_unmatched_source_gap": 5351,
@@ -34,12 +34,12 @@
     "class_by_field": {
       "missing_etf_category:commodity_etf_category_gap": 5,
       "missing_etf_category:equity_etf_category_gap": 19,
-      "missing_etf_category:fixed_income_etf_category_gap": 4,
+      "missing_etf_category:fixed_income_etf_category_gap": 3,
       "missing_etf_category:official_product_taxonomy_unavailable_gap": 51,
       "missing_isin_primary:adr_cdr_or_depositary_identifier_gap": 13,
       "missing_isin_primary:capital_pool_or_halted_identifier_gap": 29,
-      "missing_isin_primary:debt_or_securitized_identifier_gap": 88,
-      "missing_isin_primary:fund_or_trust_identifier_gap": 334,
+      "missing_isin_primary:debt_or_securitized_identifier_gap": 87,
+      "missing_isin_primary:fund_or_trust_identifier_gap": 331,
       "missing_isin_primary:inactive_or_legacy_identifier_gap": 17,
       "missing_isin_primary:official_current_directory_absent_identifier_gap": 2,
       "missing_isin_primary:official_identifier_not_exposed_source_gap": 135,
@@ -48,7 +48,7 @@
       "missing_sector_stock:adr_cdr_or_depositary_sector_gap": 5,
       "missing_sector_stock:exchange_industry_source_gap": 40,
       "missing_sector_stock:fundlike_stock_sector_gap": 30,
-      "missing_sector_stock:official_industry_taxonomy_unavailable_gap": 406,
+      "missing_sector_stock:official_industry_taxonomy_unavailable_gap": 405,
       "missing_sector_stock:otc_sector_source_gap": 87,
       "missing_sector_stock:shell_or_cpc_sector_gap": 7,
       "official_reference_gap:official_reference_symbol_collision_gap": 1198,
@@ -81,11 +81,11 @@
           "rows": 7
         },
         {
-          "exchange": "TSX",
-          "rows": 2
+          "exchange": "Euronext",
+          "rows": 1
         },
         {
-          "exchange": "Euronext",
+          "exchange": "TSX",
           "rows": 1
         },
         {
@@ -108,7 +108,7 @@
         },
         {
           "exchange": "TSX",
-          "rows": 71
+          "rows": 67
         },
         {
           "exchange": "BATS",
@@ -1405,23 +1405,6 @@
       "recommended_next_source": "Official fund asset class or reviewed product profile.",
       "source_gate": "Exact ETF symbol/name and deterministic fixed-income exposure evidence.",
       "source_gap_context": "listing_key=TSX::CUSD;exchange=TSX;ticker=CUSD;asset_type=ETF;field=missing_etf_category;target_field=etf_category",
-      "classification_context": "gap_class=fixed_income_etf_category_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=etf_category;gap_class=fixed_income_etf_category_gap"
-    },
-    {
-      "field": "missing_etf_category",
-      "target_field": "etf_category",
-      "listing_key": "TSX::ISCB",
-      "ticker": "ISCB",
-      "exchange": "TSX",
-      "asset_type": "ETF",
-      "name": "IA Clarington Strategic Corporate Bond Fund",
-      "gap_class": "fixed_income_etf_category_gap",
-      "review_needed": "true",
-      "confidence_policy": "Require official fund asset class or deterministic bond/treasury product evidence.",
-      "recommended_next_source": "Official fund asset class or reviewed product profile.",
-      "source_gate": "Exact ETF symbol/name and deterministic fixed-income exposure evidence.",
-      "source_gap_context": "listing_key=TSX::ISCB;exchange=TSX;ticker=ISCB;asset_type=ETF;field=missing_etf_category;target_field=etf_category",
       "classification_context": "gap_class=fixed_income_etf_category_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=etf_category;gap_class=fixed_income_etf_category_gap"
     },
@@ -10472,57 +10455,6 @@
     {
       "field": "missing_isin_primary",
       "target_field": "isin",
-      "listing_key": "TSX::DSAM",
-      "ticker": "DSAM",
-      "exchange": "TSX",
-      "asset_type": "ETF",
-      "name": "Dynamic Systematic U.S. Equity ETF",
-      "gap_class": "fund_or_trust_identifier_gap",
-      "review_needed": "true",
-      "confidence_policy": "Require fund/trust prospectus, exchange fund masterfile, or reviewed identifier feed; do not propagate from manager or parent-company ISINs.",
-      "recommended_next_source": "Official fund/trust masterfile, prospectus, or reviewed identifier feed.",
-      "source_gate": "Exact fund/trust symbol and product name with checksum.",
-      "source_gap_context": "listing_key=TSX::DSAM;exchange=TSX;ticker=DSAM;asset_type=ETF;field=missing_isin_primary;target_field=isin",
-      "classification_context": "gap_class=fund_or_trust_identifier_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=fund_or_trust_identifier_gap"
-    },
-    {
-      "field": "missing_isin_primary",
-      "target_field": "isin",
-      "listing_key": "TSX::DSCA",
-      "ticker": "DSCA",
-      "exchange": "TSX",
-      "asset_type": "ETF",
-      "name": "Dynamic Systematic Canadian Equity ETF",
-      "gap_class": "fund_or_trust_identifier_gap",
-      "review_needed": "true",
-      "confidence_policy": "Require fund/trust prospectus, exchange fund masterfile, or reviewed identifier feed; do not propagate from manager or parent-company ISINs.",
-      "recommended_next_source": "Official fund/trust masterfile, prospectus, or reviewed identifier feed.",
-      "source_gate": "Exact fund/trust symbol and product name with checksum.",
-      "source_gap_context": "listing_key=TSX::DSCA;exchange=TSX;ticker=DSCA;asset_type=ETF;field=missing_isin_primary;target_field=isin",
-      "classification_context": "gap_class=fund_or_trust_identifier_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=fund_or_trust_identifier_gap"
-    },
-    {
-      "field": "missing_isin_primary",
-      "target_field": "isin",
-      "listing_key": "TSX::DSIT",
-      "ticker": "DSIT",
-      "exchange": "TSX",
-      "asset_type": "ETF",
-      "name": "Dynamic Systematic International Equity ETF",
-      "gap_class": "fund_or_trust_identifier_gap",
-      "review_needed": "true",
-      "confidence_policy": "Require fund/trust prospectus, exchange fund masterfile, or reviewed identifier feed; do not propagate from manager or parent-company ISINs.",
-      "recommended_next_source": "Official fund/trust masterfile, prospectus, or reviewed identifier feed.",
-      "source_gate": "Exact fund/trust symbol and product name with checksum.",
-      "source_gap_context": "listing_key=TSX::DSIT;exchange=TSX;ticker=DSIT;asset_type=ETF;field=missing_isin_primary;target_field=isin",
-      "classification_context": "gap_class=fund_or_trust_identifier_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=fund_or_trust_identifier_gap"
-    },
-    {
-      "field": "missing_isin_primary",
-      "target_field": "isin",
       "listing_key": "TSX::FBT.F",
       "ticker": "FBT.F",
       "exchange": "TSX",
@@ -10706,23 +10638,6 @@
       "source_gap_context": "listing_key=TSX::IIP;exchange=TSX;ticker=IIP;asset_type=ETF;field=missing_isin_primary;target_field=isin",
       "classification_context": "gap_class=fund_or_trust_identifier_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=fund_or_trust_identifier_gap"
-    },
-    {
-      "field": "missing_isin_primary",
-      "target_field": "isin",
-      "listing_key": "TSX::ISCB",
-      "ticker": "ISCB",
-      "exchange": "TSX",
-      "asset_type": "ETF",
-      "name": "IA Clarington Strategic Corporate Bond Fund",
-      "gap_class": "debt_or_securitized_identifier_gap",
-      "review_needed": "true",
-      "confidence_policy": "Require official debt/structured-product terms, exchange instrument file, or trustee/prospectus identifier; do not fill from issuer equity ISINs.",
-      "recommended_next_source": "Official debt/structured-product masterfile, trustee/prospectus, or reviewed identifier feed.",
-      "source_gate": "Exact instrument code/name and ISIN checksum; never issuer-equity propagation.",
-      "source_gap_context": "listing_key=TSX::ISCB;exchange=TSX;ticker=ISCB;asset_type=ETF;field=missing_isin_primary;target_field=isin",
-      "classification_context": "gap_class=debt_or_securitized_identifier_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=debt_or_securitized_identifier_gap"
     },
     {
       "field": "missing_isin_primary",
@@ -12744,23 +12659,6 @@
       "recommended_next_source": "Implemented official venue source layer; residual row needs a stronger official taxonomy/detail source.",
       "source_gate": "Keep stock_sector blank until an official taxonomy source exposes a canonical mappable industry value.",
       "source_gap_context": "listing_key=B3::RAIZ53;exchange=B3;ticker=RAIZ53;asset_type=Stock;field=missing_sector_stock;target_field=stock_sector",
-      "classification_context": "gap_class=official_industry_taxonomy_unavailable_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=stock_sector;gap_class=official_industry_taxonomy_unavailable_gap"
-    },
-    {
-      "field": "missing_sector_stock",
-      "target_field": "stock_sector",
-      "listing_key": "B3::RAIZ55",
-      "ticker": "RAIZ55",
-      "exchange": "B3",
-      "asset_type": "Stock",
-      "name": "RAIZEN S.A.",
-      "gap_class": "official_industry_taxonomy_unavailable_gap",
-      "review_needed": "true",
-      "confidence_policy": "An implemented official venue source already covers the listing, but the residual row has no canonical stock-sector value exposed or safely mappable; keep blank until a stronger official taxonomy source appears.",
-      "recommended_next_source": "Implemented official venue source layer; residual row needs a stronger official taxonomy/detail source.",
-      "source_gate": "Keep stock_sector blank until an official taxonomy source exposes a canonical mappable industry value.",
-      "source_gap_context": "listing_key=B3::RAIZ55;exchange=B3;ticker=RAIZ55;asset_type=Stock;field=missing_sector_stock;target_field=stock_sector",
       "classification_context": "gap_class=official_industry_taxonomy_unavailable_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=stock_sector;gap_class=official_industry_taxonomy_unavailable_gap"
     },

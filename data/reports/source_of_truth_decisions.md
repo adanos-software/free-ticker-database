@@ -1,6 +1,6 @@
 # Source-of-Truth Decisions
 
-Generated at: `2026-11-30T19:09:32Z`
+Generated at: `2026-11-30T21:31:53Z`
 
 This report converts residual source-gap classes into release-trackable outcomes. It does not fill fields and does not drop rows automatically.
 
@@ -8,9 +8,9 @@ This report converts residual source-gap classes into release-trackable outcomes
 
 | Value | Rows |
 |---|---:|
-| accepted_source_gap | 5009 |
+| accepted_source_gap | 5007 |
 | official_fill_required | 2305 |
-| core_exclusion_candidate | 523 |
+| core_exclusion_candidate | 519 |
 
 ## Top Classes
 
@@ -18,10 +18,10 @@ This report converts residual source-gap classes into release-trackable outcomes
 |---|---:|
 | official_reference_unmatched_source_gap | 5351 |
 | official_reference_symbol_collision_gap | 1198 |
-| official_industry_taxonomy_unavailable_gap | 406 |
-| fund_or_trust_identifier_gap | 334 |
+| official_industry_taxonomy_unavailable_gap | 405 |
+| fund_or_trust_identifier_gap | 331 |
 | official_identifier_not_exposed_source_gap | 135 |
-| debt_or_securitized_identifier_gap | 88 |
+| debt_or_securitized_identifier_gap | 87 |
 | otc_sector_source_gap | 87 |
 | official_product_taxonomy_unavailable_gap | 51 |
 | exchange_industry_source_gap | 40 |
@@ -34,7 +34,7 @@ This report converts residual source-gap classes into release-trackable outcomes
 | shell_or_cpc_sector_gap | 7 |
 | adr_cdr_or_depositary_sector_gap | 5 |
 | commodity_etf_category_gap | 5 |
-| fixed_income_etf_category_gap | 4 |
+| fixed_income_etf_category_gap | 3 |
 | official_current_directory_absent_identifier_gap | 2 |
 
 ## Policy

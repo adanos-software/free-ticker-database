@@ -1,11 +1,11 @@
 {
-  "targets": 1114,
+  "targets": 1096,
   "results": 15,
   "updates": 0,
   "applied": true,
   "decision_counts": {
-    "name_mismatch": 9,
-    "no_update": 6
+    "name_mismatch": 10,
+    "no_update": 5
   },
   "errors": [
     {
@@ -104,6 +104,11 @@
       "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/hkg/2950/company/"
     },
     {
+      "ticker": "02951",
+      "exchange": "HKEX",
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/hkg/2951/company/"
+    },
+    {
       "ticker": "02952",
       "exchange": "HKEX",
       "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/hkg/2952/company/"
@@ -137,6 +142,16 @@
       "ticker": "02963",
       "exchange": "HKEX",
       "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/hkg/2963/company/"
+    },
+    {
+      "ticker": "02966",
+      "exchange": "HKEX",
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/hkg/2966/company/"
+    },
+    {
+      "ticker": "02970",
+      "exchange": "HKEX",
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/hkg/2970/company/"
     },
     {
       "ticker": "02981",
@@ -376,7 +391,7 @@
     {
       "ticker": "ANNSD",
       "exchange": "OTC",
-      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/ANNSD/company/"
+      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/ANNSD/company/"
     },
     {
       "ticker": "ANTVF",
@@ -909,11 +924,6 @@
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/CHYYY/company/"
     },
     {
-      "ticker": "CITAS",
-      "exchange": "BIST",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/ist/CITAS/company/"
-    },
-    {
       "ticker": "CKHGY",
       "exchange": "OTC",
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/CKHGY/company/"
@@ -1099,6 +1109,11 @@
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/CRYIF/company/"
     },
     {
+      "ticker": "CRYSTALCP",
+      "exchange": "NSE_IN",
+      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/CRYSTALCP/company/"
+    },
+    {
       "ticker": "CRZNF",
       "exchange": "OTC",
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/CRZNF/company/"
@@ -1122,11 +1137,6 @@
       "ticker": "CSXXY",
       "exchange": "OTC",
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/CSXXY/company/"
-    },
-    {
-      "ticker": "CTIHY",
-      "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/CTIHY/company/"
     },
     {
       "ticker": "CTNMF",
@@ -1734,11 +1744,6 @@
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/GARUDA/company/"
     },
     {
-      "ticker": "GAUDIUMIVF",
-      "exchange": "NSE_IN",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/GAUDIUMIVF/company/"
-    },
-    {
       "ticker": "GBCEY",
       "exchange": "OTC",
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/GBCEY/company/"
@@ -1971,7 +1976,7 @@
     {
       "ticker": "HDFCNEXT50",
       "exchange": "BSE_IN",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/HDFCNEXT50/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/nse/HDFCNEXT50/company/"
     },
     {
       "ticker": "HDFIRE",
@@ -1987,6 +1992,11 @@
       "ticker": "HEGAM",
       "exchange": "NSE_IN",
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/HEGAM/company/"
+    },
+    {
+      "ticker": "HEGRAPHITE",
+      "exchange": "NSE_IN",
+      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/HEGRAPHITE/company/"
     },
     {
       "ticker": "HEXAGON",
@@ -2209,11 +2219,6 @@
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/ICHMF/company/"
     },
     {
-      "ticker": "ICICIAMC",
-      "exchange": "NSE_IN",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/ICICIAMC/company/"
-    },
-    {
       "ticker": "ICICILIFE",
       "exchange": "NSE_IN",
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/ICICILIFE/company/"
@@ -2404,11 +2409,6 @@
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/JARO/company/"
     },
     {
-      "ticker": "JCO",
-      "exchange": "SGX",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/sgx/JCO/company/"
-    },
-    {
       "ticker": "JCYGY",
       "exchange": "OTC",
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/JCYGY/company/"
@@ -2519,11 +2519,6 @@
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/KARAMTARA/company/"
     },
     {
-      "ticker": "KARCL",
-      "exchange": "BIST",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/ist/KARCL/company/"
-    },
-    {
       "ticker": "KBDCY",
       "exchange": "OTC",
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/KBDCY/company/"
@@ -2557,11 +2552,6 @@
       "ticker": "KIGRY",
       "exchange": "OTC",
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/KIGRY/company/"
-    },
-    {
-      "ticker": "KISSHT",
-      "exchange": "NSE_IN",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/KISSHT/company/"
     },
     {
       "ticker": "KKOBF",
@@ -2607,11 +2597,6 @@
       "ticker": "KOTYARK",
       "exchange": "NSE_IN",
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/KOTYARK/company/"
-    },
-    {
-      "ticker": "KPEKS",
-      "exchange": "BIST",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/ist/KPEKS/company/"
     },
     {
       "ticker": "KPEL",
@@ -2769,11 +2754,6 @@
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/LUOYF/company/"
     },
     {
-      "ticker": "LXGYO",
-      "exchange": "BIST",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/ist/LXGYO/company/"
-    },
-    {
       "ticker": "LYLP",
       "exchange": "OTC",
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/LYLP/company/"
@@ -2794,6 +2774,11 @@
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/MABHF/company/"
     },
     {
+      "ticker": "MAHACOAL",
+      "exchange": "NSE_IN",
+      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/MAHACOAL/company/"
+    },
+    {
       "ticker": "MAIFD",
       "exchange": "OTC",
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/MAIFD/company/"
@@ -2807,11 +2792,6 @@
       "ticker": "MAMATA",
       "exchange": "NSE_IN",
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/MAMATA/company/"
-    },
-    {
-      "ticker": "MANBA",
-      "exchange": "NSE_IN",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/MANBA/company/"
     },
     {
       "ticker": "MANIKA",
@@ -2954,11 +2934,6 @@
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/MITNF/company/"
     },
     {
-      "ticker": "MITSU",
-      "exchange": "NSE_IN",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/MITSU/company/"
-    },
-    {
       "ticker": "MKJEWELS",
       "exchange": "NSE_IN",
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/MKJEWELS/company/"
@@ -3029,19 +3004,14 @@
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/MOMSBELIEF/company/"
     },
     {
-      "ticker": "MONEYVIEW",
+      "ticker": "MONTEIL",
       "exchange": "NSE_IN",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/MONEYVIEW/company/"
+      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/MONTEIL/company/"
     },
     {
       "ticker": "MOOOD",
       "exchange": "OTC",
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/MOOOD/company/"
-    },
-    {
-      "ticker": "MOTISONS",
-      "exchange": "NSE_IN",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/MOTISONS/company/"
     },
     {
       "ticker": "MPCMF",
@@ -3077,6 +3047,11 @@
       "ticker": "MRHLF",
       "exchange": "OTC",
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/MRHLF/company/"
+    },
+    {
+      "ticker": "MROTEK",
+      "exchange": "NSE_IN",
+      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/MROTEK/company/"
     },
     {
       "ticker": "MRUWY",
@@ -3147,11 +3122,6 @@
       "ticker": "MUFIN",
       "exchange": "NSE_IN",
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/MUFIN/company/"
-    },
-    {
-      "ticker": "MUKKA",
-      "exchange": "NSE_IN",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/MUKKA/company/"
     },
     {
       "ticker": "MVELECTRO",
@@ -3292,11 +3262,6 @@
       "ticker": "NOVTF",
       "exchange": "OTC",
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/NOVTF/company/"
-    },
-    {
-      "ticker": "NPKYY",
-      "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/NPKYY/company/"
     },
     {
       "ticker": "NPPSF",
@@ -3442,11 +3407,6 @@
       "ticker": "ORIENTTECH",
       "exchange": "NSE_IN",
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/ORIENTTECH/company/"
-    },
-    {
-      "ticker": "ORKLAINDIA",
-      "exchange": "NSE_IN",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/ORKLAINDIA/company/"
     },
     {
       "ticker": "ORZAX",
@@ -3689,16 +3649,6 @@
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/PRESF/company/"
     },
     {
-      "ticker": "PRIMO",
-      "exchange": "NSE_IN",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/PRIMO/company/"
-    },
-    {
-      "ticker": "PRIORITY",
-      "exchange": "NSE_IN",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/PRIORITY/company/"
-    },
-    {
       "ticker": "PROSTARM",
       "exchange": "NSE_IN",
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/PROSTARM/company/"
@@ -3817,11 +3767,6 @@
       "ticker": "QUCCF",
       "exchange": "OTC",
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/QUCCF/company/"
-    },
-    {
-      "ticker": "QUICK",
-      "exchange": "BIST",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/ist/QUICK/company/"
     },
     {
       "ticker": "RAASY",
@@ -4059,19 +4004,9 @@
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/RUNWALENTR/company/"
     },
     {
-      "ticker": "RVLPQ",
-      "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/RVLPQ/company/"
-    },
-    {
       "ticker": "RVRC",
       "exchange": "OTC",
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/RVRC/company/"
-    },
-    {
-      "ticker": "RVS",
-      "exchange": "SGX",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/sgx/RVS/company/"
     },
     {
       "ticker": "RVTH",
@@ -4102,11 +4037,6 @@
       "ticker": "SAR",
       "exchange": "LSE",
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/lon/SAR/company/"
-    },
-    {
-      "ticker": "SARAE",
-      "exchange": "BIST",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/ist/SARAE/company/"
     },
     {
       "ticker": "SARDF",
@@ -4444,11 +4374,6 @@
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/SOHGF/company/"
     },
     {
-      "ticker": "SOHOE",
-      "exchange": "BIST",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/ist/SOHOE/company/"
-    },
-    {
       "ticker": "SOLARWORLD",
       "exchange": "NSE_IN",
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/SOLARWORLD/company/"
@@ -4632,11 +4557,6 @@
       "ticker": "SUNCLAY",
       "exchange": "NSE_IN",
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/SUNCLAY/company/"
-    },
-    {
-      "ticker": "SUNSHINE",
-      "exchange": "NSE_IN",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/SUNSHINE/company/"
     },
     {
       "ticker": "SURAJEST",
@@ -5059,11 +4979,6 @@
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/UTLSOLAR/company/"
     },
     {
-      "ticker": "UXSD",
-      "exchange": "SGX",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/sgx/UXSD/company/"
-    },
-    {
       "ticker": "VACBF",
       "exchange": "OTC",
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/VACBF/company/"
@@ -5127,11 +5042,6 @@
       "ticker": "VGLIF",
       "exchange": "OTC",
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/VGLIF/company/"
-    },
-    {
-      "ticker": "VHLUF",
-      "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/VHLUF/company/"
     },
     {
       "ticker": "VHMLF",
@@ -5269,6 +5179,11 @@
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/WAORF/company/"
     },
     {
+      "ticker": "WATRANA",
+      "exchange": "NSE_IN",
+      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/WATRANA/company/"
+    },
+    {
       "ticker": "WAYS",
       "exchange": "OTC",
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/WAYS/company/"
@@ -5282,11 +5197,6 @@
       "ticker": "WDKA",
       "exchange": "OTC",
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/WDKA/company/"
-    },
-    {
-      "ticker": "WEBB",
-      "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/WEBB/company/"
     },
     {
       "ticker": "WEBC",
