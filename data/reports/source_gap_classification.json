@@ -1,15 +1,15 @@
 {
   "summary": {
-    "generated_at": "2026-11-30T06:29:45Z",
-    "rows": 7851,
+    "generated_at": "2026-11-30T08:20:35Z",
+    "rows": 7848,
     "field_totals": {
       "missing_etf_category": 80,
-      "missing_isin_primary": 643,
-      "missing_sector_stock": 576,
+      "missing_isin_primary": 641,
+      "missing_sector_stock": 575,
       "official_reference_gap": 6552
     },
     "class_totals": {
-      "adr_cdr_or_depositary_identifier_gap": 15,
+      "adr_cdr_or_depositary_identifier_gap": 13,
       "adr_cdr_or_depositary_sector_gap": 5,
       "capital_pool_or_halted_identifier_gap": 29,
       "commodity_etf_category_gap": 5,
@@ -24,7 +24,7 @@
       "official_identifier_not_exposed_source_gap": 135,
       "official_identifier_reference_unmatched_gap": 15,
       "official_identifier_source_gap": 1,
-      "official_industry_taxonomy_unavailable_gap": 407,
+      "official_industry_taxonomy_unavailable_gap": 406,
       "official_product_taxonomy_unavailable_gap": 51,
       "official_reference_symbol_collision_gap": 1198,
       "official_reference_unmatched_source_gap": 5354,
@@ -36,7 +36,7 @@
       "missing_etf_category:equity_etf_category_gap": 19,
       "missing_etf_category:fixed_income_etf_category_gap": 5,
       "missing_etf_category:official_product_taxonomy_unavailable_gap": 51,
-      "missing_isin_primary:adr_cdr_or_depositary_identifier_gap": 15,
+      "missing_isin_primary:adr_cdr_or_depositary_identifier_gap": 13,
       "missing_isin_primary:capital_pool_or_halted_identifier_gap": 29,
       "missing_isin_primary:debt_or_securitized_identifier_gap": 88,
       "missing_isin_primary:fund_or_trust_identifier_gap": 341,
@@ -48,7 +48,7 @@
       "missing_sector_stock:adr_cdr_or_depositary_sector_gap": 5,
       "missing_sector_stock:exchange_industry_source_gap": 40,
       "missing_sector_stock:fundlike_stock_sector_gap": 30,
-      "missing_sector_stock:official_industry_taxonomy_unavailable_gap": 407,
+      "missing_sector_stock:official_industry_taxonomy_unavailable_gap": 406,
       "missing_sector_stock:otc_sector_source_gap": 87,
       "missing_sector_stock:shell_or_cpc_sector_gap": 7,
       "official_reference_gap:official_reference_symbol_collision_gap": 1198,
@@ -108,7 +108,7 @@
         },
         {
           "exchange": "TSX",
-          "rows": 73
+          "rows": 71
         },
         {
           "exchange": "BATS",
@@ -169,11 +169,11 @@
           "rows": 16
         },
         {
-          "exchange": "XETRA",
-          "rows": 15
+          "exchange": "BVB",
+          "rows": 14
         },
         {
-          "exchange": "BVB",
+          "exchange": "XETRA",
           "rows": 14
         }
       ],
@@ -11526,23 +11526,6 @@
     {
       "field": "missing_isin_primary",
       "target_field": "isin",
-      "listing_key": "TSX::ORAC",
-      "ticker": "ORAC",
-      "exchange": "TSX",
-      "asset_type": "Stock",
-      "name": "Oracle CDR (CAD Hedged)",
-      "gap_class": "adr_cdr_or_depositary_identifier_gap",
-      "review_needed": "true",
-      "confidence_policy": "Do not infer ISIN from the underlying issuer; require the depositary/CDR program ISIN from an official listing, prospectus, depository, or reviewed identifier feed.",
-      "recommended_next_source": "Depositary/CDR program identifier source, not underlying equity ISIN.",
-      "source_gate": "Exact program symbol, issuer/program name, expected country prefix, and ISIN checksum.",
-      "source_gap_context": "listing_key=TSX::ORAC;exchange=TSX;ticker=ORAC;asset_type=Stock;field=missing_isin_primary;target_field=isin",
-      "classification_context": "gap_class=adr_cdr_or_depositary_identifier_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=adr_cdr_or_depositary_identifier_gap"
-    },
-    {
-      "field": "missing_isin_primary",
-      "target_field": "isin",
       "listing_key": "TSX::PMZ",
       "ticker": "PMZ",
       "exchange": "TSX",
@@ -11624,23 +11607,6 @@
       "source_gap_context": "listing_key=TSX::QBTC-U;exchange=TSX;ticker=QBTC-U;asset_type=Stock;field=missing_isin_primary;target_field=isin",
       "classification_context": "gap_class=fund_or_trust_identifier_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=fund_or_trust_identifier_gap"
-    },
-    {
-      "field": "missing_isin_primary",
-      "target_field": "isin",
-      "listing_key": "TSX::SAPS",
-      "ticker": "SAPS",
-      "exchange": "TSX",
-      "asset_type": "Stock",
-      "name": "SAP CDR (CAD Hedged)",
-      "gap_class": "adr_cdr_or_depositary_identifier_gap",
-      "review_needed": "true",
-      "confidence_policy": "Do not infer ISIN from the underlying issuer; require the depositary/CDR program ISIN from an official listing, prospectus, depository, or reviewed identifier feed.",
-      "recommended_next_source": "Depositary/CDR program identifier source, not underlying equity ISIN.",
-      "source_gate": "Exact program symbol, issuer/program name, expected country prefix, and ISIN checksum.",
-      "source_gap_context": "listing_key=TSX::SAPS;exchange=TSX;ticker=SAPS;asset_type=Stock;field=missing_isin_primary;target_field=isin",
-      "classification_context": "gap_class=adr_cdr_or_depositary_identifier_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=adr_cdr_or_depositary_identifier_gap"
     },
     {
       "field": "missing_isin_primary",
@@ -21805,23 +21771,6 @@
       "recommended_next_source": "Implemented official venue source layer; residual row needs a stronger official taxonomy/detail source.",
       "source_gate": "Keep stock_sector blank until an official taxonomy source exposes a canonical mappable industry value.",
       "source_gap_context": "listing_key=XETRA::PSAA;exchange=XETRA;ticker=PSAA;asset_type=Stock;field=missing_sector_stock;target_field=stock_sector",
-      "classification_context": "gap_class=official_industry_taxonomy_unavailable_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=stock_sector;gap_class=official_industry_taxonomy_unavailable_gap"
-    },
-    {
-      "field": "missing_sector_stock",
-      "target_field": "stock_sector",
-      "listing_key": "XETRA::TKCC",
-      "ticker": "TKCC",
-      "exchange": "XETRA",
-      "asset_type": "Stock",
-      "name": "TK ACCELIS GROUP INH.",
-      "gap_class": "official_industry_taxonomy_unavailable_gap",
-      "review_needed": "true",
-      "confidence_policy": "An implemented official venue source already covers the listing, but the residual row has no canonical stock-sector value exposed or safely mappable; keep blank until a stronger official taxonomy source appears.",
-      "recommended_next_source": "Implemented official venue source layer; residual row needs a stronger official taxonomy/detail source.",
-      "source_gate": "Keep stock_sector blank until an official taxonomy source exposes a canonical mappable industry value.",
-      "source_gap_context": "listing_key=XETRA::TKCC;exchange=XETRA;ticker=TKCC;asset_type=Stock;field=missing_sector_stock;target_field=stock_sector",
       "classification_context": "gap_class=official_industry_taxonomy_unavailable_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=stock_sector;gap_class=official_industry_taxonomy_unavailable_gap"
     },
