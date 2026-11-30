@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-11-30T19:07:50Z",
+    "generated_at": "2026-11-30T21:30:42Z",
     "source_files": {
       "listings_csv": "data/listings.csv",
       "instrument_scopes_csv": "data/instrument_scopes.csv",
@@ -33,9 +33,9 @@
   "completeness": {
     "isin": {
       "n": 63634,
-      "filled": 63000,
-      "missing": 634,
-      "pct": 99.0,
+      "filled": 63004,
+      "missing": 630,
+      "pct": 99.01,
       "fills_needed_for_99": 0,
       "pass": true
     },
@@ -49,17 +49,17 @@
     },
     "taxonomy": {
       "n": 63634,
-      "filled": 62989,
-      "missing": 645,
+      "filled": 62991,
+      "missing": 643,
       "pct": 98.99,
-      "fills_needed_for_99": 9,
+      "fills_needed_for_99": 7,
       "pass": false
     },
     "missing_isin_by_exchange": {
       "NYSE ARCA": 108,
       "ASX": 98,
       "NASDAQ": 84,
-      "TSX": 71,
+      "TSX": 67,
       "BATS": 55,
       "TSXV": 54,
       "SSE": 31,
@@ -80,7 +80,7 @@
       "BVB": 15,
       "XETRA": 15,
       "PSE": 12,
-      "B3": 11,
+      "B3": 10,
       "HNX": 10
     },
     "missing_category_by_exchange": {
@@ -90,8 +90,8 @@
       "NASDAQ": 15,
       "BATS": 10,
       "TSE": 7,
-      "TSX": 2,
-      "Euronext": 1
+      "Euronext": 1,
+      "TSX": 1
     }
   },
   "identity": {
@@ -103,8 +103,8 @@
     "quarantine_kept": 550
   },
   "entry_quality_status": {
-    "pass": 60111,
-    "source_gap": 3484,
+    "pass": 60116,
+    "source_gap": 3479,
     "warn": 29,
     "notice": 10
   },
@@ -137,9 +137,9 @@
       "status": "pass",
       "details": {
         "n": 63634,
-        "filled": 63000,
-        "missing": 634,
-        "pct": 99.0,
+        "filled": 63004,
+        "missing": 630,
+        "pct": 99.01,
         "fills_needed_for_99": 0,
         "pass": true
       }
@@ -149,10 +149,10 @@
       "status": "fail",
       "details": {
         "n": 63634,
-        "filled": 62989,
-        "missing": 645,
+        "filled": 62991,
+        "missing": 643,
         "pct": 98.99,
-        "fills_needed_for_99": 9,
+        "fills_needed_for_99": 7,
         "pass": false
       }
     },
