@@ -1,13 +1,15 @@
 # Drift / freshness report
 
-Generated: 2026-11-23T19:22:28Z
-Dataset built_at: 2026-11-23T18:03:45Z (0.1 days ago; threshold 45.0)
+Generated: 2026-11-30T20:24:10Z
+Dataset built_at: 2026-11-30T19:09:21Z (0.1 days ago; threshold 45.0)
 **drift_detected: True**
 
 ## Pending renames (feed-detected, not yet applied): 0
-- Triage sources: {'symbol_changes_review': 21}
+- Triage sources: {'symbol_changes_review': 23}
 
-## Blocked/manual rename review rows: 21
+## Blocked/manual rename review rows: 23
+- PASG -> RMTX (Remix Therapeutics Inc, 2026-11-25): Do not rename until official listing-keyed evidence proves old inactive and new active for the same issuer.
+- FNGR -> BFLR (Blueflare Inc, 2026-11-25): Do not rename until official listing-keyed evidence proves old inactive and new active for the same issuer.
 - ACH -> ACCH (Accendra Health Inc, 2026-11-17): blocked: secondary feed scope is OTC, but old symbol matches dataset listing(s) outside that scope: NYSE::ACH
 - TCBI -> TXCP (Texas Capital Bancshares Inc, 2026-11-09): Do not rename until official listing-keyed evidence proves old inactive and new active for the same issuer.
 - INM -> MTRI (Mentari Therapeutics Inc, 2026-11-09): Do not rename until official listing-keyed evidence proves old inactive and new active for the same issuer.
@@ -31,32 +33,29 @@ Dataset built_at: 2026-11-23T18:03:45Z (0.1 days ago; threshold 45.0)
 - WW -> WGHTQ (Ww International Inc, 2025-05-15): manual: source exchange scope is not mapped to a safe listing-keyed apply path
 
 ## Quality indicators (release-gate info counts)
-- allowed_warn_rows: 36
-- expected_missing_primary_isin: 645
-- missing_etf_category: 66
-- missing_stock_sector: 563
-- source_gap_rows: 10988
+- allowed_warn_rows: 44
+- expected_missing_primary_isin: 634
+- missing_etf_category: 87
+- missing_stock_sector: 558
+- source_gap_rows: 10779
 
 ## Quality regressions: 1
-- expected_missing_primary_isin: 629 -> 645 (+16)
+- missing_etf_category: 66 -> 87 (+21)
 
-## Official recall regressions: 17
-- Borsa Italiana official_recall_missing: 2732 -> 2736 (+4)
-- Borsa Italiana collision_adjusted_recall_missing: 796 -> 800 (+4)
-- FSX official_recall_missing: 10354 -> 10403 (+49)
-- FSX collision_adjusted_recall_missing: 5922 -> 5945 (+23)
-- IDX official_recall_missing: 199 -> 205 (+6)
-- IDX collision_adjusted_recall_missing: 16 -> 19 (+3)
-- KRX official_recall_missing: 183 -> 185 (+2)
-- KRX collision_adjusted_recall_missing: 169 -> 171 (+2)
-- NEO official_recall_missing: 241 -> 244 (+3)
-- NEO collision_adjusted_recall_missing: 172 -> 174 (+2)
-- NYSE official_recall_missing: 1875 -> 1877 (+2)
-- NYSE ARCA official_recall_missing: 131 -> 135 (+4)
-- NYSE ARCA collision_adjusted_recall_missing: 102 -> 106 (+4)
-- OSL official_recall_missing: 7 -> 8 (+1)
-- SGX official_recall_missing: 131 -> 132 (+1)
-- UPCOM collision_adjusted_recall_missing: 293 -> 294 (+1)
-- XETRA official_recall_missing: 242 -> 247 (+5)
+## Official recall regressions: 14
+- B3 official_recall_missing: 125 -> 487 (+362)
+- B3 collision_adjusted_recall_missing: 125 -> 487 (+362)
+- BIST official_recall_missing: 21 -> 22 (+1)
+- FSX official_recall_missing: 10403 -> 10424 (+21)
+- FSX collision_adjusted_recall_missing: 5945 -> 5960 (+15)
+- KRX official_recall_missing: 185 -> 187 (+2)
+- KRX collision_adjusted_recall_missing: 171 -> 173 (+2)
+- NASDAQ collision_adjusted_recall_missing: 978 -> 979 (+1)
+- NYSE official_recall_missing: 1877 -> 1879 (+2)
+- NYSE collision_adjusted_recall_missing: 1309 -> 1311 (+2)
+- NYSE MKT official_recall_missing: 83 -> 84 (+1)
+- NYSE MKT collision_adjusted_recall_missing: 49 -> 50 (+1)
+- TXSE official_recall_missing: 25 -> 26 (+1)
+- XETRA official_recall_missing: 247 -> 250 (+3)
 
 _Detection only. Triage renames via the symbol-change review feed; apply corrections through the verified override/verify pipeline._
