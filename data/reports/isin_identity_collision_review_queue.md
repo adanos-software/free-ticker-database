@@ -1,6 +1,6 @@
 # ISIN Identity Collision Review Queue
 
-Generated: `2026-11-29T15:39:35Z`
+Generated: `2026-11-30T10:29:42Z`
 
 Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by distinct issuer names (a provable anomaly) and applies no ISIN, country, or name change without official listing-keyed evidence.
 
@@ -8,11 +8,11 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 
 | Metric | Value |
 | --- | ---: |
-| Collision groups | 122 |
-| Listings involved | 353 |
-| Ticker-collision groups | 30 |
+| Collision groups | 121 |
+| Listings involved | 351 |
+| Ticker-collision groups | 29 |
 | Open groups | 15 |
-| Closed same-issuer reviewed | 107 |
+| Closed same-issuer reviewed | 106 |
 | Direct identifier apply allowed rows | 0 |
 
 ## Decision Candidates
@@ -20,7 +20,7 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 | Decision candidate | Groups |
 | --- | ---: |
 | isin_shared_by_distinct_issuers | 92 |
-| ticker_collision_isin_misassignment_suspected | 30 |
+| ticker_collision_isin_misassignment_suspected | 29 |
 
 ## Next Review Batches
 
@@ -37,10 +37,10 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 | isin_shared_by_distinct_issuers | France | 4 |
 | isin_shared_by_distinct_issuers | India | 4 |
 | isin_shared_by_distinct_issuers | Switzerland | 4 |
-| ticker_collision_isin_misassignment_suspected | India | 4 |
 | isin_shared_by_distinct_issuers | Australia | 3 |
 | isin_shared_by_distinct_issuers | China | 3 |
 | isin_shared_by_distinct_issuers | Italy | 3 |
+| ticker_collision_isin_misassignment_suspected | India | 3 |
 | isin_shared_by_distinct_issuers | Bermuda | 2 |
 | isin_shared_by_distinct_issuers | Israel | 2 |
 | isin_shared_by_distinct_issuers | Japan | 2 |
