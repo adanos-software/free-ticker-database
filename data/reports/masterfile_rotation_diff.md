@@ -1,29 +1,38 @@
 # Masterfile Rotation Diff
 
-- Generated at: `2026-11-27T16:34:19Z`
-- New rows: `6`
-- Vanished rows: `12`
-- Changed rows: `1`
+- Generated at: `2026-11-29T15:33:46Z`
+- New rows: `40`
+- Vanished rows: `25`
+- Changed rows: `105`
 - Vanished policy: `feed_delisting_classifier_not_direct_deletion`
 
 ## Changed By Type
 
 | Type | Rows |
 |---|---:|
-| isin_change | 1 |
+| isin_change | 2 |
+| name_change | 104 |
 
 ## New By Source
 
 | Source | Rows |
 |---|---:|
-| nasdaq_nordic_helsinki_shares | 2 |
-| nasdaq_nordic_iceland_shares | 1 |
-| nasdaq_nordic_stockholm_etfs | 1 |
-| nasdaq_nordic_stockholm_shares | 2 |
+| bme_security_prices_directory | 5 |
+| deutsche_boerse_frankfurt_all_tradable_equities | 17 |
+| deutsche_boerse_xetra_all_tradable_equities | 6 |
+| hkex_securities_list | 1 |
+| nse_india_securities_available | 6 |
+| psx_listed_companies | 5 |
 
 ## Vanished By Source
 
 | Source | Rows |
 |---|---:|
-| cboe_canada_listing_directory | 9 |
-| nasdaq_nordic_stockholm_shares | 3 |
+| bme_security_prices_directory | 5 |
+| cse_lk_company_info_summary | 1 |
+| deutsche_boerse_frankfurt_all_tradable_equities | 10 |
+| deutsche_boerse_xetra_all_tradable_equities | 2 |
+| euronext_equities | 2 |
+| hkex_securities_list | 1 |
+| nse_india_securities_available | 2 |
+| psx_listed_companies | 2 |

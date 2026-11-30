@@ -6,17 +6,17 @@
     "large_evidenced_removal_override": false
   },
   "summary": {
-    "before_rows": 97748,
-    "after_rows": 97748,
+    "before_rows": 97753,
+    "after_rows": 97760,
     "overall_shrink_pct": 0.0,
     "removed_rows": 0,
     "evidenced_removed_rows": 0,
     "unevidenced_removed_rows": 0,
-    "critical_field_changes": 1,
+    "critical_field_changes": 4,
     "unevidenced_critical_field_changes": 0,
     "before_duplicate_listing_keys": 0,
     "after_duplicate_listing_keys": 0,
-    "generated_official_change_evidence_rows": 0,
+    "generated_official_change_evidence_rows": 2,
     "generated_reviewed_transition_evidence_rows": 0
   },
   "failures": [],
@@ -25,13 +25,66 @@
   "unevidenced_critical_field_changes": [],
   "critical_field_changes": [
     {
-      "listing_key": "HEL::UPM",
+      "listing_key": "HKEX::08297",
       "field_name": "isin",
-      "old_value": "FI0009005987",
-      "new_value": "FI4000603337"
+      "old_value": "KYG6381M1006",
+      "new_value": "KYG6381M1345"
+    },
+    {
+      "listing_key": "NSE_IN::VGL",
+      "field_name": "isin",
+      "old_value": "INE273D01027",
+      "new_value": "INE273D01035"
+    },
+    {
+      "listing_key": "XETRA::O630",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Fixed Income"
+    },
+    {
+      "listing_key": "XETRA::QDV7",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Fixed Income"
     }
   ],
-  "generated_official_change_evidence": [],
+  "generated_official_change_evidence": [
+    {
+      "listing_key": "XETRA::O630",
+      "ticker": "O630",
+      "exchange": "XETRA",
+      "event_type": "taxonomy_changed",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Fixed Income",
+      "before_row_sha256": "50de93db9e6888244e239a4f19a4aa92c12a13b289258b490f8e85017715cd7c",
+      "effective_at": "",
+      "observed_at": "2026-11-29T15:35:24Z",
+      "source_key": "deutsche_boerse_xetra_all_tradable_equities",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/1528/b52ea43a2edac92e8283d40645d1c076/data/t7-xetr-allTradableInstruments.csv",
+      "source_report": "data/masterfiles/reference.csv",
+      "observation_id": "e6439c8e6a9c8294cfa0c040",
+      "evidence_status": "official"
+    },
+    {
+      "listing_key": "XETRA::QDV7",
+      "ticker": "QDV7",
+      "exchange": "XETRA",
+      "event_type": "taxonomy_changed",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Fixed Income",
+      "before_row_sha256": "0b516fb57a39f07213bcf90dd4dbff62a1b263e5d00af9bb2fa8c81d1bf8d483",
+      "effective_at": "",
+      "observed_at": "2026-11-29T15:35:24Z",
+      "source_key": "deutsche_boerse_xetra_all_tradable_equities",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/1528/b52ea43a2edac92e8283d40645d1c076/data/t7-xetr-allTradableInstruments.csv",
+      "source_report": "data/masterfiles/reference.csv",
+      "observation_id": "89e08dec1817552805b0be1c",
+      "evidence_status": "official"
+    }
+  ],
   "generated_reviewed_transition_evidence": [],
   "venue_findings": [
     {
@@ -307,7 +360,7 @@
     {
       "exchange": "HKEX",
       "before_rows": 3271,
-      "after_rows": 3271,
+      "after_rows": 3272,
       "shrink_pct": 0.0,
       "removed_rows": 0,
       "unevidenced_removed_rows": 0,
@@ -469,7 +522,7 @@
     {
       "exchange": "NSE_IN",
       "before_rows": 3549,
-      "after_rows": 3549,
+      "after_rows": 3555,
       "shrink_pct": 0.0,
       "removed_rows": 0,
       "unevidenced_removed_rows": 0,
@@ -495,8 +548,8 @@
     },
     {
       "exchange": "NYSE ARCA",
-      "before_rows": 2706,
-      "after_rows": 2706,
+      "before_rows": 2707,
+      "after_rows": 2707,
       "shrink_pct": 0.0,
       "removed_rows": 0,
       "unevidenced_removed_rows": 0,
@@ -765,8 +818,8 @@
     },
     {
       "exchange": "XETRA",
-      "before_rows": 5598,
-      "after_rows": 5598,
+      "before_rows": 5602,
+      "after_rows": 5602,
       "shrink_pct": 0.0,
       "removed_rows": 0,
       "unevidenced_removed_rows": 0,
