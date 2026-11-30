@@ -1,37 +1,37 @@
 # ISIN identity validation (OpenFIGI)
 
-Generated: 2026-11-23T19:37:34Z
+Generated: 2026-11-30T20:39:33Z
 
 **isin_issues_detected: True**
 
-ISINs validated: 64355 | match=62588 mismatch=128 no_data=1639
+ISINs validated: 64412 | match=62670 mismatch=131 no_data=1611
 
 Detection only. `mismatch` = OpenFIGI resolves the ISIN to a security whose ticker AND name differ from ours (likely wrong/stale ISIN) — verify before correcting via the override pipeline. `no_data` = OpenFIGI has no record (coverage gap, not an error).
 
 ## Residual triage
 
-- Mismatch residuals: `128` (review_required_openfigi_resolves_different_security)
-- OpenFIGI no-data residuals: `1639` (provider coverage gap)
+- Mismatch residuals: `131` (review_required_openfigi_resolves_different_security)
+- OpenFIGI no-data residuals: `1611` (provider coverage gap)
 - Remaining unclassified residuals: `0`
 
 ### Mismatch residuals by exchange
 
 | Exchange | Rows |
 |---|---:|
-| NSE_IN | 34 |
+| NSE_IN | 37 |
 | OTC | 27 |
-| BSE_IN | 14 |
+| BSE_IN | 15 |
 | NASDAQ | 7 |
 | Bursa | 6 |
 | LSE | 4 |
 | CSE_LK | 3 |
 | Euronext | 3 |
-| NYSE ARCA | 3 |
 | SGX | 3 |
 | B3 | 2 |
 | FSX | 2 |
 | NSE_KE | 2 |
 | NYSE | 2 |
+| NYSE ARCA | 2 |
 | TADAWUL | 2 |
 | TSX | 2 |
 | TSXV | 2 |
@@ -49,20 +49,20 @@ Detection only. `mismatch` = OpenFIGI resolves the ISIN to a security whose tick
 
 | Exchange | Rows |
 |---|---:|
-| OTC | 594 |
-| B3 | 222 |
-| TPEX | 188 |
-| NYSE ARCA | 96 |
-| TSX | 87 |
-| NASDAQ | 84 |
-| TSXV | 60 |
+| OTC | 589 |
+| B3 | 228 |
+| TPEX | 181 |
+| TSX | 85 |
+| NYSE ARCA | 83 |
+| NASDAQ | 80 |
+| TSXV | 57 |
 | BATS | 40 |
-| ASX | 38 |
+| ASX | 37 |
 | EGX | 28 |
 | BSE_IN | 26 |
-| FSX | 24 |
+| FSX | 25 |
 | NYSE | 16 |
-| SET | 14 |
+| SET | 13 |
 | JSE | 12 |
 | CSE_LK | 11 |
 | HKEX | 9 |
@@ -115,6 +115,7 @@ Detection only. `mismatch` = OpenFIGI resolves the ISIN to a security whose tick
 | INE130N01010 | UNIJOLL | Unijolly Investments Company L | UJI | UNI JOLLY INVESTMENT CO LTD | review_required_openfigi_resolves_different_security |
 | INE188A01015 | FACT | Fertilizers and Chemicals Trav | FCT | FERTILISERS & CHEM TRAVANCR | review_required_openfigi_resolves_different_security |
 | INE312B01027 | SJCORP | S J Corporation Ltd | SJCL | SJ CORP LTD | review_required_openfigi_resolves_different_security |
+| INE524N01014 | JUPITERIN | Arix Energix Limited | JUIL | JUPITER INFOMEDIA LTD | review_required_openfigi_resolves_different_security |
 | INE626H01019 | ZBINTXPP | Binayak Tex Processors Ltd | BYT | BINAYAKA TEXTILE PROC LTD | review_required_openfigi_resolves_different_security |
 | INE644K01016 | BMBMUMG | BMB Music & Magnetics Ltd | BOKA | BOKADIA FILMS LTD | review_required_openfigi_resolves_different_security |
 | INE902G01016 | KGPETRO | KG Petrochem Ltd | KGP | KG PETROLEUM CHEM LTD | review_required_openfigi_resolves_different_security |
@@ -145,6 +146,9 @@ Detection only. `mismatch` = OpenFIGI resolves the ISIN to a security whose tick
 | INF247L01GJ3 | MOSERVICE | Motilal Oswal Nifty Services S | MONSSRG | MTIL OSWL NFTY SRVC SCTR ETF | review_required_openfigi_resolves_different_security |
 | INF247L01HG7 | MOMETAL | MOTILALAMC - MOMETAL | MONMERG | MOTILAL OSWL NIF METL ETF RG | review_required_openfigi_resolves_different_security |
 | INF247L01HH5 | MOOILGAS | MOTILALAMC - MOOILGAS | MONOGRG | MOTILAL OSWL NFY O&G ETF RG | review_required_openfigi_resolves_different_security |
+| INF247L01HY0 | MO10YGSEC | MOTILALAMC - MO10YGSEC | MO10YGSE | MOTIOS NIF10 BEN SEC ETF RG | review_required_openfigi_resolves_different_security |
+| INF247L01IA8 | MOPSUBANK | MOTILALAMC - MOPSUBANK | MOPSUBAN | MOTI OSW NIF PSU BAN ETF RG | review_required_openfigi_resolves_different_security |
+| INF247L01IB6 | MOPVTBANK | MOTILALAMC - MOPVTBANK | MOPVTBAN | MOTILL OSW NFT PVT BK ETF-RG | review_required_openfigi_resolves_different_security |
 | INF666M01OT5 | PVTBKGROWW | GROWWAMC - PVTBKGROWW | GNIPBRG | GROWW NIFTY PRIV BANK ETF-RG | review_required_openfigi_resolves_different_security |
 | INF666M01PG9 | SMALLGROWW | GROWWAMC - SMALLGROWW | GNSMQRG | GRW NFT SC 250 MQ 100 ETF RG | review_required_openfigi_resolves_different_security |
 | INF666M01PH7 | CEMNTGROWW | GROWWAMC - CEMNTGROWW | GRNCERG | GROWW NIFTY CEMENTS ETF-RG | review_required_openfigi_resolves_different_security |
@@ -194,7 +198,6 @@ Detection only. `mismatch` = OpenFIGI resolves the ISIN to a security whose tick
 | US2075977742 | CNTHP | The Connecticut Light and Powe | ES 6.56 PERP 1968 | CONN LT & PWR | review_required_openfigi_resolves_different_security |
 | US2075977908 | CNTHN | The Connecticut Light and Powe | ES 4.96 PERP 1958 | CONN LT & PWR | review_required_openfigi_resolves_different_security |
 | US2075978245 | CNLHO | The Connecticut Light and Powe | ES 4.5 PERP 1956 | CONN LT & PWR | review_required_openfigi_resolves_different_security |
-| US25460G8078 | JDST | Direxion Daily Junior Gold Min | JDSTGBP,JDSTUSD | DIR DLY JUN GM IB 2X ETF-USD | review_required_openfigi_resolves_different_security |
 | US2668881061 | DUERF | Dürr Aktiengesellschaft | DUEB,DURYY,DURYYEUR | DUERR AG -UNSP ADR | review_required_openfigi_resolves_different_security |
 | US3134006408 | FMCKI | Federal Hme 6.55 Pf | FMCC 6.55 PERP Y | FREDDIE MAC | review_required_openfigi_resolves_different_security |
 | US3134006739 | FMCKM | Federal Home Ln Mtg | FMCC 5.57 PERP V | FREDDIE MAC | review_required_openfigi_resolves_different_security |
