@@ -1,20 +1,19 @@
 {
-  "generated_at": "2026-11-30T19:00:43Z",
+  "generated_at": "2026-11-30T23:25:59Z",
   "policy": "feed_delisting_classifier_not_direct_deletion",
   "rotation_diff_json": "data/reports/masterfile_rotation_diff.json",
-  "vanished_reference_rows": 1210,
-  "rotation_vanished_rows": 7,
-  "backlog_rows": 1203,
-  "still_in_database": 1204,
+  "vanished_reference_rows": 1206,
+  "rotation_vanished_rows": 2,
+  "backlog_rows": 1204,
+  "still_in_database": 1206,
   "classifier_counts": {
-    "manual_rename_vs_delisting_required": 1204,
-    "not_in_database": 6
+    "manual_rename_vs_delisting_required": 1206
   },
   "applied_drops": 0,
   "notes": [
     "Vanished official-reference rows are classified; listings are not dropped from this report.",
-    "Rotation vanished rows: 7; still-in-database backlog carried: 1203.",
-    "Still in database: 1204; not in database: 6.",
+    "Rotation vanished rows: 2; still-in-database backlog carried: 1204.",
+    "Still in database: 1206; not in database: 0.",
     "Applied drops from this classifier: 0."
   ],
   "rows": [
@@ -297,6 +296,26 @@
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
       "origin": "backlog"
+    },
+    {
+      "ticker": "EETH11",
+      "exchange": "B3",
+      "name": "BTG PACTUAL TEVA ETHEREUM FUNDO DE ÍNDICE",
+      "isin": "BREETHCTF007",
+      "classification": "master_absent",
+      "source_key": "b3_instruments_equities",
+      "source_url": "https://arquivos.b3.com.br/bdi/table/InstrumentsEquities",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "BTG PACTUAL TEVA ETHEREUM FUNDO DE ÍNDICE",
+      "listing_name": "BTG PACTUAL TEVA ETHEREUM FUNDO DE ÍNDICE",
+      "listing_isin": "BREETHCTF007",
+      "still_in_database": true,
+      "classifier_action": "manual_rename_vs_delisting_required",
+      "would_apply_drop": false,
+      "origin": "rotation"
     },
     {
       "ticker": "EMAE3",
@@ -599,6 +618,26 @@
       "origin": "backlog"
     },
     {
+      "ticker": "RAPT53",
+      "exchange": "B3",
+      "name": "RANDONCORP S.A.",
+      "isin": "BRRAPTA01OR8",
+      "classification": "master_absent",
+      "source_key": "b3_instruments_equities",
+      "source_url": "https://arquivos.b3.com.br/bdi/table/InstrumentsEquities",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "RANDONCORP S.A.",
+      "listing_name": "RANDONCORP S.A.",
+      "listing_isin": "BRRAPTA01OR8",
+      "still_in_database": true,
+      "classifier_action": "manual_rename_vs_delisting_required",
+      "would_apply_drop": false,
+      "origin": "rotation"
+    },
+    {
       "ticker": "RELG11",
       "exchange": "B3",
       "name": "FDO INV. IMOB. REC LOGISTICA",
@@ -876,7 +915,7 @@
       "still_in_database": true,
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
-      "origin": "rotation"
+      "origin": "backlog"
     },
     {
       "ticker": "KPPC",
@@ -13459,26 +13498,6 @@
       "origin": "backlog"
     },
     {
-      "ticker": "ATLCL",
-      "exchange": "NASDAQ",
-      "name": "Atlanticus Holdings Corporation - 6.125% Senior Notes due 2026",
-      "isin": "",
-      "classification": "master_absent",
-      "source_key": "nasdaq_listed",
-      "source_url": "https://www.nasdaqtrader.com/dynamic/symdir/nasdaqlisted.txt",
-      "evidence_source_key": "",
-      "evidence_source_url": "",
-      "evidence_observation_id": "",
-      "evidence_observed_at": "",
-      "official_name": "Atlanticus Holdings Corporation - 6.125% Senior Notes due 2026",
-      "listing_name": "",
-      "listing_isin": "",
-      "still_in_database": false,
-      "classifier_action": "not_in_database",
-      "would_apply_drop": false,
-      "origin": "rotation"
-    },
-    {
       "ticker": "BRNS",
       "exchange": "NASDAQ",
       "name": "Barinthus Biotherapeutics plc - American Depositary Shares",
@@ -13537,26 +13556,6 @@
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
       "origin": "backlog"
-    },
-    {
-      "ticker": "CDROW",
-      "exchange": "NASDAQ",
-      "name": "Codere Online Luxembourg, S.A. - Warrants",
-      "isin": "",
-      "classification": "master_absent",
-      "source_key": "nasdaq_listed",
-      "source_url": "https://www.nasdaqtrader.com/dynamic/symdir/nasdaqlisted.txt",
-      "evidence_source_key": "",
-      "evidence_source_url": "",
-      "evidence_observation_id": "",
-      "evidence_observed_at": "",
-      "official_name": "Codere Online Luxembourg, S.A. - Warrants",
-      "listing_name": "",
-      "listing_isin": "",
-      "still_in_database": false,
-      "classifier_action": "not_in_database",
-      "would_apply_drop": false,
-      "origin": "rotation"
     },
     {
       "ticker": "CECO",
@@ -14136,7 +14135,7 @@
       "still_in_database": true,
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
-      "origin": "rotation"
+      "origin": "backlog"
     },
     {
       "ticker": "PCRX",
@@ -14195,46 +14194,6 @@
       "listing_isin": "US46090E1038",
       "still_in_database": true,
       "classifier_action": "manual_rename_vs_delisting_required",
-      "would_apply_drop": false,
-      "origin": "backlog"
-    },
-    {
-      "ticker": "RFDI",
-      "exchange": "NASDAQ",
-      "name": "First Trust RiverFront Dynamic Developed International ETF",
-      "isin": "",
-      "classification": "master_absent",
-      "source_key": "nasdaq_listed",
-      "source_url": "https://www.nasdaqtrader.com/dynamic/symdir/nasdaqlisted.txt",
-      "evidence_source_key": "",
-      "evidence_source_url": "",
-      "evidence_observation_id": "",
-      "evidence_observed_at": "",
-      "official_name": "First Trust RiverFront Dynamic Developed International ETF",
-      "listing_name": "",
-      "listing_isin": "",
-      "still_in_database": false,
-      "classifier_action": "not_in_database",
-      "would_apply_drop": false,
-      "origin": "backlog"
-    },
-    {
-      "ticker": "RFEM",
-      "exchange": "NASDAQ",
-      "name": "First Trust RiverFront Dynamic Emerging Markets ETF",
-      "isin": "",
-      "classification": "master_absent",
-      "source_key": "nasdaq_listed",
-      "source_url": "https://www.nasdaqtrader.com/dynamic/symdir/nasdaqlisted.txt",
-      "evidence_source_key": "",
-      "evidence_source_url": "",
-      "evidence_observation_id": "",
-      "evidence_observed_at": "",
-      "official_name": "First Trust RiverFront Dynamic Emerging Markets ETF",
-      "listing_name": "",
-      "listing_isin": "",
-      "still_in_database": false,
-      "classifier_action": "not_in_database",
       "would_apply_drop": false,
       "origin": "backlog"
     },
@@ -14496,7 +14455,7 @@
       "still_in_database": true,
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
-      "origin": "rotation"
+      "origin": "backlog"
     },
     {
       "ticker": "LML",
@@ -14537,26 +14496,6 @@
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
       "origin": "backlog"
-    },
-    {
-      "ticker": "PBK",
-      "exchange": "NEO",
-      "name": "POWERBANK CORPORATION",
-      "isin": "",
-      "classification": "master_absent",
-      "source_key": "cboe_canada_listing_directory",
-      "source_url": "https://www-api.cboe.com/ca/equities/listing-directory-data/",
-      "evidence_source_key": "",
-      "evidence_source_url": "",
-      "evidence_observation_id": "",
-      "evidence_observed_at": "",
-      "official_name": "POWERBANK CORPORATION",
-      "listing_name": "",
-      "listing_isin": "",
-      "still_in_database": false,
-      "classifier_action": "not_in_database",
-      "would_apply_drop": false,
-      "origin": "rotation"
     },
     {
       "ticker": "RBCY",
@@ -17797,26 +17736,6 @@
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
       "origin": "backlog"
-    },
-    {
-      "ticker": "BKW",
-      "exchange": "SGX",
-      "name": "Datapulse Tech",
-      "isin": "SG1CB7000003",
-      "classification": "master_absent",
-      "source_key": "sgx_securities_prices",
-      "source_url": "https://api.sgx.com/securities/v1.1",
-      "evidence_source_key": "",
-      "evidence_source_url": "",
-      "evidence_observation_id": "",
-      "evidence_observed_at": "",
-      "official_name": "Datapulse Tech",
-      "listing_name": "",
-      "listing_isin": "",
-      "still_in_database": false,
-      "classifier_action": "not_in_database",
-      "would_apply_drop": false,
-      "origin": "rotation"
     },
     {
       "ticker": "BQF",

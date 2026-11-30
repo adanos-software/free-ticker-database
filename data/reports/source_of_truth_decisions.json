@@ -1,11 +1,11 @@
 {
   "summary": {
-    "generated_at": "2026-11-30T21:31:53Z",
-    "rows": 7831,
+    "generated_at": "2026-11-30T23:34:57Z",
+    "rows": 7832,
     "outcome_totals": {
       "accepted_source_gap": 5007,
       "core_exclusion_candidate": 519,
-      "official_fill_required": 2305
+      "official_fill_required": 2306
     },
     "class_totals": {
       "adr_cdr_or_depositary_identifier_gap": 13,
@@ -26,7 +26,7 @@
       "official_industry_taxonomy_unavailable_gap": 405,
       "official_product_taxonomy_unavailable_gap": 51,
       "official_reference_symbol_collision_gap": 1198,
-      "official_reference_unmatched_source_gap": 5351,
+      "official_reference_unmatched_source_gap": 5352,
       "otc_sector_source_gap": 87,
       "shell_or_cpc_sector_gap": 7
     },
@@ -39,7 +39,7 @@
       "missing_sector_stock:core_exclusion_candidate": 42,
       "missing_sector_stock:official_fill_required": 40,
       "official_reference_gap:accepted_source_gap": 4285,
-      "official_reference_gap:official_fill_required": 2264
+      "official_reference_gap:official_fill_required": 2265
     },
     "policy": {
       "source_of_truth_program": "Every residual gap must have exactly one outcome: official_fill_required, accepted_source_gap, or core_exclusion_candidate.",
@@ -96752,6 +96752,23 @@
       "exchange": "B3",
       "asset_type": "Stock",
       "name": "RAIZEN S.A.",
+      "gap_class": "official_reference_unmatched_source_gap",
+      "source_of_truth_outcome": "official_fill_required",
+      "core_action": "keep_in_current_scope",
+      "fill_action": "fill_from_source",
+      "review_needed": "true",
+      "decision_policy": "Keep the row in scope and fill only from an official or reviewed source that satisfies the source gate.",
+      "next_action": "Prioritize source acquisition or parser work for this class before any manual override.",
+      "source_gate": "Require an active official reference match for the listing key, or a documented blocker/out-of-scope decision."
+    },
+    {
+      "field": "official_reference_gap",
+      "target_field": "official_reference",
+      "listing_key": "B3::RAPT53",
+      "ticker": "RAPT53",
+      "exchange": "B3",
+      "asset_type": "Stock",
+      "name": "RANDONCORP S.A.",
       "gap_class": "official_reference_unmatched_source_gap",
       "source_of_truth_outcome": "official_fill_required",
       "core_action": "keep_in_current_scope",

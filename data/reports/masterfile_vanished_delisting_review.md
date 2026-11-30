@@ -1,18 +1,17 @@
 # Masterfile Vanished Delisting Review
-- Generated at: `2026-11-30T19:00:43Z`
+- Generated at: `2026-11-30T23:25:59Z`
 - Policy: `feed_delisting_classifier_not_direct_deletion`
-- Vanished reference rows: `1210`
-- Rotation vanished rows: `7`
-- Backlog rows: `1203`
-- Still in database: `1204`
+- Vanished reference rows: `1206`
+- Rotation vanished rows: `2`
+- Backlog rows: `1204`
+- Still in database: `1206`
 - Applied drops: `0`
 
 ## Classifier counts
 
 | Action | Rows |
 |---|---:|
-| manual_rename_vs_delisting_required | 1204 |
-| not_in_database | 6 |
+| manual_rename_vs_delisting_required | 1206 |
 
 ## Rows still in the database
 
@@ -32,6 +31,7 @@
 | B3 | BBVH12 | b3_instruments_equities | manual_rename_vs_delisting_required | backlog |
 | B3 | BULZ11 | b3_instruments_equities | manual_rename_vs_delisting_required | backlog |
 | B3 | BULZ11 | b3_listed_etfs | manual_rename_vs_delisting_required | backlog |
+| B3 | EETH11 | b3_instruments_equities | manual_rename_vs_delisting_required | rotation |
 | B3 | EMAE3 | b3_instruments_equities | manual_rename_vs_delisting_required | backlog |
 | B3 | EMAE4 | b3_instruments_equities | manual_rename_vs_delisting_required | backlog |
 | B3 | FICT3 | b3_instruments_equities | manual_rename_vs_delisting_required | backlog |
@@ -47,6 +47,7 @@
 | B3 | OIBR3 | b3_instruments_equities | manual_rename_vs_delisting_required | backlog |
 | B3 | OIBR4 | b3_instruments_equities | manual_rename_vs_delisting_required | backlog |
 | B3 | RAIZ4 | b3_instruments_equities | manual_rename_vs_delisting_required | backlog |
+| B3 | RAPT53 | b3_instruments_equities | manual_rename_vs_delisting_required | rotation |
 | B3 | RELG11 | b3_instruments_equities | manual_rename_vs_delisting_required | backlog |
 | B3 | RPMG3 | b3_instruments_equities | manual_rename_vs_delisting_required | backlog |
 | B3 | SHOW3 | b3_instruments_equities | manual_rename_vs_delisting_required | backlog |
@@ -60,7 +61,7 @@
 | BATS | XVNV | nasdaq_trading_system_adds_deletes | manual_rename_vs_delisting_required | backlog |
 | BATS | XVTS | nasdaq_trading_system_adds_deletes | manual_rename_vs_delisting_required | backlog |
 | BK | DALQANRE | boursa_kuwait_stocks | manual_rename_vs_delisting_required | backlog |
-| BK | EQUIPMENT | boursa_kuwait_stocks | manual_rename_vs_delisting_required | rotation |
+| BK | EQUIPMENT | boursa_kuwait_stocks | manual_rename_vs_delisting_required | backlog |
 | BK | KPPC | boursa_kuwait_stocks | manual_rename_vs_delisting_required | backlog |
 | BME | ECR | bme_listed_companies | manual_rename_vs_delisting_required | backlog |
 | BME | RSS | bme_security_prices_directory | manual_rename_vs_delisting_required | backlog |
@@ -721,7 +722,7 @@
 | NASDAQ | NVNI | nasdaq_listed | manual_rename_vs_delisting_required | backlog |
 | NASDAQ | NXXT | nasdaq_listed | manual_rename_vs_delisting_required | backlog |
 | NASDAQ | PASG | nasdaq_listed | manual_rename_vs_delisting_required | backlog |
-| NASDAQ | PBK | nasdaq_listed | manual_rename_vs_delisting_required | rotation |
+| NASDAQ | PBK | nasdaq_listed | manual_rename_vs_delisting_required | backlog |
 | NASDAQ | PCRX | nasdaq_listed | manual_rename_vs_delisting_required | backlog |
 | NASDAQ | QETA | nasdaq_listed | manual_rename_vs_delisting_required | backlog |
 | NASDAQ | QQQ | sec_company_tickers_exchange | manual_rename_vs_delisting_required | backlog |
@@ -737,7 +738,7 @@
 | NASDAQ | ZTEK | sec_company_tickers_exchange | manual_rename_vs_delisting_required | backlog |
 | NEO | CSBG | cboe_canada_listing_directory | manual_rename_vs_delisting_required | backlog |
 | NEO | CSGE | cboe_canada_listing_directory | manual_rename_vs_delisting_required | backlog |
-| NEO | GBFC | cboe_canada_listing_directory | manual_rename_vs_delisting_required | rotation |
+| NEO | GBFC | cboe_canada_listing_directory | manual_rename_vs_delisting_required | backlog |
 | NEO | LML | cboe_canada_listing_directory | manual_rename_vs_delisting_required | backlog |
 | NEO | MAXQ | cboe_canada_listing_directory | manual_rename_vs_delisting_required | backlog |
 | NEO | RBCY | cboe_canada_listing_directory | manual_rename_vs_delisting_required | backlog |
@@ -1226,6 +1227,6 @@
 ## Notes
 
 - Vanished official-reference rows are classified; listings are not dropped from this report.
-- Rotation vanished rows: 7; still-in-database backlog carried: 1203.
-- Still in database: 1204; not in database: 6.
+- Rotation vanished rows: 2; still-in-database backlog carried: 1204.
+- Still in database: 1206; not in database: 0.
 - Applied drops from this classifier: 0.
