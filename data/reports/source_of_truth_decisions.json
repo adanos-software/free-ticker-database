@@ -1,10 +1,10 @@
 {
   "summary": {
-    "generated_at": "2026-11-30T08:35:30Z",
-    "rows": 7849,
+    "generated_at": "2026-11-30T09:23:49Z",
+    "rows": 7848,
     "outcome_totals": {
       "accepted_source_gap": 5010,
-      "core_exclusion_candidate": 531,
+      "core_exclusion_candidate": 530,
       "official_fill_required": 2308
     },
     "class_totals": {
@@ -16,7 +16,7 @@
       "equity_etf_category_gap": 19,
       "exchange_industry_source_gap": 40,
       "fixed_income_etf_category_gap": 5,
-      "fund_or_trust_identifier_gap": 342,
+      "fund_or_trust_identifier_gap": 341,
       "fundlike_stock_sector_gap": 30,
       "inactive_or_legacy_identifier_gap": 17,
       "official_current_directory_absent_identifier_gap": 2,
@@ -33,7 +33,7 @@
     "field_outcomes": {
       "missing_etf_category:accepted_source_gap": 80,
       "missing_isin_primary:accepted_source_gap": 152,
-      "missing_isin_primary:core_exclusion_candidate": 489,
+      "missing_isin_primary:core_exclusion_candidate": 488,
       "missing_isin_primary:official_fill_required": 1,
       "missing_sector_stock:accepted_source_gap": 493,
       "missing_sector_stock:core_exclusion_candidate": 42,
@@ -25436,7 +25436,7 @@
       "ticker": "ICICIPRULI",
       "exchange": "NSE_IN",
       "asset_type": "Stock",
-      "name": "ICICI Prudential Life Insurance Company Limited",
+      "name": "ICICI Life Insurance Limited",
       "gap_class": "official_reference_symbol_collision_gap",
       "source_of_truth_outcome": "accepted_source_gap",
       "core_action": "keep_in_current_scope",
@@ -92068,23 +92068,6 @@
       "decision_policy": "Do not remove automatically; create a reviewed drop/scope decision only after official status or instrument-kind evidence confirms it is outside core stock/ETF scope.",
       "next_action": "Review official listing status/instrument type; if confirmed non-core, add a reviewed drop entry or future scope override.",
       "source_gate": "Exact program symbol, issuer/program name, expected country prefix, and ISIN checksum."
-    },
-    {
-      "field": "missing_isin_primary",
-      "target_field": "isin",
-      "listing_key": "TSX::COP-U",
-      "ticker": "COP-U",
-      "exchange": "TSX",
-      "asset_type": "Stock",
-      "name": "Sprott Physical Copper Trust",
-      "gap_class": "fund_or_trust_identifier_gap",
-      "source_of_truth_outcome": "core_exclusion_candidate",
-      "core_action": "review_for_core_exclusion",
-      "fill_action": "do_not_fill_until_scope_review",
-      "review_needed": "true",
-      "decision_policy": "Do not remove automatically; create a reviewed drop/scope decision only after official status or instrument-kind evidence confirms it is outside core stock/ETF scope.",
-      "next_action": "Review official listing status/instrument type; if confirmed non-core, add a reviewed drop entry or future scope override.",
-      "source_gate": "Exact fund/trust symbol and product name with checksum."
     },
     {
       "field": "missing_isin_primary",
