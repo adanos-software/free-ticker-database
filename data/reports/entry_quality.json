@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "generated_at": "2026-11-30T06:24:20Z",
-    "rows": 97760,
+    "generated_at": "2026-11-30T08:18:32Z",
+    "rows": 97772,
     "csv_out": "data/reports/entry_quality.csv",
     "source_files": {
       "listings_csv": "data/listings.csv",
@@ -14,32 +14,32 @@
   },
   "summary": {
     "status_counts": {
-      "notice": 10,
-      "pass": 86915,
-      "source_gap": 10792,
+      "notice": 12,
+      "pass": 86936,
+      "source_gap": 10781,
       "warn": 43
     },
     "evidence_level_counts": {
-      "identifier_enriched": 4588,
-      "official_reference": 87921,
+      "identifier_enriched": 4583,
+      "official_reference": 87938,
       "scoped_source_gap": 274,
       "valid_isin": 4977
     },
     "severity_counts": {
       "high": 20,
-      "low": 10,
+      "low": 13,
       "medium": 24,
-      "source_gap": 11130
+      "source_gap": 11118
     },
     "issue_counts": {
-      "official_reference_gap": 6552,
+      "official_reference_gap": 6547,
       "venue_missing_official_source": 3287,
-      "expected_missing_primary_isin": 644,
+      "expected_missing_primary_isin": 638,
       "missing_stock_sector": 559,
-      "missing_etf_category": 88,
+      "missing_etf_category": 87,
       "official_name_mismatch": 24,
       "official_isin_mismatch": 19,
-      "low_company_name_overlap": 10,
+      "low_company_name_overlap": 13,
       "country_isin_mismatch": 1
     },
     "top_flagged_exchanges": [
@@ -61,10 +61,10 @@
       },
       {
         "exchange": "NASDAQ",
-        "source_gap": 271,
-        "pass": 4506,
+        "source_gap": 267,
+        "pass": 4508,
         "warn": 3,
-        "notice": 4
+        "notice": 6
       },
       {
         "exchange": "BMV",
@@ -96,8 +96,8 @@
       },
       {
         "exchange": "NYSE ARCA",
-        "pass": 2529,
-        "source_gap": 177,
+        "pass": 2539,
+        "source_gap": 171,
         "warn": 1
       },
       {
