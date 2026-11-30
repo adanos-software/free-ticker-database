@@ -1,6 +1,6 @@
 # Nasdaq US New Listings Apply
 
-- Generated at: `2026-11-27T16:34:24Z`
+- Generated at: `2026-11-29T15:33:52Z`
 - New supported rows: `0`
 - Accepted rows: `0`
 - Skipped rows: `0`
