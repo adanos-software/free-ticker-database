@@ -1,20 +1,20 @@
 {
   "summary": {
-    "active_official_reference_rows": 171921,
-    "source_specific_reference_keys": 171920,
+    "active_official_reference_rows": 171920,
+    "source_specific_reference_keys": 171919,
     "classification_counts": {
       "alternate_listing_line": 3398,
       "ambiguous_same_venue_identifier": 194,
-      "exact_identity_conflict": 12509,
-      "exact_match": 100521,
-      "missing_from_database": 45233,
+      "exact_identity_conflict": 12507,
+      "exact_match": 100524,
+      "missing_from_database": 45234,
       "normalization_candidate": 1895,
-      "out_of_scope": 8170
+      "out_of_scope": 8167
     },
-    "coverage_credited_keys": 100521,
+    "coverage_credited_keys": 100524,
     "unclassified_rows": 0,
-    "in_scope_missing_rows": 45233,
-    "identity_conflict_rows": 12509,
+    "in_scope_missing_rows": 45234,
+    "identity_conflict_rows": 12507,
     "mapping_candidate_rows": 1895
   },
   "rows": [
@@ -105593,7 +105593,7 @@
       "exchange": "BK",
       "ticker": "AINS",
       "asset_types": "Stock",
-      "names": "Al Ahleia Insurance Co S.A.K.P.",
+      "names": "Al Ahleia Insurance and Reinsurance Company",
       "isins": "KW0EQ0300438",
       "reference_scopes": "exchange_directory",
       "source_row_count": 1,
@@ -106243,19 +106243,19 @@
       "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
-      "reconciliation_key": "boursa_kuwait_stocks::BK::EQUIPMENT",
+      "reconciliation_key": "boursa_kuwait_stocks::BK::ESTATE",
       "source_key": "boursa_kuwait_stocks",
-      "reference_key": "BK::EQUIPMENT",
+      "reference_key": "BK::ESTATE",
       "exchange": "BK",
-      "ticker": "EQUIPMENT",
+      "ticker": "ESTATE",
       "asset_types": "Stock",
-      "names": "Equipment Holding",
-      "isins": "KW0EQ0501357",
+      "names": "Estate Capital Investment Company K.S.C.C.",
+      "isins": "KW0EQ0204788",
       "reference_scopes": "exchange_directory",
       "source_row_count": 1,
       "classification": "exact_match",
       "coverage_credit": "true",
-      "matched_listing_keys": "BK::EQUIPMENT",
+      "matched_listing_keys": "BK::ESTATE",
       "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
@@ -107728,6 +107728,22 @@
       "classification": "exact_match",
       "coverage_credit": "true",
       "matched_listing_keys": "BK::ZAIN",
+      "evidence": "Venue, symbol, and instrument identity match exactly."
+    },
+    {
+      "reconciliation_key": "boursa_kuwait_stocks::BK::ZEMAM",
+      "source_key": "boursa_kuwait_stocks",
+      "reference_key": "BK::ZEMAM",
+      "exchange": "BK",
+      "ticker": "ZEMAM",
+      "asset_types": "Stock",
+      "names": "ZEMAM CAPITAL HOLDING Co. (K.S.C.P)",
+      "isins": "KW0EQ0501357",
+      "reference_scopes": "exchange_directory",
+      "source_row_count": 1,
+      "classification": "exact_match",
+      "coverage_credit": "true",
+      "matched_listing_keys": "BK::ZEMAM",
       "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
@@ -233299,6 +233315,22 @@
       "evidence": "No venue-specific identity-compatible listing was found."
     },
     {
+      "reconciliation_key": "cboe_canada_listing_directory::NEO::ANTR",
+      "source_key": "cboe_canada_listing_directory",
+      "reference_key": "NEO::ANTR",
+      "exchange": "NEO",
+      "ticker": "ANTR",
+      "asset_types": "Stock",
+      "names": "ANTHROPIC (ANT) BMO CDR (CAD HEDGED)",
+      "isins": "",
+      "reference_scopes": "exchange_directory",
+      "source_row_count": 1,
+      "classification": "missing_from_database",
+      "coverage_credit": "false",
+      "matched_listing_keys": "",
+      "evidence": "No venue-specific identity-compatible listing was found."
+    },
+    {
       "reconciliation_key": "cboe_canada_listing_directory::NEO::ANTY",
       "source_key": "cboe_canada_listing_directory",
       "reference_key": "NEO::ANTY",
@@ -235827,22 +235859,6 @@
       "evidence": "No venue-specific identity-compatible listing was found."
     },
     {
-      "reconciliation_key": "cboe_canada_listing_directory::NEO::GBFC",
-      "source_key": "cboe_canada_listing_directory",
-      "reference_key": "NEO::GBFC",
-      "exchange": "NEO",
-      "ticker": "GBFC",
-      "asset_types": "ETF",
-      "names": "GUARDBONDS 2026 INVESTMENT GRADE BOND FUND",
-      "isins": "",
-      "reference_scopes": "exchange_directory",
-      "source_row_count": 1,
-      "classification": "out_of_scope",
-      "coverage_credit": "false",
-      "matched_listing_keys": "",
-      "evidence": "name indicates non-target instrument: bond"
-    },
-    {
       "reconciliation_key": "cboe_canada_listing_directory::NEO::GBFD",
       "source_key": "cboe_canada_listing_directory",
       "reference_key": "NEO::GBFD",
@@ -236755,22 +236771,6 @@
       "evidence": "No venue-specific identity-compatible listing was found."
     },
     {
-      "reconciliation_key": "cboe_canada_listing_directory::NEO::PBK",
-      "source_key": "cboe_canada_listing_directory",
-      "reference_key": "NEO::PBK",
-      "exchange": "NEO",
-      "ticker": "PBK",
-      "asset_types": "Stock",
-      "names": "POWERBANK CORPORATION",
-      "isins": "",
-      "reference_scopes": "exchange_directory",
-      "source_row_count": 1,
-      "classification": "missing_from_database",
-      "coverage_credit": "false",
-      "matched_listing_keys": "",
-      "evidence": "No venue-specific identity-compatible listing was found."
-    },
-    {
       "reconciliation_key": "cboe_canada_listing_directory::NEO::PGL",
       "source_key": "cboe_canada_listing_directory",
       "reference_key": "NEO::PGL",
@@ -236810,6 +236810,22 @@
       "ticker": "PLUS",
       "asset_types": "ETF",
       "names": "MANULIFE STRATEGIC INCOME PLUS FUND",
+      "isins": "",
+      "reference_scopes": "exchange_directory",
+      "source_row_count": 1,
+      "classification": "missing_from_database",
+      "coverage_credit": "false",
+      "matched_listing_keys": "",
+      "evidence": "No venue-specific identity-compatible listing was found."
+    },
+    {
+      "reconciliation_key": "cboe_canada_listing_directory::NEO::POWB",
+      "source_key": "cboe_canada_listing_directory",
+      "reference_key": "NEO::POWB",
+      "exchange": "NEO",
+      "ticker": "POWB",
+      "asset_types": "Stock",
+      "names": "POWERBANK CORPORATION",
       "isins": "",
       "reference_scopes": "exchange_directory",
       "source_row_count": 1,
@@ -905459,6 +905475,22 @@
       "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
+      "reconciliation_key": "idx_company_profiles::IDX::MBMA",
+      "source_key": "idx_company_profiles",
+      "reference_key": "IDX::MBMA",
+      "exchange": "IDX",
+      "ticker": "MBMA",
+      "asset_types": "Stock",
+      "names": "PT Merdeka Battery Materials Tbk",
+      "isins": "",
+      "reference_scopes": "exchange_directory",
+      "source_row_count": 1,
+      "classification": "exact_match",
+      "coverage_credit": "true",
+      "matched_listing_keys": "IDX::MBMA",
+      "evidence": "Venue, symbol, and instrument identity match exactly."
+    },
+    {
       "reconciliation_key": "idx_company_profiles::IDX::MBSS",
       "source_key": "idx_company_profiles",
       "reference_key": "IDX::MBSS",
@@ -1523059,22 +1523091,6 @@
       "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
-      "reconciliation_key": "nasdaq_listed::NASDAQ::ATLCL",
-      "source_key": "nasdaq_listed",
-      "reference_key": "NASDAQ::ATLCL",
-      "exchange": "NASDAQ",
-      "ticker": "ATLCL",
-      "asset_types": "Stock",
-      "names": "Atlanticus Holdings Corporation - 6.125% Senior Notes due 2026",
-      "isins": "",
-      "reference_scopes": "exchange_directory",
-      "source_row_count": 1,
-      "classification": "out_of_scope",
-      "coverage_credit": "false",
-      "matched_listing_keys": "",
-      "evidence": "name indicates non-target instrument: notes"
-    },
-    {
       "reconciliation_key": "nasdaq_listed::NASDAQ::ATLCP",
       "source_key": "nasdaq_listed",
       "reference_key": "NASDAQ::ATLCP",
@@ -1531649,22 +1531665,6 @@
       "coverage_credit": "true",
       "matched_listing_keys": "NASDAQ::CDRO",
       "evidence": "Venue, symbol, and instrument identity match exactly."
-    },
-    {
-      "reconciliation_key": "nasdaq_listed::NASDAQ::CDROW",
-      "source_key": "nasdaq_listed",
-      "reference_key": "NASDAQ::CDROW",
-      "exchange": "NASDAQ",
-      "ticker": "CDROW",
-      "asset_types": "Stock",
-      "names": "Codere Online Luxembourg, S.A. - Warrants",
-      "isins": "",
-      "reference_scopes": "exchange_directory",
-      "source_row_count": 1,
-      "classification": "out_of_scope",
-      "coverage_credit": "false",
-      "matched_listing_keys": "",
-      "evidence": "name indicates non-target instrument: warrants"
     },
     {
       "reconciliation_key": "nasdaq_listed::NASDAQ::CDT",
@@ -1542633,7 +1542633,7 @@
       "exchange": "NASDAQ",
       "ticker": "EVRL",
       "asset_types": "Stock",
-      "names": "Everli Global Holdings - Class A Ordinary Shares",
+      "names": "Everli Global Holdings - Class A Common Stock",
       "isins": "",
       "reference_scopes": "exchange_directory",
       "source_row_count": 1,
@@ -1576195,22 +1576195,6 @@
       "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
-      "reconciliation_key": "nasdaq_listed::NASDAQ::PBK",
-      "source_key": "nasdaq_listed",
-      "reference_key": "NASDAQ::PBK",
-      "exchange": "NASDAQ",
-      "ticker": "PBK",
-      "asset_types": "Stock",
-      "names": "PowerBank Corporation - Common Stock",
-      "isins": "",
-      "reference_scopes": "exchange_directory",
-      "source_row_count": 1,
-      "classification": "exact_match",
-      "coverage_credit": "true",
-      "matched_listing_keys": "NASDAQ::PBK",
-      "evidence": "Venue, symbol, and instrument identity match exactly."
-    },
-    {
       "reconciliation_key": "nasdaq_listed::NASDAQ::PBLS",
       "source_key": "nasdaq_listed",
       "reference_key": "NASDAQ::PBLS",
@@ -1578785,6 +1578769,22 @@
       "coverage_credit": "true",
       "matched_listing_keys": "NASDAQ::POOL",
       "evidence": "Venue, symbol, and instrument identity match exactly."
+    },
+    {
+      "reconciliation_key": "nasdaq_listed::NASDAQ::POWB",
+      "source_key": "nasdaq_listed",
+      "reference_key": "NASDAQ::POWB",
+      "exchange": "NASDAQ",
+      "ticker": "POWB",
+      "asset_types": "Stock",
+      "names": "PowerBank Corporation - Common Stock",
+      "isins": "",
+      "reference_scopes": "exchange_directory",
+      "source_row_count": 1,
+      "classification": "missing_from_database",
+      "coverage_credit": "false",
+      "matched_listing_keys": "",
+      "evidence": "No venue-specific identity-compatible listing was found."
     },
     {
       "reconciliation_key": "nasdaq_listed::NASDAQ::POWI",
@@ -1592477,10 +1592477,10 @@
       "isins": "",
       "reference_scopes": "exchange_directory",
       "source_row_count": 1,
-      "classification": "exact_identity_conflict",
-      "coverage_credit": "false",
+      "classification": "exact_match",
+      "coverage_credit": "true",
       "matched_listing_keys": "NASDAQ::TATT",
-      "evidence": "official and current names do not form one conservative identity family"
+      "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
       "reconciliation_key": "nasdaq_listed::NASDAQ::TAVI",
@@ -2119181,10 +2119181,10 @@
       "isins": "",
       "reference_scopes": "exchange_directory",
       "source_row_count": 1,
-      "classification": "exact_identity_conflict",
-      "coverage_credit": "false",
+      "classification": "exact_match",
+      "coverage_credit": "true",
       "matched_listing_keys": "NASDAQ::TATT",
-      "evidence": "official and current names do not form one conservative identity family"
+      "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
       "reconciliation_key": "sec_company_tickers_exchange::NASDAQ::TAVI",
@@ -2265995,22 +2265995,6 @@
       "asset_types": "Stock",
       "names": "Shenshan",
       "isins": "BMG2860H2096",
-      "reference_scopes": "exchange_directory",
-      "source_row_count": 1,
-      "classification": "missing_from_database",
-      "coverage_credit": "false",
-      "matched_listing_keys": "",
-      "evidence": "No venue-specific identity-compatible listing was found."
-    },
-    {
-      "reconciliation_key": "sgx_securities_prices::SGX::BKW",
-      "source_key": "sgx_securities_prices",
-      "reference_key": "SGX::BKW",
-      "exchange": "SGX",
-      "ticker": "BKW",
-      "asset_types": "Stock",
-      "names": "Datapulse Tech",
-      "isins": "SG1CB7000003",
       "reference_scopes": "exchange_directory",
       "source_row_count": 1,
       "classification": "missing_from_database",

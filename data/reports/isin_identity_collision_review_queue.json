@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-11-30T10:29:42Z",
+    "generated_at": "2026-11-30T19:07:48Z",
     "policy": "ISIN identity collisions are reported for review only. No ISIN, country, name, or scope change is authorized without official listing-keyed evidence.",
     "source_files": {
       "listings_csv": "data/listings.csv",
@@ -4489,6 +4489,44 @@
       "_members": [
         {
           "asset_type": "Stock",
+          "country": "Kuwait",
+          "country_code": "KW",
+          "exchange": "BK",
+          "listing_key": "BK::EQUIPMENT",
+          "name": "Equipment Holding",
+          "ticker": "EQUIPMENT"
+        },
+        {
+          "asset_type": "Stock",
+          "country": "Kuwait",
+          "country_code": "KW",
+          "exchange": "BK",
+          "listing_key": "BK::ZEMAM",
+          "name": "ZEMAM CAPITAL HOLDING Co. (K.S.C.P)",
+          "ticker": "ZEMAM"
+        }
+      ],
+      "closure_status": "open_needs_official_identifier_evidence",
+      "cluster_count": "2",
+      "collision_signals": "name_clusters_disjoint;registered_country_unknown",
+      "decision_candidate": "isin_shared_by_distinct_issuers",
+      "isin": "KW0EQ0501357",
+      "isin_valid": "true",
+      "listing_count": "2",
+      "listing_keys": "BK::EQUIPMENT|BK::ZEMAM",
+      "member_exchanges": "BK",
+      "member_names": "Equipment Holding | ZEMAM CAPITAL HOLDING Co. (K.S.C.P)",
+      "member_tickers": "EQUIPMENT | ZEMAM",
+      "recommended_next_source": "Official national numbering agency (ISIN registry) or issuer/exchange security master keyed to the exact listing_key.",
+      "registered_country": "",
+      "review_gate": "Do not change, blank, or reassign any ISIN, country, or name until official listing-keyed identifier evidence (national numbering agency / issuer / exchange security master) confirms which listing holds the ISIN.",
+      "review_queue": "manual_isin_identity_review",
+      "shared_tickers": ""
+    },
+    {
+      "_members": [
+        {
+          "asset_type": "Stock",
           "country": "Cayman Islands",
           "country_code": "KY",
           "exchange": "HKEX",
@@ -5592,18 +5630,18 @@
     "advisory_policy": {
       "direct_identifier_apply_allowed_rows": 0,
       "identity_change_authorized": false,
-      "review_required_groups": 121,
+      "review_required_groups": 122,
       "source_gate": "ISIN identity collision rows are advisory only; apply no ISIN, country, name, scope, merge, or dedupe change without listing-keyed official identifier evidence and reviewer approval."
     },
     "closed_groups": 106,
-    "collision_groups": 121,
+    "collision_groups": 122,
     "decision_candidate_totals": {
-      "isin_shared_by_distinct_issuers": 92,
+      "isin_shared_by_distinct_issuers": 93,
       "ticker_collision_isin_misassignment_suspected": 29
     },
     "direct_identifier_apply_allowed_rows": 0,
-    "generated_at": "2026-11-30T10:29:42Z",
-    "listings_involved": 351,
+    "generated_at": "2026-11-30T19:07:48Z",
+    "listings_involved": 353,
     "next_review_batches": [
       {
         "collision_groups": 25,
@@ -5752,6 +5790,11 @@
       },
       {
         "collision_groups": 1,
+        "decision_candidate": "isin_shared_by_distinct_issuers",
+        "registered_country": "unknown"
+      },
+      {
+        "collision_groups": 1,
         "decision_candidate": "ticker_collision_isin_misassignment_suspected",
         "registered_country": "Australia"
       },
@@ -5761,7 +5804,7 @@
         "registered_country": "Italy"
       }
     ],
-    "open_groups": 15,
+    "open_groups": 16,
     "policy": "An ISIN identifies exactly one issuer; an ISIN shared by distinct issuer names is a provable anomaly. This queue reports and gates the collisions and applies no ISIN, country, or name change without official listing-keyed evidence.",
     "registered_country_totals": {
       "Australia": 4,
@@ -5788,7 +5831,8 @@
       "Sweden": 6,
       "Switzerland": 4,
       "United Kingdom": 2,
-      "United States": 38
+      "United States": 38,
+      "unknown": 1
     },
     "ticker_collision_groups": 29
   }

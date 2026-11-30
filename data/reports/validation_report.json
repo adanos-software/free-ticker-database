@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-11-30T10:33:30Z",
+    "generated_at": "2026-11-30T19:14:04Z",
     "source_files": {
       "tickers_csv": "data/tickers.csv",
       "listings_csv": "data/listings.csv",
@@ -23,10 +23,10 @@
   },
   "passed": true,
   "summary": {
-    "ticker_rows": 65698,
-    "listing_rows": 97772,
-    "adanos_reference_rows": 65698,
-    "entry_quality_rows": 97772,
+    "ticker_rows": 65695,
+    "listing_rows": 97774,
+    "adanos_reference_rows": 65695,
+    "entry_quality_rows": 97774,
     "error_gates": 88,
     "failed_error_gates": 0,
     "info_gates": 5
@@ -554,7 +554,7 @@
       "name": "expected_missing_primary_isin",
       "severity": "info",
       "passed": true,
-      "actual": 635,
+      "actual": 634,
       "limit": null
     },
     {
@@ -575,7 +575,7 @@
       "name": "source_gap_rows",
       "severity": "info",
       "passed": true,
-      "actual": 10778,
+      "actual": 10779,
       "limit": null
     },
     {
