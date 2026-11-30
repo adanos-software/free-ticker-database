@@ -1,12 +1,12 @@
 {
   "summary": {
-    "generated_at": "2026-11-30T21:31:53Z",
-    "rows": 7831,
+    "generated_at": "2026-11-30T23:34:57Z",
+    "rows": 7832,
     "field_totals": {
       "missing_etf_category": 78,
       "missing_isin_primary": 630,
       "missing_sector_stock": 574,
-      "official_reference_gap": 6549
+      "official_reference_gap": 6550
     },
     "class_totals": {
       "adr_cdr_or_depositary_identifier_gap": 13,
@@ -27,7 +27,7 @@
       "official_industry_taxonomy_unavailable_gap": 405,
       "official_product_taxonomy_unavailable_gap": 51,
       "official_reference_symbol_collision_gap": 1198,
-      "official_reference_unmatched_source_gap": 5351,
+      "official_reference_unmatched_source_gap": 5352,
       "otc_sector_source_gap": 87,
       "shell_or_cpc_sector_gap": 7
     },
@@ -52,7 +52,7 @@
       "missing_sector_stock:otc_sector_source_gap": 87,
       "missing_sector_stock:shell_or_cpc_sector_gap": 7,
       "official_reference_gap:official_reference_symbol_collision_gap": 1198,
-      "official_reference_gap:official_reference_unmatched_source_gap": 5351
+      "official_reference_gap:official_reference_unmatched_source_gap": 5352
     },
     "top_exchanges_by_field": {
       "missing_etf_category": [
@@ -369,7 +369,7 @@
         "field": "official_reference_gap",
         "gap_class": "official_reference_unmatched_source_gap",
         "exchange": "B3",
-        "rows": 70,
+        "rows": 71,
         "recommended_next_source": "Fresh official exchange directory, scoped alias review, or source-of-truth decision.",
         "source_gate": "Require an active official reference match for the listing key, or a documented blocker/out-of-scope decision."
       },
@@ -27942,6 +27942,23 @@
       "recommended_next_source": "Fresh official exchange directory, scoped alias review, or source-of-truth decision.",
       "source_gate": "Require an active official reference match for the listing key, or a documented blocker/out-of-scope decision.",
       "source_gap_context": "listing_key=B3::RAIZ4;exchange=B3;ticker=RAIZ4;asset_type=Stock;field=official_reference_gap;target_field=official_reference",
+      "classification_context": "gap_class=official_reference_unmatched_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
+      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=official_reference;gap_class=official_reference_unmatched_source_gap"
+    },
+    {
+      "field": "official_reference_gap",
+      "target_field": "official_reference",
+      "listing_key": "B3::RAPT53",
+      "ticker": "RAPT53",
+      "exchange": "B3",
+      "asset_type": "Stock",
+      "name": "RANDONCORP S.A.",
+      "gap_class": "official_reference_unmatched_source_gap",
+      "review_needed": "true",
+      "confidence_policy": "An official venue source exists, but the row has no active exact official reference match; require refreshed official directory evidence, a scoped alias mapping, or a documented out-of-scope decision before changing the row.",
+      "recommended_next_source": "Fresh official exchange directory, scoped alias review, or source-of-truth decision.",
+      "source_gate": "Require an active official reference match for the listing key, or a documented blocker/out-of-scope decision.",
+      "source_gap_context": "listing_key=B3::RAPT53;exchange=B3;ticker=RAPT53;asset_type=Stock;field=official_reference_gap;target_field=official_reference",
       "classification_context": "gap_class=official_reference_unmatched_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=official_reference;gap_class=official_reference_unmatched_source_gap"
     },

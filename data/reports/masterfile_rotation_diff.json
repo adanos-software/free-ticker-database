@@ -1,255 +1,83 @@
 {
   "summary": {
-    "generated_at": "2026-11-30T19:00:41Z",
+    "generated_at": "2026-11-30T23:25:56Z",
     "previous_reference_csv": "/tmp/reference-before-masterfile-rotation.csv",
     "current_reference_csv": "data/masterfiles/reference.csv",
-    "new_rows": 6,
-    "vanished_rows": 7,
-    "changed_rows": 2,
+    "new_rows": 2,
+    "vanished_rows": 2,
+    "changed_rows": 0,
     "new_by_source": {
-      "boursa_kuwait_stocks": 2,
-      "cboe_canada_listing_directory": 2,
-      "idx_company_profiles": 1,
-      "nasdaq_listed": 1
+      "b3_instruments_equities": 2
     },
     "vanished_by_source": {
-      "boursa_kuwait_stocks": 1,
-      "cboe_canada_listing_directory": 2,
-      "nasdaq_listed": 3,
-      "sgx_securities_prices": 1
+      "b3_instruments_equities": 2
     },
-    "changed_by_type": {
-      "name_change": 2
-    },
+    "changed_by_type": {},
     "vanished_policy": "feed_delisting_classifier_not_direct_deletion"
   },
   "new": [
     {
-      "source_key": "boursa_kuwait_stocks",
-      "provider": "Boursa Kuwait",
-      "source_url": "https://www.boursakuwait.com.kw/data-api/legacy-mix-services",
-      "ticker": "ESTATE",
-      "name": "Estate Capital Investment Company K.S.C.C.",
-      "exchange": "BK",
-      "asset_type": "Stock",
-      "listing_status": "active",
-      "reference_scope": "exchange_directory",
-      "official": "true",
-      "isin": "KW0EQ0204788",
-      "cfi": "",
-      "sector": ""
-    },
-    {
-      "source_key": "boursa_kuwait_stocks",
-      "provider": "Boursa Kuwait",
-      "source_url": "https://www.boursakuwait.com.kw/data-api/legacy-mix-services",
-      "ticker": "ZEMAM",
-      "name": "ZEMAM CAPITAL HOLDING Co. (K.S.C.P)",
-      "exchange": "BK",
-      "asset_type": "Stock",
-      "listing_status": "active",
-      "reference_scope": "exchange_directory",
-      "official": "true",
-      "isin": "KW0EQ0501357",
-      "cfi": "",
-      "sector": ""
-    },
-    {
-      "source_key": "cboe_canada_listing_directory",
-      "provider": "Cboe Canada",
-      "source_url": "https://www-api.cboe.com/ca/equities/listing-directory-data/",
-      "ticker": "ANTR",
-      "name": "ANTHROPIC (ANT) BMO CDR (CAD HEDGED)",
-      "exchange": "NEO",
-      "asset_type": "Stock",
-      "listing_status": "active",
-      "reference_scope": "exchange_directory",
-      "official": "true",
-      "isin": "",
-      "cfi": "",
-      "sector": ""
-    },
-    {
-      "source_key": "cboe_canada_listing_directory",
-      "provider": "Cboe Canada",
-      "source_url": "https://www-api.cboe.com/ca/equities/listing-directory-data/",
-      "ticker": "POWB",
-      "name": "POWERBANK CORPORATION",
-      "exchange": "NEO",
-      "asset_type": "Stock",
-      "listing_status": "active",
-      "reference_scope": "exchange_directory",
-      "official": "true",
-      "isin": "",
-      "cfi": "",
-      "sector": ""
-    },
-    {
-      "source_key": "idx_company_profiles",
-      "provider": "IDX",
-      "source_url": "https://www.idx.id/primary/ListedCompany/GetCompanyProfiles",
-      "ticker": "MBMA",
-      "name": "PT Merdeka Battery Materials Tbk",
-      "exchange": "IDX",
-      "asset_type": "Stock",
-      "listing_status": "active",
-      "reference_scope": "exchange_directory",
-      "official": "true",
-      "isin": "",
-      "cfi": "",
-      "sector": ""
-    },
-    {
-      "source_key": "nasdaq_listed",
-      "provider": "Nasdaq Trader",
-      "source_url": "https://www.nasdaqtrader.com/dynamic/symdir/nasdaqlisted.txt",
-      "ticker": "POWB",
-      "name": "PowerBank Corporation - Common Stock",
-      "exchange": "NASDAQ",
-      "asset_type": "Stock",
-      "listing_status": "active",
-      "reference_scope": "exchange_directory",
-      "official": "true",
-      "isin": "",
-      "cfi": "",
-      "sector": ""
-    }
-  ],
-  "vanished": [
-    {
-      "source_key": "boursa_kuwait_stocks",
-      "provider": "Boursa Kuwait",
-      "source_url": "https://www.boursakuwait.com.kw/data-api/legacy-mix-services",
-      "ticker": "EQUIPMENT",
-      "name": "Equipment Holding",
-      "exchange": "BK",
-      "asset_type": "Stock",
-      "listing_status": "active",
-      "reference_scope": "exchange_directory",
-      "official": "true",
-      "isin": "KW0EQ0501357",
-      "cfi": "",
-      "sector": ""
-    },
-    {
-      "source_key": "cboe_canada_listing_directory",
-      "provider": "Cboe Canada",
-      "source_url": "https://www-api.cboe.com/ca/equities/listing-directory-data/",
-      "ticker": "GBFC",
-      "name": "GUARDBONDS 2026 INVESTMENT GRADE BOND FUND",
-      "exchange": "NEO",
+      "source_key": "b3_instruments_equities",
+      "provider": "B3",
+      "source_url": "https://arquivos.b3.com.br/bdi/table/InstrumentsEquities",
+      "ticker": "AINE11",
+      "name": "ATIVOS INDUSTRIAIS NORDESTE FII DE RL",
+      "exchange": "B3",
       "asset_type": "ETF",
       "listing_status": "active",
       "reference_scope": "exchange_directory",
       "official": "true",
-      "isin": "",
+      "isin": "BRAINECTF006",
       "cfi": "",
-      "sector": ""
+      "sector": "Other"
     },
     {
-      "source_key": "cboe_canada_listing_directory",
-      "provider": "Cboe Canada",
-      "source_url": "https://www-api.cboe.com/ca/equities/listing-directory-data/",
-      "ticker": "PBK",
-      "name": "POWERBANK CORPORATION",
-      "exchange": "NEO",
+      "source_key": "b3_instruments_equities",
+      "provider": "B3",
+      "source_url": "https://arquivos.b3.com.br/bdi/table/InstrumentsEquities",
+      "ticker": "XDIV11",
+      "name": "TREND ETF DIVIDENDOS B3 CLASSE DE ÍNDICE RL",
+      "exchange": "B3",
+      "asset_type": "ETF",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "BRXDIVCTF003",
+      "cfi": "",
+      "sector": "Equity"
+    }
+  ],
+  "vanished": [
+    {
+      "source_key": "b3_instruments_equities",
+      "provider": "B3",
+      "source_url": "https://arquivos.b3.com.br/bdi/table/InstrumentsEquities",
+      "ticker": "EETH11",
+      "name": "BTG PACTUAL TEVA ETHEREUM FUNDO DE ÍNDICE",
+      "exchange": "B3",
+      "asset_type": "ETF",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "BREETHCTF007",
+      "cfi": "",
+      "sector": "Equity"
+    },
+    {
+      "source_key": "b3_instruments_equities",
+      "provider": "B3",
+      "source_url": "https://arquivos.b3.com.br/bdi/table/InstrumentsEquities",
+      "ticker": "RAPT53",
+      "name": "RANDONCORP S.A.",
+      "exchange": "B3",
       "asset_type": "Stock",
       "listing_status": "active",
       "reference_scope": "exchange_directory",
       "official": "true",
-      "isin": "",
-      "cfi": "",
-      "sector": ""
-    },
-    {
-      "source_key": "nasdaq_listed",
-      "provider": "Nasdaq Trader",
-      "source_url": "https://www.nasdaqtrader.com/dynamic/symdir/nasdaqlisted.txt",
-      "ticker": "ATLCL",
-      "name": "Atlanticus Holdings Corporation - 6.125% Senior Notes due 2026",
-      "exchange": "NASDAQ",
-      "asset_type": "Stock",
-      "listing_status": "active",
-      "reference_scope": "exchange_directory",
-      "official": "true",
-      "isin": "",
-      "cfi": "",
-      "sector": ""
-    },
-    {
-      "source_key": "nasdaq_listed",
-      "provider": "Nasdaq Trader",
-      "source_url": "https://www.nasdaqtrader.com/dynamic/symdir/nasdaqlisted.txt",
-      "ticker": "CDROW",
-      "name": "Codere Online Luxembourg, S.A. - Warrants",
-      "exchange": "NASDAQ",
-      "asset_type": "Stock",
-      "listing_status": "active",
-      "reference_scope": "exchange_directory",
-      "official": "true",
-      "isin": "",
-      "cfi": "",
-      "sector": ""
-    },
-    {
-      "source_key": "nasdaq_listed",
-      "provider": "Nasdaq Trader",
-      "source_url": "https://www.nasdaqtrader.com/dynamic/symdir/nasdaqlisted.txt",
-      "ticker": "PBK",
-      "name": "PowerBank Corporation - Common Stock",
-      "exchange": "NASDAQ",
-      "asset_type": "Stock",
-      "listing_status": "active",
-      "reference_scope": "exchange_directory",
-      "official": "true",
-      "isin": "",
-      "cfi": "",
-      "sector": ""
-    },
-    {
-      "source_key": "sgx_securities_prices",
-      "provider": "SGX",
-      "source_url": "https://api.sgx.com/securities/v1.1",
-      "ticker": "BKW",
-      "name": "Datapulse Tech",
-      "exchange": "SGX",
-      "asset_type": "Stock",
-      "listing_status": "active",
-      "reference_scope": "exchange_directory",
-      "official": "true",
-      "isin": "SG1CB7000003",
+      "isin": "BRRAPTA01OR8",
       "cfi": "",
       "sector": ""
     }
   ],
-  "changed": [
-    {
-      "source_key": "boursa_kuwait_stocks",
-      "exchange": "BK",
-      "ticker": "AINS",
-      "change_types": [
-        "name_change"
-      ],
-      "changes": {
-        "name": {
-          "before": "Al Ahleia Insurance Co S.A.K.P.",
-          "after": "Al Ahleia Insurance and Reinsurance Company"
-        }
-      }
-    },
-    {
-      "source_key": "nasdaq_listed",
-      "exchange": "NASDAQ",
-      "ticker": "EVRL",
-      "change_types": [
-        "name_change"
-      ],
-      "changes": {
-        "name": {
-          "before": "Everli Global Holdings - Class A Ordinary Shares",
-          "after": "Everli Global Holdings - Class A Common Stock"
-        }
-      }
-    }
-  ]
+  "changed": []
 }
