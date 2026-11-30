@@ -1,11 +1,11 @@
 {
   "summary": {
-    "generated_at": "2026-11-30T15:35:39Z",
-    "rows": 7834,
+    "generated_at": "2026-11-30T19:09:32Z",
+    "rows": 7837,
     "outcome_totals": {
-      "accepted_source_gap": 5008,
+      "accepted_source_gap": 5009,
       "core_exclusion_candidate": 523,
-      "official_fill_required": 2303
+      "official_fill_required": 2305
     },
     "class_totals": {
       "adr_cdr_or_depositary_identifier_gap": 13,
@@ -23,10 +23,10 @@
       "official_identifier_not_exposed_source_gap": 135,
       "official_identifier_reference_unmatched_gap": 15,
       "official_identifier_source_gap": 1,
-      "official_industry_taxonomy_unavailable_gap": 405,
+      "official_industry_taxonomy_unavailable_gap": 406,
       "official_product_taxonomy_unavailable_gap": 51,
       "official_reference_symbol_collision_gap": 1198,
-      "official_reference_unmatched_source_gap": 5349,
+      "official_reference_unmatched_source_gap": 5351,
       "otc_sector_source_gap": 87,
       "shell_or_cpc_sector_gap": 7
     },
@@ -35,11 +35,11 @@
       "missing_isin_primary:accepted_source_gap": 152,
       "missing_isin_primary:core_exclusion_candidate": 481,
       "missing_isin_primary:official_fill_required": 1,
-      "missing_sector_stock:accepted_source_gap": 492,
+      "missing_sector_stock:accepted_source_gap": 493,
       "missing_sector_stock:core_exclusion_candidate": 42,
       "missing_sector_stock:official_fill_required": 40,
       "official_reference_gap:accepted_source_gap": 4285,
-      "official_reference_gap:official_fill_required": 2262
+      "official_reference_gap:official_fill_required": 2264
     },
     "policy": {
       "source_of_truth_program": "Every residual gap must have exactly one outcome: official_fill_required, accepted_source_gap, or core_exclusion_candidate.",
@@ -4289,6 +4289,23 @@
       "exchange": "BIST",
       "asset_type": "Stock",
       "name": "US YATIRIM HOLDİNG A.Ş.",
+      "gap_class": "official_industry_taxonomy_unavailable_gap",
+      "source_of_truth_outcome": "accepted_source_gap",
+      "core_action": "keep_in_current_scope",
+      "fill_action": "leave_blank_until_source_available",
+      "review_needed": "true",
+      "decision_policy": "Keep the row as an explicit, review-gated source gap until the named source becomes available.",
+      "next_action": "Leave metadata blank, preserve the classification, and revisit only when a stronger source is found.",
+      "source_gate": "Keep stock_sector blank until an official taxonomy source exposes a canonical mappable industry value."
+    },
+    {
+      "field": "missing_sector_stock",
+      "target_field": "stock_sector",
+      "listing_key": "BK::ESTATE",
+      "ticker": "ESTATE",
+      "exchange": "BK",
+      "asset_type": "Stock",
+      "name": "Estate Capital Investment Company K.S.C.C.",
       "gap_class": "official_industry_taxonomy_unavailable_gap",
       "source_of_truth_outcome": "accepted_source_gap",
       "core_action": "keep_in_current_scope",
@@ -97495,6 +97512,23 @@
     {
       "field": "official_reference_gap",
       "target_field": "official_reference",
+      "listing_key": "BK::EQUIPMENT",
+      "ticker": "EQUIPMENT",
+      "exchange": "BK",
+      "asset_type": "Stock",
+      "name": "Equipment Holding",
+      "gap_class": "official_reference_unmatched_source_gap",
+      "source_of_truth_outcome": "official_fill_required",
+      "core_action": "keep_in_current_scope",
+      "fill_action": "fill_from_source",
+      "review_needed": "true",
+      "decision_policy": "Keep the row in scope and fill only from an official or reviewed source that satisfies the source gate.",
+      "next_action": "Prioritize source acquisition or parser work for this class before any manual override.",
+      "source_gate": "Require an active official reference match for the listing key, or a documented blocker/out-of-scope decision."
+    },
+    {
+      "field": "official_reference_gap",
+      "target_field": "official_reference",
       "listing_key": "BK::ERESCO",
       "ticker": "ERESCO",
       "exchange": "BK",
@@ -120025,6 +120059,23 @@
       "exchange": "NEO",
       "asset_type": "ETF",
       "name": "CIBC Sustainable Global Equity ETF",
+      "gap_class": "official_reference_unmatched_source_gap",
+      "source_of_truth_outcome": "official_fill_required",
+      "core_action": "keep_in_current_scope",
+      "fill_action": "fill_from_source",
+      "review_needed": "true",
+      "decision_policy": "Keep the row in scope and fill only from an official or reviewed source that satisfies the source gate.",
+      "next_action": "Prioritize source acquisition or parser work for this class before any manual override.",
+      "source_gate": "Require an active official reference match for the listing key, or a documented blocker/out-of-scope decision."
+    },
+    {
+      "field": "official_reference_gap",
+      "target_field": "official_reference",
+      "listing_key": "NEO::GBFC",
+      "ticker": "GBFC",
+      "exchange": "NEO",
+      "asset_type": "ETF",
+      "name": "GuardBondsTM 2026 Investment Grade Bond Fund ETF Units",
       "gap_class": "official_reference_unmatched_source_gap",
       "source_of_truth_outcome": "official_fill_required",
       "core_action": "keep_in_current_scope",

@@ -1,6 +1,6 @@
 # ISIN Identity Collision Review Queue
 
-Generated: `2026-11-30T10:29:42Z`
+Generated: `2026-11-30T19:07:48Z`
 
 Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by distinct issuer names (a provable anomaly) and applies no ISIN, country, or name change without official listing-keyed evidence.
 
@@ -8,10 +8,10 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 
 | Metric | Value |
 | --- | ---: |
-| Collision groups | 121 |
-| Listings involved | 351 |
+| Collision groups | 122 |
+| Listings involved | 353 |
 | Ticker-collision groups | 29 |
-| Open groups | 15 |
+| Open groups | 16 |
 | Closed same-issuer reviewed | 106 |
 | Direct identifier apply allowed rows | 0 |
 
@@ -19,7 +19,7 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 
 | Decision candidate | Groups |
 | --- | ---: |
-| isin_shared_by_distinct_issuers | 92 |
+| isin_shared_by_distinct_issuers | 93 |
 | ticker_collision_isin_misassignment_suspected | 29 |
 
 ## Next Review Batches
@@ -71,6 +71,7 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 | DE000A12UPJ7 | Germany | 2 | - | SCP Standard Capital Partners AG \| VANEA AG INH O.N. |
 | IL0011313900 | Israel | 2 | - | Eocene Ltd. - Ordinary Shares \| Galmed Pharmaceuticals Ltd |
 | INE534A01028 | India | 2 | - | Grand Foundry Ltd \| Tikona Communication Limited |
+| KW0EQ0501357 | unknown | 2 | - | Equipment Holding \| ZEMAM CAPITAL HOLDING Co. (K.S.C.P) |
 
 ## Gate
 
