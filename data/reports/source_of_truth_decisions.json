@@ -1,10 +1,10 @@
 {
   "summary": {
-    "generated_at": "2026-11-30T13:32:17Z",
-    "rows": 7835,
+    "generated_at": "2026-11-30T14:20:19Z",
+    "rows": 7834,
     "outcome_totals": {
       "accepted_source_gap": 5008,
-      "core_exclusion_candidate": 524,
+      "core_exclusion_candidate": 523,
       "official_fill_required": 2303
     },
     "class_totals": {
@@ -16,7 +16,7 @@
       "equity_etf_category_gap": 19,
       "exchange_industry_source_gap": 40,
       "fixed_income_etf_category_gap": 4,
-      "fund_or_trust_identifier_gap": 335,
+      "fund_or_trust_identifier_gap": 334,
       "fundlike_stock_sector_gap": 30,
       "inactive_or_legacy_identifier_gap": 17,
       "official_current_directory_absent_identifier_gap": 2,
@@ -33,7 +33,7 @@
     "field_outcomes": {
       "missing_etf_category:accepted_source_gap": 79,
       "missing_isin_primary:accepted_source_gap": 152,
-      "missing_isin_primary:core_exclusion_candidate": 482,
+      "missing_isin_primary:core_exclusion_candidate": 481,
       "missing_isin_primary:official_fill_required": 1,
       "missing_sector_stock:accepted_source_gap": 492,
       "missing_sector_stock:core_exclusion_candidate": 42,
@@ -92850,23 +92850,6 @@
       "decision_policy": "Do not remove automatically; create a reviewed drop/scope decision only after official status or instrument-kind evidence confirms it is outside core stock/ETF scope.",
       "next_action": "Review official listing status/instrument type; if confirmed non-core, add a reviewed drop entry or future scope override.",
       "source_gate": "Exact active listing evidence plus direct identifier source."
-    },
-    {
-      "field": "missing_isin_primary",
-      "target_field": "isin",
-      "listing_key": "TSXV::FCA-U",
-      "ticker": "FCA-U",
-      "exchange": "TSXV",
-      "asset_type": "Stock",
-      "name": "Firm Capital Apartment Real Estate Investment Trust",
-      "gap_class": "fund_or_trust_identifier_gap",
-      "source_of_truth_outcome": "core_exclusion_candidate",
-      "core_action": "review_for_core_exclusion",
-      "fill_action": "do_not_fill_until_scope_review",
-      "review_needed": "true",
-      "decision_policy": "Do not remove automatically; create a reviewed drop/scope decision only after official status or instrument-kind evidence confirms it is outside core stock/ETF scope.",
-      "next_action": "Review official listing status/instrument type; if confirmed non-core, add a reviewed drop entry or future scope override.",
-      "source_gate": "Exact fund/trust symbol and product name with checksum."
     },
     {
       "field": "missing_isin_primary",
