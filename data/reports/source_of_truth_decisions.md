@@ -1,6 +1,6 @@
 # Source-of-Truth Decisions
 
-Generated at: `2026-12-01T09:56:57Z`
+Generated at: `2026-12-01T11:19:04Z`
 
 This report converts residual source-gap classes into release-trackable outcomes. It does not fill fields and does not drop rows automatically.
 
