@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-11-30T23:28:01Z",
+  "generated_at": "2026-12-01T08:25:12Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
   "conflict_count": 2085,
   "decision_rows": 6829,
   "action_counts": {
-    "kept_listing_keyed_identifier": 1340,
+    "kept_listing_keyed_identifier": 1343,
     "proposed_clear_conflicting_identifier": 1079,
-    "quarantined_unresolved_identifier": 4410
+    "quarantined_unresolved_identifier": 4407
   },
   "cleared_rows": 0,
   "proposed_clear_rows": 1079,
-  "quarantined_rows": 4410,
-  "retained_rows": 1340,
+  "quarantined_rows": 4407,
+  "retained_rows": 1343,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
     {
@@ -73459,9 +73459,9 @@
       "exchange": "BMV",
       "name": "Invesco QQQ Trust Series 1",
       "asset_type": "ETF",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
+      "action": "kept_listing_keyed_identifier",
+      "reason": "One coherent identity family has decisive listing-keyed evidence.",
+      "evidence_status": "official_exact_listing_match",
       "retained_isin": "US46090E1038"
     },
     {
@@ -73473,8 +73473,8 @@
       "name": "INVESCO QQQ",
       "asset_type": "ETF",
       "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
+      "reason": "The listing identity is unresolved; the existing assertion is quarantined without mutation.",
+      "evidence_status": "official_exact_listing_match",
       "retained_isin": "US46090E1038"
     },
     {
@@ -73487,7 +73487,7 @@
       "asset_type": "ETF",
       "action": "quarantined_unresolved_identifier",
       "reason": "The listing identity is unresolved; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
+      "evidence_status": "official_exact_listing_match",
       "retained_isin": "US46090E1038"
     },
     {
@@ -73500,7 +73500,7 @@
       "asset_type": "ETF",
       "action": "quarantined_unresolved_identifier",
       "reason": "The listing identity is unresolved; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
+      "evidence_status": "official_exact_listing_match",
       "retained_isin": "US46090E1038"
     },
     {
@@ -73509,11 +73509,11 @@
       "listing_key": "NASDAQ::QQQ",
       "ticker": "QQQ",
       "exchange": "NASDAQ",
-      "name": "Invesco QQQ Trust",
+      "name": "Invesco QQQ Trust, Series 1",
       "asset_type": "ETF",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
+      "action": "kept_listing_keyed_identifier",
+      "reason": "One coherent identity family has decisive listing-keyed evidence.",
+      "evidence_status": "official_exact_listing_match",
       "retained_isin": "US46090E1038"
     },
     {
@@ -73524,9 +73524,9 @@
       "exchange": "TSE",
       "name": "Invesco QQQ Trust, Series 1",
       "asset_type": "ETF",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
+      "action": "kept_listing_keyed_identifier",
+      "reason": "One coherent identity family has decisive listing-keyed evidence.",
+      "evidence_status": "official_exact_listing_match",
       "retained_isin": "US46090E1038"
     },
     {
