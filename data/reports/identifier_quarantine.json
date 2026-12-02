@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-02T06:04:40Z",
+  "generated_at": "2026-12-02T08:13:03Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
-  "conflict_count": 2082,
-  "decision_rows": 6822,
+  "conflict_count": 2083,
+  "decision_rows": 6824,
   "action_counts": {
     "kept_listing_keyed_identifier": 1341,
     "proposed_clear_conflicting_identifier": 1074,
-    "quarantined_unresolved_identifier": 4407
+    "quarantined_unresolved_identifier": 4409
   },
   "cleared_rows": 0,
   "proposed_clear_rows": 1074,
-  "quarantined_rows": 4407,
+  "quarantined_rows": 4409,
   "retained_rows": 1341,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
@@ -57839,6 +57839,32 @@
       "retained_isin": "SE0015961909"
     },
     {
+      "conflict_id": "bf6320b1a3665b2db61b",
+      "isin": "SE0015962097",
+      "listing_key": "LSE::0RGW",
+      "ticker": "0RGW",
+      "exchange": "LSE",
+      "name": "ITAB Shop Concept AB Series B",
+      "asset_type": "Stock",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "SE0015962097"
+    },
+    {
+      "conflict_id": "bf6320b1a3665b2db61b",
+      "isin": "SE0015962097",
+      "listing_key": "STO::ITAB",
+      "ticker": "ITAB",
+      "exchange": "STO",
+      "name": "ITAB Group AB",
+      "asset_type": "Stock",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "SE0015962097"
+    },
+    {
       "conflict_id": "2513c959f53a188eaeff",
       "isin": "SE0015962477",
       "listing_key": "FSX::NBF",
@@ -82908,7 +82934,7 @@
       "listing_key": "NYSE ARCA::SCHK",
       "ticker": "SCHK",
       "exchange": "NYSE ARCA",
-      "name": "Schwab 1000 ETF",
+      "name": "Schwab 1000 Index ETF",
       "asset_type": "ETF",
       "action": "quarantined_unresolved_identifier",
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
