@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-02T02:06:28Z",
+  "generated_at": "2026-12-02T06:04:40Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
-  "conflict_count": 2083,
-  "decision_rows": 6825,
+  "conflict_count": 2082,
+  "decision_rows": 6822,
   "action_counts": {
-    "kept_listing_keyed_identifier": 1343,
-    "proposed_clear_conflicting_identifier": 1079,
-    "quarantined_unresolved_identifier": 4403
+    "kept_listing_keyed_identifier": 1341,
+    "proposed_clear_conflicting_identifier": 1074,
+    "quarantined_unresolved_identifier": 4407
   },
   "cleared_rows": 0,
-  "proposed_clear_rows": 1079,
-  "quarantined_rows": 4403,
-  "retained_rows": 1343,
+  "proposed_clear_rows": 1074,
+  "quarantined_rows": 4407,
+  "retained_rows": 1341,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
     {
@@ -30461,45 +30461,6 @@
       "retained_isin": "HK1093012172"
     },
     {
-      "conflict_id": "27332f885bdd682ab3f0",
-      "isin": "HK1097008929",
-      "listing_key": "FSX::IB5A",
-      "ticker": "IB5A",
-      "exchange": "FSX",
-      "name": "i-CABLE Communications Limited",
-      "asset_type": "Stock",
-      "action": "proposed_clear_conflicting_identifier",
-      "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "HK1097008929"
-    },
-    {
-      "conflict_id": "27332f885bdd682ab3f0",
-      "isin": "HK1097008929",
-      "listing_key": "HKEX::01097",
-      "ticker": "01097",
-      "exchange": "HKEX",
-      "name": "CTF Media & Entertainment Limited",
-      "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "HK1097008929"
-    },
-    {
-      "conflict_id": "27332f885bdd682ab3f0",
-      "isin": "HK1097008929",
-      "listing_key": "OTC::ICABF",
-      "ticker": "ICABF",
-      "exchange": "OTC",
-      "name": "i-CABLE Communications Limited",
-      "asset_type": "Stock",
-      "action": "proposed_clear_conflicting_identifier",
-      "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "HK1097008929"
-    },
-    {
       "conflict_id": "b8a0db0911ed85142503",
       "isin": "HK1203033175",
       "listing_key": "FSX::GUJB",
@@ -58886,9 +58847,9 @@
       "exchange": "FSX",
       "name": "Jardine Cycle & Carriage Limited",
       "asset_type": "Stock",
-      "action": "proposed_clear_conflicting_identifier",
-      "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
-      "evidence_status": "official_exact_listing_match",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "no_decisive_listing_keyed_evidence",
       "retained_isin": "SG1B51001017"
     },
     {
@@ -58899,9 +58860,9 @@
       "exchange": "OTC",
       "name": "Jardine Cycle & Carriage Limited",
       "asset_type": "Stock",
-      "action": "proposed_clear_conflicting_identifier",
-      "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
-      "evidence_status": "official_exact_listing_match",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "no_decisive_listing_keyed_evidence",
       "retained_isin": "SG1B51001017"
     },
     {
@@ -58910,11 +58871,11 @@
       "listing_key": "SGX::C07",
       "ticker": "C07",
       "exchange": "SGX",
-      "name": "Jardine C&C",
+      "name": "JMSEA",
       "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "The listing identity is unresolved; the existing assertion is quarantined without mutation.",
+      "evidence_status": "no_decisive_listing_keyed_evidence",
       "retained_isin": "SG1B51001017"
     },
     {
@@ -58925,9 +58886,9 @@
       "exchange": "XSTU",
       "name": "JARDINE CYCLE &CARR (CYC.SG)",
       "asset_type": "Stock",
-      "action": "proposed_clear_conflicting_identifier",
-      "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
-      "evidence_status": "official_exact_listing_match",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "no_decisive_listing_keyed_evidence",
       "retained_isin": "SG1B51001017"
     },
     {

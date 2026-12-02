@@ -1,6 +1,6 @@
 # ISIN Identity Collision Review Queue
 
-Generated: `2026-12-02T02:10:42Z`
+Generated: `2026-12-02T06:05:14Z`
 
 Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by distinct issuer names (a provable anomaly) and applies no ISIN, country, or name change without official listing-keyed evidence.
 
@@ -8,10 +8,10 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 
 | Metric | Value |
 | --- | ---: |
-| Collision groups | 120 |
-| Listings involved | 349 |
+| Collision groups | 119 |
+| Listings involved | 346 |
 | Ticker-collision groups | 29 |
-| Open groups | 16 |
+| Open groups | 15 |
 | Closed same-issuer reviewed | 104 |
 | Direct identifier apply allowed rows | 0 |
 
@@ -19,7 +19,7 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 
 | Decision candidate | Groups |
 | --- | ---: |
-| isin_shared_by_distinct_issuers | 91 |
+| isin_shared_by_distinct_issuers | 90 |
 | ticker_collision_isin_misassignment_suspected | 29 |
 
 ## Next Review Batches
@@ -63,7 +63,6 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 | US5049221055 | United States | 5 | - | Labcorp Holdings Inc. \| Laboratory Corp. of America Holdings |
 | SG1T75931496 | Singapore | 4 | - | Singapore Telecommunications Limited \| Singtel 10 |
 | GRS298343005 | Greece | 3 | - | HELLENiQ ENERGY Holdings S.A. \| Hellenic Petroleum S.A |
-| HK1097008929 | Hong Kong | 3 | - | CTF Media & Entertainment Limited \| i-CABLE Communications Limited |
 | INE234A01025 | India | 3 | - | Evonile Pharma Limited \| Novartis India Ltd |
 | INE398B01018 | India | 3 | - | MRO-TEK Networks Limited \| UMIYA BUILDCON LIMITED |
 | INE740X01023 | India | 3 | - | Lorenzini Apparels Ltd \| MONTEIL LIMITED |
