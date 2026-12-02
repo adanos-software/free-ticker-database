@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "generated_at": "2026-12-02T03:39:43Z",
-    "rows": 97795,
+    "generated_at": "2026-12-02T04:15:37Z",
+    "rows": 97794,
     "csv_out": "data/reports/entry_quality.csv",
     "source_files": {
       "listings_csv": "data/listings.csv",
@@ -15,13 +15,13 @@
   "summary": {
     "status_counts": {
       "notice": 14,
-      "pass": 86935,
+      "pass": 86934,
       "source_gap": 10802,
       "warn": 44
     },
     "evidence_level_counts": {
       "identifier_enriched": 4589,
-      "official_reference": 87948,
+      "official_reference": 87947,
       "scoped_source_gap": 272,
       "valid_isin": 4986
     },
@@ -29,12 +29,12 @@
       "high": 20,
       "low": 15,
       "medium": 25,
-      "source_gap": 11158
+      "source_gap": 11157
     },
     "issue_counts": {
       "official_reference_gap": 6560,
       "venue_missing_official_source": 3287,
-      "expected_missing_primary_isin": 651,
+      "expected_missing_primary_isin": 650,
       "missing_stock_sector": 553,
       "missing_etf_category": 107,
       "official_name_mismatch": 25,
@@ -62,7 +62,7 @@
       {
         "exchange": "NASDAQ",
         "source_gap": 267,
-        "pass": 4508,
+        "pass": 4507,
         "warn": 3,
         "notice": 6
       },
