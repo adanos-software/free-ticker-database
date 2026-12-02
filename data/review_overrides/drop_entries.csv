@@ -209,6 +209,7 @@ BITK,BATS,0.98,Reviewed delisted transition: US ETF delisting: Cboe BZX Form 25-
 BJDUP,BSE_IN,0.99,Reviewed issuer ticker transition BSE_IN::BJDUP to BSE_IN::PRABHATAM; exact evidence is recorded in listing_transitions.csv.
 BJK,NASDAQ,0.99,"ETF curation 2026-10-29: renamed to GENZ (same ISIN US92189F8822, symbol_changed transition); BJK is absent from the official Nasdaq Trader directory, SEC ticker files and OpenFIGI."
 BK,NYSE,0.96,"Nasdaq Trader no longer lists BK, lists BNY active on NYSE, and both stale/current dataset rows carry ISIN US0640581007 for Bank of New York Mellon; drop stale pre-change symbol."
+BKH,NYSE,0.99,Reviewed predecessor drop NYSE::BKH after the name and symbol change to NYSE::HZN; exact evidence is recorded in listing_transitions.csv.
 BKHA,NASDAQ,0.99,Detected official Nasdaq directory ticker change NASDAQ::BKHA to NASDAQ::AVZO; exact evidence is recorded in listing_transitions.csv.
 BKNU,BATS,0.98,"Reviewed delisted transition: US ETF delisting: SEC 497 supplement filed 2026-02-20 by the fund's trust: ""The Funds are expected to terminate as series of the Trust and liquidate on or about March 23, 2026 (the “Liquidation Date”)."" Row ISIN US26923Q4819 matches exact_isin identity. Ticker absent from live Nasdaq Trader nasdaqlisted/otherlisted/nasdaqtraded. Evidence: sec_497_liquidation."
 BLBX,NASDAQ,0.96,"Renamed/re-tickered to ALOY (same-issuer, web+CIK verified 2026-06-19); stale old symbol"
@@ -467,6 +468,7 @@ EAOR,BATS,0.98,Reviewed delisted transition: US ETF delisting: iShares closed-fu
 EARN,NYSE,0.95,OpenFIGI securityType=Mutual Fund; not common stock (CEF/unit/right/preferred/baby-bond) -> out of Stock scope
 EATZ,NYSE ARCA,0.98,"Reviewed delisted transition: US ETF delisting: NYSE ARCA Form 25-NSE (filed 2026-05-07, 17 CFR 240.12d2-2(a)(3)) removes 'AdvisorShares Restaurant ETF' issued by AdvisorShares Trust from listing. FrenzyCap ETF closures lists the fund as closed on 2026-05-01. Row ISIN US00768Y3889 matches exact_isin identity. Ticker absent from live Nasdaq Trader nasdaqlisted/otherlisted/nasdaqtraded. Evidence: exchange_form25. Secondary: https://www.frenzycap.com/etf-closures"
 EB,NYSE,0.95,"US delisting-staleness audit 2026-06-19: acquired (absent from current NASDAQ Trader master, web+adversarial verified)"
+EBMT,NASDAQ,0.99,Reviewed predecessor drop NASDAQ::EBMT after the name and symbol change to NASDAQ::OBMT; exact evidence is recorded in listing_transitions.csv.
 ECAT,NYSE,0.95,OpenFIGI securityType=Mutual Fund; not common stock (CEF/unit/right/preferred/baby-bond) -> out of Stock scope
 ECC,NYSE,0.95,OpenFIGI securityType=Preferred Stock; not common stock (CEF/unit/right/preferred/baby-bond) -> out of Stock scope
 ECCU,NYSE,0.95,OpenFIGI securityType=Mutual Fund; not common stock (CEF/unit/right/preferred/baby-bond) -> out of Stock scope
@@ -954,6 +956,7 @@ LYPSAGEMS,NSE_IN,0.99,Reviewed issuer ticker transition NSE_IN::LYPSAGEMS to NSE
 M37R,XETRA,0.97,"ETF curation 2026-11-13: renamed fund, old ticker; see listing_transitions XETRA::M37R -> XETRA::GIJ0 (same ISIN IE000KDY10O3)."
 M5S,XETRA,0.99,Official Xetra stock directory now lists ticker M5S as H2 CORE AG; the remaining Marna Beteiligungen row is a stale misassigned issuer.
 M8G,STO,0.99,"Official Nasdaq Nordic search no longer returns M8G as an active Stockholm share and the company is now tracked under VER, so the remaining M8G core row is a stale pre-rename listing."
+MACI,NASDAQ,0.99,"Reviewed predecessor drop NASDAQ::MACI after the business combination, name, symbol and CUSIP change to NASDAQ::EVRL; exact evidence is recorded in listing_transitions.csv."
 MADHUSE,BSE_IN,0.99,Reviewed issuer ticker transition BSE_IN::MADHUSE to BSE_IN::MSLGLOBAL; exact evidence is recorded in listing_transitions.csv.
 MAGA,BATS,0.95,Reviewed ETF venue transition BATS::MAGA to NYSE ARCA::MAGA; exact evidence is recorded in listing_transitions.csv.
 MAGO,BATS,0.98,Reviewed delisted transition: US ETF delisting: Cboe BZX Form 25-NSE voluntary delisting/liquidation notice (filing 2026-07-28). Absent from live Nasdaq Trader. Row ISIN US26923W8358 matches exact_isin identity. Ticker absent from live Nasdaq Trader nasdaqlisted/otherlisted/nasdaqtraded. Evidence: cboe_form25.
@@ -1179,6 +1182,7 @@ OXFRV,OTC,0.96,"Oxford Lane Capital issuer page lists the current 8.25% 2031 lin
 OXLCP,NASDAQ,0.95,OpenFIGI securityType=Preferred Stock; not common stock (CEF/unit/right/preferred/baby-bond) -> out of Stock scope
 PAII-U,NYSE,0.98,Official US exchange directory does not list this stale non-common or bankruptcy line as an active common equity.
 PAII-WS,NYSE,0.98,Official US exchange directory does not list this stale non-common or bankruptcy line as an active common equity.
+PASG,NASDAQ,0.99,"Reviewed predecessor drop NASDAQ::PASG after the merger, name, symbol and CUSIP change to NASDAQ::RMTX; exact evidence is recorded in listing_transitions.csv."
 PAXS,NYSE,0.95,OpenFIGI securityType=Mutual Fund; not common stock (CEF/unit/right/preferred/baby-bond) -> out of Stock scope
 PBK,NASDAQ,0.99,Detected official Nasdaq directory ticker change NASDAQ::PBK to NASDAQ::POWB; exact evidence is recorded in listing_transitions.csv.
 PBRG,NASDAQ,0.98,"Reviewed delisted transition: US ETF delisting: SEC 497 supplement filed 2026-10-01 by the fund's trust: ""The Board has determined to liquidate the Funds with the liquidation payments to shareholders expected to take place on or about October 22, 2026 (the “Liquidation Date”)."" Row ISIN US88340F7125 matches exact_isin identity. Ticker absent from live Nasdaq Trader nasdaqlisted/otherlisted/nasdaqtraded. Evidence: sec_497_liquidation."
@@ -1309,6 +1313,7 @@ RLFL,BSE_IN,0.99,Reviewed issuer ticker transition BSE_IN::RLFL to BSE_IN::RAAMA
 RLOS-B,STO,0.98,Official Nasdaq Nordic Stockholm search and Spotlight search do not return an active exact Stockholm share while the current NGM company directory exposes the RanLOS company profile without an active primary symbol for this ticker; the remaining STO core row is stale.
 RLTY,NYSE,0.97,"Reviewed out_of_scope transition: Closed-end fund, not an ETF: SEC EDGAR CIK 1866874 (Cohen & Steers Real Estate Opportunities & Income Fund) registers under Form N-2 and files N-CSR (latest 2026-03-06); no N-1A open-end/ETF registration."
 RLVNC,STO,0.97,Official NGM companies directory lists Relevance Communication Nordic under the active Stockholm ticker N55; the remaining RLVNC row is a stale ticker.
+RLYB,NASDAQ,0.99,"Reviewed predecessor drop NASDAQ::RLYB after the merger, name, symbol and CUSIP change to NASDAQ::AVZO; exact evidence is recorded in listing_transitions.csv."
 RMCOW,NASDAQ,0.97,OpenFIGI securityType=Warrant (US W-suffix); warrants out of Stock scope
 RMDX,STO,0.98,Official Nasdaq Nordic Stockholm search and Spotlight search do not return an active exact Stockholm share while the current NGM company directory exposes the Railway Metrics and Dynamics company profile without an active primary symbol for this ticker; the remaining STO core row is stale.
 RMIF,BATS,0.98,Reviewed delisted transition: US ETF delisting: Cboe BZX Form 25-NSE voluntary delisting/liquidation notice (filing 2026-08-10). Absent from live Nasdaq Trader. Row ISIN US26922B5434 matches exact_isin identity. Ticker absent from live Nasdaq Trader nasdaqlisted/otherlisted/nasdaqtraded. Evidence: cboe_form25.
