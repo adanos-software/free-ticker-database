@@ -1,16 +1,16 @@
 {
   "summary": {
-    "generated_at": "2026-11-30T19:03:51Z",
+    "generated_at": "2026-12-02T03:17:52Z",
     "dry_run": false,
     "changes_csv": "data/corporate_actions/symbol_changes.csv",
     "reference_csv": "data/masterfiles/reference.csv",
     "accepted_rows": 0,
     "dropped_predecessor_rows": 0,
-    "blocked_rows": 415,
+    "blocked_rows": 417,
     "blocked_by_status": {
       "blocked_new_symbol_collision": 5,
       "blocked_new_symbol_not_active_in_official_master": 4,
-      "blocked_old_symbol_not_unique_in_us_scope": 316,
+      "blocked_old_symbol_not_unique_in_us_scope": 318,
       "manual_cross_venue_ticker_reuse": 6,
       "manual_missing_identity_evidence": 2,
       "manual_non_us_or_unscoped_source": 56,
@@ -24,6 +24,14 @@
   "accepted": [],
   "dropped_predecessors": [],
   "blocked": [
+    {
+      "change_id": "10690e4bc1c30fef",
+      "effective_date": "2026-11-30",
+      "old_symbol": "PBK",
+      "new_symbol": "POWB",
+      "new_company_name": "Powerbank Corp",
+      "status": "blocked_old_symbol_not_unique_in_us_scope"
+    },
     {
       "change_id": "be56c608c7f84d95",
       "effective_date": "2026-11-25",
@@ -1075,6 +1083,14 @@
       "old_symbol": "IAC",
       "new_symbol": "PPLI",
       "new_company_name": "People Inc",
+      "status": "blocked_old_symbol_not_unique_in_us_scope"
+    },
+    {
+      "change_id": "90be434b23125f7b",
+      "effective_date": "2026-06-03",
+      "old_symbol": "SUUN",
+      "new_symbol": "POWB",
+      "new_company_name": "Powerbank Corp",
       "status": "blocked_old_symbol_not_unique_in_us_scope"
     },
     {
