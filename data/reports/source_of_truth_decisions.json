@@ -1,9 +1,9 @@
 {
   "summary": {
-    "generated_at": "2026-12-02T02:52:39Z",
-    "rows": 7881,
+    "generated_at": "2026-12-02T03:45:25Z",
+    "rows": 7880,
     "outcome_totals": {
-      "accepted_source_gap": 5029,
+      "accepted_source_gap": 5028,
       "core_exclusion_candidate": 540,
       "official_fill_required": 2312
     },
@@ -20,7 +20,7 @@
       "fundlike_stock_sector_gap": 30,
       "inactive_or_legacy_identifier_gap": 17,
       "official_current_directory_absent_identifier_gap": 2,
-      "official_identifier_not_exposed_source_gap": 135,
+      "official_identifier_not_exposed_source_gap": 134,
       "official_identifier_reference_unmatched_gap": 15,
       "official_identifier_source_gap": 1,
       "official_industry_taxonomy_unavailable_gap": 402,
@@ -32,7 +32,7 @@
     },
     "field_outcomes": {
       "missing_etf_category:accepted_source_gap": 99,
-      "missing_isin_primary:accepted_source_gap": 152,
+      "missing_isin_primary:accepted_source_gap": 151,
       "missing_isin_primary:core_exclusion_candidate": 498,
       "missing_isin_primary:official_fill_required": 1,
       "missing_sector_stock:accepted_source_gap": 489,
@@ -2733,23 +2733,6 @@
       "decision_policy": "Keep the row as an explicit, review-gated source gap until the named source becomes available.",
       "next_action": "Leave metadata blank, preserve the classification, and revisit only when a stronger source is found.",
       "source_gate": "Require an exact official symbol/alias match or direct registry record before filling ISIN."
-    },
-    {
-      "field": "missing_isin_primary",
-      "target_field": "isin",
-      "listing_key": "NASDAQ::VRSA",
-      "ticker": "VRSA",
-      "exchange": "NASDAQ",
-      "asset_type": "Stock",
-      "name": "Versa Bancorp - Common Stock",
-      "gap_class": "official_identifier_not_exposed_source_gap",
-      "source_of_truth_outcome": "accepted_source_gap",
-      "core_action": "keep_in_current_scope",
-      "fill_action": "leave_blank_until_source_available",
-      "review_needed": "true",
-      "decision_policy": "Keep the row as an explicit, review-gated source gap until the named source becomes available.",
-      "next_action": "Leave metadata blank, preserve the classification, and revisit only when a stronger source is found.",
-      "source_gate": "Exact symbol/name and direct ISIN evidence; do not infer from issuer name or exchange membership."
     },
     {
       "field": "missing_isin_primary",
