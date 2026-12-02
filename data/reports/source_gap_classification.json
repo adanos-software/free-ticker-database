@@ -1,11 +1,11 @@
 {
   "summary": {
-    "generated_at": "2026-12-02T13:37:52Z",
-    "rows": 7902,
+    "generated_at": "2026-12-02T14:28:51Z",
+    "rows": 7900,
     "field_totals": {
       "missing_etf_category": 106,
       "missing_isin_primary": 651,
-      "missing_sector_stock": 570,
+      "missing_sector_stock": 568,
       "official_reference_gap": 6575
     },
     "class_totals": {
@@ -24,7 +24,7 @@
       "official_identifier_not_exposed_source_gap": 129,
       "official_identifier_reference_unmatched_gap": 15,
       "official_identifier_source_gap": 1,
-      "official_industry_taxonomy_unavailable_gap": 401,
+      "official_industry_taxonomy_unavailable_gap": 399,
       "official_product_taxonomy_unavailable_gap": 63,
       "official_reference_symbol_collision_gap": 1211,
       "official_reference_unmatched_source_gap": 5364,
@@ -48,7 +48,7 @@
       "missing_sector_stock:adr_cdr_or_depositary_sector_gap": 5,
       "missing_sector_stock:exchange_industry_source_gap": 40,
       "missing_sector_stock:fundlike_stock_sector_gap": 30,
-      "missing_sector_stock:official_industry_taxonomy_unavailable_gap": 401,
+      "missing_sector_stock:official_industry_taxonomy_unavailable_gap": 399,
       "missing_sector_stock:otc_sector_source_gap": 87,
       "missing_sector_stock:shell_or_cpc_sector_gap": 7,
       "official_reference_gap:official_reference_symbol_collision_gap": 1211,
@@ -13600,23 +13600,6 @@
     {
       "field": "missing_sector_stock",
       "target_field": "stock_sector",
-      "listing_key": "BIST::NETGL",
-      "ticker": "NETGL",
-      "exchange": "BIST",
-      "asset_type": "Stock",
-      "name": "NET GLOBAL ENDÜSTRİYEL YATIRIMLAR A.Ş.",
-      "gap_class": "official_industry_taxonomy_unavailable_gap",
-      "review_needed": "true",
-      "confidence_policy": "An implemented official venue source already covers the listing, but the residual row has no canonical stock-sector value exposed or safely mappable; keep blank until a stronger official taxonomy source appears.",
-      "recommended_next_source": "Implemented official venue source layer; residual row needs a stronger official taxonomy/detail source.",
-      "source_gate": "Keep stock_sector blank until an official taxonomy source exposes a canonical mappable industry value.",
-      "source_gap_context": "listing_key=BIST::NETGL;exchange=BIST;ticker=NETGL;asset_type=Stock;field=missing_sector_stock;target_field=stock_sector",
-      "classification_context": "gap_class=official_industry_taxonomy_unavailable_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=stock_sector;gap_class=official_industry_taxonomy_unavailable_gap"
-    },
-    {
-      "field": "missing_sector_stock",
-      "target_field": "stock_sector",
       "listing_key": "BIST::ORZAX",
       "ticker": "ORZAX",
       "exchange": "BIST",
@@ -20173,23 +20156,6 @@
       "recommended_next_source": "Implemented official venue source layer; residual row needs a stronger official taxonomy/detail source.",
       "source_gate": "Keep stock_sector blank until an official taxonomy source exposes a canonical mappable industry value.",
       "source_gap_context": "listing_key=NSE_IN::ZETWERK;exchange=NSE_IN;ticker=ZETWERK;asset_type=Stock;field=missing_sector_stock;target_field=stock_sector",
-      "classification_context": "gap_class=official_industry_taxonomy_unavailable_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=stock_sector;gap_class=official_industry_taxonomy_unavailable_gap"
-    },
-    {
-      "field": "missing_sector_stock",
-      "target_field": "stock_sector",
-      "listing_key": "NYSE::ASBH",
-      "ticker": "ASBH",
-      "exchange": "NYSE",
-      "asset_type": "Stock",
-      "name": "American Savings Bank, N.A. Common Stock",
-      "gap_class": "official_industry_taxonomy_unavailable_gap",
-      "review_needed": "true",
-      "confidence_policy": "An implemented official venue source already covers the listing, but the residual row has no canonical stock-sector value exposed or safely mappable; keep blank until a stronger official taxonomy source appears.",
-      "recommended_next_source": "Implemented official venue source layer; residual row needs a stronger official taxonomy/detail source.",
-      "source_gate": "Keep stock_sector blank until an official taxonomy source exposes a canonical mappable industry value.",
-      "source_gap_context": "listing_key=NYSE::ASBH;exchange=NYSE;ticker=ASBH;asset_type=Stock;field=missing_sector_stock;target_field=stock_sector",
       "classification_context": "gap_class=official_industry_taxonomy_unavailable_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=stock_sector;gap_class=official_industry_taxonomy_unavailable_gap"
     },

@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-02T13:37:45Z",
+    "generated_at": "2026-12-02T14:28:45Z",
     "rows": 97797,
     "csv_out": "data/reports/entry_quality.csv",
     "source_files": {
@@ -15,9 +15,9 @@
   "summary": {
     "status_counts": {
       "notice": 14,
-      "pass": 86922,
-      "source_gap": 10817,
-      "warn": 44
+      "pass": 86923,
+      "source_gap": 10815,
+      "warn": 45
     },
     "evidence_level_counts": {
       "identifier_enriched": 4602,
@@ -26,19 +26,19 @@
       "valid_isin": 4988
     },
     "severity_counts": {
-      "high": 21,
+      "high": 22,
       "low": 15,
       "medium": 24,
-      "source_gap": 11176
+      "source_gap": 11174
     },
     "issue_counts": {
       "official_reference_gap": 6575,
       "venue_missing_official_source": 3287,
       "expected_missing_primary_isin": 651,
-      "missing_stock_sector": 549,
+      "missing_stock_sector": 547,
       "missing_etf_category": 114,
       "official_name_mismatch": 24,
-      "official_isin_mismatch": 20,
+      "official_isin_mismatch": 21,
       "low_company_name_overlap": 15,
       "country_isin_mismatch": 1
     },
@@ -140,8 +140,8 @@
       },
       {
         "exchange": "NYSE",
-        "pass": 1926,
-        "source_gap": 100
+        "pass": 1927,
+        "source_gap": 99
       },
       {
         "exchange": "NSE_IN",
@@ -17571,6 +17571,24 @@
       ]
     },
     {
+      "listing_key": "TPEX::6818",
+      "ticker": "6818",
+      "exchange": "TPEX",
+      "asset_type": "Stock",
+      "quality_status": "warn",
+      "quality_score": 40,
+      "recommended_action": "review_or_backfill",
+      "issues": [
+        {
+          "issue_type": "official_isin_mismatch",
+          "severity": "high",
+          "field": "isin",
+          "value": "TW0006818008",
+          "message": "Listing ISIN disagrees with official active reference ISIN(s): TW0006818B16."
+        }
+      ]
+    },
+    {
       "listing_key": "TPEX::6879",
       "ticker": "6879",
       "exchange": "TPEX",
@@ -18498,24 +18516,6 @@
           "severity": "source_gap",
           "field": "exchange",
           "value": "XSTU",
-          "message": "Venue has no official source coverage in the current masterfile layer."
-        }
-      ]
-    },
-    {
-      "listing_key": "Munich::6MK",
-      "ticker": "6MK",
-      "exchange": "Munich",
-      "asset_type": "Stock",
-      "quality_status": "source_gap",
-      "quality_score": 90,
-      "recommended_action": "find_source_or_keep_scoped_gap",
-      "issues": [
-        {
-          "issue_type": "venue_missing_official_source",
-          "severity": "source_gap",
-          "field": "exchange",
-          "value": "Munich",
           "message": "Venue has no official source coverage in the current masterfile layer."
         }
       ]
