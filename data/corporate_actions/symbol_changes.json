@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-11-30T19:03:41Z",
+    "generated_at": "2026-12-02T03:17:45Z",
     "source_url": "https://stockanalysis.com/actions/changes/",
     "source_files": {
       "listings_csv": "data/listings.csv",
@@ -10,18 +10,18 @@
     "policy": "Secondary symbol-change feed for review only. No ticker, name, listing, or corporate-action data is applied without listing-keyed official exchange or issuer evidence."
   },
   "summary": {
-    "fetched_rows": 247,
-    "merged_history_rows": 415,
-    "review_rows": 415,
+    "fetched_rows": 248,
+    "merged_history_rows": 417,
+    "review_rows": 417,
     "match_status_counts": {
-      "new_symbol_present_old_symbol_missing": 323,
+      "new_symbol_present_old_symbol_missing": 325,
       "no_matching_listing": 16,
       "old_and_new_symbols_present": 36,
       "old_symbol_present_new_symbol_missing": 10,
       "symbol_present_only_outside_source_scope": 30
     },
     "symbol_change_workflow_queue_counts": {
-      "audit_already_reflected": 320,
+      "audit_already_reflected": 322,
       "blocked_missing_source_scope_mapping": 15,
       "blocked_out_of_scope_symbol_collision": 31,
       "document_no_dataset_match": 12,
@@ -30,10 +30,10 @@
     },
     "symbol_change_backlog": {
       "status": "listing_keyed_symbol_change_review_queue_open",
-      "rows": 415,
+      "rows": 417,
       "verified_rename_or_delisting_review_rows": 6,
       "duplicate_or_cross_listing_review_rows": 31,
-      "already_reflected_audit_rows": 320,
+      "already_reflected_audit_rows": 322,
       "out_of_scope_collision_blocked_rows": 31,
       "missing_source_scope_mapping_rows": 15,
       "no_dataset_match_documentation_rows": 12,
@@ -45,7 +45,7 @@
     "review_bucket_counts": {
       "action_required_duplicate_or_cross_listing": 31,
       "action_required_possible_rename_or_delisting": 6,
-      "already_reflected_in_scope_with_global_symbol_collision": 73,
+      "already_reflected_in_scope_with_global_symbol_collision": 75,
       "already_reflected_in_source_scope": 247,
       "hold_out_of_scope_symbol_collision": 30,
       "manual_review_due_to_out_of_scope_collision": 1,
@@ -56,7 +56,7 @@
       "P1": 37,
       "P2": 46,
       "P3": 12,
-      "P4": 320
+      "P4": 322
     },
     "review_bucket_priorities": {
       "action_required_duplicate_or_cross_listing": "P1",
@@ -69,9 +69,9 @@
       "no_dataset_match_for_source_scope": "P3"
     },
     "recency_bucket_counts": {
-      "older_than_90d": 238,
+      "older_than_90d": 239,
       "recent_30d": 43,
-      "recent_7d": 83,
+      "recent_7d": 84,
       "recent_90d": 51
     },
     "review_priority_recency_counts": {
@@ -86,15 +86,15 @@
       "P3:older_than_90d": 8,
       "P3:recent_7d": 2,
       "P3:recent_90d": 2,
-      "P4:older_than_90d": 192,
+      "P4:older_than_90d": 193,
       "P4:recent_30d": 32,
-      "P4:recent_7d": 58,
+      "P4:recent_7d": 59,
       "P4:recent_90d": 38
     },
     "workflow_queue_recency_counts": {
-      "audit_already_reflected:older_than_90d": 192,
+      "audit_already_reflected:older_than_90d": 193,
       "audit_already_reflected:recent_30d": 32,
-      "audit_already_reflected:recent_7d": 58,
+      "audit_already_reflected:recent_7d": 59,
       "audit_already_reflected:recent_90d": 38,
       "blocked_missing_source_scope_mapping:older_than_90d": 12,
       "blocked_missing_source_scope_mapping:recent_30d": 1,
@@ -116,7 +116,7 @@
       "review_verified_rename_or_delisting:recent_90d": 1
     },
     "workflow_queue_priority_counts": {
-      "audit_already_reflected:P4": 320,
+      "audit_already_reflected:P4": 322,
       "blocked_missing_source_scope_mapping:P2": 15,
       "blocked_out_of_scope_symbol_collision:P2": 31,
       "document_no_dataset_match:P3": 12,
@@ -124,7 +124,7 @@
       "review_verified_rename_or_delisting:P1": 6
     },
     "workflow_queue_scope_counts": {
-      "audit_already_reflected:global_symbol_collision_outside_source_scope": 73,
+      "audit_already_reflected:global_symbol_collision_outside_source_scope": 75,
       "audit_already_reflected:matches_within_source_scope": 247,
       "blocked_missing_source_scope_mapping:unscoped_source_hint": 15,
       "blocked_out_of_scope_symbol_collision:global_symbol_collision_outside_source_scope": 31,
@@ -133,7 +133,7 @@
       "review_verified_rename_or_delisting:matches_within_source_scope": 6
     },
     "workflow_queue_match_status_counts": {
-      "audit_already_reflected:new_symbol_present_old_symbol_missing": 320,
+      "audit_already_reflected:new_symbol_present_old_symbol_missing": 322,
       "blocked_missing_source_scope_mapping:new_symbol_present_old_symbol_missing": 3,
       "blocked_missing_source_scope_mapping:no_matching_listing": 4,
       "blocked_missing_source_scope_mapping:old_and_new_symbols_present": 5,
@@ -147,7 +147,7 @@
     "workflow_queue_source_hint_counts": {
       "audit_already_reflected": {
         "OTC": 13,
-        "US_LISTED": 307
+        "US_LISTED": 309
       },
       "blocked_missing_source_scope_mapping": {
         "missing": 15
@@ -169,7 +169,7 @@
     },
     "workflow_queue_source_confidence_counts": {
       "audit_already_reflected": {
-        "secondary_review": 320
+        "secondary_review": 322
       },
       "blocked_missing_source_scope_mapping": {
         "secondary_review": 15
@@ -189,7 +189,7 @@
     },
     "workflow_queue_issuer_name_review_counts": {
       "audit_already_reflected": {
-        "feed_name_differs_from_scoped_listing_name": 30,
+        "feed_name_differs_from_scoped_listing_name": 32,
         "feed_name_exactly_matches_scoped_listing_name": 163,
         "feed_name_partially_overlaps_scoped_listing_name": 127
       },
@@ -219,7 +219,7 @@
     },
     "workflow_queue_listing_key_review_counts": {
       "audit_already_reflected": {
-        "new_scoped_listing_key_only": 320
+        "new_scoped_listing_key_only": 322
       },
       "blocked_missing_source_scope_mapping": {
         "new_scoped_listing_key_only": 3,
@@ -243,7 +243,7 @@
     },
     "workflow_queue_review_strategy_counts": {
       "audit_already_reflected": {
-        "audit_already_reflected_no_canonical_change": 320
+        "audit_already_reflected_no_canonical_change": 322
       },
       "blocked_missing_source_scope_mapping": {
         "map_source_exchange_scope_before_symbol_review": 15
@@ -476,7 +476,7 @@
         "review_priority": "P4",
         "recency_bucket": "recent_7d",
         "exchange_scope_status": "global_symbol_collision_outside_source_scope",
-        "rows": 15,
+        "rows": 16,
         "review_strategy": "audit_already_reflected_no_canonical_change",
         "evidence_required": "audit_only_confirm_no_canonical_change_needed",
         "recommended_next_source": "Audit-only comparison against official scoped exchange evidence; no canonical change.",
@@ -539,19 +539,19 @@
       }
     ],
     "apply_eligibility_counts": {
-      "audit_only_no_apply": 320,
+      "audit_only_no_apply": 322,
       "blocked_until_exchange_scope_resolved": 46,
       "no_dataset_action_without_scope_mapping": 12,
       "requires_official_venue_confirmation": 37
     },
     "symbol_change_apply_readiness_counts": {
-      "audit_only_no_canonical_change": 320,
+      "audit_only_no_canonical_change": 322,
       "blocked_until_listing_keyed_official_symbol_change_evidence": 37,
       "blocked_until_source_exchange_scope_and_non_symbol_identity_evidence": 46,
       "document_or_ignore_until_scoped_official_dataset_match": 12
     },
     "verification_evidence_required_counts": {
-      "audit_only_confirm_no_canonical_change_needed": 320,
+      "audit_only_confirm_no_canonical_change_needed": 322,
       "official_exchange_directory_plus_listing_key_review_to_distinguish_duplicate_cross_listing_or_transition": 31,
       "official_exchange_notice_or_current_directory_showing_old_symbol_inactive_new_symbol_active_same_issuer": 6,
       "official_exchange_scope_and_non_symbol_identity_evidence_before_apply": 31,
@@ -621,19 +621,33 @@
       }
     ],
     "recommended_action_counts": {
-      "already_reflected_or_new_symbol_added_in_source_scope": 323,
+      "already_reflected_or_new_symbol_added_in_source_scope": 325,
       "do_not_apply_from_symbol_match_review_exchange_scope_first": 30,
       "ignore_or_map_exchange_scope_before_applying": 16,
       "review_duplicate_or_cross_listing_state_in_source_scope": 36,
       "review_possible_rename_or_delisting_in_source_scope": 10
     },
     "exchange_scope_status_counts": {
-      "global_symbol_collision_outside_source_scope": 104,
+      "global_symbol_collision_outside_source_scope": 106,
       "matches_within_source_scope": 296,
       "unscoped_source_hint": 15
     }
   },
   "symbol_changes": [
+    {
+      "change_id": "10690e4bc1c30fef",
+      "effective_date": "2026-11-30",
+      "old_symbol": "PBK",
+      "new_symbol": "POWB",
+      "new_company_name": "Powerbank Corp",
+      "source": "stockanalysis_symbol_changes",
+      "source_url": "https://stockanalysis.com/actions/changes/",
+      "new_symbol_url": "/stocks/powb/",
+      "source_exchange_hint": "US_LISTED",
+      "source_confidence": "secondary_review",
+      "review_needed": "true",
+      "observed_at": "2026-12-02T03:17:45Z"
+    },
     {
       "change_id": "be56c608c7f84d95",
       "effective_date": "2026-11-25",
@@ -2383,6 +2397,20 @@
       "source_confidence": "secondary_review",
       "review_needed": "true",
       "observed_at": "2026-06-10T10:22:05Z"
+    },
+    {
+      "change_id": "90be434b23125f7b",
+      "effective_date": "2026-06-03",
+      "old_symbol": "SUUN",
+      "new_symbol": "POWB",
+      "new_company_name": "Powerbank Corp",
+      "source": "stockanalysis_symbol_changes",
+      "source_url": "https://stockanalysis.com/actions/changes/",
+      "new_symbol_url": "/stocks/powb/",
+      "source_exchange_hint": "US_LISTED",
+      "source_confidence": "secondary_review",
+      "review_needed": "true",
+      "observed_at": "2026-12-02T03:17:45Z"
     },
     {
       "change_id": "809c2e3e0d7ce6ec",
