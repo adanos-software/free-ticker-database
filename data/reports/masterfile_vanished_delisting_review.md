@@ -1,17 +1,18 @@
 # Masterfile Vanished Delisting Review
-- Generated at: `2026-11-30T23:25:59Z`
+- Generated at: `2026-12-02T02:04:54Z`
 - Policy: `feed_delisting_classifier_not_direct_deletion`
-- Vanished reference rows: `1206`
-- Rotation vanished rows: `2`
-- Backlog rows: `1204`
-- Still in database: `1206`
+- Vanished reference rows: `1229`
+- Rotation vanished rows: `23`
+- Backlog rows: `1206`
+- Still in database: `1223`
 - Applied drops: `0`
 
 ## Classifier counts
 
 | Action | Rows |
 |---|---:|
-| manual_rename_vs_delisting_required | 1206 |
+| manual_rename_vs_delisting_required | 1223 |
+| not_in_database | 6 |
 
 ## Rows still in the database
 
@@ -31,7 +32,7 @@
 | B3 | BBVH12 | b3_instruments_equities | manual_rename_vs_delisting_required | backlog |
 | B3 | BULZ11 | b3_instruments_equities | manual_rename_vs_delisting_required | backlog |
 | B3 | BULZ11 | b3_listed_etfs | manual_rename_vs_delisting_required | backlog |
-| B3 | EETH11 | b3_instruments_equities | manual_rename_vs_delisting_required | rotation |
+| B3 | EETH11 | b3_instruments_equities | manual_rename_vs_delisting_required | backlog |
 | B3 | EMAE3 | b3_instruments_equities | manual_rename_vs_delisting_required | backlog |
 | B3 | EMAE4 | b3_instruments_equities | manual_rename_vs_delisting_required | backlog |
 | B3 | FICT3 | b3_instruments_equities | manual_rename_vs_delisting_required | backlog |
@@ -47,7 +48,7 @@
 | B3 | OIBR3 | b3_instruments_equities | manual_rename_vs_delisting_required | backlog |
 | B3 | OIBR4 | b3_instruments_equities | manual_rename_vs_delisting_required | backlog |
 | B3 | RAIZ4 | b3_instruments_equities | manual_rename_vs_delisting_required | backlog |
-| B3 | RAPT53 | b3_instruments_equities | manual_rename_vs_delisting_required | rotation |
+| B3 | RAPT53 | b3_instruments_equities | manual_rename_vs_delisting_required | backlog |
 | B3 | RELG11 | b3_instruments_equities | manual_rename_vs_delisting_required | backlog |
 | B3 | RPMG3 | b3_instruments_equities | manual_rename_vs_delisting_required | backlog |
 | B3 | SHOW3 | b3_instruments_equities | manual_rename_vs_delisting_required | backlog |
@@ -65,6 +66,7 @@
 | BK | KPPC | boursa_kuwait_stocks | manual_rename_vs_delisting_required | backlog |
 | BME | ECR | bme_listed_companies | manual_rename_vs_delisting_required | backlog |
 | BME | RSS | bme_security_prices_directory | manual_rename_vs_delisting_required | backlog |
+| BME | TRG | bme_listed_companies | manual_rename_vs_delisting_required | rotation |
 | BME | TRG | bme_security_prices_directory | manual_rename_vs_delisting_required | backlog |
 | BME | YNUM | bme_security_prices_directory | manual_rename_vs_delisting_required | backlog |
 | BMV | CSPXN | bmv_etf_search | manual_rename_vs_delisting_required | backlog |
@@ -942,10 +944,14 @@
 | SZSE | 200016 | szse_b_share_list | manual_rename_vs_delisting_required | backlog |
 | SZSE | 200706 | szse_b_share_list | manual_rename_vs_delisting_required | backlog |
 | TADAWUL | 9590 | tadawul_main_market_watch | manual_rename_vs_delisting_required | backlog |
+| TASE | ACRO | tase_securities_marketdata | manual_rename_vs_delisting_required | rotation |
+| TASE | AILN | tase_securities_marketdata | manual_rename_vs_delisting_required | rotation |
+| TASE | ALRPR | tase_securities_marketdata | manual_rename_vs_delisting_required | rotation |
 | TASE | GIBUI | tase_securities_marketdata | manual_rename_vs_delisting_required | backlog |
 | TASE | GIX | tase_securities_marketdata | manual_rename_vs_delisting_required | backlog |
 | TASE | LPSN | tase_securities_marketdata | manual_rename_vs_delisting_required | backlog |
 | TASE | NFTA | tase_securities_marketdata | manual_rename_vs_delisting_required | backlog |
+| TASE | PPBT | tase_securities_marketdata | manual_rename_vs_delisting_required | rotation |
 | TASE | TRAN | tase_securities_marketdata | manual_rename_vs_delisting_required | backlog |
 | TPEX | 00793B | tpex_etf_filter | manual_rename_vs_delisting_required | backlog |
 | TPEX | 00847B | tpex_etf_filter | manual_rename_vs_delisting_required | backlog |
@@ -973,21 +979,29 @@
 | TSX | BGAU | tmx_listed_issuers | manual_rename_vs_delisting_required | backlog |
 | TSX | CCOM.B | tmx_etf_screener | manual_rename_vs_delisting_required | backlog |
 | TSX | CLCH | tmx_listed_issuers | manual_rename_vs_delisting_required | backlog |
+| TSX | COPP | tmx_etf_screener | manual_rename_vs_delisting_required | rotation |
 | TSX | FBT.F | tmx_etf_screener | manual_rename_vs_delisting_required | backlog |
 | TSX | FLOT.B | tmx_etf_screener | manual_rename_vs_delisting_required | backlog |
 | TSX | FLOT.U | tmx_etf_screener | manual_rename_vs_delisting_required | backlog |
 | TSX | GIQG.B | tmx_etf_screener | manual_rename_vs_delisting_required | backlog |
+| TSX | HURA | tmx_etf_screener | manual_rename_vs_delisting_required | rotation |
 | TSX | MCYC | tmx_etf_screener | manual_rename_vs_delisting_required | backlog |
 | TSX | MDEF | tmx_etf_screener | manual_rename_vs_delisting_required | backlog |
 | TSX | MHDC | tmx_etf_screener | manual_rename_vs_delisting_required | backlog |
 | TSX | MHDU | tmx_etf_screener | manual_rename_vs_delisting_required | backlog |
+| TSX | NTGA | tmx_etf_screener | manual_rename_vs_delisting_required | rotation |
 | TSX | OLA | tmx_interlisted_companies | manual_rename_vs_delisting_required | backlog |
+| TSX | RBOT | tmx_etf_screener | manual_rename_vs_delisting_required | rotation |
+| TSX | RBOT.U | tmx_etf_screener | manual_rename_vs_delisting_required | rotation |
 | TSX | RFA | tmx_listed_issuers | manual_rename_vs_delisting_required | backlog |
 | TSX | RGQO | tmx_etf_screener | manual_rename_vs_delisting_required | backlog |
 | TSX | RQO | tmx_etf_screener | manual_rename_vs_delisting_required | backlog |
 | TSX | RUQO | tmx_etf_screener | manual_rename_vs_delisting_required | backlog |
 | TSX | RUQO.U | tmx_etf_screener | manual_rename_vs_delisting_required | backlog |
+| TSX | TBCF | tmx_etf_screener | manual_rename_vs_delisting_required | rotation |
+| TSX | TBUF.U | tmx_etf_screener | manual_rename_vs_delisting_required | rotation |
 | TSX | URC | tmx_interlisted_companies | manual_rename_vs_delisting_required | backlog |
+| TSX | VVO | tmx_etf_screener | manual_rename_vs_delisting_required | rotation |
 | TSXV | AB-H | tmx_listed_issuers | manual_rename_vs_delisting_required | backlog |
 | TSXV | ACL | tmx_listed_issuers | manual_rename_vs_delisting_required | backlog |
 | TSXV | AFCC-H | tmx_listed_issuers | manual_rename_vs_delisting_required | backlog |
@@ -1033,6 +1047,7 @@
 | TSXV | NRZ-H | tmx_listed_issuers | manual_rename_vs_delisting_required | backlog |
 | TSXV | NVRO | tmx_listed_issuers | manual_rename_vs_delisting_required | backlog |
 | TSXV | NZP | tmx_interlisted_companies | manual_rename_vs_delisting_required | backlog |
+| TSXV | ODV | tmx_interlisted_companies | manual_rename_vs_delisting_required | rotation |
 | TSXV | ODX-H | tmx_listed_issuers | manual_rename_vs_delisting_required | backlog |
 | TSXV | OGW | tmx_listed_issuers | manual_rename_vs_delisting_required | backlog |
 | TSXV | OTMC | tmx_listed_issuers | manual_rename_vs_delisting_required | backlog |
@@ -1070,6 +1085,7 @@
 | TSXV | ZKL-H | tmx_listed_issuers | manual_rename_vs_delisting_required | backlog |
 | TSXV | ZZE-H | tmx_listed_issuers | manual_rename_vs_delisting_required | backlog |
 | TWSE | 2867 | twse_listed_companies | manual_rename_vs_delisting_required | backlog |
+| VSE | MARI | vienna_listed_companies | manual_rename_vs_delisting_required | rotation |
 | WSE | HMP | newconnect_listed_companies | manual_rename_vs_delisting_required | backlog |
 | WSE | NWA | newconnect_listed_companies | manual_rename_vs_delisting_required | backlog |
 | WSE | OZE | newconnect_listed_companies | manual_rename_vs_delisting_required | backlog |
@@ -1223,10 +1239,12 @@
 | XETRA | XY6 | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | XETRA | ZPA7 | deutsche_boerse_etfs_etps | manual_rename_vs_delisting_required | backlog |
 | XETRA | ZPA7 | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
+| ZSE_ZW | OKZ | zse_zw_listed_companies | manual_rename_vs_delisting_required | rotation |
+| ZSE_ZW | TANG | zse_zw_listed_companies | manual_rename_vs_delisting_required | rotation |
 
 ## Notes
 
 - Vanished official-reference rows are classified; listings are not dropped from this report.
-- Rotation vanished rows: 2; still-in-database backlog carried: 1204.
-- Still in database: 1206; not in database: 0.
+- Rotation vanished rows: 23; still-in-database backlog carried: 1206.
+- Still in database: 1223; not in database: 6.
 - Applied drops from this classifier: 0.
