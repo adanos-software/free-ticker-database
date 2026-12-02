@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "generated_at": "2026-12-01T14:22:44Z",
-    "rows": 97774,
+    "generated_at": "2026-12-02T03:01:20Z",
+    "rows": 97795,
     "csv_out": "data/reports/entry_quality.csv",
     "source_files": {
       "listings_csv": "data/listings.csv",
@@ -15,28 +15,28 @@
   "summary": {
     "status_counts": {
       "notice": 14,
-      "pass": 86946,
-      "source_gap": 10770,
+      "pass": 86936,
+      "source_gap": 10801,
       "warn": 44
     },
     "evidence_level_counts": {
-      "identifier_enriched": 4582,
-      "official_reference": 87937,
+      "identifier_enriched": 4588,
+      "official_reference": 87948,
       "scoped_source_gap": 272,
-      "valid_isin": 4983
+      "valid_isin": 4987
     },
     "severity_counts": {
       "high": 20,
       "low": 15,
       "medium": 25,
-      "source_gap": 11105
+      "source_gap": 11157
     },
     "issue_counts": {
-      "official_reference_gap": 6550,
+      "official_reference_gap": 6560,
       "venue_missing_official_source": 3287,
-      "expected_missing_primary_isin": 630,
+      "expected_missing_primary_isin": 651,
       "missing_stock_sector": 552,
-      "missing_etf_category": 86,
+      "missing_etf_category": 107,
       "official_name_mismatch": 25,
       "official_isin_mismatch": 19,
       "low_company_name_overlap": 15,
@@ -95,6 +95,12 @@
         "pass": 55
       },
       {
+        "exchange": "TSX",
+        "pass": 2277,
+        "source_gap": 179,
+        "warn": 1
+      },
+      {
         "exchange": "NYSE ARCA",
         "pass": 2537,
         "source_gap": 171,
@@ -107,12 +113,6 @@
         "source_gap": 156,
         "warn": 2,
         "notice": 2
-      },
-      {
-        "exchange": "TSX",
-        "pass": 2279,
-        "source_gap": 156,
-        "warn": 1
       },
       {
         "exchange": "LSE",
@@ -150,9 +150,9 @@
         "source_gap": 93
       },
       {
-        "exchange": "JSE",
-        "source_gap": 89,
-        "pass": 123
+        "exchange": "TASE",
+        "pass": 711,
+        "source_gap": 90
       }
     ]
   },

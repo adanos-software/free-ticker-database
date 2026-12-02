@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-01T08:25:12Z",
+  "generated_at": "2026-12-02T02:06:28Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
-  "conflict_count": 2085,
-  "decision_rows": 6829,
+  "conflict_count": 2083,
+  "decision_rows": 6825,
   "action_counts": {
     "kept_listing_keyed_identifier": 1343,
     "proposed_clear_conflicting_identifier": 1079,
-    "quarantined_unresolved_identifier": 4407
+    "quarantined_unresolved_identifier": 4403
   },
   "cleared_rows": 0,
   "proposed_clear_rows": 1079,
-  "quarantined_rows": 4407,
+  "quarantined_rows": 4403,
   "retained_rows": 1343,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
@@ -5382,32 +5382,6 @@
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
       "evidence_status": "no_decisive_listing_keyed_evidence",
       "retained_isin": "CA3660441054"
-    },
-    {
-      "conflict_id": "9fa2ec4d95cfbb3e0c99",
-      "isin": "CA37232A1093",
-      "listing_key": "OTC::GENPF",
-      "ticker": "GENPF",
-      "exchange": "OTC",
-      "name": "Genix Pharmaceuticals Corporation",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "CA37232A1093"
-    },
-    {
-      "conflict_id": "9fa2ec4d95cfbb3e0c99",
-      "isin": "CA37232A1093",
-      "listing_key": "TSXV::GENX",
-      "ticker": "GENX",
-      "exchange": "TSXV",
-      "name": "GenixPharmaceucticals Corporation",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "CA37232A1093"
     },
     {
       "conflict_id": "ec589200bfd838fd6d65",
@@ -78143,32 +78117,6 @@
       "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
       "evidence_status": "official_exact_listing_match",
       "retained_isin": "US64828T2015"
-    },
-    {
-      "conflict_id": "274c4b6a6fae547cfcd7",
-      "isin": "US6494451031",
-      "listing_key": "FSX::QC1",
-      "ticker": "QC1",
-      "exchange": "FSX",
-      "name": "New York Community Bancorp Inc",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "US6494451031"
-    },
-    {
-      "conflict_id": "274c4b6a6fae547cfcd7",
-      "isin": "US6494451031",
-      "listing_key": "NYSE::FLG",
-      "ticker": "FLG",
-      "exchange": "NYSE",
-      "name": "Flagstar Bank, N.A.",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "US6494451031"
     },
     {
       "conflict_id": "46d34ca121c94cd09e72",
