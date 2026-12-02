@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generated_at": "2026-11-30T23:30:25Z",
+    "generated_at": "2026-12-02T02:08:29Z",
     "policy": {
       "source_authority": "Name backfill candidates require active official masterfile references for the exact ticker and exchange.",
       "no_guessing": "Names are not inferred from ticker shape, issuer peers, or secondary-only sources.",
@@ -10,10 +10,10 @@
     "supported_exchanges": [
       "ASX"
     ],
-    "rows_reviewed": 1,
-    "updates_emitted": 1,
+    "rows_reviewed": 2,
+    "updates_emitted": 2,
     "accepted_by_exchange": {
-      "ASX": 1
+      "ASX": 2
     },
     "skipped_by_exchange": {}
   },
@@ -25,6 +25,17 @@
       "asset_type": "Stock",
       "current_name": "GIB MINING LIMITED",
       "proposed_name": "Gibb River Diamonds Limited",
+      "decision": "accept",
+      "official_sources": "asx_listed_companies",
+      "supporting_sources": "asx_listed_companies"
+    },
+    {
+      "listing_key": "ASX::NAC",
+      "ticker": "NAC",
+      "exchange": "ASX",
+      "asset_type": "Stock",
+      "current_name": "NAOS Founders & Owners Company Limited",
+      "proposed_name": "Naos Ex-50 Opportunities Company Limited",
       "decision": "accept",
       "official_sources": "asx_listed_companies",
       "supporting_sources": "asx_listed_companies"
