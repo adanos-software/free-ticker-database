@@ -1,21 +1,21 @@
 {
   "summary": {
-    "active_official_reference_rows": 171963,
-    "source_specific_reference_keys": 171962,
+    "active_official_reference_rows": 171914,
+    "source_specific_reference_keys": 171913,
     "classification_counts": {
       "alternate_listing_line": 3399,
       "ambiguous_same_venue_identifier": 195,
-      "exact_identity_conflict": 12481,
-      "exact_match": 100554,
-      "missing_from_database": 45267,
-      "normalization_candidate": 1898,
-      "out_of_scope": 8168
+      "exact_identity_conflict": 12472,
+      "exact_match": 100535,
+      "missing_from_database": 45255,
+      "normalization_candidate": 1891,
+      "out_of_scope": 8166
     },
-    "coverage_credited_keys": 100554,
+    "coverage_credited_keys": 100535,
     "unclassified_rows": 0,
-    "in_scope_missing_rows": 45267,
-    "identity_conflict_rows": 12481,
-    "mapping_candidate_rows": 1898
+    "in_scope_missing_rows": 45255,
+    "identity_conflict_rows": 12472,
+    "mapping_candidate_rows": 1891
   },
   "rows": [
     {
@@ -1552419,22 +1552419,6 @@
       "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
-      "reconciliation_key": "nasdaq_listed::NASDAQ::HFSP",
-      "source_key": "nasdaq_listed",
-      "reference_key": "NASDAQ::HFSP",
-      "exchange": "NASDAQ",
-      "ticker": "HFSP",
-      "asset_types": "ETF",
-      "names": "TradersAI Large Cap Equity & Cash ETF",
-      "isins": "",
-      "reference_scopes": "exchange_directory",
-      "source_row_count": 1,
-      "classification": "exact_match",
-      "coverage_credit": "true",
-      "matched_listing_keys": "NASDAQ::HFSP",
-      "evidence": "Venue, symbol, and instrument identity match exactly."
-    },
-    {
       "reconciliation_key": "nasdaq_listed::NASDAQ::HFWA",
       "source_key": "nasdaq_listed",
       "reference_key": "NASDAQ::HFWA",
@@ -1574313,14 +1574297,14 @@
       "exchange": "NASDAQ",
       "ticker": "OPHI",
       "asset_types": "Stock",
-      "names": "CollPlant Biotechnologies Ltd. - Ordinary Shares",
+      "names": "OptiPhi Computing Ltd. - Ordinary Shares",
       "isins": "",
       "reference_scopes": "exchange_directory",
       "source_row_count": 1,
-      "classification": "exact_match",
-      "coverage_credit": "true",
+      "classification": "exact_identity_conflict",
+      "coverage_credit": "false",
       "matched_listing_keys": "NASDAQ::OPHI",
-      "evidence": "Venue, symbol, and instrument identity match exactly."
+      "evidence": "official and current names do not form one conservative identity family"
     },
     {
       "reconciliation_key": "nasdaq_listed::NASDAQ::OPI",
@@ -1578765,10 +1578749,10 @@
       "isins": "",
       "reference_scopes": "exchange_directory",
       "source_row_count": 1,
-      "classification": "missing_from_database",
-      "coverage_credit": "false",
-      "matched_listing_keys": "",
-      "evidence": "No venue-specific identity-compatible listing was found."
+      "classification": "exact_match",
+      "coverage_credit": "true",
+      "matched_listing_keys": "NASDAQ::POWB",
+      "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
       "reconciliation_key": "nasdaq_listed::NASDAQ::POWI",
@@ -1584237,10 +1584221,10 @@
       "isins": "",
       "reference_scopes": "exchange_directory",
       "source_row_count": 1,
-      "classification": "missing_from_database",
-      "coverage_credit": "false",
-      "matched_listing_keys": "",
-      "evidence": "No venue-specific identity-compatible listing was found."
+      "classification": "exact_match",
+      "coverage_credit": "true",
+      "matched_listing_keys": "NASDAQ::RMTX",
+      "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
       "reconciliation_key": "nasdaq_listed::NASDAQ::RNA",
@@ -1630035,6 +1630019,22 @@
       "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
+      "reconciliation_key": "nasdaq_other_listed::BATS::DINK",
+      "source_key": "nasdaq_other_listed",
+      "reference_key": "BATS::DINK",
+      "exchange": "BATS",
+      "ticker": "DINK",
+      "asset_types": "ETF",
+      "names": "Roundhill S&P 500 Defensive Income ETF",
+      "isins": "",
+      "reference_scopes": "exchange_directory",
+      "source_row_count": 1,
+      "classification": "exact_match",
+      "coverage_credit": "true",
+      "matched_listing_keys": "BATS::DINK",
+      "evidence": "Venue, symbol, and instrument identity match exactly."
+    },
+    {
       "reconciliation_key": "nasdaq_other_listed::BATS::DINT",
       "source_key": "nasdaq_other_listed",
       "reference_key": "BATS::DINT",
@@ -1632297,14 +1632297,14 @@
       "exchange": "BATS",
       "ticker": "FLQL",
       "asset_types": "ETF",
-      "names": "Franklin U.S. Large Cap Multifactor Index ETF",
+      "names": "Franklin Core U.S. Enhanced Equity ETF",
       "isins": "",
       "reference_scopes": "exchange_directory",
       "source_row_count": 1,
-      "classification": "exact_match",
-      "coverage_credit": "true",
+      "classification": "exact_identity_conflict",
+      "coverage_credit": "false",
       "matched_listing_keys": "BATS::FLQL",
-      "evidence": "Venue, symbol, and instrument identity match exactly."
+      "evidence": "official and current names do not form one conservative identity family"
     },
     {
       "reconciliation_key": "nasdaq_other_listed::BATS::FLQM",
@@ -1634513,22 +1634513,6 @@
       "coverage_credit": "true",
       "matched_listing_keys": "BATS::IBLY",
       "evidence": "Venue, symbol, and instrument identity match exactly."
-    },
-    {
-      "reconciliation_key": "nasdaq_other_listed::BATS::IBMO",
-      "source_key": "nasdaq_other_listed",
-      "reference_key": "BATS::IBMO",
-      "exchange": "BATS",
-      "ticker": "IBMO",
-      "asset_types": "ETF",
-      "names": "iShares iBonds Dec 2026 Term Muni Bond ETF",
-      "isins": "",
-      "reference_scopes": "exchange_directory",
-      "source_row_count": 1,
-      "classification": "out_of_scope",
-      "coverage_credit": "false",
-      "matched_listing_keys": "",
-      "evidence": "name indicates non-target instrument: bond"
     },
     {
       "reconciliation_key": "nasdaq_other_listed::BATS::IBMP",
@@ -1656851,6 +1656835,22 @@
       "evidence": "name indicates non-target instrument: structured"
     },
     {
+      "reconciliation_key": "nasdaq_other_listed::NYSE ARCA::CPQL",
+      "source_key": "nasdaq_other_listed",
+      "reference_key": "NYSE ARCA::CPQL",
+      "exchange": "NYSE ARCA",
+      "ticker": "CPQL",
+      "asset_types": "ETF",
+      "names": "Counterpoint Quantitative Large Equity ETF",
+      "isins": "",
+      "reference_scopes": "exchange_directory",
+      "source_row_count": 1,
+      "classification": "exact_match",
+      "coverage_credit": "true",
+      "matched_listing_keys": "NYSE ARCA::CPQL",
+      "evidence": "Venue, symbol, and instrument identity match exactly."
+    },
+    {
       "reconciliation_key": "nasdaq_other_listed::NYSE ARCA::CPRA",
       "source_key": "nasdaq_other_listed",
       "reference_key": "NYSE ARCA::CPRA",
@@ -1659664,6 +1659664,22 @@
       "classification": "exact_match",
       "coverage_credit": "true",
       "matched_listing_keys": "NYSE ARCA::DRES",
+      "evidence": "Venue, symbol, and instrument identity match exactly."
+    },
+    {
+      "reconciliation_key": "nasdaq_other_listed::NYSE ARCA::DRFT",
+      "source_key": "nasdaq_other_listed",
+      "reference_key": "NYSE ARCA::DRFT",
+      "exchange": "NYSE ARCA",
+      "ticker": "DRFT",
+      "asset_types": "ETF",
+      "names": "The Sector Rotation Long/Short ETF",
+      "isins": "",
+      "reference_scopes": "exchange_directory",
+      "source_row_count": 1,
+      "classification": "exact_match",
+      "coverage_credit": "true",
+      "matched_listing_keys": "NYSE ARCA::DRFT",
       "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
@@ -1667635,6 +1667651,22 @@
       "evidence": "No venue-specific identity-compatible listing was found."
     },
     {
+      "reconciliation_key": "nasdaq_other_listed::NYSE ARCA::GSEF",
+      "source_key": "nasdaq_other_listed",
+      "reference_key": "NYSE ARCA::GSEF",
+      "exchange": "NYSE ARCA",
+      "ticker": "GSEF",
+      "asset_types": "ETF",
+      "names": "GuideStone Funds Equity Index ETF",
+      "isins": "",
+      "reference_scopes": "exchange_directory",
+      "source_row_count": 1,
+      "classification": "exact_match",
+      "coverage_credit": "true",
+      "matched_listing_keys": "NYSE ARCA::GSEF",
+      "evidence": "Venue, symbol, and instrument identity match exactly."
+    },
+    {
       "reconciliation_key": "nasdaq_other_listed::NYSE ARCA::GSEU",
       "source_key": "nasdaq_other_listed",
       "reference_key": "NYSE ARCA::GSEU",
@@ -1667664,6 +1667696,22 @@
       "classification": "exact_match",
       "coverage_credit": "true",
       "matched_listing_keys": "NYSE ARCA::GSG",
+      "evidence": "Venue, symbol, and instrument identity match exactly."
+    },
+    {
+      "reconciliation_key": "nasdaq_other_listed::NYSE ARCA::GSGF",
+      "source_key": "nasdaq_other_listed",
+      "reference_key": "NYSE ARCA::GSGF",
+      "exchange": "NYSE ARCA",
+      "ticker": "GSGF",
+      "asset_types": "ETF",
+      "names": "GuideStone Funds Growth Equity Index ETF",
+      "isins": "",
+      "reference_scopes": "exchange_directory",
+      "source_row_count": 1,
+      "classification": "exact_match",
+      "coverage_credit": "true",
+      "matched_listing_keys": "NYSE ARCA::GSGF",
       "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
@@ -1667792,6 +1667840,38 @@
       "classification": "exact_match",
       "coverage_credit": "true",
       "matched_listing_keys": "NYSE ARCA::GSUI",
+      "evidence": "Venue, symbol, and instrument identity match exactly."
+    },
+    {
+      "reconciliation_key": "nasdaq_other_listed::NYSE ARCA::GSVF",
+      "source_key": "nasdaq_other_listed",
+      "reference_key": "NYSE ARCA::GSVF",
+      "exchange": "NYSE ARCA",
+      "ticker": "GSVF",
+      "asset_types": "ETF",
+      "names": "GuideStone Funds Value Equity Index ETF",
+      "isins": "",
+      "reference_scopes": "exchange_directory",
+      "source_row_count": 1,
+      "classification": "exact_match",
+      "coverage_credit": "true",
+      "matched_listing_keys": "NYSE ARCA::GSVF",
+      "evidence": "Venue, symbol, and instrument identity match exactly."
+    },
+    {
+      "reconciliation_key": "nasdaq_other_listed::NYSE ARCA::GSXF",
+      "source_key": "nasdaq_other_listed",
+      "reference_key": "NYSE ARCA::GSXF",
+      "exchange": "NYSE ARCA",
+      "ticker": "GSXF",
+      "asset_types": "ETF",
+      "names": "GuideStone Funds International Equity Index ETF",
+      "isins": "",
+      "reference_scopes": "exchange_directory",
+      "source_row_count": 1,
+      "classification": "exact_match",
+      "coverage_credit": "true",
+      "matched_listing_keys": "NYSE ARCA::GSXF",
       "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
@@ -1673593,7 +1673673,7 @@
       "exchange": "NYSE ARCA",
       "ticker": "JPMB",
       "asset_types": "ETF",
-      "names": "JPMorgan USD Emerging Markets Sovereign Bond ETF",
+      "names": "JPMorgan Active USD Emerging Markets Bond ETF",
       "isins": "",
       "reference_scopes": "exchange_directory",
       "source_row_count": 1,
@@ -1698003,22 +1698083,6 @@
       "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
-      "reconciliation_key": "nasdaq_other_listed::NYSE MKT::NG",
-      "source_key": "nasdaq_other_listed",
-      "reference_key": "NYSE MKT::NG",
-      "exchange": "NYSE MKT",
-      "ticker": "NG",
-      "asset_types": "Stock",
-      "names": "Novagold Resources Inc.",
-      "isins": "",
-      "reference_scopes": "exchange_directory",
-      "source_row_count": 1,
-      "classification": "exact_match",
-      "coverage_credit": "true",
-      "matched_listing_keys": "NYSE MKT::NG",
-      "evidence": "Venue, symbol, and instrument identity match exactly."
-    },
-    {
       "reconciliation_key": "nasdaq_other_listed::NYSE MKT::NHC",
       "source_key": "nasdaq_other_listed",
       "reference_key": "NYSE MKT::NHC",
@@ -1700864,22 +1700928,6 @@
       "classification": "exact_match",
       "coverage_credit": "true",
       "matched_listing_keys": "NYSE::AERO",
-      "evidence": "Venue, symbol, and instrument identity match exactly."
-    },
-    {
-      "reconciliation_key": "nasdaq_other_listed::NYSE::AES",
-      "source_key": "nasdaq_other_listed",
-      "reference_key": "NYSE::AES",
-      "exchange": "NYSE",
-      "ticker": "AES",
-      "asset_types": "Stock",
-      "names": "The AES Corporation Common Stock",
-      "isins": "",
-      "reference_scopes": "exchange_directory",
-      "source_row_count": 1,
-      "classification": "exact_match",
-      "coverage_credit": "true",
-      "matched_listing_keys": "NYSE::AES",
       "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
@@ -1720787,22 +1720835,6 @@
       "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
-      "reconciliation_key": "nasdaq_other_listed::NYSE::HZO",
-      "source_key": "nasdaq_other_listed",
-      "reference_key": "NYSE::HZO",
-      "exchange": "NYSE",
-      "ticker": "HZO",
-      "asset_types": "Stock",
-      "names": "MarineMax, Inc.  (FL) Common Stock",
-      "isins": "",
-      "reference_scopes": "exchange_directory",
-      "source_row_count": 1,
-      "classification": "exact_match",
-      "coverage_credit": "true",
-      "matched_listing_keys": "NYSE::HZO",
-      "evidence": "Venue, symbol, and instrument identity match exactly."
-    },
-    {
       "reconciliation_key": "nasdaq_other_listed::NYSE::IAG",
       "source_key": "nasdaq_other_listed",
       "reference_key": "NYSE::IAG",
@@ -1728995,22 +1729027,6 @@
       "evidence": "No venue-specific identity-compatible listing was found."
     },
     {
-      "reconciliation_key": "nasdaq_other_listed::NYSE::NMZ.R",
-      "source_key": "nasdaq_other_listed",
-      "reference_key": "NYSE::NMZ.R",
-      "exchange": "NYSE",
-      "ticker": "NMZ.R",
-      "asset_types": "Stock",
-      "names": "Nuveen Municipal High Income Opportunity Fund Rights (expiring December 2, 2026) Rights",
-      "isins": "",
-      "reference_scopes": "exchange_directory",
-      "source_row_count": 1,
-      "classification": "out_of_scope",
-      "coverage_credit": "false",
-      "matched_listing_keys": "",
-      "evidence": "name indicates non-target instrument: rights"
-    },
-    {
       "reconciliation_key": "nasdaq_other_listed::NYSE::NNI",
       "source_key": "nasdaq_other_listed",
       "reference_key": "NYSE::NNI",
@@ -1731489,22 +1731505,6 @@
       "coverage_credit": "false",
       "matched_listing_keys": "",
       "evidence": "name indicates non-target instrument: preferred"
-    },
-    {
-      "reconciliation_key": "nasdaq_other_listed::NYSE::PBT",
-      "source_key": "nasdaq_other_listed",
-      "reference_key": "NYSE::PBT",
-      "exchange": "NYSE",
-      "ticker": "PBT",
-      "asset_types": "Stock",
-      "names": "Permian Basin Royalty Trust Common Stock",
-      "isins": "",
-      "reference_scopes": "exchange_directory",
-      "source_row_count": 1,
-      "classification": "exact_match",
-      "coverage_credit": "true",
-      "matched_listing_keys": "NYSE::PBT",
-      "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
       "reconciliation_key": "nasdaq_other_listed::NYSE::PCF",
@@ -1738883,22 +1738883,6 @@
       "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
-      "reconciliation_key": "nasdaq_other_listed::NYSE::SST",
-      "source_key": "nasdaq_other_listed",
-      "reference_key": "NYSE::SST",
-      "exchange": "NYSE",
-      "ticker": "SST",
-      "asset_types": "Stock",
-      "names": "System1, Inc. Class A Common Stock",
-      "isins": "",
-      "reference_scopes": "exchange_directory",
-      "source_row_count": 1,
-      "classification": "exact_match",
-      "coverage_credit": "true",
-      "matched_listing_keys": "NYSE::SST",
-      "evidence": "Venue, symbol, and instrument identity match exactly."
-    },
-    {
       "reconciliation_key": "nasdaq_other_listed::NYSE::SSTK",
       "source_key": "nasdaq_other_listed",
       "reference_key": "NYSE::SSTK",
@@ -1742817,38 +1742801,6 @@
       "coverage_credit": "true",
       "matched_listing_keys": "NYSE::VAC",
       "evidence": "Venue, symbol, and instrument identity match exactly."
-    },
-    {
-      "reconciliation_key": "nasdaq_other_listed::NYSE::VAL",
-      "source_key": "nasdaq_other_listed",
-      "reference_key": "NYSE::VAL",
-      "exchange": "NYSE",
-      "ticker": "VAL",
-      "asset_types": "Stock",
-      "names": "Valaris Limited Common Shares",
-      "isins": "",
-      "reference_scopes": "exchange_directory",
-      "source_row_count": 1,
-      "classification": "exact_match",
-      "coverage_credit": "true",
-      "matched_listing_keys": "NYSE::VAL",
-      "evidence": "Venue, symbol, and instrument identity match exactly."
-    },
-    {
-      "reconciliation_key": "nasdaq_other_listed::NYSE::VAL.W",
-      "source_key": "nasdaq_other_listed",
-      "reference_key": "NYSE::VAL.W",
-      "exchange": "NYSE",
-      "ticker": "VAL.W",
-      "asset_types": "Stock",
-      "names": "Valaris Limited Warrants",
-      "isins": "",
-      "reference_scopes": "exchange_directory",
-      "source_row_count": 1,
-      "classification": "out_of_scope",
-      "coverage_credit": "false",
-      "matched_listing_keys": "",
-      "evidence": "name indicates non-target instrument: warrants"
     },
     {
       "reconciliation_key": "nasdaq_other_listed::NYSE::VALE",
@@ -1821053,10 +1821005,10 @@
       "isins": "",
       "reference_scopes": "security_lookup_subset",
       "source_row_count": 1,
-      "classification": "exact_identity_conflict",
-      "coverage_credit": "false",
+      "classification": "exact_match",
+      "coverage_credit": "true",
       "matched_listing_keys": "OTC::CLUS",
-      "evidence": "official and current names do not form one conservative identity family"
+      "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
       "reconciliation_key": "otc_markets_security_profile::OTC::CMCXF",
@@ -2062339,22 +2062291,6 @@
       "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
-      "reconciliation_key": "sec_company_tickers_exchange::NASDAQ::AMPGZ",
-      "source_key": "sec_company_tickers_exchange",
-      "reference_key": "NASDAQ::AMPGZ",
-      "exchange": "NASDAQ",
-      "ticker": "AMPGZ",
-      "asset_types": "Stock",
-      "names": "AmpliTech Group, Inc.",
-      "isins": "",
-      "reference_scopes": "exchange_directory",
-      "source_row_count": 1,
-      "classification": "normalization_candidate",
-      "coverage_credit": "false",
-      "matched_listing_keys": "NASDAQ::AMPG",
-      "evidence": "Discovery-only candidate; requires an explicit reviewed one-to-one mapping before coverage credit."
-    },
-    {
       "reconciliation_key": "sec_company_tickers_exchange::NASDAQ::AMPH",
       "source_key": "sec_company_tickers_exchange",
       "reference_key": "NASDAQ::AMPH",
@@ -2065257,14 +2065193,14 @@
       "exchange": "NASDAQ",
       "ticker": "AVZO",
       "asset_types": "Stock",
-      "names": "Rallybio Corp",
+      "names": "Avenzo Therapeutics, Inc.",
       "isins": "",
       "reference_scopes": "exchange_directory",
       "source_row_count": 1,
-      "classification": "exact_identity_conflict",
-      "coverage_credit": "false",
+      "classification": "exact_match",
+      "coverage_credit": "true",
       "matched_listing_keys": "NASDAQ::AVZO",
-      "evidence": "official and current names do not form one conservative identity family"
+      "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
       "reconciliation_key": "sec_company_tickers_exchange::NASDAQ::AWRE",
@@ -2066435,22 +2066371,6 @@
       "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
-      "reconciliation_key": "sec_company_tickers_exchange::NASDAQ::BEATW",
-      "source_key": "sec_company_tickers_exchange",
-      "reference_key": "NASDAQ::BEATW",
-      "exchange": "NASDAQ",
-      "ticker": "BEATW",
-      "asset_types": "Stock",
-      "names": "HeartBeam, Inc.",
-      "isins": "",
-      "reference_scopes": "exchange_directory",
-      "source_row_count": 1,
-      "classification": "normalization_candidate",
-      "coverage_credit": "false",
-      "matched_listing_keys": "NASDAQ::BEAT",
-      "evidence": "Discovery-only candidate; requires an explicit reviewed one-to-one mapping before coverage credit."
-    },
-    {
       "reconciliation_key": "sec_company_tickers_exchange::NASDAQ::BEEM",
       "source_key": "sec_company_tickers_exchange",
       "reference_key": "NASDAQ::BEEM",
@@ -2066593,6 +2066513,22 @@
       "coverage_credit": "true",
       "matched_listing_keys": "NASDAQ::BFC",
       "evidence": "Venue, symbol, and instrument identity match exactly."
+    },
+    {
+      "reconciliation_key": "sec_company_tickers_exchange::NASDAQ::BFLR",
+      "source_key": "sec_company_tickers_exchange",
+      "reference_key": "NASDAQ::BFLR",
+      "exchange": "NASDAQ",
+      "ticker": "BFLR",
+      "asset_types": "Stock",
+      "names": "FingerMotion, Inc.",
+      "isins": "",
+      "reference_scopes": "exchange_directory",
+      "source_row_count": 1,
+      "classification": "normalization_candidate",
+      "coverage_credit": "false",
+      "matched_listing_keys": "NASDAQ::FNGR",
+      "evidence": "Discovery-only candidate; requires an explicit reviewed one-to-one mapping before coverage credit."
     },
     {
       "reconciliation_key": "sec_company_tickers_exchange::NASDAQ::BFRG",
@@ -2067881,7 +2067817,7 @@
       "exchange": "NASDAQ",
       "ticker": "BMMX",
       "asset_types": "Stock",
-      "names": "Black Mammoth Metals Corp",
+      "names": "Black Mammoth Metals Corp.",
       "isins": "",
       "reference_scopes": "exchange_directory",
       "source_row_count": 1,
@@ -2069089,22 +2069025,6 @@
       "coverage_credit": "true",
       "matched_listing_keys": "NASDAQ::BTBD",
       "evidence": "Venue, symbol, and instrument identity match exactly."
-    },
-    {
-      "reconciliation_key": "sec_company_tickers_exchange::NASDAQ::BTBDW",
-      "source_key": "sec_company_tickers_exchange",
-      "reference_key": "NASDAQ::BTBDW",
-      "exchange": "NASDAQ",
-      "ticker": "BTBDW",
-      "asset_types": "Stock",
-      "names": "BT Brands, Inc.",
-      "isins": "",
-      "reference_scopes": "exchange_directory",
-      "source_row_count": 1,
-      "classification": "normalization_candidate",
-      "coverage_credit": "false",
-      "matched_listing_keys": "NASDAQ::BTBD",
-      "evidence": "Discovery-only candidate; requires an explicit reviewed one-to-one mapping before coverage credit."
     },
     {
       "reconciliation_key": "sec_company_tickers_exchange::NASDAQ::BTBT",
@@ -2072659,22 +2072579,6 @@
       "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
-      "reconciliation_key": "sec_company_tickers_exchange::NASDAQ::CLGN",
-      "source_key": "sec_company_tickers_exchange",
-      "reference_key": "NASDAQ::CLGN",
-      "exchange": "NASDAQ",
-      "ticker": "CLGN",
-      "asset_types": "Stock",
-      "names": "CollPlant Biotechnologies Ltd",
-      "isins": "",
-      "reference_scopes": "exchange_directory",
-      "source_row_count": 1,
-      "classification": "missing_from_database",
-      "coverage_credit": "false",
-      "matched_listing_keys": "",
-      "evidence": "No venue-specific identity-compatible listing was found."
-    },
-    {
       "reconciliation_key": "sec_company_tickers_exchange::NASDAQ::CLIK",
       "source_key": "sec_company_tickers_exchange",
       "reference_key": "NASDAQ::CLIK",
@@ -2072937,14 +2072841,14 @@
       "exchange": "NASDAQ",
       "ticker": "CLYD",
       "asset_types": "Stock",
-      "names": "BEACON TOPCO, INC.",
+      "names": "Clywedog Therapeutics Holdings, Inc.",
       "isins": "",
       "reference_scopes": "exchange_directory",
       "source_row_count": 1,
-      "classification": "exact_identity_conflict",
-      "coverage_credit": "false",
+      "classification": "exact_match",
+      "coverage_credit": "true",
       "matched_listing_keys": "NASDAQ::CLYD",
-      "evidence": "official and current names do not form one conservative identity family"
+      "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
       "reconciliation_key": "sec_company_tickers_exchange::NASDAQ::CLYM",
@@ -2077977,14 +2077881,14 @@
       "exchange": "NASDAQ",
       "ticker": "EBMT",
       "asset_types": "Stock",
-      "names": "Eagle Bancorp Montana, Inc.",
+      "names": "Opportunity Bancorp, Inc.",
       "isins": "",
       "reference_scopes": "exchange_directory",
       "source_row_count": 1,
-      "classification": "exact_match",
-      "coverage_credit": "true",
-      "matched_listing_keys": "NASDAQ::EBMT",
-      "evidence": "Venue, symbol, and instrument identity match exactly."
+      "classification": "missing_from_database",
+      "coverage_credit": "false",
+      "matched_listing_keys": "",
+      "evidence": "No venue-specific identity-compatible listing was found."
     },
     {
       "reconciliation_key": "sec_company_tickers_exchange::NASDAQ::EBON",
@@ -2079913,14 +2079817,14 @@
       "exchange": "NASDAQ",
       "ticker": "EVRL",
       "asset_types": "Stock",
-      "names": "Melar Acquisition Corp. I/Cayman",
+      "names": "Everli Global Holdings Inc.",
       "isins": "",
       "reference_scopes": "exchange_directory",
       "source_row_count": 1,
-      "classification": "exact_identity_conflict",
-      "coverage_credit": "false",
+      "classification": "exact_match",
+      "coverage_credit": "true",
       "matched_listing_keys": "NASDAQ::EVRL",
-      "evidence": "official and current names do not form one conservative identity family"
+      "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
       "reconciliation_key": "sec_company_tickers_exchange::NASDAQ::EVRLW",
@@ -2079929,7 +2079833,7 @@
       "exchange": "NASDAQ",
       "ticker": "EVRLW",
       "asset_types": "Stock",
-      "names": "Melar Acquisition Corp. I/Cayman",
+      "names": "Everli Global Holdings Inc.",
       "isins": "",
       "reference_scopes": "exchange_directory",
       "source_row_count": 1,
@@ -2083609,7 +2083513,7 @@
       "exchange": "NASDAQ",
       "ticker": "GAIN",
       "asset_types": "Stock",
-      "names": "GLADSTONE INVESTMENT CORPORATIONDE",
+      "names": "GLADSTONE INVESTMENT CORPORATION\\DE",
       "isins": "",
       "reference_scopes": "exchange_directory",
       "source_row_count": 1,
@@ -2083625,7 +2083529,7 @@
       "exchange": "NASDAQ",
       "ticker": "GAING",
       "asset_types": "Stock",
-      "names": "GLADSTONE INVESTMENT CORPORATIONDE",
+      "names": "GLADSTONE INVESTMENT CORPORATION\\DE",
       "isins": "",
       "reference_scopes": "exchange_directory",
       "source_row_count": 1,
@@ -2083641,7 +2083545,7 @@
       "exchange": "NASDAQ",
       "ticker": "GAINI",
       "asset_types": "Stock",
-      "names": "GLADSTONE INVESTMENT CORPORATIONDE",
+      "names": "GLADSTONE INVESTMENT CORPORATION\\DE",
       "isins": "",
       "reference_scopes": "exchange_directory",
       "source_row_count": 1,
@@ -2083657,7 +2083561,7 @@
       "exchange": "NASDAQ",
       "ticker": "GAINZ",
       "asset_types": "Stock",
-      "names": "GLADSTONE INVESTMENT CORPORATIONDE",
+      "names": "GLADSTONE INVESTMENT CORPORATION\\DE",
       "isins": "",
       "reference_scopes": "exchange_directory",
       "source_row_count": 1,
@@ -2085673,7 +2085577,7 @@
       "exchange": "NASDAQ",
       "ticker": "GRDX",
       "asset_types": "Stock",
-      "names": "GridAI Technologies Corp.",
+      "names": "GridAI Power Corp.",
       "isins": "",
       "reference_scopes": "exchange_directory",
       "source_row_count": 1,
@@ -2087171,22 +2087075,6 @@
       "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
-      "reconciliation_key": "sec_company_tickers_exchange::NASDAQ::HCTI",
-      "source_key": "sec_company_tickers_exchange",
-      "reference_key": "NASDAQ::HCTI",
-      "exchange": "NASDAQ",
-      "ticker": "HCTI",
-      "asset_types": "Stock",
-      "names": "Healthcare Triangle, Inc.",
-      "isins": "",
-      "reference_scopes": "exchange_directory",
-      "source_row_count": 1,
-      "classification": "exact_match",
-      "coverage_credit": "true",
-      "matched_listing_keys": "NASDAQ::HCTI",
-      "evidence": "Venue, symbol, and instrument identity match exactly."
-    },
-    {
       "reconciliation_key": "sec_company_tickers_exchange::NASDAQ::HCWB",
       "source_key": "sec_company_tickers_exchange",
       "reference_key": "NASDAQ::HCWB",
@@ -2088321,6 +2088209,22 @@
       "coverage_credit": "true",
       "matched_listing_keys": "NASDAQ::HTO",
       "evidence": "Venue, symbol, and instrument identity match exactly."
+    },
+    {
+      "reconciliation_key": "sec_company_tickers_exchange::NASDAQ::HTOEU",
+      "source_key": "sec_company_tickers_exchange",
+      "reference_key": "NASDAQ::HTOEU",
+      "exchange": "NASDAQ",
+      "ticker": "HTOEU",
+      "asset_types": "Stock",
+      "names": "H2O AMERICA",
+      "isins": "",
+      "reference_scopes": "exchange_directory",
+      "source_row_count": 1,
+      "classification": "normalization_candidate",
+      "coverage_credit": "false",
+      "matched_listing_keys": "NASDAQ::HTO",
+      "evidence": "Discovery-only candidate; requires an explicit reviewed one-to-one mapping before coverage credit."
     },
     {
       "reconciliation_key": "sec_company_tickers_exchange::NASDAQ::HTOO",
@@ -2093347,54 +2093251,6 @@
       "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
-      "reconciliation_key": "sec_company_tickers_exchange::NASDAQ::KOYN",
-      "source_key": "sec_company_tickers_exchange",
-      "reference_key": "NASDAQ::KOYN",
-      "exchange": "NASDAQ",
-      "ticker": "KOYN",
-      "asset_types": "Stock",
-      "names": "First Digital Acquisition Corp Ltd.",
-      "isins": "",
-      "reference_scopes": "exchange_directory",
-      "source_row_count": 1,
-      "classification": "missing_from_database",
-      "coverage_credit": "false",
-      "matched_listing_keys": "",
-      "evidence": "No venue-specific identity-compatible listing was found."
-    },
-    {
-      "reconciliation_key": "sec_company_tickers_exchange::NASDAQ::KOYNU",
-      "source_key": "sec_company_tickers_exchange",
-      "reference_key": "NASDAQ::KOYNU",
-      "exchange": "NASDAQ",
-      "ticker": "KOYNU",
-      "asset_types": "Stock",
-      "names": "First Digital Acquisition Corp Ltd.",
-      "isins": "",
-      "reference_scopes": "exchange_directory",
-      "source_row_count": 1,
-      "classification": "missing_from_database",
-      "coverage_credit": "false",
-      "matched_listing_keys": "",
-      "evidence": "No venue-specific identity-compatible listing was found."
-    },
-    {
-      "reconciliation_key": "sec_company_tickers_exchange::NASDAQ::KOYNW",
-      "source_key": "sec_company_tickers_exchange",
-      "reference_key": "NASDAQ::KOYNW",
-      "exchange": "NASDAQ",
-      "ticker": "KOYNW",
-      "asset_types": "Stock",
-      "names": "First Digital Acquisition Corp Ltd.",
-      "isins": "",
-      "reference_scopes": "exchange_directory",
-      "source_row_count": 1,
-      "classification": "missing_from_database",
-      "coverage_credit": "false",
-      "matched_listing_keys": "",
-      "evidence": "No venue-specific identity-compatible listing was found."
-    },
-    {
       "reconciliation_key": "sec_company_tickers_exchange::NASDAQ::KPLT",
       "source_key": "sec_company_tickers_exchange",
       "reference_key": "NASDAQ::KPLT",
@@ -2094989,10 +2094845,10 @@
       "isins": "",
       "reference_scopes": "exchange_directory",
       "source_row_count": 1,
-      "classification": "exact_identity_conflict",
-      "coverage_credit": "false",
+      "classification": "exact_match",
+      "coverage_credit": "true",
       "matched_listing_keys": "NASDAQ::LICN",
-      "evidence": "official and current names do not form one conservative identity family"
+      "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
       "reconciliation_key": "sec_company_tickers_exchange::NASDAQ::LIDR",
@@ -2096713,14 +2096569,14 @@
       "exchange": "NASDAQ",
       "ticker": "MACI",
       "asset_types": "Stock",
-      "names": "Melar Acquisition Corp. I/Cayman",
+      "names": "Everli Global Holdings Inc.",
       "isins": "",
       "reference_scopes": "exchange_directory",
       "source_row_count": 1,
-      "classification": "exact_match",
-      "coverage_credit": "true",
-      "matched_listing_keys": "NASDAQ::MACI",
-      "evidence": "Venue, symbol, and instrument identity match exactly."
+      "classification": "missing_from_database",
+      "coverage_credit": "false",
+      "matched_listing_keys": "",
+      "evidence": "No venue-specific identity-compatible listing was found."
     },
     {
       "reconciliation_key": "sec_company_tickers_exchange::NASDAQ::MACIU",
@@ -2096729,7 +2096585,7 @@
       "exchange": "NASDAQ",
       "ticker": "MACIU",
       "asset_types": "Stock",
-      "names": "Melar Acquisition Corp. I/Cayman",
+      "names": "Everli Global Holdings Inc.",
       "isins": "",
       "reference_scopes": "exchange_directory",
       "source_row_count": 1,
@@ -2096745,7 +2096601,7 @@
       "exchange": "NASDAQ",
       "ticker": "MACIW",
       "asset_types": "Stock",
-      "names": "Melar Acquisition Corp. I/Cayman",
+      "names": "Everli Global Holdings Inc.",
       "isins": "",
       "reference_scopes": "exchange_directory",
       "source_row_count": 1,
@@ -2103235,22 +2103091,6 @@
       "evidence": "No venue-specific identity-compatible listing was found."
     },
     {
-      "reconciliation_key": "sec_company_tickers_exchange::NASDAQ::NWE",
-      "source_key": "sec_company_tickers_exchange",
-      "reference_key": "NASDAQ::NWE",
-      "exchange": "NASDAQ",
-      "ticker": "NWE",
-      "asset_types": "Stock",
-      "names": "NorthWestern Energy Group, Inc.",
-      "isins": "",
-      "reference_scopes": "exchange_directory",
-      "source_row_count": 1,
-      "classification": "exact_match",
-      "coverage_credit": "true",
-      "matched_listing_keys": "NASDAQ::NWE",
-      "evidence": "Venue, symbol, and instrument identity match exactly."
-    },
-    {
       "reconciliation_key": "sec_company_tickers_exchange::NASDAQ::NWFL",
       "source_key": "sec_company_tickers_exchange",
       "reference_key": "NASDAQ::NWFL",
@@ -2103776,6 +2103616,22 @@
       "classification": "exact_match",
       "coverage_credit": "true",
       "matched_listing_keys": "NASDAQ::OBIO",
+      "evidence": "Venue, symbol, and instrument identity match exactly."
+    },
+    {
+      "reconciliation_key": "sec_company_tickers_exchange::NASDAQ::OBMT",
+      "source_key": "sec_company_tickers_exchange",
+      "reference_key": "NASDAQ::OBMT",
+      "exchange": "NASDAQ",
+      "ticker": "OBMT",
+      "asset_types": "Stock",
+      "names": "Opportunity Bancorp, Inc.",
+      "isins": "",
+      "reference_scopes": "exchange_directory",
+      "source_row_count": 1,
+      "classification": "exact_match",
+      "coverage_credit": "true",
+      "matched_listing_keys": "NASDAQ::OBMT",
       "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
@@ -2105057,54 +2104913,6 @@
       "coverage_credit": "true",
       "matched_listing_keys": "NASDAQ::OPEN",
       "evidence": "Venue, symbol, and instrument identity match exactly."
-    },
-    {
-      "reconciliation_key": "sec_company_tickers_exchange::NASDAQ::OPENL",
-      "source_key": "sec_company_tickers_exchange",
-      "reference_key": "NASDAQ::OPENL",
-      "exchange": "NASDAQ",
-      "ticker": "OPENL",
-      "asset_types": "Stock",
-      "names": "Opendoor Technologies Inc.",
-      "isins": "",
-      "reference_scopes": "exchange_directory",
-      "source_row_count": 1,
-      "classification": "normalization_candidate",
-      "coverage_credit": "false",
-      "matched_listing_keys": "NASDAQ::OPEN",
-      "evidence": "Discovery-only candidate; requires an explicit reviewed one-to-one mapping before coverage credit."
-    },
-    {
-      "reconciliation_key": "sec_company_tickers_exchange::NASDAQ::OPENW",
-      "source_key": "sec_company_tickers_exchange",
-      "reference_key": "NASDAQ::OPENW",
-      "exchange": "NASDAQ",
-      "ticker": "OPENW",
-      "asset_types": "Stock",
-      "names": "Opendoor Technologies Inc.",
-      "isins": "",
-      "reference_scopes": "exchange_directory",
-      "source_row_count": 1,
-      "classification": "normalization_candidate",
-      "coverage_credit": "false",
-      "matched_listing_keys": "NASDAQ::OPEN",
-      "evidence": "Discovery-only candidate; requires an explicit reviewed one-to-one mapping before coverage credit."
-    },
-    {
-      "reconciliation_key": "sec_company_tickers_exchange::NASDAQ::OPENZ",
-      "source_key": "sec_company_tickers_exchange",
-      "reference_key": "NASDAQ::OPENZ",
-      "exchange": "NASDAQ",
-      "ticker": "OPENZ",
-      "asset_types": "Stock",
-      "names": "Opendoor Technologies Inc.",
-      "isins": "",
-      "reference_scopes": "exchange_directory",
-      "source_row_count": 1,
-      "classification": "normalization_candidate",
-      "coverage_credit": "false",
-      "matched_listing_keys": "NASDAQ::OPEN",
-      "evidence": "Discovery-only candidate; requires an explicit reviewed one-to-one mapping before coverage credit."
     },
     {
       "reconciliation_key": "sec_company_tickers_exchange::NASDAQ::OPHI",
@@ -2106457,14 +2106265,14 @@
       "exchange": "NASDAQ",
       "ticker": "PASG",
       "asset_types": "Stock",
-      "names": "Passage BIO, Inc.",
+      "names": "Remix Therapeutics, Inc.",
       "isins": "",
       "reference_scopes": "exchange_directory",
       "source_row_count": 1,
-      "classification": "exact_match",
-      "coverage_credit": "true",
-      "matched_listing_keys": "NASDAQ::PASG",
-      "evidence": "Venue, symbol, and instrument identity match exactly."
+      "classification": "missing_from_database",
+      "coverage_credit": "false",
+      "matched_listing_keys": "",
+      "evidence": "No venue-specific identity-compatible listing was found."
     },
     {
       "reconciliation_key": "sec_company_tickers_exchange::NASDAQ::PASW",
@@ -2106717,10 +2106525,10 @@
       "isins": "",
       "reference_scopes": "exchange_directory",
       "source_row_count": 1,
-      "classification": "exact_match",
-      "coverage_credit": "true",
-      "matched_listing_keys": "NASDAQ::PBK",
-      "evidence": "Venue, symbol, and instrument identity match exactly."
+      "classification": "missing_from_database",
+      "coverage_credit": "false",
+      "matched_listing_keys": "",
+      "evidence": "No venue-specific identity-compatible listing was found."
     },
     {
       "reconciliation_key": "sec_company_tickers_exchange::NASDAQ::PBLS",
@@ -2106896,22 +2106704,6 @@
       "classification": "exact_match",
       "coverage_credit": "true",
       "matched_listing_keys": "NASDAQ::PCLA",
-      "evidence": "Venue, symbol, and instrument identity match exactly."
-    },
-    {
-      "reconciliation_key": "sec_company_tickers_exchange::NASDAQ::PCRX",
-      "source_key": "sec_company_tickers_exchange",
-      "reference_key": "NASDAQ::PCRX",
-      "exchange": "NASDAQ",
-      "ticker": "PCRX",
-      "asset_types": "Stock",
-      "names": "Pacira BioSciences, Inc.",
-      "isins": "",
-      "reference_scopes": "exchange_directory",
-      "source_row_count": 1,
-      "classification": "exact_match",
-      "coverage_credit": "true",
-      "matched_listing_keys": "NASDAQ::PCRX",
       "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
@@ -2107923,22 +2107715,6 @@
       "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
-      "reconciliation_key": "sec_company_tickers_exchange::NASDAQ::PLCE",
-      "source_key": "sec_company_tickers_exchange",
-      "reference_key": "NASDAQ::PLCE",
-      "exchange": "NASDAQ",
-      "ticker": "PLCE",
-      "asset_types": "Stock",
-      "names": "Childrens Place, Inc.",
-      "isins": "",
-      "reference_scopes": "exchange_directory",
-      "source_row_count": 1,
-      "classification": "exact_identity_conflict",
-      "coverage_credit": "false",
-      "matched_listing_keys": "NASDAQ::PLCE",
-      "evidence": "official and current names do not form one conservative identity family"
-    },
-    {
       "reconciliation_key": "sec_company_tickers_exchange::NASDAQ::PLCI",
       "source_key": "sec_company_tickers_exchange",
       "reference_key": "NASDAQ::PLCI",
@@ -2108704,6 +2108480,22 @@
       "classification": "exact_match",
       "coverage_credit": "true",
       "matched_listing_keys": "NASDAQ::POOL",
+      "evidence": "Venue, symbol, and instrument identity match exactly."
+    },
+    {
+      "reconciliation_key": "sec_company_tickers_exchange::NASDAQ::POWB",
+      "source_key": "sec_company_tickers_exchange",
+      "reference_key": "NASDAQ::POWB",
+      "exchange": "NASDAQ",
+      "ticker": "POWB",
+      "asset_types": "Stock",
+      "names": "POWERBANK Corp",
+      "isins": "",
+      "reference_scopes": "exchange_directory",
+      "source_row_count": 1,
+      "classification": "exact_match",
+      "coverage_credit": "true",
+      "matched_listing_keys": "NASDAQ::POWB",
       "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
@@ -2109585,22 +2109377,6 @@
       "coverage_credit": "true",
       "matched_listing_keys": "NASDAQ::PTGX",
       "evidence": "Venue, symbol, and instrument identity match exactly."
-    },
-    {
-      "reconciliation_key": "sec_company_tickers_exchange::NASDAQ::PTLE",
-      "source_key": "sec_company_tickers_exchange",
-      "reference_key": "NASDAQ::PTLE",
-      "exchange": "NASDAQ",
-      "ticker": "PTLE",
-      "asset_types": "Stock",
-      "names": "PTL Ltd",
-      "isins": "",
-      "reference_scopes": "exchange_directory",
-      "source_row_count": 1,
-      "classification": "missing_from_database",
-      "coverage_credit": "false",
-      "matched_listing_keys": "",
-      "evidence": "No venue-specific identity-compatible listing was found."
     },
     {
       "reconciliation_key": "sec_company_tickers_exchange::NASDAQ::PTLO",
@@ -2112185,14 +2111961,14 @@
       "exchange": "NASDAQ",
       "ticker": "RLYB",
       "asset_types": "Stock",
-      "names": "Rallybio Corp",
+      "names": "Avenzo Therapeutics, Inc.",
       "isins": "",
       "reference_scopes": "exchange_directory",
       "source_row_count": 1,
-      "classification": "exact_match",
-      "coverage_credit": "true",
-      "matched_listing_keys": "NASDAQ::RLYB",
-      "evidence": "Venue, symbol, and instrument identity match exactly."
+      "classification": "missing_from_database",
+      "coverage_credit": "false",
+      "matched_listing_keys": "",
+      "evidence": "No venue-specific identity-compatible listing was found."
     },
     {
       "reconciliation_key": "sec_company_tickers_exchange::NASDAQ::RMBI",
@@ -2112384,6 +2112160,22 @@
       "classification": "exact_match",
       "coverage_credit": "true",
       "matched_listing_keys": "NASDAQ::RMTI",
+      "evidence": "Venue, symbol, and instrument identity match exactly."
+    },
+    {
+      "reconciliation_key": "sec_company_tickers_exchange::NASDAQ::RMTX",
+      "source_key": "sec_company_tickers_exchange",
+      "reference_key": "NASDAQ::RMTX",
+      "exchange": "NASDAQ",
+      "ticker": "RMTX",
+      "asset_types": "Stock",
+      "names": "Remix Therapeutics, Inc.",
+      "isins": "",
+      "reference_scopes": "exchange_directory",
+      "source_row_count": 1,
+      "classification": "exact_match",
+      "coverage_credit": "true",
+      "matched_listing_keys": "NASDAQ::RMTX",
       "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
@@ -2113569,22 +2113361,6 @@
       "coverage_credit": "true",
       "matched_listing_keys": "NASDAQ::SAFT",
       "evidence": "Venue, symbol, and instrument identity match exactly."
-    },
-    {
-      "reconciliation_key": "sec_company_tickers_exchange::NASDAQ::SAFX",
-      "source_key": "sec_company_tickers_exchange",
-      "reference_key": "NASDAQ::SAFX",
-      "exchange": "NASDAQ",
-      "ticker": "SAFX",
-      "asset_types": "Stock",
-      "names": "XCF Global, Inc.",
-      "isins": "",
-      "reference_scopes": "exchange_directory",
-      "source_row_count": 1,
-      "classification": "exact_identity_conflict",
-      "coverage_credit": "false",
-      "matched_listing_keys": "NASDAQ::SAFX",
-      "evidence": "official and current names do not form one conservative identity family"
     },
     {
       "reconciliation_key": "sec_company_tickers_exchange::NASDAQ::SAGT",
@@ -2117619,22 +2117395,6 @@
       "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
-      "reconciliation_key": "sec_company_tickers_exchange::NASDAQ::SSTI",
-      "source_key": "sec_company_tickers_exchange",
-      "reference_key": "NASDAQ::SSTI",
-      "exchange": "NASDAQ",
-      "ticker": "SSTI",
-      "asset_types": "Stock",
-      "names": "SOUNDTHINKING, INC.",
-      "isins": "",
-      "reference_scopes": "exchange_directory",
-      "source_row_count": 1,
-      "classification": "exact_match",
-      "coverage_credit": "true",
-      "matched_listing_keys": "NASDAQ::SSTI",
-      "evidence": "Venue, symbol, and instrument identity match exactly."
-    },
-    {
       "reconciliation_key": "sec_company_tickers_exchange::NASDAQ::SSYS",
       "source_key": "sec_company_tickers_exchange",
       "reference_key": "NASDAQ::SSYS",
@@ -2117889,22 +2117649,6 @@
       "coverage_credit": "true",
       "matched_listing_keys": "NASDAQ::STLN",
       "evidence": "Venue, symbol, and instrument identity match exactly."
-    },
-    {
-      "reconciliation_key": "sec_company_tickers_exchange::NASDAQ::STLNW",
-      "source_key": "sec_company_tickers_exchange",
-      "reference_key": "NASDAQ::STLNW",
-      "exchange": "NASDAQ",
-      "ticker": "STLNW",
-      "asset_types": "Stock",
-      "names": "Starling Oncology, Inc.",
-      "isins": "",
-      "reference_scopes": "exchange_directory",
-      "source_row_count": 1,
-      "classification": "missing_from_database",
-      "coverage_credit": "false",
-      "matched_listing_keys": "",
-      "evidence": "No venue-specific identity-compatible listing was found."
     },
     {
       "reconciliation_key": "sec_company_tickers_exchange::NASDAQ::STNE",
@@ -2123203,22 +2122947,6 @@
       "evidence": "No venue-specific identity-compatible listing was found."
     },
     {
-      "reconciliation_key": "sec_company_tickers_exchange::NASDAQ::VBNK",
-      "source_key": "sec_company_tickers_exchange",
-      "reference_key": "NASDAQ::VBNK",
-      "exchange": "NASDAQ",
-      "ticker": "VBNK",
-      "asset_types": "Stock",
-      "names": "VersaBank",
-      "isins": "",
-      "reference_scopes": "exchange_directory",
-      "source_row_count": 1,
-      "classification": "exact_match",
-      "coverage_credit": "true",
-      "matched_listing_keys": "NASDAQ::VBNK",
-      "evidence": "Venue, symbol, and instrument identity match exactly."
-    },
-    {
       "reconciliation_key": "sec_company_tickers_exchange::NASDAQ::VC",
       "source_key": "sec_company_tickers_exchange",
       "reference_key": "NASDAQ::VC",
@@ -2124657,22 +2124385,6 @@
       "coverage_credit": "false",
       "matched_listing_keys": "NASDAQ::VUZI",
       "evidence": "official and current names do not form one conservative identity family"
-    },
-    {
-      "reconciliation_key": "sec_company_tickers_exchange::NASDAQ::VVOS",
-      "source_key": "sec_company_tickers_exchange",
-      "reference_key": "NASDAQ::VVOS",
-      "exchange": "NASDAQ",
-      "ticker": "VVOS",
-      "asset_types": "Stock",
-      "names": "Vivos Therapeutics, Inc.",
-      "isins": "",
-      "reference_scopes": "exchange_directory",
-      "source_row_count": 1,
-      "classification": "exact_match",
-      "coverage_credit": "true",
-      "matched_listing_keys": "NASDAQ::VVOS",
-      "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
       "reconciliation_key": "sec_company_tickers_exchange::NASDAQ::VWAV",
@@ -2128512,22 +2128224,6 @@
       "classification": "exact_match",
       "coverage_credit": "true",
       "matched_listing_keys": "NYSE::ACEL",
-      "evidence": "Venue, symbol, and instrument identity match exactly."
-    },
-    {
-      "reconciliation_key": "sec_company_tickers_exchange::NYSE::ACH",
-      "source_key": "sec_company_tickers_exchange",
-      "reference_key": "NYSE::ACH",
-      "exchange": "NYSE",
-      "ticker": "ACH",
-      "asset_types": "Stock",
-      "names": "ACCENDRA HEALTH INC/VA/",
-      "isins": "",
-      "reference_scopes": "exchange_directory",
-      "source_row_count": 1,
-      "classification": "exact_match",
-      "coverage_credit": "true",
-      "matched_listing_keys": "NYSE::ACH",
       "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
@@ -2134801,22 +2134497,6 @@
       "coverage_credit": "true",
       "matched_listing_keys": "NYSE::BKE",
       "evidence": "Venue, symbol, and instrument identity match exactly."
-    },
-    {
-      "reconciliation_key": "sec_company_tickers_exchange::NYSE::BKH",
-      "source_key": "sec_company_tickers_exchange",
-      "reference_key": "NYSE::BKH",
-      "exchange": "NYSE",
-      "ticker": "BKH",
-      "asset_types": "Stock",
-      "names": "Bright Horizon Energy Corp",
-      "isins": "",
-      "reference_scopes": "exchange_directory",
-      "source_row_count": 1,
-      "classification": "exact_identity_conflict",
-      "coverage_credit": "false",
-      "matched_listing_keys": "NYSE::BKH",
-      "evidence": "official and current names do not form one conservative identity family"
     },
     {
       "reconciliation_key": "sec_company_tickers_exchange::NYSE::BKKT",
@@ -2151843,22 +2151523,6 @@
       "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
-      "reconciliation_key": "sec_company_tickers_exchange::NYSE::IBO",
-      "source_key": "sec_company_tickers_exchange",
-      "reference_key": "NYSE::IBO",
-      "exchange": "NYSE",
-      "ticker": "IBO",
-      "asset_types": "Stock",
-      "names": "IMPACT BIOMEDICAL INC.",
-      "isins": "",
-      "reference_scopes": "exchange_directory",
-      "source_row_count": 1,
-      "classification": "exact_match",
-      "coverage_credit": "true",
-      "matched_listing_keys": "NYSE::IBO",
-      "evidence": "Venue, symbol, and instrument identity match exactly."
-    },
-    {
       "reconciliation_key": "sec_company_tickers_exchange::NYSE::IBP",
       "source_key": "sec_company_tickers_exchange",
       "reference_key": "NYSE::IBP",
@@ -2152979,22 +2152643,6 @@
       "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
-      "reconciliation_key": "sec_company_tickers_exchange::NYSE::ITGR",
-      "source_key": "sec_company_tickers_exchange",
-      "reference_key": "NYSE::ITGR",
-      "exchange": "NYSE",
-      "ticker": "ITGR",
-      "asset_types": "Stock",
-      "names": "Integer Holdings Corp",
-      "isins": "",
-      "reference_scopes": "exchange_directory",
-      "source_row_count": 1,
-      "classification": "exact_match",
-      "coverage_credit": "true",
-      "matched_listing_keys": "NYSE::ITGR",
-      "evidence": "Venue, symbol, and instrument identity match exactly."
-    },
-    {
       "reconciliation_key": "sec_company_tickers_exchange::NYSE::ITP",
       "source_key": "sec_company_tickers_exchange",
       "reference_key": "NYSE::ITP",
@@ -2153529,7 +2153177,7 @@
       "exchange": "NYSE",
       "ticker": "JGH",
       "asset_types": "ETF",
-      "names": "Nuveen Global High Income Fund",
+      "names": "Nuveen Global Credit Income Fund",
       "isins": "",
       "reference_scopes": "exchange_directory",
       "source_row_count": 1,
@@ -2155107,22 +2154755,6 @@
       "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
-      "reconciliation_key": "sec_company_tickers_exchange::NYSE::KTF",
-      "source_key": "sec_company_tickers_exchange",
-      "reference_key": "NYSE::KTF",
-      "exchange": "NYSE",
-      "ticker": "KTF",
-      "asset_types": "ETF",
-      "names": "DWS MUNICIPAL INCOME TRUST",
-      "isins": "",
-      "reference_scopes": "exchange_directory",
-      "source_row_count": 1,
-      "classification": "missing_from_database",
-      "coverage_credit": "false",
-      "matched_listing_keys": "",
-      "evidence": "No venue-specific identity-compatible listing was found."
-    },
-    {
       "reconciliation_key": "sec_company_tickers_exchange::NYSE::KTH",
       "source_key": "sec_company_tickers_exchange",
       "reference_key": "NYSE::KTH",
@@ -2156352,22 +2155984,6 @@
       "classification": "exact_match",
       "coverage_credit": "true",
       "matched_listing_keys": "NYSE::LW",
-      "evidence": "Venue, symbol, and instrument identity match exactly."
-    },
-    {
-      "reconciliation_key": "sec_company_tickers_exchange::NYSE::LXFR",
-      "source_key": "sec_company_tickers_exchange",
-      "reference_key": "NYSE::LXFR",
-      "exchange": "NYSE",
-      "ticker": "LXFR",
-      "asset_types": "Stock",
-      "names": "LUXFER HOLDINGS PLC",
-      "isins": "",
-      "reference_scopes": "exchange_directory",
-      "source_row_count": 1,
-      "classification": "exact_match",
-      "coverage_credit": "true",
-      "matched_listing_keys": "NYSE::LXFR",
       "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
@@ -2161193,14 +2160809,14 @@
       "exchange": "NYSE",
       "ticker": "NPCT",
       "asset_types": "ETF",
-      "names": "Nuveen Core Plus Impact Fund",
+      "names": "Nuveen Credit & Impact Bond Fund",
       "isins": "",
       "reference_scopes": "exchange_directory",
       "source_row_count": 1,
-      "classification": "missing_from_database",
+      "classification": "out_of_scope",
       "coverage_credit": "false",
       "matched_listing_keys": "",
-      "evidence": "No venue-specific identity-compatible listing was found."
+      "evidence": "name indicates non-target instrument: bond"
     },
     {
       "reconciliation_key": "sec_company_tickers_exchange::NYSE::NPFD",
@@ -2166810,6 +2166426,38 @@
       "ticker": "QRED-UN",
       "asset_types": "Stock",
       "names": "QuasarEdge Acquisition Corp",
+      "isins": "",
+      "reference_scopes": "exchange_directory",
+      "source_row_count": 1,
+      "classification": "missing_from_database",
+      "coverage_credit": "false",
+      "matched_listing_keys": "",
+      "evidence": "No venue-specific identity-compatible listing was found."
+    },
+    {
+      "reconciliation_key": "sec_company_tickers_exchange::NYSE::QSPC",
+      "source_key": "sec_company_tickers_exchange",
+      "reference_key": "NYSE::QSPC",
+      "exchange": "NYSE",
+      "ticker": "QSPC",
+      "asset_types": "Stock",
+      "names": "Quantum Space, Inc.",
+      "isins": "",
+      "reference_scopes": "exchange_directory",
+      "source_row_count": 1,
+      "classification": "exact_match",
+      "coverage_credit": "true",
+      "matched_listing_keys": "NYSE::QSPC",
+      "evidence": "Venue, symbol, and instrument identity match exactly."
+    },
+    {
+      "reconciliation_key": "sec_company_tickers_exchange::NYSE::QSPC-WT",
+      "source_key": "sec_company_tickers_exchange",
+      "reference_key": "NYSE::QSPC-WT",
+      "exchange": "NYSE",
+      "ticker": "QSPC-WT",
+      "asset_types": "Stock",
+      "names": "Quantum Space, Inc.",
       "isins": "",
       "reference_scopes": "exchange_directory",
       "source_row_count": 1,
@@ -2176169,7 +2175817,7 @@
       "exchange": "NYSE",
       "ticker": "USB",
       "asset_types": "Stock",
-      "names": "US BANCORP \\DE\\",
+      "names": "US BANCORP DE",
       "isins": "",
       "reference_scopes": "exchange_directory",
       "source_row_count": 1,
@@ -2176185,7 +2175833,7 @@
       "exchange": "NYSE",
       "ticker": "USB-PA",
       "asset_types": "Stock",
-      "names": "US BANCORP \\DE\\",
+      "names": "US BANCORP DE",
       "isins": "",
       "reference_scopes": "exchange_directory",
       "source_row_count": 1,
@@ -2176201,7 +2175849,7 @@
       "exchange": "NYSE",
       "ticker": "USB-PH",
       "asset_types": "Stock",
-      "names": "US BANCORP \\DE\\",
+      "names": "US BANCORP DE",
       "isins": "",
       "reference_scopes": "exchange_directory",
       "source_row_count": 1,
@@ -2176217,7 +2175865,7 @@
       "exchange": "NYSE",
       "ticker": "USB-PP",
       "asset_types": "Stock",
-      "names": "US BANCORP \\DE\\",
+      "names": "US BANCORP DE",
       "isins": "",
       "reference_scopes": "exchange_directory",
       "source_row_count": 1,
@@ -2176233,7 +2175881,7 @@
       "exchange": "NYSE",
       "ticker": "USB-PQ",
       "asset_types": "Stock",
-      "names": "US BANCORP \\DE\\",
+      "names": "US BANCORP DE",
       "isins": "",
       "reference_scopes": "exchange_directory",
       "source_row_count": 1,
@@ -2176249,7 +2175897,7 @@
       "exchange": "NYSE",
       "ticker": "USB-PR",
       "asset_types": "Stock",
-      "names": "US BANCORP \\DE\\",
+      "names": "US BANCORP DE",
       "isins": "",
       "reference_scopes": "exchange_directory",
       "source_row_count": 1,
@@ -2176265,7 +2175913,7 @@
       "exchange": "NYSE",
       "ticker": "USB-PS",
       "asset_types": "Stock",
-      "names": "US BANCORP \\DE\\",
+      "names": "US BANCORP DE",
       "isins": "",
       "reference_scopes": "exchange_directory",
       "source_row_count": 1,
@@ -2180515,22 +2180163,6 @@
       "evidence": "No venue-specific identity-compatible listing was found."
     },
     {
-      "reconciliation_key": "sec_company_tickers_exchange::OTC::ACBM",
-      "source_key": "sec_company_tickers_exchange",
-      "reference_key": "OTC::ACBM",
-      "exchange": "OTC",
-      "ticker": "ACBM",
-      "asset_types": "Stock",
-      "names": "ACRO BIOMEDICAL CO., LTD.",
-      "isins": "",
-      "reference_scopes": "listed_companies_subset",
-      "source_row_count": 1,
-      "classification": "exact_match",
-      "coverage_credit": "true",
-      "matched_listing_keys": "OTC::ACBM",
-      "evidence": "Venue, symbol, and instrument identity match exactly."
-    },
-    {
       "reconciliation_key": "sec_company_tickers_exchange::OTC::ACCH",
       "source_key": "sec_company_tickers_exchange",
       "reference_key": "OTC::ACCH",
@@ -2180561,22 +2180193,6 @@
       "coverage_credit": "true",
       "matched_listing_keys": "OTC::ACGP",
       "evidence": "Venue, symbol, and instrument identity match exactly."
-    },
-    {
-      "reconciliation_key": "sec_company_tickers_exchange::OTC::ACLEW",
-      "source_key": "sec_company_tickers_exchange",
-      "reference_key": "OTC::ACLEW",
-      "exchange": "OTC",
-      "ticker": "ACLEW",
-      "asset_types": "Stock",
-      "names": "Aedis Energy Inc.",
-      "isins": "",
-      "reference_scopes": "listed_companies_subset",
-      "source_row_count": 1,
-      "classification": "missing_from_database",
-      "coverage_credit": "false",
-      "matched_listing_keys": "",
-      "evidence": "No venue-specific identity-compatible listing was found."
     },
     {
       "reconciliation_key": "sec_company_tickers_exchange::OTC::ACMIF",
@@ -2180705,22 +2180321,6 @@
       "coverage_credit": "false",
       "matched_listing_keys": "OTC::ADIA",
       "evidence": "official and current names do not form one conservative identity family"
-    },
-    {
-      "reconciliation_key": "sec_company_tickers_exchange::OTC::ADIS",
-      "source_key": "sec_company_tickers_exchange",
-      "reference_key": "OTC::ADIS",
-      "exchange": "OTC",
-      "ticker": "ADIS",
-      "asset_types": "Stock",
-      "names": "Aedis Energy Inc.",
-      "isins": "",
-      "reference_scopes": "listed_companies_subset",
-      "source_row_count": 1,
-      "classification": "missing_from_database",
-      "coverage_credit": "false",
-      "matched_listing_keys": "",
-      "evidence": "No venue-specific identity-compatible listing was found."
     },
     {
       "reconciliation_key": "sec_company_tickers_exchange::OTC::ADMQ",
@@ -2181811,38 +2181411,6 @@
       "evidence": "No venue-specific identity-compatible listing was found."
     },
     {
-      "reconciliation_key": "sec_company_tickers_exchange::OTC::ALEGF",
-      "source_key": "sec_company_tickers_exchange",
-      "reference_key": "OTC::ALEGF",
-      "exchange": "OTC",
-      "ticker": "ALEGF",
-      "asset_types": "Stock",
-      "names": "ALLEGRO.EU SA/ADR",
-      "isins": "",
-      "reference_scopes": "listed_companies_subset",
-      "source_row_count": 1,
-      "classification": "exact_match",
-      "coverage_credit": "true",
-      "matched_listing_keys": "OTC::ALEGF",
-      "evidence": "Venue, symbol, and instrument identity match exactly."
-    },
-    {
-      "reconciliation_key": "sec_company_tickers_exchange::OTC::ALEUY",
-      "source_key": "sec_company_tickers_exchange",
-      "reference_key": "OTC::ALEUY",
-      "exchange": "OTC",
-      "ticker": "ALEUY",
-      "asset_types": "Stock",
-      "names": "ALLEGRO.EU SA/ADR",
-      "isins": "",
-      "reference_scopes": "listed_companies_subset",
-      "source_row_count": 1,
-      "classification": "missing_from_database",
-      "coverage_credit": "false",
-      "matched_listing_keys": "",
-      "evidence": "No venue-specific identity-compatible listing was found."
-    },
-    {
       "reconciliation_key": "sec_company_tickers_exchange::OTC::ALGRF",
       "source_key": "sec_company_tickers_exchange",
       "reference_key": "OTC::ALGRF",
@@ -2182248,6 +2181816,22 @@
       "reference_key": "OTC::AMZE",
       "exchange": "OTC",
       "ticker": "AMZE",
+      "asset_types": "Stock",
+      "names": "AMAZE HOLDINGS, INC.",
+      "isins": "",
+      "reference_scopes": "listed_companies_subset",
+      "source_row_count": 1,
+      "classification": "missing_from_database",
+      "coverage_credit": "false",
+      "matched_listing_keys": "",
+      "evidence": "No venue-specific identity-compatible listing was found."
+    },
+    {
+      "reconciliation_key": "sec_company_tickers_exchange::OTC::AMZED",
+      "source_key": "sec_company_tickers_exchange",
+      "reference_key": "OTC::AMZED",
+      "exchange": "OTC",
+      "ticker": "AMZED",
       "asset_types": "Stock",
       "names": "AMAZE HOLDINGS, INC.",
       "isins": "",
@@ -2183123,6 +2182707,22 @@
       "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
+      "reconciliation_key": "sec_company_tickers_exchange::OTC::ATLMY",
+      "source_key": "sec_company_tickers_exchange",
+      "reference_key": "OTC::ATLMY",
+      "exchange": "OTC",
+      "ticker": "ATLMY",
+      "asset_types": "Stock",
+      "names": "Airtel Mobile Commerce N.V./ADR",
+      "isins": "",
+      "reference_scopes": "listed_companies_subset",
+      "source_row_count": 1,
+      "classification": "missing_from_database",
+      "coverage_credit": "false",
+      "matched_listing_keys": "",
+      "evidence": "No venue-specific identity-compatible listing was found."
+    },
+    {
       "reconciliation_key": "sec_company_tickers_exchange::OTC::ATMH",
       "source_key": "sec_company_tickers_exchange",
       "reference_key": "OTC::ATMH",
@@ -2183153,22 +2182753,6 @@
       "coverage_credit": "true",
       "matched_listing_keys": "OTC::ATROB",
       "evidence": "Venue, symbol, and instrument identity match exactly."
-    },
-    {
-      "reconciliation_key": "sec_company_tickers_exchange::OTC::ATVK",
-      "source_key": "sec_company_tickers_exchange",
-      "reference_key": "OTC::ATVK",
-      "exchange": "OTC",
-      "ticker": "ATVK",
-      "asset_types": "Stock",
-      "names": "Globaltek Ventures, Inc.",
-      "isins": "",
-      "reference_scopes": "listed_companies_subset",
-      "source_row_count": 1,
-      "classification": "exact_identity_conflict",
-      "coverage_credit": "false",
-      "matched_listing_keys": "OTC::ATVK",
-      "evidence": "official and current names do not form one conservative identity family"
     },
     {
       "reconciliation_key": "sec_company_tickers_exchange::OTC::ATXI",
@@ -2185555,22 +2185139,6 @@
       "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
-      "reconciliation_key": "sec_company_tickers_exchange::OTC::BOTX",
-      "source_key": "sec_company_tickers_exchange",
-      "reference_key": "OTC::BOTX",
-      "exchange": "OTC",
-      "ticker": "BOTX",
-      "asset_types": "Stock",
-      "names": "DATZ WORLD HOLDINGS CORP.",
-      "isins": "",
-      "reference_scopes": "listed_companies_subset",
-      "source_row_count": 1,
-      "classification": "missing_from_database",
-      "coverage_credit": "false",
-      "matched_listing_keys": "",
-      "evidence": "No venue-specific identity-compatible listing was found."
-    },
-    {
       "reconciliation_key": "sec_company_tickers_exchange::OTC::BOTY",
       "source_key": "sec_company_tickers_exchange",
       "reference_key": "OTC::BOTY",
@@ -2187699,22 +2187267,6 @@
       "evidence": "Discovery-only candidate; requires an explicit reviewed one-to-one mapping before coverage credit."
     },
     {
-      "reconciliation_key": "sec_company_tickers_exchange::OTC::CLUS",
-      "source_key": "sec_company_tickers_exchange",
-      "reference_key": "OTC::CLUS",
-      "exchange": "OTC",
-      "ticker": "CLUS",
-      "asset_types": "Stock",
-      "names": "Cluster Group Holdings Ltd Co",
-      "isins": "",
-      "reference_scopes": "listed_companies_subset",
-      "source_row_count": 1,
-      "classification": "exact_identity_conflict",
-      "coverage_credit": "false",
-      "matched_listing_keys": "OTC::CLUS",
-      "evidence": "official and current names do not form one conservative identity family"
-    },
-    {
       "reconciliation_key": "sec_company_tickers_exchange::OTC::CLVLF",
       "source_key": "sec_company_tickers_exchange",
       "reference_key": "OTC::CLVLF",
@@ -2189505,22 +2189057,6 @@
       "coverage_credit": "true",
       "matched_listing_keys": "OTC::CUEN",
       "evidence": "Venue, symbol, and instrument identity match exactly."
-    },
-    {
-      "reconciliation_key": "sec_company_tickers_exchange::OTC::CUENW",
-      "source_key": "sec_company_tickers_exchange",
-      "reference_key": "OTC::CUENW",
-      "exchange": "OTC",
-      "ticker": "CUENW",
-      "asset_types": "Stock",
-      "names": "Cuentas Inc.",
-      "isins": "",
-      "reference_scopes": "listed_companies_subset",
-      "source_row_count": 1,
-      "classification": "normalization_candidate",
-      "coverage_credit": "false",
-      "matched_listing_keys": "OTC::CUEN",
-      "evidence": "Discovery-only candidate; requires an explicit reviewed one-to-one mapping before coverage credit."
     },
     {
       "reconciliation_key": "sec_company_tickers_exchange::OTC::CULL",
@@ -2191811,22 +2191347,6 @@
       "evidence": "No venue-specific identity-compatible listing was found."
     },
     {
-      "reconciliation_key": "sec_company_tickers_exchange::OTC::ELMES",
-      "source_key": "sec_company_tickers_exchange",
-      "reference_key": "OTC::ELMES",
-      "exchange": "OTC",
-      "ticker": "ELMES",
-      "asset_types": "Stock",
-      "names": "Elme Communities",
-      "isins": "",
-      "reference_scopes": "listed_companies_subset",
-      "source_row_count": 1,
-      "classification": "missing_from_database",
-      "coverage_credit": "false",
-      "matched_listing_keys": "",
-      "evidence": "No venue-specific identity-compatible listing was found."
-    },
-    {
       "reconciliation_key": "sec_company_tickers_exchange::OTC::ELRE",
       "source_key": "sec_company_tickers_exchange",
       "reference_key": "OTC::ELRE",
@@ -2192321,22 +2191841,6 @@
       "coverage_credit": "false",
       "matched_listing_keys": "",
       "evidence": "No venue-specific identity-compatible listing was found."
-    },
-    {
-      "reconciliation_key": "sec_company_tickers_exchange::OTC::EPWKF",
-      "source_key": "sec_company_tickers_exchange",
-      "reference_key": "OTC::EPWKF",
-      "exchange": "OTC",
-      "ticker": "EPWKF",
-      "asset_types": "Stock",
-      "names": "EPWK Holdings Ltd.",
-      "isins": "",
-      "reference_scopes": "listed_companies_subset",
-      "source_row_count": 1,
-      "classification": "exact_match",
-      "coverage_credit": "true",
-      "matched_listing_keys": "OTC::EPWKF",
-      "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
       "reconciliation_key": "sec_company_tickers_exchange::OTC::EQTRF",
@@ -2196947,22 +2196451,6 @@
       "evidence": "asset type conflict: official=ETF, current=Stock"
     },
     {
-      "reconciliation_key": "sec_company_tickers_exchange::OTC::GWHT",
-      "source_key": "sec_company_tickers_exchange",
-      "reference_key": "OTC::GWHT",
-      "exchange": "OTC",
-      "ticker": "GWHT",
-      "asset_types": "Stock",
-      "names": "ESS Tech, Inc.",
-      "isins": "",
-      "reference_scopes": "listed_companies_subset",
-      "source_row_count": 1,
-      "classification": "missing_from_database",
-      "coverage_credit": "false",
-      "matched_listing_keys": "",
-      "evidence": "No venue-specific identity-compatible listing was found."
-    },
-    {
       "reconciliation_key": "sec_company_tickers_exchange::OTC::GWHTQ",
       "source_key": "sec_company_tickers_exchange",
       "reference_key": "OTC::GWHTQ",
@@ -2197313,6 +2196801,22 @@
       "coverage_credit": "true",
       "matched_listing_keys": "OTC::HCMC",
       "evidence": "Venue, symbol, and instrument identity match exactly."
+    },
+    {
+      "reconciliation_key": "sec_company_tickers_exchange::OTC::HCTI",
+      "source_key": "sec_company_tickers_exchange",
+      "reference_key": "OTC::HCTI",
+      "exchange": "OTC",
+      "ticker": "HCTI",
+      "asset_types": "Stock",
+      "names": "Healthcare Triangle, Inc.",
+      "isins": "",
+      "reference_scopes": "listed_companies_subset",
+      "source_row_count": 1,
+      "classification": "missing_from_database",
+      "coverage_credit": "false",
+      "matched_listing_keys": "",
+      "evidence": "No venue-specific identity-compatible listing was found."
     },
     {
       "reconciliation_key": "sec_company_tickers_exchange::OTC::HCTPF",
@@ -2198161,22 +2197665,6 @@
       "coverage_credit": "true",
       "matched_listing_keys": "OTC::HTHIY",
       "evidence": "Venue, symbol, and instrument identity match exactly."
-    },
-    {
-      "reconciliation_key": "sec_company_tickers_exchange::OTC::HTOWU",
-      "source_key": "sec_company_tickers_exchange",
-      "reference_key": "OTC::HTOWU",
-      "exchange": "OTC",
-      "ticker": "HTOWU",
-      "asset_types": "Stock",
-      "names": "H2O AMERICA",
-      "isins": "",
-      "reference_scopes": "listed_companies_subset",
-      "source_row_count": 1,
-      "classification": "missing_from_database",
-      "coverage_credit": "false",
-      "matched_listing_keys": "",
-      "evidence": "No venue-specific identity-compatible listing was found."
     },
     {
       "reconciliation_key": "sec_company_tickers_exchange::OTC::HUAQY",
@@ -2199075,22 +2198563,6 @@
       "evidence": "No venue-specific identity-compatible listing was found."
     },
     {
-      "reconciliation_key": "sec_company_tickers_exchange::OTC::INPOF",
-      "source_key": "sec_company_tickers_exchange",
-      "reference_key": "OTC::INPOF",
-      "exchange": "OTC",
-      "ticker": "INPOF",
-      "asset_types": "Stock",
-      "names": "InPost S.A./ADR",
-      "isins": "",
-      "reference_scopes": "listed_companies_subset",
-      "source_row_count": 1,
-      "classification": "exact_match",
-      "coverage_credit": "true",
-      "matched_listing_keys": "OTC::INPOF",
-      "evidence": "Venue, symbol, and instrument identity match exactly."
-    },
-    {
       "reconciliation_key": "sec_company_tickers_exchange::OTC::INRE",
       "source_key": "sec_company_tickers_exchange",
       "reference_key": "OTC::INRE",
@@ -2199649,54 +2199121,6 @@
       "coverage_credit": "true",
       "matched_listing_keys": "OTC::IWSH",
       "evidence": "Venue, symbol, and instrument identity match exactly."
-    },
-    {
-      "reconciliation_key": "sec_company_tickers_exchange::OTC::IXAQF",
-      "source_key": "sec_company_tickers_exchange",
-      "reference_key": "OTC::IXAQF",
-      "exchange": "OTC",
-      "ticker": "IXAQF",
-      "asset_types": "Stock",
-      "names": "IX Acquisition Corp.",
-      "isins": "",
-      "reference_scopes": "listed_companies_subset",
-      "source_row_count": 1,
-      "classification": "missing_from_database",
-      "coverage_credit": "false",
-      "matched_listing_keys": "",
-      "evidence": "No venue-specific identity-compatible listing was found."
-    },
-    {
-      "reconciliation_key": "sec_company_tickers_exchange::OTC::IXQUF",
-      "source_key": "sec_company_tickers_exchange",
-      "reference_key": "OTC::IXQUF",
-      "exchange": "OTC",
-      "ticker": "IXQUF",
-      "asset_types": "Stock",
-      "names": "IX Acquisition Corp.",
-      "isins": "",
-      "reference_scopes": "listed_companies_subset",
-      "source_row_count": 1,
-      "classification": "missing_from_database",
-      "coverage_credit": "false",
-      "matched_listing_keys": "",
-      "evidence": "No venue-specific identity-compatible listing was found."
-    },
-    {
-      "reconciliation_key": "sec_company_tickers_exchange::OTC::IXQWF",
-      "source_key": "sec_company_tickers_exchange",
-      "reference_key": "OTC::IXQWF",
-      "exchange": "OTC",
-      "ticker": "IXQWF",
-      "asset_types": "Stock",
-      "names": "IX Acquisition Corp.",
-      "isins": "",
-      "reference_scopes": "listed_companies_subset",
-      "source_row_count": 1,
-      "classification": "missing_from_database",
-      "coverage_credit": "false",
-      "matched_listing_keys": "",
-      "evidence": "No venue-specific identity-compatible listing was found."
     },
     {
       "reconciliation_key": "sec_company_tickers_exchange::OTC::JANL",
@@ -2200931,38 +2200355,6 @@
       "evidence": "official and current names do not form one conservative identity family"
     },
     {
-      "reconciliation_key": "sec_company_tickers_exchange::OTC::KRYCY",
-      "source_key": "sec_company_tickers_exchange",
-      "reference_key": "OTC::KRYCY",
-      "exchange": "OTC",
-      "ticker": "KRYCY",
-      "asset_types": "Stock",
-      "names": "KORYX COPPER INC.",
-      "isins": "",
-      "reference_scopes": "listed_companies_subset",
-      "source_row_count": 1,
-      "classification": "normalization_candidate",
-      "coverage_credit": "false",
-      "matched_listing_keys": "OTC::KRYXD|OTC::KRYXF",
-      "evidence": "Discovery-only candidate; requires an explicit reviewed one-to-one mapping before coverage credit."
-    },
-    {
-      "reconciliation_key": "sec_company_tickers_exchange::OTC::KRYXF",
-      "source_key": "sec_company_tickers_exchange",
-      "reference_key": "OTC::KRYXF",
-      "exchange": "OTC",
-      "ticker": "KRYXF",
-      "asset_types": "Stock",
-      "names": "KORYX COPPER INC.",
-      "isins": "",
-      "reference_scopes": "listed_companies_subset",
-      "source_row_count": 1,
-      "classification": "exact_match",
-      "coverage_credit": "true",
-      "matched_listing_keys": "OTC::KRYXF",
-      "evidence": "Venue, symbol, and instrument identity match exactly."
-    },
-    {
       "reconciliation_key": "sec_company_tickers_exchange::OTC::KSBI",
       "source_key": "sec_company_tickers_exchange",
       "reference_key": "OTC::KSBI",
@@ -2201648,22 +2201040,6 @@
       "classification": "exact_match",
       "coverage_credit": "true",
       "matched_listing_keys": "OTC::LINMF",
-      "evidence": "Venue, symbol, and instrument identity match exactly."
-    },
-    {
-      "reconciliation_key": "sec_company_tickers_exchange::OTC::LIPO",
-      "source_key": "sec_company_tickers_exchange",
-      "reference_key": "OTC::LIPO",
-      "exchange": "OTC",
-      "ticker": "LIPO",
-      "asset_types": "Stock",
-      "names": "LIPELLA PHARMACEUTICALS INC.",
-      "isins": "",
-      "reference_scopes": "listed_companies_subset",
-      "source_row_count": 1,
-      "classification": "exact_match",
-      "coverage_credit": "true",
-      "matched_listing_keys": "OTC::LIPO",
       "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
@@ -2203137,22 +2202513,6 @@
       "coverage_credit": "false",
       "matched_listing_keys": "OTC::MGCLY",
       "evidence": "Discovery-only candidate; requires an explicit reviewed one-to-one mapping before coverage credit."
-    },
-    {
-      "reconciliation_key": "sec_company_tickers_exchange::OTC::MGHL",
-      "source_key": "sec_company_tickers_exchange",
-      "reference_key": "OTC::MGHL",
-      "exchange": "OTC",
-      "ticker": "MGHL",
-      "asset_types": "Stock",
-      "names": "MORGAN GROUP HOLDING CO",
-      "isins": "",
-      "reference_scopes": "listed_companies_subset",
-      "source_row_count": 1,
-      "classification": "exact_match",
-      "coverage_credit": "true",
-      "matched_listing_keys": "OTC::MGHL",
-      "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
       "reconciliation_key": "sec_company_tickers_exchange::OTC::MGHTF",
@@ -2205267,22 +2204627,6 @@
       "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
-      "reconciliation_key": "sec_company_tickers_exchange::OTC::NGTFD",
-      "source_key": "sec_company_tickers_exchange",
-      "reference_key": "OTC::NGTFD",
-      "exchange": "OTC",
-      "ticker": "NGTFD",
-      "asset_types": "Stock",
-      "names": "NightFood Holdings, Inc.",
-      "isins": "",
-      "reference_scopes": "listed_companies_subset",
-      "source_row_count": 1,
-      "classification": "normalization_candidate",
-      "coverage_credit": "false",
-      "matched_listing_keys": "OTC::NGTF",
-      "evidence": "Discovery-only candidate; requires an explicit reviewed one-to-one mapping before coverage credit."
-    },
-    {
       "reconciliation_key": "sec_company_tickers_exchange::OTC::NGXXF",
       "source_key": "sec_company_tickers_exchange",
       "reference_key": "OTC::NGXXF",
@@ -2205731,22 +2205075,6 @@
       "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
-      "reconciliation_key": "sec_company_tickers_exchange::OTC::NNPEF",
-      "source_key": "sec_company_tickers_exchange",
-      "reference_key": "OTC::NNPEF",
-      "exchange": "OTC",
-      "ticker": "NNPEF",
-      "asset_types": "ETF",
-      "names": "Ninepoint Energy Fund",
-      "isins": "",
-      "reference_scopes": "listed_companies_subset",
-      "source_row_count": 1,
-      "classification": "missing_from_database",
-      "coverage_credit": "false",
-      "matched_listing_keys": "",
-      "evidence": "No venue-specific identity-compatible listing was found."
-    },
-    {
       "reconciliation_key": "sec_company_tickers_exchange::OTC::NNRGF",
       "source_key": "sec_company_tickers_exchange",
       "reference_key": "OTC::NNRGF",
@@ -2206081,22 +2205409,6 @@
       "coverage_credit": "false",
       "matched_listing_keys": "",
       "evidence": "No venue-specific identity-compatible listing was found."
-    },
-    {
-      "reconciliation_key": "sec_company_tickers_exchange::OTC::NRHI",
-      "source_key": "sec_company_tickers_exchange",
-      "reference_key": "OTC::NRHI",
-      "exchange": "OTC",
-      "ticker": "NRHI",
-      "asset_types": "Stock",
-      "names": "Natural Resource Holdings, Inc.",
-      "isins": "",
-      "reference_scopes": "listed_companies_subset",
-      "source_row_count": 1,
-      "classification": "exact_match",
-      "coverage_credit": "true",
-      "matched_listing_keys": "OTC::NRHI",
-      "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
       "reconciliation_key": "sec_company_tickers_exchange::OTC::NRIS",
@@ -2208323,22 +2207635,6 @@
       "evidence": "No venue-specific identity-compatible listing was found."
     },
     {
-      "reconciliation_key": "sec_company_tickers_exchange::OTC::PHCI",
-      "source_key": "sec_company_tickers_exchange",
-      "reference_key": "OTC::PHCI",
-      "exchange": "OTC",
-      "ticker": "PHCI",
-      "asset_types": "Stock",
-      "names": "Panamera Holdings Corp",
-      "isins": "",
-      "reference_scopes": "listed_companies_subset",
-      "source_row_count": 1,
-      "classification": "exact_match",
-      "coverage_credit": "true",
-      "matched_listing_keys": "OTC::PHCI",
-      "evidence": "Venue, symbol, and instrument identity match exactly."
-    },
-    {
       "reconciliation_key": "sec_company_tickers_exchange::OTC::PHNMF",
       "source_key": "sec_company_tickers_exchange",
       "reference_key": "OTC::PHNMF",
@@ -2208465,22 +2207761,6 @@
       "coverage_credit": "false",
       "matched_listing_keys": "",
       "evidence": "No venue-specific identity-compatible listing was found."
-    },
-    {
-      "reconciliation_key": "sec_company_tickers_exchange::OTC::PLCKF",
-      "source_key": "sec_company_tickers_exchange",
-      "reference_key": "OTC::PLCKF",
-      "exchange": "OTC",
-      "ticker": "PLCKF",
-      "asset_types": "Stock",
-      "names": "Plurilock Security Inc.",
-      "isins": "",
-      "reference_scopes": "listed_companies_subset",
-      "source_row_count": 1,
-      "classification": "exact_match",
-      "coverage_credit": "true",
-      "matched_listing_keys": "OTC::PLCKF",
-      "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
       "reconciliation_key": "sec_company_tickers_exchange::OTC::PLLMF",
@@ -2209715,22 +2208995,6 @@
       "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
-      "reconciliation_key": "sec_company_tickers_exchange::OTC::QGAI",
-      "source_key": "sec_company_tickers_exchange",
-      "reference_key": "OTC::QGAI",
-      "exchange": "OTC",
-      "ticker": "QGAI",
-      "asset_types": "Stock",
-      "names": "Quantum Genesis AI Corp.",
-      "isins": "",
-      "reference_scopes": "listed_companies_subset",
-      "source_row_count": 1,
-      "classification": "exact_match",
-      "coverage_credit": "true",
-      "matched_listing_keys": "OTC::QGAI",
-      "evidence": "Venue, symbol, and instrument identity match exactly."
-    },
-    {
       "reconciliation_key": "sec_company_tickers_exchange::OTC::QIND",
       "source_key": "sec_company_tickers_exchange",
       "reference_key": "OTC::QIND",
@@ -2210707,22 +2209971,6 @@
       "evidence": "No venue-specific identity-compatible listing was found."
     },
     {
-      "reconciliation_key": "sec_company_tickers_exchange::OTC::RITRF",
-      "source_key": "sec_company_tickers_exchange",
-      "reference_key": "OTC::RITRF",
-      "exchange": "OTC",
-      "ticker": "RITRF",
-      "asset_types": "Stock",
-      "names": "Reitar Logtech Holdings Ltd",
-      "isins": "",
-      "reference_scopes": "listed_companies_subset",
-      "source_row_count": 1,
-      "classification": "missing_from_database",
-      "coverage_credit": "false",
-      "matched_listing_keys": "",
-      "evidence": "No venue-specific identity-compatible listing was found."
-    },
-    {
       "reconciliation_key": "sec_company_tickers_exchange::OTC::RKGRY",
       "source_key": "sec_company_tickers_exchange",
       "reference_key": "OTC::RKGRY",
@@ -2211649,6 +2210897,22 @@
       "coverage_credit": "true",
       "matched_listing_keys": "OTC::SABOF",
       "evidence": "Venue, symbol, and instrument identity match exactly."
+    },
+    {
+      "reconciliation_key": "sec_company_tickers_exchange::OTC::SAFX",
+      "source_key": "sec_company_tickers_exchange",
+      "reference_key": "OTC::SAFX",
+      "exchange": "OTC",
+      "ticker": "SAFX",
+      "asset_types": "Stock",
+      "names": "XCF Global, Inc.",
+      "isins": "",
+      "reference_scopes": "listed_companies_subset",
+      "source_row_count": 1,
+      "classification": "missing_from_database",
+      "coverage_credit": "false",
+      "matched_listing_keys": "",
+      "evidence": "No venue-specific identity-compatible listing was found."
     },
     {
       "reconciliation_key": "sec_company_tickers_exchange::OTC::SAGGF",
@@ -2213075,6 +2212339,22 @@
       "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
+      "reconciliation_key": "sec_company_tickers_exchange::OTC::SHXTF",
+      "source_key": "sec_company_tickers_exchange",
+      "reference_key": "OTC::SHXTF",
+      "exchange": "OTC",
+      "ticker": "SHXTF",
+      "asset_types": "Stock",
+      "names": "Shanghai Xizhi Technology Co., Ltd./ADR",
+      "isins": "",
+      "reference_scopes": "listed_companies_subset",
+      "source_row_count": 1,
+      "classification": "missing_from_database",
+      "coverage_credit": "false",
+      "matched_listing_keys": "",
+      "evidence": "No venue-specific identity-compatible listing was found."
+    },
+    {
       "reconciliation_key": "sec_company_tickers_exchange::OTC::SIAMY",
       "source_key": "sec_company_tickers_exchange",
       "reference_key": "OTC::SIAMY",
@@ -2213841,22 +2213121,6 @@
       "coverage_credit": "true",
       "matched_listing_keys": "OTC::SNBH",
       "evidence": "Venue, symbol, and instrument identity match exactly."
-    },
-    {
-      "reconciliation_key": "sec_company_tickers_exchange::OTC::SNBRQ",
-      "source_key": "sec_company_tickers_exchange",
-      "reference_key": "OTC::SNBRQ",
-      "exchange": "OTC",
-      "ticker": "SNBRQ",
-      "asset_types": "Stock",
-      "names": "Sleep Number Corp",
-      "isins": "",
-      "reference_scopes": "listed_companies_subset",
-      "source_row_count": 1,
-      "classification": "missing_from_database",
-      "coverage_credit": "false",
-      "matched_listing_keys": "",
-      "evidence": "No venue-specific identity-compatible listing was found."
     },
     {
       "reconciliation_key": "sec_company_tickers_exchange::OTC::SNEJF",
@@ -2215248,22 +2214512,6 @@
       "classification": "exact_match",
       "coverage_credit": "true",
       "matched_listing_keys": "OTC::SUGRF",
-      "evidence": "Venue, symbol, and instrument identity match exactly."
-    },
-    {
-      "reconciliation_key": "sec_company_tickers_exchange::OTC::SUIC",
-      "source_key": "sec_company_tickers_exchange",
-      "reference_key": "OTC::SUIC",
-      "exchange": "OTC",
-      "ticker": "SUIC",
-      "asset_types": "Stock",
-      "names": "SUIC Worldwide Holdings Ltd.",
-      "isins": "",
-      "reference_scopes": "listed_companies_subset",
-      "source_row_count": 1,
-      "classification": "exact_match",
-      "coverage_credit": "true",
-      "matched_listing_keys": "OTC::SUIC",
       "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
@@ -2217139,22 +2216387,6 @@
       "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
-      "reconciliation_key": "sec_company_tickers_exchange::OTC::TORXF",
-      "source_key": "sec_company_tickers_exchange",
-      "reference_key": "OTC::TORXF",
-      "exchange": "OTC",
-      "ticker": "TORXF",
-      "asset_types": "Stock",
-      "names": "Torex Resources Inc.",
-      "isins": "",
-      "reference_scopes": "listed_companies_subset",
-      "source_row_count": 1,
-      "classification": "exact_match",
-      "coverage_credit": "true",
-      "matched_listing_keys": "OTC::TORXF",
-      "evidence": "Venue, symbol, and instrument identity match exactly."
-    },
-    {
       "reconciliation_key": "sec_company_tickers_exchange::OTC::TOYOF",
       "source_key": "sec_company_tickers_exchange",
       "reference_key": "OTC::TOYOF",
@@ -2218915,22 +2218147,6 @@
       "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
-      "reconciliation_key": "sec_company_tickers_exchange::OTC::VLTLF",
-      "source_key": "sec_company_tickers_exchange",
-      "reference_key": "OTC::VLTLF",
-      "exchange": "OTC",
-      "ticker": "VLTLF",
-      "asset_types": "Stock",
-      "names": "Volt Lithium Corp.",
-      "isins": "",
-      "reference_scopes": "listed_companies_subset",
-      "source_row_count": 1,
-      "classification": "exact_identity_conflict",
-      "coverage_credit": "false",
-      "matched_listing_keys": "OTC::VLTLF",
-      "evidence": "official and current names do not form one conservative identity family"
-    },
-    {
       "reconciliation_key": "sec_company_tickers_exchange::OTC::VMCAF",
       "source_key": "sec_company_tickers_exchange",
       "reference_key": "OTC::VMCAF",
@@ -2219386,6 +2218602,22 @@
       "ticker": "VUECF",
       "asset_types": "Stock",
       "names": "Verdera Energy Corp.",
+      "isins": "",
+      "reference_scopes": "listed_companies_subset",
+      "source_row_count": 1,
+      "classification": "missing_from_database",
+      "coverage_credit": "false",
+      "matched_listing_keys": "",
+      "evidence": "No venue-specific identity-compatible listing was found."
+    },
+    {
+      "reconciliation_key": "sec_company_tickers_exchange::OTC::VVOS",
+      "source_key": "sec_company_tickers_exchange",
+      "reference_key": "OTC::VVOS",
+      "exchange": "OTC",
+      "ticker": "VVOS",
+      "asset_types": "Stock",
+      "names": "Vivos Therapeutics, Inc.",
       "isins": "",
       "reference_scopes": "listed_companies_subset",
       "source_row_count": 1,
@@ -2220680,22 +2219912,6 @@
       "reference_key": "OTC::YHNAF",
       "exchange": "OTC",
       "ticker": "YHNAF",
-      "asset_types": "Stock",
-      "names": "YHN Acquisition I Ltd",
-      "isins": "",
-      "reference_scopes": "listed_companies_subset",
-      "source_row_count": 1,
-      "classification": "missing_from_database",
-      "coverage_credit": "false",
-      "matched_listing_keys": "",
-      "evidence": "No venue-specific identity-compatible listing was found."
-    },
-    {
-      "reconciliation_key": "sec_company_tickers_exchange::OTC::YHNRF",
-      "source_key": "sec_company_tickers_exchange",
-      "reference_key": "OTC::YHNRF",
-      "exchange": "OTC",
-      "ticker": "YHNRF",
       "asset_types": "Stock",
       "names": "YHN Acquisition I Ltd",
       "isins": "",
