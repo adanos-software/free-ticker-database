@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T23:23:21Z",
-  "rows": 172049,
+  "generated_at": "2026-12-02T02:02:14Z",
+  "rows": 172092,
   "exchanges": [
     "ADX",
     "AMS",
@@ -105,7 +105,7 @@
     "boursa_kuwait_stocks": 140,
     "bme_etf_list": 5,
     "bme_security_prices_directory": 268,
-    "bme_listed_companies": 122,
+    "bme_listed_companies": 121,
     "bmv_issuer_directory": 76,
     "bmv_stock_search": 10,
     "bmv_market_data_securities": 10,
@@ -192,32 +192,32 @@
     "szse_etf_list": 772,
     "szse_b_share_list": 36,
     "tadawul_main_market_watch": 414,
-    "tase_securities_marketdata": 531,
+    "tase_securities_marketdata": 530,
     "tase_participating_unit_search": 16,
     "tase_etf_marketdata": 471,
     "tase_foreign_etf_search": 15,
     "tpex_etf_filter": 118,
     "tpex_mainboard_daily_quotes": 896,
-    "tpex_mainboard_basic_info": 897,
-    "tpex_emerging_basic_info": 367,
+    "tpex_mainboard_basic_info": 900,
+    "tpex_emerging_basic_info": 379,
     "jpx_listed_issues": 4444,
     "jpx_tse_stock_detail": 4040,
     "tmx_listed_issuers": 3619,
-    "tmx_etf_screener": 1851,
-    "tmx_interlisted_companies": 266,
-    "twse_etf_list": 275,
+    "tmx_etf_screener": 1875,
+    "tmx_interlisted_companies": 268,
+    "twse_etf_list": 283,
     "twse_listed_companies": 1098,
     "upcom_registered_securities": 818,
     "use_ug_listed_companies": 7,
-    "vienna_listed_companies": 66,
+    "vienna_listed_companies": 65,
     "wse_listed_companies": 403,
     "newconnect_listed_companies": 347,
     "wse_etf_list": 38,
     "deutsche_boerse_etfs_etps": 3797,
     "deutsche_boerse_xetra_all_tradable_equities": 5557,
     "deutsche_boerse_listed_companies": 463,
-    "zagreb_securities_directory": 72,
-    "zse_zw_listed_companies": 26
+    "zagreb_securities_directory": 71,
+    "zse_zw_listed_companies": 24
   },
   "source_details": {
     "nasdaq_listed": {
@@ -344,23 +344,23 @@
       "official": true,
       "mode": "network",
       "rows": 3619,
-      "generated_at": "2026-11-01T13:10:30Z"
+      "generated_at": "2026-12-02T02:02:14Z"
     },
     "tmx_etf_screener": {
       "provider": "TMX",
       "reference_scope": "listed_companies_subset",
       "official": true,
       "mode": "network",
-      "rows": 1851,
-      "generated_at": "2026-11-01T13:10:30Z"
+      "rows": 1875,
+      "generated_at": "2026-12-02T02:02:14Z"
     },
     "tmx_interlisted_companies": {
       "provider": "TMX",
       "reference_scope": "interlisted_subset",
       "official": true,
       "mode": "network",
-      "rows": 266,
-      "generated_at": "2026-11-01T13:10:30Z"
+      "rows": 268,
+      "generated_at": "2026-12-02T02:02:14Z"
     },
     "euronext_equities": {
       "provider": "Euronext",
@@ -516,8 +516,8 @@
       "reference_scope": "listed_companies_subset",
       "official": true,
       "mode": "network",
-      "rows": 122,
-      "generated_at": "2026-11-01T13:10:30Z"
+      "rows": 121,
+      "generated_at": "2026-12-02T02:02:14Z"
     },
     "bme_etf_list": {
       "provider": "BME",
@@ -525,7 +525,7 @@
       "official": true,
       "mode": "network",
       "rows": 5,
-      "generated_at": "2026-11-01T13:10:30Z"
+      "generated_at": "2026-12-02T02:02:14Z"
     },
     "bme_listed_values": {
       "provider": "BME",
@@ -778,9 +778,10 @@
       "provider": "RSE",
       "reference_scope": "listed_companies_subset",
       "official": true,
-      "mode": "network",
+      "mode": "unavailable",
       "rows": 1,
-      "generated_at": "2026-11-01T13:10:30Z"
+      "generated_at": "2026-11-01T13:10:30Z",
+      "last_error": "Empty refresh result; preserved 1 existing rows"
     },
     "gse_listed_companies": {
       "provider": "GSE",
@@ -822,7 +823,7 @@
       "official": true,
       "mode": "network",
       "rows": 7,
-      "generated_at": "2026-11-01T13:10:30Z"
+      "generated_at": "2026-12-02T02:02:14Z"
     },
     "nzx_instruments": {
       "provider": "NZX",
@@ -845,8 +846,8 @@
       "reference_scope": "listed_companies_subset",
       "official": true,
       "mode": "network",
-      "rows": 26,
-      "generated_at": "2026-11-01T13:10:30Z"
+      "rows": 24,
+      "generated_at": "2026-12-02T02:02:14Z"
     },
     "bvb_shares_directory": {
       "provider": "BVB",
@@ -1068,8 +1069,8 @@
       "reference_scope": "listed_companies_subset",
       "official": true,
       "mode": "network",
-      "rows": 275,
-      "generated_at": "2026-11-01T13:10:30Z"
+      "rows": 283,
+      "generated_at": "2026-12-02T02:02:14Z"
     },
     "sse_a_share_list": {
       "provider": "SSE",
@@ -1127,23 +1128,23 @@
       "official": true,
       "mode": "network",
       "rows": 118,
-      "generated_at": "2026-11-01T13:10:30Z"
+      "generated_at": "2026-12-02T02:02:14Z"
     },
     "tpex_mainboard_basic_info": {
       "provider": "MOPS",
       "reference_scope": "listed_companies_subset",
       "official": true,
       "mode": "network",
-      "rows": 897,
-      "generated_at": "2026-11-01T13:10:30Z"
+      "rows": 900,
+      "generated_at": "2026-12-02T02:02:14Z"
     },
     "tpex_emerging_basic_info": {
       "provider": "MOPS",
       "reference_scope": "listed_companies_subset",
       "official": true,
       "mode": "network",
-      "rows": 367,
-      "generated_at": "2026-11-01T13:10:30Z"
+      "rows": 379,
+      "generated_at": "2026-12-02T02:02:14Z"
     },
     "krx_listed_companies": {
       "provider": "KRX",
@@ -1251,8 +1252,8 @@
       "reference_scope": "listed_companies_subset",
       "official": true,
       "mode": "network",
-      "rows": 531,
-      "generated_at": "2026-11-01T13:10:30Z"
+      "rows": 530,
+      "generated_at": "2026-12-02T02:02:14Z"
     },
     "tase_etf_marketdata": {
       "provider": "TASE",
@@ -1327,16 +1328,16 @@
       "reference_scope": "listed_companies_subset",
       "official": true,
       "mode": "network",
-      "rows": 66,
-      "generated_at": "2026-11-01T13:10:30Z"
+      "rows": 65,
+      "generated_at": "2026-12-02T02:02:14Z"
     },
     "zagreb_securities_directory": {
       "provider": "ZSE Croatia",
       "reference_scope": "listed_companies_subset",
       "official": true,
       "mode": "network",
-      "rows": 72,
-      "generated_at": "2026-11-01T13:10:30Z"
+      "rows": 71,
+      "generated_at": "2026-12-02T02:02:14Z"
     },
     "sec_company_tickers_exchange": {
       "provider": "SEC",
@@ -1430,7 +1431,7 @@
     "adx_market_watch": "network",
     "qse_market_watch": "network",
     "muscat_securities_companies": "network",
-    "rse_listed_companies": "network",
+    "rse_listed_companies": "unavailable",
     "gse_listed_companies": "network",
     "luse_listed_companies": "unavailable",
     "bolsa_santiago_instruments": "unavailable",
@@ -1626,6 +1627,10 @@
       "error": "Empty refresh result; preserved 383 existing rows"
     },
     {
+      "source_key": "rse_listed_companies",
+      "error": "Empty refresh result; preserved 1 existing rows"
+    },
+    {
       "source_key": "set_stock_search",
       "error": "Empty refresh result; preserved 943 existing rows"
     },
@@ -1663,50 +1668,50 @@
     }
   ],
   "last_refresh": {
-    "generated_at": "2026-11-30T23:23:21Z",
+    "generated_at": "2026-12-02T02:02:14Z",
     "selected_source_keys": [
-      "b3_instruments_equities",
-      "bme_listed_values",
+      "bme_etf_list",
+      "bme_listed_companies",
       "bolsa_santiago_instruments",
-      "bse_india_scrips",
       "cse_ma_listed_companies",
-      "hnx_listed_securities",
       "jpx_listed_issues",
-      "jse_instrument_search",
-      "krx_listed_companies",
-      "lse_company_reports",
-      "lse_instrument_directory",
-      "lse_price_explorer",
-      "ngm_market_data_equities",
-      "ngx_company_profile_directory",
       "otc_markets_stock_screener",
-      "psx_dps_symbols",
-      "set_stock_search",
-      "szse_a_share_list",
-      "tase_foreign_etf_search",
-      "upcom_registered_securities"
+      "rse_listed_companies",
+      "tase_securities_marketdata",
+      "tmx_etf_screener",
+      "tmx_interlisted_companies",
+      "tmx_listed_issuers",
+      "tpex_emerging_basic_info",
+      "tpex_etf_filter",
+      "tpex_mainboard_basic_info",
+      "twse_etf_list",
+      "upcom_registered_securities",
+      "use_ug_listed_companies",
+      "vienna_listed_companies",
+      "zagreb_securities_directory",
+      "zse_zw_listed_companies"
     ],
     "source_modes": {
-      "b3_instruments_equities": "network",
-      "bme_listed_values": "unavailable",
+      "bme_etf_list": "network",
+      "bme_listed_companies": "network",
       "bolsa_santiago_instruments": "unavailable",
-      "bse_india_scrips": "unavailable",
       "cse_ma_listed_companies": "unavailable",
-      "hnx_listed_securities": "unavailable",
       "jpx_listed_issues": "unavailable",
-      "jse_instrument_search": "cache",
-      "krx_listed_companies": "unavailable",
-      "lse_company_reports": "unavailable",
-      "lse_instrument_directory": "unavailable",
-      "lse_price_explorer": "unavailable",
-      "ngm_market_data_equities": "unavailable",
-      "ngx_company_profile_directory": "unavailable",
       "otc_markets_stock_screener": "unavailable",
-      "psx_dps_symbols": "unavailable",
-      "set_stock_search": "unavailable",
-      "szse_a_share_list": "unavailable",
-      "tase_foreign_etf_search": "unavailable",
-      "upcom_registered_securities": "unavailable"
+      "rse_listed_companies": "unavailable",
+      "tase_securities_marketdata": "network",
+      "tmx_etf_screener": "network",
+      "tmx_interlisted_companies": "network",
+      "tmx_listed_issuers": "network",
+      "tpex_emerging_basic_info": "network",
+      "tpex_etf_filter": "network",
+      "tpex_mainboard_basic_info": "network",
+      "twse_etf_list": "network",
+      "upcom_registered_securities": "unavailable",
+      "use_ug_listed_companies": "network",
+      "vienna_listed_companies": "network",
+      "zagreb_securities_directory": "network",
+      "zse_zw_listed_companies": "network"
     }
   }
 }

@@ -16,7 +16,7 @@ Rows: `23`
 | 7 | B3 | 75.53 | 489 | 0 | collision_free_supplement |
 | 8 | Euronext | 79.44 | 339 | 372 | not_in_supplement_allowlist |
 | 9 | UPCOM | 0.68 | 293 | 523 | not_in_supplement_allowlist |
-| 10 | BATS | 82.7 | 281 | 57 | not_in_supplement_allowlist |
+| 10 | BATS | 82.75 | 280 | 58 | not_in_supplement_allowlist |
 | 11 | KOSDAQ | 87.34 | 230 | 3 | not_in_supplement_allowlist |
 | 12 | PSX | 67.13 | 191 | 143 | not_in_supplement_allowlist |
 | 13 | KRX | 91.82 | 173 | 14 | not_in_supplement_allowlist |
