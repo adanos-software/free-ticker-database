@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-02T08:13:03Z",
+  "generated_at": "2026-12-03T08:12:22Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
-  "conflict_count": 2083,
-  "decision_rows": 6824,
+  "conflict_count": 2081,
+  "decision_rows": 6820,
   "action_counts": {
-    "kept_listing_keyed_identifier": 1341,
-    "proposed_clear_conflicting_identifier": 1074,
-    "quarantined_unresolved_identifier": 4409
+    "kept_listing_keyed_identifier": 1340,
+    "proposed_clear_conflicting_identifier": 1073,
+    "quarantined_unresolved_identifier": 4407
   },
   "cleared_rows": 0,
-  "proposed_clear_rows": 1074,
-  "quarantined_rows": 4409,
-  "retained_rows": 1341,
+  "proposed_clear_rows": 1073,
+  "quarantined_rows": 4407,
+  "retained_rows": 1340,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
     {
@@ -2964,32 +2964,6 @@
       "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
       "evidence_status": "official_exact_listing_match",
       "retained_isin": "BMG2108M2182"
-    },
-    {
-      "conflict_id": "11ff7bff8f37e99c4061",
-      "isin": "BMG2110F1023",
-      "listing_key": "HKEX::00834",
-      "ticker": "00834",
-      "exchange": "HKEX",
-      "name": "KANGDA FOOD",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "BMG2110F1023"
-    },
-    {
-      "conflict_id": "11ff7bff8f37e99c4061",
-      "isin": "BMG2110F1023",
-      "listing_key": "SGX::P74",
-      "ticker": "P74",
-      "exchange": "SGX",
-      "name": "Shengrong Holding Ltd",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "BMG2110F1023"
     },
     {
       "conflict_id": "641a390a15d594a3a459",
@@ -74466,32 +74440,6 @@
       "retained_isin": "US5006001011"
     },
     {
-      "conflict_id": "94845f7f7461978eb960",
-      "isin": "US5007673636",
-      "listing_key": "ADX::AGIX",
-      "ticker": "AGIX",
-      "exchange": "ADX",
-      "name": "KraneShares Public-Private AI & Technology ETF",
-      "asset_type": "ETF",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "US5007673636"
-    },
-    {
-      "conflict_id": "94845f7f7461978eb960",
-      "isin": "US5007673636",
-      "listing_key": "NASDAQ::AGIX",
-      "ticker": "AGIX",
-      "exchange": "NASDAQ",
-      "name": "KraneShares Artificial Intelligence & Technology ETF",
-      "asset_type": "ETF",
-      "action": "proposed_clear_conflicting_identifier",
-      "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "US5007673636"
-    },
-    {
       "conflict_id": "a79cf2a8803f306b1c6d",
       "isin": "US50077B2079",
       "listing_key": "FSX::WF5A",
@@ -84195,7 +84143,7 @@
       "listing_key": "NYSE::SNX",
       "ticker": "SNX",
       "exchange": "NYSE",
-      "name": "Synnex Corporation",
+      "name": "TD SYNNEX Corporation",
       "asset_type": "Stock",
       "action": "proposed_clear_conflicting_identifier",
       "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",

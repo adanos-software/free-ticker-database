@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T08:17:13Z",
+  "generated_at": "2026-12-03T08:13:44Z",
   "summary": {
     "venues": 88,
     "venue_status_counts": {
@@ -9,13 +9,13 @@
     },
     "audit_outcome_counts": {
       "denominator_missing": 19,
-      "maintain": 16,
+      "maintain": 6,
       "official_source_required": 5,
-      "refresh_required": 21,
+      "refresh_required": 31,
       "refresh_unavailable": 27
     },
     "unavailable_venues": 27,
-    "nonfresh_venues": 63,
+    "nonfresh_venues": 73,
     "denominator_missing_venues": 38,
     "promotion_ready_venues": 0
   },
@@ -31,8 +31,8 @@
       "missing_product_classes": "",
       "official_source_keys": "adx_market_watch",
       "unavailable_source_keys": "",
-      "nonfresh_source_keys": "",
-      "source_blocker_classes": "",
+      "nonfresh_source_keys": "adx_market_watch",
+      "source_blocker_classes": "stale_artifact",
       "official_denominator": 125,
       "official_matches": 95,
       "official_collisions": 30,
@@ -40,7 +40,7 @@
       "official_recall_pct": 76.0,
       "collision_adjusted_recall_pct": 100.0,
       "denominator_status": "available",
-      "audit_outcome": "maintain",
+      "audit_outcome": "refresh_required",
       "promotion_readiness": "not_applicable"
     },
     {
@@ -123,7 +123,7 @@
       "missing_product_classes": "",
       "official_source_keys": "b3_bdr_etfs|b3_instruments_equities|b3_listed_etfs",
       "unavailable_source_keys": "",
-      "nonfresh_source_keys": "b3_bdr_etfs|b3_listed_etfs",
+      "nonfresh_source_keys": "b3_bdr_etfs|b3_instruments_equities|b3_listed_etfs",
       "source_blocker_classes": "stale_artifact",
       "official_denominator": 1998,
       "official_matches": 1509,
@@ -192,8 +192,8 @@
       "missing_product_classes": "",
       "official_source_keys": "bahrain_bourse_listed_companies",
       "unavailable_source_keys": "",
-      "nonfresh_source_keys": "",
-      "source_blocker_classes": "",
+      "nonfresh_source_keys": "bahrain_bourse_listed_companies",
+      "source_blocker_classes": "stale_artifact",
       "official_denominator": 41,
       "official_matches": 31,
       "official_collisions": 9,
@@ -201,7 +201,7 @@
       "official_recall_pct": 75.61,
       "collision_adjusted_recall_pct": 96.88,
       "denominator_status": "available",
-      "audit_outcome": "maintain",
+      "audit_outcome": "refresh_required",
       "promotion_readiness": "not_applicable"
     },
     {
@@ -215,8 +215,8 @@
       "missing_product_classes": "",
       "official_source_keys": "bist_kap_mkk_listed_securities",
       "unavailable_source_keys": "",
-      "nonfresh_source_keys": "",
-      "source_blocker_classes": "",
+      "nonfresh_source_keys": "bist_kap_mkk_listed_securities",
+      "source_blocker_classes": "stale_artifact",
       "official_denominator": 663,
       "official_matches": 641,
       "official_collisions": 22,
@@ -224,7 +224,7 @@
       "official_recall_pct": 96.68,
       "collision_adjusted_recall_pct": 100.0,
       "denominator_status": "available",
-      "audit_outcome": "maintain",
+      "audit_outcome": "refresh_required",
       "promotion_readiness": "not_applicable"
     },
     {
@@ -238,8 +238,8 @@
       "missing_product_classes": "",
       "official_source_keys": "boursa_kuwait_stocks",
       "unavailable_source_keys": "",
-      "nonfresh_source_keys": "",
-      "source_blocker_classes": "",
+      "nonfresh_source_keys": "boursa_kuwait_stocks",
+      "source_blocker_classes": "stale_artifact",
       "official_denominator": 140,
       "official_matches": 112,
       "official_collisions": 28,
@@ -247,7 +247,7 @@
       "official_recall_pct": 80.0,
       "collision_adjusted_recall_pct": 100.0,
       "denominator_status": "available",
-      "audit_outcome": "maintain",
+      "audit_outcome": "refresh_required",
       "promotion_readiness": "not_applicable"
     },
     {
@@ -376,7 +376,7 @@
       "missing_product_classes": "",
       "official_source_keys": "bvb_fund_units_directory|bvb_shares_directory",
       "unavailable_source_keys": "",
-      "nonfresh_source_keys": "bvb_fund_units_directory",
+      "nonfresh_source_keys": "bvb_fund_units_directory|bvb_shares_directory",
       "source_blocker_classes": "stale_artifact",
       "official_denominator": 88,
       "official_matches": 50,
@@ -813,7 +813,7 @@
       "missing_product_classes": "",
       "official_source_keys": "idx_company_profiles|idx_listed_companies",
       "unavailable_source_keys": "",
-      "nonfresh_source_keys": "idx_listed_companies",
+      "nonfresh_source_keys": "idx_company_profiles|idx_listed_companies",
       "source_blocker_classes": "stale_artifact",
       "official_denominator": 944,
       "official_matches": 745,
@@ -905,8 +905,8 @@
       "missing_product_classes": "",
       "official_source_keys": "krx_etf_finder|krx_listed_companies",
       "unavailable_source_keys": "krx_listed_companies",
-      "nonfresh_source_keys": "krx_listed_companies",
-      "source_blocker_classes": "empty_refresh",
+      "nonfresh_source_keys": "krx_etf_finder|krx_listed_companies",
+      "source_blocker_classes": "empty_refresh|stale_artifact",
       "official_denominator": 2129,
       "official_matches": 1942,
       "official_collisions": 14,
@@ -1066,8 +1066,8 @@
       "missing_product_classes": "",
       "official_source_keys": "cboe_canada_listing_directory",
       "unavailable_source_keys": "",
-      "nonfresh_source_keys": "",
-      "source_blocker_classes": "",
+      "nonfresh_source_keys": "cboe_canada_listing_directory",
+      "source_blocker_classes": "stale_artifact",
       "official_denominator": 442,
       "official_matches": 204,
       "official_collisions": 71,
@@ -1075,7 +1075,7 @@
       "official_recall_pct": 46.15,
       "collision_adjusted_recall_pct": 54.99,
       "denominator_status": "available",
-      "audit_outcome": "maintain",
+      "audit_outcome": "refresh_required",
       "promotion_readiness": "not_applicable"
     },
     {
@@ -1319,8 +1319,8 @@
       "missing_product_classes": "",
       "official_source_keys": "pse_listed_company_directory",
       "unavailable_source_keys": "",
-      "nonfresh_source_keys": "",
-      "source_blocker_classes": "",
+      "nonfresh_source_keys": "pse_listed_company_directory",
+      "source_blocker_classes": "stale_artifact",
       "official_denominator": 384,
       "official_matches": 169,
       "official_collisions": 121,
@@ -1328,7 +1328,7 @@
       "official_recall_pct": 44.01,
       "collision_adjusted_recall_pct": 64.26,
       "denominator_status": "available",
-      "audit_outcome": "maintain",
+      "audit_outcome": "refresh_required",
       "promotion_readiness": "not_applicable"
     },
     {
@@ -1388,8 +1388,8 @@
       "missing_product_classes": "",
       "official_source_keys": "qse_market_watch",
       "unavailable_source_keys": "",
-      "nonfresh_source_keys": "",
-      "source_blocker_classes": "",
+      "nonfresh_source_keys": "qse_market_watch",
+      "source_blocker_classes": "stale_artifact",
       "official_denominator": 57,
       "official_matches": 55,
       "official_collisions": 2,
@@ -1397,7 +1397,7 @@
       "official_recall_pct": 96.49,
       "collision_adjusted_recall_pct": 100.0,
       "denominator_status": "available",
-      "audit_outcome": "maintain",
+      "audit_outcome": "refresh_required",
       "promotion_readiness": "not_applicable"
     },
     {
@@ -1434,8 +1434,8 @@
       "missing_product_classes": "",
       "official_source_keys": "sem_isin",
       "unavailable_source_keys": "",
-      "nonfresh_source_keys": "",
-      "source_blocker_classes": "",
+      "nonfresh_source_keys": "sem_isin",
+      "source_blocker_classes": "stale_artifact",
       "official_denominator": 48,
       "official_matches": 48,
       "official_collisions": 0,
@@ -1443,7 +1443,7 @@
       "official_recall_pct": 100.0,
       "collision_adjusted_recall_pct": 100.0,
       "denominator_status": "available",
-      "audit_outcome": "maintain",
+      "audit_outcome": "refresh_required",
       "promotion_readiness": "not_applicable"
     },
     {
@@ -1480,8 +1480,8 @@
       "missing_product_classes": "",
       "official_source_keys": "sgx_securities_prices",
       "unavailable_source_keys": "",
-      "nonfresh_source_keys": "",
-      "source_blocker_classes": "",
+      "nonfresh_source_keys": "sgx_securities_prices",
+      "source_blocker_classes": "stale_artifact",
       "official_denominator": 768,
       "official_matches": 637,
       "official_collisions": 131,
@@ -1489,7 +1489,7 @@
       "official_recall_pct": 82.94,
       "collision_adjusted_recall_pct": 100.0,
       "denominator_status": "available",
-      "audit_outcome": "maintain",
+      "audit_outcome": "refresh_required",
       "promotion_readiness": "not_applicable"
     },
     {
@@ -1618,8 +1618,8 @@
       "missing_product_classes": "",
       "official_source_keys": "tadawul_main_market_watch",
       "unavailable_source_keys": "",
-      "nonfresh_source_keys": "",
-      "source_blocker_classes": "",
+      "nonfresh_source_keys": "tadawul_main_market_watch",
+      "source_blocker_classes": "stale_artifact",
       "official_denominator": 414,
       "official_matches": 203,
       "official_collisions": 211,
@@ -1627,7 +1627,7 @@
       "official_recall_pct": 49.03,
       "collision_adjusted_recall_pct": 100.0,
       "denominator_status": "available",
-      "audit_outcome": "maintain",
+      "audit_outcome": "refresh_required",
       "promotion_readiness": "not_applicable"
     },
     {

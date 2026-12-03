@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-02T08:13:03Z",
+  "generated_at": "2026-12-03T08:12:22Z",
   "policy": "canonical names are changed only by active official evidence matching listing_key, asset_type and the current valid ISIN",
-  "reconciled_rows": 1960,
+  "reconciled_rows": 1958,
   "applied_rows": 0,
-  "proposed_rows": 1960,
+  "proposed_rows": 1958,
   "csv": "data/reports/official_name_reconciliation.csv",
   "rows": [
     {
@@ -424,21 +424,6 @@
       "reference_scope": "exchange_directory",
       "source_url": "https://live.euronext.com/pd_es/data/stocks/download?mics=dm_all_stock",
       "observation_id": "f97d18fa620b6a3fdeb146fc",
-      "evidence_status": "active_official_exact_listing_isin_name"
-    },
-    {
-      "listing_key": "Bursa::0093",
-      "action": "proposed",
-      "ticker": "0093",
-      "exchange": "Bursa",
-      "asset_type": "Stock",
-      "isin": "MYQ0093OO003",
-      "old_name": "Solution Engineering Holdings Bhd",
-      "new_name": "SOLUTION GROUP BERHAD",
-      "source_key": "bursa_equity_isin",
-      "reference_scope": "listed_companies_subset",
-      "source_url": "https://www.bursamalaysia.com/sites/5d809dcf39fba22790cad230/assets/6a997dd4e6414a96464b13ac/isinequity_as_of__31_August_2026.pdf",
-      "observation_id": "dc4080611ce08ac7200d2a96",
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
@@ -15949,21 +15934,6 @@
       "reference_scope": "exchange_directory",
       "source_url": "https://global.krx.co.kr/contents/GLB/03/0308/0308010000/GLB0308010000.jsp",
       "observation_id": "2de73ccceedea2714fa80783",
-      "evidence_status": "active_official_exact_listing_isin_name"
-    },
-    {
-      "listing_key": "KOSDAQ::203450",
-      "action": "proposed",
-      "ticker": "203450",
-      "exchange": "KOSDAQ",
-      "asset_type": "Stock",
-      "isin": "KR7203450002",
-      "old_name": "Union Community Co. Ltd.",
-      "new_name": "UNION biometrics",
-      "source_key": "krx_listed_companies",
-      "reference_scope": "exchange_directory",
-      "source_url": "https://global.krx.co.kr/contents/GLB/03/0308/0308010000/GLB0308010000.jsp",
-      "observation_id": "0ed2964755e30a17538690a0",
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
