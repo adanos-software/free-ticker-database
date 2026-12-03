@@ -1,7 +1,7 @@
 {
   "global": {
-    "official_symbols": 101068,
-    "matched": 70571,
+    "official_symbols": 101089,
+    "matched": 70592,
     "collisions": 11773,
     "missing": 18724
   },
@@ -281,8 +281,8 @@
     },
     {
       "exchange": "BATS",
-      "official_symbols": 1681,
-      "matched": 1343,
+      "official_symbols": 1690,
+      "matched": 1352,
       "collisions": 58,
       "missing": 280,
       "collision_examples": [
@@ -2335,8 +2335,8 @@
       "exchange": "LSE",
       "official_symbols": 11184,
       "matched": 6814,
-      "collisions": 870,
-      "missing": 3500,
+      "collisions": 871,
+      "missing": 3499,
       "collision_examples": [
         {
           "ticker": "0GZJ",
@@ -2575,10 +2575,10 @@
     },
     {
       "exchange": "NASDAQ",
-      "official_symbols": 5614,
-      "matched": 4587,
+      "official_symbols": 5623,
+      "matched": 4595,
       "collisions": 58,
-      "missing": 969,
+      "missing": 970,
       "collision_examples": [
         {
           "ticker": "AINF",
@@ -3076,10 +3076,10 @@
     },
     {
       "exchange": "NYSE",
-      "official_symbols": 3827,
+      "official_symbols": 3825,
       "matched": 1950,
-      "collisions": 567,
-      "missing": 1310,
+      "collisions": 566,
+      "missing": 1309,
       "collision_examples": [
         {
           "ticker": "AB",
@@ -3225,8 +3225,8 @@
     },
     {
       "exchange": "NYSE ARCA",
-      "official_symbols": 2785,
-      "matched": 2661,
+      "official_symbols": 2789,
+      "matched": 2665,
       "collisions": 25,
       "missing": 99,
       "collision_examples": [
@@ -4980,10 +4980,10 @@
     },
     {
       "exchange": "TXSE",
-      "official_symbols": 26,
+      "official_symbols": 27,
       "matched": 0,
       "collisions": 16,
-      "missing": 10,
+      "missing": 11,
       "collision_examples": [
         {
           "ticker": "CECO",
@@ -5071,6 +5071,11 @@
       ],
       "missing_examples": [
         {
+          "ticker": "AECO",
+          "name": "Wedbush Analog Economy ETF",
+          "exchange": "TXSE"
+        },
+        {
           "ticker": "CFR$B",
           "name": "Cullen/Frost Bankers, Inc. Depositary Shares, each representing a 1/40th ownership interest in a share of 4.450% non-cumulative perpetual preferred stock, Series B",
           "exchange": "TXSE"
@@ -5113,11 +5118,6 @@
         {
           "ticker": "WSLS",
           "name": "WisdomTree Efficient Long/Short U.S. SmallCap Equity Fund",
-          "exchange": "TXSE"
-        },
-        {
-          "ticker": "WTAL",
-          "name": "WisdomTree Global Alpha Fund",
           "exchange": "TXSE"
         }
       ]
