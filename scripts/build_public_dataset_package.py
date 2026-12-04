@@ -20,6 +20,13 @@ KAGGLE_ID = "adanosorg/free-global-stock-ticker-database"
 HF_REPO_ID = "adanosorg/free-global-stock-ticker-database"
 KAGGLE_METADATA_FILE = "dataset-metadata.json"
 COVER_IMAGE = "dataset-cover-image.png"
+SOURCE_LICENSING_URL = (
+    "https://github.com/adanos-software/free-ticker-database/blob/main/docs/SOURCE_LICENSING.md"
+)
+LICENSE_SCOPE = (
+    "The MIT License covers the project code and original materials. "
+    "Source-specific terms apply to third-party data."
+)
 PROVENANCE = (
     "The dataset is rebuilt by Adanos Software GmbH from official exchange/reference inputs "
     "and reviewed enrichment sources. Official inputs include exchange masterfiles and reference "
@@ -279,7 +286,8 @@ def write_kaggle_metadata(target: Path, kaggle_id: str) -> None:
             "The dataset includes collision-safe canonical core listings, legacy primary ticker rows, "
             "venue-level listings, ISIN/WKN identifiers, alias lookup rows, cross-listings, scope metadata, "
             "listing events, and reviewed symbol changes. "
-            "Source and project page: https://adanos.org. License: MIT."
+            "Source and project page: https://adanos.org. "
+            f"{LICENSE_SCOPE} Source licensing policy: {SOURCE_LICENSING_URL}"
         ),
         "id": kaggle_id,
         "licenses": [{"name": "other"}],
@@ -377,7 +385,9 @@ def write_readme(target: Path, *, platform: str, repo_id: str) -> None:
             config_lines.append(f"    path: {parquet_name}")
         configs_block = "\n".join(config_lines)
         frontmatter = f"""---
-license: mit
+license: other
+license_name: source-specific-terms
+license_link: {SOURCE_LICENSING_URL}
 pretty_name: Free Global Stock Ticker Database
 language:
 - en
@@ -453,7 +463,8 @@ Adanos Software GmbH. Free Global Stock Ticker Database. https://adanos.org
 
 ## License
 
-The source repository is licensed under the MIT License. See `LICENSE`.
+{LICENSE_SCOPE} The included `LICENSE` file contains the MIT terms for the code and original materials.
+See the [source licensing policy]({SOURCE_LICENSING_URL}) for data reuse and redistribution details.
 
 ## Limitations
 
@@ -547,7 +558,6 @@ authors:
   - name: Adanos Software GmbH
 url: https://adanos.org
 repository-code: https://github.com/adanos-software/free-ticker-database
-license: MIT
 version: {read_version()}
 """
     (target / "CITATION.cff").write_text(citation, encoding="utf-8")
