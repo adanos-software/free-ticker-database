@@ -1,26 +1,26 @@
 # Entry Quality Report
 
-Generated at: `2026-12-04T09:43:00Z`
+Generated at: `2026-12-04T10:28:02Z`
 
 ## Status Counts
 
 | Status | Rows |
 |---|---:|
 | notice | 14 |
-| pass | 86,943 |
-| source_gap | 10,752 |
-| warn | 46 |
+| pass | 86,935 |
+| source_gap | 10,787 |
+| warn | 49 |
 
 ## Issue Counts
 
 | Issue | Rows |
 |---|---:|
-| official_reference_gap | 6,528 |
+| official_reference_gap | 6,534 |
 | venue_missing_official_source | 3,287 |
-| expected_missing_primary_isin | 636 |
-| missing_stock_sector | 545 |
-| missing_etf_category | 112 |
-| official_name_mismatch | 24 |
+| expected_missing_primary_isin | 665 |
+| missing_stock_sector | 551 |
+| missing_etf_category | 135 |
+| official_name_mismatch | 27 |
 | official_isin_mismatch | 22 |
 | low_company_name_overlap | 15 |
 | country_isin_mismatch | 1 |
@@ -29,10 +29,10 @@ Generated at: `2026-12-04T09:43:00Z`
 
 | Exchange | Pass | Notice | Source Gap | Warn | Quarantine |
 |---|---:|---:|---:|---:|---:|
-| OTC | 8,499 | 2 | 3,239 | 12 | 0 |
+| OTC | 8,498 | 2 | 3,240 | 12 | 0 |
 | XSTU | 0 | 0 | 2,773 | 0 | 0 |
 | FSX | 7,622 | 0 | 521 | 0 | 0 |
-| NASDAQ | 4,497 | 6 | 266 | 3 | 0 |
+| NASDAQ | 4,495 | 6 | 278 | 4 | 0 |
 | BMV | 91 | 0 | 253 | 0 | 0 |
 | XETRA | 5,366 | 0 | 236 | 0 | 0 |
 | Munich | 0 | 0 | 223 | 0 | 0 |
@@ -41,12 +41,12 @@ Generated at: `2026-12-04T09:43:00Z`
 | BVB | 55 | 0 | 192 | 0 | 0 |
 | TSX | 2,279 | 0 | 177 | 1 | 0 |
 | ASX | 2,099 | 2 | 156 | 2 | 0 |
-| NYSE ARCA | 2,547 | 2 | 143 | 1 | 0 |
+| NYSE ARCA | 2,545 | 2 | 149 | 1 | 0 |
 | LSE | 6,881 | 0 | 141 | 2 | 0 |
 | Euronext | 1,333 | 0 | 142 | 1 | 0 |
 | TSXV | 1,280 | 0 | 139 | 3 | 0 |
 | HKEX | 3,148 | 0 | 121 | 3 | 0 |
-| NYSE | 1,927 | 0 | 98 | 0 | 0 |
+| NYSE | 1,924 | 0 | 101 | 2 | 0 |
 | NSE_IN | 3,463 | 0 | 92 | 0 | 0 |
 | TASE | 711 | 0 | 90 | 0 | 0 |
 

@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-04T09:02:00Z",
+  "generated_at": "2026-12-04T10:25:31Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
-  "conflict_count": 2077,
-  "decision_rows": 6811,
+  "conflict_count": 2076,
+  "decision_rows": 6807,
   "action_counts": {
     "kept_listing_keyed_identifier": 1340,
     "proposed_clear_conflicting_identifier": 1074,
-    "quarantined_unresolved_identifier": 4397
+    "quarantined_unresolved_identifier": 4393
   },
   "cleared_rows": 0,
   "proposed_clear_rows": 1074,
-  "quarantined_rows": 4397,
+  "quarantined_rows": 4393,
   "retained_rows": 1340,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
@@ -21476,71 +21476,6 @@
       "reason": "The conflicting family lacks a full identity name, so destructive action is not justified.",
       "evidence_status": "official_exact_listing_match",
       "retained_isin": "FR0000073298"
-    },
-    {
-      "conflict_id": "92b09544985245a8def3",
-      "isin": "FR0000077919",
-      "listing_key": "Euronext::DEC",
-      "ticker": "DEC",
-      "exchange": "Euronext",
-      "name": "JC Decaux SA",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "FR0000077919"
-    },
-    {
-      "conflict_id": "92b09544985245a8def3",
-      "isin": "FR0000077919",
-      "listing_key": "FSX::DCS",
-      "ticker": "DCS",
-      "exchange": "FSX",
-      "name": "JCDecaux SA",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "FR0000077919"
-    },
-    {
-      "conflict_id": "92b09544985245a8def3",
-      "isin": "FR0000077919",
-      "listing_key": "LSE::0MGO",
-      "ticker": "0MGO",
-      "exchange": "LSE",
-      "name": "JCDecaux SE",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "FR0000077919"
-    },
-    {
-      "conflict_id": "92b09544985245a8def3",
-      "isin": "FR0000077919",
-      "listing_key": "OTC::JCDXF",
-      "ticker": "JCDXF",
-      "exchange": "OTC",
-      "name": "JCDecaux SA",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "FR0000077919"
-    },
-    {
-      "conflict_id": "92b09544985245a8def3",
-      "isin": "FR0000077919",
-      "listing_key": "OTC::JCDXY",
-      "ticker": "JCDXY",
-      "exchange": "OTC",
-      "name": "JCDecaux SA",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "FR0000077919"
     },
     {
       "conflict_id": "9dcf093a2d15e9779718",
@@ -73881,7 +73816,7 @@
       "retained_isin": "US4663131039"
     },
     {
-      "conflict_id": "ba5dbc03e36b36fdf223",
+      "conflict_id": "5ac158ce5ca848d8b897",
       "isin": "US46982L1089",
       "listing_key": "LSE::0JOI",
       "ticker": "0JOI",
@@ -73894,7 +73829,20 @@
       "retained_isin": "US46982L1089"
     },
     {
-      "conflict_id": "ba5dbc03e36b36fdf223",
+      "conflict_id": "5ac158ce5ca848d8b897",
+      "isin": "US46982L1089",
+      "listing_key": "NYSE::J",
+      "ticker": "J",
+      "exchange": "NYSE",
+      "name": "Jacobs Solutions Inc.",
+      "asset_type": "Stock",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "US46982L1089"
+    },
+    {
+      "conflict_id": "5ac158ce5ca848d8b897",
       "isin": "US46982L1089",
       "listing_key": "XETRA::Z0Y",
       "ticker": "Z0Y",

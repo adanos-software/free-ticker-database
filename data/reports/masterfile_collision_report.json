@@ -1,9 +1,9 @@
 {
   "global": {
-    "official_symbols": 101068,
-    "matched": 70576,
+    "official_symbols": 101090,
+    "matched": 70601,
     "collisions": 11768,
-    "missing": 18724
+    "missing": 18721
   },
   "exchanges": [
     {
@@ -286,8 +286,8 @@
     },
     {
       "exchange": "BATS",
-      "official_symbols": 1681,
-      "matched": 1346,
+      "official_symbols": 1694,
+      "matched": 1359,
       "collisions": 58,
       "missing": 277,
       "collision_examples": [
@@ -2340,8 +2340,8 @@
       "exchange": "LSE",
       "official_symbols": 11184,
       "matched": 6814,
-      "collisions": 868,
-      "missing": 3502,
+      "collisions": 869,
+      "missing": 3501,
       "collision_examples": [
         {
           "ticker": "0GZJ",
@@ -2580,10 +2580,10 @@
     },
     {
       "exchange": "NASDAQ",
-      "official_symbols": 5614,
-      "matched": 4587,
+      "official_symbols": 5625,
+      "matched": 4596,
       "collisions": 58,
-      "missing": 969,
+      "missing": 971,
       "collision_examples": [
         {
           "ticker": "AINF",
@@ -3081,10 +3081,10 @@
     },
     {
       "exchange": "NYSE",
-      "official_symbols": 3827,
-      "matched": 1950,
-      "collisions": 567,
-      "missing": 1310,
+      "official_symbols": 3822,
+      "matched": 1951,
+      "collisions": 566,
+      "missing": 1305,
       "collision_examples": [
         {
           "ticker": "AB",
@@ -3230,8 +3230,8 @@
     },
     {
       "exchange": "NYSE ARCA",
-      "official_symbols": 2785,
-      "matched": 2663,
+      "official_symbols": 2787,
+      "matched": 2665,
       "collisions": 25,
       "missing": 97,
       "collision_examples": [
@@ -4985,10 +4985,10 @@
     },
     {
       "exchange": "TXSE",
-      "official_symbols": 26,
+      "official_symbols": 27,
       "matched": 0,
       "collisions": 16,
-      "missing": 10,
+      "missing": 11,
       "collision_examples": [
         {
           "ticker": "CECO",
@@ -5076,6 +5076,11 @@
       ],
       "missing_examples": [
         {
+          "ticker": "AECO",
+          "name": "Wedbush Analog Economy ETF",
+          "exchange": "TXSE"
+        },
+        {
           "ticker": "CFR$B",
           "name": "Cullen/Frost Bankers, Inc. Depositary Shares, each representing a 1/40th ownership interest in a share of 4.450% non-cumulative perpetual preferred stock, Series B",
           "exchange": "TXSE"
@@ -5118,11 +5123,6 @@
         {
           "ticker": "WSLS",
           "name": "WisdomTree Efficient Long/Short U.S. SmallCap Equity Fund",
-          "exchange": "TXSE"
-        },
-        {
-          "ticker": "WTAL",
-          "name": "WisdomTree Global Alpha Fund",
           "exchange": "TXSE"
         }
       ]
