@@ -135,7 +135,9 @@ def test_build_package_writes_platform_specific_metadata(monkeypatch, tmp_path):
     assert metadata["licenses"] == [{"name": "other"}]
     assert "https://adanos.org" in metadata["description"]
     assert "collision-safe canonical core listings" in metadata["description"]
-    assert "License: MIT" in metadata["description"]
+    assert "The MIT License covers the project code and original materials." in metadata["description"]
+    assert "Source-specific terms apply to third-party data." in metadata["description"]
+    assert "docs/SOURCE_LICENSING.md" in metadata["description"]
     assert metadata["image"] == "dataset-cover-image.png"
     assert "official exchange/reference inputs" in metadata["userSpecifiedSources"]
     assert metadata["keywords"] == [
@@ -171,7 +173,7 @@ def test_build_package_writes_platform_specific_metadata(monkeypatch, tmp_path):
     assert "`core_listings.csv` for the collision-safe canonical security export" in kaggle_readme
     assert "`tickers.parquet`" in hf_readme
     assert 'core = load_dataset("adanos/free-global-stock-ticker-database", "core_listings", split="train")' in hf_readme
-    assert hf_readme.startswith("---\nlicense: mit")
+    assert hf_readme.startswith("---\nlicense: other\nlicense_name: source-specific-terms")
 
 
 def test_validate_dataset_files_rejects_schema_drift(monkeypatch, tmp_path):
