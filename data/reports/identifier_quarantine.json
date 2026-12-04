@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-03T10:31:21Z",
+  "generated_at": "2026-12-04T09:02:00Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
-  "conflict_count": 2081,
-  "decision_rows": 6820,
+  "conflict_count": 2077,
+  "decision_rows": 6811,
   "action_counts": {
-    "kept_listing_keyed_identifier": 1339,
-    "proposed_clear_conflicting_identifier": 1072,
-    "quarantined_unresolved_identifier": 4409
+    "kept_listing_keyed_identifier": 1340,
+    "proposed_clear_conflicting_identifier": 1074,
+    "quarantined_unresolved_identifier": 4397
   },
   "cleared_rows": 0,
-  "proposed_clear_rows": 1072,
-  "quarantined_rows": 4409,
-  "retained_rows": 1339,
+  "proposed_clear_rows": 1074,
+  "quarantined_rows": 4397,
+  "retained_rows": 1340,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
     {
@@ -2758,7 +2758,7 @@
       "retained_isin": "BMG0411X1112"
     },
     {
-      "conflict_id": "a8947e50f4b1cfb8c071",
+      "conflict_id": "c00847460b98cffcb28b",
       "isin": "BMG0957L1090",
       "listing_key": "FSX::HUN2",
       "ticker": "HUN2",
@@ -2771,7 +2771,7 @@
       "retained_isin": "BMG0957L1090"
     },
     {
-      "conflict_id": "a8947e50f4b1cfb8c071",
+      "conflict_id": "c00847460b98cffcb28b",
       "isin": "BMG0957L1090",
       "listing_key": "HKEX::00371",
       "ticker": "00371",
@@ -2784,7 +2784,20 @@
       "retained_isin": "BMG0957L1090"
     },
     {
-      "conflict_id": "a8947e50f4b1cfb8c071",
+      "conflict_id": "c00847460b98cffcb28b",
+      "isin": "BMG0957L1090",
+      "listing_key": "OTC::BJWTF",
+      "ticker": "BJWTF",
+      "exchange": "OTC",
+      "name": "Beijing Enterprises Water Group Limited",
+      "asset_type": "Stock",
+      "action": "proposed_clear_conflicting_identifier",
+      "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
+      "evidence_status": "official_exact_listing_match",
+      "retained_isin": "BMG0957L1090"
+    },
+    {
+      "conflict_id": "c00847460b98cffcb28b",
       "isin": "BMG0957L1090",
       "listing_key": "OTC::BJWTY",
       "ticker": "BJWTY",
@@ -2797,7 +2810,7 @@
       "retained_isin": "BMG0957L1090"
     },
     {
-      "conflict_id": "a8947e50f4b1cfb8c071",
+      "conflict_id": "c00847460b98cffcb28b",
       "isin": "BMG0957L1090",
       "listing_key": "XSTU::HUN2",
       "ticker": "HUN2",
@@ -3068,32 +3081,6 @@
       "reason": "One coherent identity family has decisive listing-keyed evidence.",
       "evidence_status": "official_exact_listing_match",
       "retained_isin": "BMG2133H2006"
-    },
-    {
-      "conflict_id": "08d92286dbdb4c82a6a8",
-      "isin": "BMG2151A1036",
-      "listing_key": "HKEX::03839",
-      "ticker": "03839",
-      "exchange": "HKEX",
-      "name": "CT ENTERPRISE",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "The listing identity is unresolved; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "BMG2151A1036"
-    },
-    {
-      "conflict_id": "08d92286dbdb4c82a6a8",
-      "isin": "BMG2151A1036",
-      "listing_key": "OTC::CAIHF",
-      "ticker": "CAIHF",
-      "exchange": "OTC",
-      "name": "Chia Tai Enterprises International Limited",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "BMG2151A1036"
     },
     {
       "conflict_id": "0736034e4a28c1af2a65",
@@ -27586,58 +27573,6 @@
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
       "evidence_status": "no_decisive_listing_keyed_evidence",
       "retained_isin": "HK0000112026"
-    },
-    {
-      "conflict_id": "3a46f412fb22d08d003c",
-      "isin": "HK0000139300",
-      "listing_key": "FSX::TBCN",
-      "ticker": "TBCN",
-      "exchange": "FSX",
-      "name": "Television Broadcasts Ltd",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "HK0000139300"
-    },
-    {
-      "conflict_id": "3a46f412fb22d08d003c",
-      "isin": "HK0000139300",
-      "listing_key": "HKEX::00511",
-      "ticker": "00511",
-      "exchange": "HKEX",
-      "name": "TVB",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "The listing identity is unresolved; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "HK0000139300"
-    },
-    {
-      "conflict_id": "3a46f412fb22d08d003c",
-      "isin": "HK0000139300",
-      "listing_key": "OTC::TVBCF",
-      "ticker": "TVBCF",
-      "exchange": "OTC",
-      "name": "Television Broadcasts Limited",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "HK0000139300"
-    },
-    {
-      "conflict_id": "3a46f412fb22d08d003c",
-      "isin": "HK0000139300",
-      "listing_key": "XSTU::TBCN",
-      "ticker": "TBCN",
-      "exchange": "XSTU",
-      "name": "Television Broadcasts Limited",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "HK0000139300"
     },
     {
       "conflict_id": "4d81f835504b19127454",
@@ -53614,32 +53549,6 @@
       "retained_isin": "NO0010715394"
     },
     {
-      "conflict_id": "9c2bb22dbac19e495444",
-      "isin": "NO0010736879",
-      "listing_key": "LSE::0R9I",
-      "ticker": "0R9I",
-      "exchange": "LSE",
-      "name": "Schibsted ASA B",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "NO0010736879"
-    },
-    {
-      "conflict_id": "9c2bb22dbac19e495444",
-      "isin": "NO0010736879",
-      "listing_key": "OSL::VEND",
-      "ticker": "VEND",
-      "exchange": "OSL",
-      "name": "VEND MARKETPLACES",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "NO0010736879"
-    },
-    {
       "conflict_id": "29e148df8b36df9bb733",
       "isin": "NO0010833262",
       "listing_key": "FSX::36K",
@@ -68421,32 +68330,6 @@
       "retained_isin": "US26875P1012"
     },
     {
-      "conflict_id": "e69b4707ff7b93393edb",
-      "isin": "US26922A2895",
-      "listing_key": "NASDAQ::UFOX",
-      "ticker": "UFOX",
-      "exchange": "NASDAQ",
-      "name": "Defiance Connective Technologies ETF",
-      "asset_type": "ETF",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "US26922A2895"
-    },
-    {
-      "conflict_id": "e69b4707ff7b93393edb",
-      "isin": "US26922A2895",
-      "listing_key": "NYSE ARCA::FIVG",
-      "ticker": "FIVG",
-      "exchange": "NYSE ARCA",
-      "name": "Defiance 5G Next Gen Connectivity ETF",
-      "asset_type": "ETF",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "US26922A2895"
-    },
-    {
       "conflict_id": "2c341010e8e3ee27b90f",
       "isin": "US26969P1084",
       "listing_key": "FSX::E5M",
@@ -80193,9 +80076,9 @@
       "exchange": "NASDAQ",
       "name": "Personalis Inc",
       "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
+      "action": "proposed_clear_conflicting_identifier",
+      "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
+      "evidence_status": "official_exact_listing_match",
       "retained_isin": "US71535D1063"
     },
     {
@@ -80206,9 +80089,9 @@
       "exchange": "XETRA",
       "name": "PERSONALIS INC. DL-,001",
       "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
+      "action": "kept_listing_keyed_identifier",
+      "reason": "One coherent identity family has decisive listing-keyed evidence.",
+      "evidence_status": "official_exact_listing_match",
       "retained_isin": "US71535D1063"
     },
     {
