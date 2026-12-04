@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "generated_at": "2026-12-02T06:06:34Z",
-    "rows": 129641,
+    "generated_at": "2026-12-04T12:10:11Z",
+    "rows": 129755,
     "source_files": {
       "tickers_csv": "data/tickers.csv",
       "aliases_csv": "data/aliases.csv"
@@ -9,19 +9,19 @@
   },
   "summary": {
     "status_counts": {
-      "reject": 68529,
-      "accept": 60632,
-      "review": 480
+      "reject": 68501,
+      "accept": 60773,
+      "review": 481
     },
     "detection_policy_counts": {
-      "identifier_only": 68529,
-      "safe_natural_language": 60632,
-      "symbol_alias_only": 480
+      "identifier_only": 68501,
+      "safe_natural_language": 60773,
+      "symbol_alias_only": 481
     },
     "reason_counts": {
-      "identifier_alias": 68529,
-      "accepted_name_alias": 60632,
-      "same_as_ticker": 477,
+      "identifier_alias": 68501,
+      "accepted_name_alias": 60773,
+      "same_as_ticker": 478,
       "exchange_ticker_alias": 3
     },
     "alias_type_status_counts": {
@@ -29,14 +29,14 @@
         "review": 3
       },
       "isin": {
-        "reject": 64417
+        "reject": 64390
       },
       "name": {
-        "accept": 60632,
-        "review": 477
+        "accept": 60773,
+        "review": 478
       },
       "wkn": {
-        "reject": 4112
+        "reject": 4111
       }
     }
   },
@@ -295,6 +295,16 @@
     ],
     "review": [
       {
+        "ticker": "ACARIX",
+        "alias": "acarix",
+        "alias_type": "name",
+        "status": "review",
+        "detection_policy": "symbol_alias_only",
+        "confidence": "0.80",
+        "reason": "same_as_ticker",
+        "duplicate_ticker_count": "1"
+      },
+      {
         "ticker": "ACAST",
         "alias": "acast",
         "alias_type": "name",
@@ -527,16 +537,6 @@
       {
         "ticker": "ALSEA",
         "alias": "alsea",
-        "alias_type": "name",
-        "status": "review",
-        "detection_policy": "symbol_alias_only",
-        "confidence": "0.80",
-        "reason": "same_as_ticker",
-        "duplicate_ticker_count": "1"
-      },
-      {
-        "ticker": "AMBEA",
-        "alias": "ambea",
         "alias_type": "name",
         "status": "review",
         "detection_policy": "symbol_alias_only",
