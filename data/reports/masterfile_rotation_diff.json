@@ -1,1442 +1,2562 @@
 {
   "summary": {
-    "generated_at": "2026-12-02T02:04:51Z",
+    "generated_at": "2026-12-03T10:29:34Z",
     "previous_reference_csv": "/tmp/reference-before-masterfile-rotation.csv",
     "current_reference_csv": "data/masterfiles/reference.csv",
-    "new_rows": 66,
-    "vanished_rows": 23,
-    "changed_rows": 5,
+    "new_rows": 83,
+    "vanished_rows": 47,
+    "changed_rows": 41,
     "new_by_source": {
-      "tase_securities_marketdata": 4,
-      "tmx_etf_screener": 33,
-      "tmx_interlisted_companies": 3,
-      "tpex_emerging_basic_info": 15,
-      "tpex_mainboard_basic_info": 3,
-      "twse_etf_list": 8
+      "bme_security_prices_directory": 5,
+      "cse_lk_company_info_summary": 3,
+      "deutsche_boerse_frankfurt_all_tradable_equities": 42,
+      "deutsche_boerse_xetra_all_tradable_equities": 22,
+      "euronext_equities": 4,
+      "hkex_securities_list": 3,
+      "nse_india_securities_available": 3,
+      "nse_ke_listed_companies": 1
     },
     "vanished_by_source": {
-      "bme_listed_companies": 1,
-      "tase_securities_marketdata": 5,
-      "tmx_etf_screener": 9,
-      "tmx_interlisted_companies": 1,
-      "tpex_emerging_basic_info": 3,
-      "vienna_listed_companies": 1,
-      "zagreb_securities_directory": 1,
-      "zse_zw_listed_companies": 2
+      "bme_security_prices_directory": 5,
+      "cse_lk_all_security_code": 2,
+      "cse_lk_company_info_summary": 1,
+      "deutsche_boerse_frankfurt_all_tradable_equities": 27,
+      "deutsche_boerse_xetra_all_tradable_equities": 2,
+      "euronext_equities": 7,
+      "hkex_securities_list": 3
     },
     "changed_by_type": {
-      "field_change": 1,
-      "name_change": 4
+      "isin_change": 5,
+      "name_change": 36
     },
     "vanished_policy": "feed_delisting_classifier_not_direct_deletion"
   },
   "new": [
     {
-      "source_key": "tase_securities_marketdata",
-      "provider": "TASE",
-      "source_url": "https://api.tase.co.il/api/security/securitiesmarketdata",
-      "ticker": "AILN-M",
-      "name": "AXILION-M",
-      "exchange": "TASE",
+      "source_key": "bme_security_prices_directory",
+      "provider": "BME",
+      "source_url": "https://apiweb.bolsasymercados.es/Market/v1/EQ/ListedCompanies",
+      "ticker": "S0127",
+      "name": "ALLOCATION",
+      "exchange": "BME",
       "asset_type": "Stock",
       "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
+      "reference_scope": "exchange_directory",
       "official": "true",
-      "isin": "IL0003830184",
+      "isin": "ES0108381031",
       "cfi": "",
-      "sector": ""
+      "sector": "Financials"
     },
     {
-      "source_key": "tase_securities_marketdata",
-      "provider": "TASE",
-      "source_url": "https://api.tase.co.il/api/security/securitiesmarketdata",
-      "ticker": "BRZN",
-      "name": "BARAZANI",
-      "exchange": "TASE",
+      "source_key": "bme_security_prices_directory",
+      "provider": "BME",
+      "source_url": "https://apiweb.bolsasymercados.es/Market/v1/EQ/ListedCompanies",
+      "ticker": "S3189",
+      "name": "ALPHA PROTECCION",
+      "exchange": "BME",
       "asset_type": "Stock",
       "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
+      "reference_scope": "exchange_directory",
       "official": "true",
-      "isin": "IL0012497967",
+      "isin": "ES0155278031",
       "cfi": "",
-      "sector": ""
+      "sector": "Financials"
     },
     {
-      "source_key": "tase_securities_marketdata",
-      "provider": "TASE",
-      "source_url": "https://api.tase.co.il/api/security/securitiesmarketdata",
-      "ticker": "NXFR-M",
-      "name": "NEXTFERM-M",
-      "exchange": "TASE",
+      "source_key": "bme_security_prices_directory",
+      "provider": "BME",
+      "source_url": "https://apiweb.bolsasymercados.es/Market/v1/EQ/ListedCompanies",
+      "ticker": "S3832",
+      "name": "ALGEBRA 64 AUREA",
+      "exchange": "BME",
       "asset_type": "Stock",
       "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
+      "reference_scope": "exchange_directory",
       "official": "true",
-      "isin": "IL0011719338",
+      "isin": "ES0175472002",
       "cfi": "",
-      "sector": ""
+      "sector": "Financials"
     },
     {
-      "source_key": "tase_securities_marketdata",
-      "provider": "TASE",
-      "source_url": "https://api.tase.co.il/api/security/securitiesmarketdata",
-      "ticker": "PPBT-L",
-      "name": "PURPLE BIOTEC-L",
-      "exchange": "TASE",
+      "source_key": "bme_security_prices_directory",
+      "provider": "BME",
+      "source_url": "https://apiweb.bolsasymercados.es/Market/v1/EQ/ListedCompanies",
+      "ticker": "S4147",
+      "name": "ALORAM INVERSIONES",
+      "exchange": "BME",
       "asset_type": "Stock",
       "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
+      "reference_scope": "exchange_directory",
       "official": "true",
-      "isin": "IL0007650166",
+      "isin": "ES0108636004",
       "cfi": "",
-      "sector": ""
+      "sector": "Financials"
     },
     {
-      "source_key": "tmx_etf_screener",
-      "provider": "TMX",
-      "source_url": "https://dgr53wu9i7rmp.cloudfront.net/etfs/etfs.json",
-      "ticker": "ANHI",
-      "name": "Ninepoint Anthropic HighShares ETF",
-      "exchange": "TSX",
-      "asset_type": "ETF",
-      "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
-      "official": "true",
-      "isin": "",
-      "cfi": "",
-      "sector": ""
-    },
-    {
-      "source_key": "tmx_etf_screener",
-      "provider": "TMX",
-      "source_url": "https://dgr53wu9i7rmp.cloudfront.net/etfs/etfs.json",
-      "ticker": "ANTE",
-      "name": "Harvest Anthropic Enhanced High Income Shares ETF",
-      "exchange": "TSX",
-      "asset_type": "ETF",
-      "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
-      "official": "true",
-      "isin": "",
-      "cfi": "",
-      "sector": ""
-    },
-    {
-      "source_key": "tmx_etf_screener",
-      "provider": "TMX",
-      "source_url": "https://app-money.tmx.com/graphql",
-      "ticker": "ANTH",
-      "name": "Anthropic CDR (CAD Hedged)",
-      "exchange": "TSX",
-      "asset_type": "ETF",
-      "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
-      "official": "true",
-      "isin": "",
-      "cfi": "",
-      "sector": ""
-    },
-    {
-      "source_key": "tmx_etf_screener",
-      "provider": "TMX",
-      "source_url": "https://dgr53wu9i7rmp.cloudfront.net/etfs/etfs.json",
-      "ticker": "ANTU",
-      "name": "SavvyLong (2X) Anthropic ETF",
-      "exchange": "TSX",
-      "asset_type": "ETF",
-      "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
-      "official": "true",
-      "isin": "",
-      "cfi": "",
-      "sector": ""
-    },
-    {
-      "source_key": "tmx_etf_screener",
-      "provider": "TMX",
-      "source_url": "https://dgr53wu9i7rmp.cloudfront.net/etfs/etfs.json",
-      "ticker": "CGOV",
-      "name": "Hamilton Canadian T-Bill ETF",
-      "exchange": "TSX",
-      "asset_type": "ETF",
-      "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
-      "official": "true",
-      "isin": "",
-      "cfi": "",
-      "sector": ""
-    },
-    {
-      "source_key": "tmx_etf_screener",
-      "provider": "TMX",
-      "source_url": "https://dgr53wu9i7rmp.cloudfront.net/etfs/etfs.json",
-      "ticker": "CORP",
-      "name": "Mulvihill Corporate Bond Fund",
-      "exchange": "TSX",
-      "asset_type": "ETF",
-      "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
-      "official": "true",
-      "isin": "",
-      "cfi": "",
-      "sector": ""
-    },
-    {
-      "source_key": "tmx_etf_screener",
-      "provider": "TMX",
-      "source_url": "https://dgr53wu9i7rmp.cloudfront.net/etfs/etfs.json",
-      "ticker": "DPAY",
-      "name": "Dynamic Premium Yield PLUS Fund",
-      "exchange": "TSX",
-      "asset_type": "ETF",
-      "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
-      "official": "true",
-      "isin": "",
-      "cfi": "",
-      "sector": ""
-    },
-    {
-      "source_key": "tmx_etf_screener",
-      "provider": "TMX",
-      "source_url": "https://dgr53wu9i7rmp.cloudfront.net/etfs/etfs.json",
-      "ticker": "DPAY.U",
-      "name": "Dynamic Premium Yield PLUS Fund",
-      "exchange": "TSX",
-      "asset_type": "ETF",
-      "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
-      "official": "true",
-      "isin": "",
-      "cfi": "",
-      "sector": ""
-    },
-    {
-      "source_key": "tmx_etf_screener",
-      "provider": "TMX",
-      "source_url": "https://dgr53wu9i7rmp.cloudfront.net/etfs/etfs.json",
-      "ticker": "DPAY.V",
-      "name": "Dynamic Premium Yield PLUS Fund",
-      "exchange": "TSX",
-      "asset_type": "ETF",
-      "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
-      "official": "true",
-      "isin": "",
-      "cfi": "",
-      "sector": ""
-    },
-    {
-      "source_key": "tmx_etf_screener",
-      "provider": "TMX",
-      "source_url": "https://dgr53wu9i7rmp.cloudfront.net/etfs/etfs.json",
-      "ticker": "EBAL",
-      "name": "Evolve Balanced Dividend ETF Portfolio",
-      "exchange": "TSX",
-      "asset_type": "ETF",
-      "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
-      "official": "true",
-      "isin": "",
-      "cfi": "",
-      "sector": ""
-    },
-    {
-      "source_key": "tmx_etf_screener",
-      "provider": "TMX",
-      "source_url": "https://dgr53wu9i7rmp.cloudfront.net/etfs/etfs.json",
-      "ticker": "EEQT",
-      "name": "Evolve All-Equity Dividend ETF Portfolio",
-      "exchange": "TSX",
-      "asset_type": "ETF",
-      "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
-      "official": "true",
-      "isin": "",
-      "cfi": "",
-      "sector": ""
-    },
-    {
-      "source_key": "tmx_etf_screener",
-      "provider": "TMX",
-      "source_url": "https://dgr53wu9i7rmp.cloudfront.net/etfs/etfs.json",
-      "ticker": "EGHI",
-      "name": "Ninepoint Global All-in-One HighShares ETF",
-      "exchange": "TSX",
-      "asset_type": "ETF",
-      "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
-      "official": "true",
-      "isin": "",
-      "cfi": "",
-      "sector": ""
-    },
-    {
-      "source_key": "tmx_etf_screener",
-      "provider": "TMX",
-      "source_url": "https://dgr53wu9i7rmp.cloudfront.net/etfs/etfs.json",
-      "ticker": "FORU",
-      "name": "ForAll Core & More U.S. Equity Index ETF",
-      "exchange": "TSX",
-      "asset_type": "ETF",
-      "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
-      "official": "true",
-      "isin": "",
-      "cfi": "",
-      "sector": ""
-    },
-    {
-      "source_key": "tmx_etf_screener",
-      "provider": "TMX",
-      "source_url": "https://dgr53wu9i7rmp.cloudfront.net/etfs/etfs.json",
-      "ticker": "MGLO",
-      "name": "Manulife Global Growth Fund",
-      "exchange": "TSX",
-      "asset_type": "ETF",
-      "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
-      "official": "true",
-      "isin": "",
-      "cfi": "",
-      "sector": ""
-    },
-    {
-      "source_key": "tmx_etf_screener",
-      "provider": "TMX",
-      "source_url": "https://dgr53wu9i7rmp.cloudfront.net/etfs/etfs.json",
-      "ticker": "PAEF",
-      "name": "Purpose Active Equity Fund",
-      "exchange": "TSX",
-      "asset_type": "ETF",
-      "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
-      "official": "true",
-      "isin": "",
-      "cfi": "",
-      "sector": ""
-    },
-    {
-      "source_key": "tmx_etf_screener",
-      "provider": "TMX",
-      "source_url": "https://dgr53wu9i7rmp.cloudfront.net/etfs/etfs.json",
-      "ticker": "SBAL",
-      "name": "Sun Life Balanced ETF+ Portfolio",
-      "exchange": "TSX",
-      "asset_type": "ETF",
-      "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
-      "official": "true",
-      "isin": "",
-      "cfi": "",
-      "sector": ""
-    },
-    {
-      "source_key": "tmx_etf_screener",
-      "provider": "TMX",
-      "source_url": "https://dgr53wu9i7rmp.cloudfront.net/etfs/etfs.json",
-      "ticker": "SBGE",
-      "name": "SLGI MFS Blended Research Global Equity Fund",
-      "exchange": "TSX",
-      "asset_type": "ETF",
-      "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
-      "official": "true",
-      "isin": "",
-      "cfi": "",
-      "sector": ""
-    },
-    {
-      "source_key": "tmx_etf_screener",
-      "provider": "TMX",
-      "source_url": "https://dgr53wu9i7rmp.cloudfront.net/etfs/etfs.json",
-      "ticker": "SBIE",
-      "name": "SLGI MFS Blended Research International Equity Fund",
-      "exchange": "TSX",
-      "asset_type": "ETF",
-      "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
-      "official": "true",
-      "isin": "",
-      "cfi": "",
-      "sector": ""
-    },
-    {
-      "source_key": "tmx_etf_screener",
-      "provider": "TMX",
-      "source_url": "https://dgr53wu9i7rmp.cloudfront.net/etfs/etfs.json",
-      "ticker": "SCNS",
-      "name": "Sun Life Conservative ETF+ Portfolio",
-      "exchange": "TSX",
-      "asset_type": "ETF",
-      "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
-      "official": "true",
-      "isin": "",
-      "cfi": "",
-      "sector": ""
-    },
-    {
-      "source_key": "tmx_etf_screener",
-      "provider": "TMX",
-      "source_url": "https://dgr53wu9i7rmp.cloudfront.net/etfs/etfs.json",
-      "ticker": "SEQT",
-      "name": "Sun Life Equity ETF+ Portfolio",
-      "exchange": "TSX",
-      "asset_type": "ETF",
-      "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
-      "official": "true",
-      "isin": "",
-      "cfi": "",
-      "sector": ""
-    },
-    {
-      "source_key": "tmx_etf_screener",
-      "provider": "TMX",
-      "source_url": "https://dgr53wu9i7rmp.cloudfront.net/etfs/etfs.json",
-      "ticker": "SFIX",
-      "name": "Sun Life Fixed Income ETF+ Portfolio",
-      "exchange": "TSX",
-      "asset_type": "ETF",
-      "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
-      "official": "true",
-      "isin": "",
-      "cfi": "",
-      "sector": ""
-    },
-    {
-      "source_key": "tmx_etf_screener",
-      "provider": "TMX",
-      "source_url": "https://dgr53wu9i7rmp.cloudfront.net/etfs/etfs.json",
-      "ticker": "SGRW",
-      "name": "Sun Life Growth ETF+ Portfolio",
-      "exchange": "TSX",
-      "asset_type": "ETF",
-      "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
-      "official": "true",
-      "isin": "",
-      "cfi": "",
-      "sector": ""
-    },
-    {
-      "source_key": "tmx_etf_screener",
-      "provider": "TMX",
-      "source_url": "https://dgr53wu9i7rmp.cloudfront.net/etfs/etfs.json",
-      "ticker": "SNDU",
-      "name": "SavvyLong (2X) SanDisk ETF",
-      "exchange": "TSX",
-      "asset_type": "ETF",
-      "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
-      "official": "true",
-      "isin": "",
-      "cfi": "",
-      "sector": ""
-    },
-    {
-      "source_key": "tmx_etf_screener",
-      "provider": "TMX",
-      "source_url": "https://dgr53wu9i7rmp.cloudfront.net/etfs/etfs.json",
-      "ticker": "TCB",
-      "name": "TD Canadian Corporate Bond Index ETF",
-      "exchange": "TSX",
-      "asset_type": "ETF",
-      "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
-      "official": "true",
-      "isin": "",
-      "cfi": "",
-      "sector": ""
-    },
-    {
-      "source_key": "tmx_etf_screener",
-      "provider": "TMX",
-      "source_url": "https://dgr53wu9i7rmp.cloudfront.net/etfs/etfs.json",
-      "ticker": "TGB",
-      "name": "TD Canadian Government Bond Index ETF",
-      "exchange": "TSX",
-      "asset_type": "ETF",
-      "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
-      "official": "true",
-      "isin": "",
-      "cfi": "",
-      "sector": ""
-    },
-    {
-      "source_key": "tmx_etf_screener",
-      "provider": "TMX",
-      "source_url": "https://dgr53wu9i7rmp.cloudfront.net/etfs/etfs.json",
-      "ticker": "UGOV.U",
-      "name": "Hamilton U.S. T-Bill ETF",
-      "exchange": "TSX",
-      "asset_type": "ETF",
-      "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
-      "official": "true",
-      "isin": "",
-      "cfi": "",
-      "sector": ""
-    },
-    {
-      "source_key": "tmx_etf_screener",
-      "provider": "TMX",
-      "source_url": "https://dgr53wu9i7rmp.cloudfront.net/etfs/etfs.json",
-      "ticker": "ZALL",
-      "name": "BMO MSCI All Country World Index ETF",
-      "exchange": "TSX",
-      "asset_type": "ETF",
-      "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
-      "official": "true",
-      "isin": "",
-      "cfi": "",
-      "sector": ""
-    },
-    {
-      "source_key": "tmx_etf_screener",
-      "provider": "TMX",
-      "source_url": "https://dgr53wu9i7rmp.cloudfront.net/etfs/etfs.json",
-      "ticker": "ZESC",
-      "name": "BMO European Securitized Credit ETF",
-      "exchange": "TSX",
-      "asset_type": "ETF",
-      "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
-      "official": "true",
-      "isin": "",
-      "cfi": "",
-      "sector": ""
-    },
-    {
-      "source_key": "tmx_etf_screener",
-      "provider": "TMX",
-      "source_url": "https://dgr53wu9i7rmp.cloudfront.net/etfs/etfs.json",
-      "ticker": "ZESC.F",
-      "name": "BMO European Securitized Credit ETF",
-      "exchange": "TSX",
-      "asset_type": "ETF",
-      "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
-      "official": "true",
-      "isin": "",
-      "cfi": "",
-      "sector": ""
-    },
-    {
-      "source_key": "tmx_etf_screener",
-      "provider": "TMX",
-      "source_url": "https://dgr53wu9i7rmp.cloudfront.net/etfs/etfs.json",
-      "ticker": "ZFIX",
-      "name": "BMO Fixed Income ETF",
-      "exchange": "TSX",
-      "asset_type": "ETF",
-      "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
-      "official": "true",
-      "isin": "",
-      "cfi": "",
-      "sector": ""
-    },
-    {
-      "source_key": "tmx_etf_screener",
-      "provider": "TMX",
-      "source_url": "https://dgr53wu9i7rmp.cloudfront.net/etfs/etfs.json",
-      "ticker": "ZGDB",
-      "name": "BMO Global Short-Term Discount Bond Hedged to CAD ETF",
-      "exchange": "TSX",
-      "asset_type": "ETF",
-      "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
-      "official": "true",
-      "isin": "",
-      "cfi": "",
-      "sector": ""
-    },
-    {
-      "source_key": "tmx_etf_screener",
-      "provider": "TMX",
-      "source_url": "https://dgr53wu9i7rmp.cloudfront.net/etfs/etfs.json",
-      "ticker": "ZGSC",
-      "name": "BMO Global Securitized Credit Hedged to CAD ETF",
-      "exchange": "TSX",
-      "asset_type": "ETF",
-      "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
-      "official": "true",
-      "isin": "",
-      "cfi": "",
-      "sector": ""
-    },
-    {
-      "source_key": "tmx_etf_screener",
-      "provider": "TMX",
-      "source_url": "https://dgr53wu9i7rmp.cloudfront.net/etfs/etfs.json",
-      "ticker": "ZINC",
-      "name": "BMO Income ETF",
-      "exchange": "TSX",
-      "asset_type": "ETF",
-      "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
-      "official": "true",
-      "isin": "",
-      "cfi": "",
-      "sector": ""
-    },
-    {
-      "source_key": "tmx_interlisted_companies",
-      "provider": "TMX",
-      "source_url": "https://www.tsx.com/files/trading/interlisted-companies.txt",
-      "ticker": "AETR",
-      "name": "Aetherion Technologies Inc.",
-      "exchange": "TSX",
+      "source_key": "bme_security_prices_directory",
+      "provider": "BME",
+      "source_url": "https://apiweb.bolsasymercados.es/Market/v1/EQ/ListedCompanies",
+      "ticker": "SCALF",
+      "name": "ALFIL PATRIMONIAL",
+      "exchange": "BME",
       "asset_type": "Stock",
       "listing_status": "active",
-      "reference_scope": "interlisted_subset",
+      "reference_scope": "exchange_directory",
       "official": "true",
-      "isin": "",
+      "isin": "ES0105757019",
+      "cfi": "",
+      "sector": "Real Estate"
+    },
+    {
+      "source_key": "cse_lk_company_info_summary",
+      "provider": "CSE Sri Lanka",
+      "source_url": "https://www.cse.lk/api/companyInfoSummery",
+      "ticker": "CRL.R0000",
+      "name": "SOFTLOGIC FINANCE PLC",
+      "exchange": "CSE_LK",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "LK0358R00009",
       "cfi": "",
       "sector": ""
     },
     {
-      "source_key": "tmx_interlisted_companies",
-      "provider": "TMX",
-      "source_url": "https://www.tsx.com/files/trading/interlisted-companies.txt",
-      "ticker": "BSRT.UN",
-      "name": "BSR Real Estate Investment Trust Units",
-      "exchange": "TSX",
+      "source_key": "cse_lk_company_info_summary",
+      "provider": "CSE Sri Lanka",
+      "source_url": "https://www.cse.lk/api/companyInfoSummery",
+      "ticker": "NTB.R0000",
+      "name": "NATIONS TRUST BANK PLC",
+      "exchange": "CSE_LK",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "LK0309R00002",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "cse_lk_company_info_summary",
+      "provider": "CSE Sri Lanka",
+      "source_url": "https://www.cse.lk/api/companyInfoSummery",
+      "ticker": "NTB.R0001",
+      "name": "NATIONS TRUST BANK PLC",
+      "exchange": "CSE_LK",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "LK0309R00010",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "0EK",
+      "name": "METKA S.A.GRP O.COMP.EO 1",
+      "exchange": "FSX",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "GRS583003009",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "19O",
+      "name": "SKF VERTEVO AB A     O.N.",
+      "exchange": "FSX",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "SE0030336236",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "19O0",
+      "name": "SKF VERTEVO AB B     O.N.",
+      "exchange": "FSX",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "SE0030336244",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "1AN",
+      "name": "ANTHROPIC PBC CDR CL.A",
+      "exchange": "FSX",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "CA03704E1025",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "2E6",
+      "name": "TALISKER RESOURCES LTD.",
+      "exchange": "FSX",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "CA87425A8876",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "3GF0",
+      "name": "GFINITY PLC     LS -,05",
+      "exchange": "FSX",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "GB00BVMJ3D50",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "3O1",
+      "name": "ITG INC.",
+      "exchange": "FSX",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "US45047B1052",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "3ZM0",
+      "name": "LIBERTYSTR. I.P. NEW O.N.",
+      "exchange": "FSX",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "CA53155T2074",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "4E91",
+      "name": "GOGO AI NETWORK NEW O.N.",
+      "exchange": "FSX",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "CA3799732092",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "5XN",
+      "name": "HASKO INVEST AB",
+      "exchange": "FSX",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "SE0021308566",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "75N1",
+      "name": "SERA.SPACE INV.TR. LS-,10",
+      "exchange": "FSX",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "GB00C0MBXK06",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "94Q",
+      "name": "STR.BRA.COR. O.N.",
+      "exchange": "FSX",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "CA8636641083",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "9LX1",
+      "name": "LUX.P.UNSP.ADRS/1 H HD 1",
+      "exchange": "FSX",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "US5506841049",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "9OV",
+      "name": "SIR.MIN.INC. O.N.",
+      "exchange": "FSX",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "CA82967F1053",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "ACIE",
+      "name": "FTI-F.MS.AC IMI EOA",
+      "exchange": "FSX",
       "asset_type": "ETF",
       "listing_status": "active",
-      "reference_scope": "interlisted_subset",
+      "reference_scope": "exchange_directory",
       "official": "true",
-      "isin": "",
+      "isin": "IE000PGO3MB3",
       "cfi": "",
       "sector": ""
     },
     {
-      "source_key": "tmx_interlisted_companies",
-      "provider": "TMX",
-      "source_url": "https://www.tsx.com/files/trading/interlisted-companies.txt",
-      "ticker": "GORO",
-      "name": "Goldgroup Mining Inc.",
-      "exchange": "TSXV",
-      "asset_type": "Stock",
-      "listing_status": "active",
-      "reference_scope": "interlisted_subset",
-      "official": "true",
-      "isin": "",
-      "cfi": "",
-      "sector": ""
-    },
-    {
-      "source_key": "tpex_emerging_basic_info",
-      "provider": "MOPS",
-      "source_url": "https://mopsfin.twse.com.tw/opendata/t187ap03_R.csv",
-      "ticker": "4548",
-      "name": "名超企業股份有限公司",
-      "exchange": "TPEX",
-      "asset_type": "Stock",
-      "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
-      "official": "true",
-      "isin": "TW0004548B18",
-      "cfi": "",
-      "sector": "Information Technology"
-    },
-    {
-      "source_key": "tpex_emerging_basic_info",
-      "provider": "MOPS",
-      "source_url": "https://mopsfin.twse.com.tw/opendata/t187ap03_R.csv",
-      "ticker": "6475",
-      "name": "智賦科技股份有限公司",
-      "exchange": "TPEX",
-      "asset_type": "Stock",
-      "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
-      "official": "true",
-      "isin": "TW0006475B10",
-      "cfi": "",
-      "sector": "Information Technology"
-    },
-    {
-      "source_key": "tpex_emerging_basic_info",
-      "provider": "MOPS",
-      "source_url": "https://mopsfin.twse.com.tw/opendata/t187ap03_R.csv",
-      "ticker": "6623",
-      "name": "施吉生技應材股份有限公司",
-      "exchange": "TPEX",
-      "asset_type": "Stock",
-      "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
-      "official": "true",
-      "isin": "TW0006623B11",
-      "cfi": "",
-      "sector": "Health Care"
-    },
-    {
-      "source_key": "tpex_emerging_basic_info",
-      "provider": "MOPS",
-      "source_url": "https://mopsfin.twse.com.tw/opendata/t187ap03_R.csv",
-      "ticker": "7953",
-      "name": "峻佳室內裝修設計股份有限公司",
-      "exchange": "TPEX",
-      "asset_type": "Stock",
-      "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
-      "official": "true",
-      "isin": "TW0007953B19",
-      "cfi": "",
-      "sector": ""
-    },
-    {
-      "source_key": "tpex_emerging_basic_info",
-      "provider": "MOPS",
-      "source_url": "https://mopsfin.twse.com.tw/opendata/t187ap03_R.csv",
-      "ticker": "7959",
-      "name": "富宸材料國際股份有限公司",
-      "exchange": "TPEX",
-      "asset_type": "Stock",
-      "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
-      "official": "true",
-      "isin": "TW0007959B13",
-      "cfi": "",
-      "sector": ""
-    },
-    {
-      "source_key": "tpex_emerging_basic_info",
-      "provider": "MOPS",
-      "source_url": "https://mopsfin.twse.com.tw/opendata/t187ap03_R.csv",
-      "ticker": "7961",
-      "name": "凱智綠能科技股份有限公司",
-      "exchange": "TPEX",
-      "asset_type": "Stock",
-      "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
-      "official": "true",
-      "isin": "TW0007961B19",
-      "cfi": "",
-      "sector": "Industrials"
-    },
-    {
-      "source_key": "tpex_emerging_basic_info",
-      "provider": "MOPS",
-      "source_url": "https://mopsfin.twse.com.tw/opendata/t187ap03_R.csv",
-      "ticker": "7966",
-      "name": "璦司柏電子股份有限公司",
-      "exchange": "TPEX",
-      "asset_type": "Stock",
-      "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
-      "official": "true",
-      "isin": "TW0007966B14",
-      "cfi": "",
-      "sector": "Communication Services"
-    },
-    {
-      "source_key": "tpex_emerging_basic_info",
-      "provider": "MOPS",
-      "source_url": "https://mopsfin.twse.com.tw/opendata/t187ap03_R.csv",
-      "ticker": "7967",
-      "name": "旭電馳科研股份有限公司",
-      "exchange": "TPEX",
-      "asset_type": "Stock",
-      "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
-      "official": "true",
-      "isin": "TW0007967B13",
-      "cfi": "",
-      "sector": "Industrials"
-    },
-    {
-      "source_key": "tpex_emerging_basic_info",
-      "provider": "MOPS",
-      "source_url": "https://mopsfin.twse.com.tw/opendata/t187ap03_R.csv",
-      "ticker": "7968",
-      "name": "圓達科技股份有限公司",
-      "exchange": "TPEX",
-      "asset_type": "Stock",
-      "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
-      "official": "true",
-      "isin": "TW0007968B12",
-      "cfi": "",
-      "sector": "Information Technology"
-    },
-    {
-      "source_key": "tpex_emerging_basic_info",
-      "provider": "MOPS",
-      "source_url": "https://mopsfin.twse.com.tw/opendata/t187ap03_R.csv",
-      "ticker": "7969",
-      "name": "聚達系統股份有限公司",
-      "exchange": "TPEX",
-      "asset_type": "Stock",
-      "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
-      "official": "true",
-      "isin": "TW0007969B11",
-      "cfi": "",
-      "sector": "Information Technology"
-    },
-    {
-      "source_key": "tpex_emerging_basic_info",
-      "provider": "MOPS",
-      "source_url": "https://mopsfin.twse.com.tw/opendata/t187ap03_R.csv",
-      "ticker": "7971",
-      "name": "視博網訊股份有限公司",
-      "exchange": "TPEX",
-      "asset_type": "Stock",
-      "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
-      "official": "true",
-      "isin": "TW0007971B17",
-      "cfi": "",
-      "sector": "Information Technology"
-    },
-    {
-      "source_key": "tpex_emerging_basic_info",
-      "provider": "MOPS",
-      "source_url": "https://mopsfin.twse.com.tw/opendata/t187ap03_R.csv",
-      "ticker": "7972",
-      "name": "三福生醫股份有限公司",
-      "exchange": "TPEX",
-      "asset_type": "Stock",
-      "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
-      "official": "true",
-      "isin": "TW0007972B16",
-      "cfi": "",
-      "sector": "Health Care"
-    },
-    {
-      "source_key": "tpex_emerging_basic_info",
-      "provider": "MOPS",
-      "source_url": "https://mopsfin.twse.com.tw/opendata/t187ap03_R.csv",
-      "ticker": "7973",
-      "name": "數位至匯股份有限公司",
-      "exchange": "TPEX",
-      "asset_type": "Stock",
-      "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
-      "official": "true",
-      "isin": "TW0007973B15",
-      "cfi": "",
-      "sector": "Information Technology"
-    },
-    {
-      "source_key": "tpex_emerging_basic_info",
-      "provider": "MOPS",
-      "source_url": "https://mopsfin.twse.com.tw/opendata/t187ap03_R.csv",
-      "ticker": "7974",
-      "name": "數聯資安股份有限公司",
-      "exchange": "TPEX",
-      "asset_type": "Stock",
-      "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
-      "official": "true",
-      "isin": "TW0007974B14",
-      "cfi": "",
-      "sector": "Information Technology"
-    },
-    {
-      "source_key": "tpex_emerging_basic_info",
-      "provider": "MOPS",
-      "source_url": "https://mopsfin.twse.com.tw/opendata/t187ap03_R.csv",
-      "ticker": "7975",
-      "name": "佳宸科技股份有限公司",
-      "exchange": "TPEX",
-      "asset_type": "Stock",
-      "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
-      "official": "true",
-      "isin": "TW0007975B13",
-      "cfi": "",
-      "sector": "Information Technology"
-    },
-    {
-      "source_key": "tpex_mainboard_basic_info",
-      "provider": "MOPS",
-      "source_url": "https://mopsfin.twse.com.tw/opendata/t187ap03_O.csv",
-      "ticker": "7848",
-      "name": "騏億鑫科技股份有限公司",
-      "exchange": "TPEX",
-      "asset_type": "Stock",
-      "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
-      "official": "true",
-      "isin": "TW0007848004",
-      "cfi": "",
-      "sector": "Information Technology"
-    },
-    {
-      "source_key": "tpex_mainboard_basic_info",
-      "provider": "MOPS",
-      "source_url": "https://mopsfin.twse.com.tw/opendata/t187ap03_O.csv",
-      "ticker": "7869",
-      "name": "宏于電機股份有限公司",
-      "exchange": "TPEX",
-      "asset_type": "Stock",
-      "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
-      "official": "true",
-      "isin": "TW0007869000",
-      "cfi": "",
-      "sector": "Industrials"
-    },
-    {
-      "source_key": "tpex_mainboard_basic_info",
-      "provider": "MOPS",
-      "source_url": "https://mopsfin.twse.com.tw/opendata/t187ap03_O.csv",
-      "ticker": "7889",
-      "name": "騰勢股份有限公司",
-      "exchange": "TPEX",
-      "asset_type": "Stock",
-      "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
-      "official": "true",
-      "isin": "TW0007889008",
-      "cfi": "",
-      "sector": "Consumer Staples"
-    },
-    {
-      "source_key": "twse_etf_list",
-      "provider": "TWSE",
-      "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L",
-      "ticker": "00413A",
-      "name": "E.SUN Taiwan Core Technology Active ETF",
-      "exchange": "TWSE",
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "ACIM",
+      "name": "FTI-F.MS.AC IMI DLA",
+      "exchange": "FSX",
       "asset_type": "ETF",
       "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
+      "reference_scope": "exchange_directory",
       "official": "true",
-      "isin": "TW00000413A6",
+      "isin": "IE000DV7C2N9",
       "cfi": "",
       "sector": ""
     },
     {
-      "source_key": "twse_etf_list",
-      "provider": "TWSE",
-      "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L",
-      "ticker": "00416A",
-      "name": "Taishin Taiwan Small and Middle Capital Active ETF",
-      "exchange": "TWSE",
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "AZBW",
+      "name": "ALL-WLD EQ.ACT DLA",
+      "exchange": "FSX",
       "asset_type": "ETF",
       "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
+      "reference_scope": "exchange_directory",
       "official": "true",
-      "isin": "TW00000416A9",
+      "isin": "IE000J5KZO06",
       "cfi": "",
       "sector": ""
     },
     {
-      "source_key": "twse_etf_list",
-      "provider": "TWSE",
-      "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L",
-      "ticker": "00418A",
-      "name": "Fuh Hwa Taiwan Rising Star Active ETF",
-      "exchange": "TWSE",
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "AZIB",
+      "name": "ALL-EUR BD ACT EOA",
+      "exchange": "FSX",
       "asset_type": "ETF",
       "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
+      "reference_scope": "exchange_directory",
       "official": "true",
-      "isin": "TW00000418A5",
+      "isin": "IE000QH6H0A7",
       "cfi": "",
       "sector": ""
     },
     {
-      "source_key": "twse_etf_list",
-      "provider": "TWSE",
-      "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L",
-      "ticker": "00419A",
-      "name": "Schroder AI Technology Taiwan Equity Active ETF",
-      "exchange": "TWSE",
-      "asset_type": "ETF",
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "CUS2",
+      "name": "CURIS INC. O.N.",
+      "exchange": "FSX",
+      "asset_type": "Stock",
       "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
+      "reference_scope": "exchange_directory",
       "official": "true",
-      "isin": "TW00000419A3",
+      "isin": "US2312695073",
       "cfi": "",
       "sector": ""
     },
     {
-      "source_key": "twse_etf_list",
-      "provider": "TWSE",
-      "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L",
-      "ticker": "00420A",
-      "name": "NEXT FUNDS – Nomura Asia Technology Active ETF",
-      "exchange": "TWSE",
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "EAGG",
+      "name": "FTI-F.EO AG.BD EOA",
+      "exchange": "FSX",
       "asset_type": "ETF",
       "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
+      "reference_scope": "exchange_directory",
       "official": "true",
-      "isin": "TW00000420A1",
+      "isin": "IE000C9KZ7X1",
       "cfi": "",
       "sector": ""
     },
     {
-      "source_key": "twse_etf_list",
-      "provider": "TWSE",
-      "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L",
-      "ticker": "009833",
-      "name": "NEXT FUNDS – Nomura Korea Technology 30 ETF",
-      "exchange": "TWSE",
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "ESA7",
+      "name": "BPEI-MWMTE U.ETF HEOA",
+      "exchange": "FSX",
       "asset_type": "ETF",
       "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
+      "reference_scope": "exchange_directory",
       "official": "true",
-      "isin": "TW0000098334",
+      "isin": "IE000EHPAS96",
       "cfi": "",
       "sector": ""
     },
     {
-      "source_key": "twse_etf_list",
-      "provider": "TWSE",
-      "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L",
-      "ticker": "009834",
-      "name": "BlackRock iShares World Gold ETF",
-      "exchange": "TWSE",
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "FGZV",
+      "name": "UBSIUSATCLINCSF DLA",
+      "exchange": "FSX",
       "asset_type": "ETF",
       "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
+      "reference_scope": "exchange_directory",
       "official": "true",
-      "isin": "TW0000098342",
+      "isin": "IE000NKGXEF0",
       "cfi": "",
       "sector": ""
     },
     {
-      "source_key": "twse_etf_list",
-      "provider": "TWSE",
-      "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L",
-      "ticker": "009835",
-      "name": "BlackRock iShares World Mining ETF",
-      "exchange": "TWSE",
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "FGZX",
+      "name": "UBSIUSATCLINCSF SOFR+4%DL",
+      "exchange": "FSX",
       "asset_type": "ETF",
       "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
+      "reference_scope": "exchange_directory",
       "official": "true",
-      "isin": "TW0000098359",
+      "isin": "IE000BV2QLJ0",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "FNL0",
+      "name": "FRESN.UNSP.ADRS/4 DL -,50",
+      "exchange": "FSX",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "US3580701007",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "GDRT",
+      "name": "WTI-G.D.R.A.A.E DLD",
+      "exchange": "FSX",
+      "asset_type": "ETF",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "IE000W2XZ560",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "JOGM",
+      "name": "JU.OR.G.EX-US A.E.U.E.DLA",
+      "exchange": "FSX",
+      "asset_type": "ETF",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "IE000IEQEYZ8",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "JOGX",
+      "name": "HAN-JOGXUAEU DLA",
+      "exchange": "FSX",
+      "asset_type": "ETF",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "IE0004EOTCG6",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "MO6",
+      "name": "TER.PRO.S.P. O.N.",
+      "exchange": "FSX",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "IT0005786444",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "MWAC",
+      "name": "AEI-AMSCIAIIUE DLA",
+      "exchange": "FSX",
+      "asset_type": "ETF",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "IE000B92KXM1",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "PGA",
+      "name": "PANGAEA LOG.SOL. DL-,0001",
+      "exchange": "FSX",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "BMG6891L1054",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "RHLN",
+      "name": "OSHIDORI INTL.HLD. HD-,05",
+      "exchange": "FSX",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "BMG6804L1019",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "S581",
+      "name": "EUREKA METALS",
+      "exchange": "FSX",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "CA2986012045",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "T7O",
+      "name": "ACDC METALS LTD",
+      "exchange": "FSX",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "AU0000251811",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "UADV",
+      "name": "ABI-US RE.A.EQP U.ETFDLA",
+      "exchange": "FSX",
+      "asset_type": "ETF",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "LU3425654848",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "V9R0",
+      "name": "ORTUS MINERALS LTD.",
+      "exchange": "FSX",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "AU0000504094",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "VEAI",
+      "name": "VANG-EUR HY.COR EOD",
+      "exchange": "FSX",
+      "asset_type": "ETF",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "IE000BHNZ4V0",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "VEAY",
+      "name": "VANG-EUR HY.COR EOA",
+      "exchange": "FSX",
+      "asset_type": "ETF",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "IE000GL5QEA4",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "W0K",
+      "name": "BOREAL GOLD INC. NEW O.N.",
+      "exchange": "FSX",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "CA09971G1000",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "W56A",
+      "name": "BPE-E.EQ.B.DEC. EOA",
+      "exchange": "FSX",
+      "asset_type": "ETF",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "LU3307216930",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "W56B",
+      "name": "BPE-E.EQ.B.DEC. EOD",
+      "exchange": "FSX",
+      "asset_type": "ETF",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "LU3307217078",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "WDRG",
+      "name": "WTI-G.D.R.A.A.E DLA",
+      "exchange": "FSX",
+      "asset_type": "ETF",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "IE000FAQE2B1",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "WLEM",
+      "name": "AEI-JPM LEMBE DLA",
+      "exchange": "FSX",
+      "asset_type": "ETF",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "IE000EYH3DE6",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_xetra_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/1528/b52ea43a2edac92e8283d40645d1c076/data/t7-xetr-allTradableInstruments.csv",
+      "ticker": "ACIE",
+      "name": "FTI-F.MS.AC IMI EOA",
+      "exchange": "XETRA",
+      "asset_type": "ETF",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "IE000PGO3MB3",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_xetra_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/1528/b52ea43a2edac92e8283d40645d1c076/data/t7-xetr-allTradableInstruments.csv",
+      "ticker": "ACIM",
+      "name": "FTI-F.MS.AC IMI DLA",
+      "exchange": "XETRA",
+      "asset_type": "ETF",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "IE000DV7C2N9",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_xetra_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/1528/b52ea43a2edac92e8283d40645d1c076/data/t7-xetr-allTradableInstruments.csv",
+      "ticker": "AZBW",
+      "name": "ALL-WLD EQ.ACT DLA",
+      "exchange": "XETRA",
+      "asset_type": "ETF",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "IE000J5KZO06",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_xetra_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/1528/b52ea43a2edac92e8283d40645d1c076/data/t7-xetr-allTradableInstruments.csv",
+      "ticker": "AZIB",
+      "name": "ALL-EUR BD ACT EOA",
+      "exchange": "XETRA",
+      "asset_type": "ETF",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "IE000QH6H0A7",
+      "cfi": "",
+      "sector": "Fixed Income"
+    },
+    {
+      "source_key": "deutsche_boerse_xetra_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/1528/b52ea43a2edac92e8283d40645d1c076/data/t7-xetr-allTradableInstruments.csv",
+      "ticker": "EAGG",
+      "name": "FTI-F.EO AG.BD EOA",
+      "exchange": "XETRA",
+      "asset_type": "ETF",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "IE000C9KZ7X1",
+      "cfi": "",
+      "sector": "Fixed Income"
+    },
+    {
+      "source_key": "deutsche_boerse_xetra_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/1528/b52ea43a2edac92e8283d40645d1c076/data/t7-xetr-allTradableInstruments.csv",
+      "ticker": "ESA7",
+      "name": "BPEI-MWMTE U.ETF HEOA",
+      "exchange": "XETRA",
+      "asset_type": "ETF",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "IE000EHPAS96",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_xetra_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/1528/b52ea43a2edac92e8283d40645d1c076/data/t7-xetr-allTradableInstruments.csv",
+      "ticker": "EUBG",
+      "name": "EUROHOLD BULGARIA  EO-,51",
+      "exchange": "XETRA",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "BG1100114062",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_xetra_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/1528/b52ea43a2edac92e8283d40645d1c076/data/t7-xetr-allTradableInstruments.csv",
+      "ticker": "FGZU",
+      "name": "UBSIUSATCLINCSF DLA",
+      "exchange": "XETRA",
+      "asset_type": "ETF",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "IE000NKGXEF0",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_xetra_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/1528/b52ea43a2edac92e8283d40645d1c076/data/t7-xetr-allTradableInstruments.csv",
+      "ticker": "FGZV",
+      "name": "UBSIUSATCLINCSF DLA",
+      "exchange": "XETRA",
+      "asset_type": "ETF",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "IE000NKGXEF0",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_xetra_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/1528/b52ea43a2edac92e8283d40645d1c076/data/t7-xetr-allTradableInstruments.csv",
+      "ticker": "FGZW",
+      "name": "UBSIUSATCLINCSF SOFR+4%DL",
+      "exchange": "XETRA",
+      "asset_type": "ETF",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "IE000BV2QLJ0",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_xetra_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/1528/b52ea43a2edac92e8283d40645d1c076/data/t7-xetr-allTradableInstruments.csv",
+      "ticker": "FGZX",
+      "name": "UBSIUSATCLINCSF SOFR+4%DL",
+      "exchange": "XETRA",
+      "asset_type": "ETF",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "IE000BV2QLJ0",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_xetra_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/1528/b52ea43a2edac92e8283d40645d1c076/data/t7-xetr-allTradableInstruments.csv",
+      "ticker": "GDRT",
+      "name": "WTI-G.D.R.A.A.E DLD",
+      "exchange": "XETRA",
+      "asset_type": "ETF",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "IE000W2XZ560",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_xetra_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/1528/b52ea43a2edac92e8283d40645d1c076/data/t7-xetr-allTradableInstruments.csv",
+      "ticker": "JOGM",
+      "name": "JU.OR.G.EX-US A.E.U.E.DLA",
+      "exchange": "XETRA",
+      "asset_type": "ETF",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "IE000IEQEYZ8",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_xetra_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/1528/b52ea43a2edac92e8283d40645d1c076/data/t7-xetr-allTradableInstruments.csv",
+      "ticker": "JOGX",
+      "name": "HAN-JOGXUAEU DLA",
+      "exchange": "XETRA",
+      "asset_type": "ETF",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "IE0004EOTCG6",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_xetra_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/1528/b52ea43a2edac92e8283d40645d1c076/data/t7-xetr-allTradableInstruments.csv",
+      "ticker": "MWAC",
+      "name": "AEI-AMSCIAIIUE DLA",
+      "exchange": "XETRA",
+      "asset_type": "ETF",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "IE000B92KXM1",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_xetra_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/1528/b52ea43a2edac92e8283d40645d1c076/data/t7-xetr-allTradableInstruments.csv",
+      "ticker": "UADV",
+      "name": "ABI-US RE.A.EQP U.ETFDLA",
+      "exchange": "XETRA",
+      "asset_type": "ETF",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "LU3425654848",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_xetra_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/1528/b52ea43a2edac92e8283d40645d1c076/data/t7-xetr-allTradableInstruments.csv",
+      "ticker": "VEAI",
+      "name": "VANG-EUR HY.COR EOD",
+      "exchange": "XETRA",
+      "asset_type": "ETF",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "IE000BHNZ4V0",
+      "cfi": "",
+      "sector": "Fixed Income"
+    },
+    {
+      "source_key": "deutsche_boerse_xetra_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/1528/b52ea43a2edac92e8283d40645d1c076/data/t7-xetr-allTradableInstruments.csv",
+      "ticker": "VEAY",
+      "name": "VANG-EUR HY.COR EOA",
+      "exchange": "XETRA",
+      "asset_type": "ETF",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "IE000GL5QEA4",
+      "cfi": "",
+      "sector": "Fixed Income"
+    },
+    {
+      "source_key": "deutsche_boerse_xetra_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/1528/b52ea43a2edac92e8283d40645d1c076/data/t7-xetr-allTradableInstruments.csv",
+      "ticker": "W56A",
+      "name": "BPE-E.EQ.B.DEC. EOA",
+      "exchange": "XETRA",
+      "asset_type": "ETF",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "LU3307216930",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_xetra_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/1528/b52ea43a2edac92e8283d40645d1c076/data/t7-xetr-allTradableInstruments.csv",
+      "ticker": "W56B",
+      "name": "BPE-E.EQ.B.DEC. EOD",
+      "exchange": "XETRA",
+      "asset_type": "ETF",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "LU3307217078",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_xetra_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/1528/b52ea43a2edac92e8283d40645d1c076/data/t7-xetr-allTradableInstruments.csv",
+      "ticker": "WDRG",
+      "name": "WTI-G.D.R.A.A.E DLA",
+      "exchange": "XETRA",
+      "asset_type": "ETF",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "IE000FAQE2B1",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_xetra_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/1528/b52ea43a2edac92e8283d40645d1c076/data/t7-xetr-allTradableInstruments.csv",
+      "ticker": "WLEM",
+      "name": "AEI-JPM LEMBE DLA",
+      "exchange": "XETRA",
+      "asset_type": "ETF",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "IE000EYH3DE6",
+      "cfi": "",
+      "sector": "Fixed Income"
+    },
+    {
+      "source_key": "euronext_equities",
+      "provider": "Euronext",
+      "source_url": "https://live.euronext.com/pd_es/data/stocks/download?mics=dm_all_stock",
+      "ticker": "ESI",
+      "name": "ESI",
+      "exchange": "Borsa Italiana",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "IT0005412298",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "euronext_equities",
+      "provider": "Euronext",
+      "source_url": "https://live.euronext.com/pd_es/data/stocks/download?mics=dm_all_stock",
+      "ticker": "JUVEAA",
+      "name": "JUVENTUS FC AA",
+      "exchange": "Borsa Italiana",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "IT0005745085",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "euronext_equities",
+      "provider": "Euronext",
+      "source_url": "https://live.euronext.com/pd_es/data/stocks/download?mics=dm_all_stock",
+      "ticker": "YOLOAA",
+      "name": "YOLO GROUP AA",
+      "exchange": "Borsa Italiana",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "IT0005745101",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "euronext_equities",
+      "provider": "Euronext",
+      "source_url": "https://live.euronext.com/pd_es/data/stocks/download?mics=dm_all_stock",
+      "ticker": "LAES",
+      "name": "SEALSQ CORP",
+      "exchange": "Euronext",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "VGG794831062",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "hkex_securities_list",
+      "provider": "HKEX",
+      "source_url": "https://www.hkex.com.hk/eng/services/trading/securities/securitieslists/ListOfSecurities.xlsx",
+      "ticker": "02946",
+      "name": "MOON INC RTS",
+      "exchange": "HKEX",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "KYG451571155",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "hkex_securities_list",
+      "provider": "HKEX",
+      "source_url": "https://www.hkex.com.hk/eng/services/trading/securities/securitieslists/ListOfSecurities.xlsx",
+      "ticker": "02974",
+      "name": "FAR INTL RTS",
+      "exchange": "HKEX",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "KYG3320T1141",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "hkex_securities_list",
+      "provider": "HKEX",
+      "source_url": "https://www.hkex.com.hk/eng/services/trading/securities/securitieslists/ListOfSecurities.xlsx",
+      "ticker": "02979",
+      "name": "EXTRAWELL PHAR",
+      "exchange": "HKEX",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "BMG3285Q2041",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "nse_india_securities_available",
+      "provider": "NSE India",
+      "source_url": "https://nsearchives.nseindia.com/content/equities/EQUITY_L.csv",
+      "ticker": "FOODLINK",
+      "name": "Foodlink F&B Holdings (India) Limited",
+      "exchange": "NSE_IN",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "INE0PJD01021",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "nse_india_securities_available",
+      "provider": "NSE India",
+      "source_url": "https://nsearchives.nseindia.com/content/equities/EQUITY_L.csv",
+      "ticker": "IMPEXFERRO",
+      "name": "Impex Ferro Tech Limited",
+      "exchange": "NSE_IN",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "INE691G01015",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "nse_india_securities_available",
+      "provider": "NSE India",
+      "source_url": "https://nsearchives.nseindia.com/emerge/corporates/content/SME_EQUITY_L.csv",
+      "ticker": "SHREESIDHI",
+      "name": "Shree Siddhivinayak Greentech Industries Limited",
+      "exchange": "NSE_IN",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "INE1NVJ01026",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "nse_ke_listed_companies",
+      "provider": "NSE Kenya",
+      "source_url": "https://www.nse.co.ke/listed-companies/",
+      "ticker": "DNTE",
+      "name": "Dangote Refinery GDR",
+      "exchange": "NSE_KE",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "KE9940002109",
       "cfi": "",
       "sector": ""
     }
   ],
   "vanished": [
     {
-      "source_key": "bme_listed_companies",
+      "source_key": "bme_security_prices_directory",
       "provider": "BME",
       "source_url": "https://apiweb.bolsasymercados.es/Market/v1/EQ/ListedCompanies",
-      "ticker": "TRG",
-      "name": "TUBOS REUNIDOS",
+      "ticker": "S0084",
+      "name": "ALAVA INVERSIONES",
       "exchange": "BME",
       "asset_type": "Stock",
       "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
+      "reference_scope": "exchange_directory",
       "official": "true",
-      "isin": "ES0180850416",
+      "isin": "ES0107631030",
       "cfi": "",
-      "sector": ""
+      "sector": "Financials"
     },
     {
-      "source_key": "tase_securities_marketdata",
-      "provider": "TASE",
-      "source_url": "https://api.tase.co.il/api/security/securitiesmarketdata",
-      "ticker": "ACRO",
-      "name": "ACRO KVUT",
-      "exchange": "TASE",
+      "source_key": "bme_security_prices_directory",
+      "provider": "BME",
+      "source_url": "https://apiweb.bolsasymercados.es/Market/v1/EQ/ListedCompanies",
+      "ticker": "S2099",
+      "name": "ALMARO",
+      "exchange": "BME",
       "asset_type": "Stock",
       "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
+      "reference_scope": "exchange_directory",
       "official": "true",
-      "isin": "IL0011849028",
+      "isin": "ES0163021035",
       "cfi": "",
-      "sector": ""
+      "sector": "Financials"
     },
     {
-      "source_key": "tase_securities_marketdata",
-      "provider": "TASE",
-      "source_url": "https://api.tase.co.il/api/security/securitiesmarketdata",
-      "ticker": "AILN",
-      "name": "AXILION",
-      "exchange": "TASE",
+      "source_key": "bme_security_prices_directory",
+      "provider": "BME",
+      "source_url": "https://apiweb.bolsasymercados.es/Market/v1/EQ/ListedCompanies",
+      "ticker": "S3122",
+      "name": "ALCESTIS INVESTMEN",
+      "exchange": "BME",
       "asset_type": "Stock",
       "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
+      "reference_scope": "exchange_directory",
       "official": "true",
-      "isin": "IL0003830184",
+      "isin": "ES0108002033",
       "cfi": "",
-      "sector": ""
+      "sector": "Financials"
     },
     {
-      "source_key": "tase_securities_marketdata",
-      "provider": "TASE",
-      "source_url": "https://api.tase.co.il/api/security/securitiesmarketdata",
-      "ticker": "ALRPR",
-      "name": "ALROV PROPERT",
-      "exchange": "TASE",
+      "source_key": "bme_security_prices_directory",
+      "provider": "BME",
+      "source_url": "https://apiweb.bolsasymercados.es/Market/v1/EQ/ListedCompanies",
+      "ticker": "S3129",
+      "name": "ALKARIKA",
+      "exchange": "BME",
       "asset_type": "Stock",
       "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
+      "reference_scope": "exchange_directory",
       "official": "true",
-      "isin": "IL0003870198",
+      "isin": "ES0169092030",
       "cfi": "",
-      "sector": ""
+      "sector": "Financials"
     },
     {
-      "source_key": "tase_securities_marketdata",
-      "provider": "TASE",
-      "source_url": "https://api.tase.co.il/api/security/securitiesmarketdata",
-      "ticker": "NXFR.M",
-      "name": "NEXTFERM-M",
-      "exchange": "TASE",
+      "source_key": "bme_security_prices_directory",
+      "provider": "BME",
+      "source_url": "https://apiweb.bolsasymercados.es/Market/v1/EQ/ListedCompanies",
+      "ticker": "SL028",
+      "name": "ALL YOU NEED",
+      "exchange": "BME",
       "asset_type": "Stock",
       "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
+      "reference_scope": "exchange_directory",
       "official": "true",
-      "isin": "IL0011719338",
+      "isin": "ES0108162001",
       "cfi": "",
-      "sector": ""
+      "sector": "Financials"
     },
     {
-      "source_key": "tase_securities_marketdata",
-      "provider": "TASE",
-      "source_url": "https://api.tase.co.il/api/security/securitiesmarketdata",
-      "ticker": "PPBT",
-      "name": "PURPLE BIOTECH",
-      "exchange": "TASE",
+      "source_key": "cse_lk_all_security_code",
+      "provider": "CSE Sri Lanka",
+      "source_url": "https://www.cse.lk/api/allSecurityCode",
+      "ticker": "BBH.N0000",
+      "name": "BROWNS BEACH HOTELS PLC",
+      "exchange": "CSE_LK",
       "asset_type": "Stock",
       "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
+      "reference_scope": "exchange_directory",
       "official": "true",
-      "isin": "IL0007650166",
+      "isin": "LK0204N00004",
       "cfi": "",
       "sector": ""
     },
     {
-      "source_key": "tmx_etf_screener",
-      "provider": "TMX",
-      "source_url": "https://dgr53wu9i7rmp.cloudfront.net/etfs/etfs.json",
-      "ticker": "COPP",
-      "name": "Global X Copper Producers Index ETF",
-      "exchange": "TSX",
-      "asset_type": "ETF",
-      "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
-      "official": "true",
-      "isin": "",
-      "cfi": "",
-      "sector": ""
-    },
-    {
-      "source_key": "tmx_etf_screener",
-      "provider": "TMX",
-      "source_url": "https://dgr53wu9i7rmp.cloudfront.net/etfs/etfs.json",
-      "ticker": "HLIT",
-      "name": "Global X Lithium Producers Index ETF",
-      "exchange": "TSX",
-      "asset_type": "ETF",
-      "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
-      "official": "true",
-      "isin": "",
-      "cfi": "",
-      "sector": ""
-    },
-    {
-      "source_key": "tmx_etf_screener",
-      "provider": "TMX",
-      "source_url": "https://dgr53wu9i7rmp.cloudfront.net/etfs/etfs.json",
-      "ticker": "HURA",
-      "name": "Global X Uranium Index ETF",
-      "exchange": "TSX",
-      "asset_type": "ETF",
-      "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
-      "official": "true",
-      "isin": "",
-      "cfi": "",
-      "sector": ""
-    },
-    {
-      "source_key": "tmx_etf_screener",
-      "provider": "TMX",
-      "source_url": "https://dgr53wu9i7rmp.cloudfront.net/etfs/etfs.json",
-      "ticker": "NTGA",
-      "name": "NBI Target 2026 Investment Grade Bond Fund",
-      "exchange": "TSX",
-      "asset_type": "ETF",
-      "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
-      "official": "true",
-      "isin": "",
-      "cfi": "",
-      "sector": ""
-    },
-    {
-      "source_key": "tmx_etf_screener",
-      "provider": "TMX",
-      "source_url": "https://dgr53wu9i7rmp.cloudfront.net/etfs/etfs.json",
-      "ticker": "RBOT",
-      "name": "Global X Robotics & AI Index ETF",
-      "exchange": "TSX",
-      "asset_type": "ETF",
-      "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
-      "official": "true",
-      "isin": "",
-      "cfi": "",
-      "sector": ""
-    },
-    {
-      "source_key": "tmx_etf_screener",
-      "provider": "TMX",
-      "source_url": "https://dgr53wu9i7rmp.cloudfront.net/etfs/etfs.json",
-      "ticker": "RBOT.U",
-      "name": "Global X Robotics & AI Index ETF",
-      "exchange": "TSX",
-      "asset_type": "ETF",
-      "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
-      "official": "true",
-      "isin": "",
-      "cfi": "",
-      "sector": ""
-    },
-    {
-      "source_key": "tmx_etf_screener",
-      "provider": "TMX",
-      "source_url": "https://dgr53wu9i7rmp.cloudfront.net/etfs/etfs.json",
-      "ticker": "TBCF",
-      "name": "TD Target 2026 Investment Grade Bond ETF",
-      "exchange": "TSX",
-      "asset_type": "ETF",
-      "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
-      "official": "true",
-      "isin": "",
-      "cfi": "",
-      "sector": ""
-    },
-    {
-      "source_key": "tmx_etf_screener",
-      "provider": "TMX",
-      "source_url": "https://dgr53wu9i7rmp.cloudfront.net/etfs/etfs.json",
-      "ticker": "TBUF.U",
-      "name": "TD Target 2026 U.S. Investment Grade Bond ETF",
-      "exchange": "TSX",
-      "asset_type": "ETF",
-      "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
-      "official": "true",
-      "isin": "",
-      "cfi": "",
-      "sector": ""
-    },
-    {
-      "source_key": "tmx_etf_screener",
-      "provider": "TMX",
-      "source_url": "https://dgr53wu9i7rmp.cloudfront.net/etfs/etfs.json",
-      "ticker": "VVO",
-      "name": "Vanguard Global Minimum Volatility ETF",
-      "exchange": "TSX",
-      "asset_type": "ETF",
-      "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
-      "official": "true",
-      "isin": "",
-      "cfi": "",
-      "sector": ""
-    },
-    {
-      "source_key": "tmx_interlisted_companies",
-      "provider": "TMX",
-      "source_url": "https://www.tsx.com/files/trading/interlisted-companies.txt",
-      "ticker": "ODV",
-      "name": "Osisko Development Corp.",
-      "exchange": "TSXV",
+      "source_key": "cse_lk_all_security_code",
+      "provider": "CSE Sri Lanka",
+      "source_url": "https://www.cse.lk/api/allSecurityCode",
+      "ticker": "CARE.R0000",
+      "name": "PRINTCARE  PLC",
+      "exchange": "CSE_LK",
       "asset_type": "Stock",
       "listing_status": "active",
-      "reference_scope": "interlisted_subset",
+      "reference_scope": "exchange_directory",
       "official": "true",
-      "isin": "",
+      "isin": "LK0241R00007",
       "cfi": "",
       "sector": ""
     },
     {
-      "source_key": "tpex_emerging_basic_info",
-      "provider": "MOPS",
-      "source_url": "https://mopsfin.twse.com.tw/opendata/t187ap03_R.csv",
-      "ticker": "7848",
-      "name": "騏億鑫科技股份有限公司",
-      "exchange": "TPEX",
+      "source_key": "cse_lk_company_info_summary",
+      "provider": "CSE Sri Lanka",
+      "source_url": "https://www.cse.lk/api/companyInfoSummery",
+      "ticker": "CARE.R0000",
+      "name": "PRINTCARE  PLC",
+      "exchange": "CSE_LK",
       "asset_type": "Stock",
       "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
+      "reference_scope": "exchange_directory",
       "official": "true",
-      "isin": "TW0007848B18",
-      "cfi": "",
-      "sector": "Information Technology"
-    },
-    {
-      "source_key": "tpex_emerging_basic_info",
-      "provider": "MOPS",
-      "source_url": "https://mopsfin.twse.com.tw/opendata/t187ap03_R.csv",
-      "ticker": "7869",
-      "name": "宏于電機股份有限公司",
-      "exchange": "TPEX",
-      "asset_type": "Stock",
-      "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
-      "official": "true",
-      "isin": "TW0007869B12",
-      "cfi": "",
-      "sector": "Industrials"
-    },
-    {
-      "source_key": "tpex_emerging_basic_info",
-      "provider": "MOPS",
-      "source_url": "https://mopsfin.twse.com.tw/opendata/t187ap03_R.csv",
-      "ticker": "7889",
-      "name": "騰勢股份有限公司",
-      "exchange": "TPEX",
-      "asset_type": "Stock",
-      "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
-      "official": "true",
-      "isin": "TW0007889B18",
-      "cfi": "",
-      "sector": "Consumer Staples"
-    },
-    {
-      "source_key": "vienna_listed_companies",
-      "provider": "Wiener Boerse",
-      "source_url": "https://www.wienerborse.at/en/listing/shares/companies-list/",
-      "ticker": "MARI",
-      "name": "Marinomed Biotech AG",
-      "exchange": "VSE",
-      "asset_type": "Stock",
-      "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
-      "official": "true",
-      "isin": "ATMARINOMED6",
+      "isin": "LK0241R00007",
       "cfi": "",
       "sector": ""
     },
     {
-      "source_key": "zagreb_securities_directory",
-      "provider": "ZSE Croatia",
-      "source_url": "https://zse.hr/en/shares/68",
-      "ticker": "KBZ",
-      "name": "AGRAM BANKA d.d.",
-      "exchange": "ZSE",
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "04X",
+      "name": "PERSONALIS INC. DL-,001",
+      "exchange": "FSX",
       "asset_type": "Stock",
       "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
+      "reference_scope": "exchange_directory",
       "official": "true",
-      "isin": "HRKBZ0RA0005",
-      "cfi": "",
-      "sector": "K"
-    },
-    {
-      "source_key": "zse_zw_listed_companies",
-      "provider": "ZSE Zimbabwe",
-      "source_url": "https://www.zse.co.zw/listed-securities/equity",
-      "ticker": "OKZ",
-      "name": "OK Zimbabwe Limited",
-      "exchange": "ZSE_ZW",
-      "asset_type": "Stock",
-      "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
-      "official": "true",
-      "isin": "ZW0009011785",
+      "isin": "US71535D1063",
       "cfi": "",
       "sector": ""
     },
     {
-      "source_key": "zse_zw_listed_companies",
-      "provider": "ZSE Zimbabwe",
-      "source_url": "https://www.zse.co.zw/listed-securities/equity",
-      "ticker": "TANG",
-      "name": "Tanganda Limited",
-      "exchange": "ZSE_ZW",
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "1CO1",
+      "name": "COVESTRO AG SP.ADR 1/2",
+      "exchange": "FSX",
       "asset_type": "Stock",
       "listing_status": "active",
-      "reference_scope": "listed_companies_subset",
+      "reference_scope": "exchange_directory",
       "official": "true",
-      "isin": "ZW0009012411",
+      "isin": "US22304D2071",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "1S6",
+      "name": "STEADFAST GROUP LTD",
+      "exchange": "FSX",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "AU000000SDF8",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "2JW",
+      "name": "JAMIESON WELLNESS INC.",
+      "exchange": "FSX",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "CA4707481046",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "377A",
+      "name": "SIRIOS RESOURCES INC. NEW",
+      "exchange": "FSX",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "CA8299085081",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "3GF",
+      "name": "GFINITY PLC     LS -,0001",
+      "exchange": "FSX",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "GB00BT9QD572",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "3ZM",
+      "name": "LIBERTYSTREAM I.P. O.N.",
+      "exchange": "FSX",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "CA53155T1084",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "4E90",
+      "name": "GOGO AI NETWORK NEW O.N.",
+      "exchange": "FSX",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "CA3799731003",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "4EA",
+      "name": "QPM ENERGY",
+      "exchange": "FSX",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "AU0000122251",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "5ZO0",
+      "name": "SKYCAP INVESTMENT HLDGS",
+      "exchange": "FSX",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "CA83086W1023",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "75N0",
+      "name": "SERA.SPACE INV.TR. LS-,01",
+      "exchange": "FSX",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "GB00BW6HS596",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "8D4",
+      "name": "VALARIS LTD       DL -,40",
+      "exchange": "FSX",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "BMG9460G1015",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "9YQ",
+      "name": "RIVER TECH       EO -,005",
+      "exchange": "FSX",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "MT0001710103",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "A1OS",
+      "name": "ALL FOR ONE GROUP NA O.N.",
+      "exchange": "FSX",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "DE0005110001",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "AES",
+      "name": "AES CORP.          DL-,01",
+      "exchange": "FSX",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "US00130H1059",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "AEZ",
+      "name": "MERCER INTL INC.     DL 1",
+      "exchange": "FSX",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "US5880561015",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "AU4",
+      "name": "AUSGOLD LTD",
+      "exchange": "FSX",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "AU000000AUC7",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "CUS1",
+      "name": "CURIS INC.    NEW DL -,01",
+      "exchange": "FSX",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "US2312694084",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "J9I0",
+      "name": "5E ADVANCED MATERIALS CDI",
+      "exchange": "FSX",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "AU0000186207",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "LW2",
+      "name": "DISTRIBUTION SOL.GRP.DL 1",
+      "exchange": "FSX",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "US5207761058",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "MLW",
+      "name": "MARINEMAX         DL-,001",
+      "exchange": "FSX",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "US5679081084",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "NUVA",
+      "name": "NORATIS AG  INH. O.N.",
+      "exchange": "FSX",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "DE000A2E4MK4",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "PM7",
+      "name": "REVOLVE RENEW.POWER CORP.",
+      "exchange": "FSX",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "CA76157B1067",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "S580",
+      "name": "EUREKA METALS",
+      "exchange": "FSX",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "CA2986011054",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "SHR2",
+      "name": "SCHINDLER  SF-,1",
+      "exchange": "FSX",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "CH1391509903",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "V9R",
+      "name": "VRX SILICA LTD.",
+      "exchange": "FSX",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "AU000000VRX5",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "ticker": "YRR",
+      "name": "ZIP CO. LTD DEF",
+      "exchange": "FSX",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "AU0000494494",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_xetra_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/1528/b52ea43a2edac92e8283d40645d1c076/data/t7-xetr-allTradableInstruments.csv",
+      "ticker": "04X",
+      "name": "PERSONALIS INC. DL-,001",
+      "exchange": "XETRA",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "US71535D1063",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "deutsche_boerse_xetra_all_tradable_equities",
+      "provider": "Deutsche Boerse",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/1528/b52ea43a2edac92e8283d40645d1c076/data/t7-xetr-allTradableInstruments.csv",
+      "ticker": "A1OS",
+      "name": "ALL FOR ONE GROUP NA O.N.",
+      "exchange": "XETRA",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "DE0005110001",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "euronext_equities",
+      "provider": "Euronext",
+      "source_url": "https://live.euronext.com/pd_es/data/stocks/download?mics=dm_all_stock",
+      "ticker": "ESIGM",
+      "name": "ESI",
+      "exchange": "Borsa Italiana",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "IT0005421885",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "euronext_equities",
+      "provider": "Euronext",
+      "source_url": "https://live.euronext.com/pd_es/data/stocks/download?mics=dm_all_stock",
+      "ticker": "INC",
+      "name": "INNOVATEC",
+      "exchange": "Borsa Italiana",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "IT0005412298",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "euronext_equities",
+      "provider": "Euronext",
+      "source_url": "https://live.euronext.com/pd_es/data/stocks/download?mics=dm_all_stock",
+      "ticker": "MTVAA",
+      "name": "MONDO TV AA",
+      "exchange": "Borsa Italiana",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "IT0005730533",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "euronext_equities",
+      "provider": "Euronext",
+      "source_url": "https://live.euronext.com/pd_es/data/stocks/download?mics=dm_all_stock",
+      "ticker": "SCAXA",
+      "name": "SMART CAPITAL AXA",
+      "exchange": "Borsa Italiana",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "IT0005743494",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "euronext_equities",
+      "provider": "Euronext",
+      "source_url": "https://live.euronext.com/pd_es/data/stocks/download?mics=dm_all_stock",
+      "ticker": "1AES",
+      "name": "AES Corp/The",
+      "exchange": "Euronext",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "secondary_listing_subset",
+      "official": "true",
+      "isin": "US00130H1059",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "euronext_equities",
+      "provider": "Euronext",
+      "source_url": "https://live.euronext.com/pd_es/data/stocks/download?mics=dm_all_stock",
+      "ticker": "1TECH",
+      "name": "Bio-Techne Corp",
+      "exchange": "Euronext",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "secondary_listing_subset",
+      "official": "true",
+      "isin": "US09073M1045",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "euronext_equities",
+      "provider": "Euronext",
+      "source_url": "https://live.euronext.com/pd_es/data/stocks/download?mics=dm_all_stock",
+      "ticker": "RIVER",
+      "name": "RIVER TECH",
+      "exchange": "OSL",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "MT0001710103",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "hkex_securities_list",
+      "provider": "HKEX",
+      "source_url": "https://www.hkex.com.hk/eng/services/trading/securities/securitieslists/ListOfSecurities.xlsx",
+      "ticker": "02952",
+      "name": "GROWN UP GP-OLD",
+      "exchange": "HKEX",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "KYG4147A1224",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "hkex_securities_list",
+      "provider": "HKEX",
+      "source_url": "https://www.hkex.com.hk/eng/services/trading/securities/securitieslists/ListOfSecurities.xlsx",
+      "ticker": "02982",
+      "name": "GRAND OCEAN-4K",
+      "exchange": "HKEX",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "KYG4064U1351",
+      "cfi": "",
+      "sector": ""
+    },
+    {
+      "source_key": "hkex_securities_list",
+      "provider": "HKEX",
+      "source_url": "https://www.hkex.com.hk/eng/services/trading/securities/securitieslists/ListOfSecurities.xlsx",
+      "ticker": "02984",
+      "name": "NEW RAY MED-8K",
+      "exchange": "HKEX",
+      "asset_type": "Stock",
+      "listing_status": "active",
+      "reference_scope": "exchange_directory",
+      "official": "true",
+      "isin": "BMG647462024",
       "cfi": "",
       "sector": ""
     }
   ],
   "changed": [
     {
-      "source_key": "tase_securities_marketdata",
-      "exchange": "TASE",
-      "ticker": "WATR-M",
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "exchange": "FSX",
+      "ticker": "0GE",
       "change_types": [
         "name_change"
       ],
       "changes": {
         "name": {
-          "before": "WATER IO.M",
-          "after": "WATER IO-M"
+          "before": "RVRC HOLDING AB",
+          "after": "RVRC GROUP AB"
         }
       }
     },
     {
-      "source_key": "tmx_etf_screener",
-      "exchange": "TSX",
-      "ticker": "SAFE",
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "exchange": "FSX",
+      "ticker": "1B1",
       "change_types": [
         "name_change"
       ],
       "changes": {
         "name": {
-          "before": "Global X Equal Weight Canadian Insurance Index ETF",
-          "after": "Global X Equal Weight Canadian Life Insurance Index ETF"
+          "before": "ONCOARENDI THERAP  ZY-,01",
+          "after": "MOLECURE S.A.      ZY-,01"
         }
       }
     },
     {
-      "source_key": "tpex_emerging_basic_info",
-      "exchange": "TPEX",
-      "ticker": "7954",
-      "change_types": [
-        "field_change"
-      ],
-      "changes": {
-        "sector": {
-          "before": "",
-          "after": "Information Technology"
-        }
-      }
-    },
-    {
-      "source_key": "tpex_mainboard_basic_info",
-      "exchange": "TPEX",
-      "ticker": "3489",
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "exchange": "FSX",
+      "ticker": "9PU",
       "change_types": [
         "name_change"
       ],
       "changes": {
         "name": {
-          "before": "森寶開發股份有限公司",
-          "after": "長耀地產投資股份有限公司"
+          "before": "GLOBAL COSMED SA C,F ZY1",
+          "after": "DR. MIELE COSMED  C,F ZY1"
         }
       }
     },
     {
-      "source_key": "tpex_mainboard_basic_info",
-      "exchange": "TPEX",
-      "ticker": "6474",
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "exchange": "FSX",
+      "ticker": "A2G",
       "change_types": [
         "name_change"
       ],
       "changes": {
         "name": {
-          "before": "華豫寧股份有限公司",
-          "after": "維夫拉克控股股份有限公司"
+          "before": "INFINITY NAT RES  A O.N.",
+          "after": "INFINITY NAT.RES.H.A O.N."
+        }
+      }
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "exchange": "FSX",
+      "ticker": "CPT",
+      "change_types": [
+        "name_change"
+      ],
+      "changes": {
+        "name": {
+          "before": "COLLPLANT BIOTECH. IS-,01",
+          "after": "OPTIPHI COMPUTING  IS-,01"
+        }
+      }
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "exchange": "FSX",
+      "ticker": "EVD0",
+      "change_types": [
+        "name_change"
+      ],
+      "changes": {
+        "name": {
+          "before": "CTS EVENTIM UNSP.ADR/0,25",
+          "after": "CTS EVENTIM UNSP.ADR/0,5"
+        }
+      }
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "exchange": "FSX",
+      "ticker": "GFT0",
+      "change_types": [
+        "name_change"
+      ],
+      "changes": {
+        "name": {
+          "before": "GFT TECHS UNSP.ADR/ 1/5",
+          "after": "GFT TECHS UNSP.ADR/ 1/2"
+        }
+      }
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "exchange": "FSX",
+      "ticker": "HENE",
+      "change_types": [
+        "name_change"
+      ],
+      "changes": {
+        "name": {
+          "before": "HENKEL AG CO.KGAA ADR 4/1",
+          "after": "HENK.AG CO.KGAA S.ADR 1/4"
+        }
+      }
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "exchange": "FSX",
+      "ticker": "IGV0",
+      "change_types": [
+        "name_change"
+      ],
+      "changes": {
+        "name": {
+          "before": "IGNITIS GRUPE AB EO 22,33",
+          "after": "IGNITIS GROUP AB EO 22,33"
+        }
+      }
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "exchange": "FSX",
+      "ticker": "IUSA",
+      "change_types": [
+        "name_change"
+      ],
+      "changes": {
+        "name": {
+          "before": "ISHS-CORE S+P 500 DL D",
+          "after": "ISHS-CORE S+P 500 U.E.B"
+        }
+      }
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "exchange": "FSX",
+      "ticker": "JMBA",
+      "change_types": [
+        "name_change"
+      ],
+      "changes": {
+        "name": {
+          "before": "JPM-USD EMSV BD UE A",
+          "after": "JPM-USD EM BD AC. UE A"
+        }
+      }
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "exchange": "FSX",
+      "ticker": "JMBE",
+      "change_types": [
+        "name_change"
+      ],
+      "changes": {
+        "name": {
+          "before": "JPM-USD EMSV BD UE HEOA",
+          "after": "JPM-USD EM BD AC. UE HEOA"
+        }
+      }
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "exchange": "FSX",
+      "ticker": "JPBM",
+      "change_types": [
+        "name_change"
+      ],
+      "changes": {
+        "name": {
+          "before": "JPM-USD EMSV BD UE D",
+          "after": "JPM-USD EM BD AC. UE D"
+        }
+      }
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "exchange": "FSX",
+      "ticker": "LM0D",
+      "change_types": [
+        "name_change"
+      ],
+      "changes": {
+        "name": {
+          "before": "LIBERTY MED.A FORMULA ONE",
+          "after": "LIBERTY MED.A"
+        }
+      }
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "exchange": "FSX",
+      "ticker": "LM0F",
+      "change_types": [
+        "name_change"
+      ],
+      "changes": {
+        "name": {
+          "before": "LIBERTY MED.C FORMULA ONE",
+          "after": "LIBERTY MED.C"
+        }
+      }
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "exchange": "FSX",
+      "ticker": "MEN",
+      "change_types": [
+        "name_change"
+      ],
+      "changes": {
+        "name": {
+          "before": "AUX INTERN.        HD-,01",
+          "after": "ISUCAL TECHNOLOGY  HD-,01"
+        }
+      }
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "exchange": "FSX",
+      "ticker": "SMF3",
+      "change_types": [
+        "isin_change"
+      ],
+      "changes": {
+        "isin": {
+          "before": "XS2472334239",
+          "after": "XS3541284116"
+        }
+      }
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "exchange": "FSX",
+      "ticker": "WDL",
+      "change_types": [
+        "name_change"
+      ],
+      "changes": {
+        "name": {
+          "before": "NAKIKI SE INH O.N. KONV.",
+          "after": "NAKIKI SE INH O.N."
+        }
+      }
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "exchange": "FSX",
+      "ticker": "WELA",
+      "change_types": [
+        "name_change"
+      ],
+      "changes": {
+        "name": {
+          "before": "AM.MSCI ACWI SRI CPA A",
+          "after": "AM.MSCI ACWI SCR. CPA A"
+        }
+      }
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "exchange": "FSX",
+      "ticker": "WT5",
+      "change_types": [
+        "name_change"
+      ],
+      "changes": {
+        "name": {
+          "before": "CALIF. WATER SERV. GRP",
+          "after": "WATERMARK UTILITIES"
+        }
+      }
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "exchange": "FSX",
+      "ticker": "XG11",
+      "change_types": [
+        "name_change"
+      ],
+      "changes": {
+        "name": {
+          "before": "XTRIE MGSD11SC 1CDLA",
+          "after": "XTRIMADRBHUM 1CDLA"
+        }
+      }
+    },
+    {
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "exchange": "FSX",
+      "ticker": "XG12",
+      "change_types": [
+        "name_change"
+      ],
+      "changes": {
+        "name": {
+          "before": "XTRIE MGCE 1CDLA",
+          "after": "XTRIGLTECH 1CDLA"
+        }
+      }
+    },
+    {
+      "source_key": "deutsche_boerse_xetra_all_tradable_equities",
+      "exchange": "XETRA",
+      "ticker": "IUSA",
+      "change_types": [
+        "name_change"
+      ],
+      "changes": {
+        "name": {
+          "before": "ISHS-CORE S+P 500 DL D",
+          "after": "ISHS-CORE S+P 500 U.E.B"
+        }
+      }
+    },
+    {
+      "source_key": "deutsche_boerse_xetra_all_tradable_equities",
+      "exchange": "XETRA",
+      "ticker": "JMBA",
+      "change_types": [
+        "name_change"
+      ],
+      "changes": {
+        "name": {
+          "before": "JPM-USD EMSV BD UE A",
+          "after": "JPM-USD EM BD AC. UE A"
+        }
+      }
+    },
+    {
+      "source_key": "deutsche_boerse_xetra_all_tradable_equities",
+      "exchange": "XETRA",
+      "ticker": "JMBE",
+      "change_types": [
+        "name_change"
+      ],
+      "changes": {
+        "name": {
+          "before": "JPM-USD EMSV BD UE HEOA",
+          "after": "JPM-USD EM BD AC. UE HEOA"
+        }
+      }
+    },
+    {
+      "source_key": "deutsche_boerse_xetra_all_tradable_equities",
+      "exchange": "XETRA",
+      "ticker": "JPBM",
+      "change_types": [
+        "name_change"
+      ],
+      "changes": {
+        "name": {
+          "before": "JPM-USD EMSV BD UE D",
+          "after": "JPM-USD EM BD AC. UE D"
+        }
+      }
+    },
+    {
+      "source_key": "deutsche_boerse_xetra_all_tradable_equities",
+      "exchange": "XETRA",
+      "ticker": "LM0F",
+      "change_types": [
+        "name_change"
+      ],
+      "changes": {
+        "name": {
+          "before": "LIBERTY MED.C FORMULA ONE",
+          "after": "LIBERTY MED.C"
+        }
+      }
+    },
+    {
+      "source_key": "deutsche_boerse_xetra_all_tradable_equities",
+      "exchange": "XETRA",
+      "ticker": "SMF3",
+      "change_types": [
+        "isin_change"
+      ],
+      "changes": {
+        "isin": {
+          "before": "XS2472334239",
+          "after": "XS3541284116"
+        }
+      }
+    },
+    {
+      "source_key": "deutsche_boerse_xetra_all_tradable_equities",
+      "exchange": "XETRA",
+      "ticker": "WDL",
+      "change_types": [
+        "name_change"
+      ],
+      "changes": {
+        "name": {
+          "before": "NAKIKI SE INH O.N. KONV.",
+          "after": "NAKIKI SE INH O.N."
+        }
+      }
+    },
+    {
+      "source_key": "deutsche_boerse_xetra_all_tradable_equities",
+      "exchange": "XETRA",
+      "ticker": "WELA",
+      "change_types": [
+        "name_change"
+      ],
+      "changes": {
+        "name": {
+          "before": "AM.MSCI ACWI SRI CPA A",
+          "after": "AM.MSCI ACWI SCR. CPA A"
+        }
+      }
+    },
+    {
+      "source_key": "deutsche_boerse_xetra_all_tradable_equities",
+      "exchange": "XETRA",
+      "ticker": "WELB",
+      "change_types": [
+        "name_change"
+      ],
+      "changes": {
+        "name": {
+          "before": "AM.MSCI ACWI SRI CPA A",
+          "after": "AM.MSCI ACWI SCR. CPA A"
+        }
+      }
+    },
+    {
+      "source_key": "deutsche_boerse_xetra_all_tradable_equities",
+      "exchange": "XETRA",
+      "ticker": "XG11",
+      "change_types": [
+        "name_change"
+      ],
+      "changes": {
+        "name": {
+          "before": "XTRIE MGSD11SC 1CDLA",
+          "after": "XTRIMADRBHUM 1CDLA"
+        }
+      }
+    },
+    {
+      "source_key": "deutsche_boerse_xetra_all_tradable_equities",
+      "exchange": "XETRA",
+      "ticker": "XG12",
+      "change_types": [
+        "name_change"
+      ],
+      "changes": {
+        "name": {
+          "before": "XTRIE MGCE 1CDLA",
+          "after": "XTRIGLTECH 1CDLA"
+        }
+      }
+    },
+    {
+      "source_key": "euronext_equities",
+      "exchange": "Euronext",
+      "ticker": "1MOD",
+      "change_types": [
+        "name_change"
+      ],
+      "changes": {
+        "name": {
+          "before": "MODINE MANUFACTURI",
+          "after": "MODEXUS SOLUTIONS"
+        }
+      }
+    },
+    {
+      "source_key": "euronext_equities",
+      "exchange": "Euronext",
+      "ticker": "YOUNI",
+      "change_types": [
+        "isin_change"
+      ],
+      "changes": {
+        "isin": {
+          "before": "LU2999653251",
+          "after": "FR001401C6M2"
+        }
+      }
+    },
+    {
+      "source_key": "euronext_equities",
+      "exchange": "Euronext",
+      "ticker": "YOUNW",
+      "change_types": [
+        "isin_change"
+      ],
+      "changes": {
+        "isin": {
+          "before": "LU2999660207",
+          "after": "FR001401C6L4"
+        }
+      }
+    },
+    {
+      "source_key": "hkex_securities_list",
+      "exchange": "HKEX",
+      "ticker": "00065",
+      "change_types": [
+        "name_change"
+      ],
+      "changes": {
+        "name": {
+          "before": "GRAND OCEAN-5K",
+          "after": "GRAND OCEAN AR"
+        }
+      }
+    },
+    {
+      "source_key": "hkex_securities_list",
+      "exchange": "HKEX",
+      "ticker": "01842",
+      "change_types": [
+        "name_change"
+      ],
+      "changes": {
+        "name": {
+          "before": "GROWN UP GP-NEW",
+          "after": "GROWN UP GROUP"
+        }
+      }
+    },
+    {
+      "source_key": "hkex_securities_list",
+      "exchange": "HKEX",
+      "ticker": "03489",
+      "change_types": [
+        "name_change"
+      ],
+      "changes": {
+        "name": {
+          "before": "EFUND AI",
+          "after": "EFUND HKUS AI"
+        }
+      }
+    },
+    {
+      "source_key": "hkex_securities_list",
+      "exchange": "HKEX",
+      "ticker": "06108",
+      "change_types": [
+        "name_change"
+      ],
+      "changes": {
+        "name": {
+          "before": "NEW RAY MED-10K",
+          "after": "NEW RAY MEDIC"
+        }
+      }
+    },
+    {
+      "source_key": "nse_india_securities_available",
+      "exchange": "NSE_IN",
+      "ticker": "INTERARCH",
+      "change_types": [
+        "isin_change"
+      ],
+      "changes": {
+        "isin": {
+          "before": "INE00M901018",
+          "after": "INE00M901026"
         }
       }
     }

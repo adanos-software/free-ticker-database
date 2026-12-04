@@ -7,12 +7,12 @@
   },
   "summary": {
     "before_rows": 97785,
-    "after_rows": 97785,
+    "after_rows": 97814,
     "overall_shrink_pct": 0.0,
     "removed_rows": 0,
     "evidenced_removed_rows": 0,
     "unevidenced_removed_rows": 0,
-    "critical_field_changes": 0,
+    "critical_field_changes": 2,
     "unevidenced_critical_field_changes": 0,
     "before_duplicate_listing_keys": 0,
     "after_duplicate_listing_keys": 0,
@@ -23,7 +23,20 @@
   "unevidenced_removed_listing_keys": [],
   "evidenced_removed_listing_keys": [],
   "unevidenced_critical_field_changes": [],
-  "critical_field_changes": [],
+  "critical_field_changes": [
+    {
+      "listing_key": "BSE_IN::INTERARCH",
+      "field_name": "isin",
+      "old_value": "INE00M901018",
+      "new_value": "INE00M901026"
+    },
+    {
+      "listing_key": "NSE_IN::INTERARCH",
+      "field_name": "isin",
+      "old_value": "INE00M901018",
+      "new_value": "INE00M901026"
+    }
+  ],
   "generated_official_change_evidence": [],
   "generated_reviewed_transition_evidence": [],
   "venue_findings": [
@@ -219,7 +232,7 @@
     {
       "exchange": "CSE_LK",
       "before_rows": 324,
-      "after_rows": 324,
+      "after_rows": 327,
       "shrink_pct": 0.0,
       "removed_rows": 0,
       "unevidenced_removed_rows": 0,
@@ -300,7 +313,7 @@
     {
       "exchange": "HKEX",
       "before_rows": 3272,
-      "after_rows": 3272,
+      "after_rows": 3275,
       "shrink_pct": 0.0,
       "removed_rows": 0,
       "unevidenced_removed_rows": 0,
@@ -462,7 +475,7 @@
     {
       "exchange": "NSE_IN",
       "before_rows": 3555,
-      "after_rows": 3555,
+      "after_rows": 3557,
       "shrink_pct": 0.0,
       "removed_rows": 0,
       "unevidenced_removed_rows": 0,
@@ -471,7 +484,7 @@
     {
       "exchange": "NSE_KE",
       "before_rows": 80,
-      "after_rows": 80,
+      "after_rows": 81,
       "shrink_pct": 0.0,
       "removed_rows": 0,
       "unevidenced_removed_rows": 0,
@@ -759,7 +772,7 @@
     {
       "exchange": "XETRA",
       "before_rows": 5602,
-      "after_rows": 5602,
+      "after_rows": 5622,
       "shrink_pct": 0.0,
       "removed_rows": 0,
       "unevidenced_removed_rows": 0,
