@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-03T08:12:52Z",
+    "generated_at": "2026-12-04T09:02:32Z",
     "source_files": {
       "listings_csv": "data/listings.csv",
       "instrument_scopes_csv": "data/instrument_scopes.csv",
@@ -19,7 +19,6 @@
   "status": "fail",
   "failing_checks": [
     "core_identity_known_bugs_zero",
-    "core_isin_coverage_99",
     "core_taxonomy_coverage_99",
     "core_official_name_hard_mismatches_zero",
     "core_equity_recall_99",
@@ -27,42 +26,42 @@
   ],
   "universe": {
     "name": "instrument_scope=core",
-    "rows": 63656,
-    "joined_listings": 63656,
-    "scope_rows": 63656
+    "rows": 63615,
+    "joined_listings": 63615,
+    "scope_rows": 63615
   },
   "completeness": {
     "isin": {
-      "n": 63656,
-      "filled": 63006,
-      "missing": 650,
-      "pct": 98.98,
-      "fills_needed_for_99": 14,
-      "pass": false
+      "n": 63615,
+      "filled": 62979,
+      "missing": 636,
+      "pct": 99.0,
+      "fills_needed_for_99": 0,
+      "pass": true
     },
     "country": {
-      "n": 63656,
-      "filled": 63614,
+      "n": 63615,
+      "filled": 63573,
       "missing": 42,
       "pct": 99.93,
       "fills_needed_for_99": 0,
       "pass": true
     },
     "taxonomy": {
-      "n": 63656,
-      "filled": 62998,
-      "missing": 658,
+      "n": 63615,
+      "filled": 62958,
+      "missing": 657,
       "pct": 98.97,
-      "fills_needed_for_99": 22,
+      "fills_needed_for_99": 21,
       "pass": false
     },
     "missing_isin_by_exchange": {
-      "NYSE ARCA": 114,
+      "NYSE ARCA": 106,
       "ASX": 98,
-      "TSX": 87,
+      "TSX": 86,
       "NASDAQ": 81,
-      "BATS": 56,
       "TSXV": 53,
+      "BATS": 51,
       "SSE": 30,
       "NEO": 25,
       "NYSE": 23,
@@ -85,8 +84,8 @@
       "HNX": 10
     },
     "missing_category_by_exchange": {
-      "NYSE ARCA": 22,
       "TSX": 22,
+      "NYSE ARCA": 21,
       "AMS": 17,
       "XETRA": 17,
       "NASDAQ": 15,
@@ -96,17 +95,17 @@
     }
   },
   "identity": {
-    "official_isin_mismatch": 19,
+    "official_isin_mismatch": 20,
     "official_name_mismatch": 11,
     "open_collision_groups": 15,
-    "quarantine_unresolved": 1224,
+    "quarantine_unresolved": 1220,
     "quarantine_proposed_clear": 285,
     "quarantine_kept": 549
   },
   "entry_quality_status": {
-    "pass": 60097,
-    "source_gap": 3516,
-    "warn": 31,
+    "pass": 60113,
+    "source_gap": 3458,
+    "warn": 32,
     "notice": 12
   },
   "checks": [
@@ -114,9 +113,9 @@
       "name": "core_identity_known_bugs_zero",
       "status": "fail",
       "details": {
-        "official_isin_mismatch": 19,
+        "official_isin_mismatch": 20,
         "official_isin_mismatch_unexpected": 0,
-        "official_isin_mismatch_reviewed_holds": 19,
+        "official_isin_mismatch_reviewed_holds": 20,
         "open_collision_groups": 15,
         "sample_mismatch": [],
         "sample_collision_isins": [
@@ -135,25 +134,25 @@
     },
     {
       "name": "core_isin_coverage_99",
-      "status": "fail",
+      "status": "pass",
       "details": {
-        "n": 63656,
-        "filled": 63006,
-        "missing": 650,
-        "pct": 98.98,
-        "fills_needed_for_99": 14,
-        "pass": false
+        "n": 63615,
+        "filled": 62979,
+        "missing": 636,
+        "pct": 99.0,
+        "fills_needed_for_99": 0,
+        "pass": true
       }
     },
     {
       "name": "core_taxonomy_coverage_99",
       "status": "fail",
       "details": {
-        "n": 63656,
-        "filled": 62998,
-        "missing": 658,
+        "n": 63615,
+        "filled": 62958,
+        "missing": 657,
         "pct": 98.97,
-        "fills_needed_for_99": 22,
+        "fills_needed_for_99": 21,
         "pass": false
       }
     },
@@ -161,8 +160,8 @@
       "name": "core_country_coverage_99",
       "status": "pass",
       "details": {
-        "n": 63656,
-        "filled": 63614,
+        "n": 63615,
+        "filled": 63573,
         "missing": 42,
         "pct": 99.93,
         "fills_needed_for_99": 0,
