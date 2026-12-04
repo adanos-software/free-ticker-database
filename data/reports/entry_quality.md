@@ -1,14 +1,14 @@
 # Entry Quality Report
 
-Generated at: `2026-12-04T13:17:29Z`
+Generated at: `2026-12-04T13:43:13Z`
 
 ## Status Counts
 
 | Status | Rows |
 |---|---:|
 | notice | 14 |
-| pass | 86,941 |
-| source_gap | 10,785 |
+| pass | 86,943 |
+| source_gap | 10,783 |
 | warn | 45 |
 
 ## Issue Counts
@@ -17,8 +17,8 @@ Generated at: `2026-12-04T13:17:29Z`
 |---|---:|
 | official_reference_gap | 6,534 |
 | venue_missing_official_source | 3,287 |
-| expected_missing_primary_isin | 662 |
-| missing_stock_sector | 551 |
+| expected_missing_primary_isin | 661 |
+| missing_stock_sector | 549 |
 | missing_etf_category | 135 |
 | official_name_mismatch | 23 |
 | official_isin_mismatch | 22 |
@@ -32,7 +32,7 @@ Generated at: `2026-12-04T13:17:29Z`
 | OTC | 8,499 | 2 | 3,240 | 11 | 0 |
 | XSTU | 0 | 0 | 2,773 | 0 | 0 |
 | FSX | 7,622 | 0 | 521 | 0 | 0 |
-| NASDAQ | 4,496 | 6 | 278 | 3 | 0 |
+| NASDAQ | 4,497 | 6 | 277 | 3 | 0 |
 | BMV | 91 | 0 | 253 | 0 | 0 |
 | XETRA | 5,366 | 0 | 236 | 0 | 0 |
 | Munich | 0 | 0 | 223 | 0 | 0 |
@@ -46,7 +46,7 @@ Generated at: `2026-12-04T13:17:29Z`
 | Euronext | 1,333 | 0 | 142 | 1 | 0 |
 | TSXV | 1,280 | 0 | 139 | 3 | 0 |
 | HKEX | 3,148 | 0 | 121 | 3 | 0 |
-| NYSE | 1,926 | 0 | 101 | 0 | 0 |
+| NYSE | 1,927 | 0 | 100 | 0 | 0 |
 | NSE_IN | 3,463 | 0 | 92 | 0 | 0 |
 | TASE | 711 | 0 | 90 | 0 | 0 |
 
