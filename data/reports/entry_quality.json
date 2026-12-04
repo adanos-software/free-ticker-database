@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "generated_at": "2026-12-04T12:35:54Z",
-    "rows": 97755,
+    "generated_at": "2026-12-04T13:17:29Z",
+    "rows": 97785,
     "csv_out": "data/reports/entry_quality.csv",
     "source_files": {
       "listings_csv": "data/listings.csv",
@@ -15,29 +15,29 @@
   "summary": {
     "status_counts": {
       "notice": 14,
-      "pass": 86945,
-      "source_gap": 10750,
-      "warn": 46
+      "pass": 86941,
+      "source_gap": 10785,
+      "warn": 45
     },
     "evidence_level_counts": {
-      "identifier_enriched": 4571,
-      "official_reference": 87940,
+      "identifier_enriched": 4577,
+      "official_reference": 87964,
       "scoped_source_gap": 270,
       "valid_isin": 4974
     },
     "severity_counts": {
       "high": 23,
       "low": 15,
-      "medium": 24,
-      "source_gap": 11105
+      "medium": 23,
+      "source_gap": 11169
     },
     "issue_counts": {
-      "official_reference_gap": 6528,
+      "official_reference_gap": 6534,
       "venue_missing_official_source": 3287,
-      "expected_missing_primary_isin": 633,
-      "missing_stock_sector": 545,
-      "missing_etf_category": 112,
-      "official_name_mismatch": 24,
+      "expected_missing_primary_isin": 662,
+      "missing_stock_sector": 551,
+      "missing_etf_category": 135,
+      "official_name_mismatch": 23,
       "official_isin_mismatch": 22,
       "low_company_name_overlap": 15,
       "country_isin_mismatch": 1
@@ -46,8 +46,8 @@
       {
         "exchange": "OTC",
         "pass": 8499,
-        "source_gap": 3239,
-        "warn": 12,
+        "source_gap": 3240,
+        "warn": 11,
         "notice": 2
       },
       {
@@ -61,8 +61,8 @@
       },
       {
         "exchange": "NASDAQ",
-        "source_gap": 266,
-        "pass": 4497,
+        "source_gap": 278,
+        "pass": 4496,
         "warn": 3,
         "notice": 6
       },
@@ -109,8 +109,8 @@
       },
       {
         "exchange": "NYSE ARCA",
-        "pass": 2547,
-        "source_gap": 143,
+        "pass": 2545,
+        "source_gap": 149,
         "warn": 1,
         "notice": 2
       },
@@ -140,8 +140,8 @@
       },
       {
         "exchange": "NYSE",
-        "pass": 1927,
-        "source_gap": 98
+        "pass": 1926,
+        "source_gap": 101
       },
       {
         "exchange": "NSE_IN",
