@@ -1,6 +1,6 @@
 # M3 Non Equity Leakage Guard
 
-Generated at: `2026-11-20T21:13:16Z`
+Generated at: `2026-12-04T15:08:40Z`
 
 ## Summary
 
