@@ -6,46 +6,39 @@
     "large_evidenced_removal_override": false
   },
   "summary": {
-    "before_rows": 97755,
-    "after_rows": 97785,
+    "before_rows": 97785,
+    "after_rows": 97814,
     "overall_shrink_pct": 0.0,
-    "removed_rows": 1,
-    "evidenced_removed_rows": 1,
+    "removed_rows": 0,
+    "evidenced_removed_rows": 0,
     "unevidenced_removed_rows": 0,
-    "critical_field_changes": 0,
+    "critical_field_changes": 2,
     "unevidenced_critical_field_changes": 0,
     "before_duplicate_listing_keys": 0,
     "after_duplicate_listing_keys": 0,
     "generated_official_change_evidence_rows": 0,
-    "generated_reviewed_transition_evidence_rows": 1
+    "generated_reviewed_transition_evidence_rows": 0
   },
   "failures": [],
   "unevidenced_removed_listing_keys": [],
-  "evidenced_removed_listing_keys": [
-    "NASDAQ::CCHH"
-  ],
+  "evidenced_removed_listing_keys": [],
   "unevidenced_critical_field_changes": [],
-  "critical_field_changes": [],
-  "generated_official_change_evidence": [],
-  "generated_reviewed_transition_evidence": [
+  "critical_field_changes": [
     {
-      "listing_key": "NASDAQ::CCHH",
-      "ticker": "CCHH",
-      "exchange": "NASDAQ",
-      "event_type": "symbol_changed",
-      "field_name": "ticker",
-      "old_value": "CCHH",
-      "new_value": "FDVS",
-      "before_row_sha256": "cf36dc88e13d4c75b9ab430cf8b99509c50fa9846bd7a827ec02b46f1940fc99",
-      "effective_at": "",
-      "observed_at": "2026-12-04T10:25:31Z",
-      "source_key": "nasdaq_listed",
-      "source_url": "https://www.nasdaqtrader.com/dynamic/symdir/nasdaqlisted.txt",
-      "source_report": "data/review_overrides/listing_transitions.csv",
-      "observation_id": "5d10cd11e2366e0ad72aa1c7",
-      "evidence_status": "reviewed"
+      "listing_key": "BSE_IN::INTERARCH",
+      "field_name": "isin",
+      "old_value": "INE00M901018",
+      "new_value": "INE00M901026"
+    },
+    {
+      "listing_key": "NSE_IN::INTERARCH",
+      "field_name": "isin",
+      "old_value": "INE00M901018",
+      "new_value": "INE00M901026"
     }
   ],
+  "generated_official_change_evidence": [],
+  "generated_reviewed_transition_evidence": [],
   "venue_findings": [
     {
       "exchange": "ADX",
@@ -94,7 +87,7 @@
     },
     {
       "exchange": "BATS",
-      "before_rows": 1358,
+      "before_rows": 1371,
       "after_rows": 1371,
       "shrink_pct": 0.0,
       "removed_rows": 0,
@@ -239,7 +232,7 @@
     {
       "exchange": "CSE_LK",
       "before_rows": 324,
-      "after_rows": 324,
+      "after_rows": 327,
       "shrink_pct": 0.0,
       "removed_rows": 0,
       "unevidenced_removed_rows": 0,
@@ -320,7 +313,7 @@
     {
       "exchange": "HKEX",
       "before_rows": 3272,
-      "after_rows": 3272,
+      "after_rows": 3275,
       "shrink_pct": 0.0,
       "removed_rows": 0,
       "unevidenced_removed_rows": 0,
@@ -445,10 +438,10 @@
     },
     {
       "exchange": "NASDAQ",
-      "before_rows": 4772,
+      "before_rows": 4783,
       "after_rows": 4783,
       "shrink_pct": 0.0,
-      "removed_rows": 1,
+      "removed_rows": 0,
       "unevidenced_removed_rows": 0,
       "status": "pass"
     },
@@ -482,7 +475,7 @@
     {
       "exchange": "NSE_IN",
       "before_rows": 3555,
-      "after_rows": 3555,
+      "after_rows": 3557,
       "shrink_pct": 0.0,
       "removed_rows": 0,
       "unevidenced_removed_rows": 0,
@@ -491,7 +484,7 @@
     {
       "exchange": "NSE_KE",
       "before_rows": 80,
-      "after_rows": 80,
+      "after_rows": 81,
       "shrink_pct": 0.0,
       "removed_rows": 0,
       "unevidenced_removed_rows": 0,
@@ -499,7 +492,7 @@
     },
     {
       "exchange": "NYSE",
-      "before_rows": 2025,
+      "before_rows": 2027,
       "after_rows": 2027,
       "shrink_pct": 0.0,
       "removed_rows": 0,
@@ -508,7 +501,7 @@
     },
     {
       "exchange": "NYSE ARCA",
-      "before_rows": 2693,
+      "before_rows": 2697,
       "after_rows": 2697,
       "shrink_pct": 0.0,
       "removed_rows": 0,
@@ -779,7 +772,7 @@
     {
       "exchange": "XETRA",
       "before_rows": 5602,
-      "after_rows": 5602,
+      "after_rows": 5622,
       "shrink_pct": 0.0,
       "removed_rows": 0,
       "unevidenced_removed_rows": 0,

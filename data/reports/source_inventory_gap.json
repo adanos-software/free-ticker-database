@@ -1187,7 +1187,7 @@
       "expected_format": "hkex_securities_list_xlsx",
       "implementation_status": "implemented",
       "missing_isin": 0,
-      "missing_sector_or_category": 47,
+      "missing_sector_or_category": 50,
       "notes": "The official HKEX securities-list workbook exposes stock code, name, category/sub-category, ISIN, and trading currency. Parser keeps equities, REITs, and exchange-traded products, excluding warrants, derivatives, and debt securities.",
       "official_full_upgrade_plan": "complete_official_exchange_directory_present",
       "official_source_count": 1,
@@ -1200,7 +1200,7 @@
       "source_mode": "network",
       "source_refresh_queue": "refresh_official_subset_before_gap_enrichment",
       "source_url": "https://www.hkex.com.hk/eng/services/trading/securities/securitieslists/ListOfSecurities.xlsx",
-      "tickers": 3272,
+      "tickers": 3275,
       "unresolved_findings": 0,
       "venue_name": "Hong Kong Exchanges and Clearing"
     },
@@ -1383,7 +1383,7 @@
       "expected_format": "deutsche_boerse_xetra_all_tradable_csv",
       "implementation_status": "implemented",
       "missing_isin": 1,
-      "missing_sector_or_category": 214,
+      "missing_sector_or_category": 230,
       "notes": "Parser now treats the official Xetra all-tradable CSV as an exchange-directory source for active XETR shares and ETPs. ETF/ETN/ETC rows are included, with conservative official product-group category mapping for fixed-income ETFs, ETNs, and ETCs.",
       "official_full_upgrade_plan": "complete_official_exchange_directory_present",
       "official_source_count": 3,
@@ -1396,7 +1396,7 @@
       "source_mode": "",
       "source_refresh_queue": "",
       "source_url": "https://www.xetra.com/xetra-en/instruments/instruments",
-      "tickers": 5602,
+      "tickers": 5622,
       "unresolved_findings": 9,
       "venue_name": "Xetra"
     },
@@ -1523,7 +1523,7 @@
       "expected_format": "nse_india_securities_available_csv",
       "implementation_status": "implemented",
       "missing_isin": 1,
-      "missing_sector_or_category": 284,
+      "missing_sector_or_category": 286,
       "notes": "The official securities-available page links mainboard equity, SME equity, and ETF CSVs with symbol, company/security name, series, and ISIN. Parser keeps EQ mainboard stocks, SM/ST SME stocks excluding rights-entitlement suffixes, and ETF rows with conservative underlying-based ETF categories.",
       "official_full_upgrade_plan": "complete_official_exchange_directory_present",
       "official_source_count": 1,
@@ -1536,7 +1536,7 @@
       "source_mode": "network",
       "source_refresh_queue": "refresh_official_subset_before_gap_enrichment",
       "source_url": "https://www.nseindia.com/static/market-data/securities-available-for-trading",
-      "tickers": 3555,
+      "tickers": 3557,
       "unresolved_findings": 0,
       "venue_name": "National Stock Exchange of India"
     },
@@ -2027,7 +2027,7 @@
       "expected_format": "nse_ke_listed_companies_html",
       "implementation_status": "implemented",
       "missing_isin": 0,
-      "missing_sector_or_category": 0,
+      "missing_sector_or_category": 1,
       "notes": "The official listed-companies page exposes symbol and ISIN per company, grouped by NSE local sector sections; clear local sectors are conservatively mapped to the database sector taxonomy.",
       "official_full_upgrade_plan": "complete_official_exchange_directory_present",
       "official_source_count": 1,
@@ -2040,7 +2040,7 @@
       "source_mode": "network",
       "source_refresh_queue": "refresh_official_subset_before_gap_enrichment",
       "source_url": "https://www.nse.co.ke/listed-companies/",
-      "tickers": 80,
+      "tickers": 81,
       "unresolved_findings": 1,
       "venue_name": "Nairobi Securities Exchange"
     },
@@ -2055,7 +2055,7 @@
       "expected_format": "cse_lk_company_info_summary_json",
       "implementation_status": "implemented",
       "missing_isin": 0,
-      "missing_sector_or_category": 16,
+      "missing_sector_or_category": 19,
       "notes": "Official CSE Sri Lanka APIs expose active security codes, issuer names, and ISINs for most active securities. The detail parser writes audited reference.csv rows but does not automatically add the venue to core tickers because sector classification is not exposed by the reachable detail endpoint.",
       "official_full_upgrade_plan": "complete_official_exchange_directory_present",
       "official_source_count": 2,
@@ -2068,7 +2068,7 @@
       "source_mode": "network",
       "source_refresh_queue": "refresh_official_subset_before_gap_enrichment",
       "source_url": "https://www.cse.lk/api/companyInfoSummery",
-      "tickers": 324,
+      "tickers": 327,
       "unresolved_findings": 0,
       "venue_name": "Colombo Stock Exchange"
     }
@@ -2090,7 +2090,7 @@
       "official_full": 35,
       "official_partial": 33
     },
-    "generated_at": "2026-12-04T12:10:03Z",
+    "generated_at": "2026-12-04T15:48:14Z",
     "global_expansion_candidates": 0,
     "high_priority_rows": 28,
     "official_full_upgrade_plan_counts": {

@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-04T10:32:52Z",
+    "generated_at": "2026-12-04T15:54:03Z",
     "source_files": {
       "tickers_csv": "data/tickers.csv",
       "listings_csv": "data/listings.csv",
@@ -21,14 +21,14 @@
       "source_of_truth_decisions_csv": "data/reports/source_of_truth_decisions.csv"
     }
   },
-  "passed": false,
+  "passed": true,
   "summary": {
-    "ticker_rows": 65696,
-    "listing_rows": 97785,
-    "adanos_reference_rows": 65696,
-    "entry_quality_rows": 97785,
+    "ticker_rows": 65722,
+    "listing_rows": 97814,
+    "adanos_reference_rows": 65722,
+    "entry_quality_rows": 97814,
     "error_gates": 88,
-    "failed_error_gates": 1,
+    "failed_error_gates": 0,
     "info_gates": 5
   },
   "gates": [
@@ -518,15 +518,9 @@
     {
       "name": "entry_quality_unexpected_warn_count",
       "severity": "error",
-      "passed": false,
-      "actual": 4,
-      "limit": 0,
-      "details": [
-        "NASDAQ::OPHI",
-        "NYSE::CWT",
-        "NYSE::PBT",
-        "OTC::REVFF"
-      ]
+      "passed": true,
+      "actual": 0,
+      "limit": 0
     },
     {
       "name": "adanos_alias_findings",
@@ -560,28 +554,28 @@
       "name": "expected_missing_primary_isin",
       "severity": "info",
       "passed": true,
-      "actual": 665,
+      "actual": 660,
       "limit": null
     },
     {
       "name": "missing_stock_sector",
       "severity": "info",
       "passed": true,
-      "actual": 551,
+      "actual": 558,
       "limit": null
     },
     {
       "name": "missing_etf_category",
       "severity": "info",
       "passed": true,
-      "actual": 135,
+      "actual": 149,
       "limit": null
     },
     {
       "name": "source_gap_rows",
       "severity": "info",
       "passed": true,
-      "actual": 10787,
+      "actual": 10820,
       "limit": null
     },
     {

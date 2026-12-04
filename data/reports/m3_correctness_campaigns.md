@@ -1,6 +1,6 @@
 # M3 Correctness Campaigns
 
-Generated at: `2026-11-20T21:13:16Z`
+Generated at: `2026-12-04T15:08:40Z`
 
 ## Summary
 
@@ -9,8 +9,8 @@ Generated at: `2026-11-20T21:13:16Z`
 | `campaigns` | `5` |
 | `required_campaigns_present` | `True` |
 | `applied_rows_total` | `0` |
-| `blocked_rows_total` | `129` |
-| `manual_review_rows_total` | `10220` |
+| `blocked_rows_total` | `128` |
+| `manual_review_rows_total` | `10158` |
 | `correctness_target` | `move_measured_full_row_correctness_toward_99_percent` |
 | `correctness_claim` | `not_claimed_99_percent_without_external_stratified_audit` |
 
