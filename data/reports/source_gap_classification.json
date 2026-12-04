@@ -1,15 +1,15 @@
 {
   "summary": {
-    "generated_at": "2026-12-04T10:28:16Z",
-    "rows": 7894,
+    "generated_at": "2026-12-04T12:23:01Z",
+    "rows": 7892,
     "field_totals": {
       "missing_etf_category": 126,
-      "missing_isin_primary": 665,
+      "missing_isin_primary": 663,
       "missing_sector_stock": 569,
       "official_reference_gap": 6534
     },
     "class_totals": {
-      "adr_cdr_or_depositary_identifier_gap": 11,
+      "adr_cdr_or_depositary_identifier_gap": 9,
       "adr_cdr_or_depositary_sector_gap": 5,
       "capital_pool_or_halted_identifier_gap": 28,
       "commodity_etf_category_gap": 6,
@@ -38,7 +38,7 @@
       "missing_etf_category:equity_etf_category_gap": 37,
       "missing_etf_category:fixed_income_etf_category_gap": 9,
       "missing_etf_category:official_product_taxonomy_unavailable_gap": 73,
-      "missing_isin_primary:adr_cdr_or_depositary_identifier_gap": 11,
+      "missing_isin_primary:adr_cdr_or_depositary_identifier_gap": 9,
       "missing_isin_primary:capital_pool_or_halted_identifier_gap": 28,
       "missing_isin_primary:debt_or_securitized_identifier_gap": 86,
       "missing_isin_primary:fund_or_trust_identifier_gap": 370,
@@ -110,7 +110,7 @@
         },
         {
           "exchange": "TSX",
-          "rows": 86
+          "rows": 84
         },
         {
           "exchange": "BATS",
@@ -12735,23 +12735,6 @@
     {
       "field": "missing_isin_primary",
       "target_field": "isin",
-      "listing_key": "TSX::NSTL",
-      "ticker": "NSTL",
-      "exchange": "TSX",
-      "asset_type": "Stock",
-      "name": "Nestlé CDR (CAD Hedged)",
-      "gap_class": "adr_cdr_or_depositary_identifier_gap",
-      "review_needed": "true",
-      "confidence_policy": "Do not infer ISIN from the underlying issuer; require the depositary/CDR program ISIN from an official listing, prospectus, depository, or reviewed identifier feed.",
-      "recommended_next_source": "Depositary/CDR program identifier source, not underlying equity ISIN.",
-      "source_gate": "Exact program symbol, issuer/program name, expected country prefix, and ISIN checksum.",
-      "source_gap_context": "listing_key=TSX::NSTL;exchange=TSX;ticker=NSTL;asset_type=Stock;field=missing_isin_primary;target_field=isin",
-      "classification_context": "gap_class=adr_cdr_or_depositary_identifier_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=adr_cdr_or_depositary_identifier_gap"
-    },
-    {
-      "field": "missing_isin_primary",
-      "target_field": "isin",
       "listing_key": "TSX::PMZ",
       "ticker": "PMZ",
       "exchange": "TSX",
@@ -12884,23 +12867,6 @@
       "source_gap_context": "listing_key=TSX::TTNM;exchange=TSX;ticker=TTNM;asset_type=Stock;field=missing_isin_primary;target_field=isin",
       "classification_context": "gap_class=official_identifier_not_exposed_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=official_identifier_not_exposed_source_gap"
-    },
-    {
-      "field": "missing_isin_primary",
-      "target_field": "isin",
-      "listing_key": "TSX::UBSS",
-      "ticker": "UBSS",
-      "exchange": "TSX",
-      "asset_type": "Stock",
-      "name": "UBS CDR (CAD Hedged)",
-      "gap_class": "adr_cdr_or_depositary_identifier_gap",
-      "review_needed": "true",
-      "confidence_policy": "Do not infer ISIN from the underlying issuer; require the depositary/CDR program ISIN from an official listing, prospectus, depository, or reviewed identifier feed.",
-      "recommended_next_source": "Depositary/CDR program identifier source, not underlying equity ISIN.",
-      "source_gate": "Exact program symbol, issuer/program name, expected country prefix, and ISIN checksum.",
-      "source_gap_context": "listing_key=TSX::UBSS;exchange=TSX;ticker=UBSS;asset_type=Stock;field=missing_isin_primary;target_field=isin",
-      "classification_context": "gap_class=adr_cdr_or_depositary_identifier_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=adr_cdr_or_depositary_identifier_gap"
     },
     {
       "field": "missing_isin_primary",

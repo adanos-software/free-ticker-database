@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-04T10:25:31Z",
+  "generated_at": "2026-12-04T12:22:22Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
   "conflict_count": 2076,
-  "decision_rows": 6807,
+  "decision_rows": 6808,
   "action_counts": {
     "kept_listing_keyed_identifier": 1340,
     "proposed_clear_conflicting_identifier": 1074,
-    "quarantined_unresolved_identifier": 4393
+    "quarantined_unresolved_identifier": 4394
   },
   "cleared_rows": 0,
   "proposed_clear_rows": 1074,
-  "quarantined_rows": 4393,
+  "quarantined_rows": 4394,
   "retained_rows": 1340,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
@@ -5980,32 +5980,6 @@
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
       "evidence_status": "no_decisive_listing_keyed_evidence",
       "retained_isin": "CA7594041062"
-    },
-    {
-      "conflict_id": "f686db9d7b6e5586b276",
-      "isin": "CA7613251098",
-      "listing_key": "OTC::REVFF",
-      "ticker": "REVFF",
-      "exchange": "OTC",
-      "name": "Gitennes Exploration Inc.",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "CA7613251098"
-    },
-    {
-      "conflict_id": "f686db9d7b6e5586b276",
-      "isin": "CA7613251098",
-      "listing_key": "TSXV::REVX",
-      "ticker": "REVX",
-      "exchange": "TSXV",
-      "name": "Rev Exploration Corp.",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "CA7613251098"
     },
     {
       "conflict_id": "29cdea3eaf2083362990",
@@ -64974,6 +64948,45 @@
       "reason": "One coherent identity family has decisive listing-keyed evidence.",
       "evidence_status": "official_exact_listing_match",
       "retained_isin": "US1271903049"
+    },
+    {
+      "conflict_id": "e1a9d502cf91d1dc6b35",
+      "isin": "US1307881029",
+      "listing_key": "FSX::WT5",
+      "ticker": "WT5",
+      "exchange": "FSX",
+      "name": "California Water Service Group",
+      "asset_type": "Stock",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "no_decisive_listing_keyed_evidence",
+      "retained_isin": "US1307881029"
+    },
+    {
+      "conflict_id": "e1a9d502cf91d1dc6b35",
+      "isin": "US1307881029",
+      "listing_key": "NYSE::CWT",
+      "ticker": "CWT",
+      "exchange": "NYSE",
+      "name": "Watermark Utilities",
+      "asset_type": "Stock",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "no_decisive_listing_keyed_evidence",
+      "retained_isin": "US1307881029"
+    },
+    {
+      "conflict_id": "e1a9d502cf91d1dc6b35",
+      "isin": "US1307881029",
+      "listing_key": "XSTU::WT5",
+      "ticker": "WT5",
+      "exchange": "XSTU",
+      "name": "California Water Service Group",
+      "asset_type": "Stock",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "no_decisive_listing_keyed_evidence",
+      "retained_isin": "US1307881029"
     },
     {
       "conflict_id": "1417f343416147f93d8a",
