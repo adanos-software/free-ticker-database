@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-04T08:34:20Z",
+  "generated_at": "2026-12-03T08:12:22Z",
   "policy": "canonical names are changed only by active official evidence matching listing_key, asset_type and the current valid ISIN",
-  "reconciled_rows": 1955,
+  "reconciled_rows": 1958,
   "applied_rows": 0,
-  "proposed_rows": 1955,
+  "proposed_rows": 1958,
   "csv": "data/reports/official_name_reconciliation.csv",
   "rows": [
     {
@@ -589,6 +589,21 @@
       "reference_scope": "listed_companies_subset",
       "source_url": "https://www.bursamalaysia.com/sites/5d809dcf39fba22790cad230/assets/6a997dd4e6414a96464b13ac/isinequity_as_of__31_August_2026.pdf",
       "observation_id": "bd29d545b91fb262bf6d6d50",
+      "evidence_status": "active_official_exact_listing_isin_name"
+    },
+    {
+      "listing_key": "Bursa::0222",
+      "action": "proposed",
+      "ticker": "0222",
+      "exchange": "Bursa",
+      "asset_type": "Stock",
+      "isin": "MYQ0222OO008",
+      "old_name": "Optimax Holdings Sdn Bhd",
+      "new_name": "OPTIMAX HOLDINGS BERHAD",
+      "source_key": "bursa_equity_isin",
+      "reference_scope": "listed_companies_subset",
+      "source_url": "https://www.bursamalaysia.com/sites/5d809dcf39fba22790cad230/assets/6a997dd4e6414a96464b13ac/isinequity_as_of__31_August_2026.pdf",
+      "observation_id": "4628817a5612958a6d498fce",
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
@@ -18667,6 +18682,21 @@
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
+      "listing_key": "LSE::0R9I",
+      "action": "proposed",
+      "ticker": "0R9I",
+      "exchange": "LSE",
+      "asset_type": "Stock",
+      "isin": "NO0010736879",
+      "old_name": "Schibsted ASA B",
+      "new_name": "VEND MARKETPLACES ASA",
+      "source_key": "lse_price_explorer",
+      "reference_scope": "exchange_directory",
+      "source_url": "https://www.londonstockexchange.com/live-markets/market-data-dashboard/price-explorer",
+      "observation_id": "486c676932e7b0317c109d77",
+      "evidence_status": "active_official_exact_listing_isin_name"
+    },
+    {
       "listing_key": "LSE::0RGK",
       "action": "proposed",
       "ticker": "0RGK",
@@ -22264,6 +22294,21 @@
       "reference_scope": "exchange_directory",
       "source_url": "https://www.londonstockexchange.com/live-markets/market-data-dashboard/price-explorer",
       "observation_id": "e43511ad5a5b5e2edf155a9f",
+      "evidence_status": "active_official_exact_listing_isin_name"
+    },
+    {
+      "listing_key": "LSE::TENG",
+      "action": "proposed",
+      "ticker": "TENG",
+      "exchange": "LSE",
+      "asset_type": "Stock",
+      "isin": "GB00BF188X60",
+      "old_name": "Ten Lifestyle Group PLC",
+      "new_name": "TEN TECHNOLOGIES GROUP PLC",
+      "source_key": "lse_price_explorer",
+      "reference_scope": "exchange_directory",
+      "source_url": "https://www.londonstockexchange.com/live-markets/market-data-dashboard/price-explorer",
+      "observation_id": "c94e22f0bba5dfaaac945b86",
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
