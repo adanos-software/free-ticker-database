@@ -1,10 +1,10 @@
 {
   "summary": {
-    "generated_at": "2026-12-04T11:13:27Z",
-    "rows": 7833,
+    "generated_at": "2026-12-04T12:36:00Z",
+    "rows": 7832,
     "field_totals": {
       "missing_etf_category": 105,
-      "missing_isin_primary": 634,
+      "missing_isin_primary": 633,
       "missing_sector_stock": 566,
       "official_reference_gap": 6528
     },
@@ -22,7 +22,7 @@
       "inactive_or_legacy_identifier_gap": 17,
       "official_current_directory_absent_identifier_gap": 2,
       "official_identifier_not_exposed_source_gap": 129,
-      "official_identifier_reference_unmatched_gap": 15,
+      "official_identifier_reference_unmatched_gap": 14,
       "official_identifier_source_gap": 1,
       "official_industry_taxonomy_unavailable_gap": 397,
       "official_product_taxonomy_unavailable_gap": 62,
@@ -43,7 +43,7 @@
       "missing_isin_primary:inactive_or_legacy_identifier_gap": 17,
       "missing_isin_primary:official_current_directory_absent_identifier_gap": 2,
       "missing_isin_primary:official_identifier_not_exposed_source_gap": 129,
-      "missing_isin_primary:official_identifier_reference_unmatched_gap": 15,
+      "missing_isin_primary:official_identifier_reference_unmatched_gap": 14,
       "missing_isin_primary:official_identifier_source_gap": 1,
       "missing_sector_stock:adr_cdr_or_depositary_sector_gap": 5,
       "missing_sector_stock:exchange_industry_source_gap": 40,
@@ -112,7 +112,7 @@
         },
         {
           "exchange": "TSXV",
-          "rows": 53
+          "rows": 52
         },
         {
           "exchange": "BATS",
@@ -12729,23 +12729,6 @@
       "source_gap_context": "listing_key=TSXV::RVC.P;exchange=TSXV;ticker=RVC.P;asset_type=Stock;field=missing_isin_primary;target_field=isin",
       "classification_context": "gap_class=capital_pool_or_halted_identifier_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=capital_pool_or_halted_identifier_gap"
-    },
-    {
-      "field": "missing_isin_primary",
-      "target_field": "isin",
-      "listing_key": "TSXV::SCAI",
-      "ticker": "SCAI",
-      "exchange": "TSXV",
-      "asset_type": "Stock",
-      "name": "SalesCloser AI Inc.",
-      "gap_class": "official_identifier_reference_unmatched_gap",
-      "review_needed": "true",
-      "confidence_policy": "An official venue source layer exists, but the residual row has no exact official symbol reference; require alias/current-listing evidence or registry detail before filling.",
-      "recommended_next_source": "Official exchange directory, alias review, or CSD/security registry detail.",
-      "source_gate": "Require an exact official symbol/alias match or direct registry record before filling ISIN.",
-      "source_gap_context": "listing_key=TSXV::SCAI;exchange=TSXV;ticker=SCAI;asset_type=Stock;field=missing_isin_primary;target_field=isin",
-      "classification_context": "gap_class=official_identifier_reference_unmatched_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=official_identifier_reference_unmatched_gap"
     },
     {
       "field": "missing_isin_primary",
@@ -128575,7 +128558,7 @@
       "ticker": "SCAI",
       "exchange": "TSXV",
       "asset_type": "Stock",
-      "name": "SalesCloser AI Inc.",
+      "name": "SalesCloser Technologies Ltd.",
       "gap_class": "official_reference_unmatched_source_gap",
       "review_needed": "true",
       "confidence_policy": "An official venue source exists, but the row has no active exact official reference match; require refreshed official directory evidence, a scoped alias mapping, or a documented out-of-scope decision before changing the row.",
