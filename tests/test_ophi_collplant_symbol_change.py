@@ -1,8 +1,8 @@
 """CollPlant Biotechnologies Ltd. changed its Nasdaq symbol from CLGN to OPHI.
 
 Effective 2026-11-13 the ordinary shares kept ISIN IL0004960188 and CUSIP
-M2R51X124. The proposed OptiPhi Computing Ltd. name is subject to a later
-shareholder vote, so the listing stays CollPlant.
+M2R51X124. The company later renamed to OptiPhi Computing Ltd.; the Nasdaq
+name update was effective 2026-12-02.
 """
 
 from __future__ import annotations
@@ -55,5 +55,5 @@ def test_clgn_predecessor_is_dropped_and_ophi_keeps_the_reviewed_isin() -> None:
     assert [row["ticker"] for row in tickers] == ["OPHI"]
     assert tickers[0]["isin"] == ISIN
     assert tickers[0]["country_code"] == "IL"
-    assert "CollPlant" in tickers[0]["name"]
-    assert "OptiPhi" not in tickers[0]["name"]
+    assert "OptiPhi" in tickers[0]["name"]
+    assert "CollPlant" not in tickers[0]["name"]
