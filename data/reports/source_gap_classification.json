@@ -1,11 +1,11 @@
 {
   "summary": {
-    "generated_at": "2026-12-05T06:49:23Z",
-    "rows": 7930,
+    "generated_at": "2026-12-05T07:54:06Z",
+    "rows": 7929,
     "field_totals": {
       "missing_etf_category": 140,
       "missing_isin_primary": 660,
-      "missing_sector_stock": 576,
+      "missing_sector_stock": 575,
       "official_reference_gap": 6554
     },
     "class_totals": {
@@ -16,7 +16,7 @@
       "debt_or_securitized_identifier_gap": 86,
       "digital_asset_etf_category_gap": 1,
       "equity_etf_category_gap": 37,
-      "exchange_industry_source_gap": 40,
+      "exchange_industry_source_gap": 39,
       "fixed_income_etf_category_gap": 9,
       "fund_or_trust_identifier_gap": 370,
       "fundlike_stock_sector_gap": 32,
@@ -48,7 +48,7 @@
       "missing_isin_primary:official_identifier_reference_unmatched_gap": 14,
       "missing_isin_primary:official_identifier_source_gap": 1,
       "missing_sector_stock:adr_cdr_or_depositary_sector_gap": 5,
-      "missing_sector_stock:exchange_industry_source_gap": 40,
+      "missing_sector_stock:exchange_industry_source_gap": 39,
       "missing_sector_stock:fundlike_stock_sector_gap": 32,
       "missing_sector_stock:official_industry_taxonomy_unavailable_gap": 405,
       "missing_sector_stock:otc_sector_source_gap": 87,
@@ -156,7 +156,7 @@
         },
         {
           "exchange": "XSTU",
-          "rows": 32
+          "rows": 31
         },
         {
           "exchange": "CSE_LK",
@@ -23541,23 +23541,6 @@
       "recommended_next_source": "Official exchange industry feed or reviewed secondary company profile.",
       "source_gate": "Exact exchange/symbol/name mapped to canonical stock sector.",
       "source_gap_context": "listing_key=XSTU::HD8;exchange=XSTU;ticker=HD8;asset_type=Stock;field=missing_sector_stock;target_field=stock_sector",
-      "classification_context": "gap_class=exchange_industry_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=stock_sector;gap_class=exchange_industry_source_gap"
-    },
-    {
-      "field": "missing_sector_stock",
-      "target_field": "stock_sector",
-      "listing_key": "XSTU::HRU",
-      "ticker": "HRU",
-      "exchange": "XSTU",
-      "asset_type": "Stock",
-      "name": "Horus AG",
-      "gap_class": "exchange_industry_source_gap",
-      "review_needed": "true",
-      "confidence_policy": "Require official exchange industry classification or reviewed secondary profile data mapped to canonical stock sectors.",
-      "recommended_next_source": "Official exchange industry feed or reviewed secondary company profile.",
-      "source_gate": "Exact exchange/symbol/name mapped to canonical stock sector.",
-      "source_gap_context": "listing_key=XSTU::HRU;exchange=XSTU;ticker=HRU;asset_type=Stock;field=missing_sector_stock;target_field=stock_sector",
       "classification_context": "gap_class=exchange_industry_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=stock_sector;gap_class=exchange_industry_source_gap"
     },
