@@ -1,6 +1,6 @@
 # Exchange Source Audit
 
-Generated at: `2026-12-04T15:32:06Z`
+Generated at: `2026-12-04T15:56:04Z`
 
 - Venues: `88`
 - Venue status: `{"missing": 5, "official_full": 50, "official_partial": 33}`
@@ -26,16 +26,16 @@ Generated at: `2026-12-04T15:32:06Z`
 | BVB | official_full | bvb_fund_units_directory|bvb_shares_directory |  | 88 | 56.82 | bvb_fund_units_directory|bvb_shares_directory | refresh_required | not_applicable |
 | BVC | official_partial | bvc_colombia_issuers |  | 0 |  | bvc_colombia_issuers | refresh_unavailable | blocked_source_unavailable |
 | BVL | official_partial | bvl_issuers_directory |  | 0 |  | bvl_issuers_directory | denominator_missing | blocked_nonfresh_source |
-| Borsa Italiana | official_full | euronext_equities|euronext_etfs |  | 2980 | 8.22 | euronext_equities|euronext_etfs | refresh_required | not_applicable |
+| Borsa Italiana | official_full | euronext_equities|euronext_etfs |  | 2979 | 8.16 | euronext_equities|euronext_etfs | refresh_required | not_applicable |
 | Bursa | official_partial | bursa_closing_prices|bursa_equity_isin |  | 0 |  | bursa_closing_prices|bursa_equity_isin | refresh_unavailable | blocked_source_unavailable |
 | CPH | official_partial | nasdaq_nordic_copenhagen_etfs|nasdaq_nordic_copenhagen_shares |  | 0 |  | nasdaq_nordic_copenhagen_etfs|nasdaq_nordic_copenhagen_shares | denominator_missing | blocked_nonfresh_source |
-| CSE_LK | official_full | cse_lk_all_security_code|cse_lk_company_info_summary |  | 324 | 99.07 | cse_lk_all_security_code|cse_lk_company_info_summary | refresh_required | not_applicable |
+| CSE_LK | official_full | cse_lk_all_security_code|cse_lk_company_info_summary |  | 325 | 99.08 | cse_lk_all_security_code|cse_lk_company_info_summary | refresh_required | not_applicable |
 | CSE_MA | official_full | cse_ma_listed_companies |  | 82 | 21.95 | cse_ma_listed_companies | refresh_unavailable | not_applicable |
 | DFM | official_full | dfm_listed_securities |  | 72 | 75.0 | dfm_listed_securities | refresh_required | not_applicable |
 | DSE_TZ | official_partial | dse_tz_listed_companies |  | 0 |  | dse_tz_listed_companies | denominator_missing | blocked_nonfresh_source |
 | EGX | official_partial | egx_listed_stocks |  | 0 |  | egx_listed_stocks | denominator_missing | blocked_nonfresh_source |
-| Euronext | official_full | euronext_equities|euronext_etfs |  | 2021 | 64.82 | euronext_equities|euronext_etfs | refresh_required | not_applicable |
-| FSX | official_full | deutsche_boerse_frankfurt_all_tradable_equities |  | 18209 | 42.75 | deutsche_boerse_frankfurt_all_tradable_equities | refresh_required | not_applicable |
+| Euronext | official_full | euronext_equities|euronext_etfs |  | 2022 | 64.79 | euronext_equities|euronext_etfs | refresh_required | not_applicable |
+| FSX | official_full | deutsche_boerse_frankfurt_all_tradable_equities |  | 18224 | 42.65 | deutsche_boerse_frankfurt_all_tradable_equities | refresh_required | not_applicable |
 | GSE | official_partial | gse_listed_companies |  | 0 |  | gse_listed_companies | denominator_missing | blocked_nonfresh_source |
 | HEL | official_partial | nasdaq_nordic_helsinki_etfs|nasdaq_nordic_helsinki_shares |  | 0 |  | nasdaq_nordic_helsinki_etfs|nasdaq_nordic_helsinki_shares | denominator_missing | blocked_nonfresh_source |
 | HKEX | official_full | hkex_securities_list |  | 3242 | 97.87 | hkex_securities_list | refresh_required | not_applicable |
@@ -56,13 +56,13 @@ Generated at: `2026-12-04T15:32:06Z`
 | NEO | official_full | cboe_canada_listing_directory |  | 442 | 46.15 | cboe_canada_listing_directory | refresh_required | not_applicable |
 | NGX | official_full | ngx_company_profile_directory|ngx_equities_price_list | ETF | 130 | 100.0 | ngx_company_profile_directory|ngx_equities_price_list | refresh_unavailable | not_applicable |
 | NMFQS | official_partial | nasdaq_mutual_fund_quotes |  | 0 |  | nasdaq_mutual_fund_quotes | denominator_missing | blocked_nonfresh_source |
-| NSE_IN | official_full | nse_india_securities_available |  | 3583 | 97.96 | nse_india_securities_available | refresh_required | not_applicable |
-| NSE_KE | official_full | nse_ke_listed_companies |  | 69 | 65.22 | nse_ke_listed_companies | refresh_required | not_applicable |
+| NSE_IN | official_full | nse_india_securities_available |  | 3586 | 97.96 | nse_india_securities_available | refresh_required | not_applicable |
+| NSE_KE | official_full | nse_ke_listed_companies |  | 70 | 65.71 | nse_ke_listed_companies | refresh_required | not_applicable |
 | NYSE | official_full | nasdaq_other_listed|nasdaq_trading_system_adds_deletes|sec_company_tickers_exchange |  | 3822 | 51.05 | nasdaq_trading_system_adds_deletes | refresh_required | not_applicable |
 | NYSE ARCA | official_full | nasdaq_other_listed |  | 2787 | 95.62 |  | maintain | not_applicable |
 | NYSE MKT | official_full | nasdaq_other_listed | ETF | 308 | 72.73 |  | maintain | not_applicable |
 | NZX | official_full | nzx_instruments |  | 172 | 49.42 | nzx_instruments | refresh_required | not_applicable |
-| OSL | official_full | euronext_equities|euronext_etfs |  | 294 | 97.28 | euronext_equities|euronext_etfs | refresh_required | not_applicable |
+| OSL | official_full | euronext_equities|euronext_etfs |  | 293 | 97.27 | euronext_equities|euronext_etfs | refresh_required | not_applicable |
 | OTC | official_full | otc_markets_security_profile|otc_markets_stock_screener|sec_company_tickers_exchange |  | 11925 | 69.32 | otc_markets_security_profile|otc_markets_stock_screener | refresh_unavailable | not_applicable |
 | PSE | official_full | pse_listed_company_directory |  | 384 | 44.01 | pse_listed_company_directory | refresh_required | not_applicable |
 | PSE_CZ | official_partial | pse_cz_shares_directory |  | 0 |  | pse_cz_shares_directory | denominator_missing | blocked_nonfresh_source |
@@ -90,7 +90,7 @@ Generated at: `2026-12-04T15:32:06Z`
 | VSE | official_partial | vienna_listed_companies | ETF | 0 |  | vienna_listed_companies | denominator_missing | blocked_nonfresh_source |
 | WSE | official_partial | newconnect_listed_companies|wse_etf_list|wse_listed_companies |  | 0 |  | newconnect_listed_companies|wse_etf_list|wse_listed_companies | refresh_unavailable | blocked_source_unavailable |
 | XDUS | missing |  | ETF|Stock | 0 |  |  | official_source_required | not_applicable |
-| XETRA | official_full | deutsche_boerse_etfs_etps|deutsche_boerse_listed_companies|deutsche_boerse_xetra_all_tradable_equities |  | 5557 | 95.5 | deutsche_boerse_etfs_etps|deutsche_boerse_listed_companies|deutsche_boerse_xetra_all_tradable_equities | refresh_required | not_applicable |
+| XETRA | official_full | deutsche_boerse_etfs_etps|deutsche_boerse_listed_companies|deutsche_boerse_xetra_all_tradable_equities |  | 5577 | 95.48 | deutsche_boerse_etfs_etps|deutsche_boerse_listed_companies|deutsche_boerse_xetra_all_tradable_equities | refresh_required | not_applicable |
 | XHAM | missing |  | ETF|Stock | 0 |  |  | official_source_required | not_applicable |
 | XHAN | missing |  | ETF|Stock | 0 |  |  | official_source_required | not_applicable |
 | XSTU | missing |  | ETF|Stock | 0 |  |  | official_source_required | not_applicable |

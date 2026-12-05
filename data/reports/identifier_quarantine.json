@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-04T15:31:43Z",
+  "generated_at": "2026-12-04T15:46:14Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
   "conflict_count": 2076,
   "decision_rows": 6808,
   "action_counts": {
-    "kept_listing_keyed_identifier": 1340,
-    "proposed_clear_conflicting_identifier": 1074,
-    "quarantined_unresolved_identifier": 4394
+    "kept_listing_keyed_identifier": 1339,
+    "proposed_clear_conflicting_identifier": 1073,
+    "quarantined_unresolved_identifier": 4396
   },
   "cleared_rows": 0,
-  "proposed_clear_rows": 1074,
-  "quarantined_rows": 4394,
-  "retained_rows": 1340,
+  "proposed_clear_rows": 1073,
+  "quarantined_rows": 4396,
+  "retained_rows": 1339,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
     {
@@ -8717,7 +8717,7 @@
       "listing_key": "LSE::0P4G",
       "ticker": "0P4G",
       "exchange": "LSE",
-      "name": "SIG Group AG",
+      "name": "SIG Combibloc Group AG",
       "asset_type": "Stock",
       "action": "quarantined_unresolved_identifier",
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
@@ -80037,9 +80037,9 @@
       "exchange": "NASDAQ",
       "name": "Personalis Inc",
       "asset_type": "Stock",
-      "action": "proposed_clear_conflicting_identifier",
-      "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
-      "evidence_status": "official_exact_listing_match",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "no_decisive_listing_keyed_evidence",
       "retained_isin": "US71535D1063"
     },
     {
@@ -80050,9 +80050,9 @@
       "exchange": "XETRA",
       "name": "PERSONALIS INC. DL-,001",
       "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "no_decisive_listing_keyed_evidence",
       "retained_isin": "US71535D1063"
     },
     {
