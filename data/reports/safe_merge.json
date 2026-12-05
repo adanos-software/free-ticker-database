@@ -6,13 +6,13 @@
     "large_evidenced_removal_override": false
   },
   "summary": {
-    "before_rows": 97785,
+    "before_rows": 97814,
     "after_rows": 97814,
     "overall_shrink_pct": 0.0,
     "removed_rows": 0,
     "evidenced_removed_rows": 0,
     "unevidenced_removed_rows": 0,
-    "critical_field_changes": 2,
+    "critical_field_changes": 9,
     "unevidenced_critical_field_changes": 0,
     "before_duplicate_listing_keys": 0,
     "after_duplicate_listing_keys": 0,
@@ -25,16 +25,58 @@
   "unevidenced_critical_field_changes": [],
   "critical_field_changes": [
     {
-      "listing_key": "BSE_IN::INTERARCH",
+      "listing_key": "BSE_IN::CHANDNIMACH",
       "field_name": "isin",
-      "old_value": "INE00M901018",
-      "new_value": "INE00M901026"
+      "old_value": "INE01GZ01011",
+      "new_value": "INE01GZ01029"
     },
     {
-      "listing_key": "NSE_IN::INTERARCH",
+      "listing_key": "BSE_IN::SANSERA",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
+      "new_value": "Consumer Discretionary"
+    },
+    {
+      "listing_key": "FSX::0DH",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
+      "new_value": "Energy"
+    },
+    {
+      "listing_key": "IDX::DEWA",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
+      "new_value": "Energy"
+    },
+    {
+      "listing_key": "LSE::0P4G",
+      "field_name": "name",
+      "old_value": "SIG Combibloc Group AG",
+      "new_value": "SIG Group AG"
+    },
+    {
+      "listing_key": "NSE_IN::SANSERA",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
+      "new_value": "Consumer Discretionary"
+    },
+    {
+      "listing_key": "OTC::HPURF",
       "field_name": "isin",
-      "old_value": "INE00M901018",
-      "new_value": "INE00M901026"
+      "old_value": "NO0010904923",
+      "new_value": "NO0013751966"
+    },
+    {
+      "listing_key": "SSE::600589",
+      "field_name": "name",
+      "old_value": "Guangdong Rongtai Industry Co Ltd",
+      "new_value": "Dawei Technology (Guangdong) Group Co Ltd"
+    },
+    {
+      "listing_key": "SSE::600732",
+      "field_name": "name",
+      "old_value": "Shanghai Xinmei Real Estate Co Ltd Class A",
+      "new_value": "Shanghai Aiko Solar Energy Co Ltd"
     }
   ],
   "generated_official_change_evidence": [],
@@ -231,7 +273,7 @@
     },
     {
       "exchange": "CSE_LK",
-      "before_rows": 324,
+      "before_rows": 327,
       "after_rows": 327,
       "shrink_pct": 0.0,
       "removed_rows": 0,
@@ -312,7 +354,7 @@
     },
     {
       "exchange": "HKEX",
-      "before_rows": 3272,
+      "before_rows": 3275,
       "after_rows": 3275,
       "shrink_pct": 0.0,
       "removed_rows": 0,
@@ -474,7 +516,7 @@
     },
     {
       "exchange": "NSE_IN",
-      "before_rows": 3555,
+      "before_rows": 3557,
       "after_rows": 3557,
       "shrink_pct": 0.0,
       "removed_rows": 0,
@@ -483,7 +525,7 @@
     },
     {
       "exchange": "NSE_KE",
-      "before_rows": 80,
+      "before_rows": 81,
       "after_rows": 81,
       "shrink_pct": 0.0,
       "removed_rows": 0,
@@ -771,7 +813,7 @@
     },
     {
       "exchange": "XETRA",
-      "before_rows": 5602,
+      "before_rows": 5622,
       "after_rows": 5622,
       "shrink_pct": 0.0,
       "removed_rows": 0,
