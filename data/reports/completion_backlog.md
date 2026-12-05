@@ -1,14 +1,14 @@
 # Completion Backlog
 
-Generated at: `2026-12-05T08:14:50Z`
+Generated at: `2026-12-05T08:56:36Z`
 
 ## Summary
 
 - Missing primary ISIN rows: `660`
-- Missing stock sectors: `575`
+- Missing stock sectors: `574`
 - Missing ETF categories: `140`
 - Official symbol collisions tracked in exchange references: `11788`
-- Core rows hidden only by the legacy global-ticker compatibility export: `4844`
+- Core rows hidden only by the legacy global-ticker compatibility export: `4840`
 
 ## Next Safe Batches
 
@@ -54,7 +54,7 @@ These are orchestration candidates only. They do not authorize direct data chang
 | 2 | OTC | Stock | 87 | official_full | SEC SIC, Alpha Vantage OVERVIEW, and FinanceDatabase as reviewed stock-sector signals. | yes |
 | 3 | HKEX | Stock | 50 | official_full | Official industry classification or reviewed FinanceDatabase sector fallback. | yes |
 | 4 | NSE_IN | Stock | 48 | official_full | Official industry classification or reviewed FinanceDatabase sector fallback. | yes |
-| 5 | XSTU | Stock | 31 | missing | Official industry classification or reviewed FinanceDatabase sector fallback. | yes |
+| 5 | XSTU | Stock | 30 | missing | Official industry classification or reviewed FinanceDatabase sector fallback. | yes |
 | 6 | CSE_LK | Stock | 19 | official_full | Official industry classification or reviewed FinanceDatabase sector fallback. | yes |
 | 7 | NASDAQ | Stock | 19 | official_full | Official industry classification or reviewed FinanceDatabase sector fallback. | yes |
 | 8 | BSE_IN | Stock | 17 | official_full | Official industry classification or reviewed FinanceDatabase sector fallback. | yes |
@@ -87,7 +87,7 @@ These are orchestration candidates only. They do not authorize direct data chang
 | 4 | NSE_IN | 48 | 48 | 0 | official_full |
 | 5 | XETRA | 43 | 12 | 31 | official_full |
 | 6 | NASDAQ | 35 | 19 | 16 | official_full |
-| 7 | XSTU | 31 | 31 | 0 | missing |
+| 7 | XSTU | 30 | 30 | 0 | missing |
 | 8 | TSX | 26 | 4 | 22 | official_full |
 | 9 | BATS | 24 | 0 | 24 | official_full |
 | 10 | NYSE ARCA | 21 | 0 | 21 | official_full |

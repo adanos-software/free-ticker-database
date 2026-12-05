@@ -11,7 +11,7 @@
       "expected_format": "boerse_stuttgart_equities_directory",
       "implementation_status": "todo",
       "missing_isin": 0,
-      "missing_sector_or_category": 211,
+      "missing_sector_or_category": 209,
       "notes": "2026-08-18 research: Boerse Stuttgart distributes master data to vendors and research applicants, not as a public T7-style CSV. Do not scrape the website or invent identifiers, names, or sectors until a licensed, reproducible official feed exists.",
       "official_full_upgrade_plan": "implement_curated_official_candidate_then_regenerate_reference_and_recall",
       "official_source_count": 0,
@@ -1523,7 +1523,7 @@
       "expected_format": "nse_india_securities_available_csv",
       "implementation_status": "implemented",
       "missing_isin": 1,
-      "missing_sector_or_category": 285,
+      "missing_sector_or_category": 284,
       "notes": "The official securities-available page links mainboard equity, SME equity, and ETF CSVs with symbol, company/security name, series, and ISIN. Parser keeps EQ mainboard stocks, SM/ST SME stocks excluding rights-entitlement suffixes, and ETF rows with conservative underlying-based ETF categories.",
       "official_full_upgrade_plan": "complete_official_exchange_directory_present",
       "official_source_count": 1,
@@ -2090,7 +2090,7 @@
       "official_full": 35,
       "official_partial": 33
     },
-    "generated_at": "2026-12-05T08:14:47Z",
+    "generated_at": "2026-12-05T08:56:34Z",
     "global_expansion_candidates": 0,
     "high_priority_rows": 28,
     "official_full_upgrade_plan_counts": {

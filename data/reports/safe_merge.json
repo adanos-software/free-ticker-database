@@ -7,80 +7,1090 @@
   },
   "summary": {
     "before_rows": 97814,
-    "after_rows": 97814,
-    "overall_shrink_pct": 0.0,
-    "removed_rows": 0,
-    "evidenced_removed_rows": 0,
+    "after_rows": 97800,
+    "overall_shrink_pct": 0.014313,
+    "removed_rows": 14,
+    "evidenced_removed_rows": 14,
     "unevidenced_removed_rows": 0,
-    "critical_field_changes": 9,
+    "critical_field_changes": 135,
     "unevidenced_critical_field_changes": 0,
     "before_duplicate_listing_keys": 0,
     "after_duplicate_listing_keys": 0,
     "generated_official_change_evidence_rows": 0,
-    "generated_reviewed_transition_evidence_rows": 0
+    "generated_reviewed_transition_evidence_rows": 14
   },
   "failures": [],
   "unevidenced_removed_listing_keys": [],
-  "evidenced_removed_listing_keys": [],
+  "evidenced_removed_listing_keys": [
+    "BATS::ESK",
+    "BATS::MBNE",
+    "BATS::RYSE",
+    "BATS::SMQ",
+    "BATS::TLDR",
+    "NASDAQ::BLCN",
+    "NASDAQ::CPHY",
+    "NASDAQ::ELON",
+    "NASDAQ::OOQB",
+    "NASDAQ::OOSB",
+    "NYSE ARCA::AETH",
+    "NYSE ARCA::GMUN",
+    "NYSE ARCA::KHYB",
+    "NYSE ARCA::UDI"
+  ],
   "unevidenced_critical_field_changes": [],
   "critical_field_changes": [
     {
-      "listing_key": "BSE_IN::CHANDNIMACH",
-      "field_name": "isin",
-      "old_value": "INE01GZ01011",
-      "new_value": "INE01GZ01029"
-    },
-    {
-      "listing_key": "BSE_IN::SANSERA",
-      "field_name": "stock_sector",
-      "old_value": "Industrials",
-      "new_value": "Consumer Discretionary"
-    },
-    {
-      "listing_key": "FSX::0DH",
-      "field_name": "stock_sector",
-      "old_value": "Industrials",
-      "new_value": "Energy"
-    },
-    {
-      "listing_key": "IDX::DEWA",
-      "field_name": "stock_sector",
-      "old_value": "Industrials",
-      "new_value": "Energy"
-    },
-    {
-      "listing_key": "LSE::0P4G",
+      "listing_key": "BATS::FBCG",
       "field_name": "name",
-      "old_value": "SIG Combibloc Group AG",
-      "new_value": "SIG Group AG"
+      "old_value": "Fidelity® Blue Chip Growth ETF",
+      "new_value": "Fidelity Blue Chip Growth ETF"
     },
     {
-      "listing_key": "NSE_IN::SANSERA",
-      "field_name": "stock_sector",
-      "old_value": "Industrials",
-      "new_value": "Consumer Discretionary"
-    },
-    {
-      "listing_key": "OTC::HPURF",
-      "field_name": "isin",
-      "old_value": "NO0010904923",
-      "new_value": "NO0013751966"
-    },
-    {
-      "listing_key": "SSE::600589",
+      "listing_key": "BATS::FBCV",
       "field_name": "name",
-      "old_value": "Guangdong Rongtai Industry Co Ltd",
-      "new_value": "Dawei Technology (Guangdong) Group Co Ltd"
+      "old_value": "Fidelity® Blue Chip Value ETF",
+      "new_value": "Fidelity Blue Chip Value ETF"
     },
     {
-      "listing_key": "SSE::600732",
+      "listing_key": "BATS::FCPI",
       "field_name": "name",
-      "old_value": "Shanghai Xinmei Real Estate Co Ltd Class A",
-      "new_value": "Shanghai Aiko Solar Energy Co Ltd"
+      "old_value": "Fidelity® Stocks for Inflation ETF",
+      "new_value": "Fidelity Stocks for Inflation ETF"
+    },
+    {
+      "listing_key": "BATS::FDEM",
+      "field_name": "name",
+      "old_value": "Fidelity® Emerging Markets Multifactor ETF",
+      "new_value": "Fidelity Emerging Markets Multifactor ETF"
+    },
+    {
+      "listing_key": "BATS::FDEV",
+      "field_name": "name",
+      "old_value": "Fidelity® International Multifactor ETF",
+      "new_value": "Fidelity International Multifactor ETF"
+    },
+    {
+      "listing_key": "BATS::FLDR",
+      "field_name": "name",
+      "old_value": "Fidelity® Low Duration Bond Factor ETF",
+      "new_value": "Fidelity Low Duration Bond Factor ETF"
+    },
+    {
+      "listing_key": "BATS::GOIB",
+      "field_name": "etf_category",
+      "old_value": "Other",
+      "new_value": "Alternative"
+    },
+    {
+      "listing_key": "BATS::IBHG",
+      "field_name": "name",
+      "old_value": "iShares® iBonds® 2027 Term High Yield and Income ETF",
+      "new_value": "iShares iBonds 2027 Term High Yield and Income ETF"
+    },
+    {
+      "listing_key": "BATS::MEIB",
+      "field_name": "etf_category",
+      "old_value": "Other",
+      "new_value": "Alternative"
+    },
+    {
+      "listing_key": "BATS::MUIB",
+      "field_name": "etf_category",
+      "old_value": "Other",
+      "new_value": "Alternative"
+    },
+    {
+      "listing_key": "BATS::NVIB",
+      "field_name": "etf_category",
+      "old_value": "Other",
+      "new_value": "Alternative"
+    },
+    {
+      "listing_key": "BATS::PLIB",
+      "field_name": "etf_category",
+      "old_value": "Other",
+      "new_value": "Alternative"
+    },
+    {
+      "listing_key": "BATS::SPIN",
+      "field_name": "name",
+      "old_value": "State Street® US Equity Premium Income ETF",
+      "new_value": "State Street US Equity Premium Income ETF"
+    },
+    {
+      "listing_key": "BATS::TSIB",
+      "field_name": "etf_category",
+      "old_value": "Other",
+      "new_value": "Alternative"
+    },
+    {
+      "listing_key": "BATS::VXX",
+      "field_name": "name",
+      "old_value": "iPath® Series B S&P 500® VIX Short-Term Futures ETN",
+      "new_value": "iPath Series B S&P 500 VIX Short-Term Futures ETN"
+    },
+    {
+      "listing_key": "BATS::VXZ",
+      "field_name": "name",
+      "old_value": "iPath® Series B S&P 500® VIX Mid-Term Futures ETN",
+      "new_value": "iPath Series B S&P 500 VIX Mid-Term Futures ETN"
+    },
+    {
+      "listing_key": "NASDAQ::CATH",
+      "field_name": "name",
+      "old_value": "Global X S&P 500® Catholic Values ETF",
+      "new_value": "Global X S&P 500 Catholic Values ETF"
+    },
+    {
+      "listing_key": "NASDAQ::EFAS",
+      "field_name": "name",
+      "old_value": "Global X MSCI SuperDividend® EAFE ETF",
+      "new_value": "Global X MSCI SuperDividend EAFE ETF"
+    },
+    {
+      "listing_key": "NASDAQ::FAB",
+      "field_name": "name",
+      "old_value": "First Trust Multi Cap Value AlphaDEX® Fund",
+      "new_value": "First Trust Multi Cap Value AlphaDEX Fund"
+    },
+    {
+      "listing_key": "NASDAQ::FAD",
+      "field_name": "name",
+      "old_value": "First Trust Multi Cap Growth AlphaDEX® Fund",
+      "new_value": "First Trust Multi Cap Growth AlphaDEX Fund"
+    },
+    {
+      "listing_key": "NASDAQ::FCA",
+      "field_name": "name",
+      "old_value": "First Trust China AlphaDEX® Fund",
+      "new_value": "First Trust China AlphaDEX Fund"
+    },
+    {
+      "listing_key": "NASDAQ::FDIG",
+      "field_name": "name",
+      "old_value": "Fidelity® Crypto Industry and Digital Payments ETF",
+      "new_value": "Fidelity Crypto Industry and Digital Payments ETF"
+    },
+    {
+      "listing_key": "NASDAQ::FDT",
+      "field_name": "name",
+      "old_value": "First Trust Developed Markets Ex-US AlphaDEX® Fund",
+      "new_value": "First Trust Developed Markets Ex-US AlphaDEX Fund"
+    },
+    {
+      "listing_key": "NASDAQ::FDTS",
+      "field_name": "name",
+      "old_value": "First Trust Developed Markets ex-US Small Cap AlphaDEX® Fund",
+      "new_value": "First Trust Developed Markets ex-US Small Cap AlphaDEX Fund"
+    },
+    {
+      "listing_key": "NASDAQ::FEM",
+      "field_name": "name",
+      "old_value": "First Trust Emerging Markets AlphaDEX® Fund",
+      "new_value": "First Trust Emerging Markets AlphaDEX Fund"
+    },
+    {
+      "listing_key": "NASDAQ::FEMS",
+      "field_name": "name",
+      "old_value": "First Trust Emerging Markets Small Cap AlphaDEX® Fund",
+      "new_value": "First Trust Emerging Markets Small Cap AlphaDEX Fund"
+    },
+    {
+      "listing_key": "NASDAQ::FEP",
+      "field_name": "name",
+      "old_value": "First Trust Europe AlphaDEX® Fund",
+      "new_value": "First Trust Europe AlphaDEX Fund"
+    },
+    {
+      "listing_key": "NASDAQ::FEUZ",
+      "field_name": "name",
+      "old_value": "First Trust Eurozone AlphaDEX® ETF",
+      "new_value": "First Trust Eurozone AlphaDEX ETF"
+    },
+    {
+      "listing_key": "NASDAQ::FEX",
+      "field_name": "name",
+      "old_value": "First Trust Large Cap Core AlphaDEX® Fund",
+      "new_value": "First Trust Large Cap Core AlphaDEX Fund"
+    },
+    {
+      "listing_key": "NASDAQ::FGM",
+      "field_name": "name",
+      "old_value": "First Trust Germany AlphaDEX® Fund",
+      "new_value": "First Trust Germany AlphaDEX Fund"
+    },
+    {
+      "listing_key": "NASDAQ::FJP",
+      "field_name": "name",
+      "old_value": "First Trust Japan AlphaDEX® Fund",
+      "new_value": "First Trust Japan AlphaDEX Fund"
+    },
+    {
+      "listing_key": "NASDAQ::FKU",
+      "field_name": "name",
+      "old_value": "First Trust United Kingdom AlphaDEX® Fund",
+      "new_value": "First Trust United Kingdom AlphaDEX Fund"
+    },
+    {
+      "listing_key": "NASDAQ::FLN",
+      "field_name": "name",
+      "old_value": "First Trust Latin America AlphaDEX® Fund",
+      "new_value": "First Trust Latin America AlphaDEX Fund"
+    },
+    {
+      "listing_key": "NASDAQ::FNK",
+      "field_name": "name",
+      "old_value": "First Trust Mid Cap Value AlphaDEX® Fund",
+      "new_value": "First Trust Mid Cap Value AlphaDEX Fund"
+    },
+    {
+      "listing_key": "NASDAQ::FNX",
+      "field_name": "name",
+      "old_value": "First Trust Mid Cap Core AlphaDEX® Fund",
+      "new_value": "First Trust Mid Cap Core AlphaDEX Fund"
+    },
+    {
+      "listing_key": "NASDAQ::FNY",
+      "field_name": "name",
+      "old_value": "First Trust Mid Cap Growth AlphaDEX® Fund",
+      "new_value": "First Trust Mid Cap Growth AlphaDEX Fund"
+    },
+    {
+      "listing_key": "NASDAQ::FPA",
+      "field_name": "name",
+      "old_value": "First Trust Asia Pacific Ex-Japan AlphaDEX® Fund",
+      "new_value": "First Trust Asia Pacific Ex-Japan AlphaDEX Fund"
+    },
+    {
+      "listing_key": "NASDAQ::FSZ",
+      "field_name": "name",
+      "old_value": "First Trust Switzerland AlphaDEX® Fund",
+      "new_value": "First Trust Switzerland AlphaDEX Fund"
+    },
+    {
+      "listing_key": "NASDAQ::FTA",
+      "field_name": "name",
+      "old_value": "First Trust Large Cap Value AlphaDEX® Fund",
+      "new_value": "First Trust Large Cap Value AlphaDEX Fund"
+    },
+    {
+      "listing_key": "NASDAQ::FTC",
+      "field_name": "name",
+      "old_value": "First Trust Large Cap Growth AlphaDEX® Fund",
+      "new_value": "First Trust Large Cap Growth AlphaDEX Fund"
+    },
+    {
+      "listing_key": "NASDAQ::FYC",
+      "field_name": "name",
+      "old_value": "First Trust Small Cap Growth AlphaDEX® Fund",
+      "new_value": "First Trust Small Cap Growth AlphaDEX Fund"
+    },
+    {
+      "listing_key": "NASDAQ::FYT",
+      "field_name": "name",
+      "old_value": "First Trust Small Cap Value AlphaDEX® Fund",
+      "new_value": "First Trust Small Cap Value AlphaDEX Fund"
+    },
+    {
+      "listing_key": "NASDAQ::FYX",
+      "field_name": "name",
+      "old_value": "First Trust Small Cap Core AlphaDEX® Fund",
+      "new_value": "First Trust Small Cap Core AlphaDEX Fund"
+    },
+    {
+      "listing_key": "NASDAQ::GRID",
+      "field_name": "name",
+      "old_value": "First Trust NASDAQ® Clean Edge® Smart Grid Infrastructure Index Fund",
+      "new_value": "First Trust NASDAQ Clean Edge Smart Grid Infrastructure Index Fund"
+    },
+    {
+      "listing_key": "NASDAQ::LDEM",
+      "field_name": "name",
+      "old_value": "iShares® ESG MSCI EM Leaders ETF",
+      "new_value": "iShares ESG MSCI EM Leaders ETF"
+    },
+    {
+      "listing_key": "NASDAQ::ONEQ",
+      "field_name": "name",
+      "old_value": "Fidelity® Nasdaq Composite Index® ETF",
+      "new_value": "Fidelity Nasdaq Composite Index ETF"
+    },
+    {
+      "listing_key": "NASDAQ::QABA",
+      "field_name": "name",
+      "old_value": "First Trust NASDAQ® ABA Community Bank Index Fund",
+      "new_value": "First Trust NASDAQ ABA Community Bank Index Fund"
+    },
+    {
+      "listing_key": "NASDAQ::QDTY",
+      "field_name": "name",
+      "old_value": "YieldMax™ Nasdaq 100 0DTE Covered Call Strategy ETF",
+      "new_value": "YieldMax Nasdaq 100 0DTE Covered Call Strategy ETF"
+    },
+    {
+      "listing_key": "NASDAQ::QRMI",
+      "field_name": "name",
+      "old_value": "Global X NASDAQ 100® Risk Managed Income ETF",
+      "new_value": "Global X NASDAQ 100 Risk Managed Income ETF"
+    },
+    {
+      "listing_key": "NASDAQ::QTR",
+      "field_name": "name",
+      "old_value": "Global X NASDAQ 100® Tail Risk ETF",
+      "new_value": "Global X NASDAQ 100 Tail Risk ETF"
+    },
+    {
+      "listing_key": "NASDAQ::QYLG",
+      "field_name": "name",
+      "old_value": "Global X Nasdaq 100® Covered Call & Growth ETF",
+      "new_value": "Global X Nasdaq 100 Covered Call & Growth ETF"
+    },
+    {
+      "listing_key": "NASDAQ::SDTY",
+      "field_name": "name",
+      "old_value": "YieldMax™ S&P 500 0DTE Covered Call Strategy ETF",
+      "new_value": "YieldMax S&P 500 0DTE Covered Call Strategy ETF"
+    },
+    {
+      "listing_key": "NASDAQ::SRET",
+      "field_name": "name",
+      "old_value": "Global X SuperDividend® REIT ETF",
+      "new_value": "Global X SuperDividend REIT ETF"
+    },
+    {
+      "listing_key": "NASDAQ::USXF",
+      "field_name": "name",
+      "old_value": "iShares® ESG Advanced MSCI USA ETF",
+      "new_value": "iShares ESG Advanced MSCI USA ETF"
+    },
+    {
+      "listing_key": "NASDAQ::YQQQ",
+      "field_name": "name",
+      "old_value": "YieldMax™ Short N100 Option Income Strategy ETF",
+      "new_value": "YieldMax Short N100 Option Income Strategy ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::AMZY",
+      "field_name": "name",
+      "old_value": "YieldMax™ AMZN Option Income Strategy ETF",
+      "new_value": "YieldMax AMZN Option Income Strategy ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::AVDE",
+      "field_name": "name",
+      "old_value": "Avantis® International Equity ETF",
+      "new_value": "Avantis International Equity ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::AVDV",
+      "field_name": "name",
+      "old_value": "Avantis® International Small Cap Value ETF",
+      "new_value": "Avantis International Small Cap Value ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::AVEM",
+      "field_name": "name",
+      "old_value": "Avantis® Emerging Markets Equity ETF",
+      "new_value": "Avantis Emerging Markets Equity ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::AVES",
+      "field_name": "name",
+      "old_value": "Avantis® Emerging Markets Value ETF",
+      "new_value": "Avantis Emerging Markets Value ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::AVUS",
+      "field_name": "name",
+      "old_value": "Avantis® U.S. Equity ETF",
+      "new_value": "Avantis U.S. Equity ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::AVUV",
+      "field_name": "name",
+      "old_value": "Avantis® U.S. Small Cap Value ETF",
+      "new_value": "Avantis U.S. Small Cap Value ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::CONY",
+      "field_name": "name",
+      "old_value": "YieldMax™ COIN Option Income Strategy ETF",
+      "new_value": "YieldMax COIN Option Income Strategy ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::FBND",
+      "field_name": "name",
+      "old_value": "Fidelity® Total Bond ETF",
+      "new_value": "Fidelity Total Bond ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::FCOM",
+      "field_name": "name",
+      "old_value": "Fidelity® MSCI Communication Services Index ETF",
+      "new_value": "Fidelity MSCI Communication Services Index ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::FCOR",
+      "field_name": "name",
+      "old_value": "Fidelity® Corporate Bond ETF",
+      "new_value": "Fidelity Corporate Bond ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::FDD",
+      "field_name": "name",
+      "old_value": "First Trust STOXX® European Select Dividend Index Fund",
+      "new_value": "First Trust STOXX European Select Dividend Index Fund"
+    },
+    {
+      "listing_key": "NYSE ARCA::FDIS",
+      "field_name": "name",
+      "old_value": "Fidelity® MSCI Consumer Discretionary Index ETF",
+      "new_value": "Fidelity MSCI Consumer Discretionary Index ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::FDLO",
+      "field_name": "name",
+      "old_value": "Fidelity® Low Volatility Factor ETF",
+      "new_value": "Fidelity Low Volatility Factor ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::FDMO",
+      "field_name": "name",
+      "old_value": "Fidelity® Momentum Factor ETF",
+      "new_value": "Fidelity Momentum Factor ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::FDRR",
+      "field_name": "name",
+      "old_value": "Fidelity® Dividend ETF for Rising Rates",
+      "new_value": "Fidelity Dividend ETF for Rising Rates"
+    },
+    {
+      "listing_key": "NYSE ARCA::FDVV",
+      "field_name": "name",
+      "old_value": "Fidelity® High Dividend ETF",
+      "new_value": "Fidelity High Dividend ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::FENY",
+      "field_name": "name",
+      "old_value": "Fidelity® MSCI Energy Index ETF",
+      "new_value": "Fidelity MSCI Energy Index ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::FHLC",
+      "field_name": "name",
+      "old_value": "Fidelity® MSCI Health Care Index ETF",
+      "new_value": "Fidelity MSCI Health Care Index ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::FIAT",
+      "field_name": "name",
+      "old_value": "YieldMax™ Short COIN Option Income Strategy ETF",
+      "new_value": "YieldMax Short COIN Option Income Strategy ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::FIDI",
+      "field_name": "name",
+      "old_value": "Fidelity® International High Dividend ETF",
+      "new_value": "Fidelity International High Dividend ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::FIDU",
+      "field_name": "name",
+      "old_value": "Fidelity® MSCI Industrials Index ETF",
+      "new_value": "Fidelity MSCI Industrials Index ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::FIVA",
+      "field_name": "name",
+      "old_value": "Fidelity® International Value Factor ETF",
+      "new_value": "Fidelity International Value Factor ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::FLTB",
+      "field_name": "name",
+      "old_value": "Fidelity® Limited Term Bond ETF",
+      "new_value": "Fidelity Limited Term Bond ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::FMAT",
+      "field_name": "name",
+      "old_value": "Fidelity® MSCI Materials Index ETF",
+      "new_value": "Fidelity MSCI Materials Index ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::FNCL",
+      "field_name": "name",
+      "old_value": "Fidelity® MSCI Financials Index ETF",
+      "new_value": "Fidelity MSCI Financials Index ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::FQAL",
+      "field_name": "name",
+      "old_value": "Fidelity® Quality Factor ETF",
+      "new_value": "Fidelity Quality Factor ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::FREL",
+      "field_name": "name",
+      "old_value": "Fidelity® MSCI Real Estate Index ETF",
+      "new_value": "Fidelity MSCI Real Estate Index ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::FSTA",
+      "field_name": "name",
+      "old_value": "Fidelity® MSCI Consumer Staples Index ETF",
+      "new_value": "Fidelity MSCI Consumer Staples Index ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::FUTY",
+      "field_name": "name",
+      "old_value": "Fidelity® MSCI Utilities Index ETF",
+      "new_value": "Fidelity MSCI Utilities Index ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::FVAL",
+      "field_name": "name",
+      "old_value": "Fidelity® Value Factor ETF",
+      "new_value": "Fidelity Value Factor ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::FXA",
+      "field_name": "name",
+      "old_value": "Invesco CurrencyShares® Australian Dollar Trust",
+      "new_value": "Invesco CurrencyShares Australian Dollar Trust"
+    },
+    {
+      "listing_key": "NYSE ARCA::FXB",
+      "field_name": "name",
+      "old_value": "Invesco CurrencyShares® British Pound Sterling Trust",
+      "new_value": "Invesco CurrencyShares British Pound Sterling Trust"
+    },
+    {
+      "listing_key": "NYSE ARCA::FXC",
+      "field_name": "name",
+      "old_value": "Invesco CurrencyShares® Canadian Dollar Trust",
+      "new_value": "Invesco CurrencyShares Canadian Dollar Trust"
+    },
+    {
+      "listing_key": "NYSE ARCA::FXE",
+      "field_name": "name",
+      "old_value": "Invesco CurrencyShares® Euro Currency Trust",
+      "new_value": "Invesco CurrencyShares Euro Currency Trust"
+    },
+    {
+      "listing_key": "NYSE ARCA::FXF",
+      "field_name": "name",
+      "old_value": "Invesco CurrencyShares® Swiss Franc Trust",
+      "new_value": "Invesco CurrencyShares Swiss Franc Trust"
+    },
+    {
+      "listing_key": "NYSE ARCA::FXN",
+      "field_name": "name",
+      "old_value": "First Trust Energy AlphaDEX® Fund",
+      "new_value": "First Trust Energy AlphaDEX Fund"
+    },
+    {
+      "listing_key": "NYSE ARCA::FXU",
+      "field_name": "name",
+      "old_value": "First Trust Utilities AlphaDEX® Fund",
+      "new_value": "First Trust Utilities AlphaDEX Fund"
+    },
+    {
+      "listing_key": "NYSE ARCA::FXY",
+      "field_name": "name",
+      "old_value": "Invesco CurrencyShares® Japanese Yen Trust",
+      "new_value": "Invesco CurrencyShares Japanese Yen Trust"
+    },
+    {
+      "listing_key": "NYSE ARCA::FXZ",
+      "field_name": "name",
+      "old_value": "First Trust Materials AlphaDEX® Fund",
+      "new_value": "First Trust Materials AlphaDEX Fund"
+    },
+    {
+      "listing_key": "NYSE ARCA::GEM",
+      "field_name": "name",
+      "old_value": "Goldman Sachs ActiveBeta® Emerging Markets Equity ETF",
+      "new_value": "Goldman Sachs ActiveBeta Emerging Markets Equity ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::GLD",
+      "field_name": "name",
+      "old_value": "SPDR® Gold Shares",
+      "new_value": "SPDR Gold Shares"
+    },
+    {
+      "listing_key": "NYSE ARCA::GSEU",
+      "field_name": "name",
+      "old_value": "Goldman Sachs ActiveBeta® Europe Equity ETF",
+      "new_value": "Goldman Sachs ActiveBeta Europe Equity ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::GSIE",
+      "field_name": "name",
+      "old_value": "Goldman Sachs ActiveBeta® International Equity ETF",
+      "new_value": "Goldman Sachs ActiveBeta International Equity ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::GSJY",
+      "field_name": "name",
+      "old_value": "Goldman Sachs ActiveBeta® Japan Equity ETF",
+      "new_value": "Goldman Sachs ActiveBeta Japan Equity ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::GSLC",
+      "field_name": "name",
+      "old_value": "Goldman Sachs ActiveBeta® U.S. Large Cap Equity ETF",
+      "new_value": "Goldman Sachs ActiveBeta U.S. Large Cap Equity ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::HIBL",
+      "field_name": "name",
+      "old_value": "Direxion Daily S&P 500® High Beta Bull 3X ETF",
+      "new_value": "Direxion Daily S&P 500 High Beta Bull 3X ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::HIBS",
+      "field_name": "name",
+      "old_value": "Direxion Daily S&P 500® High Beta Bear 3X ETF",
+      "new_value": "Direxion Daily S&P 500 High Beta Bear 3X ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::HTEC",
+      "field_name": "name",
+      "old_value": "Robo Global® Healthcare Technology and Innovation ETF",
+      "new_value": "Robo Global Healthcare Technology and Innovation ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::JETU",
+      "field_name": "name",
+      "old_value": "MAX™ Airlines 3X Leveraged ETNs",
+      "new_value": "MAX Airlines 3X Leveraged ETNs"
+    },
+    {
+      "listing_key": "NYSE ARCA::MSTY",
+      "field_name": "name",
+      "old_value": "YieldMax™ MSTR Option Income Strategy ETF",
+      "new_value": "YieldMax MSTR Option Income Strategy ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::PHDG",
+      "field_name": "name",
+      "old_value": "Invesco S&P 500® Downside Hedged ETF",
+      "new_value": "Invesco S&P 500 Downside Hedged ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::QDIV",
+      "field_name": "name",
+      "old_value": "Global X S&P 500® Quality Dividend ETF",
+      "new_value": "Global X S&P 500 Quality Dividend ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::RFG",
+      "field_name": "name",
+      "old_value": "Invesco S&P MidCap 400® Pure Growth ETF",
+      "new_value": "Invesco S&P MidCap 400 Pure Growth ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::RFV",
+      "field_name": "name",
+      "old_value": "Invesco S&P MidCap 400® Pure Value ETF",
+      "new_value": "Invesco S&P MidCap 400 Pure Value ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::ROBO",
+      "field_name": "name",
+      "old_value": "Robo Global® Robotics and Automation Index ETF",
+      "new_value": "Robo Global Robotics and Automation Index ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::RPG",
+      "field_name": "name",
+      "old_value": "Invesco S&P 500® Pure Growth ETF",
+      "new_value": "Invesco S&P 500 Pure Growth ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::RPV",
+      "field_name": "name",
+      "old_value": "Invesco S&P 500® Pure Value ETF",
+      "new_value": "Invesco S&P 500 Pure Value ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::RSP",
+      "field_name": "name",
+      "old_value": "Invesco S&P 500® Equal Weight ETF",
+      "new_value": "Invesco S&P 500 Equal Weight ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::RZG",
+      "field_name": "name",
+      "old_value": "Invesco S&P SmallCap 600® Pure Growth ETF",
+      "new_value": "Invesco S&P SmallCap 600 Pure Growth ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::RZV",
+      "field_name": "name",
+      "old_value": "Invesco S&P SmallCap 600® Pure Value ETF",
+      "new_value": "Invesco S&P SmallCap 600 Pure Value ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::SDEM",
+      "field_name": "name",
+      "old_value": "Global X MSCI SuperDividend® Emerging Markets ETF",
+      "new_value": "Global X MSCI SuperDividend Emerging Markets ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::SPHB",
+      "field_name": "name",
+      "old_value": "Invesco S&P 500® High Beta ETF",
+      "new_value": "Invesco S&P 500 High Beta ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::SPHD",
+      "field_name": "name",
+      "old_value": "Invesco S&P 500® High Dividend Low Volatility ETF",
+      "new_value": "Invesco S&P 500 High Dividend Low Volatility ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::SPHQ",
+      "field_name": "name",
+      "old_value": "Invesco S&P 500® Quality ETF",
+      "new_value": "Invesco S&P 500 Quality ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::SPLV",
+      "field_name": "name",
+      "old_value": "Invesco S&P 500® Low Volatility ETF",
+      "new_value": "Invesco S&P 500 Low Volatility ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::SPMO",
+      "field_name": "name",
+      "old_value": "Invesco S&P 500® Momentum ETF",
+      "new_value": "Invesco S&P 500 Momentum ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::SPXE",
+      "field_name": "name",
+      "old_value": "ProShares S&P 500® ex-Energy ETF",
+      "new_value": "ProShares S&P 500 ex-Energy ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::SPXN",
+      "field_name": "name",
+      "old_value": "ProShares S&P 500® ex-Financials ETF",
+      "new_value": "ProShares S&P 500 ex-Financials ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::SPXT",
+      "field_name": "name",
+      "old_value": "ProShares S&P 500® ex-Technology ETF",
+      "new_value": "ProShares S&P 500 ex-Technology ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::SPXV",
+      "field_name": "name",
+      "old_value": "ProShares S&P 500® ex-Health Care ETF",
+      "new_value": "ProShares S&P 500 ex-Health Care ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::SPYM",
+      "field_name": "name",
+      "old_value": "State Street® SPDR® Portfolio S&P 500® ETF",
+      "new_value": "State Street SPDR Portfolio S&P 500 ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::THNQ",
+      "field_name": "name",
+      "old_value": "Robo Global® Artificial Intelligence ETF",
+      "new_value": "Robo Global Artificial Intelligence ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::XLG",
+      "field_name": "name",
+      "old_value": "Invesco S&P 500® Top 50 ETF",
+      "new_value": "Invesco S&P 500 Top 50 ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::XRMI",
+      "field_name": "name",
+      "old_value": "Global X S&P 500® Risk Managed Income ETF",
+      "new_value": "Global X S&P 500 Risk Managed Income ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::XTR",
+      "field_name": "name",
+      "old_value": "Global X S&P 500® Tail Risk ETF",
+      "new_value": "Global X S&P 500 Tail Risk ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::XYLD",
+      "field_name": "name",
+      "old_value": "Global X S&P 500® Covered Call ETF",
+      "new_value": "Global X S&P 500 Covered Call ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::XYLG",
+      "field_name": "name",
+      "old_value": "Global X S&P 500® Covered Call & Growth ETF",
+      "new_value": "Global X S&P 500 Covered Call & Growth ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::YMAG",
+      "field_name": "name",
+      "old_value": "YieldMax™ Magnificent 7 Fund of Option Income ETFs",
+      "new_value": "YieldMax Magnificent 7 Fund of Option Income ETFs"
+    },
+    {
+      "listing_key": "NYSE ARCA::YMAX",
+      "field_name": "name",
+      "old_value": "YieldMax™ Universe Fund of Option Income ETFs",
+      "new_value": "YieldMax Universe Fund of Option Income ETFs"
     }
   ],
   "generated_official_change_evidence": [],
-  "generated_reviewed_transition_evidence": [],
+  "generated_reviewed_transition_evidence": [
+    {
+      "listing_key": "BATS::ESK",
+      "ticker": "ESK",
+      "exchange": "BATS",
+      "event_type": "delisted",
+      "field_name": "",
+      "old_value": "ETF Opportunities Trust - REX-Osprey ETH + Staking ETF",
+      "new_value": "",
+      "before_row_sha256": "e965965f3a382a0e473282591059f28824b5ba5a527173ed89fd2030fb18a9cb",
+      "effective_at": "",
+      "observed_at": "2026-12-05T08:55:05Z",
+      "source_key": "sec_497_liquidation",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1771146/000177114626001111/etfot-497liquidationofrexx.htm",
+      "source_report": "data/review_overrides/listing_transitions.csv",
+      "observation_id": "835c865851decb46331bd3e7",
+      "evidence_status": "reviewed"
+    },
+    {
+      "listing_key": "BATS::MBNE",
+      "ticker": "MBNE",
+      "exchange": "BATS",
+      "event_type": "delisted",
+      "field_name": "",
+      "old_value": "SSGA Active Trust - SPDR Nuveen Municipal Bond ESG ETF",
+      "new_value": "",
+      "before_row_sha256": "24b6ddd3a0f620c00dd4fa97f48de5ef10aacee144c6cbdd348968e10e09cf7f",
+      "effective_at": "",
+      "observed_at": "2026-12-05T08:55:05Z",
+      "source_key": "sec_497_liquidation",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1516212/000119312525280454/d715970d497k.htm",
+      "source_report": "data/review_overrides/listing_transitions.csv",
+      "observation_id": "54fcea7a61d3717215d2e31e",
+      "evidence_status": "reviewed"
+    },
+    {
+      "listing_key": "BATS::RYSE",
+      "ticker": "RYSE",
+      "exchange": "BATS",
+      "event_type": "delisted",
+      "field_name": "",
+      "old_value": "Cboe Vest 10 Year Interest Rate Hedge ETF",
+      "new_value": "",
+      "before_row_sha256": "85e10482196110102162e3c547c2cfda23b8011690b2389fc78992fdd9c57738",
+      "effective_at": "",
+      "observed_at": "2026-12-05T08:55:05Z",
+      "source_key": "sec_497_liquidation",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1540305/000089418926008056/vest497eliquidation.htm",
+      "source_report": "data/review_overrides/listing_transitions.csv",
+      "observation_id": "9dda21535d9df1341c8f9186",
+      "evidence_status": "reviewed"
+    },
+    {
+      "listing_key": "BATS::SMQ",
+      "ticker": "SMQ",
+      "exchange": "BATS",
+      "event_type": "delisted",
+      "field_name": "",
+      "old_value": "Tradr 1X Short Innovation 100 Monthly ETFA",
+      "new_value": "",
+      "before_row_sha256": "7fbc20e4a7c581cf95d83ad24ae0f426a14f311e7e39cad0bdb7fe664932d539",
+      "effective_at": "",
+      "observed_at": "2026-12-05T08:55:05Z",
+      "source_key": "sec_497_liquidation",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1587982/000121390026059554/ea0291673-01_497.htm",
+      "source_report": "data/review_overrides/listing_transitions.csv",
+      "observation_id": "2d4c50f3b7bb5e9c8a8fd527",
+      "evidence_status": "reviewed"
+    },
+    {
+      "listing_key": "BATS::TLDR",
+      "ticker": "TLDR",
+      "exchange": "BATS",
+      "event_type": "delisted",
+      "field_name": "",
+      "old_value": "REX ETF Trust - REX Laddered T-Bill ETF",
+      "new_value": "",
+      "before_row_sha256": "203257f68adc70ec99df4dbd055b3f5f1cb0933b25c61dea1e493fb6c991718e",
+      "effective_at": "",
+      "observed_at": "2026-12-05T08:55:05Z",
+      "source_key": "sec_497_liquidation",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2043954/000199937126023235/rex-497_102126.htm",
+      "source_report": "data/review_overrides/listing_transitions.csv",
+      "observation_id": "fa552867f1dbc6b8200d7f99",
+      "evidence_status": "reviewed"
+    },
+    {
+      "listing_key": "NASDAQ::BLCN",
+      "ticker": "BLCN",
+      "exchange": "NASDAQ",
+      "event_type": "delisted",
+      "field_name": "",
+      "old_value": "Siren Nasdaq NexGen Economy ETF",
+      "new_value": "",
+      "before_row_sha256": "d7feeea38d633f8a60e371b3c46700ac8177a1533f3446ece5e37580eb609544",
+      "effective_at": "",
+      "observed_at": "2026-12-05T08:55:05Z",
+      "source_key": "sec_497_liquidation",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1796383/000139834426011544/fp0099709-3_497k.htm",
+      "source_report": "data/review_overrides/listing_transitions.csv",
+      "observation_id": "14123340897bce957baa9c37",
+      "evidence_status": "reviewed"
+    },
+    {
+      "listing_key": "NASDAQ::CPHY",
+      "ticker": "CPHY",
+      "exchange": "NASDAQ",
+      "event_type": "delisted",
+      "field_name": "",
+      "old_value": "F/m Compoundr High Yield Bond ETF",
+      "new_value": "",
+      "before_row_sha256": "34567f4f8514006c8b71f2d48295a2ef95207d3f1a10c12f279d4a572911c232",
+      "effective_at": "",
+      "observed_at": "2026-12-05T08:55:05Z",
+      "source_key": "sec_497_liquidation",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/831114/000139834426019594/fp0101557-1_497.htm",
+      "source_report": "data/review_overrides/listing_transitions.csv",
+      "observation_id": "bd07947a0cfd04ab4c623dbd",
+      "evidence_status": "reviewed"
+    },
+    {
+      "listing_key": "NASDAQ::ELON",
+      "ticker": "ELON",
+      "exchange": "NASDAQ",
+      "event_type": "delisted",
+      "field_name": "",
+      "old_value": "Battleshares™ TSLA vs F ETF",
+      "new_value": "",
+      "before_row_sha256": "ddc6dfcbee91cc6b33849551990801515abe79df1233c245061ba236830b9fe0",
+      "effective_at": "",
+      "observed_at": "2026-12-05T08:55:05Z",
+      "source_key": "sec_497_liquidation",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1722388/000199937125013681/elon-497_091925.htm",
+      "source_report": "data/review_overrides/listing_transitions.csv",
+      "observation_id": "4b5602ef6f52cd6edade3bb9",
+      "evidence_status": "reviewed"
+    },
+    {
+      "listing_key": "NASDAQ::OOQB",
+      "ticker": "OOQB",
+      "exchange": "NASDAQ",
+      "event_type": "delisted",
+      "field_name": "",
+      "old_value": "One One Nasdaq-100 and Bitcoin ETF",
+      "new_value": "",
+      "before_row_sha256": "510738f066a8db1f2dfc42e3f6eae63d81624c3da1706fbaec8fc7a0446e674f",
+      "effective_at": "",
+      "observed_at": "2026-12-05T08:55:05Z",
+      "source_key": "sec_497_liquidation",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1884021/000121390026027878/ea0281711-01_497.htm",
+      "source_report": "data/review_overrides/listing_transitions.csv",
+      "observation_id": "83cf12368d6261d39b9d11ee",
+      "evidence_status": "reviewed"
+    },
+    {
+      "listing_key": "NASDAQ::OOSB",
+      "ticker": "OOSB",
+      "exchange": "NASDAQ",
+      "event_type": "delisted",
+      "field_name": "",
+      "old_value": "One One S&P 500 and Bitcoin ETF",
+      "new_value": "",
+      "before_row_sha256": "85e5e1044cf5bfa3b870f631a2226e1c8815857d358469c50938da4c64f3606d",
+      "effective_at": "",
+      "observed_at": "2026-12-05T08:55:05Z",
+      "source_key": "sec_497_liquidation",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1884021/000121390026027879/ea0281711-02_497.htm",
+      "source_report": "data/review_overrides/listing_transitions.csv",
+      "observation_id": "fee14a6724928eaa1215b645",
+      "evidence_status": "reviewed"
+    },
+    {
+      "listing_key": "NYSE ARCA::AETH",
+      "ticker": "AETH",
+      "exchange": "NYSE ARCA",
+      "event_type": "delisted",
+      "field_name": "",
+      "old_value": "Bitwise Trendwise Ethereum & Treasuries Rotation Strategy ETF",
+      "new_value": "",
+      "before_row_sha256": "8392fea385ce1a3ac3294e947ccc72691eb1f94f7cbbb6dd041e019d18b9658b",
+      "effective_at": "",
+      "observed_at": "2026-12-05T08:55:05Z",
+      "source_key": "sec_497_liquidation",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1928561/000121390026098757/ea0305099-01_497.htm",
+      "source_report": "data/review_overrides/listing_transitions.csv",
+      "observation_id": "668e997748dbdc05acd263da",
+      "evidence_status": "reviewed"
+    },
+    {
+      "listing_key": "NYSE ARCA::GMUN",
+      "ticker": "GMUN",
+      "exchange": "NYSE ARCA",
+      "event_type": "delisted",
+      "field_name": "",
+      "old_value": "Goldman Sachs Community Municipal Bond ETF",
+      "new_value": "",
+      "before_row_sha256": "c28453cd2f360c809d219c71dcc42bb6b9854d1b614f99e5d4e1f2a55eb19adb",
+      "effective_at": "",
+      "observed_at": "2026-12-05T08:55:05Z",
+      "source_key": "sec_497_liquidation",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1479026/000119312526173807/d139989d497k.htm",
+      "source_report": "data/review_overrides/listing_transitions.csv",
+      "observation_id": "39b579cee9a079f892fac0a1",
+      "evidence_status": "reviewed"
+    },
+    {
+      "listing_key": "NYSE ARCA::KHYB",
+      "ticker": "KHYB",
+      "exchange": "NYSE ARCA",
+      "event_type": "delisted",
+      "field_name": "",
+      "old_value": "KraneShares Asia Pacific High Income Bond ETF",
+      "new_value": "",
+      "before_row_sha256": "b7f0c2417752e21189708d06297a9988e64a7428f5fb7d71c431f276774472d3",
+      "effective_at": "",
+      "observed_at": "2026-12-05T08:55:05Z",
+      "source_key": "sec_497_liquidation",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1547576/000182912626010998/kraneshares_497.htm",
+      "source_report": "data/review_overrides/listing_transitions.csv",
+      "observation_id": "ed511d08425ef059d3c7dd48",
+      "evidence_status": "reviewed"
+    },
+    {
+      "listing_key": "NYSE ARCA::UDI",
+      "ticker": "UDI",
+      "exchange": "NYSE ARCA",
+      "event_type": "delisted",
+      "field_name": "",
+      "old_value": "USCF Dividend Income Fund",
+      "new_value": "",
+      "before_row_sha256": "db9812a5678da20579194816a2232f3efdafc249e7c90b3c94c2f557a4245388",
+      "effective_at": "",
+      "observed_at": "2026-12-05T08:55:05Z",
+      "source_key": "sec_497_liquidation",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1597389/000207187626000239/i26412_etfudi-497.htm",
+      "source_report": "data/review_overrides/listing_transitions.csv",
+      "observation_id": "e2e7599a9e6789ecc6fca7a6",
+      "evidence_status": "reviewed"
+    }
+  ],
   "venue_findings": [
     {
       "exchange": "ADX",
@@ -130,9 +1140,9 @@
     {
       "exchange": "BATS",
       "before_rows": 1371,
-      "after_rows": 1371,
-      "shrink_pct": 0.0,
-      "removed_rows": 0,
+      "after_rows": 1366,
+      "shrink_pct": 0.364697,
+      "removed_rows": 5,
       "unevidenced_removed_rows": 0,
       "status": "pass"
     },
@@ -481,9 +1491,9 @@
     {
       "exchange": "NASDAQ",
       "before_rows": 4783,
-      "after_rows": 4783,
-      "shrink_pct": 0.0,
-      "removed_rows": 0,
+      "after_rows": 4778,
+      "shrink_pct": 0.104537,
+      "removed_rows": 5,
       "unevidenced_removed_rows": 0,
       "status": "pass"
     },
@@ -544,9 +1554,9 @@
     {
       "exchange": "NYSE ARCA",
       "before_rows": 2697,
-      "after_rows": 2697,
-      "shrink_pct": 0.0,
-      "removed_rows": 0,
+      "after_rows": 2693,
+      "shrink_pct": 0.148313,
+      "removed_rows": 4,
       "unevidenced_removed_rows": 0,
       "status": "pass"
     },

@@ -5,16 +5,16 @@
     "classification_counts": {
       "alternate_listing_line": 3401,
       "ambiguous_same_venue_identifier": 195,
-      "exact_identity_conflict": 12444,
-      "exact_match": 100595,
+      "exact_identity_conflict": 12446,
+      "exact_match": 100593,
       "missing_from_database": 45276,
       "normalization_candidate": 1889,
       "out_of_scope": 8157
     },
-    "coverage_credited_keys": 100595,
+    "coverage_credited_keys": 100593,
     "unclassified_rows": 0,
     "in_scope_missing_rows": 45276,
-    "identity_conflict_rows": 12444,
+    "identity_conflict_rows": 12446,
     "mapping_candidate_rows": 1889
   },
   "rows": [
@@ -192973,10 +192973,10 @@
       "isins": "",
       "reference_scopes": "listed_companies_subset",
       "source_row_count": 1,
-      "classification": "exact_match",
-      "coverage_credit": "true",
+      "classification": "exact_identity_conflict",
+      "coverage_credit": "false",
       "matched_listing_keys": "Bursa::0145",
-      "evidence": "Venue, symbol, and instrument identity match exactly."
+      "evidence": "official and current names do not form one conservative identity family"
     },
     {
       "reconciliation_key": "bursa_closing_prices::Bursa::0145WB",
@@ -1137885,10 +1137885,10 @@
       "isins": "",
       "reference_scopes": "listed_companies_subset",
       "source_row_count": 1,
-      "classification": "exact_match",
-      "coverage_credit": "true",
+      "classification": "exact_identity_conflict",
+      "coverage_credit": "false",
       "matched_listing_keys": "LSE::0DLI",
-      "evidence": "Venue, symbol, and instrument identity match exactly."
+      "evidence": "official and current names do not form one conservative identity family"
     },
     {
       "reconciliation_key": "lse_company_reports::LSE::0DLS",

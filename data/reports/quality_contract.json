@@ -4,9 +4,9 @@
   "merge_status": "pass",
   "stable_status": "fail",
   "complete_status": "fail",
-  "dataset_sha256": "9fb8f6d5aaf58f7f40f3695ba946b31c8eece37e39474a504e255ea869a39783",
+  "dataset_sha256": "1d7731a767c321d7fe3cf35be8b83a8befc04cb4c1a41f9f4b1602c3fb7ef596",
   "source_manifest_sha256": "b7d6982094a0f74f09e405315f28a78adb24a71e59491cc18ba6ced8d9c81fda",
-  "git_commit": "5623941ca72b6c242ab2bb9fb0cb7dee57e60135",
+  "git_commit": "1af4b3527a5b74fe179c6576bace7920afd2a0d3",
   "summary": {
     "checks": 20,
     "merge_failures": 0,
@@ -21,10 +21,10 @@
       "status": "pass",
       "details": {
         "summary": {
-          "ticker_rows": 65695,
-          "listing_rows": 97785,
-          "adanos_reference_rows": 65695,
-          "entry_quality_rows": 97785,
+          "ticker_rows": 65709,
+          "listing_rows": 97800,
+          "adanos_reference_rows": 65709,
+          "entry_quality_rows": 97800,
           "error_gates": 88,
           "failed_error_gates": 0,
           "info_gates": 5
@@ -48,15 +48,15 @@
         "error": "",
         "counts": {
           "sources": 147,
-          "source_observations": 190372,
+          "source_observations": 190511,
           "venues": 87,
-          "issuers": 75269,
-          "instruments": 75269,
-          "listings": 97792,
-          "identifier_assertions": 168271,
-          "field_assertions": 224362,
-          "provenance_gaps": 292655,
-          "listing_events": 95859,
+          "issuers": 75280,
+          "instruments": 75280,
+          "listings": 97807,
+          "identifier_assertions": 168266,
+          "field_assertions": 224519,
+          "provenance_gaps": 292538,
+          "listing_events": 96014,
           "coverage_contracts": 136
         }
       }
@@ -68,18 +68,18 @@
       "details": {
         "status": "pass",
         "summary": {
-          "before_rows": 97785,
-          "after_rows": 97785,
-          "overall_shrink_pct": 0.0,
-          "removed_rows": 0,
-          "evidenced_removed_rows": 0,
+          "before_rows": 97814,
+          "after_rows": 97800,
+          "overall_shrink_pct": 0.014313,
+          "removed_rows": 14,
+          "evidenced_removed_rows": 14,
           "unevidenced_removed_rows": 0,
-          "critical_field_changes": 0,
+          "critical_field_changes": 135,
           "unevidenced_critical_field_changes": 0,
           "before_duplicate_listing_keys": 0,
           "after_duplicate_listing_keys": 0,
           "generated_official_change_evidence_rows": 0,
-          "generated_reviewed_transition_evidence_rows": 0
+          "generated_reviewed_transition_evidence_rows": 14
         }
       }
     },
@@ -88,8 +88,8 @@
       "scope": "merge",
       "status": "pass",
       "details": {
-        "listings": 97785,
-        "snapshot": 97785,
+        "listings": 97800,
+        "snapshot": 97800,
         "missing": 0,
         "extra": 0,
         "duplicate_listing_keys": 0,
@@ -112,7 +112,7 @@
       "scope": "merge",
       "status": "pass",
       "details": {
-        "rows": 171921,
+        "rows": 171957,
         "unclassified": 0
       }
     },
@@ -191,7 +191,7 @@
       "scope": "stable",
       "status": "fail",
       "details": {
-        "proposed_rows": 1955,
+        "proposed_rows": 1952,
         "sample": [
           "ADX::GRMNY",
           "ADX::JPANI",
@@ -523,7 +523,7 @@
       "scope": "stable",
       "status": "fail",
       "details": {
-        "gap_rows": 292655
+        "gap_rows": 292538
       }
     },
     {
@@ -556,7 +556,7 @@
       "scope": "complete",
       "status": "fail",
       "details": {
-        "missing_rows": 1404
+        "missing_rows": 1411
       }
     },
     {
@@ -564,7 +564,7 @@
       "scope": "complete",
       "status": "fail",
       "details": {
-        "missing_rows": 146
+        "missing_rows": 162
       }
     },
     {
@@ -572,7 +572,7 @@
       "scope": "complete",
       "status": "fail",
       "details": {
-        "missing_rows": 45249
+        "missing_rows": 45276
       }
     },
     {
