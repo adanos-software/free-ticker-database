@@ -1,6 +1,6 @@
 # Completion Backlog
 
-Generated at: `2026-12-05T08:36:25Z`
+Generated at: `2026-12-05T08:56:36Z`
 
 ## Summary
 
@@ -8,7 +8,7 @@ Generated at: `2026-12-05T08:36:25Z`
 - Missing stock sectors: `574`
 - Missing ETF categories: `140`
 - Official symbol collisions tracked in exchange references: `11788`
-- Core rows hidden only by the legacy global-ticker compatibility export: `4843`
+- Core rows hidden only by the legacy global-ticker compatibility export: `4840`
 
 ## Next Safe Batches
 
