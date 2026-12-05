@@ -6,13 +6,13 @@
     "large_evidenced_removal_override": false
   },
   "summary": {
-    "before_rows": 97785,
+    "before_rows": 97814,
     "after_rows": 97814,
     "overall_shrink_pct": 0.0,
     "removed_rows": 0,
     "evidenced_removed_rows": 0,
     "unevidenced_removed_rows": 0,
-    "critical_field_changes": 2,
+    "critical_field_changes": 21,
     "unevidenced_critical_field_changes": 0,
     "before_duplicate_listing_keys": 0,
     "after_duplicate_listing_keys": 0,
@@ -25,16 +25,130 @@
   "unevidenced_critical_field_changes": [],
   "critical_field_changes": [
     {
-      "listing_key": "BSE_IN::INTERARCH",
-      "field_name": "isin",
-      "old_value": "INE00M901018",
-      "new_value": "INE00M901026"
+      "listing_key": "BSE_IN::DELTAMAGNT",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
+      "new_value": "Consumer Discretionary"
     },
     {
-      "listing_key": "NSE_IN::INTERARCH",
+      "listing_key": "Bursa::0081",
+      "field_name": "stock_sector",
+      "old_value": "Energy",
+      "new_value": "Industrials"
+    },
+    {
+      "listing_key": "Bursa::0145",
+      "field_name": "name",
+      "old_value": "TFP Solutions Bhd",
+      "new_value": "TFP Group Berhad"
+    },
+    {
+      "listing_key": "Bursa::7498",
+      "field_name": "stock_sector",
+      "old_value": "Consumer Discretionary",
+      "new_value": "Materials"
+    },
+    {
+      "listing_key": "Bursa::9237",
+      "field_name": "stock_sector",
+      "old_value": "Consumer Discretionary",
+      "new_value": "Materials"
+    },
+    {
+      "listing_key": "FSX::EMD",
+      "field_name": "stock_sector",
+      "old_value": "Consumer Discretionary",
+      "new_value": "Financials"
+    },
+    {
+      "listing_key": "FSX::MUB",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
+      "new_value": "Information Technology"
+    },
+    {
+      "listing_key": "HKEX::00128",
+      "field_name": "stock_sector",
+      "old_value": "Consumer Discretionary",
+      "new_value": "Financials"
+    },
+    {
+      "listing_key": "KOSDAQ::420770",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
+      "new_value": "Information Technology"
+    },
+    {
+      "listing_key": "LSE::0DLI",
+      "field_name": "name",
+      "old_value": "Amsterdam Commodities NV",
+      "new_value": "Acomo N.V."
+    },
+    {
+      "listing_key": "NSE_IN::DELTAMAGNT",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
+      "new_value": "Consumer Discretionary"
+    },
+    {
+      "listing_key": "NSE_IN::JARO",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Consumer Discretionary"
+    },
+    {
+      "listing_key": "OTC::ENMHF",
+      "field_name": "stock_sector",
+      "old_value": "Consumer Discretionary",
+      "new_value": "Financials"
+    },
+    {
+      "listing_key": "SET::TSTE",
       "field_name": "isin",
-      "old_value": "INE00M901018",
-      "new_value": "INE00M901026"
+      "old_value": "TH0195A10Z08",
+      "new_value": "TH0195010Y09"
+    },
+    {
+      "listing_key": "SSE::603323",
+      "field_name": "name",
+      "old_value": "Jiangsu Wujiang Rural Coml Bk",
+      "new_value": "Jiangsu Suzhou Rural Commercial Bank Co., Ltd."
+    },
+    {
+      "listing_key": "TSX::BEPC",
+      "field_name": "isin",
+      "old_value": "CA11284V1058",
+      "new_value": "CA11285B1085"
+    },
+    {
+      "listing_key": "TSXV::SSA",
+      "field_name": "name",
+      "old_value": "Spectra Inc.",
+      "new_value": "Spectra Products Inc."
+    },
+    {
+      "listing_key": "TSXV::SSA",
+      "field_name": "isin",
+      "old_value": "CA84757D1006",
+      "new_value": "CA84757D2095"
+    },
+    {
+      "listing_key": "XETRA::MUB",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
+      "new_value": "Information Technology"
+    },
+    {
+      "listing_key": "XSTU::HRU",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Financials"
+    },
+    {
+      "listing_key": "XSTU::NUC",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Industrials"
     }
   ],
   "generated_official_change_evidence": [],
@@ -231,7 +345,7 @@
     },
     {
       "exchange": "CSE_LK",
-      "before_rows": 324,
+      "before_rows": 327,
       "after_rows": 327,
       "shrink_pct": 0.0,
       "removed_rows": 0,
@@ -312,7 +426,7 @@
     },
     {
       "exchange": "HKEX",
-      "before_rows": 3272,
+      "before_rows": 3275,
       "after_rows": 3275,
       "shrink_pct": 0.0,
       "removed_rows": 0,
@@ -474,7 +588,7 @@
     },
     {
       "exchange": "NSE_IN",
-      "before_rows": 3555,
+      "before_rows": 3557,
       "after_rows": 3557,
       "shrink_pct": 0.0,
       "removed_rows": 0,
@@ -483,7 +597,7 @@
     },
     {
       "exchange": "NSE_KE",
-      "before_rows": 80,
+      "before_rows": 81,
       "after_rows": 81,
       "shrink_pct": 0.0,
       "removed_rows": 0,
@@ -771,7 +885,7 @@
     },
     {
       "exchange": "XETRA",
-      "before_rows": 5602,
+      "before_rows": 5622,
       "after_rows": 5622,
       "shrink_pct": 0.0,
       "removed_rows": 0,

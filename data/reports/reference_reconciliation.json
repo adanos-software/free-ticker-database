@@ -5,16 +5,16 @@
     "classification_counts": {
       "alternate_listing_line": 3401,
       "ambiguous_same_venue_identifier": 195,
-      "exact_identity_conflict": 12443,
-      "exact_match": 100596,
+      "exact_identity_conflict": 12446,
+      "exact_match": 100593,
       "missing_from_database": 45276,
       "normalization_candidate": 1889,
       "out_of_scope": 8157
     },
-    "coverage_credited_keys": 100596,
+    "coverage_credited_keys": 100593,
     "unclassified_rows": 0,
     "in_scope_missing_rows": 45276,
-    "identity_conflict_rows": 12443,
+    "identity_conflict_rows": 12446,
     "mapping_candidate_rows": 1889
   },
   "rows": [
@@ -121997,10 +121997,10 @@
       "isins": "INE01GZ01011",
       "reference_scopes": "exchange_directory",
       "source_row_count": 1,
-      "classification": "exact_match",
-      "coverage_credit": "true",
+      "classification": "exact_identity_conflict",
+      "coverage_credit": "false",
       "matched_listing_keys": "BSE_IN::CHANDNIMACH",
-      "evidence": "Venue, symbol, and instrument identity match exactly."
+      "evidence": "ISIN conflict: official=INE01GZ01011, current=INE01GZ01029"
     },
     {
       "reconciliation_key": "bse_india_scrips::BSE_IN::CHANDRAP",
@@ -192973,10 +192973,10 @@
       "isins": "",
       "reference_scopes": "listed_companies_subset",
       "source_row_count": 1,
-      "classification": "exact_match",
-      "coverage_credit": "true",
+      "classification": "exact_identity_conflict",
+      "coverage_credit": "false",
       "matched_listing_keys": "Bursa::0145",
-      "evidence": "Venue, symbol, and instrument identity match exactly."
+      "evidence": "official and current names do not form one conservative identity family"
     },
     {
       "reconciliation_key": "bursa_closing_prices::Bursa::0145WB",
@@ -1137885,10 +1137885,10 @@
       "isins": "",
       "reference_scopes": "listed_companies_subset",
       "source_row_count": 1,
-      "classification": "exact_match",
-      "coverage_credit": "true",
+      "classification": "exact_identity_conflict",
+      "coverage_credit": "false",
       "matched_listing_keys": "LSE::0DLI",
-      "evidence": "Venue, symbol, and instrument identity match exactly."
+      "evidence": "official and current names do not form one conservative identity family"
     },
     {
       "reconciliation_key": "lse_company_reports::LSE::0DLS",
@@ -1185469,10 +1185469,10 @@
       "isins": "",
       "reference_scopes": "listed_companies_subset",
       "source_row_count": 1,
-      "classification": "exact_match",
-      "coverage_credit": "true",
+      "classification": "exact_identity_conflict",
+      "coverage_credit": "false",
       "matched_listing_keys": "LSE::0P4G",
-      "evidence": "Venue, symbol, and instrument identity match exactly."
+      "evidence": "official and current names do not form one conservative identity family"
     },
     {
       "reconciliation_key": "lse_company_reports::LSE::0P52",
@@ -1718237,10 +1718237,10 @@
       "isins": "",
       "reference_scopes": "exchange_directory",
       "source_row_count": 1,
-      "classification": "exact_identity_conflict",
-      "coverage_credit": "false",
+      "classification": "exact_match",
+      "coverage_credit": "true",
       "matched_listing_keys": "NYSE::GEF",
-      "evidence": "official and current names do not form one conservative identity family"
+      "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
       "reconciliation_key": "nasdaq_other_listed::NYSE::GEF.B",
