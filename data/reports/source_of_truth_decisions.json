@@ -1,11 +1,11 @@
 {
   "summary": {
-    "generated_at": "2026-12-05T08:56:36Z",
-    "rows": 7914,
+    "generated_at": "2026-12-05T10:31:46Z",
+    "rows": 7913,
     "outcome_totals": {
       "accepted_source_gap": 5070,
       "core_exclusion_candidate": 554,
-      "official_fill_required": 2290
+      "official_fill_required": 2289
     },
     "class_totals": {
       "adr_cdr_or_depositary_identifier_gap": 9,
@@ -15,7 +15,7 @@
       "debt_or_securitized_identifier_gap": 86,
       "digital_asset_etf_category_gap": 1,
       "equity_etf_category_gap": 37,
-      "exchange_industry_source_gap": 38,
+      "exchange_industry_source_gap": 37,
       "fixed_income_etf_category_gap": 9,
       "fund_or_trust_identifier_gap": 370,
       "fundlike_stock_sector_gap": 32,
@@ -38,7 +38,7 @@
       "missing_isin_primary:official_fill_required": 1,
       "missing_sector_stock:accepted_source_gap": 492,
       "missing_sector_stock:core_exclusion_candidate": 44,
-      "missing_sector_stock:official_fill_required": 38,
+      "missing_sector_stock:official_fill_required": 37,
       "official_reference_gap:accepted_source_gap": 4289,
       "official_reference_gap:official_fill_required": 2251
     },
@@ -96090,23 +96090,6 @@
       "exchange": "XSTU",
       "asset_type": "Stock",
       "name": "AS Harju Elekter",
-      "gap_class": "exchange_industry_source_gap",
-      "source_of_truth_outcome": "official_fill_required",
-      "core_action": "keep_in_current_scope",
-      "fill_action": "fill_from_source",
-      "review_needed": "true",
-      "decision_policy": "Keep the row in scope and fill only from an official or reviewed source that satisfies the source gate.",
-      "next_action": "Prioritize source acquisition or parser work for this class before any manual override.",
-      "source_gate": "Exact exchange/symbol/name mapped to canonical stock sector."
-    },
-    {
-      "field": "missing_sector_stock",
-      "target_field": "stock_sector",
-      "listing_key": "XSTU::IC8",
-      "ticker": "IC8",
-      "exchange": "XSTU",
-      "asset_type": "Stock",
-      "name": "InCity Immobilien AG",
       "gap_class": "exchange_industry_source_gap",
       "source_of_truth_outcome": "official_fill_required",
       "core_action": "keep_in_current_scope",
