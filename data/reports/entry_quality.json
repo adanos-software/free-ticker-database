@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-05T13:18:10Z",
+    "generated_at": "2026-12-06T20:25:33Z",
     "rows": 97800,
     "csv_out": "data/reports/entry_quality.csv",
     "source_files": {
@@ -15,9 +15,9 @@
   "summary": {
     "status_counts": {
       "notice": 14,
-      "pass": 86935,
+      "pass": 86936,
       "source_gap": 10804,
-      "warn": 47
+      "warn": 46
     },
     "evidence_level_counts": {
       "identifier_enriched": 4570,
@@ -26,7 +26,7 @@
       "valid_isin": 4987
     },
     "severity_counts": {
-      "high": 25,
+      "high": 24,
       "low": 15,
       "medium": 23,
       "source_gap": 11188
@@ -37,7 +37,7 @@
       "expected_missing_primary_isin": 660,
       "missing_stock_sector": 552,
       "missing_etf_category": 149,
-      "official_isin_mismatch": 24,
+      "official_isin_mismatch": 23,
       "official_name_mismatch": 23,
       "low_company_name_overlap": 15,
       "country_isin_mismatch": 1
@@ -134,9 +134,9 @@
       },
       {
         "exchange": "HKEX",
-        "pass": 3148,
+        "pass": 3149,
         "source_gap": 124,
-        "warn": 3
+        "warn": 2
       },
       {
         "exchange": "NYSE",
@@ -970,24 +970,6 @@
           "field": "exchange",
           "value": "HKEX",
           "message": "Venue has official source coverage, but this row lacks an active official reference match."
-        }
-      ]
-    },
-    {
-      "listing_key": "HKEX::01351",
-      "ticker": "01351",
-      "exchange": "HKEX",
-      "asset_type": "Stock",
-      "quality_status": "warn",
-      "quality_score": 40,
-      "recommended_action": "review_or_backfill",
-      "issues": [
-        {
-          "issue_type": "official_isin_mismatch",
-          "severity": "high",
-          "field": "isin",
-          "value": "KYG136931097",
-          "message": "Listing ISIN disagrees with official active reference ISIN(s): KYG136931170."
         }
       ]
     },
@@ -18533,6 +18515,24 @@
     {
       "listing_key": "XSTU::6HM",
       "ticker": "6HM",
+      "exchange": "XSTU",
+      "asset_type": "Stock",
+      "quality_status": "source_gap",
+      "quality_score": 90,
+      "recommended_action": "find_source_or_keep_scoped_gap",
+      "issues": [
+        {
+          "issue_type": "venue_missing_official_source",
+          "severity": "source_gap",
+          "field": "exchange",
+          "value": "XSTU",
+          "message": "Venue has no official source coverage in the current masterfile layer."
+        }
+      ]
+    },
+    {
+      "listing_key": "XSTU::6IB",
+      "ticker": "6IB",
       "exchange": "XSTU",
       "asset_type": "Stock",
       "quality_status": "source_gap",

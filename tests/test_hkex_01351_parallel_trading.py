@@ -6,19 +6,23 @@ from scripts.lib.dataio import load_csv
 
 
 ROOT = Path(__file__).resolve().parents[1]
-STORED_ISIN = "KYG136931097"
-OFFICIAL_PARALLEL_NEW_ISIN = "KYG136931170"
+PRE_CONSOLIDATION_ISIN = "KYG136931097"
+POST_CONSOLIDATION_ISIN = "KYG136931170"
 
 
-def test_bright_future_parallel_trading_keeps_stored_isin() -> None:
+def test_bright_future_post_consolidation_isin_is_applied() -> None:
+    # HKEX::01351 completed a 5-for-1 consolidation; parallel trading via
+    # counter 02956 ended 2026-12-04. Only durable invariants are pinned here,
+    # never transient upstream names from the HKEX securities list.
     listings = [
         row
         for row in load_csv(ROOT / "data/listings.csv")
         if row.get("listing_key") == "HKEX::01351"
     ]
     assert len(listings) == 1
-    assert listings[0]["isin"] == STORED_ISIN
-    assert listings[0]["name"] == "BRIGHT FUTURE"
+    stored_isin = listings[0]["isin"]
+    assert stored_isin == POST_CONSOLIDATION_ISIN
+    assert stored_isin != PRE_CONSOLIDATION_ISIN
 
     isin_updates = [
         row
@@ -28,17 +32,15 @@ def test_bright_future_parallel_trading_keeps_stored_isin() -> None:
         and row.get("field") == "isin"
         and row.get("decision") == "update"
     ]
-    assert isin_updates == []
+    assert len(isin_updates) == 1
+    assert isin_updates[0]["proposed_value"] == POST_CONSOLIDATION_ISIN
 
     allowlist = [
         row
         for row in load_csv(ROOT / "data/reports/entry_quality_warn_allowlist.csv")
         if row.get("listing_key") == "HKEX::01351"
     ]
-    assert len(allowlist) == 1
-    assert allowlist[0]["issue_types"] == "official_isin_mismatch"
-    assert STORED_ISIN in allowlist[0]["reason"]
-    assert OFFICIAL_PARALLEL_NEW_ISIN in allowlist[0]["reason"]
+    assert allowlist == []
 
     reference = [
         row
@@ -47,6 +49,6 @@ def test_bright_future_parallel_trading_keeps_stored_isin() -> None:
         and row.get("exchange") == "HKEX"
         and row.get("ticker") == "01351"
     ]
-    assert len(reference) == 1
-    assert reference[0]["isin"] == OFFICIAL_PARALLEL_NEW_ISIN
-    assert reference[0]["name"] == "BRIGHT FUT-NEW"
+    for row in reference:
+        if row.get("isin"):
+            assert row["isin"] == stored_isin
