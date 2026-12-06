@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-05T08:55:05Z",
+  "generated_at": "2026-12-06T20:56:41Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
-  "conflict_count": 2076,
-  "decision_rows": 6808,
+  "conflict_count": 2075,
+  "decision_rows": 6804,
   "action_counts": {
     "kept_listing_keyed_identifier": 1339,
     "proposed_clear_conflicting_identifier": 1073,
-    "quarantined_unresolved_identifier": 4396
+    "quarantined_unresolved_identifier": 4392
   },
   "cleared_rows": 0,
   "proposed_clear_rows": 1073,
-  "quarantined_rows": 4396,
+  "quarantined_rows": 4392,
   "retained_rows": 1339,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
@@ -55861,58 +55861,6 @@
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
       "evidence_status": "conflicting_official_exact_matches",
       "retained_isin": "SE0002626861"
-    },
-    {
-      "conflict_id": "ae85e9c3706f75c6e81e",
-      "isin": "SE0003917798",
-      "listing_key": "FSX::2DG",
-      "ticker": "2DG",
-      "exchange": "FSX",
-      "name": "SIVERS SEMICONDUCTORS AB",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "SE0003917798"
-    },
-    {
-      "conflict_id": "ae85e9c3706f75c6e81e",
-      "isin": "SE0003917798",
-      "listing_key": "OTC::SIVEF",
-      "ticker": "SIVEF",
-      "exchange": "OTC",
-      "name": "SIVERS SEMICONDUCTORS AB",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "SE0003917798"
-    },
-    {
-      "conflict_id": "ae85e9c3706f75c6e81e",
-      "isin": "SE0003917798",
-      "listing_key": "STO::SIVE",
-      "ticker": "SIVE",
-      "exchange": "STO",
-      "name": "Sivers IMA Holding AB",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "SE0003917798"
-    },
-    {
-      "conflict_id": "ae85e9c3706f75c6e81e",
-      "isin": "SE0003917798",
-      "listing_key": "XETRA::2DG",
-      "ticker": "2DG",
-      "exchange": "XETRA",
-      "name": "SIVERS SEMICONDUCTORS AB",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "SE0003917798"
     },
     {
       "conflict_id": "76d0980f77c75d36ac52",
