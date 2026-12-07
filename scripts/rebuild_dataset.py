@@ -1793,7 +1793,8 @@ def is_same_exchange_share_class_listing(
 
     TMX and other venues expose separate listings for currency/unit suffixes (.U, .V, ...).
     Those lines need listing-keyed identifier evidence; unique-name ISIN copies must not
-    bridge them from a sibling ticker on the same exchange.
+    bridge them from a sibling ticker on the same exchange, whether the donor is the
+    unsuffixed base ticker or another suffixed line of the same base.
     """
 
     exchange = row.get("exchange", "")
@@ -1812,6 +1813,12 @@ def is_same_exchange_share_class_listing(
         if not source_ticker or source_ticker == ticker:
             continue
         if ticker.startswith(f"{source_ticker}.") or source_ticker.startswith(f"{ticker}."):
+            return True
+        # Two suffixed lines of the same base (DPAY.U / DPAY.V) are siblings as
+        # well, even when the unsuffixed base line is not in the dataset.
+        if "." in ticker and "." in source_ticker and (
+            ticker.split(".", 1)[0] == source_ticker.split(".", 1)[0]
+        ):
             return True
     return False
 
@@ -2760,19 +2767,53 @@ def load_reviewed_transition_replacements() -> dict[tuple[str, str], tuple[str, 
     return replacements
 
 
+def load_reviewed_delisted_listing_keys() -> set[tuple[str, str]]:
+    """Return listing keys with a reviewed ``delisted`` transition (no successor)."""
+
+    delisted: set[tuple[str, str]] = set()
+    if not REVIEW_LISTING_TRANSITIONS_CSV.exists():
+        return delisted
+    with REVIEW_LISTING_TRANSITIONS_CSV.open(newline="", encoding="utf-8") as handle:
+        for row in csv.DictReader(handle):
+            old_exchange, separator, old_ticker = row.get("old_listing_key", "").partition("::")
+            if (
+                separator
+                and old_ticker
+                and old_exchange
+                and row.get("event_type", "").strip() == "delisted"
+                and not row.get("new_listing_key", "").strip()
+            ):
+                delisted.add((old_ticker, old_exchange))
+    return delisted
+
+
 def active_review_transition_drops(
     drop_entries: set[tuple[str, str]],
     cleaned_rows: list[dict[str, str]],
 ) -> set[tuple[str, str]]:
-    """Activate transition drops only when the replacement survived cleaning."""
+    """Activate transition drops only when the replacement survived cleaning.
+
+    A replacement can itself be retired later by a reviewed ``delisted``
+    transition (CMII -> IPXG, then IPXG delisted after the Elroy Air de-SPAC).
+    The earlier predecessor must then stay dropped as well; otherwise the
+    stale row comes back from coverage expansion once the replacement is gone.
+    """
     replacements = load_reviewed_transition_replacements()
     surviving = {(row.get("ticker", ""), row.get("exchange", "")) for row in cleaned_rows}
+    retired_replacements = (
+        load_reviewed_delisted_listing_keys() & drop_entries
+    ) - surviving
     return {
         key
         for key in drop_entries
         if key in replacements
-        and replacements[key] in surviving
-        and replacements[key] not in drop_entries
+        and (
+            (
+                replacements[key] in surviving
+                and replacements[key] not in drop_entries
+            )
+            or replacements[key] in retired_replacements
+        )
     }
 
 
