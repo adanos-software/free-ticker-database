@@ -1,11 +1,11 @@
 {
   "summary": {
-    "generated_at": "2026-12-07T12:39:52Z",
-    "rows": 7926,
+    "generated_at": "2026-12-07T13:16:42Z",
+    "rows": 7925,
     "field_totals": {
       "missing_etf_category": 145,
       "missing_isin_primary": 661,
-      "missing_sector_stock": 577,
+      "missing_sector_stock": 576,
       "official_reference_gap": 6543
     },
     "class_totals": {
@@ -16,7 +16,7 @@
       "debt_or_securitized_identifier_gap": 86,
       "digital_asset_etf_category_gap": 1,
       "equity_etf_category_gap": 37,
-      "exchange_industry_source_gap": 36,
+      "exchange_industry_source_gap": 35,
       "fixed_income_etf_category_gap": 9,
       "fund_or_trust_identifier_gap": 371,
       "fundlike_stock_sector_gap": 32,
@@ -48,7 +48,7 @@
       "missing_isin_primary:official_identifier_reference_unmatched_gap": 14,
       "missing_isin_primary:official_identifier_source_gap": 1,
       "missing_sector_stock:adr_cdr_or_depositary_sector_gap": 5,
-      "missing_sector_stock:exchange_industry_source_gap": 36,
+      "missing_sector_stock:exchange_industry_source_gap": 35,
       "missing_sector_stock:fundlike_stock_sector_gap": 32,
       "missing_sector_stock:official_industry_taxonomy_unavailable_gap": 410,
       "missing_sector_stock:otc_sector_source_gap": 87,
@@ -156,7 +156,7 @@
         },
         {
           "exchange": "XSTU",
-          "rows": 28
+          "rows": 27
         },
         {
           "exchange": "CSE_LK",
@@ -23847,23 +23847,6 @@
       "recommended_next_source": "Official exchange industry feed or reviewed secondary company profile.",
       "source_gate": "Exact exchange/symbol/name mapped to canonical stock sector.",
       "source_gap_context": "listing_key=XSTU::VAO;exchange=XSTU;ticker=VAO;asset_type=Stock;field=missing_sector_stock;target_field=stock_sector",
-      "classification_context": "gap_class=exchange_industry_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=stock_sector;gap_class=exchange_industry_source_gap"
-    },
-    {
-      "field": "missing_sector_stock",
-      "target_field": "stock_sector",
-      "listing_key": "XSTU::VHO",
-      "ticker": "VHO",
-      "exchange": "XSTU",
-      "asset_type": "Stock",
-      "name": "VALUE-HOLDINGS (VHO.SG)",
-      "gap_class": "exchange_industry_source_gap",
-      "review_needed": "true",
-      "confidence_policy": "Require official exchange industry classification or reviewed secondary profile data mapped to canonical stock sectors.",
-      "recommended_next_source": "Official exchange industry feed or reviewed secondary company profile.",
-      "source_gate": "Exact exchange/symbol/name mapped to canonical stock sector.",
-      "source_gap_context": "listing_key=XSTU::VHO;exchange=XSTU;ticker=VHO;asset_type=Stock;field=missing_sector_stock;target_field=stock_sector",
       "classification_context": "gap_class=exchange_industry_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=stock_sector;gap_class=exchange_industry_source_gap"
     },
