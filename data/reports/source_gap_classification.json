@@ -1,22 +1,22 @@
 {
   "summary": {
-    "generated_at": "2026-12-07T12:18:26Z",
-    "rows": 7926,
+    "generated_at": "2026-12-07T13:03:50Z",
+    "rows": 7923,
     "field_totals": {
       "missing_etf_category": 145,
-      "missing_isin_primary": 661,
-      "missing_sector_stock": 577,
+      "missing_isin_primary": 660,
+      "missing_sector_stock": 575,
       "official_reference_gap": 6543
     },
     "class_totals": {
-      "adr_cdr_or_depositary_identifier_gap": 9,
+      "adr_cdr_or_depositary_identifier_gap": 8,
       "adr_cdr_or_depositary_sector_gap": 5,
       "capital_pool_or_halted_identifier_gap": 28,
       "commodity_etf_category_gap": 6,
       "debt_or_securitized_identifier_gap": 86,
       "digital_asset_etf_category_gap": 1,
       "equity_etf_category_gap": 37,
-      "exchange_industry_source_gap": 35,
+      "exchange_industry_source_gap": 34,
       "fixed_income_etf_category_gap": 9,
       "fund_or_trust_identifier_gap": 371,
       "fundlike_stock_sector_gap": 32,
@@ -25,7 +25,7 @@
       "official_identifier_not_exposed_source_gap": 133,
       "official_identifier_reference_unmatched_gap": 14,
       "official_identifier_source_gap": 1,
-      "official_industry_taxonomy_unavailable_gap": 411,
+      "official_industry_taxonomy_unavailable_gap": 410,
       "official_product_taxonomy_unavailable_gap": 92,
       "official_reference_symbol_collision_gap": 1201,
       "official_reference_unmatched_source_gap": 5342,
@@ -38,7 +38,7 @@
       "missing_etf_category:equity_etf_category_gap": 37,
       "missing_etf_category:fixed_income_etf_category_gap": 9,
       "missing_etf_category:official_product_taxonomy_unavailable_gap": 92,
-      "missing_isin_primary:adr_cdr_or_depositary_identifier_gap": 9,
+      "missing_isin_primary:adr_cdr_or_depositary_identifier_gap": 8,
       "missing_isin_primary:capital_pool_or_halted_identifier_gap": 28,
       "missing_isin_primary:debt_or_securitized_identifier_gap": 86,
       "missing_isin_primary:fund_or_trust_identifier_gap": 371,
@@ -48,9 +48,9 @@
       "missing_isin_primary:official_identifier_reference_unmatched_gap": 14,
       "missing_isin_primary:official_identifier_source_gap": 1,
       "missing_sector_stock:adr_cdr_or_depositary_sector_gap": 5,
-      "missing_sector_stock:exchange_industry_source_gap": 35,
+      "missing_sector_stock:exchange_industry_source_gap": 34,
       "missing_sector_stock:fundlike_stock_sector_gap": 32,
-      "missing_sector_stock:official_industry_taxonomy_unavailable_gap": 411,
+      "missing_sector_stock:official_industry_taxonomy_unavailable_gap": 410,
       "missing_sector_stock:otc_sector_source_gap": 87,
       "missing_sector_stock:shell_or_cpc_sector_gap": 7,
       "official_reference_gap:official_reference_symbol_collision_gap": 1201,
@@ -110,7 +110,7 @@
         },
         {
           "exchange": "TSX",
-          "rows": 85
+          "rows": 84
         },
         {
           "exchange": "BATS",
@@ -140,7 +140,7 @@
       "missing_sector_stock": [
         {
           "exchange": "FSX",
-          "rows": 199
+          "rows": 198
         },
         {
           "exchange": "OTC",
@@ -156,7 +156,7 @@
         },
         {
           "exchange": "XSTU",
-          "rows": 27
+          "rows": 26
         },
         {
           "exchange": "CSE_LK",
@@ -243,7 +243,7 @@
         "field": "missing_sector_stock",
         "gap_class": "official_industry_taxonomy_unavailable_gap",
         "exchange": "FSX",
-        "rows": 194,
+        "rows": 193,
         "recommended_next_source": "Implemented official venue source layer; residual row needs a stronger official taxonomy/detail source.",
         "source_gate": "Keep stock_sector blank until an official taxonomy source exposes a canonical mappable industry value."
       },
@@ -12888,23 +12888,6 @@
     {
       "field": "missing_isin_primary",
       "target_field": "isin",
-      "listing_key": "TSX::CATR",
-      "ticker": "CATR",
-      "exchange": "TSX",
-      "asset_type": "Stock",
-      "name": "Caterpillar CDR (CAD Hedged)",
-      "gap_class": "adr_cdr_or_depositary_identifier_gap",
-      "review_needed": "true",
-      "confidence_policy": "Do not infer ISIN from the underlying issuer; require the depositary/CDR program ISIN from an official listing, prospectus, depository, or reviewed identifier feed.",
-      "recommended_next_source": "Depositary/CDR program identifier source, not underlying equity ISIN.",
-      "source_gate": "Exact program symbol, issuer/program name, expected country prefix, and ISIN checksum.",
-      "source_gap_context": "listing_key=TSX::CATR;exchange=TSX;ticker=CATR;asset_type=Stock;field=missing_isin_primary;target_field=isin",
-      "classification_context": "gap_class=adr_cdr_or_depositary_identifier_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=adr_cdr_or_depositary_identifier_gap"
-    },
-    {
-      "field": "missing_isin_primary",
-      "target_field": "isin",
       "listing_key": "TSX::CIU",
       "ticker": "CIU",
       "exchange": "TSX",
@@ -18464,23 +18447,6 @@
     {
       "field": "missing_sector_stock",
       "target_field": "stock_sector",
-      "listing_key": "FSX::S6Q",
-      "ticker": "S6Q",
-      "exchange": "FSX",
-      "asset_type": "Stock",
-      "name": "SILVER SPRUCE RES",
-      "gap_class": "official_industry_taxonomy_unavailable_gap",
-      "review_needed": "true",
-      "confidence_policy": "An implemented official venue source already covers the listing, but the residual row has no canonical stock-sector value exposed or safely mappable; keep blank until a stronger official taxonomy source appears.",
-      "recommended_next_source": "Implemented official venue source layer; residual row needs a stronger official taxonomy/detail source.",
-      "source_gate": "Keep stock_sector blank until an official taxonomy source exposes a canonical mappable industry value.",
-      "source_gap_context": "listing_key=FSX::S6Q;exchange=FSX;ticker=S6Q;asset_type=Stock;field=missing_sector_stock;target_field=stock_sector",
-      "classification_context": "gap_class=official_industry_taxonomy_unavailable_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=stock_sector;gap_class=official_industry_taxonomy_unavailable_gap"
-    },
-    {
-      "field": "missing_sector_stock",
-      "target_field": "stock_sector",
       "listing_key": "FSX::SNVA",
       "ticker": "SNVA",
       "exchange": "FSX",
@@ -23626,23 +23592,6 @@
       "recommended_next_source": "Official exchange industry feed or reviewed secondary company profile.",
       "source_gate": "Exact exchange/symbol/name mapped to canonical stock sector.",
       "source_gap_context": "listing_key=XSTU::C4T;exchange=XSTU;ticker=C4T;asset_type=Stock;field=missing_sector_stock;target_field=stock_sector",
-      "classification_context": "gap_class=exchange_industry_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=stock_sector;gap_class=exchange_industry_source_gap"
-    },
-    {
-      "field": "missing_sector_stock",
-      "target_field": "stock_sector",
-      "listing_key": "XSTU::EUX",
-      "ticker": "EUX",
-      "exchange": "XSTU",
-      "asset_type": "Stock",
-      "name": "EUWAX (EUX.SG)",
-      "gap_class": "exchange_industry_source_gap",
-      "review_needed": "true",
-      "confidence_policy": "Require official exchange industry classification or reviewed secondary profile data mapped to canonical stock sectors.",
-      "recommended_next_source": "Official exchange industry feed or reviewed secondary company profile.",
-      "source_gate": "Exact exchange/symbol/name mapped to canonical stock sector.",
-      "source_gap_context": "listing_key=XSTU::EUX;exchange=XSTU;ticker=EUX;asset_type=Stock;field=missing_sector_stock;target_field=stock_sector",
       "classification_context": "gap_class=exchange_industry_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=stock_sector;gap_class=exchange_industry_source_gap"
     },

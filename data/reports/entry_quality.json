@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-07T12:18:20Z",
+    "generated_at": "2026-12-07T13:03:43Z",
     "rows": 97804,
     "csv_out": "data/reports/entry_quality.csv",
     "source_files": {
@@ -15,8 +15,8 @@
   "summary": {
     "status_counts": {
       "notice": 14,
-      "pass": 86927,
-      "source_gap": 10817,
+      "pass": 86930,
+      "source_gap": 10814,
       "warn": 46
     },
     "evidence_level_counts": {
@@ -29,13 +29,13 @@
       "high": 24,
       "low": 15,
       "medium": 23,
-      "source_gap": 11201
+      "source_gap": 11197
     },
     "issue_counts": {
       "official_reference_gap": 6543,
       "venue_missing_official_source": 3287,
-      "expected_missing_primary_isin": 661,
-      "missing_stock_sector": 556,
+      "expected_missing_primary_isin": 660,
+      "missing_stock_sector": 553,
       "missing_etf_category": 154,
       "official_isin_mismatch": 23,
       "official_name_mismatch": 23,
@@ -56,8 +56,8 @@
       },
       {
         "exchange": "FSX",
-        "source_gap": 538,
-        "pass": 7605
+        "source_gap": 537,
+        "pass": 7606
       },
       {
         "exchange": "NASDAQ",
@@ -96,8 +96,8 @@
       },
       {
         "exchange": "TSX",
-        "pass": 2281,
-        "source_gap": 176,
+        "pass": 2282,
+        "source_gap": 175,
         "warn": 1
       },
       {
@@ -15821,24 +15821,6 @@
       ]
     },
     {
-      "listing_key": "Bursa::5227",
-      "ticker": "5227",
-      "exchange": "Bursa",
-      "asset_type": "Stock",
-      "quality_status": "source_gap",
-      "quality_score": 90,
-      "recommended_action": "find_source_or_keep_scoped_gap",
-      "issues": [
-        {
-          "issue_type": "missing_stock_sector",
-          "severity": "source_gap",
-          "field": "stock_sector",
-          "value": "",
-          "message": "Core stock listing has no stock_sector."
-        }
-      ]
-    },
-    {
       "listing_key": "XSTU::526",
       "ticker": "526",
       "exchange": "XSTU",
@@ -18533,6 +18515,24 @@
     {
       "listing_key": "XSTU::6GF",
       "ticker": "6GF",
+      "exchange": "XSTU",
+      "asset_type": "Stock",
+      "quality_status": "source_gap",
+      "quality_score": 90,
+      "recommended_action": "find_source_or_keep_scoped_gap",
+      "issues": [
+        {
+          "issue_type": "venue_missing_official_source",
+          "severity": "source_gap",
+          "field": "exchange",
+          "value": "XSTU",
+          "message": "Venue has no official source coverage in the current masterfile layer."
+        }
+      ]
+    },
+    {
+      "listing_key": "XSTU::6GI",
+      "ticker": "6GI",
       "exchange": "XSTU",
       "asset_type": "Stock",
       "quality_status": "source_gap",
