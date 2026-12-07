@@ -1,9 +1,9 @@
 {
   "summary": {
-    "generated_at": "2026-12-07T19:11:03Z",
-    "rows": 7924,
+    "generated_at": "2026-12-07T19:40:46Z",
+    "rows": 7923,
     "outcome_totals": {
-      "accepted_source_gap": 5080,
+      "accepted_source_gap": 5079,
       "core_exclusion_candidate": 554,
       "official_fill_required": 2290
     },
@@ -26,7 +26,7 @@
       "official_identifier_source_gap": 1,
       "official_industry_taxonomy_unavailable_gap": 410,
       "official_product_taxonomy_unavailable_gap": 92,
-      "official_reference_symbol_collision_gap": 1202,
+      "official_reference_symbol_collision_gap": 1201,
       "official_reference_unmatched_source_gap": 5342,
       "otc_sector_source_gap": 87,
       "shell_or_cpc_sector_gap": 7
@@ -39,7 +39,7 @@
       "missing_sector_stock:accepted_source_gap": 497,
       "missing_sector_stock:core_exclusion_candidate": 44,
       "missing_sector_stock:official_fill_required": 34,
-      "official_reference_gap:accepted_source_gap": 4289,
+      "official_reference_gap:accepted_source_gap": 4288,
       "official_reference_gap:official_fill_required": 2255
     },
     "policy": {
@@ -24996,23 +24996,6 @@
       "exchange": "NASDAQ",
       "asset_type": "Stock",
       "name": "Citizens Holding Company",
-      "gap_class": "official_reference_symbol_collision_gap",
-      "source_of_truth_outcome": "accepted_source_gap",
-      "core_action": "keep_in_current_scope",
-      "fill_action": "leave_blank_until_source_available",
-      "review_needed": "true",
-      "decision_policy": "Keep the row as an explicit, review-gated source gap until the named source becomes available.",
-      "next_action": "Leave metadata blank, preserve the classification, and revisit only when a stronger source is found.",
-      "source_gate": "Do not close the gap from a same-symbol match on another exchange; require exact exchange/symbol/name/identifier evidence."
-    },
-    {
-      "field": "official_reference_gap",
-      "target_field": "official_reference",
-      "listing_key": "NASDAQ::CMII",
-      "ticker": "CMII",
-      "exchange": "NASDAQ",
-      "asset_type": "Stock",
-      "name": "Columbus Circle Capital Corp II",
       "gap_class": "official_reference_symbol_collision_gap",
       "source_of_truth_outcome": "accepted_source_gap",
       "core_action": "keep_in_current_scope",

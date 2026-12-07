@@ -160,6 +160,29 @@ def test_transition_drop_activates_only_after_replacement_survives_cleaning(tmp_
     assert rebuild_dataset.active_review_transition_drops(drops, [new_row]) == set()
 
 
+def test_transition_drop_stays_active_when_replacement_is_reviewed_delisted(tmp_path, monkeypatch):
+    transitions = tmp_path / "listing_transitions.csv"
+    write_csv(
+        transitions,
+        ["old_listing_key", "new_listing_key", "event_type"],
+        [
+            {"old_listing_key": "NASDAQ::CMII", "new_listing_key": "NASDAQ::IPXG", "event_type": "symbol_changed"},
+            {"old_listing_key": "NASDAQ::IPXG", "new_listing_key": "", "event_type": "delisted"},
+        ],
+    )
+    monkeypatch.setattr(rebuild_dataset, "REVIEW_LISTING_TRANSITIONS_CSV", transitions)
+    drops = {("CMII", "NASDAQ"), ("IPXG", "NASDAQ")}
+    elry = {"ticker": "ELRY", "exchange": "NASDAQ"}
+
+    # IPXG is gone (reviewed delisting): CMII must not come back.
+    assert rebuild_dataset.active_review_transition_drops(drops, [elry]) == {("CMII", "NASDAQ")}
+    # IPXG still present: unchanged behaviour, CMII dropped only via the surviving replacement.
+    ipxg = {"ticker": "IPXG", "exchange": "NASDAQ"}
+    assert rebuild_dataset.active_review_transition_drops({("CMII", "NASDAQ")}, [ipxg]) == {
+        ("CMII", "NASDAQ")
+    }
+
+
 def test_split_aliases_accepts_review_override_lists():
     assert rebuild_dataset.split_aliases(["hotel fast sse", "", " stockholm "]) == [
         "hotel fast sse",
