@@ -1,17 +1,17 @@
 # ISIN identity validation (OpenFIGI)
 
-Generated: 2026-11-30T20:39:33Z
+Generated: 2026-12-07T18:24:20Z
 
 **isin_issues_detected: True**
 
-ISINs validated: 64412 | match=62670 mismatch=131 no_data=1611
+ISINs validated: 64404 | match=62708 mismatch=130 no_data=1566
 
 Detection only. `mismatch` = OpenFIGI resolves the ISIN to a security whose ticker AND name differ from ours (likely wrong/stale ISIN) — verify before correcting via the override pipeline. `no_data` = OpenFIGI has no record (coverage gap, not an error).
 
 ## Residual triage
 
-- Mismatch residuals: `131` (review_required_openfigi_resolves_different_security)
-- OpenFIGI no-data residuals: `1611` (provider coverage gap)
+- Mismatch residuals: `130` (review_required_openfigi_resolves_different_security)
+- OpenFIGI no-data residuals: `1566` (provider coverage gap)
 - Remaining unclassified residuals: `0`
 
 ### Mismatch residuals by exchange
@@ -19,19 +19,17 @@ Detection only. `mismatch` = OpenFIGI resolves the ISIN to a security whose tick
 | Exchange | Rows |
 |---|---:|
 | NSE_IN | 37 |
-| OTC | 27 |
+| OTC | 26 |
 | BSE_IN | 15 |
 | NASDAQ | 7 |
 | Bursa | 6 |
 | LSE | 4 |
+| SGX | 4 |
 | CSE_LK | 3 |
 | Euronext | 3 |
-| SGX | 3 |
+| FSX | 3 |
 | B3 | 2 |
-| FSX | 2 |
 | NSE_KE | 2 |
-| NYSE | 2 |
-| NYSE ARCA | 2 |
 | TADAWUL | 2 |
 | TSX | 2 |
 | TSXV | 2 |
@@ -42,6 +40,8 @@ Detection only. `mismatch` = OpenFIGI resolves the ISIN to a security whose tick
 | BMV | 1 |
 | CSE_MA | 1 |
 | JSE | 1 |
+| NYSE | 1 |
+| NYSE ARCA | 1 |
 | SET | 1 |
 | SIX | 1 |
 
@@ -50,28 +50,27 @@ Detection only. `mismatch` = OpenFIGI resolves the ISIN to a security whose tick
 | Exchange | Rows |
 |---|---:|
 | OTC | 589 |
-| B3 | 228 |
-| TPEX | 181 |
-| TSX | 85 |
-| NYSE ARCA | 83 |
-| NASDAQ | 80 |
-| TSXV | 57 |
-| BATS | 40 |
+| B3 | 233 |
+| TPEX | 179 |
+| TSX | 84 |
+| NASDAQ | 74 |
+| NYSE ARCA | 63 |
+| TSXV | 48 |
 | ASX | 37 |
+| BATS | 35 |
 | EGX | 28 |
 | BSE_IN | 26 |
 | FSX | 25 |
-| NYSE | 16 |
-| SET | 13 |
+| NYSE | 14 |
 | JSE | 12 |
 | CSE_LK | 11 |
 | HKEX | 9 |
 | NGX | 9 |
+| SET | 9 |
 | LSE | 6 |
 | SZSE | 6 |
 | SGX | 4 |
 | SSE_CL | 4 |
-| STO | 4 |
 | ATHEX | 3 |
 | BCBA | 3 |
 | CSE_MA | 3 |
@@ -79,6 +78,7 @@ Detection only. `mismatch` = OpenFIGI resolves the ISIN to a security whose tick
 | NEO | 3 |
 | NSE_KE | 3 |
 | OSL | 3 |
+| PSX | 3 |
 
 ## Mismatch review queue
 
@@ -108,7 +108,6 @@ Detection only. `mismatch` = OpenFIGI resolves the ISIN to a security whose tick
 | GB0007655474 | 47IE | S&U plc | SUSLN 3.9375 PERP | S & U STORES PLC | review_required_openfigi_resolves_different_security |
 | GB00BJ9MHH56 | CYK | Cykel AI PLC | MUSTGBX | MUSTANG ENERGY PLC | review_required_openfigi_resolves_different_security |
 | HK0000055787 | HIUC | China Taiping Insurance Holdin | JFTHAII | JPMORGAN THAILAND FD-ACC USD | review_required_openfigi_resolves_different_security |
-| HK0000171949 | BJWTF | Beijing Enterprises Water Grou | BJEHF 6.15 11/14/22 | KEEN BOND INVESTMENT LTD | review_required_openfigi_resolves_different_security |
 | INE030P01017 | ALSL | Alacrity Securities Ltd | ALSE | RNIT AI SOLUTIONS LTD | review_required_openfigi_resolves_different_security |
 | INE058F01019 | ALUFLUOR | Alufluoride Ltd | ALFD | ALUFLOURIDE LTD | review_required_openfigi_resolves_different_security |
 | INE110Q01023 | STCORP | S & T Corporation Ltd | STCL | S&T CORP LTD | review_required_openfigi_resolves_different_security |
@@ -181,12 +180,12 @@ Detection only. `mismatch` = OpenFIGI resolves the ISIN to a security whose tick
 | PLPZUGD00010 | ETFPZUGOLD | ETFPZUGOLD | ETFP2PLN,ETFPZUG | PZU ETF GOLD PORTFELOWY FIZ | review_required_openfigi_resolves_different_security |
 | SA000A0B89Q3 | 2250 | SIIG | SIIG,SIIGSAR | SAUDI IND INVESTMENT GROUP | review_required_openfigi_resolves_different_security |
 | SA76IG4JGIH1 | 7205 | DBS | ADDAR | DAR ALBALAD FOR BUSINESS SOL | review_required_openfigi_resolves_different_security |
+| SG1B51001017 | C07 | JMSEA | CYC,JCNC,JCNCEUR | JARDINE MATHESON SOUTHEAST A | review_required_openfigi_resolves_different_security |
 | SG1B56010922 | F13 | Fu Yu Corporation Ltd | FUYU,FUYVF | FU YU CORP LTD | review_required_openfigi_resolves_different_security |
 | SG2B91959363 | 5RC | ES Group (Holdings) Limited | ESG | ES GROUP HOLDINGS LTD | review_required_openfigi_resolves_different_security |
 | SGXE45420721 | 1Y1 | 9R Limited | 9R | 9R LTD | review_required_openfigi_resolves_different_security |
 | TH0052B10Z09 | DV8 | DV8 Public Company Limited | ASTR,DVPCF | ASTRA ENTERPRISE PCL | review_required_openfigi_resolves_different_security |
 | TREMEPT00012 | MEPET | MEPET METRO PETROL VE TESİSLER | MEPETTRY,MOLA,MOLAY | BREAK MOLA TURIZM YATIRIMLAR | review_required_openfigi_resolves_different_security |
-| US00775Y7287 | RAYD | Rayliant Quantitative Develope | RWLC | RAYLN NXTGN MU US EQ ETF-USD | review_required_openfigi_resolves_different_security |
 | US06690B1153 | PNST | Pinstripes Holdings Inc | PNSWQ | BANYAN ACQUISITION CO -CW23 | review_required_openfigi_resolves_different_security |
 | US20731J1025 | PRHI | Presurance Holdings, Inc. | CNFREUR,CNFRUSD | CONIFER HOLDINGS INC | review_required_openfigi_resolves_different_security |
 | US2075972040 | CNLTL | The Connecticut Light and Powe | ES 1.9 PERP 1947 | CONN LT & PWR | review_required_openfigi_resolves_different_security |
@@ -208,7 +207,7 @@ Detection only. `mismatch` = OpenFIGI resolves the ISIN to a security whose tick
 | US48135NTM82 | VYLD | Inverse VIX Short-Term Futures | JPM 5 08/28/28 MTn | JPMORGAN CHASE FINANCIAL | review_required_openfigi_resolves_different_security |
 | US48837P1021 | KMGH | Kemiao Garment Holding Group | WGSK | WORLD GU SHAN KANG HOLDING G | review_required_openfigi_resolves_different_security |
 | US6261881063 | MURGF | Münchener Rückversicherungs-Ge | MURGY,MURGYEUR,MURGYUSD | MUENCHENER RUECK-UNSPON ADR | review_required_openfigi_resolves_different_security |
-| US6494451031 | FLG | Flagstar Bank, N.A. | NYCBEUR,NYCBGBP,NYCBUSD | NEW YORK COMMUNITY BANCORP | review_required_openfigi_resolves_different_security |
+| US6494451031 | QC1 | New York Community Bancorp Inc | FLG1,FLG1EUR | FLAGSTAR BANK NA | review_required_openfigi_resolves_different_security |
 | US67073S3076 | CIMG | CIMG Inc | NUZEEUR,NUZEGBP | NUZEE INC | review_required_openfigi_resolves_different_security |
 | US69290X1019 | PDLB | Ponce Financial Group Inc | PDLBUSD | PDL COMMUNITY BANCORP | review_required_openfigi_resolves_different_security |
 | US74933X6094 | VTAK | Catheter Precision Inc. | VJETGBP | FLYTE AVIATION INC | review_required_openfigi_resolves_different_security |
