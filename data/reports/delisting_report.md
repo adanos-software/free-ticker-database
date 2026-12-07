@@ -1,13 +1,13 @@
 # Delisting-candidate report
 
-Generated: 2026-12-07T18:20:19Z
+Generated: 2026-12-07T21:00:54Z
 
 **delisting_detected: True**
 
 Markets checked: US, ASX, NSE_IN, US_NASDAQ_DELETES
 Markets skipped: TSE (fetch failed: XLRDError); BSE_IN (fetch failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0))
 
-Candidates: 296 (delisted=2, suspended=0, master_absent=294)
+Candidates: 293 (delisted=2, suspended=0, master_absent=291)
 
 Detection only — verify each (delisting vs rename vs SME/suspended) and apply via the override/verify pipeline. BSE ListofScripData Delisted rows are drop-ready; Nasdaq Trader Delete rows require manual corporate-action review; `master_absent` need rename-vs-delisting verification; `suspended` are kept by policy (can resume).
 
@@ -118,7 +118,6 @@ Detection only — verify each (delisting vs rename vs SME/suspended) and apply 
 | NASDAQ | FGMC | master_absent | FG Merger II Corp. Common stock | US30334J1025 |
 | NASDAQ | FGNX | master_absent | FG Nexus Inc. | US30329Y4035 |
 | NASDAQ | FLZH | master_absent | Flash Sports & Media Holdings, Inc. | US91704K3014 |
-| NASDAQ | FNGR | master_absent | FingerMotion Inc | US31788K1088 |
 | NASDAQ | FSEA | master_absent | First Seacoast Bancorp | US33631F1049 |
 | NASDAQ | FTHM | delisted | Fathom Holdings Inc | US31189V1098 |
 | NASDAQ | FTRK | master_absent | FAST TRACK GROUP | KYG333801093 |
@@ -135,7 +134,6 @@ Detection only — verify each (delisting vs rename vs SME/suspended) and apply 
 | NASDAQ | INDV | master_absent | Indivior PLC Ordinary Shares | GB00BN4HT335 |
 | NASDAQ | INM | master_absent | InMed Pharmaceuticals Inc | CA4576377002 |
 | NASDAQ | IPFX | master_absent | Inflection Point Acquisition Corp. VI | KYG4790S1075 |
-| NASDAQ | IPXG | master_absent | Inflection Point Acquisition Corp. VII | KYG2296M1033 |
 | NASDAQ | ITRM | master_absent | Iterum Therapeutics PLC | IE000TTOOBX0 |
 | NASDAQ | KPTI | master_absent | Karyopharm Therapeutics Inc | US48576U2050 |
 | NASDAQ | KVAC | master_absent | Keen Vision Acquisition Corporation Ordi | VGG524431191 |
@@ -194,7 +192,6 @@ Detection only — verify each (delisting vs rename vs SME/suspended) and apply 
 | NASDAQ | SGRP | master_absent | SPAR Group Inc | US7849331035 |
 | NASDAQ | SHFS | master_absent | SHF Holdings Inc | US8244303009 |
 | NASDAQ | SKYT | master_absent | Skywater Technology Inc | US83089J1088 |
-| NASDAQ | SLE | master_absent | Super League Enterprise Inc. | US86804F3010 |
 | NASDAQ | SLP | master_absent | Simulations Plus Inc | US8292141053 |
 | NASDAQ | SNBR | master_absent | Sleep Number Corp | US83125X1037 |
 | NASDAQ | SNYR | master_absent | Synergy CHC Corp. Common Stock | US87165D2080 |
@@ -213,4 +210,7 @@ Detection only — verify each (delisting vs rename vs SME/suspended) and apply 
 | NASDAQ | UHGWW | master_absent | United Homes Group Inc. | US91060H1086 |
 | NASDAQ | UOKA | master_absent | MDJM Ltd | KYG592901253 |
 | NASDAQ | VACH | master_absent | Voyager Acquisition Corp |  |
-| … | … | … | (+96 more) | |
+| NASDAQ | VRME | master_absent | VerifyMe Inc | US92346X2062 |
+| NASDAQ | VSEE | master_absent | VSee Health, Inc. | US92919Y1029 |
+| NASDAQ | VSTD | master_absent | Vestand Inc. | US98740Y3027 |
+| … | … | … | (+93 more) | |
