@@ -1893,6 +1893,26 @@ def without_unconfirmed_sec_us_venue_tags(
     listing. A Nasdaq Trader directory row for the same venue still confirms it.
     """
 
+    if row.get("exchange") == "NYSE MKT":
+        # SEC company_tickers_exchange.json has no "NYSE American" label; it
+        # tags NYSE American issuers (e.g. MYND) as "NYSE". That tag alone must
+        # not move a NYSE MKT row to NYSE. Only a Nasdaq Trader directory row
+        # (otherlisted.txt exchange code N) can confirm such a move.
+        confirmed_nyse = any(
+            candidate.get("source_key") in US_VENUE_DIRECTORY_SOURCES
+            and candidate.get("exchange") == "NYSE"
+            for candidate in candidates
+        )
+        if confirmed_nyse:
+            return candidates
+        return tuple(
+            candidate
+            for candidate in candidates
+            if not (
+                candidate.get("source_key") == SEC_COMPANY_TICKERS_SOURCE
+                and candidate.get("exchange") == "NYSE"
+            )
+        )
     if row.get("exchange") not in OTC_EXCHANGES:
         return candidates
     confirmed_exchanges = {

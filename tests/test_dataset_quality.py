@@ -1829,6 +1829,62 @@ def test_apply_official_exchange_corrections_keeps_otc_when_sec_nasdaq_tag_is_un
     assert corrected[0]["isin"] == "US0345691036"
 
 
+def _mynd_row():
+    return {
+        "ticker": "MYND",
+        "name": "Mynd.ai, Inc.",
+        "exchange": "NYSE MKT",
+        "asset_type": "Stock",
+        "country": "United States",
+        "country_code": "US",
+        "sector": "Information Technology",
+        "isin": "US6289881079",
+        "aliases": [],
+    }
+
+
+def _sec_nyse_candidate():
+    return {
+        "ticker": "MYND",
+        "exchange": "NYSE",
+        "asset_type": "Stock",
+        "name": "Mynd.ai, Inc.",
+        "source_key": "sec_company_tickers_exchange",
+        "reference_scope": "exchange_directory",
+        "isin": "",
+    }
+
+
+def test_apply_official_exchange_corrections_keeps_nyse_american_when_only_sec_says_nyse(monkeypatch):
+    """SEC tags NYSE American issuers as 'NYSE'; that alone must not move NYSE MKT rows."""
+    from scripts import rebuild_dataset
+
+    monkeypatch.setattr(
+        rebuild_dataset,
+        "load_active_official_reference_rows",
+        lambda: {("MYND", "Stock"): (_sec_nyse_candidate(),)},
+    )
+
+    corrected = rebuild_dataset.apply_official_exchange_corrections([_mynd_row()])
+
+    assert [row["exchange"] for row in corrected] == ["NYSE MKT"]
+
+
+def test_apply_official_exchange_corrections_moves_nyse_american_when_directory_confirms_nyse(monkeypatch):
+    from scripts import rebuild_dataset
+
+    directory = dict(_sec_nyse_candidate(), source_key="nasdaq_other_listed", name="Mynd.ai, Inc. American Depositary Shares")
+    monkeypatch.setattr(
+        rebuild_dataset,
+        "load_active_official_reference_rows",
+        lambda: {("MYND", "Stock"): (_sec_nyse_candidate(), directory)},
+    )
+
+    corrected = rebuild_dataset.apply_official_exchange_corrections([_mynd_row()])
+
+    assert [row["exchange"] for row in corrected] == ["NYSE"]
+
+
 def test_apply_official_exchange_corrections_moves_otc_when_nasdaq_directory_confirms_sec(monkeypatch):
     from scripts import rebuild_dataset
 
