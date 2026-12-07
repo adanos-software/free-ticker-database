@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-06T20:56:41Z",
+  "generated_at": "2026-12-07T08:16:03Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
-  "conflict_count": 2075,
-  "decision_rows": 6804,
+  "conflict_count": 2071,
+  "decision_rows": 6791,
   "action_counts": {
-    "kept_listing_keyed_identifier": 1339,
+    "kept_listing_keyed_identifier": 1334,
     "proposed_clear_conflicting_identifier": 1073,
-    "quarantined_unresolved_identifier": 4392
+    "quarantined_unresolved_identifier": 4384
   },
   "cleared_rows": 0,
   "proposed_clear_rows": 1073,
-  "quarantined_rows": 4392,
-  "retained_rows": 1339,
+  "quarantined_rows": 4384,
+  "retained_rows": 1334,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
     {
@@ -13288,58 +13288,6 @@
       "retained_isin": "DE0005146807"
     },
     {
-      "conflict_id": "92e8cc6ccbfc00438e35",
-      "isin": "DE0005156236",
-      "listing_key": "FSX::SCE",
-      "ticker": "SCE",
-      "exchange": "FSX",
-      "name": "Schweizer Electronic AG",
-      "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "DE0005156236"
-    },
-    {
-      "conflict_id": "92e8cc6ccbfc00438e35",
-      "isin": "DE0005156236",
-      "listing_key": "LSE::0MOE",
-      "ticker": "0MOE",
-      "exchange": "LSE",
-      "name": "Schweizer Electronic AG",
-      "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "DE0005156236"
-    },
-    {
-      "conflict_id": "92e8cc6ccbfc00438e35",
-      "isin": "DE0005156236",
-      "listing_key": "XETRA::SCE",
-      "ticker": "SCE",
-      "exchange": "XETRA",
-      "name": "Schweizer Electronic AG",
-      "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "DE0005156236"
-    },
-    {
-      "conflict_id": "92e8cc6ccbfc00438e35",
-      "isin": "DE0005156236",
-      "listing_key": "XSTU::SCE",
-      "ticker": "SCE",
-      "exchange": "XSTU",
-      "name": "SCHWEIZER ELECTR N (SCE.SG)",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "The conflicting family lacks a full identity name, so destructive action is not justified.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "DE0005156236"
-    },
-    {
       "conflict_id": "71afcfde5496b7353a20",
       "isin": "DE0005176903",
       "listing_key": "FSX::SUR",
@@ -14391,45 +14339,6 @@
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
       "evidence_status": "conflicting_official_exact_matches",
       "retained_isin": "DE0006292030"
-    },
-    {
-      "conflict_id": "3551ba21361a33df6618",
-      "isin": "DE0006464506",
-      "listing_key": "LSE::0F2Z",
-      "ticker": "0F2Z",
-      "exchange": "LSE",
-      "name": "Leifheit AG",
-      "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "DE0006464506"
-    },
-    {
-      "conflict_id": "3551ba21361a33df6618",
-      "isin": "DE0006464506",
-      "listing_key": "XETRA::LEI",
-      "ticker": "LEI",
-      "exchange": "XETRA",
-      "name": "LEIFHEIT AG O.N.",
-      "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "DE0006464506"
-    },
-    {
-      "conflict_id": "3551ba21361a33df6618",
-      "isin": "DE0006464506",
-      "listing_key": "XSTU::LEI",
-      "ticker": "LEI",
-      "exchange": "XSTU",
-      "name": "LEIFHEIT (LEI.SG)",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "The conflicting family lacks a full identity name, so destructive action is not justified.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "DE0006464506"
     },
     {
       "conflict_id": "de7ade8b15ab31f24b77",
@@ -53380,58 +53289,6 @@
       "retained_isin": "NO0010631567"
     },
     {
-      "conflict_id": "495ab8efbd9d28401d3e",
-      "isin": "NO0010715139",
-      "listing_key": "LSE::0R3I",
-      "ticker": "0R3I",
-      "exchange": "LSE",
-      "name": "Scatec Solar OL",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "NO0010715139"
-    },
-    {
-      "conflict_id": "495ab8efbd9d28401d3e",
-      "isin": "NO0010715139",
-      "listing_key": "OSL::SCATC",
-      "ticker": "SCATC",
-      "exchange": "OSL",
-      "name": "SCATEC",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "NO0010715139"
-    },
-    {
-      "conflict_id": "495ab8efbd9d28401d3e",
-      "isin": "NO0010715139",
-      "listing_key": "OTC::STECF",
-      "ticker": "STECF",
-      "exchange": "OTC",
-      "name": "Scatec ASA",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "NO0010715139"
-    },
-    {
-      "conflict_id": "495ab8efbd9d28401d3e",
-      "isin": "NO0010715139",
-      "listing_key": "XSTU::66T",
-      "ticker": "66T",
-      "exchange": "XSTU",
-      "name": "Scatec ASA",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "NO0010715139"
-    },
-    {
       "conflict_id": "77a22327c11400ec93b8",
       "isin": "NO0010715394",
       "listing_key": "OSL::ABL",
@@ -75621,32 +75478,6 @@
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
       "evidence_status": "no_decisive_listing_keyed_evidence",
       "retained_isin": "US56167N7205"
-    },
-    {
-      "conflict_id": "2778c414a9daa17a3953",
-      "isin": "US56167N7536",
-      "listing_key": "NYSE ARCA::EBLU",
-      "ticker": "EBLU",
-      "exchange": "NYSE ARCA",
-      "name": "Ecofin Global Water ESG Fund",
-      "asset_type": "ETF",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "US56167N7536"
-    },
-    {
-      "conflict_id": "2778c414a9daa17a3953",
-      "isin": "US56167N7536",
-      "listing_key": "NYSE::TBLU",
-      "ticker": "TBLU",
-      "exchange": "NYSE",
-      "name": "Tortoise Global Water ETF",
-      "asset_type": "ETF",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "US56167N7536"
     },
     {
       "conflict_id": "403bff6051b1b725be0f",
