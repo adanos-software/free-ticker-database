@@ -1,12 +1,12 @@
 {
   "summary": {
-    "generated_at": "2026-12-07T20:49:32Z",
-    "rows": 7906,
+    "generated_at": "2026-12-07T22:00:51Z",
+    "rows": 7907,
     "field_totals": {
       "missing_etf_category": 136,
       "missing_isin_primary": 649,
       "missing_sector_stock": 575,
-      "official_reference_gap": 6546
+      "official_reference_gap": 6547
     },
     "class_totals": {
       "adr_cdr_or_depositary_identifier_gap": 8,
@@ -27,7 +27,7 @@
       "official_identifier_source_gap": 1,
       "official_industry_taxonomy_unavailable_gap": 410,
       "official_product_taxonomy_unavailable_gap": 87,
-      "official_reference_symbol_collision_gap": 1201,
+      "official_reference_symbol_collision_gap": 1202,
       "official_reference_unmatched_source_gap": 5345,
       "otc_sector_source_gap": 87,
       "shell_or_cpc_sector_gap": 7
@@ -53,7 +53,7 @@
       "missing_sector_stock:official_industry_taxonomy_unavailable_gap": 410,
       "missing_sector_stock:otc_sector_source_gap": 87,
       "missing_sector_stock:shell_or_cpc_sector_gap": 7,
-      "official_reference_gap:official_reference_symbol_collision_gap": 1201,
+      "official_reference_gap:official_reference_symbol_collision_gap": 1202,
       "official_reference_gap:official_reference_unmatched_source_gap": 5345
     },
     "top_exchanges_by_field": {
@@ -65533,6 +65533,23 @@
       "source_gap_context": "listing_key=NYSE MKT::DLA;exchange=NYSE MKT;ticker=DLA;asset_type=Stock;field=official_reference_gap;target_field=official_reference",
       "classification_context": "gap_class=official_reference_unmatched_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=official_reference;gap_class=official_reference_unmatched_source_gap"
+    },
+    {
+      "field": "official_reference_gap",
+      "target_field": "official_reference",
+      "listing_key": "NYSE MKT::MYND",
+      "ticker": "MYND",
+      "exchange": "NYSE MKT",
+      "asset_type": "Stock",
+      "name": "Mynd.ai, Inc.",
+      "gap_class": "official_reference_symbol_collision_gap",
+      "review_needed": "true",
+      "confidence_policy": "The ticker exists in official evidence for a different exchange or security; do not resolve by symbol alone. Require listing-keyed official evidence or keep the row as a documented collision-hidden gap.",
+      "recommended_next_source": "Official exchange directory plus listing-key review for the row's exchange/security.",
+      "source_gate": "Do not close the gap from a same-symbol match on another exchange; require exact exchange/symbol/name/identifier evidence.",
+      "source_gap_context": "listing_key=NYSE MKT::MYND;exchange=NYSE MKT;ticker=MYND;asset_type=Stock;field=official_reference_gap;target_field=official_reference",
+      "classification_context": "gap_class=official_reference_symbol_collision_gap;review_needed=true;confidence_policy_present=true;name_present=true",
+      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=official_reference;gap_class=official_reference_symbol_collision_gap"
     },
     {
       "field": "official_reference_gap",
