@@ -1,11 +1,13 @@
 {
-  "targets": 1096,
-  "results": 15,
-  "updates": 0,
+  "targets": 1090,
+  "results": 38,
+  "updates": 9,
   "applied": true,
   "decision_counts": {
-    "name_mismatch": 10,
-    "no_update": 5
+    "name_mismatch": 13,
+    "no_update": 15,
+    "accept": 9,
+    "isin_country_mismatch": 1
   },
   "errors": [
     {
@@ -89,6 +91,11 @@
       "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/hkg/2945/company/"
     },
     {
+      "ticker": "02946",
+      "exchange": "HKEX",
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/hkg/2946/company/"
+    },
+    {
       "ticker": "02948",
       "exchange": "HKEX",
       "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/hkg/2948/company/"
@@ -152,6 +159,21 @@
       "ticker": "02970",
       "exchange": "HKEX",
       "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/hkg/2970/company/"
+    },
+    {
+      "ticker": "02974",
+      "exchange": "HKEX",
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/hkg/2974/company/"
+    },
+    {
+      "ticker": "02976",
+      "exchange": "HKEX",
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/hkg/2976/company/"
+    },
+    {
+      "ticker": "02979",
+      "exchange": "HKEX",
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/hkg/2979/company/"
     },
     {
       "ticker": "02981",
@@ -391,437 +413,332 @@
     {
       "ticker": "ANNSD",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/ANNSD/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/ANNSD/company/"
     },
     {
       "ticker": "ANTVF",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/ANTVF/company/"
-    },
-    {
-      "ticker": "AONESTEELS",
-      "exchange": "NSE_IN",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/AONESTEELS/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/ANTVF/company/"
     },
     {
       "ticker": "APXIF",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/APXIF/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/APXIF/company/"
     },
     {
       "ticker": "AQCP",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/AQCP/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/AQCP/company/"
     },
     {
       "ticker": "AQIMD",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/AQIMD/company/"
-    },
-    {
-      "ticker": "ARBB",
-      "exchange": "LSE",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/lon/ARBB/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/AQIMD/company/"
     },
     {
       "ticker": "ARCUD",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/ARCUD/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/ARCUD/company/"
     },
     {
       "ticker": "ARDDF",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/ARDDF/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/ARDDF/company/"
     },
     {
       "ticker": "ARDGS",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/ARDGS/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/ARDGS/company/"
     },
     {
       "ticker": "ARPQS",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/ARPQS/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/ARPQS/company/"
     },
     {
       "ticker": "ARPRF",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/ARPRF/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/ARPRF/company/"
     },
     {
       "ticker": "ARSIFHDAD",
       "exchange": "BSE_IN",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/ARSIFHDAD/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/nse/ARSIFHDAD/company/"
     },
     {
       "ticker": "ARVVS",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/ARVVS/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/ARVVS/company/"
     },
     {
       "ticker": "ARVWS",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/ARVWS/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/ARVWS/company/"
     },
     {
       "ticker": "ASDRS",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/ASDRS/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/ASDRS/company/"
     },
     {
       "ticker": "ASEKF",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/ASEKF/company/"
-    },
-    {
-      "ticker": "ASHIKAG",
-      "exchange": "NSE_IN",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/ASHIKAG/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/ASEKF/company/"
     },
     {
       "ticker": "ASHTF",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/ASHTF/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/ASHTF/company/"
     },
     {
       "ticker": "ASMMF",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/ASMMF/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/ASMMF/company/"
     },
     {
       "ticker": "ASMVY",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/ASMVY/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/ASMVY/company/"
     },
     {
       "ticker": "ASNFF",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/ASNFF/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/ASNFF/company/"
     },
     {
       "ticker": "ASULS",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/ASULS/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/ASULS/company/"
     },
     {
       "ticker": "ATDRY",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/ATDRY/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/ATDRY/company/"
     },
     {
       "ticker": "ATMTF",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/ATMTF/company/"
-    },
-    {
-      "ticker": "ATVKD",
-      "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/ATVKD/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/ATMTF/company/"
     },
     {
       "ticker": "AUHYF",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/AUHYF/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/AUHYF/company/"
     },
     {
       "ticker": "AULSF",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/AULSF/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/AULSF/company/"
     },
     {
       "ticker": "AUXXD",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/AUXXD/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/AUXXD/company/"
     },
     {
       "ticker": "AVDNS",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/AVDNS/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/AVDNS/company/"
     },
     {
       "ticker": "AVHNY",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/AVHNY/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/AVHNY/company/"
     },
     {
       "ticker": "AVMPF",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/AVMPF/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/AVMPF/company/"
     },
     {
       "ticker": "AWDSS",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/AWDSS/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/AWDSS/company/"
     },
     {
       "ticker": "AWDVS",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/AWDVS/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/AWDVS/company/"
     },
     {
       "ticker": "AWPWS",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/AWPWS/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/AWPWS/company/"
     },
     {
       "ticker": "AXDDF",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/AXDDF/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/AXDDF/company/"
     },
     {
       "ticker": "AXNLF",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/AXNLF/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/AXNLF/company/"
     },
     {
       "ticker": "BARKWS",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/BARKWS/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/BARKWS/company/"
     },
     {
       "ticker": "BATMF",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/BATMF/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/BATMF/company/"
     },
     {
       "ticker": "BBII",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/BBII/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/BBII/company/"
     },
     {
       "ticker": "BCDRF",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/BCDRF/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/BCDRF/company/"
     },
     {
       "ticker": "BCHTD",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/BCHTD/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/BCHTD/company/"
     },
     {
       "ticker": "BCHXF",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/BCHXF/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/BCHXF/company/"
     },
     {
       "ticker": "BCKMF",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/BCKMF/company/"
-    },
-    {
-      "ticker": "BCSSL",
-      "exchange": "NSE_IN",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/BCSSL/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/BCKMF/company/"
     },
     {
       "ticker": "BCWG",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/BCWG/company/"
-    },
-    {
-      "ticker": "BDPTD",
-      "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/BDPTD/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/BCWG/company/"
     },
     {
       "ticker": "BDUUF",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/BDUUF/company/"
-    },
-    {
-      "ticker": "BELDING",
-      "exchange": "NSE_IN",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/BELDING/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/BDUUF/company/"
     },
     {
       "ticker": "BGADF",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/BGADF/company/"
-    },
-    {
-      "ticker": "BIGG",
-      "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/BIGG/company/"
-    },
-    {
-      "ticker": "BINP",
-      "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/BINP/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/BGADF/company/"
     },
     {
       "ticker": "BJGPY",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/BJGPY/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/BJGPY/company/"
     },
     {
       "ticker": "BKPKF",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/BKPKF/company/"
-    },
-    {
-      "ticker": "BLACKBUCK",
-      "exchange": "NSE_IN",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/BLACKBUCK/company/"
-    },
-    {
-      "ticker": "BLAL",
-      "exchange": "NSE_IN",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/BLAL/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/BKPKF/company/"
     },
     {
       "ticker": "BLBRF",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/BLBRF/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/BLBRF/company/"
     },
     {
       "ticker": "BLCAF",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/BLCAF/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/BLCAF/company/"
     },
     {
       "ticker": "BLDC",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/BLDC/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/BLDC/company/"
     },
     {
       "ticker": "BLNMF",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/BLNMF/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/BLNMF/company/"
     },
     {
       "ticker": "BLRZD",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/BLRZD/company/"
-    },
-    {
-      "ticker": "BLSPOLY",
-      "exchange": "NSE_IN",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/BLSPOLY/company/"
-    },
-    {
-      "ticker": "BMISL",
-      "exchange": "NSE_IN",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/BMISL/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/BLRZD/company/"
     },
     {
       "ticker": "BMTHF",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/BMTHF/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/BMTHF/company/"
     },
     {
       "ticker": "BOPFF",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/BOPFF/company/"
-    },
-    {
-      "ticker": "BOROSCI",
-      "exchange": "NSE_IN",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/BOROSCI/company/"
-    },
-    {
-      "ticker": "BRAHMVIRAT",
-      "exchange": "NSE_IN",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/BRAHMVIRAT/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/BOPFF/company/"
     },
     {
       "ticker": "BRCND",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/BRCND/company/"
-    },
-    {
-      "ticker": "BRIGHTOUTD",
-      "exchange": "NSE_IN",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/BRIGHTOUTD/company/"
-    },
-    {
-      "ticker": "BROGF",
-      "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/BROGF/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/BRCND/company/"
     },
     {
       "ticker": "BRSGF",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/BRSGF/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/BRSGF/company/"
     },
     {
       "ticker": "BSFAF",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/BSFAF/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/BSFAF/company/"
     },
     {
       "ticker": "BSMAF",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/BSMAF/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/BSMAF/company/"
     },
     {
       "ticker": "BSPDF",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/BSPDF/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/BSPDF/company/"
     },
     {
       "ticker": "BSPDY",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/BSPDY/company/"
-    },
-    {
-      "ticker": "BUILDPRO",
-      "exchange": "NSE_IN",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/BUILDPRO/company/"
-    },
-    {
-      "ticker": "BURNPUR",
-      "exchange": "NSE_IN",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/BURNPUR/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/BSPDY/company/"
     },
     {
       "ticker": "BWNAF",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/BWNAF/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/BWNAF/company/"
     },
     {
       "ticker": "BYMAF",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/BYMAF/company/"
-    },
-    {
-      "ticker": "BYSD",
-      "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/BYSD/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/BYMAF/company/"
     },
     {
       "ticker": "BZZUY",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/BZZUY/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/BZZUY/company/"
     },
     {
       "ticker": "CAHLF",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/CAHLF/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/CAHLF/company/"
     },
     {
       "ticker": "CAOHF",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/CAOHF/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/CAOHF/company/"
     },
     {
       "ticker": "CARCY",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/CARCY/company/"
-    },
-    {
-      "ticker": "CARRARO",
-      "exchange": "NSE_IN",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/CARRARO/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/CARCY/company/"
     },
     {
       "ticker": "CBHC",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/CBHC/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/CBHC/company/"
     },
     {
       "ticker": "CBIPF",
       "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/CBIPF/company/"
+      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/otc/CBIPF/company/"
     },
     {
       "ticker": "CBRA",
@@ -997,11 +914,6 @@
       "ticker": "CNVAF",
       "exchange": "OTC",
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/CNVAF/company/"
-    },
-    {
-      "ticker": "COASTCORP",
-      "exchange": "NSE_IN",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/COASTCORP/company/"
     },
     {
       "ticker": "COCSF",
@@ -1184,11 +1096,6 @@
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/DAWUF/company/"
     },
     {
-      "ticker": "DBEIL",
-      "exchange": "NSE_IN",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/DBEIL/company/"
-    },
-    {
       "ticker": "DBOEY",
       "exchange": "OTC",
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/DBOEY/company/"
@@ -1334,11 +1241,6 @@
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/DSCSY/company/"
     },
     {
-      "ticker": "DSFCL",
-      "exchange": "NSE_IN",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/DSFCL/company/"
-    },
-    {
       "ticker": "DSKULKARNI",
       "exchange": "NSE_IN",
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/DSKULKARNI/company/"
@@ -1387,11 +1289,6 @@
       "ticker": "ECMPF",
       "exchange": "OTC",
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/ECMPF/company/"
-    },
-    {
-      "ticker": "ECOSMOBLTY",
-      "exchange": "NSE_IN",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/ECOSMOBLTY/company/"
     },
     {
       "ticker": "EDELALTS",
@@ -1642,6 +1539,11 @@
       "ticker": "FNOXF",
       "exchange": "OTC",
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/FNOXF/company/"
+    },
+    {
+      "ticker": "FOODLINK",
+      "exchange": "NSE_IN",
+      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/FOODLINK/company/"
     },
     {
       "ticker": "FORU",
@@ -1929,11 +1831,6 @@
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/GSPCROP/company/"
     },
     {
-      "ticker": "GSPLTRANS",
-      "exchange": "NSE_IN",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/GSPLTRANS/company/"
-    },
-    {
       "ticker": "GTOFF",
       "exchange": "OTC",
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/GTOFF/company/"
@@ -1976,7 +1873,7 @@
     {
       "ticker": "HDFCNEXT50",
       "exchange": "BSE_IN",
-      "error": "404 Client Error: Not Found for url: https://stockanalysis.com/quote/nse/HDFCNEXT50/company/"
+      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/HDFCNEXT50/company/"
     },
     {
       "ticker": "HDFIRE",
@@ -2402,11 +2299,6 @@
       "ticker": "IWVTF",
       "exchange": "OTC",
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/IWVTF/company/"
-    },
-    {
-      "ticker": "JARO",
-      "exchange": "NSE_IN",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/JARO/company/"
     },
     {
       "ticker": "JCYGY",
@@ -3184,11 +3076,6 @@
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/NEPHROPLUS/company/"
     },
     {
-      "ticker": "NETGL",
-      "exchange": "BIST",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/ist/NETGL/company/"
-    },
-    {
       "ticker": "NGMCD",
       "exchange": "OTC",
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/NGMCD/company/"
@@ -3774,11 +3661,6 @@
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/RAASY/company/"
     },
     {
-      "ticker": "RADIANTCMS",
-      "exchange": "NSE_IN",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/RADIANTCMS/company/"
-    },
-    {
       "ticker": "RADLF",
       "exchange": "OTC",
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/RADLF/company/"
@@ -3937,11 +3819,6 @@
       "ticker": "RONND",
       "exchange": "OTC",
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/RONND/company/"
-    },
-    {
-      "ticker": "ROSSTECH",
-      "exchange": "NSE_IN",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/ROSSTECH/company/"
     },
     {
       "ticker": "ROVMF",
@@ -4219,6 +4096,11 @@
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/SHREEJISPG/company/"
     },
     {
+      "ticker": "SHREESIDHI",
+      "exchange": "NSE_IN",
+      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/SHREESIDHI/company/"
+    },
+    {
       "ticker": "SHRINGARMS",
       "exchange": "NSE_IN",
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/SHRINGARMS/company/"
@@ -4392,11 +4274,6 @@
       "ticker": "SPECTRUM",
       "exchange": "NSE_IN",
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/SPECTRUM/company/"
-    },
-    {
-      "ticker": "SPHM",
-      "exchange": "OTC",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/SPHM/company/"
     },
     {
       "ticker": "SPLPP",
@@ -4604,11 +4481,6 @@
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/SYKKF/company/"
     },
     {
-      "ticker": "SYMBIOTEC",
-      "exchange": "NSE_IN",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/SYMBIOTEC/company/"
-    },
-    {
       "ticker": "SYXZF",
       "exchange": "OTC",
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/SYXZF/company/"
@@ -4652,11 +4524,6 @@
       "ticker": "TDHOY",
       "exchange": "OTC",
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/TDHOY/company/"
-    },
-    {
-      "ticker": "TECILCHEM",
-      "exchange": "NSE_IN",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/TECILCHEM/company/"
     },
     {
       "ticker": "TEMPSENS",
@@ -4802,11 +4669,6 @@
       "ticker": "TRGYS",
       "exchange": "OTC",
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/TRGYS/company/"
-    },
-    {
-      "ticker": "TRIVENIPT",
-      "exchange": "NSE_IN",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/nse/TRIVENIPT/company/"
     },
     {
       "ticker": "TRJNF",
@@ -4962,11 +4824,6 @@
       "ticker": "UPLLF",
       "exchange": "OTC",
       "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/otc/UPLLF/company/"
-    },
-    {
-      "ticker": "USHOL",
-      "exchange": "BIST",
-      "error": "429 Client Error: Too Many Requests for url: https://stockanalysis.com/quote/ist/USHOL/company/"
     },
     {
       "ticker": "USNNF",
