@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-07T19:39:26Z",
+    "generated_at": "2026-12-07T20:21:34Z",
     "source_files": {
       "listings_csv": "data/listings.csv",
       "instrument_scopes_csv": "data/instrument_scopes.csv",
@@ -34,10 +34,10 @@
   "completeness": {
     "isin": {
       "n": 63652,
-      "filled": 62992,
-      "missing": 660,
-      "pct": 98.96,
-      "fills_needed_for_99": 24,
+      "filled": 63003,
+      "missing": 649,
+      "pct": 98.98,
+      "fills_needed_for_99": 13,
       "pass": false
     },
     "country": {
@@ -50,17 +50,17 @@
     },
     "taxonomy": {
       "n": 63652,
-      "filled": 62946,
-      "missing": 706,
-      "pct": 98.89,
-      "fills_needed_for_99": 70,
+      "filled": 62958,
+      "missing": 694,
+      "pct": 98.91,
+      "fills_needed_for_99": 58,
       "pass": false
     },
     "missing_isin_by_exchange": {
       "NYSE ARCA": 110,
       "ASX": 98,
       "NASDAQ": 90,
-      "TSX": 84,
+      "TSX": 73,
       "BATS": 64,
       "TSXV": 52,
       "SSE": 30,
@@ -73,7 +73,7 @@
     "missing_sector_by_exchange": {
       "FSX": 210,
       "HKEX": 54,
-      "NSE_IN": 50,
+      "NSE_IN": 47,
       "XSTU": 35,
       "NASDAQ": 29,
       "CSE_LK": 19,
@@ -88,9 +88,9 @@
       "XETRA": 35,
       "NYSE ARCA": 25,
       "BATS": 24,
-      "TSX": 23,
       "NASDAQ": 21,
       "AMS": 17,
+      "TSX": 14,
       "TSE": 7,
       "Euronext": 1
     }
@@ -104,8 +104,8 @@
     "quarantine_kept": 547
   },
   "entry_quality_status": {
-    "pass": 60103,
-    "source_gap": 3503,
+    "pass": 60116,
+    "source_gap": 3490,
     "warn": 34,
     "notice": 12
   },
@@ -138,10 +138,10 @@
       "status": "fail",
       "details": {
         "n": 63652,
-        "filled": 62992,
-        "missing": 660,
-        "pct": 98.96,
-        "fills_needed_for_99": 24,
+        "filled": 63003,
+        "missing": 649,
+        "pct": 98.98,
+        "fills_needed_for_99": 13,
         "pass": false
       }
     },
@@ -150,10 +150,10 @@
       "status": "fail",
       "details": {
         "n": 63652,
-        "filled": 62946,
-        "missing": 706,
-        "pct": 98.89,
-        "fills_needed_for_99": 70,
+        "filled": 62958,
+        "missing": 694,
+        "pct": 98.91,
+        "fills_needed_for_99": 58,
         "pass": false
       }
     },
