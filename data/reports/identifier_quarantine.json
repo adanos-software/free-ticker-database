@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-07T08:24:23Z",
+  "generated_at": "2026-12-07T19:09:14Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
-  "conflict_count": 2071,
-  "decision_rows": 6791,
+  "conflict_count": 2070,
+  "decision_rows": 6789,
   "action_counts": {
     "kept_listing_keyed_identifier": 1334,
     "proposed_clear_conflicting_identifier": 1073,
-    "quarantined_unresolved_identifier": 4384
+    "quarantined_unresolved_identifier": 4382
   },
   "cleared_rows": 0,
   "proposed_clear_rows": 1073,
-  "quarantined_rows": 4384,
+  "quarantined_rows": 4382,
   "retained_rows": 1334,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
@@ -35646,32 +35646,6 @@
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
       "evidence_status": "conflicting_official_exact_matches",
       "retained_isin": "INE426Z01016"
-    },
-    {
-      "conflict_id": "5fb77eb3cd8dbb5898dc",
-      "isin": "INE432F01032",
-      "listing_key": "BSE_IN::EBIX",
-      "ticker": "EBIX",
-      "exchange": "BSE_IN",
-      "name": "Eraaya Lifespaces Ltd",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "INE432F01032"
-    },
-    {
-      "conflict_id": "5fb77eb3cd8dbb5898dc",
-      "isin": "INE432F01032",
-      "listing_key": "NSE_IN::EBIX",
-      "ticker": "EBIX",
-      "exchange": "NSE_IN",
-      "name": "EBIX Limited",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "INE432F01032"
     },
     {
       "conflict_id": "51285c0143dce5cf707b",
@@ -77760,7 +77734,7 @@
       "listing_key": "NYSE::NEM",
       "ticker": "NEM",
       "exchange": "NYSE",
-      "name": "Newmont Goldcorp Corp",
+      "name": "Newmont Corporation",
       "asset_type": "Stock",
       "action": "quarantined_unresolved_identifier",
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",

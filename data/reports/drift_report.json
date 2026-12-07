@@ -1,27 +1,10 @@
 {
-  "built_at": "2026-11-30T19:09:21Z",
+  "built_at": "2026-12-07T08:25:54Z",
   "drift_detected": true,
-  "generated_at": "2026-11-30T20:24:10Z",
-  "manual_review_count": 23,
+  "generated_at": "2026-12-07T18:20:26Z",
+  "manual_review_count": 22,
   "manual_review_report": "data/reports/pending_renames_manual_review.md",
   "manual_review_sample": [
-    {
-      "apply_status": "manual_official_successor_name_mismatch",
-      "apply_status_source": "available",
-      "blocker_reason": "Do not rename until official listing-keyed evidence proves old inactive and new active for the same issuer.",
-      "effective_date": "2026-11-25",
-      "exchange_scope_status": "matches_within_source_scope",
-      "match_status": "old_symbol_present_new_symbol_missing",
-      "new_company_name": "Remix Therapeutics Inc",
-      "new_listing_keys": "",
-      "new_symbol": "RMTX",
-      "old_listing_keys": "NASDAQ::PASG",
-      "old_symbol": "PASG",
-      "source_exchange_hint": "US_LISTED",
-      "symbol_change_workflow_queue": "review_verified_rename_or_delisting",
-      "triage_source": "symbol_changes_review",
-      "triage_status": "blocked_or_manual"
-    },
     {
       "apply_status": "manual_official_successor_name_mismatch",
       "apply_status_source": "available",
@@ -405,17 +388,17 @@
       "official_recall_exception": "below_99_5_active_official_masterfile_recall;missing_or_collision_hidden=30;symbol_collisions=30",
       "official_recall_missing": 30,
       "official_recall_pass": false,
-      "official_recall_pct": 76.0,
+      "official_recall_pct": 76.19,
       "official_recall_target": true
     },
     "AMS": {
       "collision_adjusted_recall_missing": 4,
       "collision_adjusted_recall_pass": false,
       "collision_adjusted_recall_pct": 99.31,
-      "official_recall_exception": "below_99_5_active_official_masterfile_recall;missing_or_collision_hidden=41;symbol_collisions=37",
-      "official_recall_missing": 41,
+      "official_recall_exception": "below_99_5_active_official_masterfile_recall;missing_or_collision_hidden=40;symbol_collisions=36",
+      "official_recall_missing": 40,
       "official_recall_pass": false,
-      "official_recall_pct": 93.32,
+      "official_recall_pct": 93.49,
       "official_recall_target": true
     },
     "ASX": {
@@ -439,23 +422,23 @@
       "official_recall_target": false
     },
     "B3": {
-      "collision_adjusted_recall_missing": 487,
+      "collision_adjusted_recall_missing": 488,
       "collision_adjusted_recall_pass": false,
-      "collision_adjusted_recall_pct": 75.63,
-      "official_recall_exception": "below_99_5_active_official_masterfile_recall;missing_or_collision_hidden=487;symbol_collisions=0",
-      "official_recall_missing": 487,
+      "collision_adjusted_recall_pct": 75.6,
+      "official_recall_exception": "below_99_5_active_official_masterfile_recall;missing_or_collision_hidden=488;symbol_collisions=0",
+      "official_recall_missing": 488,
       "official_recall_pass": false,
-      "official_recall_pct": 75.63,
+      "official_recall_pct": 75.6,
       "official_recall_target": true
     },
     "BATS": {
-      "collision_adjusted_recall_missing": 281,
+      "collision_adjusted_recall_missing": 277,
       "collision_adjusted_recall_pass": false,
-      "collision_adjusted_recall_pct": 82.7,
-      "official_recall_exception": "below_99_5_active_official_masterfile_recall;missing_or_collision_hidden=338;symbol_collisions=57",
-      "official_recall_missing": 338,
+      "collision_adjusted_recall_pct": 83.07,
+      "official_recall_exception": "below_99_5_active_official_masterfile_recall;missing_or_collision_hidden=335;symbol_collisions=58",
+      "official_recall_missing": 335,
       "official_recall_pass": false,
-      "official_recall_pct": 79.89,
+      "official_recall_pct": 80.22,
       "official_recall_target": true
     },
     "BCBA": {
@@ -501,11 +484,11 @@
     "BME": {
       "collision_adjusted_recall_missing": 25,
       "collision_adjusted_recall_pass": false,
-      "collision_adjusted_recall_pct": 90.67,
+      "collision_adjusted_recall_pct": 90.64,
       "official_recall_exception": "below_99_5_active_official_masterfile_recall;missing_or_collision_hidden=25;symbol_collisions=0",
       "official_recall_missing": 25,
       "official_recall_pass": false,
-      "official_recall_pct": 90.67,
+      "official_recall_pct": 90.64,
       "official_recall_target": true
     },
     "BMV": {
@@ -579,13 +562,13 @@
       "official_recall_target": false
     },
     "Borsa Italiana": {
-      "collision_adjusted_recall_missing": 799,
+      "collision_adjusted_recall_missing": 798,
       "collision_adjusted_recall_pass": false,
-      "collision_adjusted_recall_pct": 23.47,
-      "official_recall_exception": "below_99_5_active_official_masterfile_recall;missing_or_collision_hidden=2735;symbol_collisions=1936",
+      "collision_adjusted_recall_pct": 23.34,
+      "official_recall_exception": "below_99_5_active_official_masterfile_recall;missing_or_collision_hidden=2735;symbol_collisions=1937",
       "official_recall_missing": 2735,
       "official_recall_pass": false,
-      "official_recall_pct": 8.22,
+      "official_recall_pct": 8.16,
       "official_recall_target": true
     },
     "Bursa": {
@@ -611,11 +594,11 @@
     "CSE_LK": {
       "collision_adjusted_recall_missing": 3,
       "collision_adjusted_recall_pass": false,
-      "collision_adjusted_recall_pct": 99.07,
+      "collision_adjusted_recall_pct": 99.08,
       "official_recall_exception": "below_99_5_active_official_masterfile_recall;missing_or_collision_hidden=3;symbol_collisions=0",
       "official_recall_missing": 3,
       "official_recall_pass": false,
-      "official_recall_pct": 99.07,
+      "official_recall_pct": 99.08,
       "official_recall_target": true
     },
     "CSE_MA": {
@@ -659,23 +642,23 @@
       "official_recall_target": false
     },
     "Euronext": {
-      "collision_adjusted_recall_missing": 339,
+      "collision_adjusted_recall_missing": 340,
       "collision_adjusted_recall_pass": false,
-      "collision_adjusted_recall_pct": 79.44,
-      "official_recall_exception": "below_99_5_active_official_masterfile_recall;missing_or_collision_hidden=711;symbol_collisions=372",
-      "official_recall_missing": 711,
+      "collision_adjusted_recall_pct": 79.39,
+      "official_recall_exception": "below_99_5_active_official_masterfile_recall;missing_or_collision_hidden=713;symbol_collisions=373",
+      "official_recall_missing": 713,
       "official_recall_pass": false,
-      "official_recall_pct": 64.82,
+      "official_recall_pct": 64.76,
       "official_recall_target": true
     },
     "FSX": {
-      "collision_adjusted_recall_missing": 5960,
+      "collision_adjusted_recall_missing": 5988,
       "collision_adjusted_recall_pass": false,
-      "collision_adjusted_recall_pct": 56.64,
-      "official_recall_exception": "below_99_5_active_official_masterfile_recall;missing_or_collision_hidden=10424;symbol_collisions=4464",
-      "official_recall_missing": 10424,
+      "collision_adjusted_recall_pct": 56.46,
+      "official_recall_exception": "below_99_5_active_official_masterfile_recall;missing_or_collision_hidden=10469;symbol_collisions=4481",
+      "official_recall_missing": 10469,
       "official_recall_pass": false,
-      "official_recall_pct": 42.75,
+      "official_recall_pct": 42.58,
       "official_recall_target": true
     },
     "GSE": {
@@ -789,10 +772,10 @@
       "official_recall_target": true
     },
     "LSE": {
-      "collision_adjusted_recall_missing": 3500,
+      "collision_adjusted_recall_missing": 3501,
       "collision_adjusted_recall_pass": false,
-      "collision_adjusted_recall_pct": 66.07,
-      "official_recall_exception": "below_99_5_active_official_masterfile_recall;missing_or_collision_hidden=4370;symbol_collisions=870",
+      "collision_adjusted_recall_pct": 66.06,
+      "official_recall_exception": "below_99_5_active_official_masterfile_recall;missing_or_collision_hidden=4370;symbol_collisions=869",
       "official_recall_missing": 4370,
       "official_recall_pass": false,
       "official_recall_pct": 60.93,
@@ -821,11 +804,11 @@
     "MSX": {
       "collision_adjusted_recall_missing": 2,
       "collision_adjusted_recall_pass": false,
-      "collision_adjusted_recall_pct": 97.92,
+      "collision_adjusted_recall_pct": 97.89,
       "official_recall_exception": "below_99_5_active_official_masterfile_recall;missing_or_collision_hidden=15;symbol_collisions=13",
       "official_recall_missing": 15,
       "official_recall_pass": false,
-      "official_recall_pct": 86.24,
+      "official_recall_pct": 86.11,
       "official_recall_target": true
     },
     "Munich": {
@@ -839,20 +822,20 @@
       "official_recall_target": false
     },
     "NASDAQ": {
-      "collision_adjusted_recall_missing": 979,
+      "collision_adjusted_recall_missing": 971,
       "collision_adjusted_recall_pass": false,
-      "collision_adjusted_recall_pct": 82.45,
-      "official_recall_exception": "below_99_5_active_official_masterfile_recall;missing_or_collision_hidden=1036;symbol_collisions=57",
-      "official_recall_missing": 1036,
+      "collision_adjusted_recall_pct": 82.56,
+      "official_recall_exception": "below_99_5_active_official_masterfile_recall;missing_or_collision_hidden=1029;symbol_collisions=58",
+      "official_recall_missing": 1029,
       "official_recall_pass": false,
-      "official_recall_pct": 81.61,
+      "official_recall_pct": 81.71,
       "official_recall_target": true
     },
     "NEO": {
-      "collision_adjusted_recall_missing": 168,
+      "collision_adjusted_recall_missing": 167,
       "collision_adjusted_recall_pass": false,
-      "collision_adjusted_recall_pct": 54.84,
-      "official_recall_exception": "below_99_5_active_official_masterfile_recall;missing_or_collision_hidden=238;symbol_collisions=70",
+      "collision_adjusted_recall_pct": 54.99,
+      "official_recall_exception": "below_99_5_active_official_masterfile_recall;missing_or_collision_hidden=238;symbol_collisions=71",
       "official_recall_missing": 238,
       "official_recall_pass": false,
       "official_recall_pct": 46.15,
@@ -895,37 +878,37 @@
       "official_recall_exception": "below_99_5_active_official_masterfile_recall;missing_or_collision_hidden=24;symbol_collisions=24",
       "official_recall_missing": 24,
       "official_recall_pass": false,
-      "official_recall_pct": 65.22,
+      "official_recall_pct": 65.71,
       "official_recall_target": true
     },
     "NYSE": {
-      "collision_adjusted_recall_missing": 1311,
+      "collision_adjusted_recall_missing": 1305,
       "collision_adjusted_recall_pass": false,
-      "collision_adjusted_recall_pct": 59.86,
-      "official_recall_exception": "below_99_5_active_official_masterfile_recall;missing_or_collision_hidden=1879;symbol_collisions=568",
-      "official_recall_missing": 1879,
+      "collision_adjusted_recall_pct": 59.92,
+      "official_recall_exception": "below_99_5_active_official_masterfile_recall;missing_or_collision_hidden=1871;symbol_collisions=566",
+      "official_recall_missing": 1871,
       "official_recall_pass": false,
-      "official_recall_pct": 50.99,
+      "official_recall_pct": 51.05,
       "official_recall_target": true
     },
     "NYSE ARCA": {
-      "collision_adjusted_recall_missing": 99,
+      "collision_adjusted_recall_missing": 97,
       "collision_adjusted_recall_pass": false,
-      "collision_adjusted_recall_pct": 96.41,
-      "official_recall_exception": "below_99_5_active_official_masterfile_recall;missing_or_collision_hidden=124;symbol_collisions=25",
-      "official_recall_missing": 124,
+      "collision_adjusted_recall_pct": 96.49,
+      "official_recall_exception": "below_99_5_active_official_masterfile_recall;missing_or_collision_hidden=122;symbol_collisions=25",
+      "official_recall_missing": 122,
       "official_recall_pass": false,
-      "official_recall_pct": 95.54,
+      "official_recall_pct": 95.62,
       "official_recall_target": true
     },
     "NYSE MKT": {
       "collision_adjusted_recall_missing": 50,
       "collision_adjusted_recall_pass": false,
-      "collision_adjusted_recall_pct": 81.82,
+      "collision_adjusted_recall_pct": 81.75,
       "official_recall_exception": "below_99_5_active_official_masterfile_recall;missing_or_collision_hidden=84;symbol_collisions=34",
       "official_recall_missing": 84,
       "official_recall_pass": false,
-      "official_recall_pct": 72.82,
+      "official_recall_pct": 72.73,
       "official_recall_target": true
     },
     "NZX": {
@@ -1159,11 +1142,11 @@
       "official_recall_target": true
     },
     "TXSE": {
-      "collision_adjusted_recall_missing": 10,
+      "collision_adjusted_recall_missing": 11,
       "collision_adjusted_recall_pass": false,
       "collision_adjusted_recall_pct": 0.0,
-      "official_recall_exception": "below_99_5_active_official_masterfile_recall;missing_or_collision_hidden=26;symbol_collisions=16",
-      "official_recall_missing": 26,
+      "official_recall_exception": "below_99_5_active_official_masterfile_recall;missing_or_collision_hidden=27;symbol_collisions=16",
+      "official_recall_missing": 27,
       "official_recall_pass": false,
       "official_recall_pct": 0.0,
       "official_recall_target": true
@@ -1222,10 +1205,10 @@
       "collision_adjusted_recall_missing": 2,
       "collision_adjusted_recall_pass": true,
       "collision_adjusted_recall_pct": 99.96,
-      "official_recall_exception": "below_99_5_active_official_masterfile_recall;missing_or_collision_hidden=250;symbol_collisions=248",
-      "official_recall_missing": 250,
+      "official_recall_exception": "below_99_5_active_official_masterfile_recall;missing_or_collision_hidden=252;symbol_collisions=250",
+      "official_recall_missing": 252,
       "official_recall_pass": false,
-      "official_recall_pct": 95.5,
+      "official_recall_pct": 95.48,
       "official_recall_target": true
     },
     "XHAM": {
@@ -1281,129 +1264,119 @@
   },
   "official_recall_regressions": [
     {
-      "current": 487,
-      "delta": 362,
+      "current": 488,
+      "delta": 1,
       "exchange": "B3",
       "metric": "official_recall_missing",
-      "previous": 125
+      "previous": 487
     },
     {
-      "current": 487,
-      "delta": 362,
+      "current": 488,
+      "delta": 1,
       "exchange": "B3",
       "metric": "collision_adjusted_recall_missing",
-      "previous": 125
+      "previous": 487
     },
     {
-      "current": 22,
-      "delta": 1,
-      "exchange": "BIST",
+      "current": 713,
+      "delta": 2,
+      "exchange": "Euronext",
       "metric": "official_recall_missing",
-      "previous": 21
+      "previous": 711
     },
     {
-      "current": 10424,
-      "delta": 21,
+      "current": 340,
+      "delta": 1,
+      "exchange": "Euronext",
+      "metric": "collision_adjusted_recall_missing",
+      "previous": 339
+    },
+    {
+      "current": 10469,
+      "delta": 45,
       "exchange": "FSX",
       "metric": "official_recall_missing",
-      "previous": 10403
+      "previous": 10424
     },
     {
-      "current": 5960,
-      "delta": 15,
+      "current": 5988,
+      "delta": 28,
       "exchange": "FSX",
       "metric": "collision_adjusted_recall_missing",
-      "previous": 5945
+      "previous": 5960
     },
     {
-      "current": 187,
-      "delta": 2,
-      "exchange": "KRX",
-      "metric": "official_recall_missing",
-      "previous": 185
-    },
-    {
-      "current": 173,
-      "delta": 2,
-      "exchange": "KRX",
-      "metric": "collision_adjusted_recall_missing",
-      "previous": 171
-    },
-    {
-      "current": 979,
+      "current": 3501,
       "delta": 1,
-      "exchange": "NASDAQ",
+      "exchange": "LSE",
       "metric": "collision_adjusted_recall_missing",
-      "previous": 978
+      "previous": 3500
     },
     {
-      "current": 1879,
-      "delta": 2,
-      "exchange": "NYSE",
-      "metric": "official_recall_missing",
-      "previous": 1877
-    },
-    {
-      "current": 1311,
-      "delta": 2,
-      "exchange": "NYSE",
-      "metric": "collision_adjusted_recall_missing",
-      "previous": 1309
-    },
-    {
-      "current": 84,
-      "delta": 1,
-      "exchange": "NYSE MKT",
-      "metric": "official_recall_missing",
-      "previous": 83
-    },
-    {
-      "current": 50,
-      "delta": 1,
-      "exchange": "NYSE MKT",
-      "metric": "collision_adjusted_recall_missing",
-      "previous": 49
-    },
-    {
-      "current": 26,
+      "current": 27,
       "delta": 1,
       "exchange": "TXSE",
       "metric": "official_recall_missing",
-      "previous": 25
+      "previous": 26
     },
     {
-      "current": 250,
-      "delta": 3,
+      "current": 11,
+      "delta": 1,
+      "exchange": "TXSE",
+      "metric": "collision_adjusted_recall_missing",
+      "previous": 10
+    },
+    {
+      "current": 252,
+      "delta": 2,
       "exchange": "XETRA",
       "metric": "official_recall_missing",
-      "previous": 247
+      "previous": 250
     }
   ],
   "pending_renames_count": 0,
   "pending_renames_sample": [],
   "quality_indicators": {
-    "allowed_warn_rows": 44,
-    "expected_missing_primary_isin": 634,
-    "missing_etf_category": 87,
-    "missing_stock_sector": 558,
-    "source_gap_rows": 10779
+    "allowed_warn_rows": 46,
+    "expected_missing_primary_isin": 661,
+    "missing_etf_category": 154,
+    "missing_stock_sector": 559,
+    "source_gap_rows": 10818
   },
   "quality_regressions": [
     {
-      "current": 87,
-      "delta": 21,
+      "current": 10818,
+      "delta": 39,
+      "metric": "source_gap_rows",
+      "previous": 10779
+    },
+    {
+      "current": 661,
+      "delta": 27,
+      "metric": "expected_missing_primary_isin",
+      "previous": 634
+    },
+    {
+      "current": 559,
+      "delta": 1,
+      "metric": "missing_stock_sector",
+      "previous": 558
+    },
+    {
+      "current": 154,
+      "delta": 67,
       "metric": "missing_etf_category",
-      "previous": 66
+      "previous": 87
     }
   ],
   "rename_triage_apply_status_source_totals": {
-    "available": 23
+    "available": 22
   },
-  "rename_triage_count": 23,
+  "rename_triage_count": 22,
   "rename_triage_fallback": false,
   "rename_triage_source_totals": {
-    "symbol_changes_review": 23
+    "symbol_changes_review": 22
   },
   "stale_threshold_days": 45.0,
-  "staleness_days": 0.1
+  "staleness_days": 0.4
 }

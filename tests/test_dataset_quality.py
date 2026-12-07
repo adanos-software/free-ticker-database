@@ -2787,6 +2787,70 @@ def test_unique_name_isin_skips_same_exchange_share_class_sibling():
     assert usd_unit == ""
 
 
+def test_unique_name_isin_skips_suffixed_share_class_sibling_without_base_line():
+    """DPAY.U's reviewed ISIN must not be copied to DPAY.V when DPAY itself is absent."""
+    from scripts.rebuild_dataset import (
+        build_unique_name_isin_fallbacks,
+        same_ticker_name_isins,
+        unique_name_isin_for_row,
+    )
+
+    rows = [
+        {
+            "ticker": "DPAY.U",
+            "name": "Dynamic Premium Yield PLUS Fund",
+            "exchange": "TSX",
+            "asset_type": "ETF",
+            "isin": "CA26800A3029",
+        },
+        {
+            "ticker": "DPAY.V",
+            "name": "Dynamic Premium Yield PLUS Fund",
+            "exchange": "TSX",
+            "asset_type": "ETF",
+            "isin": "",
+        },
+    ]
+    fallbacks = build_unique_name_isin_fallbacks(rows)
+    ticker_isins = same_ticker_name_isins(rows)
+    assert fallbacks[("dynamicpremiumyieldplusfund", "ETF")] == "CA26800A3029"
+    assert (
+        unique_name_isin_for_row(rows[1], fallbacks, ticker_isins, unique_name_source_rows=rows)
+        == ""
+    )
+
+
+def test_unique_name_isin_still_copies_between_unrelated_tickers_on_other_exchange():
+    from scripts.rebuild_dataset import (
+        build_unique_name_isin_fallbacks,
+        same_ticker_name_isins,
+        unique_name_isin_for_row,
+    )
+
+    rows = [
+        {
+            "ticker": "ABC.U",
+            "name": "Example Income Fund",
+            "exchange": "TSX",
+            "asset_type": "ETF",
+            "isin": "CA2207981028",
+        },
+        {
+            "ticker": "XYZ.V",
+            "name": "Example Income Fund",
+            "exchange": "TSX",
+            "asset_type": "ETF",
+            "isin": "",
+        },
+    ]
+    fallbacks = build_unique_name_isin_fallbacks(rows)
+    ticker_isins = same_ticker_name_isins(rows)
+    assert (
+        unique_name_isin_for_row(rows[1], fallbacks, ticker_isins, unique_name_source_rows=rows)
+        == "CA2207981028"
+    )
+
+
 def test_cleaned_rows_tsx_share_class_sibling_isin_stable_under_second_rebuild(monkeypatch, tmp_path):
     """Reviewed ISIN on ROSY must not propagate to ROSY.U on a later rebuild pass."""
     from scripts import rebuild_dataset

@@ -1,6 +1,6 @@
 # ISIN Identity Collision Review Queue
 
-Generated: `2026-12-07T08:24:58Z`
+Generated: `2026-12-07T19:39:24Z`
 
 Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by distinct issuer names (a provable anomaly) and applies no ISIN, country, or name change without official listing-keyed evidence.
 
@@ -8,11 +8,11 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 
 | Metric | Value |
 | --- | ---: |
-| Collision groups | 119 |
-| Listings involved | 347 |
-| Ticker-collision groups | 29 |
+| Collision groups | 118 |
+| Listings involved | 345 |
+| Ticker-collision groups | 28 |
 | Open groups | 16 |
-| Closed same-issuer reviewed | 103 |
+| Closed same-issuer reviewed | 102 |
 | Direct identifier apply allowed rows | 0 |
 
 ## Decision Candidates
@@ -20,7 +20,7 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 | Decision candidate | Groups |
 | --- | ---: |
 | isin_shared_by_distinct_issuers | 90 |
-| ticker_collision_isin_misassignment_suspected | 29 |
+| ticker_collision_isin_misassignment_suspected | 28 |
 
 ## Next Review Batches
 
@@ -40,12 +40,12 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 | isin_shared_by_distinct_issuers | Canada | 3 |
 | isin_shared_by_distinct_issuers | China | 3 |
 | isin_shared_by_distinct_issuers | Italy | 3 |
-| ticker_collision_isin_misassignment_suspected | India | 3 |
 | isin_shared_by_distinct_issuers | Bermuda | 2 |
 | isin_shared_by_distinct_issuers | Israel | 2 |
 | isin_shared_by_distinct_issuers | Japan | 2 |
 | isin_shared_by_distinct_issuers | Mexico | 2 |
 | ticker_collision_isin_misassignment_suspected | Canada | 2 |
+| ticker_collision_isin_misassignment_suspected | India | 2 |
 | ticker_collision_isin_misassignment_suspected | United Kingdom | 2 |
 | isin_shared_by_distinct_issuers | Belgium | 1 |
 | isin_shared_by_distinct_issuers | Denmark | 1 |
