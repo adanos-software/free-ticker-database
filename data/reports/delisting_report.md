@@ -1,13 +1,13 @@
 # Delisting-candidate report
 
-Generated: 2026-11-30T20:31:07Z
+Generated: 2026-12-07T18:20:19Z
 
 **delisting_detected: True**
 
 Markets checked: US, ASX, NSE_IN, US_NASDAQ_DELETES
 Markets skipped: TSE (fetch failed: XLRDError); BSE_IN (fetch failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0))
 
-Candidates: 282 (delisted=2, suspended=0, master_absent=280)
+Candidates: 296 (delisted=2, suspended=0, master_absent=294)
 
 Detection only — verify each (delisting vs rename vs SME/suspended) and apply via the override/verify pipeline. BSE ListofScripData Delisted rows are drop-ready; Nasdaq Trader Delete rows require manual corporate-action review; `master_absent` need rename-vs-delisting verification; `suspended` are kept by policy (can resume).
 
@@ -41,6 +41,7 @@ Detection only — verify each (delisting vs rename vs SME/suspended) and apply 
 | ASX | HMX | master_absent | HAMMER METALS LIMITED | AU000000HMX5 |
 | ASX | HNG | master_absent | Hancock & Gore Ltd | AU000000HNG8 |
 | ASX | HRZ | master_absent | HORIZON MINERALS LIMITED | AU0000053373 |
+| ASX | HTM | master_absent | HIGH-TECH METALS LTD | AU0000250573 |
 | ASX | IR1 | master_absent | IRIS METALS LIMITED | AU0000166134 |
 | ASX | IRX | master_absent | Inhalerx Ltd | AU0000179475 |
 | ASX | JAY | master_absent | JAYRIDE GROUP LIMITED | AU000000JAY4 |
@@ -59,6 +60,7 @@ Detection only — verify each (delisting vs rename vs SME/suspended) and apply 
 | ASX | PNM | master_absent | PACIFIC NICKEL MINES LIMITED | AU0000123010 |
 | ASX | PVW | master_absent | PVW Resources Ltd | AU0000135188 |
 | ASX | QOR | master_absent | QORIA LIMITED | AU0000278491 |
+| ASX | R8R | master_absent | REGENER8 RESOURCES NL | AU0000222887 |
 | ASX | RA2 | master_absent | RESIMAC PREMIER SERIES 2020-1 |  |
 | ASX | RIL | master_absent | REDIVIUM LIMITED | AU0000310211 |
 | ASX | SHP | master_absent | South HARZ Potash Ltd | AU0000151680 |
@@ -97,14 +99,15 @@ Detection only — verify each (delisting vs rename vs SME/suspended) and apply 
 | NASDAQ | COLA | master_absent | Columbus Acquisition Corp Ordinary Share | KYG2295P1072 |
 | NASDAQ | CPRX | master_absent | Catalyst Pharmaceuticals Inc | US14888U1016 |
 | NASDAQ | CREG | master_absent | Smart Powerr Corp | US1689133098 |
+| NASDAQ | CRMT | master_absent | Americas Car-Mart Inc | US03062T1051 |
 | NASDAQ | CRNX | master_absent | Crinetics Pharmaceuticals Inc | US22663K1079 |
 | NASDAQ | CULL | master_absent | Cullman Bancorp Inc. | US2301531081 |
 | NASDAQ | DEVS | master_absent | DevvStream Corp. Common Stock | CA25189R1001 |
 | NASDAQ | DRCT | master_absent | Direct Digital Holdings Inc | US25461T3032 |
+| NASDAQ | DSGR | master_absent | Distribution Solutions Group Inc | US5207761058 |
 | NASDAQ | DVLT | master_absent | Datavault AI Inc. | US86633R6099 |
 | NASDAQ | DYNC | master_absent | Dynamix Corporation - Class A Ordinary S | KYG2949D1126 |
 | NASDAQ | EA | master_absent | Electronic Arts Inc | US2855121099 |
-| NASDAQ | EBMT | master_absent | Eagle Bancorp Montana Inc | US26942G1004 |
 | NASDAQ | ELSE | master_absent | Electro-Sensors Inc | US2852331022 |
 | NASDAQ | EMPG | master_absent | Empro Group Inc. Ordinary shares | KYG3041J1067 |
 | NASDAQ | ESPR | master_absent | Esperion Therapeutics Inc | US29664W1053 |
@@ -117,6 +120,7 @@ Detection only — verify each (delisting vs rename vs SME/suspended) and apply 
 | NASDAQ | FLZH | master_absent | Flash Sports & Media Holdings, Inc. | US91704K3014 |
 | NASDAQ | FNGR | master_absent | FingerMotion Inc | US31788K1088 |
 | NASDAQ | FSEA | master_absent | First Seacoast Bancorp | US33631F1049 |
+| NASDAQ | FTHM | delisted | Fathom Holdings Inc | US31189V1098 |
 | NASDAQ | FTRK | master_absent | FAST TRACK GROUP | KYG333801093 |
 | NASDAQ | GAMB | master_absent | Grandstand Limited | JE00BL970N11 |
 | NASDAQ | GBNY | master_absent | Generations Bancorp NY Inc | US37149G1085 |
@@ -131,6 +135,7 @@ Detection only — verify each (delisting vs rename vs SME/suspended) and apply 
 | NASDAQ | INDV | master_absent | Indivior PLC Ordinary Shares | GB00BN4HT335 |
 | NASDAQ | INM | master_absent | InMed Pharmaceuticals Inc | CA4576377002 |
 | NASDAQ | IPFX | master_absent | Inflection Point Acquisition Corp. VI | KYG4790S1075 |
+| NASDAQ | IPXG | master_absent | Inflection Point Acquisition Corp. VII | KYG2296M1033 |
 | NASDAQ | ITRM | master_absent | Iterum Therapeutics PLC | IE000TTOOBX0 |
 | NASDAQ | KPTI | master_absent | Karyopharm Therapeutics Inc | US48576U2050 |
 | NASDAQ | KVAC | master_absent | Keen Vision Acquisition Corporation Ordi | VGG524431191 |
@@ -140,7 +145,6 @@ Detection only — verify each (delisting vs rename vs SME/suspended) and apply 
 | NASDAQ | LNAI | master_absent | Lunai Bioworks Inc. | US29350E3027 |
 | NASDAQ | LPRO | master_absent | Open Lending Corp | US68373J1043 |
 | NASDAQ | LYRA | master_absent | Lyra Therapeutics Inc | US55234L1052 |
-| NASDAQ | MACI | master_absent | Melar Acquisition Corp. I Class A Ordina | KYG6004G1001 |
 | NASDAQ | MAMK | master_absent | MaxsMaking Inc. Class A Ordinary Shares | VGG6053R1064 |
 | NASDAQ | MAPS | master_absent | WM Technology Inc | US92971A1097 |
 | NASDAQ | MAXN | master_absent | Maxeon Solar Technologies Ltd | SGXZ57724486 |
@@ -166,12 +170,12 @@ Detection only — verify each (delisting vs rename vs SME/suspended) and apply 
 | NASDAQ | ORIS | master_absent | Oriental Rise Holdings Limited Ordinary  | KYG6781A1105 |
 | NASDAQ | OSRH | master_absent | OSR Holdings Inc | US68840D1028 |
 | NASDAQ | PAIYY | master_absent | Aesthetic Medical International Holdings | US00809M1045 |
-| NASDAQ | PASG | master_absent | Passage Bio Inc | US7027122099 |
 | NASDAQ | PCRX | master_absent | Pacira BioSciences, Inc. | US6951271005 |
 | NASDAQ | PIRBF | master_absent | Piraeus Bank S.A. | GRS831003009 |
 | NASDAQ | PLCE | master_absent | Children’s Place Inc | US1689051076 |
 | NASDAQ | PLTS | master_absent | Platinum Analytics Cayman Limited Class  | KYG712641086 |
 | NASDAQ | PSKY | master_absent | Paramount Skydance Corporation Class B C | US69932A2042 |
+| NASDAQ | PSNL | master_absent | Personalis Inc | US71535D1063 |
 | NASDAQ | PTNM | master_absent | Pitanium Ltd | VGG7111A1012 |
 | NASDAQ | QETA | master_absent | Quetta Acquisition Corporation Common St | US74841A1051 |
 | NASDAQ | QMMM | master_absent | QMMM Holdings Limited Ordinary Shares | KYG7309R1149 |
@@ -180,7 +184,6 @@ Detection only — verify each (delisting vs rename vs SME/suspended) and apply 
 | NASDAQ | QVCAQ | master_absent | QVC Group Inc | US74915M6057 |
 | NASDAQ | REE | master_absent | Ree Automotive Holding Inc | IL0011786154 |
 | NASDAQ | RITR | master_absent | Reitar Logtech Holdings Limited Ordinary | KYG7486B1225 |
-| NASDAQ | RLYB | master_absent | Rallybio Corp | US75120L2097 |
 | NASDAQ | ROKU | master_absent | Roku Inc | US77543R1023 |
 | NASDAQ | RVPH | master_absent | Reviva Pharmaceuticals Holdings Inc. | US76152G2093 |
 | NASDAQ | SAFX | master_absent | XCF Global, Inc. Class A Common Stock | US98400U1034 |
@@ -191,6 +194,7 @@ Detection only — verify each (delisting vs rename vs SME/suspended) and apply 
 | NASDAQ | SGRP | master_absent | SPAR Group Inc | US7849331035 |
 | NASDAQ | SHFS | master_absent | SHF Holdings Inc | US8244303009 |
 | NASDAQ | SKYT | master_absent | Skywater Technology Inc | US83089J1088 |
+| NASDAQ | SLE | master_absent | Super League Enterprise Inc. | US86804F3010 |
 | NASDAQ | SLP | master_absent | Simulations Plus Inc | US8292141053 |
 | NASDAQ | SNBR | master_absent | Sleep Number Corp | US83125X1037 |
 | NASDAQ | SNYR | master_absent | Synergy CHC Corp. Common Stock | US87165D2080 |
@@ -202,15 +206,11 @@ Detection only — verify each (delisting vs rename vs SME/suspended) and apply 
 | NASDAQ | TBPH | master_absent | Theravance Biopharma Inc | KYG8807B1068 |
 | NASDAQ | TBRG | master_absent | TruBridge Inc. | US2053061030 |
 | NASDAQ | TCBI | master_absent | Texas Capital Bancshares Inc | US88224Q1076 |
+| NASDAQ | TECH | master_absent | Bio-Techne Corp | US09073M1045 |
+| NASDAQ | TGL | master_absent | Treasure Global Inc. | US89458T4031 |
 | NASDAQ | TIRX | master_absent | Tian Ruixiang Holdings Ltd | KYG8884K1444 |
 | NASDAQ | TWNP | master_absent | Twin Hospitality Group Inc. | US9016431069 |
 | NASDAQ | UHGWW | master_absent | United Homes Group Inc. | US91060H1086 |
 | NASDAQ | UOKA | master_absent | MDJM Ltd | KYG592901253 |
 | NASDAQ | VACH | master_absent | Voyager Acquisition Corp |  |
-| NASDAQ | VRME | master_absent | VerifyMe Inc | US92346X2062 |
-| NASDAQ | VSEE | master_absent | VSee Health, Inc. | US92919Y1029 |
-| NASDAQ | VSTD | master_absent | Vestand Inc. | US98740Y3027 |
-| NASDAQ | VVOS | master_absent | Vivos Therapeutics Inc | US92859E2072 |
-| NASDAQ | VXRT | master_absent | Vaxart Inc | US92243A2006 |
-| NASDAQ | WALD | master_absent | Waldencast Acquisition Corp | KYG9460C1006 |
-| … | … | … | (+82 more) | |
+| … | … | … | (+96 more) | |
