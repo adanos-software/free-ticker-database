@@ -557,7 +557,7 @@
       "etf_missing_count": 0,
       "exchange": "NSE_IN",
       "field": "missing_sector_stock",
-      "missing_count": 49,
+      "missing_count": 50,
       "notes": "Source research needed before applying.",
       "official_source_count": 1,
       "priority_bucket": "ranked_by_missing_count",
@@ -566,7 +566,7 @@
       "reference_scopes": "exchange_directory",
       "review_needed": true,
       "script": "scripts/fetch_exchange_masterfiles.py; scripts/backfill_financedatabase_metadata.py",
-      "stock_missing_count": 49,
+      "stock_missing_count": 50,
       "target_field": "stock_sector",
       "venue_status": "official_full"
     },
@@ -724,6 +724,25 @@
     },
     {
       "asset_type": "Stock",
+      "confidence_policy": "Accept only canonical stock sectors after source-specific normalization and issuer/name gates.",
+      "etf_missing_count": 0,
+      "exchange": "SGX",
+      "field": "missing_sector_stock",
+      "missing_count": 7,
+      "notes": "Source research needed before applying.",
+      "official_source_count": 1,
+      "priority_bucket": "ranked_by_missing_count",
+      "priority_rank": 13,
+      "recommended_source": "Official industry classification or reviewed FinanceDatabase sector fallback.",
+      "reference_scopes": "exchange_directory",
+      "review_needed": true,
+      "script": "scripts/fetch_exchange_masterfiles.py; scripts/backfill_financedatabase_metadata.py",
+      "stock_missing_count": 7,
+      "target_field": "stock_sector",
+      "venue_status": "official_full"
+    },
+    {
+      "asset_type": "Stock",
       "confidence_policy": "Official classifications can be normalized directly; secondary sectors require exchange/name gates and audit output.",
       "etf_missing_count": 0,
       "exchange": "ASX",
@@ -732,7 +751,7 @@
       "notes": "Venue-specific taxonomy mapping may be needed.",
       "official_source_count": 2,
       "priority_bucket": "ranked_by_missing_count",
-      "priority_rank": 13,
+      "priority_rank": 14,
       "recommended_source": "Official exchange industry classifications first; FinanceDatabase as reviewed fallback.",
       "reference_scopes": "listed_companies_subset",
       "review_needed": true,
@@ -751,28 +770,9 @@
       "notes": "Source research needed before applying.",
       "official_source_count": 3,
       "priority_bucket": "ranked_by_missing_count",
-      "priority_rank": 14,
-      "recommended_source": "Official industry classification or reviewed FinanceDatabase sector fallback.",
-      "reference_scopes": "corporate_action_daily_list|exchange_directory",
-      "review_needed": true,
-      "script": "scripts/fetch_exchange_masterfiles.py; scripts/backfill_financedatabase_metadata.py",
-      "stock_missing_count": 6,
-      "target_field": "stock_sector",
-      "venue_status": "official_full"
-    },
-    {
-      "asset_type": "Stock",
-      "confidence_policy": "Accept only canonical stock sectors after source-specific normalization and issuer/name gates.",
-      "etf_missing_count": 0,
-      "exchange": "SGX",
-      "field": "missing_sector_stock",
-      "missing_count": 6,
-      "notes": "Source research needed before applying.",
-      "official_source_count": 1,
-      "priority_bucket": "ranked_by_missing_count",
       "priority_rank": 15,
       "recommended_source": "Official industry classification or reviewed FinanceDatabase sector fallback.",
-      "reference_scopes": "exchange_directory",
+      "reference_scopes": "corporate_action_daily_list|exchange_directory",
       "review_needed": true,
       "script": "scripts/fetch_exchange_masterfiles.py; scripts/backfill_financedatabase_metadata.py",
       "stock_missing_count": 6,
@@ -1321,9 +1321,9 @@
     "field_totals": {
       "missing_etf_category": 145,
       "missing_isin_primary": 660,
-      "missing_sector_stock": 575
+      "missing_sector_stock": 577
     },
-    "generated_at": "2026-12-07T19:40:47Z",
+    "generated_at": "2026-12-07T20:29:00Z",
     "legacy_primary_ticker_collision_rows": 4840,
     "model_notes": {
       "listing_key_first": "The core security model is now listing_key-first. Global ticker uniqueness only remains as a compatibility constraint in tickers.csv.",
@@ -1576,13 +1576,13 @@
         "etf_missing_count": 0,
         "exchange": "NSE_IN",
         "field": "missing_sector_stock",
-        "missing_count": 49,
+        "missing_count": 50,
         "official_source_count": 1,
         "recommended_source": "Official industry classification or reviewed FinanceDatabase sector fallback.",
         "review_needed": true,
         "safe_action": "candidate_for_official_followup",
         "script": "scripts/fetch_exchange_masterfiles.py; scripts/backfill_financedatabase_metadata.py",
-        "stock_missing_count": 49,
+        "stock_missing_count": 50,
         "target_field": "stock_sector",
         "venue_status": "official_full",
         "why_next": "highest remaining missing-count workflow"
@@ -1605,7 +1605,7 @@
         "why_next": "highest remaining missing-count workflow"
       }
     ],
-    "official_masterfile_collisions": 11792,
+    "official_masterfile_collisions": 11790,
     "rows": 69
   }
 }

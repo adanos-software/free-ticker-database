@@ -1,24 +1,24 @@
 # Entry Quality Report
 
-Generated at: `2026-12-07T19:39:23Z`
+Generated at: `2026-12-07T20:28:45Z`
 
 ## Status Counts
 
 | Status | Rows |
 |---|---:|
 | notice | 14 |
-| pass | 86,926 |
-| source_gap | 10,814 |
+| pass | 86,923 |
+| source_gap | 10,819 |
 | warn | 47 |
 
 ## Issue Counts
 
 | Issue | Rows |
 |---|---:|
-| official_reference_gap | 6,543 |
+| official_reference_gap | 6,546 |
 | venue_missing_official_source | 3,287 |
 | expected_missing_primary_isin | 660 |
-| missing_stock_sector | 552 |
+| missing_stock_sector | 554 |
 | missing_etf_category | 154 |
 | official_name_mismatch | 24 |
 | official_isin_mismatch | 23 |
@@ -46,8 +46,8 @@ Generated at: `2026-12-07T19:39:23Z`
 | TSXV | 1,279 | 0 | 139 | 4 | 0 |
 | NYSE ARCA | 2,545 | 2 | 134 | 1 | 0 |
 | HKEX | 3,149 | 0 | 128 | 2 | 0 |
-| NYSE | 1,926 | 0 | 100 | 0 | 0 |
-| NSE_IN | 3,464 | 0 | 94 | 0 | 0 |
+| NYSE | 1,926 | 0 | 101 | 0 | 0 |
+| NSE_IN | 3,464 | 0 | 95 | 0 | 0 |
 | TASE | 711 | 0 | 90 | 0 | 0 |
 
 ## Notes

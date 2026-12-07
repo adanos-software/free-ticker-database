@@ -1623,6 +1623,7 @@ TFC-PO,NASDAQ,0.96,"Yahoo Finance resolves this symbol to NYSE rather than the c
 TFC-PR,NASDAQ,0.96,"Yahoo Finance resolves this symbol to NYSE rather than the current exchange, indicating the current listing is stale."
 TFINP,NASDAQ,0.98,Official US exchange directory does not list this stale non-common or bankruptcy line as an active common equity.
 TFSA,NYSE,0.95,OpenFIGI securityType=Preferred Stock; not common stock (CEF/unit/right/preferred/baby-bond) -> out of Stock scope
+TGL,NASDAQ,0.99,Detected official Nasdaq directory ticker change NASDAQ::TGL to NASDAQ::TSGB; exact evidence is recorded in listing_transitions.csv.
 TGNA,NYSE,0.95,"US delisting-staleness audit 2026-06-19: acquired (absent from current NASDAQ Trader master, web+adversarial verified)"
 TGRO,OTC,0.99,Official TMX ETF references show TGRO as an active TSX ETF while the current OTC row is the weaker conflicting listing in the current one-ticker core model.
 THAR,NASDAQ,0.96,"Nasdaq Trader no longer lists THAR, lists CNTN active on Nasdaq, and both stale/current dataset rows carry ISIN US4327053090 for Canton Strategic Holdings; drop stale pre-change symbol."
