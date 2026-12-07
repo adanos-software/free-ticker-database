@@ -1,24 +1,24 @@
 {
-  "built_at": "2026-12-07T08:25:54Z",
+  "built_at": "2026-12-07T20:22:20Z",
   "drift_detected": true,
-  "generated_at": "2026-12-07T18:20:26Z",
+  "generated_at": "2026-12-07T20:54:07Z",
   "manual_review_count": 22,
   "manual_review_report": "data/reports/pending_renames_manual_review.md",
   "manual_review_sample": [
     {
-      "apply_status": "manual_official_successor_name_mismatch",
+      "apply_status": "manual_non_us_or_unscoped_source",
       "apply_status_source": "available",
-      "blocker_reason": "Do not rename until official listing-keyed evidence proves old inactive and new active for the same issuer.",
-      "effective_date": "2026-11-25",
-      "exchange_scope_status": "matches_within_source_scope",
-      "match_status": "old_symbol_present_new_symbol_missing",
-      "new_company_name": "Blueflare Inc",
+      "blocker_reason": "blocked: secondary feed scope is OTC, but old symbol matches dataset listing(s) outside that scope: ASX::SST|FSX::SST|NYSE::SST|SET::SST|XSTU::SST",
+      "effective_date": "2026-12-04",
+      "exchange_scope_status": "global_symbol_collision_outside_source_scope",
+      "match_status": "symbol_present_only_outside_source_scope",
+      "new_company_name": "System1 Inc",
       "new_listing_keys": "",
-      "new_symbol": "BFLR",
-      "old_listing_keys": "NASDAQ::FNGR",
-      "old_symbol": "FNGR",
-      "source_exchange_hint": "US_LISTED",
-      "symbol_change_workflow_queue": "review_verified_rename_or_delisting",
+      "new_symbol": "SSTO",
+      "old_listing_keys": "ASX::SST|FSX::SST|NYSE::SST|SET::SST|XSTU::SST",
+      "old_symbol": "SST",
+      "source_exchange_hint": "OTC",
+      "symbol_change_workflow_queue": "blocked_out_of_scope_symbol_collision",
       "triage_source": "symbol_changes_review",
       "triage_status": "blocked_or_manual"
     },
@@ -822,13 +822,13 @@
       "official_recall_target": false
     },
     "NASDAQ": {
-      "collision_adjusted_recall_missing": 971,
+      "collision_adjusted_recall_missing": 973,
       "collision_adjusted_recall_pass": false,
-      "collision_adjusted_recall_pct": 82.56,
-      "official_recall_exception": "below_99_5_active_official_masterfile_recall;missing_or_collision_hidden=1029;symbol_collisions=58",
-      "official_recall_missing": 1029,
+      "collision_adjusted_recall_pct": 82.52,
+      "official_recall_exception": "below_99_5_active_official_masterfile_recall;missing_or_collision_hidden=1031;symbol_collisions=58",
+      "official_recall_missing": 1031,
       "official_recall_pass": false,
-      "official_recall_pct": 81.71,
+      "official_recall_pct": 81.67,
       "official_recall_target": true
     },
     "NEO": {
@@ -884,11 +884,11 @@
     "NYSE": {
       "collision_adjusted_recall_missing": 1305,
       "collision_adjusted_recall_pass": false,
-      "collision_adjusted_recall_pct": 59.92,
-      "official_recall_exception": "below_99_5_active_official_masterfile_recall;missing_or_collision_hidden=1871;symbol_collisions=566",
-      "official_recall_missing": 1871,
+      "collision_adjusted_recall_pct": 59.91,
+      "official_recall_exception": "below_99_5_active_official_masterfile_recall;missing_or_collision_hidden=1872;symbol_collisions=567",
+      "official_recall_missing": 1872,
       "official_recall_pass": false,
-      "official_recall_pct": 51.05,
+      "official_recall_pct": 51.02,
       "official_recall_target": true
     },
     "NYSE ARCA": {
@@ -1264,111 +1264,37 @@
   },
   "official_recall_regressions": [
     {
-      "current": 488,
-      "delta": 1,
-      "exchange": "B3",
-      "metric": "official_recall_missing",
-      "previous": 487
-    },
-    {
-      "current": 488,
-      "delta": 1,
-      "exchange": "B3",
-      "metric": "collision_adjusted_recall_missing",
-      "previous": 487
-    },
-    {
-      "current": 713,
+      "current": 1031,
       "delta": 2,
-      "exchange": "Euronext",
+      "exchange": "NASDAQ",
       "metric": "official_recall_missing",
-      "previous": 711
+      "previous": 1029
     },
     {
-      "current": 340,
-      "delta": 1,
-      "exchange": "Euronext",
-      "metric": "collision_adjusted_recall_missing",
-      "previous": 339
-    },
-    {
-      "current": 10469,
-      "delta": 45,
-      "exchange": "FSX",
-      "metric": "official_recall_missing",
-      "previous": 10424
-    },
-    {
-      "current": 5988,
-      "delta": 28,
-      "exchange": "FSX",
-      "metric": "collision_adjusted_recall_missing",
-      "previous": 5960
-    },
-    {
-      "current": 3501,
-      "delta": 1,
-      "exchange": "LSE",
-      "metric": "collision_adjusted_recall_missing",
-      "previous": 3500
-    },
-    {
-      "current": 27,
-      "delta": 1,
-      "exchange": "TXSE",
-      "metric": "official_recall_missing",
-      "previous": 26
-    },
-    {
-      "current": 11,
-      "delta": 1,
-      "exchange": "TXSE",
-      "metric": "collision_adjusted_recall_missing",
-      "previous": 10
-    },
-    {
-      "current": 252,
+      "current": 973,
       "delta": 2,
-      "exchange": "XETRA",
+      "exchange": "NASDAQ",
+      "metric": "collision_adjusted_recall_missing",
+      "previous": 971
+    },
+    {
+      "current": 1872,
+      "delta": 1,
+      "exchange": "NYSE",
       "metric": "official_recall_missing",
-      "previous": 250
+      "previous": 1871
     }
   ],
   "pending_renames_count": 0,
   "pending_renames_sample": [],
   "quality_indicators": {
-    "allowed_warn_rows": 46,
-    "expected_missing_primary_isin": 661,
-    "missing_etf_category": 154,
-    "missing_stock_sector": 559,
-    "source_gap_rows": 10818
+    "allowed_warn_rows": 48,
+    "expected_missing_primary_isin": 649,
+    "missing_etf_category": 145,
+    "missing_stock_sector": 549,
+    "source_gap_rows": 10801
   },
-  "quality_regressions": [
-    {
-      "current": 10818,
-      "delta": 39,
-      "metric": "source_gap_rows",
-      "previous": 10779
-    },
-    {
-      "current": 661,
-      "delta": 27,
-      "metric": "expected_missing_primary_isin",
-      "previous": 634
-    },
-    {
-      "current": 559,
-      "delta": 1,
-      "metric": "missing_stock_sector",
-      "previous": 558
-    },
-    {
-      "current": 154,
-      "delta": 67,
-      "metric": "missing_etf_category",
-      "previous": 87
-    }
-  ],
+  "quality_regressions": [],
   "rename_triage_apply_status_source_totals": {
     "available": 22
   },
@@ -1378,5 +1304,5 @@
     "symbol_changes_review": 22
   },
   "stale_threshold_days": 45.0,
-  "staleness_days": 0.4
+  "staleness_days": 0.0
 }
