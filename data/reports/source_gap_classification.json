@@ -1,12 +1,12 @@
 {
   "summary": {
-    "generated_at": "2026-12-07T14:49:23Z",
-    "rows": 7922,
+    "generated_at": "2026-12-07T19:11:02Z",
+    "rows": 7924,
     "field_totals": {
       "missing_etf_category": 145,
       "missing_isin_primary": 660,
-      "missing_sector_stock": 574,
-      "official_reference_gap": 6543
+      "missing_sector_stock": 575,
+      "official_reference_gap": 6544
     },
     "class_totals": {
       "adr_cdr_or_depositary_identifier_gap": 8,
@@ -25,9 +25,9 @@
       "official_identifier_not_exposed_source_gap": 133,
       "official_identifier_reference_unmatched_gap": 14,
       "official_identifier_source_gap": 1,
-      "official_industry_taxonomy_unavailable_gap": 409,
+      "official_industry_taxonomy_unavailable_gap": 410,
       "official_product_taxonomy_unavailable_gap": 92,
-      "official_reference_symbol_collision_gap": 1201,
+      "official_reference_symbol_collision_gap": 1202,
       "official_reference_unmatched_source_gap": 5342,
       "otc_sector_source_gap": 87,
       "shell_or_cpc_sector_gap": 7
@@ -50,10 +50,10 @@
       "missing_sector_stock:adr_cdr_or_depositary_sector_gap": 5,
       "missing_sector_stock:exchange_industry_source_gap": 34,
       "missing_sector_stock:fundlike_stock_sector_gap": 32,
-      "missing_sector_stock:official_industry_taxonomy_unavailable_gap": 409,
+      "missing_sector_stock:official_industry_taxonomy_unavailable_gap": 410,
       "missing_sector_stock:otc_sector_source_gap": 87,
       "missing_sector_stock:shell_or_cpc_sector_gap": 7,
-      "official_reference_gap:official_reference_symbol_collision_gap": 1201,
+      "official_reference_gap:official_reference_symbol_collision_gap": 1202,
       "official_reference_gap:official_reference_unmatched_source_gap": 5342
     },
     "top_exchanges_by_field": {
@@ -159,11 +159,11 @@
           "rows": 26
         },
         {
-          "exchange": "CSE_LK",
-          "rows": 19
+          "exchange": "NASDAQ",
+          "rows": 20
         },
         {
-          "exchange": "NASDAQ",
+          "exchange": "CSE_LK",
           "rows": 19
         },
         {
@@ -202,7 +202,7 @@
         },
         {
           "exchange": "NASDAQ",
-          "rows": 179
+          "rows": 180
         },
         {
           "exchange": "AMS",
@@ -20107,6 +20107,23 @@
       "recommended_next_source": "Implemented official venue source layer; residual row needs a stronger official taxonomy/detail source.",
       "source_gate": "Keep stock_sector blank until an official taxonomy source exposes a canonical mappable industry value.",
       "source_gap_context": "listing_key=NASDAQ::BBTX;exchange=NASDAQ;ticker=BBTX;asset_type=Stock;field=missing_sector_stock;target_field=stock_sector",
+      "classification_context": "gap_class=official_industry_taxonomy_unavailable_gap;review_needed=true;confidence_policy_present=true;name_present=true",
+      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=stock_sector;gap_class=official_industry_taxonomy_unavailable_gap"
+    },
+    {
+      "field": "missing_sector_stock",
+      "target_field": "stock_sector",
+      "listing_key": "NASDAQ::BFLR",
+      "ticker": "BFLR",
+      "exchange": "NASDAQ",
+      "asset_type": "Stock",
+      "name": "BlueFlare, Inc. - Common Stock",
+      "gap_class": "official_industry_taxonomy_unavailable_gap",
+      "review_needed": "true",
+      "confidence_policy": "An implemented official venue source already covers the listing, but the residual row has no canonical stock-sector value exposed or safely mappable; keep blank until a stronger official taxonomy source appears.",
+      "recommended_next_source": "Implemented official venue source layer; residual row needs a stronger official taxonomy/detail source.",
+      "source_gate": "Keep stock_sector blank until an official taxonomy source exposes a canonical mappable industry value.",
+      "source_gap_context": "listing_key=NASDAQ::BFLR;exchange=NASDAQ;ticker=BFLR;asset_type=Stock;field=missing_sector_stock;target_field=stock_sector",
       "classification_context": "gap_class=official_industry_taxonomy_unavailable_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=stock_sector;gap_class=official_industry_taxonomy_unavailable_gap"
     },
@@ -59275,6 +59292,23 @@
       "recommended_next_source": "Official exchange directory plus listing-key review for the row's exchange/security.",
       "source_gate": "Do not close the gap from a same-symbol match on another exchange; require exact exchange/symbol/name/identifier evidence.",
       "source_gap_context": "listing_key=NASDAQ::CIZN;exchange=NASDAQ;ticker=CIZN;asset_type=Stock;field=official_reference_gap;target_field=official_reference",
+      "classification_context": "gap_class=official_reference_symbol_collision_gap;review_needed=true;confidence_policy_present=true;name_present=true",
+      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=official_reference;gap_class=official_reference_symbol_collision_gap"
+    },
+    {
+      "field": "official_reference_gap",
+      "target_field": "official_reference",
+      "listing_key": "NASDAQ::CMII",
+      "ticker": "CMII",
+      "exchange": "NASDAQ",
+      "asset_type": "Stock",
+      "name": "Columbus Circle Capital Corp II",
+      "gap_class": "official_reference_symbol_collision_gap",
+      "review_needed": "true",
+      "confidence_policy": "The ticker exists in official evidence for a different exchange or security; do not resolve by symbol alone. Require listing-keyed official evidence or keep the row as a documented collision-hidden gap.",
+      "recommended_next_source": "Official exchange directory plus listing-key review for the row's exchange/security.",
+      "source_gate": "Do not close the gap from a same-symbol match on another exchange; require exact exchange/symbol/name/identifier evidence.",
+      "source_gap_context": "listing_key=NASDAQ::CMII;exchange=NASDAQ;ticker=CMII;asset_type=Stock;field=official_reference_gap;target_field=official_reference",
       "classification_context": "gap_class=official_reference_symbol_collision_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=official_reference;gap_class=official_reference_symbol_collision_gap"
     },

@@ -1793,7 +1793,8 @@ def is_same_exchange_share_class_listing(
 
     TMX and other venues expose separate listings for currency/unit suffixes (.U, .V, ...).
     Those lines need listing-keyed identifier evidence; unique-name ISIN copies must not
-    bridge them from a sibling ticker on the same exchange.
+    bridge them from a sibling ticker on the same exchange, whether the donor is the
+    unsuffixed base ticker or another suffixed line of the same base.
     """
 
     exchange = row.get("exchange", "")
@@ -1812,6 +1813,12 @@ def is_same_exchange_share_class_listing(
         if not source_ticker or source_ticker == ticker:
             continue
         if ticker.startswith(f"{source_ticker}.") or source_ticker.startswith(f"{ticker}."):
+            return True
+        # Two suffixed lines of the same base (DPAY.U / DPAY.V) are siblings as
+        # well, even when the unsuffixed base line is not in the dataset.
+        if "." in ticker and "." in source_ticker and (
+            ticker.split(".", 1)[0] == source_ticker.split(".", 1)[0]
+        ):
             return True
     return False
 
