@@ -1,9 +1,9 @@
 # Masterfile Vanished Delisting Review
-- Generated at: `2026-12-07T20:41:42Z`
+- Generated at: `2026-12-07T23:50:18Z`
 - Policy: `feed_delisting_classifier_not_direct_deletion`
-- Vanished reference rows: `1288`
-- Rotation vanished rows: `30`
-- Backlog rows: `1258`
+- Vanished reference rows: `1271`
+- Rotation vanished rows: `3`
+- Backlog rows: `1268`
 - Still in database: `1268`
 - Applied drops: `0`
 
@@ -13,7 +13,7 @@
 |---|---:|
 | manual_nasdaq_delete_review_required | 2 |
 | manual_rename_vs_delisting_required | 1266 |
-| not_in_database | 20 |
+| not_in_database | 3 |
 
 ## Rows still in the database
 
@@ -667,14 +667,14 @@
 | HKEX | 83483 | hkex_securities_list | manual_rename_vs_delisting_required | backlog |
 | HKEX | 83489 | hkex_securities_list | manual_rename_vs_delisting_required | backlog |
 | ICE_IS | SIMINN | nasdaq_nordic_iceland_shares | manual_rename_vs_delisting_required | backlog |
-| IDX | BWPT | idx_company_profiles | manual_rename_vs_delisting_required | rotation |
+| IDX | BWPT | idx_company_profiles | manual_rename_vs_delisting_required | backlog |
 | IDX | COWL | idx_company_profiles | manual_rename_vs_delisting_required | backlog |
 | IDX | DUCK | idx_company_profiles | manual_rename_vs_delisting_required | backlog |
 | IDX | ENVY | idx_company_profiles | manual_rename_vs_delisting_required | backlog |
 | IDX | LMAS | idx_company_profiles | manual_rename_vs_delisting_required | backlog |
 | IDX | MABA | idx_company_profiles | manual_rename_vs_delisting_required | backlog |
 | IDX | PLAS | idx_company_profiles | manual_rename_vs_delisting_required | backlog |
-| IDX | PYFA | idx_company_profiles | manual_rename_vs_delisting_required | rotation |
+| IDX | PYFA | idx_company_profiles | manual_rename_vs_delisting_required | backlog |
 | IDX | SBAT | idx_company_profiles | manual_rename_vs_delisting_required | backlog |
 | IDX | SKYB | idx_company_profiles | manual_rename_vs_delisting_required | backlog |
 | IDX | SRIL | idx_company_profiles | manual_rename_vs_delisting_required | backlog |
@@ -691,7 +691,7 @@
 | KOSDAQ | 471050 | krx_listed_companies | manual_rename_vs_delisting_required | backlog |
 | KOSDAQ | 472220 | krx_listed_companies | manual_rename_vs_delisting_required | backlog |
 | KRX | 0040S0 | krx_etf_finder | manual_rename_vs_delisting_required | backlog |
-| KRX | 0117L0 | krx_etf_finder | manual_rename_vs_delisting_required | rotation |
+| KRX | 0117L0 | krx_etf_finder | manual_rename_vs_delisting_required | backlog |
 | KRX | 0122W0 | krx_etf_finder | manual_rename_vs_delisting_required | backlog |
 | KRX | 082640 | krx_listed_companies | manual_rename_vs_delisting_required | backlog |
 | KRX | 244660 | krx_etf_finder | manual_rename_vs_delisting_required | backlog |
@@ -702,7 +702,7 @@
 | KRX | 397420 | krx_etf_finder | manual_rename_vs_delisting_required | backlog |
 | KRX | 465620 | krx_etf_finder | manual_rename_vs_delisting_required | backlog |
 | KRX | 465780 | krx_etf_finder | manual_rename_vs_delisting_required | backlog |
-| KRX | 488980 | krx_etf_finder | manual_rename_vs_delisting_required | rotation |
+| KRX | 488980 | krx_etf_finder | manual_rename_vs_delisting_required | backlog |
 | KRX | 489010 | krx_etf_finder | manual_rename_vs_delisting_required | backlog |
 | LSE | 0A9B | lse_price_explorer | manual_rename_vs_delisting_required | backlog |
 | LSE | 0E3C | lse_price_explorer | manual_rename_vs_delisting_required | backlog |
@@ -730,7 +730,7 @@
 | LSE | VUL | lse_price_explorer | manual_rename_vs_delisting_required | backlog |
 | MSX | RCRI | muscat_securities_companies | manual_rename_vs_delisting_required | backlog |
 | MSX | RIUH | muscat_securities_companies | manual_rename_vs_delisting_required | backlog |
-| NASDAQ | AGII | sec_company_tickers_exchange | manual_rename_vs_delisting_required | rotation |
+| NASDAQ | AGII | sec_company_tickers_exchange | manual_rename_vs_delisting_required | backlog |
 | NASDAQ | ALDF | nasdaq_listed | manual_rename_vs_delisting_required | backlog |
 | NASDAQ | ATAI | nasdaq_listed | manual_rename_vs_delisting_required | backlog |
 | NASDAQ | ATAI | sec_company_tickers_exchange | manual_rename_vs_delisting_required | backlog |
@@ -745,15 +745,15 @@
 | NASDAQ | FBEQ | nasdaq_trading_system_adds_deletes | manual_rename_vs_delisting_required | backlog |
 | NASDAQ | FEED | nasdaq_listed | manual_rename_vs_delisting_required | backlog |
 | NASDAQ | FIBT | nasdaq_trading_system_adds_deletes | manual_rename_vs_delisting_required | backlog |
-| NASDAQ | FII | sec_company_tickers_exchange | manual_rename_vs_delisting_required | rotation |
-| NASDAQ | FTHM | nasdaq_listed | manual_nasdaq_delete_review_required | rotation |
+| NASDAQ | FII | sec_company_tickers_exchange | manual_rename_vs_delisting_required | backlog |
+| NASDAQ | FTHM | nasdaq_listed | manual_nasdaq_delete_review_required | backlog |
 | NASDAQ | GBC | nasdaq_trading_system_adds_deletes | manual_rename_vs_delisting_required | backlog |
 | NASDAQ | GCTK | nasdaq_listed | manual_rename_vs_delisting_required | backlog |
 | NASDAQ | IBOC | nasdaq_listed | manual_rename_vs_delisting_required | backlog |
 | NASDAQ | ICMO | nasdaq_trading_system_adds_deletes | manual_rename_vs_delisting_required | backlog |
 | NASDAQ | INM | nasdaq_listed | manual_rename_vs_delisting_required | backlog |
 | NASDAQ | INM | sec_company_tickers_exchange | manual_rename_vs_delisting_required | backlog |
-| NASDAQ | IPFX | sec_company_tickers_exchange | manual_rename_vs_delisting_required | rotation |
+| NASDAQ | IPFX | sec_company_tickers_exchange | manual_rename_vs_delisting_required | backlog |
 | NASDAQ | KPTI | nasdaq_listed | manual_rename_vs_delisting_required | backlog |
 | NASDAQ | KSMH | nasdaq_trading_system_adds_deletes | manual_rename_vs_delisting_required | backlog |
 | NASDAQ | LNAI | nasdaq_listed | manual_rename_vs_delisting_required | backlog |
@@ -779,7 +779,6 @@
 | NASDAQ | SHFS | nasdaq_listed | manual_rename_vs_delisting_required | backlog |
 | NASDAQ | SNYR | nasdaq_listed | manual_rename_vs_delisting_required | backlog |
 | NASDAQ | SOBR | nasdaq_listed | manual_rename_vs_delisting_required | backlog |
-| NASDAQ | TGL | nasdaq_listed | manual_rename_vs_delisting_required | rotation |
 | NASDAQ | ZTEK | sec_company_tickers_exchange | manual_rename_vs_delisting_required | backlog |
 | NEO | CSBG | cboe_canada_listing_directory | manual_rename_vs_delisting_required | backlog |
 | NEO | CSGE | cboe_canada_listing_directory | manual_rename_vs_delisting_required | backlog |
@@ -849,7 +848,7 @@
 | NYSE | ACA | nasdaq_other_listed | manual_rename_vs_delisting_required | backlog |
 | NYSE | ACA | sec_company_tickers_exchange | manual_rename_vs_delisting_required | backlog |
 | NYSE | ACVA | nasdaq_other_listed | manual_rename_vs_delisting_required | backlog |
-| NYSE | AHT | nasdaq_other_listed | manual_rename_vs_delisting_required | rotation |
+| NYSE | AHT | nasdaq_other_listed | manual_rename_vs_delisting_required | backlog |
 | NYSE | ARI | sec_company_tickers_exchange | manual_rename_vs_delisting_required | backlog |
 | NYSE | BZH | nasdaq_other_listed | manual_rename_vs_delisting_required | backlog |
 | NYSE | CBZ | sec_company_tickers_exchange | manual_rename_vs_delisting_required | backlog |
@@ -884,7 +883,7 @@
 | NYSE ARCA | TXS | nasdaq_other_listed | manual_rename_vs_delisting_required | backlog |
 | NYSE ARCA | XQBT | nasdaq_trading_system_adds_deletes | manual_rename_vs_delisting_required | backlog |
 | NYSE ARCA | XWNG | nasdaq_trading_system_adds_deletes | manual_rename_vs_delisting_required | backlog |
-| NYSE MKT | MYND | nasdaq_other_listed | manual_nasdaq_delete_review_required | rotation |
+| NYSE MKT | MYND | nasdaq_other_listed | manual_nasdaq_delete_review_required | backlog |
 | OSL | AKBM | euronext_equities | manual_rename_vs_delisting_required | backlog |
 | OSL | ASA | euronext_equities | manual_rename_vs_delisting_required | backlog |
 | OSL | ASAS | euronext_equities | manual_rename_vs_delisting_required | backlog |
@@ -943,6 +942,7 @@
 | SET | GLAND | set_stock_search | manual_rename_vs_delisting_required | backlog |
 | SET | THCOM | set_listed_companies | manual_rename_vs_delisting_required | backlog |
 | SET | THCOM | set_stock_search | manual_rename_vs_delisting_required | backlog |
+| SET | THRE | set_stock_search | manual_rename_vs_delisting_required | rotation |
 | SGX | 42S | sgx_securities_prices | manual_rename_vs_delisting_required | backlog |
 | SGX | BQF | sgx_securities_prices | manual_rename_vs_delisting_required | backlog |
 | SGX | LIW | sgx_securities_prices | manual_rename_vs_delisting_required | backlog |
@@ -1291,6 +1291,6 @@
 ## Notes
 
 - Vanished official-reference rows are classified; listings are not dropped from this report.
-- Rotation vanished rows: 30; still-in-database backlog carried: 1258.
-- Still in database: 1268; not in database: 20.
+- Rotation vanished rows: 3; still-in-database backlog carried: 1268.
+- Still in database: 1268; not in database: 3.
 - Applied drops from this classifier: 0.

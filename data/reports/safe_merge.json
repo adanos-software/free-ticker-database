@@ -9,43 +9,23 @@
     "before_rows": 97803,
     "after_rows": 97803,
     "overall_shrink_pct": 0.0,
-    "removed_rows": 1,
-    "evidenced_removed_rows": 1,
+    "removed_rows": 0,
+    "evidenced_removed_rows": 0,
     "unevidenced_removed_rows": 0,
     "critical_field_changes": 0,
     "unevidenced_critical_field_changes": 0,
     "before_duplicate_listing_keys": 0,
     "after_duplicate_listing_keys": 0,
     "generated_official_change_evidence_rows": 0,
-    "generated_reviewed_transition_evidence_rows": 1
+    "generated_reviewed_transition_evidence_rows": 0
   },
   "failures": [],
   "unevidenced_removed_listing_keys": [],
-  "evidenced_removed_listing_keys": [
-    "NYSE::MYND"
-  ],
+  "evidenced_removed_listing_keys": [],
   "unevidenced_critical_field_changes": [],
   "critical_field_changes": [],
   "generated_official_change_evidence": [],
-  "generated_reviewed_transition_evidence": [
-    {
-      "listing_key": "NYSE::MYND",
-      "ticker": "MYND",
-      "exchange": "NYSE",
-      "event_type": "venue_changed",
-      "field_name": "exchange",
-      "old_value": "NYSE",
-      "new_value": "NYSE MKT",
-      "before_row_sha256": "e1b5b26f81947135625c2c2756b3e2be0b0d00215b474b77d4efe268fec1d45d",
-      "effective_at": "",
-      "observed_at": "2026-12-07T21:48:58Z",
-      "source_key": "issuer_6k_nyse_american",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1708441/000170844126000126/adsratiochangeeffectivedat.htm",
-      "source_report": "data/review_overrides/listing_transitions.csv",
-      "observation_id": "562011981fda352459da27bb",
-      "evidence_status": "reviewed"
-    }
-  ],
+  "generated_reviewed_transition_evidence": [],
   "venue_findings": [
     {
       "exchange": "ADX",
@@ -499,10 +479,10 @@
     },
     {
       "exchange": "NYSE",
-      "before_rows": 2027,
+      "before_rows": 2026,
       "after_rows": 2026,
-      "shrink_pct": 0.049334,
-      "removed_rows": 1,
+      "shrink_pct": 0.0,
+      "removed_rows": 0,
       "unevidenced_removed_rows": 0,
       "status": "pass"
     },
@@ -517,7 +497,7 @@
     },
     {
       "exchange": "NYSE MKT",
-      "before_rows": 228,
+      "before_rows": 229,
       "after_rows": 229,
       "shrink_pct": 0.0,
       "removed_rows": 0,
