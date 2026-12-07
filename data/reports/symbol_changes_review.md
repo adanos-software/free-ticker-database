@@ -1,6 +1,6 @@
 # Symbol Changes Review
 
-Generated at: `2026-12-05T15:33:07Z`
+Generated at: `2026-12-07T18:20:15Z`
 
 Daily secondary-source symbol-change feed. Rows are review signals, not automatic canonical ticker updates.
 
@@ -8,19 +8,19 @@ Daily secondary-source symbol-change feed. Rows are review signals, not automati
 
 | Metric | Rows |
 |---|---:|
-| Fetched rows | 248 |
-| Merged history rows | 419 |
-| Review rows | 419 |
+| Fetched rows | 249 |
+| Merged history rows | 420 |
+| Review rows | 420 |
 | Direct symbol-change apply allowed rows | 0 |
 
 ## Symbol-Change Backlog
 
 - Status: `listing_keyed_symbol_change_review_queue_open`
-- Rows: `419`
+- Rows: `420`
 - Rename/delisting review rows: `5`
 - Duplicate/cross-listing review rows: `27`
 - Already reflected audit rows: `329`
-- Out-of-scope collision blocked rows: `31`
+- Out-of-scope collision blocked rows: `32`
 - Missing source-scope mapping rows: `15`
 - No-dataset-match documentation rows: `12`
 - Time-sensitive review rows: `19`
@@ -35,7 +35,7 @@ Daily secondary-source symbol-change feed. Rows are review signals, not automati
 | no_matching_listing | 16 |
 | old_and_new_symbols_present | 32 |
 | old_symbol_present_new_symbol_missing | 9 |
-| symbol_present_only_outside_source_scope | 30 |
+| symbol_present_only_outside_source_scope | 31 |
 
 ## Workflow Queues
 
@@ -43,7 +43,7 @@ Daily secondary-source symbol-change feed. Rows are review signals, not automati
 |---|---:|
 | audit_already_reflected | 329 |
 | blocked_missing_source_scope_mapping | 15 |
-| blocked_out_of_scope_symbol_collision | 31 |
+| blocked_out_of_scope_symbol_collision | 32 |
 | document_no_dataset_match | 12 |
 | review_duplicate_or_cross_listing | 27 |
 | review_verified_rename_or_delisting | 5 |
@@ -62,7 +62,7 @@ Daily secondary-source symbol-change feed. Rows are review signals, not automati
 | blocked_missing_source_scope_mapping:recent_90d | 1 |
 | blocked_out_of_scope_symbol_collision:older_than_90d | 18 |
 | blocked_out_of_scope_symbol_collision:recent_30d | 3 |
-| blocked_out_of_scope_symbol_collision:recent_7d | 5 |
+| blocked_out_of_scope_symbol_collision:recent_7d | 6 |
 | blocked_out_of_scope_symbol_collision:recent_90d | 5 |
 | document_no_dataset_match:older_than_90d | 8 |
 | document_no_dataset_match:recent_7d | 2 |
@@ -81,7 +81,7 @@ Daily secondary-source symbol-change feed. Rows are review signals, not automati
 |---|---:|
 | audit_already_reflected:P4 | 329 |
 | blocked_missing_source_scope_mapping:P2 | 15 |
-| blocked_out_of_scope_symbol_collision:P2 | 31 |
+| blocked_out_of_scope_symbol_collision:P2 | 32 |
 | document_no_dataset_match:P3 | 12 |
 | review_duplicate_or_cross_listing:P1 | 27 |
 | review_verified_rename_or_delisting:P1 | 5 |
@@ -93,7 +93,7 @@ Daily secondary-source symbol-change feed. Rows are review signals, not automati
 | audit_already_reflected:global_symbol_collision_outside_source_scope | 76 |
 | audit_already_reflected:matches_within_source_scope | 253 |
 | blocked_missing_source_scope_mapping:unscoped_source_hint | 15 |
-| blocked_out_of_scope_symbol_collision:global_symbol_collision_outside_source_scope | 31 |
+| blocked_out_of_scope_symbol_collision:global_symbol_collision_outside_source_scope | 32 |
 | document_no_dataset_match:matches_within_source_scope | 12 |
 | review_duplicate_or_cross_listing:matches_within_source_scope | 27 |
 | review_verified_rename_or_delisting:matches_within_source_scope | 5 |
@@ -108,7 +108,7 @@ Daily secondary-source symbol-change feed. Rows are review signals, not automati
 | blocked_missing_source_scope_mapping:old_and_new_symbols_present | 5 |
 | blocked_missing_source_scope_mapping:old_symbol_present_new_symbol_missing | 3 |
 | blocked_out_of_scope_symbol_collision:old_symbol_present_new_symbol_missing | 1 |
-| blocked_out_of_scope_symbol_collision:symbol_present_only_outside_source_scope | 30 |
+| blocked_out_of_scope_symbol_collision:symbol_present_only_outside_source_scope | 31 |
 | document_no_dataset_match:no_matching_listing | 12 |
 | review_duplicate_or_cross_listing:old_and_new_symbols_present | 27 |
 | review_verified_rename_or_delisting:old_symbol_present_new_symbol_missing | 5 |
@@ -122,7 +122,7 @@ Daily secondary-source symbol-change feed. Rows are review signals, not automati
 | blocked_missing_source_scope_mapping | no_scoped_listing_key_match | 4 |
 | blocked_missing_source_scope_mapping | old_and_new_scoped_listing_keys_present | 5 |
 | blocked_missing_source_scope_mapping | old_scoped_listing_key_only | 3 |
-| blocked_out_of_scope_symbol_collision | no_scoped_listing_key_match | 30 |
+| blocked_out_of_scope_symbol_collision | no_scoped_listing_key_match | 31 |
 | blocked_out_of_scope_symbol_collision | old_scoped_listing_key_only | 1 |
 | document_no_dataset_match | no_scoped_listing_key_match | 12 |
 | review_duplicate_or_cross_listing | old_and_new_scoped_listing_keys_present | 27 |
@@ -135,7 +135,7 @@ Daily secondary-source symbol-change feed. Rows are review signals, not automati
 | audit_already_reflected | OTC | 13 |
 | audit_already_reflected | US_LISTED | 316 |
 | blocked_missing_source_scope_mapping | missing | 15 |
-| blocked_out_of_scope_symbol_collision | OTC | 23 |
+| blocked_out_of_scope_symbol_collision | OTC | 24 |
 | blocked_out_of_scope_symbol_collision | US_LISTED | 8 |
 | document_no_dataset_match | OTC | 5 |
 | document_no_dataset_match | US_LISTED | 7 |
@@ -148,7 +148,7 @@ Daily secondary-source symbol-change feed. Rows are review signals, not automati
 |---|---|---:|
 | audit_already_reflected | secondary_review | 329 |
 | blocked_missing_source_scope_mapping | secondary_review | 15 |
-| blocked_out_of_scope_symbol_collision | secondary_review | 31 |
+| blocked_out_of_scope_symbol_collision | secondary_review | 32 |
 | document_no_dataset_match | secondary_review | 12 |
 | review_duplicate_or_cross_listing | secondary_review | 27 |
 | review_verified_rename_or_delisting | secondary_review | 5 |
@@ -159,7 +159,7 @@ Daily secondary-source symbol-change feed. Rows are review signals, not automati
 |---|---|---:|
 | audit_already_reflected | audit_already_reflected_no_canonical_change | 329 |
 | blocked_missing_source_scope_mapping | map_source_exchange_scope_before_symbol_review | 15 |
-| blocked_out_of_scope_symbol_collision | block_until_source_scope_and_non_symbol_identity_resolved | 31 |
+| blocked_out_of_scope_symbol_collision | block_until_source_scope_and_non_symbol_identity_resolved | 32 |
 | document_no_dataset_match | document_no_dataset_match_without_canonical_action | 12 |
 | review_duplicate_or_cross_listing | resolve_duplicate_cross_listing_or_transition_before_any_symbol_change | 27 |
 | review_verified_rename_or_delisting | verify_rename_or_delisting_with_official_venue_or_issuer_evidence | 5 |
@@ -175,7 +175,7 @@ Daily secondary-source symbol-change feed. Rows are review signals, not automati
 | review_duplicate_or_cross_listing | P1 | recent_90d | matches_within_source_scope | resolve_duplicate_cross_listing_or_transition_before_any_symbol_change | official_exchange_directory_plus_listing_key_review_to_distinguish_duplicate_cross_listing_or_transition | Official exchange directory records plus listing-key review for both symbols. | Do not change symbols until duplicate, cross-listing, or transition state is resolved listing-key by listing-key. | 4 |
 | review_verified_rename_or_delisting | P1 | recent_90d | matches_within_source_scope | verify_rename_or_delisting_with_official_venue_or_issuer_evidence | official_exchange_notice_or_current_directory_showing_old_symbol_inactive_new_symbol_active_same_issuer | Official exchange notice, issuer notice, or current exchange directory proving old/new symbols for the same issuer. | Do not rename until official listing-keyed evidence proves old inactive and new active for the same issuer. | 1 |
 | review_duplicate_or_cross_listing | P1 | older_than_90d | matches_within_source_scope | resolve_duplicate_cross_listing_or_transition_before_any_symbol_change | official_exchange_directory_plus_listing_key_review_to_distinguish_duplicate_cross_listing_or_transition | Official exchange directory records plus listing-key review for both symbols. | Do not change symbols until duplicate, cross-listing, or transition state is resolved listing-key by listing-key. | 8 |
-| blocked_out_of_scope_symbol_collision | P2 | recent_7d | global_symbol_collision_outside_source_scope | block_until_source_scope_and_non_symbol_identity_resolved | official_exchange_scope_and_non_symbol_identity_evidence_before_apply | Official source exchange scope mapping plus non-symbol identity evidence before any symbol action. | Block apply; global symbol collision outside source scope is not symbol-change evidence. | 5 |
+| blocked_out_of_scope_symbol_collision | P2 | recent_7d | global_symbol_collision_outside_source_scope | block_until_source_scope_and_non_symbol_identity_resolved | official_exchange_scope_and_non_symbol_identity_evidence_before_apply | Official source exchange scope mapping plus non-symbol identity evidence before any symbol action. | Block apply; global symbol collision outside source scope is not symbol-change evidence. | 6 |
 | blocked_missing_source_scope_mapping | P2 | recent_7d | unscoped_source_hint | map_source_exchange_scope_before_symbol_review | source_exchange_mapping_before_any_symbol_change_review | Documented source-to-exchange scope mapping before symbol-change review. | Block review until the secondary feed event is mapped to an exchange scope. | 1 |
 | blocked_out_of_scope_symbol_collision | P2 | recent_30d | global_symbol_collision_outside_source_scope | block_until_source_scope_and_non_symbol_identity_resolved | official_exchange_scope_and_non_symbol_identity_evidence_before_apply | Official source exchange scope mapping plus non-symbol identity evidence before any symbol action. | Block apply; global symbol collision outside source scope is not symbol-change evidence. | 3 |
 | blocked_missing_source_scope_mapping | P2 | recent_30d | unscoped_source_hint | map_source_exchange_scope_before_symbol_review | source_exchange_mapping_before_any_symbol_change_review | Documented source-to-exchange scope mapping before symbol-change review. | Block review until the secondary feed event is mapped to an exchange scope. | 1 |
@@ -202,7 +202,7 @@ Daily secondary-source symbol-change feed. Rows are review signals, not automati
 | P1 | action_required_possible_rename_or_delisting | 5 |
 | P4 | already_reflected_in_scope_with_global_symbol_collision | 76 |
 | P4 | already_reflected_in_source_scope | 253 |
-| P2 | hold_out_of_scope_symbol_collision | 30 |
+| P2 | hold_out_of_scope_symbol_collision | 31 |
 | P2 | manual_review_due_to_out_of_scope_collision | 1 |
 | P2 | manual_scope_mapping_required | 15 |
 | P3 | no_dataset_match_for_source_scope | 12 |
@@ -212,7 +212,7 @@ Daily secondary-source symbol-change feed. Rows are review signals, not automati
 | Priority | Rows |
 |---|---:|
 | P1 | 32 |
-| P2 | 46 |
+| P2 | 47 |
 | P3 | 12 |
 | P4 | 329 |
 
@@ -222,7 +222,7 @@ Daily secondary-source symbol-change feed. Rows are review signals, not automati
 |---|---:|
 | older_than_90d | 239 |
 | recent_30d | 44 |
-| recent_7d | 85 |
+| recent_7d | 86 |
 | recent_90d | 51 |
 
 ## Time-Sensitive P1 Review
@@ -256,7 +256,7 @@ Daily secondary-source symbol-change feed. Rows are review signals, not automati
 | P1:recent_90d | 5 |
 | P2:older_than_90d | 30 |
 | P2:recent_30d | 4 |
-| P2:recent_7d | 6 |
+| P2:recent_7d | 7 |
 | P2:recent_90d | 6 |
 | P3:older_than_90d | 8 |
 | P3:recent_7d | 2 |
@@ -271,7 +271,7 @@ Daily secondary-source symbol-change feed. Rows are review signals, not automati
 | Eligibility | Rows |
 |---|---:|
 | audit_only_no_apply | 329 |
-| blocked_until_exchange_scope_resolved | 46 |
+| blocked_until_exchange_scope_resolved | 47 |
 | no_dataset_action_without_scope_mapping | 12 |
 | requires_official_venue_confirmation | 32 |
 
@@ -281,7 +281,7 @@ Daily secondary-source symbol-change feed. Rows are review signals, not automati
 |---|---:|
 | audit_only_no_canonical_change | 329 |
 | blocked_until_listing_keyed_official_symbol_change_evidence | 32 |
-| blocked_until_source_exchange_scope_and_non_symbol_identity_evidence | 46 |
+| blocked_until_source_exchange_scope_and_non_symbol_identity_evidence | 47 |
 | document_or_ignore_until_scoped_official_dataset_match | 12 |
 
 ## Time-Sensitive Apply Readiness
@@ -297,7 +297,7 @@ Daily secondary-source symbol-change feed. Rows are review signals, not automati
 | audit_only_confirm_no_canonical_change_needed | 329 |
 | official_exchange_directory_plus_listing_key_review_to_distinguish_duplicate_cross_listing_or_transition | 27 |
 | official_exchange_notice_or_current_directory_showing_old_symbol_inactive_new_symbol_active_same_issuer | 5 |
-| official_exchange_scope_and_non_symbol_identity_evidence_before_apply | 31 |
+| official_exchange_scope_and_non_symbol_identity_evidence_before_apply | 32 |
 | official_exchange_scope_mapping_or_ignore_as_external_non_dataset_event | 12 |
 | source_exchange_mapping_before_any_symbol_change_review | 15 |
 
@@ -306,7 +306,7 @@ Daily secondary-source symbol-change feed. Rows are review signals, not automati
 | Action | Rows |
 |---|---:|
 | already_reflected_or_new_symbol_added_in_source_scope | 332 |
-| do_not_apply_from_symbol_match_review_exchange_scope_first | 30 |
+| do_not_apply_from_symbol_match_review_exchange_scope_first | 31 |
 | ignore_or_map_exchange_scope_before_applying | 16 |
 | review_duplicate_or_cross_listing_state_in_source_scope | 32 |
 | review_possible_rename_or_delisting_in_source_scope | 9 |
@@ -315,7 +315,7 @@ Daily secondary-source symbol-change feed. Rows are review signals, not automati
 
 | Scope Status | Rows |
 |---|---:|
-| global_symbol_collision_outside_source_scope | 107 |
+| global_symbol_collision_outside_source_scope | 108 |
 | matches_within_source_scope | 297 |
 | unscoped_source_hint | 15 |
 
