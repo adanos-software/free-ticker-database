@@ -6,37 +6,471 @@
     "large_evidenced_removal_override": false
   },
   "summary": {
-    "before_rows": 97800,
-    "after_rows": 97820,
-    "overall_shrink_pct": 0.0,
-    "removed_rows": 0,
-    "evidenced_removed_rows": 0,
+    "before_rows": 97820,
+    "after_rows": 97804,
+    "overall_shrink_pct": 0.016357,
+    "removed_rows": 16,
+    "evidenced_removed_rows": 16,
     "unevidenced_removed_rows": 0,
-    "critical_field_changes": 1,
+    "critical_field_changes": 25,
     "unevidenced_critical_field_changes": 0,
     "before_duplicate_listing_keys": 0,
     "after_duplicate_listing_keys": 0,
     "generated_official_change_evidence_rows": 0,
-    "generated_reviewed_transition_evidence_rows": 0
+    "generated_reviewed_transition_evidence_rows": 16
   },
   "failures": [],
   "unevidenced_removed_listing_keys": [],
-  "evidenced_removed_listing_keys": [],
+  "evidenced_removed_listing_keys": [
+    "BATS::SPCZ",
+    "NASDAQ::BFIT",
+    "NASDAQ::KBWR",
+    "NASDAQ::PYPS",
+    "NASDAQ::YLCO",
+    "NYSE ARCA::EBLU",
+    "NYSE ARCA::ESGN",
+    "NYSE ARCA::PPEM",
+    "NYSE ARCA::THNR",
+    "NYSE ARCA::XHYC",
+    "NYSE ARCA::XHYD",
+    "NYSE ARCA::XHYE",
+    "NYSE ARCA::XHYF",
+    "NYSE ARCA::XHYH",
+    "NYSE ARCA::XHYI",
+    "NYSE ARCA::XHYT"
+  ],
   "unevidenced_critical_field_changes": [],
   "critical_field_changes": [
     {
-      "listing_key": "HKEX::00053",
+      "listing_key": "BATS::RNMN",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": "Alternative"
+    },
+    {
+      "listing_key": "NASDAQ::RDTY",
+      "field_name": "name",
+      "old_value": "YieldMax™ R2000 0DTE Covered Call Strategy ETF",
+      "new_value": "YieldMax R2000 0DTE Covered Call Strategy ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::BNKD",
+      "field_name": "name",
+      "old_value": "MicroSectors™ U.S. Big Banks -3x Inverse Leveraged ETNs",
+      "new_value": "MicroSectors U.S. Big Banks -3x Inverse Leveraged ETNs"
+    },
+    {
+      "listing_key": "NYSE ARCA::BNKU",
+      "field_name": "name",
+      "old_value": "MicroSectors™ U.S. Big Banks 3x Leveraged ETN",
+      "new_value": "MicroSectors U.S. Big Banks 3x Leveraged ETN"
+    },
+    {
+      "listing_key": "NYSE ARCA::BOUT",
+      "field_name": "name",
+      "old_value": "Innovator IBD Breakout Opportunities ETF",
+      "new_value": "CapForce IBD Breakout Opportunities ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::BOUT",
       "field_name": "isin",
-      "old_value": "BMG420981224",
-      "new_value": "BMG420981307"
+      "old_value": "US45782C7636",
+      "new_value": "US14016P1075"
+    },
+    {
+      "listing_key": "NYSE ARCA::CARD",
+      "field_name": "name",
+      "old_value": "MAX™ Auto Industry -3X Inverse Leveraged ETNs",
+      "new_value": "MAX Auto Industry -3X Inverse Leveraged ETNs"
+    },
+    {
+      "listing_key": "NYSE ARCA::CARU",
+      "field_name": "name",
+      "old_value": "MAX™ Auto Industry 3X Leveraged ETNs",
+      "new_value": "MAX Auto Industry 3X Leveraged ETNs"
+    },
+    {
+      "listing_key": "NYSE ARCA::DJP",
+      "field_name": "name",
+      "old_value": "iPath® Bloomberg Commodity Index Total Return(SM) ETN",
+      "new_value": "iPath Bloomberg Commodity Index Total Return ETN"
+    },
+    {
+      "listing_key": "NYSE ARCA::DULL",
+      "field_name": "name",
+      "old_value": "MicroSectors™ Gold -3X Inverse Leveraged ETN",
+      "new_value": "MicroSectors Gold -3X Inverse Leveraged ETN"
+    },
+    {
+      "listing_key": "NYSE ARCA::FFTY",
+      "field_name": "name",
+      "old_value": "Innovator IBD® 50 ETF",
+      "new_value": "CapForce IBD 50 ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::FFTY",
+      "field_name": "isin",
+      "old_value": "US45782C1027",
+      "new_value": "US14016P2065"
+    },
+    {
+      "listing_key": "NYSE ARCA::FTEC",
+      "field_name": "name",
+      "old_value": "Fidelity® MSCI Information Technology Index ETF",
+      "new_value": "Fidelity MSCI Information Technology Index ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::FVD",
+      "field_name": "name",
+      "old_value": "First Trust Value Line® Dividend Index Fund",
+      "new_value": "First Trust Value Line Dividend Index Fund"
+    },
+    {
+      "listing_key": "NYSE ARCA::FXD",
+      "field_name": "name",
+      "old_value": "First Trust Consumer Discretionary AlphaDEX® Fund",
+      "new_value": "First Trust Consumer Discretionary AlphaDEX Fund"
+    },
+    {
+      "listing_key": "NYSE ARCA::FXG",
+      "field_name": "name",
+      "old_value": "First Trust Consumer Staples AlphaDEX® Fund",
+      "new_value": "First Trust Consumer Staples AlphaDEX Fund"
+    },
+    {
+      "listing_key": "NYSE ARCA::FXH",
+      "field_name": "name",
+      "old_value": "First Trust Health Care AlphaDEX® Fund",
+      "new_value": "First Trust Health Care AlphaDEX Fund"
+    },
+    {
+      "listing_key": "NYSE ARCA::FXL",
+      "field_name": "name",
+      "old_value": "First Trust Technology AlphaDEX® Fund",
+      "new_value": "First Trust Technology AlphaDEX Fund"
+    },
+    {
+      "listing_key": "NYSE ARCA::FXO",
+      "field_name": "name",
+      "old_value": "First Trust Financials AlphaDEX® Fund",
+      "new_value": "First Trust Financials AlphaDEX Fund"
+    },
+    {
+      "listing_key": "NYSE ARCA::FXR",
+      "field_name": "name",
+      "old_value": "First Trust Industrials/Producer Durables AlphaDEX® Fund",
+      "new_value": "First Trust Industrials/Producer Durables AlphaDEX Fund"
+    },
+    {
+      "listing_key": "NYSE ARCA::GRN",
+      "field_name": "name",
+      "old_value": "iPath® Series B Carbon ETN",
+      "new_value": "iPath Series B Carbon ETN"
+    },
+    {
+      "listing_key": "NYSE ARCA::GSSC",
+      "field_name": "name",
+      "old_value": "Goldman Sachs ActiveBeta® U.S. Small Cap Equity ETF",
+      "new_value": "Goldman Sachs ActiveBeta U.S. Small Cap Equity ETF"
+    },
+    {
+      "listing_key": "NYSE ARCA::IAUM",
+      "field_name": "name",
+      "old_value": "iShares® Gold Trust Micro",
+      "new_value": "iShares Gold Trust Micro"
+    },
+    {
+      "listing_key": "NYSE ARCA::IFLN",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": "Fixed Income"
+    },
+    {
+      "listing_key": "NYSE ARCA::LSAF",
+      "field_name": "name",
+      "old_value": "LeaderSharesTM AlphaFactor® US Core Equity ETF",
+      "new_value": "LeaderShares AlphaFactor US Core Equity ETF"
     }
   ],
   "generated_official_change_evidence": [],
-  "generated_reviewed_transition_evidence": [],
+  "generated_reviewed_transition_evidence": [
+    {
+      "listing_key": "BATS::SPCZ",
+      "ticker": "SPCZ",
+      "exchange": "BATS",
+      "event_type": "delisted",
+      "field_name": "",
+      "old_value": "RiverNorth Enhanced Pre-Merger SPAC ETF",
+      "new_value": "",
+      "before_row_sha256": "b126708b09039f6b6076ce883debf939477f876d66aa013795872b703ad4e808",
+      "effective_at": "",
+      "observed_at": "2026-12-07T08:24:23Z",
+      "source_key": "sec_edgar_497",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1936157/000199937126010363/spcz_497-050826.htm",
+      "source_report": "data/review_overrides/listing_transitions.csv",
+      "observation_id": "f820ef2b6343b81b66e85d8f",
+      "evidence_status": "reviewed"
+    },
+    {
+      "listing_key": "NASDAQ::BFIT",
+      "ticker": "BFIT",
+      "exchange": "NASDAQ",
+      "event_type": "delisted",
+      "field_name": "",
+      "old_value": "Global X Health & Wellness ETF",
+      "new_value": "",
+      "before_row_sha256": "4c734b29bf9280cc1cf18cc7519c1450da9e34b6e364cfa7a4de139e4683ab2f",
+      "effective_at": "",
+      "observed_at": "2026-12-07T08:24:23Z",
+      "source_key": "sec_497_liquidation",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1432353/000143235324000009/ck0001432353-20221130.htm",
+      "source_report": "data/review_overrides/listing_transitions.csv",
+      "observation_id": "8c6b0a235ddf74cf115fd854",
+      "evidence_status": "reviewed"
+    },
+    {
+      "listing_key": "NASDAQ::KBWR",
+      "ticker": "KBWR",
+      "exchange": "NASDAQ",
+      "event_type": "delisted",
+      "field_name": "",
+      "old_value": "Invesco KBW Regional Banking ETF",
+      "new_value": "",
+      "before_row_sha256": "e44198efedc298178177fbefbbe2c01f66bebb9466c752e7989518639f127c83",
+      "effective_at": "",
+      "observed_at": "2026-12-07T08:24:23Z",
+      "source_key": "sec_edgar_497",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1378872/000110465925123127/tm2533630d1_497.htm",
+      "source_report": "data/review_overrides/listing_transitions.csv",
+      "observation_id": "c1cc7dba5a6d03b06e0e70ce",
+      "evidence_status": "reviewed"
+    },
+    {
+      "listing_key": "NASDAQ::PYPS",
+      "ticker": "PYPS",
+      "exchange": "NASDAQ",
+      "event_type": "delisted",
+      "field_name": "",
+      "old_value": "AXS 1.5X PYPL Bear Daily ETF",
+      "new_value": "",
+      "before_row_sha256": "658820bd6cd74e6bc2e065994687ab5289a7fa93aba296458794f35604f65ffa",
+      "effective_at": "",
+      "observed_at": "2026-12-07T08:24:23Z",
+      "source_key": "sec_497_liquidation",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1587982/000139834423010827/fp0083662-1_497.htm",
+      "source_report": "data/review_overrides/listing_transitions.csv",
+      "observation_id": "c263bb6388455c20542b7cff",
+      "evidence_status": "reviewed"
+    },
+    {
+      "listing_key": "NASDAQ::YLCO",
+      "ticker": "YLCO",
+      "exchange": "NASDAQ",
+      "event_type": "delisted",
+      "field_name": "",
+      "old_value": "Global X YieldCo & Renewable Energy Income ETF",
+      "new_value": "",
+      "before_row_sha256": "50570047650e4afd8e3f81698bb9af328001b566f6eedad5c10bf4059ffdd3a8",
+      "effective_at": "",
+      "observed_at": "2026-12-07T08:24:23Z",
+      "source_key": "sec_edgar_497",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1432353/000143235320000474/ck0001432353-20201031.htm",
+      "source_report": "data/review_overrides/listing_transitions.csv",
+      "observation_id": "bd020aa4fcaf58d2e46a26a4",
+      "evidence_status": "reviewed"
+    },
+    {
+      "listing_key": "NYSE ARCA::EBLU",
+      "ticker": "EBLU",
+      "exchange": "NYSE ARCA",
+      "event_type": "listing_changed",
+      "field_name": "listing_key",
+      "old_value": "NYSE ARCA::EBLU",
+      "new_value": "NYSE::TBLU",
+      "before_row_sha256": "4ad9c7b5065a8fec37f4dbb014528d9db361fa67f2fb205a3df6bab15374c9ad",
+      "effective_at": "",
+      "observed_at": "2026-12-07T08:24:23Z",
+      "source_key": "sec_edgar_497",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1511699/000089418924005639/eblunamechangesupplement.htm",
+      "source_report": "data/review_overrides/listing_transitions.csv",
+      "observation_id": "f78f55402e618f2df1acd1d1",
+      "evidence_status": "reviewed"
+    },
+    {
+      "listing_key": "NYSE ARCA::ESGN",
+      "ticker": "ESGN",
+      "exchange": "NYSE ARCA",
+      "event_type": "delisted",
+      "field_name": "",
+      "old_value": "Columbia Sustainable International Equity Income ETF",
+      "new_value": "",
+      "before_row_sha256": "ea466b78b716795447c1b240846a2f84484b29eec070622353f3206412b5730c",
+      "effective_at": "",
+      "observed_at": "2026-12-07T08:24:23Z",
+      "source_key": "sec_edgar_497",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1551950/000119312524073480/d811161d497.htm",
+      "source_report": "data/review_overrides/listing_transitions.csv",
+      "observation_id": "2a3433000d85dfb4474af1d6",
+      "evidence_status": "reviewed"
+    },
+    {
+      "listing_key": "NYSE ARCA::PPEM",
+      "ticker": "PPEM",
+      "exchange": "NYSE ARCA",
+      "event_type": "delisted",
+      "field_name": "",
+      "old_value": "PortfolioPlus Emerging Markets ETF",
+      "new_value": "",
+      "before_row_sha256": "dfa0888714e45e7ea8bb2c3f3327b3b2164913f5fc13e7d48d6254ec22d0b668",
+      "effective_at": "",
+      "observed_at": "2026-12-07T08:24:23Z",
+      "source_key": "sec_form25",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1424958/000114336220000359/primary_doc.xml",
+      "source_report": "data/review_overrides/listing_transitions.csv",
+      "observation_id": "99a2ae14d87114ab4c99d9de",
+      "evidence_status": "reviewed"
+    },
+    {
+      "listing_key": "NYSE ARCA::THNR",
+      "ticker": "THNR",
+      "exchange": "NYSE ARCA",
+      "event_type": "delisted",
+      "field_name": "",
+      "old_value": "Amplify Weight Loss Drug & Treatment ETF",
+      "new_value": "",
+      "before_row_sha256": "9cad4649825b39b599d80b35a1e79ad43fefc050a36bfa222449d03b3d646c0a",
+      "effective_at": "",
+      "observed_at": "2026-12-07T08:24:23Z",
+      "source_key": "sec_497_liquidation",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1633061/000121390026118064/ea0311567-01_497.htm",
+      "source_report": "data/review_overrides/listing_transitions.csv",
+      "observation_id": "0b8829d7a1e2474180f33e5d",
+      "evidence_status": "reviewed"
+    },
+    {
+      "listing_key": "NYSE ARCA::XHYC",
+      "ticker": "XHYC",
+      "exchange": "NYSE ARCA",
+      "event_type": "delisted",
+      "field_name": "",
+      "old_value": "BondBloxx US High Yield Consumer Cyclicals Sector ETF",
+      "new_value": "",
+      "before_row_sha256": "c29532652d52e04456377a5402d122c4616af1e956aea31950a0b3aa83b352e0",
+      "effective_at": "",
+      "observed_at": "2026-12-07T08:24:23Z",
+      "source_key": "sec_497_liquidation",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1879238/000182912626004114/bondbloxxetf_497.htm",
+      "source_report": "data/review_overrides/listing_transitions.csv",
+      "observation_id": "97f9392513692ab558f4b736",
+      "evidence_status": "reviewed"
+    },
+    {
+      "listing_key": "NYSE ARCA::XHYD",
+      "ticker": "XHYD",
+      "exchange": "NYSE ARCA",
+      "event_type": "delisted",
+      "field_name": "",
+      "old_value": "BondBloxx US High Yield Consumer Non-Cyclicals Sector ETF",
+      "new_value": "",
+      "before_row_sha256": "94f131789793c1ea4a5c9f4c12f586c6458e86096b6600fd489ee5822658e759",
+      "effective_at": "",
+      "observed_at": "2026-12-07T08:24:23Z",
+      "source_key": "sec_497_liquidation",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1879238/000182912626004114/bondbloxxetf_497.htm",
+      "source_report": "data/review_overrides/listing_transitions.csv",
+      "observation_id": "9369e33612efb1ab77287e5a",
+      "evidence_status": "reviewed"
+    },
+    {
+      "listing_key": "NYSE ARCA::XHYE",
+      "ticker": "XHYE",
+      "exchange": "NYSE ARCA",
+      "event_type": "delisted",
+      "field_name": "",
+      "old_value": "BondBloxx US High Yield Energy Sector ETF",
+      "new_value": "",
+      "before_row_sha256": "59b7d7ba6a094527c16d323818326089fc310a71281868f40347108f26269969",
+      "effective_at": "",
+      "observed_at": "2026-12-07T08:24:23Z",
+      "source_key": "sec_497_liquidation",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1879238/000182912626004114/bondbloxxetf_497.htm",
+      "source_report": "data/review_overrides/listing_transitions.csv",
+      "observation_id": "c4f92801ad6932f26f061cc9",
+      "evidence_status": "reviewed"
+    },
+    {
+      "listing_key": "NYSE ARCA::XHYF",
+      "ticker": "XHYF",
+      "exchange": "NYSE ARCA",
+      "event_type": "delisted",
+      "field_name": "",
+      "old_value": "BondBloxx US High Yield Financial & REIT Sector ETF",
+      "new_value": "",
+      "before_row_sha256": "2dcf087d13da95aa0e10fb38a04255666f3c504b3bc1ffff4a1227e2b6aee3af",
+      "effective_at": "",
+      "observed_at": "2026-12-07T08:24:23Z",
+      "source_key": "sec_497_liquidation",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1879238/000182912626004114/bondbloxxetf_497.htm",
+      "source_report": "data/review_overrides/listing_transitions.csv",
+      "observation_id": "14005f439547d5ad31662af0",
+      "evidence_status": "reviewed"
+    },
+    {
+      "listing_key": "NYSE ARCA::XHYH",
+      "ticker": "XHYH",
+      "exchange": "NYSE ARCA",
+      "event_type": "delisted",
+      "field_name": "",
+      "old_value": "BondBloxx US High Yield Healthcare Sector ETF",
+      "new_value": "",
+      "before_row_sha256": "31172acdaa81fc47aab8ac2b36742fd42075318989781123fa460dd64a3af70b",
+      "effective_at": "",
+      "observed_at": "2026-12-07T08:24:23Z",
+      "source_key": "sec_497_liquidation",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1879238/000182912626004114/bondbloxxetf_497.htm",
+      "source_report": "data/review_overrides/listing_transitions.csv",
+      "observation_id": "cb7f11fed17576c492926503",
+      "evidence_status": "reviewed"
+    },
+    {
+      "listing_key": "NYSE ARCA::XHYI",
+      "ticker": "XHYI",
+      "exchange": "NYSE ARCA",
+      "event_type": "delisted",
+      "field_name": "",
+      "old_value": "BondBloxx US High Yield Industrial Sector ETF",
+      "new_value": "",
+      "before_row_sha256": "e26318ee1740fd64afe81dd0f929412b49a28a87f69ce5871389f996a5938ac4",
+      "effective_at": "",
+      "observed_at": "2026-12-07T08:24:23Z",
+      "source_key": "sec_497_liquidation",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1879238/000182912626004114/bondbloxxetf_497.htm",
+      "source_report": "data/review_overrides/listing_transitions.csv",
+      "observation_id": "0f34a4b185d34fe0bb7098c4",
+      "evidence_status": "reviewed"
+    },
+    {
+      "listing_key": "NYSE ARCA::XHYT",
+      "ticker": "XHYT",
+      "exchange": "NYSE ARCA",
+      "event_type": "delisted",
+      "field_name": "",
+      "old_value": "BondBloxx US High Yield Telecom Media Technology Sector ETF",
+      "new_value": "",
+      "before_row_sha256": "92f13ae30961f942118de2bf00c5dec8e8b8ffcaccee581e2e8bbc0d4654431a",
+      "effective_at": "",
+      "observed_at": "2026-12-07T08:24:23Z",
+      "source_key": "sec_497_liquidation",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1879238/000182912626004114/bondbloxxetf_497.htm",
+      "source_report": "data/review_overrides/listing_transitions.csv",
+      "observation_id": "213baec1c69c381b908df599",
+      "evidence_status": "reviewed"
+    }
+  ],
   "venue_findings": [
     {
       "exchange": "ADX",
-      "before_rows": 97,
+      "before_rows": 98,
       "after_rows": 98,
       "shrink_pct": 0.0,
       "removed_rows": 0,
@@ -45,7 +479,7 @@
     },
     {
       "exchange": "AMS",
-      "before_rows": 749,
+      "before_rows": 750,
       "after_rows": 750,
       "shrink_pct": 0.0,
       "removed_rows": 0,
@@ -72,7 +506,7 @@
     },
     {
       "exchange": "B3",
-      "before_rows": 1598,
+      "before_rows": 1604,
       "after_rows": 1604,
       "shrink_pct": 0.0,
       "removed_rows": 0,
@@ -82,9 +516,9 @@
     {
       "exchange": "BATS",
       "before_rows": 1366,
-      "after_rows": 1366,
-      "shrink_pct": 0.0,
-      "removed_rows": 0,
+      "after_rows": 1365,
+      "shrink_pct": 0.073206,
+      "removed_rows": 1,
       "unevidenced_removed_rows": 0,
       "status": "pass"
     },
@@ -306,7 +740,7 @@
     },
     {
       "exchange": "HKEX",
-      "before_rows": 3275,
+      "before_rows": 3279,
       "after_rows": 3279,
       "shrink_pct": 0.0,
       "removed_rows": 0,
@@ -433,9 +867,9 @@
     {
       "exchange": "NASDAQ",
       "before_rows": 4778,
-      "after_rows": 4778,
-      "shrink_pct": 0.0,
-      "removed_rows": 0,
+      "after_rows": 4774,
+      "shrink_pct": 0.083717,
+      "removed_rows": 4,
       "unevidenced_removed_rows": 0,
       "status": "pass"
     },
@@ -468,7 +902,7 @@
     },
     {
       "exchange": "NSE_IN",
-      "before_rows": 3557,
+      "before_rows": 3558,
       "after_rows": 3558,
       "shrink_pct": 0.0,
       "removed_rows": 0,
@@ -496,9 +930,9 @@
     {
       "exchange": "NYSE ARCA",
       "before_rows": 2693,
-      "after_rows": 2693,
-      "shrink_pct": 0.0,
-      "removed_rows": 0,
+      "after_rows": 2682,
+      "shrink_pct": 0.408466,
+      "removed_rows": 11,
       "unevidenced_removed_rows": 0,
       "status": "pass"
     },
@@ -522,7 +956,7 @@
     },
     {
       "exchange": "OSL",
-      "before_rows": 317,
+      "before_rows": 318,
       "after_rows": 318,
       "shrink_pct": 0.0,
       "removed_rows": 0,
@@ -693,7 +1127,7 @@
     },
     {
       "exchange": "TSX",
-      "before_rows": 2457,
+      "before_rows": 2458,
       "after_rows": 2458,
       "shrink_pct": 0.0,
       "removed_rows": 0,
@@ -765,7 +1199,7 @@
     },
     {
       "exchange": "XETRA",
-      "before_rows": 5622,
+      "before_rows": 5627,
       "after_rows": 5627,
       "shrink_pct": 0.0,
       "removed_rows": 0,

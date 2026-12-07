@@ -185,6 +185,7 @@ BELT,NASDAQ,0.98,Reviewed delisted transition: US ETF delisting: iShares closed-
 BEPH,NYSE,0.95,OpenFIGI securityType=Preferred Stock; not common stock (CEF/unit/right/preferred/baby-bond) -> out of Stock scope
 BEPI,NYSE,0.95,OpenFIGI securityType=Preferred Stock; not common stock (CEF/unit/right/preferred/baby-bond) -> out of Stock scope
 BFH-PA,OTC,0.96,"Yahoo Finance resolves this symbol to NYSE rather than the current exchange, indicating the current listing is stale."
+BFIT,NASDAQ,0.97,ETF curation 2026-12-07: see listing_transitions NASDAQ::BFIT delisted (exact_isin US37954Y7985).
 BGI,NYSE,0.99,"Birks Group announced its voluntary NYSE American delisting in an SEC-filed issuer release, with the last NYSE American trading day expected on 2026-08-27; suppress stale NYSE re-imports after the listing moved to OTCQB. Source: https://www.sec.gov/Archives/edgar/data/1179821/000119312526339049/d106749dex991.htm"
 BGLAF,OTC,0.97,"Manual OTC issuer-by-issuer review April 2026: BGLAF is BioGaia AB (publ) on market data/issuer sources; Bangkok Life Assurance is an unrelated Thai insurer, so this is symbol reuse."
 BGR,NYSE,0.95,OpenFIGI securityType=Mutual Fund; not common stock (CEF/unit/right/preferred/baby-bond) -> out of Stock scope
@@ -478,6 +479,7 @@ EARN,NYSE,0.95,OpenFIGI securityType=Mutual Fund; not common stock (CEF/unit/rig
 EASG,NYSE ARCA,0.97,ETF curation 2026-12-04: see listing_transitions NYSE ARCA::EASG -> NYSE ARCA::DMXU (same ISIN US2330512185).
 EATZ,NYSE ARCA,0.98,"Reviewed delisted transition: US ETF delisting: NYSE ARCA Form 25-NSE (filed 2026-05-07, 17 CFR 240.12d2-2(a)(3)) removes 'AdvisorShares Restaurant ETF' issued by AdvisorShares Trust from listing. FrenzyCap ETF closures lists the fund as closed on 2026-05-01. Row ISIN US00768Y3889 matches exact_isin identity. Ticker absent from live Nasdaq Trader nasdaqlisted/otherlisted/nasdaqtraded. Evidence: exchange_form25. Secondary: https://www.frenzycap.com/etf-closures"
 EB,NYSE,0.95,"US delisting-staleness audit 2026-06-19: acquired (absent from current NASDAQ Trader master, web+adversarial verified)"
+EBLU,NYSE ARCA,0.97,ETF curation 2026-12-07: see listing_transitions NYSE ARCA::EBLU -> NYSE::TBLU (same ISIN US56167N7536).
 EBMT,NASDAQ,0.99,Reviewed predecessor drop NASDAQ::EBMT after the name and symbol change to NASDAQ::OBMT; exact evidence is recorded in listing_transitions.csv.
 ECAT,NYSE,0.95,OpenFIGI securityType=Mutual Fund; not common stock (CEF/unit/right/preferred/baby-bond) -> out of Stock scope
 ECC,NYSE,0.95,OpenFIGI securityType=Preferred Stock; not common stock (CEF/unit/right/preferred/baby-bond) -> out of Stock scope
@@ -523,6 +525,7 @@ ERNZ,NASDAQ,0.98,"Reviewed delisted transition: US ETF delisting: NASDAQ Form 25
 ESGA,NYSE ARCA,0.99,Official TMX listed-issuers workbook shows ESGA as a TSX ETF while the current NYSE ARCA core row carries a Canadian ISIN and is a wrong-venue contamination.
 ESGB,NYSE ARCA,0.99,Official TMX listed-issuers workbook shows ESGB as a TSX ETF while the current NYSE ARCA core row carries a Canadian ISIN and is a wrong-venue contamination.
 ESGL,NASDAQ,0.98,Official US exchange directory does not list this stale non-common or bankruptcy line as an active common equity.
+ESGN,NYSE ARCA,0.97,ETF curation 2026-12-07: see listing_transitions NYSE ARCA::ESGN delisted (exact_isin US19761L2016).
 ESGY,NYSE ARCA,0.99,"ETF curation 2026-10-29: renamed to ACGR (same ISIN US0250723808, symbol_changed transition); ESGY is absent from the official Nasdaq Trader directory, SEC ticker files and OpenFIGI."
 ESHA,NASDAQ,0.95,"US delisting-staleness audit 2026-06-19: delisted (absent from current NASDAQ Trader master, web+adversarial verified)"
 ESIX,NYSE ARCA,0.98,"Reviewed delisted transition: US ETF delisting: SEC 497K supplement filed 2025-11-13 by the fund's trust names ""SPDR S&P SmallCap 600 ESG ETF"" (ticker not printed in the supplement): ""Each Fund will cease operations, liquidate its assets, and prepare to distribute proceeds to shareholders of record on or about May 18, 2026 (the “Liquidation Date”)."" Row ISIN US78468R4810 matches exact_isin identity. Ticker absent from live Nasdaq Trader nasdaqlisted/otherlisted/nasdaqtraded. Evidence: sec_497_liquidation."
@@ -879,6 +882,7 @@ KAVL,NASDAQ,0.96,"Yahoo Finance resolves this symbol to OTC Markets OTCQB rather
 KAZR,NASDAQ,0.99,Detected official Nasdaq directory ticker change NASDAQ::KAZR to NASDAQ::CRMN; exact evidence is recorded in listing_transitions.csv.
 KBAB,NASDAQ,0.98,"Reviewed delisted transition: US ETF delisting: SEC 497 supplement filed 2026-10-09 by the fund's trust names ""KraneShares 2x Long BABA Daily ETF"" (ticker not printed in the supplement): ""From the Closing Date through October 29, 2026 (“Liquidation Date”), shareholders may only be able to sell their shares to certain broker-dealers."" Row ISIN US5007672802 matches exact_isin identity. Ticker absent from live Nasdaq Trader nasdaqlisted/otherlisted/nasdaqtraded. Evidence: sec_497_liquidation."
 KBDU,NASDAQ,0.98,"Reviewed delisted transition: US ETF delisting: SEC 497 supplement filed 2026-10-09 by the fund's trust names ""KraneShares 2x Long BIDU Daily ETF"" (ticker not printed in the supplement): ""From the Closing Date through October 29, 2026 (“Liquidation Date”), shareholders may only be able to sell their shares to certain broker-dealers."" Row ISIN US5007673149 matches exact_isin identity. Ticker absent from live Nasdaq Trader nasdaqlisted/otherlisted/nasdaqtraded. Evidence: sec_497_liquidation."
+KBWR,NASDAQ,0.97,ETF curation 2026-12-07: see listing_transitions NASDAQ::KBWR delisted (exact_isin US73937B7120).
 KCAI,NYSE ARCA,0.98,"Reviewed delisted transition: US ETF delisting: NYSE ARCA Form 25-NSE (filed 2026-10-29, 17 CFR 240.12d2-2(a)(3)) removes the fund from listing Row ISIN US5007673974 matches exact_isin identity. Ticker absent from live Nasdaq Trader nasdaqlisted/otherlisted/nasdaqtraded. Evidence: exchange_form25."
 KCHVU,NASDAQ,0.95,OpenFIGI securityType=Unit; not common stock (CEF/unit/right/preferred/baby-bond) -> out of Stock scope
 KDEV,STO,0.99,Official Nasdaq Nordic Stockholm directory lists ISIN SE0002190926 under the active ticker KDV-B; the remaining KDEV row is a stale pre-rename ticker.
@@ -1271,6 +1275,7 @@ PNNEF,OTC,0.97,"Conservative OTC stale/symbol-reuse cleanup April 2026: issuer-b
 PO1,XETRA,0.99,Official Xetra stock directory now lists ticker PO1 as POB AG; the remaining Performance One row is a stale misassigned issuer.
 POLYMER,STO,0.98,Official Nasdaq Nordic Stockholm search and Spotlight search do not return an active exact Stockholm share while the current NGM company directory exposes the Polymer Factory company profile without an active primary symbol for this ticker; the remaining STO core row is stale.
 PONX,BATS,0.98,"Reviewed delisted transition: US ETF delisting: SEC 497 supplement filed 2026-10-01 by the fund's trust: ""The Fund will create and redeem creation units through October 19, 2026 (the “Closing Date”), which will also be the last day of trading on the Cboe BZX Exchange, Inc."" BATS Form 25-NSE (filed 2026-11-03, 17 CFR 240.12d2-2(a)(2)) removes the fund from listing Row ISIN US46092D6572 matches exact_isin identity. Ticker absent from live Nasdaq Trader nasdaqlisted/otherlisted/nasdaqtraded. Evidence: sec_497_liquidation+form25. Secondary: https://www.sec.gov/Archives/edgar/data/1417835/000141783526000343/0001417835-26-000343-index.htm"
+PPEM,NYSE ARCA,0.97,ETF curation 2026-12-07: see listing_transitions NYSE ARCA::PPEM delisted (exact_isin US25460E6124).
 PPIE,NYSE ARCA,0.98,"Reviewed delisted transition: US ETF delisting: NYSE ARCA Form 25-NSE (filed 2026-06-16, 17 CFR 240.12d2-2(a)(3)) removes 'Putnam ESG Core Bond ETF; Putnam Sustainable Future ETF; Putnam ESG High Yield ETF; Putnam Sustainable Leaders ETF; Putn' issued by Putnam ETF Trust from listing. FrenzyCap ETF closures lists the fund as closed on 2026-06-10. Row ISIN US7467298706 matches exact_isin identity. Ticker absent from live Nasdaq Trader nasdaqlisted/otherlisted/nasdaqtraded. Evidence: exchange_form25. Secondary: https://www.frenzycap.com/etf-closures"
 PPT,NYSE,0.95,OpenFIGI securityType=Mutual Fund; not common stock (CEF/unit/right/preferred/baby-bond) -> out of Stock scope
 PPYA,NASDAQ,0.96,"Yahoo Finance resolves this symbol to OTC Markets OTCPK rather than the current exchange, indicating the current listing is stale."
@@ -1302,6 +1307,7 @@ PXMV,NYSE ARCA,0.97,ETF curation 2026-12-04: see listing_transitions NYSE ARCA::
 PXSG,NYSE ARCA,0.97,ETF curation 2026-12-04: see listing_transitions NYSE ARCA::PXSG delisted (exact_isin US73935X8728).
 PXSV,NYSE ARCA,0.97,ETF curation 2026-12-04: see listing_transitions NYSE ARCA::PXSV delisted (exact_isin US73935X8645).
 PXSV,NYSE MKT,0.97,ETF curation 2026-12-04: see listing_transitions NYSE MKT::PXSV delisted (exact_isin US73935X8645).
+PYPS,NASDAQ,0.97,ETF curation 2026-12-07: see listing_transitions NASDAQ::PYPS delisted (exact_isin US46144X7764).
 QBRICK,STO,0.98,Official Nasdaq Nordic Stockholm search and Spotlight search do not return an active exact Stockholm share while the current NGM company directory exposes the Qbrick company profile without an active primary symbol for this ticker; the remaining STO core row is stale.
 QCCUF,OTC,0.97,"Conservative OTC stale/symbol-reuse cleanup April 2026: issuer-by-issuer review found the prior canonical row unsupported by current OTC/issuer evidence, so the row is removed rather than renamed."
 QCLR,NASDAQ,0.98,"Reviewed delisted transition: US ETF delisting: NASDAQ Form 25-NSE (filed 2026-10-16, 17 CFR 240.12d2-2(a)(2)) removes 'Global X NASDAQ 100 Collar 95-110 ETF' issued by Global X Funds from listing. FrenzyCap ETF closures lists the fund as closed on 2026-10-19. Row ISIN US37960A6029 matches exact_isin identity. Ticker absent from live Nasdaq Trader nasdaqlisted/otherlisted/nasdaqtraded. Evidence: exchange_form25. Secondary: https://www.frenzycap.com/etf-closures"
@@ -1499,6 +1505,7 @@ SOUNW,NASDAQ,0.97,OpenFIGI securityType=Warrant (US W-suffix); warrants out of S
 SOUTF,OTC,0.97,"Manual OTC issuer-by-issuer review April 2026 wave 2: OTC filing viewer and issuer site show Southern Energy Corp.; current row names Southern Cross Media Group, which is a different issuer."
 SOVF,NYSE ARCA,0.97,ETF curation 2026-12-04: see listing_transitions NYSE ARCA::SOVF -> NYSE ARCA::AFLR (same ISIN US2103222020).
 SPC,NASDAQ,0.98,"ETF curation 2026-11-15 r7: see listing_transitions NASDAQ::SPC (delisted, exact_isin US89834G7786)."
+SPCZ,BATS,0.97,ETF curation 2026-12-07: see listing_transitions BATS::SPCZ delisted (exact_isin US53656G1004).
 SPIKOOKLA,CPH,0.99,Official Nasdaq Nordic Copenhagen shares directory does not list this symbol as an active Copenhagen share and the remaining core row is a fund or investment-product line rather than a common equity.
 SPMA,OTC,0.96,"Yahoo Finance resolves this symbol to NYSE rather than the current exchange, indicating the current listing is stale."
 SPMC,NYSE,0.95,OpenFIGI securityType=Mutual Fund; not common stock (CEF/unit/right/preferred/baby-bond) -> out of Stock scope
@@ -1615,6 +1622,7 @@ TFSA,NYSE,0.95,OpenFIGI securityType=Preferred Stock; not common stock (CEF/unit
 TGNA,NYSE,0.95,"US delisting-staleness audit 2026-06-19: acquired (absent from current NASDAQ Trader master, web+adversarial verified)"
 TGRO,OTC,0.99,Official TMX ETF references show TGRO as an active TSX ETF while the current OTC row is the weaker conflicting listing in the current one-ticker core model.
 THAR,NASDAQ,0.96,"Nasdaq Trader no longer lists THAR, lists CNTN active on Nasdaq, and both stale/current dataset rows carry ISIN US4327053090 for Canton Strategic Holdings; drop stale pre-change symbol."
+THNR,NYSE ARCA,0.97,ETF curation 2026-12-07: see listing_transitions NYSE ARCA::THNR delisted (exact_isin US0321085328).
 THR,NYSE,0.95,"US delisting-staleness audit 2026-06-19: acquired (absent from current NASDAQ Trader master, web+adversarial verified)"
 TINF,LSE,0.97,"ETF curation 2026-11-14: see listing_transitions LSE::TINF (delisted, exact_isin IE00BMDWWS85)."
 TINT,NYSE ARCA,0.98,"Reviewed delisted transition: US ETF delisting: NYSE ARCA Form 25-NSE (filed 2026-10-27, 17 CFR 240.12d2-2(a)(3)) removes 'ProShares MSCI Transformational Changes ETF; ProShares Long Online/Short Stores ETF; ProShares S&amp;P Kensho Cleantech ' issued by PROSHARES TRUST from listing. FrenzyCap ETF closures lists the fund as closed on 2026-10-13. Row ISIN US74347G4736 matches exact_isin identity. Ticker absent from live Nasdaq Trader nasdaqlisted/otherlisted/nasdaqtraded. Evidence: exchange_form25. Secondary: https://www.frenzycap.com/etf-closures"
@@ -1784,6 +1792,13 @@ XEU,Euronext,0.99,Official TMX listed-issuers workbook shows XEU as a TSX ETF wh
 XFIX,NASDAQ,0.99,"ETF curation 2026-10-30: renamed to ZHOG (same ISIN US74933W4454, same_isin transition); XFIX is absent from the official Nasdaq Trader directory, SEC ticker files and OpenFIGI."
 XFLH-R,NYSE,0.98,Official US exchange directory does not list this stale non-common or bankruptcy line as an active common equity.
 XFOA,BVB,0.99,"Official BVB detail page marks this symbol as active Unitati de fond / Units-SMT rather than a stock or ETF, so it is outside the current core Stock/ETF export scope."
+XHYC,NYSE ARCA,0.97,ETF curation 2026-12-07: see listing_transitions NYSE ARCA::XHYC delisted (exact_isin US09789C1018).
+XHYD,NYSE ARCA,0.97,ETF curation 2026-12-07: see listing_transitions NYSE ARCA::XHYD delisted (exact_isin US09789C2008).
+XHYE,NYSE ARCA,0.97,ETF curation 2026-12-07: see listing_transitions NYSE ARCA::XHYE delisted (exact_isin US0978901074).
+XHYF,NYSE ARCA,0.97,ETF curation 2026-12-07: see listing_transitions NYSE ARCA::XHYF delisted (exact_isin US09789C3097).
+XHYH,NYSE ARCA,0.97,ETF curation 2026-12-07: see listing_transitions NYSE ARCA::XHYH delisted (exact_isin US09789C4087).
+XHYI,NYSE ARCA,0.97,ETF curation 2026-12-07: see listing_transitions NYSE ARCA::XHYI delisted (exact_isin US09789C6066).
+XHYT,NYSE ARCA,0.97,ETF curation 2026-12-07: see listing_transitions NYSE ARCA::XHYT delisted (exact_isin US09789C5076).
 XOMAP,NASDAQ,0.95,OpenFIGI securityType=Preferred Stock; not common stock (CEF/unit/right/preferred/baby-bond) -> out of Stock scope
 XOMZ,NASDAQ,0.98,"Reviewed delisted transition: US ETF delisting: SEC 497 supplement filed 2026-03-13 by the fund's trust: ""B BEAR 1X ETF (BRKD) (each, a “Fund” and collectively, the “Funds”) Supplement dated March 13, 2026 to the Summary Prospectuses, Prospectuses and the Statements of Additional Information (“SAI”), each dated February 27, 2026 Shares of the Funds will cease trading on the Nasdaq Stock Market LLC (“NASDAQ”) and will be cl"" Row ISIN US25461A3462 matches exact_isin identity. Ticker absent from live Nasdaq Trader nasdaqlisted/otherlisted/nasdaqtraded. Evidence: sec_497_liquidation."
 XOUT,NYSE ARCA,0.97,ETF curation 2026-11-25: stale old ticker; see listing_transitions NYSE ARCA::XOUT -> NYSE ARCA::DRUP (same ISIN US38747R6036).
@@ -1798,6 +1813,7 @@ YCY-U,NYSE,0.98,Official US exchange directory does not list this stale non-comm
 YCY-WS,NYSE,0.98,Official US exchange directory does not list this stale non-common or bankruptcy line as an active common equity.
 YGMZF,NASDAQ,0.96,"Yahoo Finance resolves this symbol to OTC Markets OTCPK rather than the current exchange, indicating the current listing is stale."
 YHNA,NASDAQ,0.95,OpenFIGI securityType=Unit; not common stock (CEF/unit/right/preferred/baby-bond) -> out of Stock scope
+YLCO,NASDAQ,0.97,ETF curation 2026-12-07: see listing_transitions NASDAQ::YLCO delisted (exact_isin US37954Y7076).
 YNGFF,OTC,0.99,Live OTC Markets references resolve YNGFF to Yangzijiang Financial Holding while the current dataset row still carries legacy Veris Gold issuer metadata and a Canadian ISIN; drop the row until a reliable current OTC identifier source can rebuild it safely.
 YOOV,NASDAQ,0.99,Reviewed predecessor drop NASDAQ::YOOV after successor NASDAQ::CIGL was already listed; exact evidence is recorded in listing_transitions.csv.
 YRD,NYSE,0.98,"Official listing name indicates this symbol is an excluded security line, not common equity: Yiren Digital Ltd. American Depositary Shares, each representing two ordinary shares"
