@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-08T22:14:27Z",
+    "generated_at": "2026-12-08T23:00:37Z",
     "source_files": {
       "listings_csv": "data/listings.csv",
       "instrument_scopes_csv": "data/instrument_scopes.csv",
@@ -96,17 +96,17 @@
     }
   },
   "identity": {
-    "official_isin_mismatch": 21,
+    "official_isin_mismatch": 22,
     "official_name_mismatch": 12,
     "open_collision_groups": 16,
-    "quarantine_unresolved": 1213,
+    "quarantine_unresolved": 1214,
     "quarantine_proposed_clear": 284,
     "quarantine_kept": 547
   },
   "entry_quality_status": {
-    "pass": 60148,
+    "pass": 60147,
     "source_gap": 3509,
-    "warn": 34,
+    "warn": 35,
     "notice": 12
   },
   "checks": [
@@ -114,9 +114,9 @@
       "name": "core_identity_known_bugs_zero",
       "status": "fail",
       "details": {
-        "official_isin_mismatch": 21,
+        "official_isin_mismatch": 22,
         "official_isin_mismatch_unexpected": 0,
-        "official_isin_mismatch_reviewed_holds": 21,
+        "official_isin_mismatch_reviewed_holds": 22,
         "open_collision_groups": 16,
         "sample_mismatch": [],
         "sample_collision_isins": [

@@ -5,16 +5,16 @@
     "classification_counts": {
       "alternate_listing_line": 3446,
       "ambiguous_same_venue_identifier": 196,
-      "exact_identity_conflict": 12447,
-      "exact_match": 100764,
+      "exact_identity_conflict": 12448,
+      "exact_match": 100763,
       "missing_from_database": 45092,
       "normalization_candidate": 1906,
       "out_of_scope": 8197
     },
-    "coverage_credited_keys": 100764,
+    "coverage_credited_keys": 100763,
     "unclassified_rows": 0,
     "in_scope_missing_rows": 45092,
-    "identity_conflict_rows": 12447,
+    "identity_conflict_rows": 12448,
     "mapping_candidate_rows": 1906
   },
   "rows": [
@@ -837053,10 +837053,10 @@
       "isins": "BMG0171K2008",
       "reference_scopes": "exchange_directory",
       "source_row_count": 1,
-      "classification": "exact_match",
-      "coverage_credit": "true",
+      "classification": "exact_identity_conflict",
+      "coverage_credit": "false",
       "matched_listing_keys": "HKEX::00241",
-      "evidence": "Venue, symbol, and instrument identity match exactly."
+      "evidence": "ISIN conflict: official=BMG0171K2008, current=BMG0171K1018"
     },
     {
       "reconciliation_key": "hkex_securities_list::HKEX::00242",
