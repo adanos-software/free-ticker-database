@@ -1,9 +1,9 @@
 {
   "summary": {
-    "generated_at": "2026-12-08T19:03:21Z",
-    "rows": 7929,
+    "generated_at": "2026-12-08T20:48:03Z",
+    "rows": 7928,
     "outcome_totals": {
-      "accepted_source_gap": 5084,
+      "accepted_source_gap": 5083,
       "core_exclusion_candidate": 552,
       "official_fill_required": 2293
     },
@@ -21,7 +21,7 @@
       "fundlike_stock_sector_gap": 32,
       "inactive_or_legacy_identifier_gap": 17,
       "official_current_directory_absent_identifier_gap": 2,
-      "official_identifier_not_exposed_source_gap": 133,
+      "official_identifier_not_exposed_source_gap": 132,
       "official_identifier_reference_unmatched_gap": 14,
       "official_identifier_source_gap": 1,
       "official_industry_taxonomy_unavailable_gap": 407,
@@ -33,7 +33,7 @@
     },
     "field_outcomes": {
       "missing_etf_category:accepted_source_gap": 143,
-      "missing_isin_primary:accepted_source_gap": 149,
+      "missing_isin_primary:accepted_source_gap": 148,
       "missing_isin_primary:core_exclusion_candidate": 507,
       "missing_isin_primary:official_fill_required": 1,
       "missing_sector_stock:accepted_source_gap": 494,
@@ -4834,23 +4834,6 @@
       "exchange": "TSXV",
       "asset_type": "Stock",
       "name": "Electrum Discovery Corp.",
-      "gap_class": "official_identifier_not_exposed_source_gap",
-      "source_of_truth_outcome": "accepted_source_gap",
-      "core_action": "keep_in_current_scope",
-      "fill_action": "leave_blank_until_source_available",
-      "review_needed": "true",
-      "decision_policy": "Keep the row as an explicit, review-gated source gap until the named source becomes available.",
-      "next_action": "Leave metadata blank, preserve the classification, and revisit only when a stronger source is found.",
-      "source_gate": "Exact symbol/name and direct ISIN evidence; do not infer from issuer name or exchange membership."
-    },
-    {
-      "field": "missing_isin_primary",
-      "target_field": "isin",
-      "listing_key": "TSXV::ICGH",
-      "ticker": "ICGH",
-      "exchange": "TSXV",
-      "asset_type": "Stock",
-      "name": "IC Group Holdings Inc.",
       "gap_class": "official_identifier_not_exposed_source_gap",
       "source_of_truth_outcome": "accepted_source_gap",
       "core_action": "keep_in_current_scope",

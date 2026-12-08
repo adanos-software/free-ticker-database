@@ -6,46 +6,177 @@
     "large_evidenced_removal_override": false
   },
   "summary": {
-    "before_rows": 97954,
+    "before_rows": 97962,
     "after_rows": 97962,
     "overall_shrink_pct": 0.0,
-    "removed_rows": 1,
-    "evidenced_removed_rows": 1,
+    "removed_rows": 0,
+    "evidenced_removed_rows": 0,
     "unevidenced_removed_rows": 0,
-    "critical_field_changes": 0,
+    "critical_field_changes": 25,
     "unevidenced_critical_field_changes": 0,
     "before_duplicate_listing_keys": 0,
     "after_duplicate_listing_keys": 0,
     "generated_official_change_evidence_rows": 0,
-    "generated_reviewed_transition_evidence_rows": 1
+    "generated_reviewed_transition_evidence_rows": 0
   },
   "failures": [],
   "unevidenced_removed_listing_keys": [],
-  "evidenced_removed_listing_keys": [
-    "NASDAQ::OMH"
-  ],
+  "evidenced_removed_listing_keys": [],
   "unevidenced_critical_field_changes": [],
-  "critical_field_changes": [],
-  "generated_official_change_evidence": [],
-  "generated_reviewed_transition_evidence": [
+  "critical_field_changes": [
     {
-      "listing_key": "NASDAQ::OMH",
-      "ticker": "OMH",
-      "exchange": "NASDAQ",
-      "event_type": "symbol_changed",
-      "field_name": "ticker",
-      "old_value": "OMH",
-      "new_value": "OMSW",
-      "before_row_sha256": "bdad4082cbdf4ca329110f0721ce18ebfad94021e92cb641fc0838e414628b37",
-      "effective_at": "",
-      "observed_at": "2026-12-08T19:01:01Z",
-      "source_key": "nasdaq_listed",
-      "source_url": "https://www.nasdaqtrader.com/dynamic/symdir/nasdaqlisted.txt",
-      "source_report": "data/review_overrides/listing_transitions.csv",
-      "observation_id": "686178750522de233e52f0fa",
-      "evidence_status": "reviewed"
+      "listing_key": "BSE_IN::BIRLACABLE",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
+      "new_value": "Information Technology"
+    },
+    {
+      "listing_key": "Bursa::7054",
+      "field_name": "stock_sector",
+      "old_value": "Consumer Discretionary",
+      "new_value": "Consumer Staples"
+    },
+    {
+      "listing_key": "FSX::PMRA",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Health Care"
+    },
+    {
+      "listing_key": "FSX::PSRA",
+      "field_name": "stock_sector",
+      "old_value": "Real Estate",
+      "new_value": "Industrials"
+    },
+    {
+      "listing_key": "KRX::003680",
+      "field_name": "stock_sector",
+      "old_value": "Energy",
+      "new_value": "Consumer Staples"
+    },
+    {
+      "listing_key": "LSE::0RC6",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
+      "new_value": "Health Care"
+    },
+    {
+      "listing_key": "NASDAQ::AGRZ",
+      "field_name": "isin",
+      "old_value": "KYG0136M1015",
+      "new_value": "KYG0136M1197"
+    },
+    {
+      "listing_key": "NSE_IN::BIRLACABLE",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
+      "new_value": "Information Technology"
+    },
+    {
+      "listing_key": "NSE_IN::CRAMC",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Financials"
+    },
+    {
+      "listing_key": "NYSE::CXW",
+      "field_name": "stock_sector",
+      "old_value": "Real Estate",
+      "new_value": "Industrials"
+    },
+    {
+      "listing_key": "OTC::AEGOF",
+      "field_name": "name",
+      "old_value": "Aegon N.V",
+      "new_value": "Aegon Ltd."
+    },
+    {
+      "listing_key": "OTC::AEGOF",
+      "field_name": "country",
+      "old_value": "Netherlands",
+      "new_value": "Bermuda"
+    },
+    {
+      "listing_key": "OTC::AEGOF",
+      "field_name": "country_code",
+      "old_value": "NL",
+      "new_value": "BM"
+    },
+    {
+      "listing_key": "OTC::AEGOF",
+      "field_name": "isin",
+      "old_value": "NL0000303709",
+      "new_value": "BMG0112X1056"
+    },
+    {
+      "listing_key": "OTC::ASMVY",
+      "field_name": "isin",
+      "old_value": "",
+      "new_value": "US00212G1085"
+    },
+    {
+      "listing_key": "OTC::PHMMF",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
+      "new_value": "Health Care"
+    },
+    {
+      "listing_key": "SET::TNDT",
+      "field_name": "isin",
+      "old_value": "TH0953010004",
+      "new_value": "TH0953010Z00"
+    },
+    {
+      "listing_key": "SZSE::002268",
+      "field_name": "name",
+      "old_value": "Westone Information Industry Inc",
+      "new_value": "CETC Cyberspace Security Technology Co., Ltd."
+    },
+    {
+      "listing_key": "TSXV::GNG",
+      "field_name": "isin",
+      "old_value": "CA3810591048",
+      "new_value": "CA3810592038"
+    },
+    {
+      "listing_key": "TSXV::ICGH",
+      "field_name": "isin",
+      "old_value": "",
+      "new_value": "CA4492741091"
+    },
+    {
+      "listing_key": "XSTU::KEH",
+      "field_name": "name",
+      "old_value": "CHINESE PEOPLE HLDG (KEH.SG)",
+      "new_value": "Chinese People Holdings Company Limited"
+    },
+    {
+      "listing_key": "XSTU::ORG",
+      "field_name": "name",
+      "old_value": "CHINA ORIENTAL GRP (ORG.SG)",
+      "new_value": "China Oriental Group Company Limited"
+    },
+    {
+      "listing_key": "XSTU::PSRA",
+      "field_name": "stock_sector",
+      "old_value": "Real Estate",
+      "new_value": "Industrials"
+    },
+    {
+      "listing_key": "XSTU::SAK",
+      "field_name": "name",
+      "old_value": "SINOPEC KANTONS (SAK.SG)",
+      "new_value": "Sinopec Kantons Holdings Limited"
+    },
+    {
+      "listing_key": "XSTU::SAK",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Energy"
     }
   ],
+  "generated_official_change_evidence": [],
+  "generated_reviewed_transition_evidence": [],
   "venue_findings": [
     {
       "exchange": "ADX",
@@ -94,7 +225,7 @@
     },
     {
       "exchange": "BATS",
-      "before_rows": 1365,
+      "before_rows": 1370,
       "after_rows": 1370,
       "shrink_pct": 0.0,
       "removed_rows": 0,
@@ -445,10 +576,10 @@
     },
     {
       "exchange": "NASDAQ",
-      "before_rows": 4772,
+      "before_rows": 4774,
       "after_rows": 4774,
       "shrink_pct": 0.0,
-      "removed_rows": 1,
+      "removed_rows": 0,
       "unevidenced_removed_rows": 0,
       "status": "pass"
     },
@@ -499,7 +630,7 @@
     },
     {
       "exchange": "NYSE",
-      "before_rows": 2026,
+      "before_rows": 2027,
       "after_rows": 2027,
       "shrink_pct": 0.0,
       "removed_rows": 0,
