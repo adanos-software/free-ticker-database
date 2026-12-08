@@ -5,17 +5,17 @@
     "classification_counts": {
       "alternate_listing_line": 3505,
       "ambiguous_same_venue_identifier": 196,
-      "exact_identity_conflict": 12451,
-      "exact_match": 100778,
-      "missing_from_database": 44992,
-      "normalization_candidate": 1888,
+      "exact_identity_conflict": 12450,
+      "exact_match": 100777,
+      "missing_from_database": 44993,
+      "normalization_candidate": 1889,
       "out_of_scope": 8154
     },
-    "coverage_credited_keys": 100778,
+    "coverage_credited_keys": 100777,
     "unclassified_rows": 0,
-    "in_scope_missing_rows": 44992,
-    "identity_conflict_rows": 12451,
-    "mapping_candidate_rows": 1888
+    "in_scope_missing_rows": 44993,
+    "identity_conflict_rows": 12450,
+    "mapping_candidate_rows": 1889
   },
   "rows": [
     {
@@ -1559389,10 +1559389,10 @@
       "isins": "",
       "reference_scopes": "exchange_directory",
       "source_row_count": 1,
-      "classification": "exact_match",
-      "coverage_credit": "true",
-      "matched_listing_keys": "NASDAQ::JBDI",
-      "evidence": "Venue, symbol, and instrument identity match exactly."
+      "classification": "normalization_candidate",
+      "coverage_credit": "false",
+      "matched_listing_keys": "NASDAQ::ZYMX",
+      "evidence": "Discovery-only candidate; requires an explicit reviewed one-to-one mapping before coverage credit."
     },
     {
       "reconciliation_key": "nasdaq_listed::NASDAQ::JBHT",
@@ -1716029,10 +1716029,10 @@
       "isins": "",
       "reference_scopes": "exchange_directory",
       "source_row_count": 1,
-      "classification": "exact_identity_conflict",
-      "coverage_credit": "false",
+      "classification": "exact_match",
+      "coverage_credit": "true",
       "matched_listing_keys": "NYSE::EVR",
-      "evidence": "official and current names do not form one conservative identity family"
+      "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
       "reconciliation_key": "nasdaq_other_listed::NYSE::EVT",
@@ -2092797,10 +2092797,10 @@
       "isins": "",
       "reference_scopes": "exchange_directory",
       "source_row_count": 1,
-      "classification": "exact_match",
-      "coverage_credit": "true",
-      "matched_listing_keys": "NASDAQ::JBDI",
-      "evidence": "Venue, symbol, and instrument identity match exactly."
+      "classification": "missing_from_database",
+      "coverage_credit": "false",
+      "matched_listing_keys": "",
+      "evidence": "No venue-specific identity-compatible listing was found."
     },
     {
       "reconciliation_key": "sec_company_tickers_exchange::NASDAQ::JBHT",
