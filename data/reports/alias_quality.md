@@ -1,6 +1,6 @@
 # Alias Quality Report
 
-Generated at: `2026-12-08T21:26:17Z`
+Generated at: `2026-12-08T23:01:50Z`
 
 This report classifies `data/aliases.csv` for Natural-Language detection safety.
 Identifier aliases remain useful for lookup, but are rejected for mention detection.
@@ -9,23 +9,23 @@ Identifier aliases remain useful for lookup, but are rejected for mention detect
 
 | Status | Rows |
 |---|---:|
-| reject | 68,542 |
-| accept | 60,828 |
+| reject | 68,543 |
+| accept | 60,829 |
 | review | 481 |
 
 ## Detection Policies
 
 | Policy | Rows |
 |---|---:|
-| identifier_only | 68,542 |
-| safe_natural_language | 60,828 |
+| identifier_only | 68,543 |
+| safe_natural_language | 60,829 |
 | symbol_alias_only | 481 |
 
 ## Top Reasons
 
 | Reason | Rows |
 |---|---:|
-| identifier_alias | 68,542 |
-| accepted_name_alias | 60,828 |
+| identifier_alias | 68,543 |
+| accepted_name_alias | 60,829 |
 | same_as_ticker | 478 |
 | exchange_ticker_alias | 3 |

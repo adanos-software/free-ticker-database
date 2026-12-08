@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-08T21:21:43Z",
+  "generated_at": "2026-12-08T22:34:28Z",
   "policy": "canonical names are changed only by active official evidence matching listing_key, asset_type and the current valid ISIN",
-  "reconciled_rows": 1946,
+  "reconciled_rows": 1947,
   "applied_rows": 0,
-  "proposed_rows": 1946,
+  "proposed_rows": 1947,
   "csv": "data/reports/official_name_reconciliation.csv",
   "rows": [
     {
@@ -14119,6 +14119,21 @@
       "reference_scope": "exchange_directory",
       "source_url": "https://www.hkex.com.hk/eng/services/trading/securities/securitieslists/ListOfSecurities.xlsx",
       "observation_id": "e4cb505f6dcd0d276eb5f6fc",
+      "evidence_status": "active_official_exact_listing_isin_name"
+    },
+    {
+      "listing_key": "HKEX::01657",
+      "action": "proposed",
+      "ticker": "01657",
+      "exchange": "HKEX",
+      "asset_type": "Stock",
+      "isin": "KYG8061B1150",
+      "old_name": "SG GROUP HLDGS",
+      "new_name": "SEFON HOLDINGS",
+      "source_key": "hkex_securities_list",
+      "reference_scope": "exchange_directory",
+      "source_url": "https://www.hkex.com.hk/eng/services/trading/securities/securitieslists/ListOfSecurities.xlsx",
+      "observation_id": "e89029eb3d8f1c269e96afa4",
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {

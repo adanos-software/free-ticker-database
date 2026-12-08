@@ -538,7 +538,7 @@
       "etf_missing_count": 0,
       "exchange": "HKEX",
       "field": "missing_sector_stock",
-      "missing_count": 54,
+      "missing_count": 55,
       "notes": "Source research needed before applying.",
       "official_source_count": 1,
       "priority_bucket": "ranked_by_missing_count",
@@ -547,7 +547,7 @@
       "reference_scopes": "exchange_directory",
       "review_needed": true,
       "script": "scripts/fetch_exchange_masterfiles.py; scripts/backfill_financedatabase_metadata.py",
-      "stock_missing_count": 54,
+      "stock_missing_count": 55,
       "target_field": "stock_sector",
       "venue_status": "official_full"
     },
@@ -1321,9 +1321,9 @@
     "field_totals": {
       "missing_etf_category": 143,
       "missing_isin_primary": 656,
-      "missing_sector_stock": 573
+      "missing_sector_stock": 574
     },
-    "generated_at": "2026-12-08T21:26:13Z",
+    "generated_at": "2026-12-08T23:01:45Z",
     "legacy_primary_ticker_collision_rows": 4860,
     "model_notes": {
       "listing_key_first": "The core security model is now listing_key-first. Global ticker uniqueness only remains as a compatibility constraint in tickers.csv.",
@@ -1534,13 +1534,13 @@
         "etf_missing_count": 0,
         "exchange": "HKEX",
         "field": "missing_sector_stock",
-        "missing_count": 54,
+        "missing_count": 55,
         "official_source_count": 1,
         "recommended_source": "Official industry classification or reviewed FinanceDatabase sector fallback.",
         "review_needed": true,
         "safe_action": "candidate_for_official_followup",
         "script": "scripts/fetch_exchange_masterfiles.py; scripts/backfill_financedatabase_metadata.py",
-        "stock_missing_count": 54,
+        "stock_missing_count": 55,
         "target_field": "stock_sector",
         "venue_status": "official_full",
         "why_next": "highest remaining missing-count workflow"
@@ -1605,7 +1605,7 @@
         "why_next": "highest remaining missing-count workflow"
       }
     ],
-    "official_masterfile_collisions": 11726,
+    "official_masterfile_collisions": 11728,
     "rows": 69
   }
 }
