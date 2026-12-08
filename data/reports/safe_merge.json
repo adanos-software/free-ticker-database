@@ -6,13 +6,13 @@
     "large_evidenced_removal_override": false
   },
   "summary": {
-    "before_rows": 97803,
+    "before_rows": 97954,
     "after_rows": 97954,
     "overall_shrink_pct": 0.0,
     "removed_rows": 0,
     "evidenced_removed_rows": 0,
     "unevidenced_removed_rows": 0,
-    "critical_field_changes": 0,
+    "critical_field_changes": 18,
     "unevidenced_critical_field_changes": 0,
     "before_duplicate_listing_keys": 0,
     "after_duplicate_listing_keys": 0,
@@ -23,7 +23,116 @@
   "unevidenced_removed_listing_keys": [],
   "evidenced_removed_listing_keys": [],
   "unevidenced_critical_field_changes": [],
-  "critical_field_changes": [],
+  "critical_field_changes": [
+    {
+      "listing_key": "Bursa::0210",
+      "field_name": "name",
+      "old_value": "Kim Hin Joo",
+      "new_value": "Arvex Berhad"
+    },
+    {
+      "listing_key": "Bursa::0210",
+      "field_name": "stock_sector",
+      "old_value": "Financials",
+      "new_value": "Consumer Discretionary"
+    },
+    {
+      "listing_key": "Bursa::5191",
+      "field_name": "stock_sector",
+      "old_value": "Consumer Discretionary",
+      "new_value": "Real Estate"
+    },
+    {
+      "listing_key": "FSX::TMV",
+      "field_name": "stock_sector",
+      "old_value": "Materials",
+      "new_value": "Information Technology"
+    },
+    {
+      "listing_key": "HKEX::08123",
+      "field_name": "stock_sector",
+      "old_value": "Financials",
+      "new_value": "Consumer Discretionary"
+    },
+    {
+      "listing_key": "KRX::012320",
+      "field_name": "name",
+      "old_value": "Kyungdong Gas",
+      "new_value": "Kyungdong Invest Co., Ltd."
+    },
+    {
+      "listing_key": "LSE::0A36",
+      "field_name": "stock_sector",
+      "old_value": "Materials",
+      "new_value": "Information Technology"
+    },
+    {
+      "listing_key": "NASDAQ::CCTG",
+      "field_name": "isin",
+      "old_value": "KYG1993R1184",
+      "new_value": "KYG1993R1267"
+    },
+    {
+      "listing_key": "SSE::688535",
+      "field_name": "stock_sector",
+      "old_value": "Materials",
+      "new_value": "Information Technology"
+    },
+    {
+      "listing_key": "STO::GULD",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
+      "new_value": "Consumer Discretionary"
+    },
+    {
+      "listing_key": "SZSE::002667",
+      "field_name": "name",
+      "old_value": "AnShan Heavy Duty Mining Machinery Co Ltd",
+      "new_value": "Willing New Energy Co., Ltd."
+    },
+    {
+      "listing_key": "SZSE::300233",
+      "field_name": "name",
+      "old_value": "Shandong Jincheng Pharmaceutical and Chemical Co Ltd",
+      "new_value": "Shandong Jincheng Pharmaceutical Group Co., Ltd."
+    },
+    {
+      "listing_key": "SZSE::301479",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
+      "new_value": "Information Technology"
+    },
+    {
+      "listing_key": "TPEX::2718",
+      "field_name": "stock_sector",
+      "old_value": "Consumer Discretionary",
+      "new_value": "Real Estate"
+    },
+    {
+      "listing_key": "TPEX::8472",
+      "field_name": "name",
+      "old_value": "GOMAJI Corp. LTD",
+      "new_value": "Navicare Biotech Co., Ltd."
+    },
+    {
+      "listing_key": "TSXV::SKP",
+      "field_name": "isin",
+      "old_value": "CA86332K2020",
+      "new_value": "CA86332K5098"
+    },
+    {
+      "listing_key": "XETRA::TMV",
+      "field_name": "name",
+      "old_value": "TeamViewer AG",
+      "new_value": "TeamViewer SE"
+    },
+    {
+      "listing_key": "XETRA::TMV",
+      "field_name": "stock_sector",
+      "old_value": "Materials",
+      "new_value": "Information Technology"
+    }
+  ],
   "generated_official_change_evidence": [],
   "generated_reviewed_transition_evidence": [],
   "venue_findings": [
@@ -38,7 +147,7 @@
     },
     {
       "exchange": "AMS",
-      "before_rows": 750,
+      "before_rows": 751,
       "after_rows": 751,
       "shrink_pct": 0.0,
       "removed_rows": 0,
@@ -263,7 +372,7 @@
     },
     {
       "exchange": "Euronext",
-      "before_rows": 1476,
+      "before_rows": 1486,
       "after_rows": 1486,
       "shrink_pct": 0.0,
       "removed_rows": 0,
@@ -380,7 +489,7 @@
     },
     {
       "exchange": "LSE",
-      "before_rows": 7024,
+      "before_rows": 7085,
       "after_rows": 7085,
       "shrink_pct": 0.0,
       "removed_rows": 0,
@@ -605,7 +714,7 @@
     },
     {
       "exchange": "SIX",
-      "before_rows": 1263,
+      "before_rows": 1304,
       "after_rows": 1304,
       "shrink_pct": 0.0,
       "removed_rows": 0,
@@ -758,7 +867,7 @@
     },
     {
       "exchange": "XETRA",
-      "before_rows": 5627,
+      "before_rows": 5665,
       "after_rows": 5665,
       "shrink_pct": 0.0,
       "removed_rows": 0,
