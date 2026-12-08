@@ -1,18 +1,19 @@
 {
   "_meta": {
     "entry_quality_csv": "data/reports/entry_quality.csv",
-    "generated_at": "2026-12-07T23:59:02Z",
+    "generated_at": "2026-12-08T06:49:34Z",
     "policy": "Command evidence for the entry-quality release gate. New warn rows or quarantine rows fail the gate.",
     "warn_allowlist_csv": "data/reports/entry_quality_warn_allowlist.csv"
   },
-  "allowed_warn_count": 48,
+  "allowed_warn_count": 49,
   "passed": true,
   "quarantine_count": 0,
   "quarantined": [],
   "stale_allowlist": [
+    "Bursa::0210",
     "NSE_IN::DHTL"
   ],
-  "stale_allowlist_count": 1,
+  "stale_allowlist_count": 2,
   "unexpected_warn_count": 0,
   "unexpected_warns": [],
   "warn_count": 47
