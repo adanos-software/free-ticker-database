@@ -500,7 +500,7 @@
       "etf_missing_count": 0,
       "exchange": "FSX",
       "field": "missing_sector_stock",
-      "missing_count": 197,
+      "missing_count": 194,
       "notes": "Source research needed before applying.",
       "official_source_count": 1,
       "priority_bucket": "ranked_by_missing_count",
@@ -509,7 +509,7 @@
       "reference_scopes": "exchange_directory",
       "review_needed": true,
       "script": "scripts/fetch_exchange_masterfiles.py; scripts/backfill_financedatabase_metadata.py",
-      "stock_missing_count": 197,
+      "stock_missing_count": 194,
       "target_field": "stock_sector",
       "venue_status": "official_full"
     },
@@ -1321,10 +1321,10 @@
     "field_totals": {
       "missing_etf_category": 136,
       "missing_isin_primary": 649,
-      "missing_sector_stock": 575
+      "missing_sector_stock": 572
     },
-    "generated_at": "2026-12-07T23:56:02Z",
-    "legacy_primary_ticker_collision_rows": 4840,
+    "generated_at": "2026-12-08T18:18:10Z",
+    "legacy_primary_ticker_collision_rows": 4860,
     "model_notes": {
       "listing_key_first": "The core security model is now listing_key-first. Global ticker uniqueness only remains as a compatibility constraint in tickers.csv.",
       "sector_split": "Use stock_sector for stock rows and etf_category for ETF rows; the legacy sector export has been removed.",
@@ -1427,7 +1427,7 @@
         "etf_missing_count": 0,
         "exchange": "FSX",
         "field": "missing_sector_stock",
-        "missing_count": 197,
+        "missing_count": 194,
         "official_source_count": 1,
         "recommended_source": "Implemented official venue source layer; residual row needs a stronger official taxonomy/detail source.",
         "residual_gate": "source_gap_classification_blocks_direct_apply",
@@ -1435,8 +1435,8 @@
         "safe_action": "candidate_for_official_followup",
         "script": "scripts/fetch_exchange_masterfiles.py; scripts/backfill_financedatabase_metadata.py",
         "source_gap_class": "official_industry_taxonomy_unavailable_gap",
-        "source_gap_rows": 192,
-        "stock_missing_count": 197,
+        "source_gap_rows": 189,
+        "stock_missing_count": 194,
         "target_field": "stock_sector",
         "venue_status": "official_full",
         "why_next": "source-gap classification review-gated workflow"
@@ -1605,7 +1605,7 @@
         "why_next": "highest remaining missing-count workflow"
       }
     ],
-    "official_masterfile_collisions": 11790,
+    "official_masterfile_collisions": 11725,
     "rows": 69
   }
 }

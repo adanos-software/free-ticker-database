@@ -1,12 +1,12 @@
 {
   "summary": {
-    "generated_at": "2026-12-08T15:41:03Z",
-    "rows": 7915,
+    "generated_at": "2026-12-08T18:18:09Z",
+    "rows": 7916,
     "field_totals": {
       "missing_etf_category": 136,
       "missing_isin_primary": 649,
       "missing_sector_stock": 572,
-      "official_reference_gap": 6558
+      "official_reference_gap": 6559
     },
     "class_totals": {
       "adr_cdr_or_depositary_identifier_gap": 8,
@@ -28,7 +28,7 @@
       "official_industry_taxonomy_unavailable_gap": 407,
       "official_product_taxonomy_unavailable_gap": 87,
       "official_reference_symbol_collision_gap": 1212,
-      "official_reference_unmatched_source_gap": 5346,
+      "official_reference_unmatched_source_gap": 5347,
       "otc_sector_source_gap": 87,
       "shell_or_cpc_sector_gap": 7
     },
@@ -54,7 +54,7 @@
       "missing_sector_stock:otc_sector_source_gap": 87,
       "missing_sector_stock:shell_or_cpc_sector_gap": 7,
       "official_reference_gap:official_reference_symbol_collision_gap": 1212,
-      "official_reference_gap:official_reference_unmatched_source_gap": 5346
+      "official_reference_gap:official_reference_unmatched_source_gap": 5347
     },
     "top_exchanges_by_field": {
       "missing_etf_category": [
@@ -202,7 +202,7 @@
         },
         {
           "exchange": "NASDAQ",
-          "rows": 179
+          "rows": 180
         },
         {
           "exchange": "AMS",
@@ -291,7 +291,7 @@
         "field": "official_reference_gap",
         "gap_class": "official_reference_unmatched_source_gap",
         "exchange": "NASDAQ",
-        "rows": 116,
+        "rows": 117,
         "recommended_next_source": "Fresh official exchange directory, scoped alias review, or source-of-truth decision.",
         "source_gate": "Require an active official reference match for the listing key, or a documented blocker/out-of-scope decision."
       },
@@ -61366,6 +61366,23 @@
       "recommended_next_source": "Fresh official exchange directory, scoped alias review, or source-of-truth decision.",
       "source_gate": "Require an active official reference match for the listing key, or a documented blocker/out-of-scope decision.",
       "source_gap_context": "listing_key=NASDAQ::ZTEK;exchange=NASDAQ;ticker=ZTEK;asset_type=Stock;field=official_reference_gap;target_field=official_reference",
+      "classification_context": "gap_class=official_reference_unmatched_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
+      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=official_reference;gap_class=official_reference_unmatched_source_gap"
+    },
+    {
+      "field": "official_reference_gap",
+      "target_field": "official_reference",
+      "listing_key": "NASDAQ::ZYMX",
+      "ticker": "ZYMX",
+      "exchange": "NASDAQ",
+      "asset_type": "Stock",
+      "name": "JBDI Holdings Limited - Class A Ordinary Shares",
+      "gap_class": "official_reference_unmatched_source_gap",
+      "review_needed": "true",
+      "confidence_policy": "An official venue source exists, but the row has no active exact official reference match; require refreshed official directory evidence, a scoped alias mapping, or a documented out-of-scope decision before changing the row.",
+      "recommended_next_source": "Fresh official exchange directory, scoped alias review, or source-of-truth decision.",
+      "source_gate": "Require an active official reference match for the listing key, or a documented blocker/out-of-scope decision.",
+      "source_gap_context": "listing_key=NASDAQ::ZYMX;exchange=NASDAQ;ticker=ZYMX;asset_type=Stock;field=official_reference_gap;target_field=official_reference",
       "classification_context": "gap_class=official_reference_unmatched_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=official_reference;gap_class=official_reference_unmatched_source_gap"
     },
