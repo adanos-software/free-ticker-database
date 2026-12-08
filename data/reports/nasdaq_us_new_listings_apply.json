@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-07T23:50:20Z",
-    "previous_reference_csv": "/tmp/reference-before-masterfile-rotation.csv",
+    "generated_at": "2026-12-08T18:59:33Z",
+    "previous_reference_csv": "/tmp/reference-before-nasdaq-us.csv",
     "current_reference_csv": "data/masterfiles/reference.csv",
     "supplement_csv": "data/masterfiles/supplemental_listings.csv",
     "coverage_expansion_csv": "data/coverage_expansion_listings.csv",
@@ -11,16 +11,188 @@
       "ETF",
       "Stock"
     ],
-    "new_supported_rows": 0,
-    "accepted_rows": 0,
-    "skipped_rows": 0,
-    "detected_symbol_changes": 0,
+    "new_supported_rows": 12,
+    "accepted_rows": 9,
+    "skipped_rows": 3,
+    "detected_symbol_changes": 1,
     "detected_venue_changes": 0,
-    "review_override_files_rekeyed": [],
-    "accepted_by_exchange": {},
-    "accepted_by_target": {},
-    "skipped_by_reason": {}
+    "review_override_files_rekeyed": [
+      "metadata_updates.csv"
+    ],
+    "accepted_by_exchange": {
+      "BATS": 5,
+      "NASDAQ": 3,
+      "NYSE": 1
+    },
+    "accepted_by_target": {
+      "supplement": 9
+    },
+    "skipped_by_reason": {
+      "already_in_listings": 2,
+      "reviewed_drop_entry": 1
+    }
   },
-  "accepted": [],
-  "skipped": []
+  "accepted": [
+    {
+      "ticker": "HFA",
+      "name": "NAA Allocation ETF",
+      "exchange": "BATS",
+      "asset_type": "ETF",
+      "sector": "",
+      "country": "United States",
+      "country_code": "US",
+      "isin": "",
+      "aliases": "",
+      "source_key": "nasdaq_other_listed",
+      "source_url": "https://www.nasdaqtrader.com/dynamic/symdir/otherlisted.txt",
+      "reference_scope": "exchange_directory",
+      "apply_target": "supplement"
+    },
+    {
+      "ticker": "SCFL",
+      "name": "Sterling Capital Large Cap Value Focused Factor ETF",
+      "exchange": "BATS",
+      "asset_type": "ETF",
+      "sector": "",
+      "country": "United States",
+      "country_code": "US",
+      "isin": "",
+      "aliases": "",
+      "source_key": "nasdaq_other_listed",
+      "source_url": "https://www.nasdaqtrader.com/dynamic/symdir/otherlisted.txt",
+      "reference_scope": "exchange_directory",
+      "apply_target": "supplement"
+    },
+    {
+      "ticker": "SCNC",
+      "name": "Sterling Capital North Carolina Intermediate Tax-Free ETF",
+      "exchange": "BATS",
+      "asset_type": "ETF",
+      "sector": "",
+      "country": "United States",
+      "country_code": "US",
+      "isin": "",
+      "aliases": "",
+      "source_key": "nasdaq_other_listed",
+      "source_url": "https://www.nasdaqtrader.com/dynamic/symdir/otherlisted.txt",
+      "reference_scope": "exchange_directory",
+      "apply_target": "supplement"
+    },
+    {
+      "ticker": "SCSV",
+      "name": "Sterling Capital Small Cap Value ETF",
+      "exchange": "BATS",
+      "asset_type": "ETF",
+      "sector": "",
+      "country": "United States",
+      "country_code": "US",
+      "isin": "",
+      "aliases": "",
+      "source_key": "nasdaq_other_listed",
+      "source_url": "https://www.nasdaqtrader.com/dynamic/symdir/otherlisted.txt",
+      "reference_scope": "exchange_directory",
+      "apply_target": "supplement"
+    },
+    {
+      "ticker": "SCVA",
+      "name": "Sterling Capital Virginia Intermediate Tax-Free ETF",
+      "exchange": "BATS",
+      "asset_type": "ETF",
+      "sector": "",
+      "country": "United States",
+      "country_code": "US",
+      "isin": "",
+      "aliases": "",
+      "source_key": "nasdaq_other_listed",
+      "source_url": "https://www.nasdaqtrader.com/dynamic/symdir/otherlisted.txt",
+      "reference_scope": "exchange_directory",
+      "apply_target": "supplement"
+    },
+    {
+      "ticker": "EZAI",
+      "name": "AlphaDroid NextGen Defensive Momentum ETF",
+      "exchange": "NASDAQ",
+      "asset_type": "ETF",
+      "sector": "",
+      "country": "United States",
+      "country_code": "US",
+      "isin": "",
+      "aliases": "",
+      "source_key": "nasdaq_listed",
+      "source_url": "https://www.nasdaqtrader.com/dynamic/symdir/nasdaqlisted.txt",
+      "reference_scope": "exchange_directory",
+      "apply_target": "supplement"
+    },
+    {
+      "ticker": "EZSX",
+      "name": "AlphaDroid Sweet 16 Stocks & Defensive Asset Rotation ETF",
+      "exchange": "NASDAQ",
+      "asset_type": "ETF",
+      "sector": "",
+      "country": "United States",
+      "country_code": "US",
+      "isin": "",
+      "aliases": "",
+      "source_key": "nasdaq_listed",
+      "source_url": "https://www.nasdaqtrader.com/dynamic/symdir/nasdaqlisted.txt",
+      "reference_scope": "exchange_directory",
+      "apply_target": "supplement"
+    },
+    {
+      "ticker": "OMSW",
+      "name": "Ohmyswift Limited - Class A Ordinary Shares",
+      "exchange": "NASDAQ",
+      "asset_type": "Stock",
+      "sector": "Communication Services",
+      "country": "Cayman Islands",
+      "country_code": "KY",
+      "isin": "KYG6S38M1318",
+      "aliases": "ohmyhome",
+      "source_key": "nasdaq_listed",
+      "source_url": "https://www.nasdaqtrader.com/dynamic/symdir/nasdaqlisted.txt",
+      "reference_scope": "exchange_directory",
+      "apply_target": "supplement"
+    },
+    {
+      "ticker": "SMDS",
+      "name": "DS Smith plc American Depositary Shares, each representing five (5) ordinary shares",
+      "exchange": "NYSE",
+      "asset_type": "Stock",
+      "sector": "",
+      "country": "",
+      "country_code": "",
+      "isin": "",
+      "aliases": "",
+      "source_key": "nasdaq_other_listed",
+      "source_url": "https://www.nasdaqtrader.com/dynamic/symdir/otherlisted.txt",
+      "reference_scope": "exchange_directory",
+      "apply_target": "supplement"
+    }
+  ],
+  "skipped": [
+    {
+      "ticker": "RITR",
+      "exchange": "NASDAQ",
+      "name": "Reitar Logtech Holdings Limited - Class A Ordinary Shares",
+      "asset_type": "Stock",
+      "source_key": "nasdaq_listed",
+      "skip_reason": "already_in_listings"
+    },
+    {
+      "ticker": "ZYMX",
+      "exchange": "NASDAQ",
+      "name": "JBDI Holdings Limited - Class A Ordinary Shares",
+      "asset_type": "Stock",
+      "source_key": "nasdaq_listed",
+      "skip_reason": "already_in_listings"
+    },
+    {
+      "ticker": "MYND",
+      "exchange": "NYSE MKT",
+      "name": "Mynd.ai, Inc. American Depositary Shares, each representing seventy-five (75) Class A Ordinary Shares",
+      "asset_type": "Stock",
+      "source_key": "nasdaq_other_listed",
+      "skip_reason": "reviewed_drop_entry"
+    }
+  ]
 }

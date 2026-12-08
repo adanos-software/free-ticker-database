@@ -1,25 +1,25 @@
 # Entry Quality Report
 
-Generated at: `2026-12-08T18:18:00Z`
+Generated at: `2026-12-08T19:03:09Z`
 
 ## Status Counts
 
 | Status | Rows |
 |---|---:|
 | notice | 14 |
-| pass | 87,077 |
-| source_gap | 10,816 |
+| pass | 87,080 |
+| source_gap | 10,821 |
 | warn | 47 |
 
 ## Issue Counts
 
 | Issue | Rows |
 |---|---:|
-| official_reference_gap | 6,559 |
+| official_reference_gap | 6,556 |
 | venue_missing_official_source | 3,287 |
-| expected_missing_primary_isin | 649 |
-| missing_stock_sector | 547 |
-| missing_etf_category | 145 |
+| expected_missing_primary_isin | 657 |
+| missing_stock_sector | 548 |
+| missing_etf_category | 152 |
 | official_name_mismatch | 24 |
 | official_isin_mismatch | 23 |
 | low_company_name_overlap | 15 |
@@ -32,7 +32,7 @@ Generated at: `2026-12-08T18:18:00Z`
 | OTC | 8,499 | 2 | 3,240 | 11 | 0 |
 | XSTU | 0 | 0 | 2,773 | 0 | 0 |
 | FSX | 7,609 | 0 | 534 | 0 | 0 |
-| NASDAQ | 4,493 | 6 | 270 | 3 | 0 |
+| NASDAQ | 4,495 | 6 | 270 | 3 | 0 |
 | XETRA | 5,408 | 0 | 257 | 0 | 0 |
 | BMV | 91 | 0 | 253 | 0 | 0 |
 | Munich | 0 | 0 | 223 | 0 | 0 |
@@ -46,7 +46,7 @@ Generated at: `2026-12-08T18:18:00Z`
 | TSXV | 1,279 | 0 | 139 | 4 | 0 |
 | NYSE ARCA | 2,545 | 2 | 134 | 1 | 0 |
 | HKEX | 3,149 | 0 | 128 | 2 | 0 |
-| NYSE | 1,925 | 0 | 101 | 0 | 0 |
+| NYSE | 1,925 | 0 | 102 | 0 | 0 |
 | NSE_IN | 3,467 | 0 | 92 | 0 | 0 |
 | TASE | 711 | 0 | 90 | 0 | 0 |
 

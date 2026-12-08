@@ -1,24 +1,24 @@
 {
   "summary": {
-    "generated_at": "2026-12-08T18:18:09Z",
-    "rows": 7916,
+    "generated_at": "2026-12-08T19:03:21Z",
+    "rows": 7929,
     "field_totals": {
-      "missing_etf_category": 136,
-      "missing_isin_primary": 649,
-      "missing_sector_stock": 572,
-      "official_reference_gap": 6559
+      "missing_etf_category": 143,
+      "missing_isin_primary": 657,
+      "missing_sector_stock": 573,
+      "official_reference_gap": 6556
     },
     "class_totals": {
-      "adr_cdr_or_depositary_identifier_gap": 8,
-      "adr_cdr_or_depositary_sector_gap": 5,
+      "adr_cdr_or_depositary_identifier_gap": 9,
+      "adr_cdr_or_depositary_sector_gap": 6,
       "capital_pool_or_halted_identifier_gap": 28,
       "commodity_etf_category_gap": 6,
       "debt_or_securitized_identifier_gap": 85,
       "digital_asset_etf_category_gap": 1,
-      "equity_etf_category_gap": 35,
+      "equity_etf_category_gap": 36,
       "exchange_industry_source_gap": 34,
       "fixed_income_etf_category_gap": 7,
-      "fund_or_trust_identifier_gap": 361,
+      "fund_or_trust_identifier_gap": 368,
       "fundlike_stock_sector_gap": 32,
       "inactive_or_legacy_identifier_gap": 17,
       "official_current_directory_absent_identifier_gap": 2,
@@ -26,35 +26,35 @@
       "official_identifier_reference_unmatched_gap": 14,
       "official_identifier_source_gap": 1,
       "official_industry_taxonomy_unavailable_gap": 407,
-      "official_product_taxonomy_unavailable_gap": 87,
-      "official_reference_symbol_collision_gap": 1212,
-      "official_reference_unmatched_source_gap": 5347,
+      "official_product_taxonomy_unavailable_gap": 93,
+      "official_reference_symbol_collision_gap": 1211,
+      "official_reference_unmatched_source_gap": 5345,
       "otc_sector_source_gap": 87,
       "shell_or_cpc_sector_gap": 7
     },
     "class_by_field": {
       "missing_etf_category:commodity_etf_category_gap": 6,
       "missing_etf_category:digital_asset_etf_category_gap": 1,
-      "missing_etf_category:equity_etf_category_gap": 35,
+      "missing_etf_category:equity_etf_category_gap": 36,
       "missing_etf_category:fixed_income_etf_category_gap": 7,
-      "missing_etf_category:official_product_taxonomy_unavailable_gap": 87,
-      "missing_isin_primary:adr_cdr_or_depositary_identifier_gap": 8,
+      "missing_etf_category:official_product_taxonomy_unavailable_gap": 93,
+      "missing_isin_primary:adr_cdr_or_depositary_identifier_gap": 9,
       "missing_isin_primary:capital_pool_or_halted_identifier_gap": 28,
       "missing_isin_primary:debt_or_securitized_identifier_gap": 85,
-      "missing_isin_primary:fund_or_trust_identifier_gap": 361,
+      "missing_isin_primary:fund_or_trust_identifier_gap": 368,
       "missing_isin_primary:inactive_or_legacy_identifier_gap": 17,
       "missing_isin_primary:official_current_directory_absent_identifier_gap": 2,
       "missing_isin_primary:official_identifier_not_exposed_source_gap": 133,
       "missing_isin_primary:official_identifier_reference_unmatched_gap": 14,
       "missing_isin_primary:official_identifier_source_gap": 1,
-      "missing_sector_stock:adr_cdr_or_depositary_sector_gap": 5,
+      "missing_sector_stock:adr_cdr_or_depositary_sector_gap": 6,
       "missing_sector_stock:exchange_industry_source_gap": 34,
       "missing_sector_stock:fundlike_stock_sector_gap": 32,
       "missing_sector_stock:official_industry_taxonomy_unavailable_gap": 407,
       "missing_sector_stock:otc_sector_source_gap": 87,
       "missing_sector_stock:shell_or_cpc_sector_gap": 7,
-      "official_reference_gap:official_reference_symbol_collision_gap": 1212,
-      "official_reference_gap:official_reference_unmatched_source_gap": 5347
+      "official_reference_gap:official_reference_symbol_collision_gap": 1211,
+      "official_reference_gap:official_reference_unmatched_source_gap": 5345
     },
     "top_exchanges_by_field": {
       "missing_etf_category": [
@@ -64,19 +64,19 @@
         },
         {
           "exchange": "BATS",
-          "rows": 24
+          "rows": 29
         },
         {
           "exchange": "NYSE ARCA",
           "rows": 21
         },
         {
-          "exchange": "AMS",
-          "rows": 17
+          "exchange": "NASDAQ",
+          "rows": 18
         },
         {
-          "exchange": "NASDAQ",
-          "rows": 16
+          "exchange": "AMS",
+          "rows": 17
         },
         {
           "exchange": "TSX",
@@ -106,7 +106,7 @@
         },
         {
           "exchange": "NASDAQ",
-          "rows": 90
+          "rows": 92
         },
         {
           "exchange": "TSX",
@@ -114,7 +114,7 @@
         },
         {
           "exchange": "BATS",
-          "rows": 64
+          "rows": 69
         },
         {
           "exchange": "TSXV",
@@ -130,7 +130,7 @@
         },
         {
           "exchange": "NYSE",
-          "rows": 24
+          "rows": 25
         },
         {
           "exchange": "SSE_CL",
@@ -202,7 +202,7 @@
         },
         {
           "exchange": "NASDAQ",
-          "rows": 180
+          "rows": 178
         },
         {
           "exchange": "AMS",
@@ -291,7 +291,7 @@
         "field": "official_reference_gap",
         "gap_class": "official_reference_unmatched_source_gap",
         "exchange": "NASDAQ",
-        "rows": 117,
+        "rows": 115,
         "recommended_next_source": "Fresh official exchange directory, scoped alias review, or source-of-truth decision.",
         "source_gate": "Require an active official reference match for the listing key, or a documented blocker/out-of-scope decision."
       },
@@ -886,6 +886,23 @@
     {
       "field": "missing_etf_category",
       "target_field": "etf_category",
+      "listing_key": "BATS::HFA",
+      "ticker": "HFA",
+      "exchange": "BATS",
+      "asset_type": "ETF",
+      "name": "NAA Allocation ETF",
+      "gap_class": "official_product_taxonomy_unavailable_gap",
+      "review_needed": "true",
+      "confidence_policy": "An official venue/product source validates the ETF row, but the reachable source does not expose a canonical product category; keep blank until a stronger fund taxonomy appears.",
+      "recommended_next_source": "Official fund taxonomy, asset-class feed, or reviewed product provider profile.",
+      "source_gate": "Keep etf_category blank until an official or reviewed source exposes a canonical mappable category.",
+      "source_gap_context": "listing_key=BATS::HFA;exchange=BATS;ticker=HFA;asset_type=ETF;field=missing_etf_category;target_field=etf_category",
+      "classification_context": "gap_class=official_product_taxonomy_unavailable_gap;review_needed=true;confidence_policy_present=true;name_present=true",
+      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=etf_category;gap_class=official_product_taxonomy_unavailable_gap"
+    },
+    {
+      "field": "missing_etf_category",
+      "target_field": "etf_category",
       "listing_key": "BATS::HYUG",
       "ticker": "HYUG",
       "exchange": "BATS",
@@ -984,6 +1001,74 @@
       "source_gap_context": "listing_key=BATS::SAMU;exchange=BATS;ticker=SAMU;asset_type=ETF;field=missing_etf_category;target_field=etf_category",
       "classification_context": "gap_class=equity_etf_category_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=etf_category;gap_class=equity_etf_category_gap"
+    },
+    {
+      "field": "missing_etf_category",
+      "target_field": "etf_category",
+      "listing_key": "BATS::SCFL",
+      "ticker": "SCFL",
+      "exchange": "BATS",
+      "asset_type": "ETF",
+      "name": "Sterling Capital Large Cap Value Focused Factor ETF",
+      "gap_class": "official_product_taxonomy_unavailable_gap",
+      "review_needed": "true",
+      "confidence_policy": "An official venue/product source validates the ETF row, but the reachable source does not expose a canonical product category; keep blank until a stronger fund taxonomy appears.",
+      "recommended_next_source": "Official fund taxonomy, asset-class feed, or reviewed product provider profile.",
+      "source_gate": "Keep etf_category blank until an official or reviewed source exposes a canonical mappable category.",
+      "source_gap_context": "listing_key=BATS::SCFL;exchange=BATS;ticker=SCFL;asset_type=ETF;field=missing_etf_category;target_field=etf_category",
+      "classification_context": "gap_class=official_product_taxonomy_unavailable_gap;review_needed=true;confidence_policy_present=true;name_present=true",
+      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=etf_category;gap_class=official_product_taxonomy_unavailable_gap"
+    },
+    {
+      "field": "missing_etf_category",
+      "target_field": "etf_category",
+      "listing_key": "BATS::SCNC",
+      "ticker": "SCNC",
+      "exchange": "BATS",
+      "asset_type": "ETF",
+      "name": "Sterling Capital North Carolina Intermediate Tax-Free ETF",
+      "gap_class": "official_product_taxonomy_unavailable_gap",
+      "review_needed": "true",
+      "confidence_policy": "An official venue/product source validates the ETF row, but the reachable source does not expose a canonical product category; keep blank until a stronger fund taxonomy appears.",
+      "recommended_next_source": "Official fund taxonomy, asset-class feed, or reviewed product provider profile.",
+      "source_gate": "Keep etf_category blank until an official or reviewed source exposes a canonical mappable category.",
+      "source_gap_context": "listing_key=BATS::SCNC;exchange=BATS;ticker=SCNC;asset_type=ETF;field=missing_etf_category;target_field=etf_category",
+      "classification_context": "gap_class=official_product_taxonomy_unavailable_gap;review_needed=true;confidence_policy_present=true;name_present=true",
+      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=etf_category;gap_class=official_product_taxonomy_unavailable_gap"
+    },
+    {
+      "field": "missing_etf_category",
+      "target_field": "etf_category",
+      "listing_key": "BATS::SCSV",
+      "ticker": "SCSV",
+      "exchange": "BATS",
+      "asset_type": "ETF",
+      "name": "Sterling Capital Small Cap Value ETF",
+      "gap_class": "official_product_taxonomy_unavailable_gap",
+      "review_needed": "true",
+      "confidence_policy": "An official venue/product source validates the ETF row, but the reachable source does not expose a canonical product category; keep blank until a stronger fund taxonomy appears.",
+      "recommended_next_source": "Official fund taxonomy, asset-class feed, or reviewed product provider profile.",
+      "source_gate": "Keep etf_category blank until an official or reviewed source exposes a canonical mappable category.",
+      "source_gap_context": "listing_key=BATS::SCSV;exchange=BATS;ticker=SCSV;asset_type=ETF;field=missing_etf_category;target_field=etf_category",
+      "classification_context": "gap_class=official_product_taxonomy_unavailable_gap;review_needed=true;confidence_policy_present=true;name_present=true",
+      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=etf_category;gap_class=official_product_taxonomy_unavailable_gap"
+    },
+    {
+      "field": "missing_etf_category",
+      "target_field": "etf_category",
+      "listing_key": "BATS::SCVA",
+      "ticker": "SCVA",
+      "exchange": "BATS",
+      "asset_type": "ETF",
+      "name": "Sterling Capital Virginia Intermediate Tax-Free ETF",
+      "gap_class": "official_product_taxonomy_unavailable_gap",
+      "review_needed": "true",
+      "confidence_policy": "An official venue/product source validates the ETF row, but the reachable source does not expose a canonical product category; keep blank until a stronger fund taxonomy appears.",
+      "recommended_next_source": "Official fund taxonomy, asset-class feed, or reviewed product provider profile.",
+      "source_gate": "Keep etf_category blank until an official or reviewed source exposes a canonical mappable category.",
+      "source_gap_context": "listing_key=BATS::SCVA;exchange=BATS;ticker=SCVA;asset_type=ETF;field=missing_etf_category;target_field=etf_category",
+      "classification_context": "gap_class=official_product_taxonomy_unavailable_gap;review_needed=true;confidence_policy_present=true;name_present=true",
+      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=etf_category;gap_class=official_product_taxonomy_unavailable_gap"
     },
     {
       "field": "missing_etf_category",
@@ -1239,6 +1324,40 @@
       "source_gap_context": "listing_key=NASDAQ::CWPD;exchange=NASDAQ;ticker=CWPD;asset_type=ETF;field=missing_etf_category;target_field=etf_category",
       "classification_context": "gap_class=official_product_taxonomy_unavailable_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=etf_category;gap_class=official_product_taxonomy_unavailable_gap"
+    },
+    {
+      "field": "missing_etf_category",
+      "target_field": "etf_category",
+      "listing_key": "NASDAQ::EZAI",
+      "ticker": "EZAI",
+      "exchange": "NASDAQ",
+      "asset_type": "ETF",
+      "name": "AlphaDroid NextGen Defensive Momentum ETF",
+      "gap_class": "official_product_taxonomy_unavailable_gap",
+      "review_needed": "true",
+      "confidence_policy": "An official venue/product source validates the ETF row, but the reachable source does not expose a canonical product category; keep blank until a stronger fund taxonomy appears.",
+      "recommended_next_source": "Official fund taxonomy, asset-class feed, or reviewed product provider profile.",
+      "source_gate": "Keep etf_category blank until an official or reviewed source exposes a canonical mappable category.",
+      "source_gap_context": "listing_key=NASDAQ::EZAI;exchange=NASDAQ;ticker=EZAI;asset_type=ETF;field=missing_etf_category;target_field=etf_category",
+      "classification_context": "gap_class=official_product_taxonomy_unavailable_gap;review_needed=true;confidence_policy_present=true;name_present=true",
+      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=etf_category;gap_class=official_product_taxonomy_unavailable_gap"
+    },
+    {
+      "field": "missing_etf_category",
+      "target_field": "etf_category",
+      "listing_key": "NASDAQ::EZSX",
+      "ticker": "EZSX",
+      "exchange": "NASDAQ",
+      "asset_type": "ETF",
+      "name": "AlphaDroid Sweet 16 Stocks & Defensive Asset Rotation ETF",
+      "gap_class": "equity_etf_category_gap",
+      "review_needed": "true",
+      "confidence_policy": "Require official fund asset class or deterministic equity-index product evidence.",
+      "recommended_next_source": "Official fund asset class or reviewed product profile.",
+      "source_gate": "Exact ETF symbol/name and deterministic equity exposure evidence.",
+      "source_gap_context": "listing_key=NASDAQ::EZSX;exchange=NASDAQ;ticker=EZSX;asset_type=ETF;field=missing_etf_category;target_field=etf_category",
+      "classification_context": "gap_class=equity_etf_category_gap;review_needed=true;confidence_policy_present=true;name_present=true",
+      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=etf_category;gap_class=equity_etf_category_gap"
     },
     {
       "field": "missing_etf_category",
@@ -5136,6 +5255,23 @@
     {
       "field": "missing_isin_primary",
       "target_field": "isin",
+      "listing_key": "BATS::HFA",
+      "ticker": "HFA",
+      "exchange": "BATS",
+      "asset_type": "ETF",
+      "name": "NAA Allocation ETF",
+      "gap_class": "fund_or_trust_identifier_gap",
+      "review_needed": "true",
+      "confidence_policy": "Require fund/trust prospectus, exchange fund masterfile, or reviewed identifier feed; do not propagate from manager or parent-company ISINs.",
+      "recommended_next_source": "Official fund/trust masterfile, prospectus, or reviewed identifier feed.",
+      "source_gate": "Exact fund/trust symbol and product name with checksum.",
+      "source_gap_context": "listing_key=BATS::HFA;exchange=BATS;ticker=HFA;asset_type=ETF;field=missing_isin_primary;target_field=isin",
+      "classification_context": "gap_class=fund_or_trust_identifier_gap;review_needed=true;confidence_policy_present=true;name_present=true",
+      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=fund_or_trust_identifier_gap"
+    },
+    {
+      "field": "missing_isin_primary",
+      "target_field": "isin",
       "listing_key": "BATS::HH",
       "ticker": "HH",
       "exchange": "BATS",
@@ -5487,6 +5623,74 @@
       "recommended_next_source": "Official fund/trust masterfile, prospectus, or reviewed identifier feed.",
       "source_gate": "Exact fund/trust symbol and product name with checksum.",
       "source_gap_context": "listing_key=BATS::SAMU;exchange=BATS;ticker=SAMU;asset_type=ETF;field=missing_isin_primary;target_field=isin",
+      "classification_context": "gap_class=fund_or_trust_identifier_gap;review_needed=true;confidence_policy_present=true;name_present=true",
+      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=fund_or_trust_identifier_gap"
+    },
+    {
+      "field": "missing_isin_primary",
+      "target_field": "isin",
+      "listing_key": "BATS::SCFL",
+      "ticker": "SCFL",
+      "exchange": "BATS",
+      "asset_type": "ETF",
+      "name": "Sterling Capital Large Cap Value Focused Factor ETF",
+      "gap_class": "fund_or_trust_identifier_gap",
+      "review_needed": "true",
+      "confidence_policy": "Require fund/trust prospectus, exchange fund masterfile, or reviewed identifier feed; do not propagate from manager or parent-company ISINs.",
+      "recommended_next_source": "Official fund/trust masterfile, prospectus, or reviewed identifier feed.",
+      "source_gate": "Exact fund/trust symbol and product name with checksum.",
+      "source_gap_context": "listing_key=BATS::SCFL;exchange=BATS;ticker=SCFL;asset_type=ETF;field=missing_isin_primary;target_field=isin",
+      "classification_context": "gap_class=fund_or_trust_identifier_gap;review_needed=true;confidence_policy_present=true;name_present=true",
+      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=fund_or_trust_identifier_gap"
+    },
+    {
+      "field": "missing_isin_primary",
+      "target_field": "isin",
+      "listing_key": "BATS::SCNC",
+      "ticker": "SCNC",
+      "exchange": "BATS",
+      "asset_type": "ETF",
+      "name": "Sterling Capital North Carolina Intermediate Tax-Free ETF",
+      "gap_class": "fund_or_trust_identifier_gap",
+      "review_needed": "true",
+      "confidence_policy": "Require fund/trust prospectus, exchange fund masterfile, or reviewed identifier feed; do not propagate from manager or parent-company ISINs.",
+      "recommended_next_source": "Official fund/trust masterfile, prospectus, or reviewed identifier feed.",
+      "source_gate": "Exact fund/trust symbol and product name with checksum.",
+      "source_gap_context": "listing_key=BATS::SCNC;exchange=BATS;ticker=SCNC;asset_type=ETF;field=missing_isin_primary;target_field=isin",
+      "classification_context": "gap_class=fund_or_trust_identifier_gap;review_needed=true;confidence_policy_present=true;name_present=true",
+      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=fund_or_trust_identifier_gap"
+    },
+    {
+      "field": "missing_isin_primary",
+      "target_field": "isin",
+      "listing_key": "BATS::SCSV",
+      "ticker": "SCSV",
+      "exchange": "BATS",
+      "asset_type": "ETF",
+      "name": "Sterling Capital Small Cap Value ETF",
+      "gap_class": "fund_or_trust_identifier_gap",
+      "review_needed": "true",
+      "confidence_policy": "Require fund/trust prospectus, exchange fund masterfile, or reviewed identifier feed; do not propagate from manager or parent-company ISINs.",
+      "recommended_next_source": "Official fund/trust masterfile, prospectus, or reviewed identifier feed.",
+      "source_gate": "Exact fund/trust symbol and product name with checksum.",
+      "source_gap_context": "listing_key=BATS::SCSV;exchange=BATS;ticker=SCSV;asset_type=ETF;field=missing_isin_primary;target_field=isin",
+      "classification_context": "gap_class=fund_or_trust_identifier_gap;review_needed=true;confidence_policy_present=true;name_present=true",
+      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=fund_or_trust_identifier_gap"
+    },
+    {
+      "field": "missing_isin_primary",
+      "target_field": "isin",
+      "listing_key": "BATS::SCVA",
+      "ticker": "SCVA",
+      "exchange": "BATS",
+      "asset_type": "ETF",
+      "name": "Sterling Capital Virginia Intermediate Tax-Free ETF",
+      "gap_class": "fund_or_trust_identifier_gap",
+      "review_needed": "true",
+      "confidence_policy": "Require fund/trust prospectus, exchange fund masterfile, or reviewed identifier feed; do not propagate from manager or parent-company ISINs.",
+      "recommended_next_source": "Official fund/trust masterfile, prospectus, or reviewed identifier feed.",
+      "source_gate": "Exact fund/trust symbol and product name with checksum.",
+      "source_gap_context": "listing_key=BATS::SCVA;exchange=BATS;ticker=SCVA;asset_type=ETF;field=missing_isin_primary;target_field=isin",
       "classification_context": "gap_class=fund_or_trust_identifier_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=fund_or_trust_identifier_gap"
     },
@@ -6303,6 +6507,40 @@
       "recommended_next_source": "Official fund/trust masterfile, prospectus, or reviewed identifier feed.",
       "source_gate": "Exact fund/trust symbol and product name with checksum.",
       "source_gap_context": "listing_key=NASDAQ::EMAG;exchange=NASDAQ;ticker=EMAG;asset_type=ETF;field=missing_isin_primary;target_field=isin",
+      "classification_context": "gap_class=fund_or_trust_identifier_gap;review_needed=true;confidence_policy_present=true;name_present=true",
+      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=fund_or_trust_identifier_gap"
+    },
+    {
+      "field": "missing_isin_primary",
+      "target_field": "isin",
+      "listing_key": "NASDAQ::EZAI",
+      "ticker": "EZAI",
+      "exchange": "NASDAQ",
+      "asset_type": "ETF",
+      "name": "AlphaDroid NextGen Defensive Momentum ETF",
+      "gap_class": "fund_or_trust_identifier_gap",
+      "review_needed": "true",
+      "confidence_policy": "Require fund/trust prospectus, exchange fund masterfile, or reviewed identifier feed; do not propagate from manager or parent-company ISINs.",
+      "recommended_next_source": "Official fund/trust masterfile, prospectus, or reviewed identifier feed.",
+      "source_gate": "Exact fund/trust symbol and product name with checksum.",
+      "source_gap_context": "listing_key=NASDAQ::EZAI;exchange=NASDAQ;ticker=EZAI;asset_type=ETF;field=missing_isin_primary;target_field=isin",
+      "classification_context": "gap_class=fund_or_trust_identifier_gap;review_needed=true;confidence_policy_present=true;name_present=true",
+      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=fund_or_trust_identifier_gap"
+    },
+    {
+      "field": "missing_isin_primary",
+      "target_field": "isin",
+      "listing_key": "NASDAQ::EZSX",
+      "ticker": "EZSX",
+      "exchange": "NASDAQ",
+      "asset_type": "ETF",
+      "name": "AlphaDroid Sweet 16 Stocks & Defensive Asset Rotation ETF",
+      "gap_class": "fund_or_trust_identifier_gap",
+      "review_needed": "true",
+      "confidence_policy": "Require fund/trust prospectus, exchange fund masterfile, or reviewed identifier feed; do not propagate from manager or parent-company ISINs.",
+      "recommended_next_source": "Official fund/trust masterfile, prospectus, or reviewed identifier feed.",
+      "source_gate": "Exact fund/trust symbol and product name with checksum.",
+      "source_gap_context": "listing_key=NASDAQ::EZSX;exchange=NASDAQ;ticker=EZSX;asset_type=ETF;field=missing_isin_primary;target_field=isin",
       "classification_context": "gap_class=fund_or_trust_identifier_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=fund_or_trust_identifier_gap"
     },
@@ -8311,6 +8549,23 @@
       "source_gap_context": "listing_key=NYSE::SLB;exchange=NYSE;ticker=SLB;asset_type=Stock;field=missing_isin_primary;target_field=isin",
       "classification_context": "gap_class=official_identifier_not_exposed_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=official_identifier_not_exposed_source_gap"
+    },
+    {
+      "field": "missing_isin_primary",
+      "target_field": "isin",
+      "listing_key": "NYSE::SMDS",
+      "ticker": "SMDS",
+      "exchange": "NYSE",
+      "asset_type": "Stock",
+      "name": "DS Smith plc American Depositary Shares, each representing five (5) ordinary shares",
+      "gap_class": "adr_cdr_or_depositary_identifier_gap",
+      "review_needed": "true",
+      "confidence_policy": "Do not infer ISIN from the underlying issuer; require the depositary/CDR program ISIN from an official listing, prospectus, depository, or reviewed identifier feed.",
+      "recommended_next_source": "Depositary/CDR program identifier source, not underlying equity ISIN.",
+      "source_gate": "Exact program symbol, issuer/program name, expected country prefix, and ISIN checksum.",
+      "source_gap_context": "listing_key=NYSE::SMDS;exchange=NYSE;ticker=SMDS;asset_type=Stock;field=missing_isin_primary;target_field=isin",
+      "classification_context": "gap_class=adr_cdr_or_depositary_identifier_gap;review_needed=true;confidence_policy_present=true;name_present=true",
+      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=adr_cdr_or_depositary_identifier_gap"
     },
     {
       "field": "missing_isin_primary",
@@ -20891,6 +21146,23 @@
       "source_gap_context": "listing_key=NYSE::RVII;exchange=NYSE;ticker=RVII;asset_type=Stock;field=missing_sector_stock;target_field=stock_sector",
       "classification_context": "gap_class=fundlike_stock_sector_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=stock_sector;gap_class=fundlike_stock_sector_gap"
+    },
+    {
+      "field": "missing_sector_stock",
+      "target_field": "stock_sector",
+      "listing_key": "NYSE::SMDS",
+      "ticker": "SMDS",
+      "exchange": "NYSE",
+      "asset_type": "Stock",
+      "name": "DS Smith plc American Depositary Shares, each representing five (5) ordinary shares",
+      "gap_class": "adr_cdr_or_depositary_sector_gap",
+      "review_needed": "true",
+      "confidence_policy": "Do not infer stock sector from the underlying issuer; require a reviewed decision that the depositary/CDR program belongs in core stock scope before filling.",
+      "recommended_next_source": "Depositary/CDR program scope review, not underlying issuer sector propagation.",
+      "source_gate": "Keep stock_sector blank unless reviewed evidence confirms the program should remain core stock scope.",
+      "source_gap_context": "listing_key=NYSE::SMDS;exchange=NYSE;ticker=SMDS;asset_type=Stock;field=missing_sector_stock;target_field=stock_sector",
+      "classification_context": "gap_class=adr_cdr_or_depositary_sector_gap;review_needed=true;confidence_policy_present=true;name_present=true",
+      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=stock_sector;gap_class=adr_cdr_or_depositary_sector_gap"
     },
     {
       "field": "missing_sector_stock",
@@ -60641,23 +60913,6 @@
     {
       "field": "official_reference_gap",
       "target_field": "official_reference",
-      "listing_key": "NASDAQ::RITR",
-      "ticker": "RITR",
-      "exchange": "NASDAQ",
-      "asset_type": "Stock",
-      "name": "Reitar Logtech Holdings Limited Ordinary shares",
-      "gap_class": "official_reference_unmatched_source_gap",
-      "review_needed": "true",
-      "confidence_policy": "An official venue source exists, but the row has no active exact official reference match; require refreshed official directory evidence, a scoped alias mapping, or a documented out-of-scope decision before changing the row.",
-      "recommended_next_source": "Fresh official exchange directory, scoped alias review, or source-of-truth decision.",
-      "source_gate": "Require an active official reference match for the listing key, or a documented blocker/out-of-scope decision.",
-      "source_gap_context": "listing_key=NASDAQ::RITR;exchange=NASDAQ;ticker=RITR;asset_type=Stock;field=official_reference_gap;target_field=official_reference",
-      "classification_context": "gap_class=official_reference_unmatched_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=official_reference;gap_class=official_reference_unmatched_source_gap"
-    },
-    {
-      "field": "official_reference_gap",
-      "target_field": "official_reference",
       "listing_key": "NASDAQ::ROKU",
       "ticker": "ROKU",
       "exchange": "NASDAQ",
@@ -61366,23 +61621,6 @@
       "recommended_next_source": "Fresh official exchange directory, scoped alias review, or source-of-truth decision.",
       "source_gate": "Require an active official reference match for the listing key, or a documented blocker/out-of-scope decision.",
       "source_gap_context": "listing_key=NASDAQ::ZTEK;exchange=NASDAQ;ticker=ZTEK;asset_type=Stock;field=official_reference_gap;target_field=official_reference",
-      "classification_context": "gap_class=official_reference_unmatched_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=official_reference;gap_class=official_reference_unmatched_source_gap"
-    },
-    {
-      "field": "official_reference_gap",
-      "target_field": "official_reference",
-      "listing_key": "NASDAQ::ZYMX",
-      "ticker": "ZYMX",
-      "exchange": "NASDAQ",
-      "asset_type": "Stock",
-      "name": "JBDI Holdings Limited - Class A Ordinary Shares",
-      "gap_class": "official_reference_unmatched_source_gap",
-      "review_needed": "true",
-      "confidence_policy": "An official venue source exists, but the row has no active exact official reference match; require refreshed official directory evidence, a scoped alias mapping, or a documented out-of-scope decision before changing the row.",
-      "recommended_next_source": "Fresh official exchange directory, scoped alias review, or source-of-truth decision.",
-      "source_gate": "Require an active official reference match for the listing key, or a documented blocker/out-of-scope decision.",
-      "source_gap_context": "listing_key=NASDAQ::ZYMX;exchange=NASDAQ;ticker=ZYMX;asset_type=Stock;field=official_reference_gap;target_field=official_reference",
       "classification_context": "gap_class=official_reference_unmatched_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=official_reference;gap_class=official_reference_unmatched_source_gap"
     },
@@ -65635,23 +65873,6 @@
       "source_gap_context": "listing_key=NYSE MKT::DLA;exchange=NYSE MKT;ticker=DLA;asset_type=Stock;field=official_reference_gap;target_field=official_reference",
       "classification_context": "gap_class=official_reference_unmatched_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=official_reference;gap_class=official_reference_unmatched_source_gap"
-    },
-    {
-      "field": "official_reference_gap",
-      "target_field": "official_reference",
-      "listing_key": "NYSE MKT::MYND",
-      "ticker": "MYND",
-      "exchange": "NYSE MKT",
-      "asset_type": "Stock",
-      "name": "Mynd.ai, Inc.",
-      "gap_class": "official_reference_symbol_collision_gap",
-      "review_needed": "true",
-      "confidence_policy": "The ticker exists in official evidence for a different exchange or security; do not resolve by symbol alone. Require listing-keyed official evidence or keep the row as a documented collision-hidden gap.",
-      "recommended_next_source": "Official exchange directory plus listing-key review for the row's exchange/security.",
-      "source_gate": "Do not close the gap from a same-symbol match on another exchange; require exact exchange/symbol/name/identifier evidence.",
-      "source_gap_context": "listing_key=NYSE MKT::MYND;exchange=NYSE MKT;ticker=MYND;asset_type=Stock;field=official_reference_gap;target_field=official_reference",
-      "classification_context": "gap_class=official_reference_symbol_collision_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=official_reference;gap_class=official_reference_symbol_collision_gap"
     },
     {
       "field": "official_reference_gap",
