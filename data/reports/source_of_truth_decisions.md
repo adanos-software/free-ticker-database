@@ -1,6 +1,6 @@
 # Source-of-Truth Decisions
 
-Generated at: `2026-12-08T18:23:32Z`
+Generated at: `2026-12-08T22:15:31Z`
 
 This report converts residual source-gap classes into release-trackable outcomes. It does not fill fields and does not drop rows automatically.
 
@@ -8,33 +8,33 @@ This report converts residual source-gap classes into release-trackable outcomes
 
 | Value | Rows |
 |---|---:|
-| accepted_source_gap | 5081 |
-| official_fill_required | 2317 |
-| core_exclusion_candidate | 543 |
+| accepted_source_gap | 5086 |
+| official_fill_required | 2316 |
+| core_exclusion_candidate | 552 |
 
 ## Top Classes
 
 | Value | Rows |
 |---|---:|
-| official_reference_unmatched_source_gap | 5369 |
-| official_reference_symbol_collision_gap | 1214 |
+| official_reference_unmatched_source_gap | 5368 |
+| official_reference_symbol_collision_gap | 1213 |
 | official_industry_taxonomy_unavailable_gap | 408 |
-| fund_or_trust_identifier_gap | 361 |
-| official_identifier_not_exposed_source_gap | 133 |
-| official_product_taxonomy_unavailable_gap | 87 |
+| fund_or_trust_identifier_gap | 368 |
+| official_identifier_not_exposed_source_gap | 132 |
+| official_product_taxonomy_unavailable_gap | 93 |
 | otc_sector_source_gap | 87 |
 | debt_or_securitized_identifier_gap | 85 |
-| equity_etf_category_gap | 35 |
+| equity_etf_category_gap | 36 |
 | exchange_industry_source_gap | 34 |
 | fundlike_stock_sector_gap | 32 |
 | capital_pool_or_halted_identifier_gap | 28 |
 | inactive_or_legacy_identifier_gap | 17 |
 | official_identifier_reference_unmatched_gap | 14 |
-| adr_cdr_or_depositary_identifier_gap | 8 |
+| adr_cdr_or_depositary_identifier_gap | 9 |
 | fixed_income_etf_category_gap | 7 |
 | shell_or_cpc_sector_gap | 7 |
+| adr_cdr_or_depositary_sector_gap | 6 |
 | commodity_etf_category_gap | 6 |
-| adr_cdr_or_depositary_sector_gap | 5 |
 | official_current_directory_absent_identifier_gap | 2 |
 
 ## Policy
