@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-08T10:01:43Z",
+  "generated_at": "2026-12-08T20:47:29Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
-  "conflict_count": 2070,
-  "decision_rows": 6789,
+  "conflict_count": 2068,
+  "decision_rows": 6784,
   "action_counts": {
-    "kept_listing_keyed_identifier": 1334,
-    "proposed_clear_conflicting_identifier": 1073,
-    "quarantined_unresolved_identifier": 4382
+    "kept_listing_keyed_identifier": 1336,
+    "proposed_clear_conflicting_identifier": 1074,
+    "quarantined_unresolved_identifier": 4374
   },
   "cleared_rows": 0,
-  "proposed_clear_rows": 1073,
-  "quarantined_rows": 4382,
-  "retained_rows": 1334,
+  "proposed_clear_rows": 1074,
+  "quarantined_rows": 4374,
+  "retained_rows": 1336,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
     {
@@ -3010,7 +3010,7 @@
       "listing_key": "XSTU::KEH",
       "ticker": "KEH",
       "exchange": "XSTU",
-      "name": "CHINESE PEOPLE HLDG (KEH.SG)",
+      "name": "Chinese People Holdings Company Limited",
       "asset_type": "Stock",
       "action": "proposed_clear_conflicting_identifier",
       "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
@@ -23298,32 +23298,6 @@
       "retained_isin": "FR0011857234"
     },
     {
-      "conflict_id": "c4cc5029e9ac9c507e03",
-      "isin": "FR0012127173",
-      "listing_key": "Euronext::OSE",
-      "ticker": "OSE",
-      "exchange": "Euronext",
-      "name": "OSE Pharma SA",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "FR0012127173"
-    },
-    {
-      "conflict_id": "c4cc5029e9ac9c507e03",
-      "isin": "FR0012127173",
-      "listing_key": "LSE::0RAD",
-      "ticker": "0RAD",
-      "exchange": "LSE",
-      "name": "OSE Immunotherapeutics S.A.",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "FR0012127173"
-    },
-    {
       "conflict_id": "be9929d7ff78e16a9277",
       "isin": "FR0012333284",
       "listing_key": "Euronext::ABVX",
@@ -35193,45 +35167,6 @@
       "retained_isin": "IL0011313900"
     },
     {
-      "conflict_id": "4372711952d3d1de1499",
-      "isin": "IL0011336851",
-      "listing_key": "FSX::7CC",
-      "ticker": "7CC",
-      "exchange": "FSX",
-      "name": "Check-Cap Ltd",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "IL0011336851"
-    },
-    {
-      "conflict_id": "4372711952d3d1de1499",
-      "isin": "IL0011336851",
-      "listing_key": "NASDAQ::MBAI",
-      "ticker": "MBAI",
-      "exchange": "NASDAQ",
-      "name": "MBody AI Ltd. - Ordinary Share",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "IL0011336851"
-    },
-    {
-      "conflict_id": "4372711952d3d1de1499",
-      "isin": "IL0011336851",
-      "listing_key": "XSTU::7CC",
-      "ticker": "7CC",
-      "exchange": "XSTU",
-      "name": "Check-Cap Ltd",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "IL0011336851"
-    },
-    {
       "conflict_id": "fbd08a1fc851a691d3d5",
       "isin": "IL0011765935",
       "listing_key": "OTC::NXSNF",
@@ -35419,11 +35354,11 @@
       "listing_key": "BSE_IN::NOVARTIND",
       "ticker": "NOVARTIND",
       "exchange": "BSE_IN",
-      "name": "Novartis India Ltd",
+      "name": "Evonile Pharma Limited",
       "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
+      "action": "kept_listing_keyed_identifier",
+      "reason": "One coherent identity family has decisive listing-keyed evidence.",
+      "evidence_status": "official_exact_listing_match",
       "retained_isin": "INE234A01025"
     },
     {
@@ -35434,9 +35369,9 @@
       "exchange": "NSE_IN",
       "name": "Evonile Pharma Limited",
       "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
+      "action": "kept_listing_keyed_identifier",
+      "reason": "One coherent identity family has decisive listing-keyed evidence.",
+      "evidence_status": "official_exact_listing_match",
       "retained_isin": "INE234A01025"
     },
     {
@@ -35447,9 +35382,9 @@
       "exchange": "NSE_IN",
       "name": "Novartis India Limited",
       "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
+      "action": "proposed_clear_conflicting_identifier",
+      "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
+      "evidence_status": "official_exact_listing_match",
       "retained_isin": "INE234A01025"
     },
     {
@@ -68972,7 +68907,7 @@
       "listing_key": "NYSE::EVR",
       "ticker": "EVR",
       "exchange": "NYSE",
-      "name": "Evercore Partners Inc",
+      "name": "Evercore Inc.",
       "asset_type": "Stock",
       "action": "proposed_clear_conflicting_identifier",
       "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",

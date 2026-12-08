@@ -1,20 +1,20 @@
 {
   "summary": {
-    "active_official_reference_rows": 171965,
-    "source_specific_reference_keys": 171964,
+    "active_official_reference_rows": 171970,
+    "source_specific_reference_keys": 171969,
     "classification_counts": {
       "alternate_listing_line": 3505,
       "ambiguous_same_venue_identifier": 196,
-      "exact_identity_conflict": 12451,
-      "exact_match": 100778,
+      "exact_identity_conflict": 12449,
+      "exact_match": 100787,
       "missing_from_database": 44992,
       "normalization_candidate": 1888,
-      "out_of_scope": 8154
+      "out_of_scope": 8152
     },
-    "coverage_credited_keys": 100778,
+    "coverage_credited_keys": 100787,
     "unclassified_rows": 0,
     "in_scope_missing_rows": 44992,
-    "identity_conflict_rows": 12451,
+    "identity_conflict_rows": 12449,
     "mapping_candidate_rows": 1888
   },
   "rows": [
@@ -1518707,54 +1518707,6 @@
       "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
-      "reconciliation_key": "nasdaq_listed::NASDAQ::AFJK",
-      "source_key": "nasdaq_listed",
-      "reference_key": "NASDAQ::AFJK",
-      "exchange": "NASDAQ",
-      "ticker": "AFJK",
-      "asset_types": "Stock",
-      "names": "Aimei Health Technology Co., Ltd - Ordinary Share",
-      "isins": "",
-      "reference_scopes": "exchange_directory",
-      "source_row_count": 1,
-      "classification": "missing_from_database",
-      "coverage_credit": "false",
-      "matched_listing_keys": "",
-      "evidence": "No venue-specific identity-compatible listing was found."
-    },
-    {
-      "reconciliation_key": "nasdaq_listed::NASDAQ::AFJKR",
-      "source_key": "nasdaq_listed",
-      "reference_key": "NASDAQ::AFJKR",
-      "exchange": "NASDAQ",
-      "ticker": "AFJKR",
-      "asset_types": "Stock",
-      "names": "Aimei Health Technology Co., Ltd - Right",
-      "isins": "",
-      "reference_scopes": "exchange_directory",
-      "source_row_count": 1,
-      "classification": "out_of_scope",
-      "coverage_credit": "false",
-      "matched_listing_keys": "",
-      "evidence": "name indicates non-target instrument: right"
-    },
-    {
-      "reconciliation_key": "nasdaq_listed::NASDAQ::AFJKU",
-      "source_key": "nasdaq_listed",
-      "reference_key": "NASDAQ::AFJKU",
-      "exchange": "NASDAQ",
-      "ticker": "AFJKU",
-      "asset_types": "Stock",
-      "names": "Aimei Health Technology Co., Ltd - Unit",
-      "isins": "",
-      "reference_scopes": "exchange_directory",
-      "source_row_count": 1,
-      "classification": "missing_from_database",
-      "coverage_credit": "false",
-      "matched_listing_keys": "",
-      "evidence": "No venue-specific identity-compatible listing was found."
-    },
-    {
       "reconciliation_key": "nasdaq_listed::NASDAQ::AFOS",
       "source_key": "nasdaq_listed",
       "reference_key": "NASDAQ::AFOS",
@@ -1526560,22 +1526512,6 @@
       "classification": "exact_match",
       "coverage_credit": "true",
       "matched_listing_keys": "NASDAQ::BFC",
-      "evidence": "Venue, symbol, and instrument identity match exactly."
-    },
-    {
-      "reconciliation_key": "nasdaq_listed::NASDAQ::BFLR",
-      "source_key": "nasdaq_listed",
-      "reference_key": "NASDAQ::BFLR",
-      "exchange": "NASDAQ",
-      "ticker": "BFLR",
-      "asset_types": "Stock",
-      "names": "BlueFlare, Inc. - Common Stock",
-      "isins": "",
-      "reference_scopes": "exchange_directory",
-      "source_row_count": 1,
-      "classification": "exact_match",
-      "coverage_credit": "true",
-      "matched_listing_keys": "NASDAQ::BFLR",
       "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
@@ -1543843,6 +1543779,22 @@
       "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
+      "reconciliation_key": "nasdaq_listed::NASDAQ::EZAI",
+      "source_key": "nasdaq_listed",
+      "reference_key": "NASDAQ::EZAI",
+      "exchange": "NASDAQ",
+      "ticker": "EZAI",
+      "asset_types": "ETF",
+      "names": "AlphaDroid NextGen Defensive Momentum ETF",
+      "isins": "",
+      "reference_scopes": "exchange_directory",
+      "source_row_count": 1,
+      "classification": "exact_match",
+      "coverage_credit": "true",
+      "matched_listing_keys": "NASDAQ::EZAI",
+      "evidence": "Venue, symbol, and instrument identity match exactly."
+    },
+    {
       "reconciliation_key": "nasdaq_listed::NASDAQ::EZGO",
       "source_key": "nasdaq_listed",
       "reference_key": "NASDAQ::EZGO",
@@ -1543904,6 +1543856,22 @@
       "classification": "exact_match",
       "coverage_credit": "true",
       "matched_listing_keys": "NASDAQ::EZRO",
+      "evidence": "Venue, symbol, and instrument identity match exactly."
+    },
+    {
+      "reconciliation_key": "nasdaq_listed::NASDAQ::EZSX",
+      "source_key": "nasdaq_listed",
+      "reference_key": "NASDAQ::EZSX",
+      "exchange": "NASDAQ",
+      "ticker": "EZSX",
+      "asset_types": "ETF",
+      "names": "AlphaDroid Sweet 16 Stocks & Defensive Asset Rotation ETF",
+      "isins": "",
+      "reference_scopes": "exchange_directory",
+      "source_row_count": 1,
+      "classification": "exact_match",
+      "coverage_credit": "true",
+      "matched_listing_keys": "NASDAQ::EZSX",
       "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
@@ -1559379,22 +1559347,6 @@
       "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
-      "reconciliation_key": "nasdaq_listed::NASDAQ::JBDI",
-      "source_key": "nasdaq_listed",
-      "reference_key": "NASDAQ::JBDI",
-      "exchange": "NASDAQ",
-      "ticker": "JBDI",
-      "asset_types": "Stock",
-      "names": "JBDI Holdings Limited - Class A Ordinary Shares",
-      "isins": "",
-      "reference_scopes": "exchange_directory",
-      "source_row_count": 1,
-      "classification": "exact_match",
-      "coverage_credit": "true",
-      "matched_listing_keys": "NASDAQ::JBDI",
-      "evidence": "Venue, symbol, and instrument identity match exactly."
-    },
-    {
       "reconciliation_key": "nasdaq_listed::NASDAQ::JBHT",
       "source_key": "nasdaq_listed",
       "reference_key": "NASDAQ::JBHT",
@@ -1561433,7 +1561385,7 @@
       "exchange": "NASDAQ",
       "ticker": "KRSA",
       "asset_types": "Stock",
-      "names": "Korsana Biosciences, Inc. - Common Stock",
+      "names": "Korsana Biosciences, Inc. - Ordinary Shares",
       "isins": "",
       "reference_scopes": "exchange_directory",
       "source_row_count": 1,
@@ -1574675,22 +1574627,6 @@
       "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
-      "reconciliation_key": "nasdaq_listed::NASDAQ::OMH",
-      "source_key": "nasdaq_listed",
-      "reference_key": "NASDAQ::OMH",
-      "exchange": "NASDAQ",
-      "ticker": "OMH",
-      "asset_types": "Stock",
-      "names": "Ohmyhome Limited - Class A Ordinary Shares",
-      "isins": "",
-      "reference_scopes": "exchange_directory",
-      "source_row_count": 1,
-      "classification": "exact_match",
-      "coverage_credit": "true",
-      "matched_listing_keys": "NASDAQ::OMH",
-      "evidence": "Venue, symbol, and instrument identity match exactly."
-    },
-    {
       "reconciliation_key": "nasdaq_listed::NASDAQ::OMSE",
       "source_key": "nasdaq_listed",
       "reference_key": "NASDAQ::OMSE",
@@ -1574704,6 +1574640,22 @@
       "classification": "exact_match",
       "coverage_credit": "true",
       "matched_listing_keys": "NASDAQ::OMSE",
+      "evidence": "Venue, symbol, and instrument identity match exactly."
+    },
+    {
+      "reconciliation_key": "nasdaq_listed::NASDAQ::OMSW",
+      "source_key": "nasdaq_listed",
+      "reference_key": "NASDAQ::OMSW",
+      "exchange": "NASDAQ",
+      "ticker": "OMSW",
+      "asset_types": "Stock",
+      "names": "Ohmyswift Limited - Class A Ordinary Shares",
+      "isins": "",
+      "reference_scopes": "exchange_directory",
+      "source_row_count": 1,
+      "classification": "exact_match",
+      "coverage_credit": "true",
+      "matched_listing_keys": "NASDAQ::OMSW",
       "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
@@ -1584691,6 +1584643,22 @@
       "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
+      "reconciliation_key": "nasdaq_listed::NASDAQ::RITR",
+      "source_key": "nasdaq_listed",
+      "reference_key": "NASDAQ::RITR",
+      "exchange": "NASDAQ",
+      "ticker": "RITR",
+      "asset_types": "Stock",
+      "names": "Reitar Logtech Holdings Limited - Class A Ordinary Shares",
+      "isins": "",
+      "reference_scopes": "exchange_directory",
+      "source_row_count": 1,
+      "classification": "exact_match",
+      "coverage_credit": "true",
+      "matched_listing_keys": "NASDAQ::RITR",
+      "evidence": "Venue, symbol, and instrument identity match exactly."
+    },
+    {
       "reconciliation_key": "nasdaq_listed::NASDAQ::RIVN",
       "source_key": "nasdaq_listed",
       "reference_key": "NASDAQ::RIVN",
@@ -1589201,22 +1589169,6 @@
       "coverage_credit": "true",
       "matched_listing_keys": "NASDAQ::SLDP",
       "evidence": "Venue, symbol, and instrument identity match exactly."
-    },
-    {
-      "reconciliation_key": "nasdaq_listed::NASDAQ::SLDPW",
-      "source_key": "nasdaq_listed",
-      "reference_key": "NASDAQ::SLDPW",
-      "exchange": "NASDAQ",
-      "ticker": "SLDPW",
-      "asset_types": "Stock",
-      "names": "Solid Power, Inc. - Warrant",
-      "isins": "",
-      "reference_scopes": "exchange_directory",
-      "source_row_count": 1,
-      "classification": "out_of_scope",
-      "coverage_credit": "false",
-      "matched_listing_keys": "",
-      "evidence": "name indicates non-target instrument: warrant"
     },
     {
       "reconciliation_key": "nasdaq_listed::NASDAQ::SLGB",
@@ -1605856,6 +1605808,22 @@
       "classification": "exact_match",
       "coverage_credit": "true",
       "matched_listing_keys": "NASDAQ::ZYME",
+      "evidence": "Venue, symbol, and instrument identity match exactly."
+    },
+    {
+      "reconciliation_key": "nasdaq_listed::NASDAQ::ZYMX",
+      "source_key": "nasdaq_listed",
+      "reference_key": "NASDAQ::ZYMX",
+      "exchange": "NASDAQ",
+      "ticker": "ZYMX",
+      "asset_types": "Stock",
+      "names": "JBDI Holdings Limited - Class A Ordinary Shares",
+      "isins": "",
+      "reference_scopes": "exchange_directory",
+      "source_row_count": 1,
+      "classification": "exact_match",
+      "coverage_credit": "true",
+      "matched_listing_keys": "NASDAQ::ZYMX",
       "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
@@ -1634739,6 +1634707,22 @@
       "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
+      "reconciliation_key": "nasdaq_other_listed::BATS::HFA",
+      "source_key": "nasdaq_other_listed",
+      "reference_key": "BATS::HFA",
+      "exchange": "BATS",
+      "ticker": "HFA",
+      "asset_types": "ETF",
+      "names": "NAA Allocation ETF",
+      "isins": "",
+      "reference_scopes": "exchange_directory",
+      "source_row_count": 1,
+      "classification": "exact_match",
+      "coverage_credit": "true",
+      "matched_listing_keys": "BATS::HFA",
+      "evidence": "Venue, symbol, and instrument identity match exactly."
+    },
+    {
       "reconciliation_key": "nasdaq_other_listed::BATS::HFGO",
       "source_key": "nasdaq_other_listed",
       "reference_key": "BATS::HFGO",
@@ -1644979,6 +1644963,22 @@
       "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
+      "reconciliation_key": "nasdaq_other_listed::BATS::SCFL",
+      "source_key": "nasdaq_other_listed",
+      "reference_key": "BATS::SCFL",
+      "exchange": "BATS",
+      "ticker": "SCFL",
+      "asset_types": "ETF",
+      "names": "Sterling Capital Large Cap Value Focused Factor ETF",
+      "isins": "",
+      "reference_scopes": "exchange_directory",
+      "source_row_count": 1,
+      "classification": "exact_match",
+      "coverage_credit": "true",
+      "matched_listing_keys": "BATS::SCFL",
+      "evidence": "Venue, symbol, and instrument identity match exactly."
+    },
+    {
       "reconciliation_key": "nasdaq_other_listed::BATS::SCJL",
       "source_key": "nasdaq_other_listed",
       "reference_key": "BATS::SCJL",
@@ -1645059,6 +1645059,22 @@
       "evidence": "name indicates non-target instrument: structured"
     },
     {
+      "reconciliation_key": "nasdaq_other_listed::BATS::SCNC",
+      "source_key": "nasdaq_other_listed",
+      "reference_key": "BATS::SCNC",
+      "exchange": "BATS",
+      "ticker": "SCNC",
+      "asset_types": "ETF",
+      "names": "Sterling Capital North Carolina Intermediate Tax-Free ETF",
+      "isins": "",
+      "reference_scopes": "exchange_directory",
+      "source_row_count": 1,
+      "classification": "exact_match",
+      "coverage_credit": "true",
+      "matched_listing_keys": "BATS::SCNC",
+      "evidence": "Venue, symbol, and instrument identity match exactly."
+    },
+    {
       "reconciliation_key": "nasdaq_other_listed::BATS::SCNM",
       "source_key": "nasdaq_other_listed",
       "reference_key": "BATS::SCNM",
@@ -1645123,6 +1645139,22 @@
       "evidence": "name indicates non-target instrument: structured"
     },
     {
+      "reconciliation_key": "nasdaq_other_listed::BATS::SCSV",
+      "source_key": "nasdaq_other_listed",
+      "reference_key": "BATS::SCSV",
+      "exchange": "BATS",
+      "ticker": "SCSV",
+      "asset_types": "ETF",
+      "names": "Sterling Capital Small Cap Value ETF",
+      "isins": "",
+      "reference_scopes": "exchange_directory",
+      "source_row_count": 1,
+      "classification": "exact_match",
+      "coverage_credit": "true",
+      "matched_listing_keys": "BATS::SCSV",
+      "evidence": "Venue, symbol, and instrument identity match exactly."
+    },
+    {
       "reconciliation_key": "nasdaq_other_listed::BATS::SCUB",
       "source_key": "nasdaq_other_listed",
       "reference_key": "BATS::SCUB",
@@ -1645137,6 +1645169,22 @@
       "coverage_credit": "false",
       "matched_listing_keys": "",
       "evidence": "name indicates non-target instrument: bond"
+    },
+    {
+      "reconciliation_key": "nasdaq_other_listed::BATS::SCVA",
+      "source_key": "nasdaq_other_listed",
+      "reference_key": "BATS::SCVA",
+      "exchange": "BATS",
+      "ticker": "SCVA",
+      "asset_types": "ETF",
+      "names": "Sterling Capital Virginia Intermediate Tax-Free ETF",
+      "isins": "",
+      "reference_scopes": "exchange_directory",
+      "source_row_count": 1,
+      "classification": "exact_match",
+      "coverage_credit": "true",
+      "matched_listing_keys": "BATS::SCVA",
+      "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
       "reconciliation_key": "nasdaq_other_listed::BATS::SDVD",
@@ -1699011,6 +1699059,22 @@
       "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
+      "reconciliation_key": "nasdaq_other_listed::NYSE MKT::MYND",
+      "source_key": "nasdaq_other_listed",
+      "reference_key": "NYSE MKT::MYND",
+      "exchange": "NYSE MKT",
+      "ticker": "MYND",
+      "asset_types": "Stock",
+      "names": "Mynd.ai, Inc. American Depositary Shares, each representing seventy-five (75) Class A Ordinary Shares",
+      "isins": "",
+      "reference_scopes": "exchange_directory",
+      "source_row_count": 1,
+      "classification": "exact_match",
+      "coverage_credit": "true",
+      "matched_listing_keys": "NYSE MKT::MYND",
+      "evidence": "Venue, symbol, and instrument identity match exactly."
+    },
+    {
       "reconciliation_key": "nasdaq_other_listed::NYSE MKT::MYO",
       "source_key": "nasdaq_other_listed",
       "reference_key": "NYSE MKT::MYO",
@@ -1716029,10 +1716093,10 @@
       "isins": "",
       "reference_scopes": "exchange_directory",
       "source_row_count": 1,
-      "classification": "exact_identity_conflict",
-      "coverage_credit": "false",
+      "classification": "exact_match",
+      "coverage_credit": "true",
       "matched_listing_keys": "NYSE::EVR",
-      "evidence": "official and current names do not form one conservative identity family"
+      "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
       "reconciliation_key": "nasdaq_other_listed::NYSE::EVT",
@@ -1738672,6 +1738736,22 @@
       "classification": "exact_match",
       "coverage_credit": "true",
       "matched_listing_keys": "NYSE::SMC",
+      "evidence": "Venue, symbol, and instrument identity match exactly."
+    },
+    {
+      "reconciliation_key": "nasdaq_other_listed::NYSE::SMDS",
+      "source_key": "nasdaq_other_listed",
+      "reference_key": "NYSE::SMDS",
+      "exchange": "NYSE",
+      "ticker": "SMDS",
+      "asset_types": "Stock",
+      "names": "DS Smith plc American Depositary Shares, each representing five (5) ordinary shares",
+      "isins": "",
+      "reference_scopes": "exchange_directory",
+      "source_row_count": 1,
+      "classification": "exact_match",
+      "coverage_credit": "true",
+      "matched_listing_keys": "NYSE::SMDS",
       "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
@@ -2092797,10 +2092877,10 @@
       "isins": "",
       "reference_scopes": "exchange_directory",
       "source_row_count": 1,
-      "classification": "exact_match",
-      "coverage_credit": "true",
-      "matched_listing_keys": "NASDAQ::JBDI",
-      "evidence": "Venue, symbol, and instrument identity match exactly."
+      "classification": "missing_from_database",
+      "coverage_credit": "false",
+      "matched_listing_keys": "",
+      "evidence": "No venue-specific identity-compatible listing was found."
     },
     {
       "reconciliation_key": "sec_company_tickers_exchange::NASDAQ::JBHT",
@@ -2105437,10 +2105517,10 @@
       "isins": "",
       "reference_scopes": "exchange_directory",
       "source_row_count": 1,
-      "classification": "exact_identity_conflict",
+      "classification": "missing_from_database",
       "coverage_credit": "false",
-      "matched_listing_keys": "NASDAQ::OMH",
-      "evidence": "official and current names do not form one conservative identity family"
+      "matched_listing_keys": "",
+      "evidence": "No venue-specific identity-compatible listing was found."
     },
     {
       "reconciliation_key": "sec_company_tickers_exchange::NASDAQ::OMSE",
