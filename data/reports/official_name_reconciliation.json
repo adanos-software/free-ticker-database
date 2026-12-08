@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-07T23:51:33Z",
+  "generated_at": "2026-12-08T08:29:05Z",
   "policy": "canonical names are changed only by active official evidence matching listing_key, asset_type and the current valid ISIN",
-  "reconciled_rows": 1949,
+  "reconciled_rows": 1950,
   "applied_rows": 0,
-  "proposed_rows": 1949,
+  "proposed_rows": 1950,
   "csv": "data/reports/official_name_reconciliation.csv",
   "rows": [
     {
@@ -16462,21 +16462,6 @@
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
-      "listing_key": "KRX::017810",
-      "action": "proposed",
-      "ticker": "017810",
-      "exchange": "KRX",
-      "asset_type": "Stock",
-      "isin": "KR7017810003",
-      "old_name": "Pulmuone Holdi",
-      "new_name": "Pulmuone Corporate",
-      "source_key": "krx_listed_companies",
-      "reference_scope": "exchange_directory",
-      "source_url": "https://global.krx.co.kr/contents/GLB/03/0308/0308010000/GLB0308010000.jsp",
-      "observation_id": "42cc5111090875864da69cdb",
-      "evidence_status": "active_official_exact_listing_isin_name"
-    },
-    {
       "listing_key": "KRX::018500",
       "action": "proposed",
       "ticker": "018500",
@@ -22579,6 +22564,36 @@
       "reference_scope": "exchange_directory",
       "source_url": "https://www.londonstockexchange.com/live-markets/market-data-dashboard/price-explorer",
       "observation_id": "1332c6b0d62686ca8c15c59a",
+      "evidence_status": "active_official_exact_listing_isin_name"
+    },
+    {
+      "listing_key": "LSE::USCM",
+      "action": "proposed",
+      "ticker": "USCM",
+      "exchange": "LSE",
+      "asset_type": "ETF",
+      "isin": "IE000TMJDGV1",
+      "old_name": "Franklin S&P 500 Communication Services UCITS ETF Acc",
+      "new_name": "FRANKLIN TEMPLETON ICAV FRANKLIN S&P 500 COMM SERV UCITS ETF",
+      "source_key": "lse_price_explorer",
+      "reference_scope": "exchange_directory",
+      "source_url": "https://www.londonstockexchange.com/live-markets/market-data-dashboard/price-explorer",
+      "observation_id": "674c9f44911b157a2b3c1961",
+      "evidence_status": "active_official_exact_listing_isin_name"
+    },
+    {
+      "listing_key": "LSE::USCS",
+      "action": "proposed",
+      "ticker": "USCS",
+      "exchange": "LSE",
+      "asset_type": "ETF",
+      "isin": "IE000TMJDGV1",
+      "old_name": "Franklin S&P 500 Communication Services UCITS ETF Acc",
+      "new_name": "FRANKLIN TEMPLETON ICAV FRANKLIN S&P 500 COMM SERV UCITS ETF",
+      "source_key": "lse_price_explorer",
+      "reference_scope": "exchange_directory",
+      "source_url": "https://www.londonstockexchange.com/live-markets/market-data-dashboard/price-explorer",
+      "observation_id": "be38f2f476757d2a5aff5619",
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
