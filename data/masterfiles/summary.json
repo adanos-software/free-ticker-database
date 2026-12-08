@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T23:48:53Z",
-  "rows": 172094,
+  "generated_at": "2026-12-08T18:59:24Z",
+  "rows": 172099,
   "exchanges": [
     "ADX",
     "AMS",
@@ -98,7 +98,7 @@
     "b3_instruments_equities": 2000,
     "b3_listed_etfs": 236,
     "b3_bdr_etfs": 321,
-    "nasdaq_other_listed": 7704,
+    "nasdaq_other_listed": 7711,
     "byma_equity_details": 92,
     "bahrain_bourse_listed_companies": 41,
     "bist_kap_mkk_listed_securities": 663,
@@ -150,7 +150,7 @@
     "luse_listed_companies": 15,
     "mse_mw_listed_companies": 8,
     "muscat_securities_companies": 108,
-    "nasdaq_listed": 5603,
+    "nasdaq_listed": 5601,
     "sec_company_tickers_exchange": 10130,
     "nasdaq_trading_system_adds_deletes": 4,
     "cboe_canada_listing_directory": 442,
@@ -225,16 +225,16 @@
       "reference_scope": "exchange_directory",
       "official": true,
       "mode": "network",
-      "rows": 5603,
-      "generated_at": "2026-12-07T20:40:00Z"
+      "rows": 5601,
+      "generated_at": "2026-12-08T18:59:24Z"
     },
     "nasdaq_other_listed": {
       "provider": "Nasdaq Trader",
       "reference_scope": "exchange_directory",
       "official": true,
       "mode": "network",
-      "rows": 7704,
-      "generated_at": "2026-12-07T20:40:00Z"
+      "rows": 7711,
+      "generated_at": "2026-12-08T18:59:24Z"
     },
     "nasdaq_trading_system_adds_deletes": {
       "provider": "Nasdaq Trader",
@@ -1345,7 +1345,7 @@
       "official": true,
       "mode": "network",
       "rows": 10130,
-      "generated_at": "2026-12-07T20:40:00Z"
+      "generated_at": "2026-12-08T18:59:24Z"
     },
     "otc_markets_security_profile": {
       "provider": "OTC Markets",
@@ -1668,50 +1668,16 @@
     }
   ],
   "last_refresh": {
-    "generated_at": "2026-12-07T23:48:53Z",
+    "generated_at": "2026-12-08T18:59:24Z",
     "selected_source_keys": [
-      "bme_listed_values",
-      "bolsa_santiago_instruments",
-      "bse_india_scrips",
-      "cse_ma_listed_companies",
-      "hnx_listed_securities",
-      "jpx_listed_issues",
-      "jse_instrument_search",
-      "krx_listed_companies",
-      "lse_company_reports",
-      "lse_instrument_directory",
-      "lse_price_explorer",
-      "ngm_market_data_equities",
-      "ngx_company_profile_directory",
-      "otc_markets_stock_screener",
-      "psx_dps_symbols",
-      "sem_isin",
-      "set_stock_search",
-      "szse_a_share_list",
-      "tase_foreign_etf_search",
-      "upcom_registered_securities"
+      "nasdaq_listed",
+      "nasdaq_other_listed",
+      "sec_company_tickers_exchange"
     ],
     "source_modes": {
-      "bme_listed_values": "unavailable",
-      "bolsa_santiago_instruments": "unavailable",
-      "bse_india_scrips": "unavailable",
-      "cse_ma_listed_companies": "unavailable",
-      "hnx_listed_securities": "unavailable",
-      "jpx_listed_issues": "unavailable",
-      "jse_instrument_search": "cache",
-      "krx_listed_companies": "unavailable",
-      "lse_company_reports": "unavailable",
-      "lse_instrument_directory": "unavailable",
-      "lse_price_explorer": "unavailable",
-      "ngm_market_data_equities": "unavailable",
-      "ngx_company_profile_directory": "unavailable",
-      "otc_markets_stock_screener": "unavailable",
-      "psx_dps_symbols": "unavailable",
-      "sem_isin": "unavailable",
-      "set_stock_search": "network",
-      "szse_a_share_list": "unavailable",
-      "tase_foreign_etf_search": "unavailable",
-      "upcom_registered_securities": "unavailable"
+      "nasdaq_listed": "network",
+      "nasdaq_other_listed": "network",
+      "sec_company_tickers_exchange": "network"
     }
   }
 }
