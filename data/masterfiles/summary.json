@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T23:48:53Z",
-  "rows": 172094,
+  "generated_at": "2026-12-08T18:06:08Z",
+  "rows": 172173,
   "exchanges": [
     "ADX",
     "AMS",
@@ -89,9 +89,9 @@
     "ZSE_ZW"
   ],
   "source_counts": {
-    "adx_market_watch": 126,
+    "adx_market_watch": 128,
     "euronext_etfs": 4192,
-    "euronext_equities": 3816,
+    "euronext_equities": 3811,
     "asx_listed_companies": 1987,
     "asx_investment_products": 477,
     "athex_sector_classification": 126,
@@ -172,18 +172,18 @@
     "sem_isin": 48,
     "set_etf_search": 13,
     "set_stock_search": 942,
-    "set_listed_companies": 930,
-    "set_dr_search": 581,
+    "set_listed_companies": 929,
+    "set_dr_search": 612,
     "sgx_securities_prices": 769,
-    "six_etf_products": 9316,
-    "six_etp_products": 835,
+    "six_etf_products": 9343,
+    "six_etp_products": 841,
     "six_equity_issuers": 241,
     "six_shares_explorer_full": 1,
-    "sse_etf_list": 947,
-    "sse_a_share_list": 2359,
-    "bolsa_santiago_instruments": 122,
+    "sse_etf_list": 965,
+    "sse_a_share_list": 2360,
+    "bolsa_santiago_instruments": 121,
     "nasdaq_nordic_stockholm_shares": 738,
-    "spotlight_companies_directory": 134,
+    "spotlight_companies_directory": 135,
     "ngm_companies_page": 53,
     "ngm_market_data_equities": 30,
     "nasdaq_nordic_stockholm_trackers": 6,
@@ -310,8 +310,8 @@
       "reference_scope": "listed_companies_subset",
       "official": true,
       "mode": "network",
-      "rows": 930,
-      "generated_at": "2026-11-08T13:13:38Z"
+      "rows": 929,
+      "generated_at": "2026-12-08T18:06:08Z"
     },
     "set_stock_search": {
       "provider": "SET",
@@ -327,15 +327,15 @@
       "official": true,
       "mode": "network",
       "rows": 13,
-      "generated_at": "2026-11-08T13:13:38Z"
+      "generated_at": "2026-12-08T18:06:08Z"
     },
     "set_dr_search": {
       "provider": "SET",
       "reference_scope": "listed_companies_subset",
       "official": true,
       "mode": "network",
-      "rows": 581,
-      "generated_at": "2026-11-08T13:13:38Z"
+      "rows": 612,
+      "generated_at": "2026-12-08T18:06:08Z"
     },
     "tmx_listed_issuers": {
       "provider": "TMX",
@@ -366,8 +366,8 @@
       "reference_scope": "exchange_directory",
       "official": true,
       "mode": "network",
-      "rows": 3816,
-      "generated_at": "2026-12-06T20:48:28Z"
+      "rows": 3811,
+      "generated_at": "2026-12-08T18:06:08Z"
     },
     "euronext_etfs": {
       "provider": "Euronext",
@@ -433,7 +433,7 @@
       "official": true,
       "mode": "network",
       "rows": 241,
-      "generated_at": "2026-11-08T13:13:38Z"
+      "generated_at": "2026-12-08T18:06:08Z"
     },
     "six_shares_explorer_full": {
       "provider": "SIX",
@@ -449,24 +449,25 @@
       "reference_scope": "listed_companies_subset",
       "official": true,
       "mode": "network",
-      "rows": 9316,
-      "generated_at": "2026-11-08T13:13:38Z"
+      "rows": 9343,
+      "generated_at": "2026-12-08T18:06:08Z"
     },
     "six_etp_products": {
       "provider": "SIX",
       "reference_scope": "listed_companies_subset",
       "official": true,
       "mode": "network",
-      "rows": 835,
-      "generated_at": "2026-11-08T13:13:38Z"
+      "rows": 841,
+      "generated_at": "2026-12-08T18:06:08Z"
     },
     "b3_instruments_equities": {
       "provider": "B3",
       "reference_scope": "exchange_directory",
       "official": true,
-      "mode": "network",
+      "mode": "unavailable",
       "rows": 2000,
-      "generated_at": "2026-12-06T20:48:28Z"
+      "generated_at": "2026-12-06T20:48:28Z",
+      "last_error": "Empty refresh result; preserved 2000 existing rows"
     },
     "b3_listed_etfs": {
       "provider": "B3",
@@ -541,7 +542,7 @@
       "official": true,
       "mode": "network",
       "rows": 267,
-      "generated_at": "2026-12-06T20:48:28Z"
+      "generated_at": "2026-12-08T18:06:08Z"
     },
     "bme_growth_prices": {
       "provider": "BME Growth",
@@ -699,7 +700,7 @@
       "official": true,
       "mode": "network",
       "rows": 3244,
-      "generated_at": "2026-12-06T20:48:28Z"
+      "generated_at": "2026-12-08T18:06:08Z"
     },
     "sgx_securities_prices": {
       "provider": "SGX",
@@ -754,8 +755,8 @@
       "reference_scope": "exchange_directory",
       "official": true,
       "mode": "network",
-      "rows": 126,
-      "generated_at": "2026-12-06T20:48:28Z"
+      "rows": 128,
+      "generated_at": "2026-12-08T18:06:08Z"
     },
     "qse_market_watch": {
       "provider": "QSE",
@@ -803,10 +804,9 @@
       "provider": "Bolsa de Santiago",
       "reference_scope": "exchange_directory",
       "official": true,
-      "mode": "unavailable",
-      "rows": 122,
-      "generated_at": "2026-08-19T15:05:31Z",
-      "last_error": "Empty refresh result; preserved 122 existing rows"
+      "mode": "network",
+      "rows": 121,
+      "generated_at": "2026-12-08T18:06:08Z"
     },
     "sem_isin": {
       "provider": "SEM",
@@ -972,8 +972,8 @@
       "reference_scope": "listed_companies_subset",
       "official": true,
       "mode": "network",
-      "rows": 134,
-      "generated_at": "2026-11-08T13:13:38Z"
+      "rows": 135,
+      "generated_at": "2026-12-08T18:06:08Z"
     },
     "spotlight_companies_search": {
       "provider": "Spotlight",
@@ -981,7 +981,7 @@
       "official": true,
       "mode": "network",
       "rows": 0,
-      "generated_at": "2026-11-08T13:13:38Z"
+      "generated_at": "2026-12-08T18:06:08Z"
     },
     "ngm_companies_page": {
       "provider": "NGM",
@@ -1077,16 +1077,16 @@
       "reference_scope": "listed_companies_subset",
       "official": true,
       "mode": "network",
-      "rows": 2359,
-      "generated_at": "2026-11-08T13:13:38Z"
+      "rows": 2360,
+      "generated_at": "2026-12-08T18:06:08Z"
     },
     "sse_etf_list": {
       "provider": "SSE",
       "reference_scope": "listed_companies_subset",
       "official": true,
       "mode": "network",
-      "rows": 947,
-      "generated_at": "2026-11-08T13:13:38Z"
+      "rows": 965,
+      "generated_at": "2026-12-08T18:06:08Z"
     },
     "szse_a_share_list": {
       "provider": "SZSE",
@@ -1393,7 +1393,7 @@
     "six_shares_explorer_full": "unavailable",
     "six_etf_products": "network",
     "six_etp_products": "network",
-    "b3_instruments_equities": "network",
+    "b3_instruments_equities": "unavailable",
     "b3_listed_etfs": "network",
     "b3_bdr_etfs": "network",
     "jse_etf_list": "unavailable",
@@ -1434,7 +1434,7 @@
     "rse_listed_companies": "unavailable",
     "gse_listed_companies": "network",
     "luse_listed_companies": "unavailable",
-    "bolsa_santiago_instruments": "unavailable",
+    "bolsa_santiago_instruments": "network",
     "sem_isin": "unavailable",
     "use_ug_listed_companies": "network",
     "nzx_instruments": "network",
@@ -1511,6 +1511,10 @@
       "error": "Empty refresh result; preserved 1987 existing rows"
     },
     {
+      "source_key": "b3_instruments_equities",
+      "error": "Empty refresh result; preserved 2000 existing rows"
+    },
+    {
       "source_key": "bme_listed_values",
       "error": "BME listed values rows unavailable"
     },
@@ -1533,10 +1537,6 @@
     {
       "source_key": "bmv_stock_search",
       "error": "Empty refresh result; preserved 10 existing rows"
-    },
-    {
-      "source_key": "bolsa_santiago_instruments",
-      "error": "Empty refresh result; preserved 122 existing rows"
     },
     {
       "source_key": "bse_india_scrips",
@@ -1668,49 +1668,49 @@
     }
   ],
   "last_refresh": {
-    "generated_at": "2026-12-07T23:48:53Z",
+    "generated_at": "2026-12-08T18:06:08Z",
     "selected_source_keys": [
-      "bme_listed_values",
+      "adx_market_watch",
+      "b3_instruments_equities",
+      "bme_security_prices_directory",
       "bolsa_santiago_instruments",
-      "bse_india_scrips",
       "cse_ma_listed_companies",
-      "hnx_listed_securities",
+      "euronext_equities",
+      "hkex_securities_list",
       "jpx_listed_issues",
-      "jse_instrument_search",
-      "krx_listed_companies",
-      "lse_company_reports",
-      "lse_instrument_directory",
-      "lse_price_explorer",
-      "ngm_market_data_equities",
-      "ngx_company_profile_directory",
       "otc_markets_stock_screener",
-      "psx_dps_symbols",
-      "sem_isin",
-      "set_stock_search",
-      "szse_a_share_list",
-      "tase_foreign_etf_search",
+      "set_dr_search",
+      "set_etf_search",
+      "set_listed_companies",
+      "six_equity_issuers",
+      "six_etf_products",
+      "six_etp_products",
+      "spotlight_companies_directory",
+      "spotlight_companies_search",
+      "sse_a_share_list",
+      "sse_etf_list",
       "upcom_registered_securities"
     ],
     "source_modes": {
-      "bme_listed_values": "unavailable",
-      "bolsa_santiago_instruments": "unavailable",
-      "bse_india_scrips": "unavailable",
+      "adx_market_watch": "network",
+      "b3_instruments_equities": "unavailable",
+      "bme_security_prices_directory": "network",
+      "bolsa_santiago_instruments": "network",
       "cse_ma_listed_companies": "unavailable",
-      "hnx_listed_securities": "unavailable",
+      "euronext_equities": "network",
+      "hkex_securities_list": "network",
       "jpx_listed_issues": "unavailable",
-      "jse_instrument_search": "cache",
-      "krx_listed_companies": "unavailable",
-      "lse_company_reports": "unavailable",
-      "lse_instrument_directory": "unavailable",
-      "lse_price_explorer": "unavailable",
-      "ngm_market_data_equities": "unavailable",
-      "ngx_company_profile_directory": "unavailable",
       "otc_markets_stock_screener": "unavailable",
-      "psx_dps_symbols": "unavailable",
-      "sem_isin": "unavailable",
-      "set_stock_search": "network",
-      "szse_a_share_list": "unavailable",
-      "tase_foreign_etf_search": "unavailable",
+      "set_dr_search": "network",
+      "set_etf_search": "network",
+      "set_listed_companies": "network",
+      "six_equity_issuers": "network",
+      "six_etf_products": "network",
+      "six_etp_products": "network",
+      "spotlight_companies_directory": "network",
+      "spotlight_companies_search": "network",
+      "sse_a_share_list": "network",
+      "sse_etf_list": "network",
       "upcom_registered_securities": "unavailable"
     }
   }

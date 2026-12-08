@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-08T10:09:46Z",
+    "generated_at": "2026-12-08T18:27:25Z",
     "source_files": {
       "tickers_csv": "data/tickers.csv",
       "listings_csv": "data/listings.csv",
@@ -21,14 +21,14 @@
       "source_of_truth_decisions_csv": "data/reports/source_of_truth_decisions.csv"
     }
   },
-  "passed": true,
+  "passed": false,
   "summary": {
-    "ticker_rows": 65729,
-    "listing_rows": 97954,
-    "adanos_reference_rows": 65729,
-    "entry_quality_rows": 97954,
+    "ticker_rows": 65730,
+    "listing_rows": 97956,
+    "adanos_reference_rows": 65730,
+    "entry_quality_rows": 97956,
     "error_gates": 88,
-    "failed_error_gates": 0,
+    "failed_error_gates": 2,
     "info_gates": 5
   },
   "gates": [
@@ -308,9 +308,20 @@
     {
       "name": "country_isin_prefix_mismatch_without_review",
       "severity": "error",
-      "passed": true,
-      "actual": 0,
-      "limit": 0
+      "passed": false,
+      "actual": 1,
+      "limit": 0,
+      "details": [
+        "ADX::GBTC"
+      ],
+      "review_policy": "entry_quality_warning",
+      "review_subjects": [
+        {
+          "listing_key": "ADX::GBTC",
+          "issue_type": "country_isin_mismatch"
+        }
+      ],
+      "review_subjects_complete": true
     },
     {
       "name": "rows_with_mojibake_names",
@@ -518,9 +529,13 @@
     {
       "name": "entry_quality_unexpected_warn_count",
       "severity": "error",
-      "passed": true,
-      "actual": 0,
-      "limit": 0
+      "passed": false,
+      "actual": 2,
+      "limit": 0,
+      "details": [
+        "ADX::GBTC",
+        "AMS::HAL"
+      ]
     },
     {
       "name": "adanos_alias_findings",
@@ -561,7 +576,7 @@
       "name": "missing_stock_sector",
       "severity": "info",
       "passed": true,
-      "actual": 549,
+      "actual": 548,
       "limit": null
     },
     {
@@ -575,14 +590,14 @@
       "name": "source_gap_rows",
       "severity": "info",
       "passed": true,
-      "actual": 10817,
+      "actual": 10841,
       "limit": null
     },
     {
       "name": "allowed_warn_rows",
       "severity": "info",
       "passed": true,
-      "actual": 47,
+      "actual": 48,
       "limit": null
     },
     {

@@ -1,18 +1,18 @@
 # Exchange Source Audit
 
-Generated at: `2026-12-08T10:07:06Z`
+Generated at: `2026-12-08T18:23:28Z`
 
 - Venues: `88`
 - Venue status: `{"missing": 5, "official_full": 50, "official_partial": 33}`
-- Audit outcomes: `{"denominator_missing": 19, "maintain": 22, "official_source_required": 5, "refresh_required": 15, "refresh_unavailable": 27}`
+- Audit outcomes: `{"denominator_missing": 19, "maintain": 24, "official_source_required": 5, "refresh_required": 13, "refresh_unavailable": 27}`
 
 | Exchange | Status | Sources | Missing products | Denominator | Recall | Nonfresh | Outcome | Promotion |
 |---|---|---|---|---:|---:|---|---|---|
-| ADX | official_full | adx_market_watch |  | 126 | 76.19 |  | maintain | not_applicable |
+| ADX | official_full | adx_market_watch |  | 128 | 75.78 |  | maintain | not_applicable |
 | AMS | official_full | euronext_equities|euronext_etfs |  | 614 | 93.65 | euronext_etfs | refresh_required | not_applicable |
 | ASX | official_partial | asx_investment_products|asx_listed_companies |  | 0 |  | asx_investment_products|asx_listed_companies | refresh_unavailable | blocked_source_unavailable |
 | ATHEX | official_partial | athex_sector_classification | ETF | 0 |  | athex_sector_classification | denominator_missing | blocked_nonfresh_source |
-| B3 | official_full | b3_bdr_etfs|b3_instruments_equities|b3_listed_etfs |  | 2000 | 75.6 | b3_bdr_etfs|b3_listed_etfs | refresh_required | not_applicable |
+| B3 | official_full | b3_bdr_etfs|b3_instruments_equities|b3_listed_etfs |  | 2000 | 75.6 | b3_bdr_etfs|b3_listed_etfs | refresh_unavailable | not_applicable |
 | BATS | official_full | nasdaq_other_listed |  | 1694 | 80.22 |  | maintain | not_applicable |
 | BCBA | official_partial | byma_equity_details |  | 0 |  | byma_equity_details | denominator_missing | blocked_nonfresh_source |
 | BHB | official_full | bahrain_bourse_listed_companies |  | 41 | 75.61 |  | maintain | not_applicable |
@@ -26,7 +26,7 @@ Generated at: `2026-12-08T10:07:06Z`
 | BVB | official_full | bvb_fund_units_directory|bvb_shares_directory |  | 88 | 56.82 | bvb_fund_units_directory | refresh_required | not_applicable |
 | BVC | official_partial | bvc_colombia_issuers |  | 0 |  | bvc_colombia_issuers | refresh_unavailable | blocked_source_unavailable |
 | BVL | official_partial | bvl_issuers_directory |  | 0 |  | bvl_issuers_directory | denominator_missing | blocked_nonfresh_source |
-| Borsa Italiana | official_full | euronext_equities|euronext_etfs |  | 2978 | 8.16 | euronext_etfs | refresh_required | not_applicable |
+| Borsa Italiana | official_full | euronext_equities|euronext_etfs |  | 2976 | 8.17 | euronext_etfs | refresh_required | not_applicable |
 | Bursa | official_partial | bursa_closing_prices|bursa_equity_isin |  | 0 |  | bursa_closing_prices|bursa_equity_isin | refresh_unavailable | blocked_source_unavailable |
 | CPH | official_partial | nasdaq_nordic_copenhagen_etfs|nasdaq_nordic_copenhagen_shares |  | 0 |  | nasdaq_nordic_copenhagen_etfs|nasdaq_nordic_copenhagen_shares | denominator_missing | blocked_nonfresh_source |
 | CSE_LK | official_full | cse_lk_all_security_code|cse_lk_company_info_summary |  | 325 | 99.08 |  | maintain | not_applicable |
@@ -34,7 +34,7 @@ Generated at: `2026-12-08T10:07:06Z`
 | DFM | official_full | dfm_listed_securities |  | 72 | 75.0 |  | maintain | not_applicable |
 | DSE_TZ | official_partial | dse_tz_listed_companies |  | 0 |  | dse_tz_listed_companies | denominator_missing | blocked_nonfresh_source |
 | EGX | official_partial | egx_listed_stocks |  | 0 |  | egx_listed_stocks | denominator_missing | blocked_nonfresh_source |
-| Euronext | official_full | euronext_equities|euronext_etfs |  | 2023 | 65.25 | euronext_etfs | refresh_required | not_applicable |
+| Euronext | official_full | euronext_equities|euronext_etfs |  | 2020 | 65.2 | euronext_etfs | refresh_required | not_applicable |
 | FSX | official_full | deutsche_boerse_frankfurt_all_tradable_equities |  | 18233 | 42.58 |  | maintain | not_applicable |
 | GSE | official_partial | gse_listed_companies |  | 0 |  | gse_listed_companies | denominator_missing | blocked_nonfresh_source |
 | HEL | official_partial | nasdaq_nordic_helsinki_etfs|nasdaq_nordic_helsinki_shares |  | 0 |  | nasdaq_nordic_helsinki_etfs|nasdaq_nordic_helsinki_shares | denominator_missing | blocked_nonfresh_source |
@@ -62,7 +62,7 @@ Generated at: `2026-12-08T10:07:06Z`
 | NYSE ARCA | official_full | nasdaq_other_listed |  | 2787 | 95.62 |  | maintain | not_applicable |
 | NYSE MKT | official_full | nasdaq_other_listed | ETF | 307 | 72.64 |  | maintain | not_applicable |
 | NZX | official_full | nzx_instruments |  | 172 | 49.42 |  | maintain | not_applicable |
-| OSL | official_full | euronext_equities|euronext_etfs |  | 294 | 97.28 | euronext_etfs | refresh_required | not_applicable |
+| OSL | official_full | euronext_equities|euronext_etfs |  | 294 | 96.94 | euronext_etfs | refresh_required | not_applicable |
 | OTC | official_full | otc_markets_security_profile|otc_markets_stock_screener|sec_company_tickers_exchange |  | 11925 | 69.32 | otc_markets_security_profile|otc_markets_stock_screener | refresh_unavailable | not_applicable |
 | PSE | official_full | pse_listed_company_directory |  | 384 | 44.01 |  | maintain | not_applicable |
 | PSE_CZ | official_partial | pse_cz_shares_directory |  | 0 |  | pse_cz_shares_directory | denominator_missing | blocked_nonfresh_source |
@@ -70,12 +70,12 @@ Generated at: `2026-12-08T10:07:06Z`
 | QSE | official_full | qse_market_watch |  | 57 | 96.49 |  | maintain | not_applicable |
 | RSE | official_partial | rse_listed_companies |  | 0 |  | rse_listed_companies | refresh_unavailable | blocked_source_unavailable |
 | SEM | official_full | sem_isin |  | 48 | 100.0 | sem_isin | refresh_unavailable | not_applicable |
-| SET | official_full | set_dr_search|set_etf_search|set_listed_companies|set_stock_search |  | 942 | 81.63 | set_dr_search|set_etf_search|set_listed_companies | refresh_required | not_applicable |
+| SET | official_full | set_dr_search|set_etf_search|set_listed_companies|set_stock_search |  | 942 | 81.63 |  | maintain | not_applicable |
 | SGX | official_full | sgx_securities_prices |  | 769 | 82.96 |  | maintain | not_applicable |
-| SIX | official_partial | six_equity_issuers|six_etf_products|six_etp_products|six_shares_explorer_full |  | 0 |  | six_equity_issuers|six_etf_products|six_etp_products|six_shares_explorer_full | refresh_unavailable | blocked_source_unavailable |
-| SSE | official_partial | sse_a_share_list|sse_etf_list |  | 0 |  | sse_a_share_list|sse_etf_list | denominator_missing | blocked_nonfresh_source |
-| SSE_CL | official_full | bolsa_santiago_instruments |  | 122 | 100.0 | bolsa_santiago_instruments | refresh_unavailable | not_applicable |
-| STO | official_partial | nasdaq_nordic_stockholm_etfs|nasdaq_nordic_stockholm_shares|nasdaq_nordic_stockholm_trackers|ngm_companies_page|ngm_market_data_equities|spotlight_companies_directory |  | 0 |  | nasdaq_nordic_stockholm_etfs|nasdaq_nordic_stockholm_shares|nasdaq_nordic_stockholm_trackers|ngm_companies_page|ngm_market_data_equities|spotlight_companies_directory | refresh_unavailable | blocked_source_unavailable |
+| SIX | official_partial | six_equity_issuers|six_etf_products|six_etp_products|six_shares_explorer_full |  | 0 |  | six_shares_explorer_full | refresh_unavailable | blocked_source_unavailable |
+| SSE | official_partial | sse_a_share_list|sse_etf_list |  | 0 |  |  | denominator_missing | blocked_denominator_missing |
+| SSE_CL | official_full | bolsa_santiago_instruments |  | 121 | 100.0 |  | maintain | not_applicable |
+| STO | official_partial | nasdaq_nordic_stockholm_etfs|nasdaq_nordic_stockholm_shares|nasdaq_nordic_stockholm_trackers|ngm_companies_page|ngm_market_data_equities|spotlight_companies_directory |  | 0 |  | nasdaq_nordic_stockholm_etfs|nasdaq_nordic_stockholm_shares|nasdaq_nordic_stockholm_trackers|ngm_companies_page|ngm_market_data_equities | refresh_unavailable | blocked_source_unavailable |
 | SZSE | official_partial | szse_a_share_list|szse_b_share_list|szse_etf_list |  | 0 |  | szse_a_share_list|szse_b_share_list|szse_etf_list | refresh_unavailable | blocked_source_unavailable |
 | TADAWUL | official_full | tadawul_main_market_watch |  | 414 | 49.03 |  | maintain | not_applicable |
 | TASE | official_partial | tase_etf_marketdata|tase_foreign_etf_search|tase_participating_unit_search|tase_securities_marketdata |  | 0 |  | tase_etf_marketdata|tase_foreign_etf_search|tase_participating_unit_search|tase_securities_marketdata | refresh_unavailable | blocked_source_unavailable |
