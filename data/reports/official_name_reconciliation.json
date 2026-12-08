@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-08T09:56:54Z",
+  "generated_at": "2026-12-08T10:01:43Z",
   "policy": "canonical names are changed only by active official evidence matching listing_key, asset_type and the current valid ISIN",
-  "reconciled_rows": 1950,
+  "reconciled_rows": 1949,
   "applied_rows": 0,
-  "proposed_rows": 1950,
+  "proposed_rows": 1949,
   "csv": "data/reports/official_name_reconciliation.csv",
   "rows": [
     {
@@ -24679,21 +24679,6 @@
       "reference_scope": "listed_companies_subset",
       "source_url": "https://api.nasdaq.com/api/nordic/screener/shares",
       "observation_id": "985bd30c977a04feed5b619d",
-      "evidence_status": "active_official_exact_listing_isin_name"
-    },
-    {
-      "listing_key": "STO::SFAB",
-      "action": "proposed",
-      "ticker": "SFAB",
-      "exchange": "STO",
-      "asset_type": "Stock",
-      "isin": "SE0017082548",
-      "old_name": "Solid FAB",
-      "new_name": "Solid Försäkringsaktiebolag",
-      "source_key": "nasdaq_nordic_stockholm_shares",
-      "reference_scope": "listed_companies_subset",
-      "source_url": "https://api.nasdaq.com/api/nordic/screener/shares",
-      "observation_id": "bc7f61e8e73068ef5135b4c3",
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
