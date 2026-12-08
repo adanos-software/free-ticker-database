@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-08T20:58:40Z",
+    "generated_at": "2026-12-08T21:25:01Z",
     "source_files": {
       "listings_csv": "data/listings.csv",
       "instrument_scopes_csv": "data/instrument_scopes.csv",
@@ -27,30 +27,30 @@
   ],
   "universe": {
     "name": "instrument_scope=core",
-    "rows": 63703,
-    "joined_listings": 63703,
-    "scope_rows": 63703
+    "rows": 63702,
+    "joined_listings": 63702,
+    "scope_rows": 63702
   },
   "completeness": {
     "isin": {
-      "n": 63703,
+      "n": 63702,
       "filled": 63046,
-      "missing": 657,
+      "missing": 656,
       "pct": 98.97,
-      "fills_needed_for_99": 20,
+      "fills_needed_for_99": 19,
       "pass": false
     },
     "country": {
-      "n": 63703,
-      "filled": 63660,
+      "n": 63702,
+      "filled": 63659,
       "missing": 43,
       "pct": 99.93,
       "fills_needed_for_99": 0,
       "pass": true
     },
     "taxonomy": {
-      "n": 63703,
-      "filled": 63003,
+      "n": 63702,
+      "filled": 63002,
       "missing": 700,
       "pct": 98.9,
       "fills_needed_for_99": 63,
@@ -62,7 +62,7 @@
       "NASDAQ": 92,
       "TSX": 73,
       "BATS": 69,
-      "TSXV": 52,
+      "TSXV": 51,
       "SSE": 30,
       "NEO": 25,
       "NYSE": 25,
@@ -105,7 +105,7 @@
   },
   "entry_quality_status": {
     "pass": 60154,
-    "source_gap": 3503,
+    "source_gap": 3502,
     "warn": 34,
     "notice": 12
   },
@@ -137,11 +137,11 @@
       "name": "core_isin_coverage_99",
       "status": "fail",
       "details": {
-        "n": 63703,
+        "n": 63702,
         "filled": 63046,
-        "missing": 657,
+        "missing": 656,
         "pct": 98.97,
-        "fills_needed_for_99": 20,
+        "fills_needed_for_99": 19,
         "pass": false
       }
     },
@@ -149,8 +149,8 @@
       "name": "core_taxonomy_coverage_99",
       "status": "fail",
       "details": {
-        "n": 63703,
-        "filled": 63003,
+        "n": 63702,
+        "filled": 63002,
         "missing": 700,
         "pct": 98.9,
         "fills_needed_for_99": 63,
@@ -161,8 +161,8 @@
       "name": "core_country_coverage_99",
       "status": "pass",
       "details": {
-        "n": 63703,
-        "filled": 63660,
+        "n": 63702,
+        "filled": 63659,
         "missing": 43,
         "pct": 99.93,
         "fills_needed_for_99": 0,
