@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T22:01:45Z",
+  "generated_at": "2026-12-07T23:55:58Z",
   "summary": {
     "venues": 88,
     "venue_status_counts": {
@@ -11,10 +11,10 @@
       "denominator_missing": 19,
       "maintain": 22,
       "official_source_required": 5,
-      "refresh_required": 14,
-      "refresh_unavailable": 28
+      "refresh_required": 15,
+      "refresh_unavailable": 27
     },
-    "unavailable_venues": 28,
+    "unavailable_venues": 27,
     "nonfresh_venues": 61,
     "denominator_missing_venues": 38,
     "promotion_ready_venues": 0
@@ -1452,21 +1452,21 @@
       "reference_scopes": "exchange_directory|listed_companies_subset",
       "current_stock_rows": 772,
       "current_etf_rows": 7,
-      "official_active_stock_rows": 2435,
+      "official_active_stock_rows": 2434,
       "official_active_etf_rows": 32,
       "missing_product_classes": "",
       "official_source_keys": "set_dr_search|set_etf_search|set_listed_companies|set_stock_search",
-      "unavailable_source_keys": "set_stock_search",
-      "nonfresh_source_keys": "set_dr_search|set_etf_search|set_listed_companies|set_stock_search",
-      "source_blocker_classes": "empty_refresh|stale_artifact",
-      "official_denominator": 943,
-      "official_matches": 770,
-      "official_collisions": 135,
-      "official_missing": 38,
-      "official_recall_pct": 81.65,
-      "collision_adjusted_recall_pct": 95.3,
+      "unavailable_source_keys": "",
+      "nonfresh_source_keys": "set_dr_search|set_etf_search|set_listed_companies",
+      "source_blocker_classes": "stale_artifact",
+      "official_denominator": 942,
+      "official_matches": 769,
+      "official_collisions": 134,
+      "official_missing": 39,
+      "official_recall_pct": 81.63,
+      "collision_adjusted_recall_pct": 95.17,
       "denominator_status": "available",
-      "audit_outcome": "refresh_unavailable",
+      "audit_outcome": "refresh_required",
       "promotion_readiness": "not_applicable"
     },
     {

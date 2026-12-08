@@ -24,7 +24,7 @@ Rows: `23`
 | 15 | NYSE ARCA | 96.49 | 97 | 25 | not_in_supplement_allowlist |
 | 16 | PSE | 64.26 | 94 | 121 | collision_free_supplement |
 | 17 | NYSE MKT | 81.68 | 50 | 34 | not_in_supplement_allowlist |
-| 18 | SET | 95.3 | 38 | 135 | not_in_supplement_allowlist |
+| 18 | SET | 95.17 | 39 | 134 | not_in_supplement_allowlist |
 | 19 | BSE_IN | 99.35 | 33 | 120 | collision_free_supplement |
 | 20 | BME | 90.64 | 25 | 0 | not_in_supplement_allowlist |
 | 21 | IDX | 97.89 | 16 | 183 | not_in_supplement_allowlist |
