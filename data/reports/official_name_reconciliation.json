@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-08T22:34:28Z",
+  "generated_at": "2026-12-09T10:58:58Z",
   "policy": "canonical names are changed only by active official evidence matching listing_key, asset_type and the current valid ISIN",
-  "reconciled_rows": 1947,
+  "reconciled_rows": 1951,
   "applied_rows": 0,
-  "proposed_rows": 1947,
+  "proposed_rows": 1951,
   "csv": "data/reports/official_name_reconciliation.csv",
   "rows": [
     {
@@ -20527,6 +20527,21 @@
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
+      "listing_key": "LSE::HGVU",
+      "action": "proposed",
+      "ticker": "HGVU",
+      "exchange": "LSE",
+      "asset_type": "ETF",
+      "isin": "IE0006NCFSW9",
+      "old_name": "HSBC Global Government Bond UCITS ETF C USD Hedged",
+      "new_name": "HSBC GLOBAL FUNDS ICAV HSBC ICAV GLOBAL GOV BOND ETF ETFCH",
+      "source_key": "lse_price_explorer",
+      "reference_scope": "exchange_directory",
+      "source_url": "https://www.londonstockexchange.com/live-markets/market-data-dashboard/price-explorer",
+      "observation_id": "5ad516da89b519793e3ab0b2",
+      "evidence_status": "active_official_exact_listing_isin_name"
+    },
+    {
       "listing_key": "LSE::HLPD",
       "action": "proposed",
       "ticker": "HLPD",
@@ -21592,6 +21607,21 @@
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
+      "listing_key": "LSE::RDVY",
+      "action": "proposed",
+      "ticker": "RDVY",
+      "exchange": "LSE",
+      "asset_type": "ETF",
+      "isin": "IE000K5F6EL4",
+      "old_name": "First Trust Rising Dividend Achievers UCITS ETF Class A USD ACC",
+      "new_name": "FIRST TRUST GLOBAL FUNDS ICAV FT RIS DVD ACH",
+      "source_key": "lse_price_explorer",
+      "reference_scope": "exchange_directory",
+      "source_url": "https://www.londonstockexchange.com/live-markets/market-data-dashboard/price-explorer",
+      "observation_id": "90a80f1c9a39df1f75d496b5",
+      "evidence_status": "active_official_exact_listing_isin_name"
+    },
+    {
       "listing_key": "LSE::RENG",
       "action": "proposed",
       "ticker": "RENG",
@@ -22144,6 +22174,21 @@
       "reference_scope": "exchange_directory",
       "source_url": "https://www.londonstockexchange.com/live-markets/market-data-dashboard/price-explorer",
       "observation_id": "e43511ad5a5b5e2edf155a9f",
+      "evidence_status": "active_official_exact_listing_isin_name"
+    },
+    {
+      "listing_key": "LSE::THRW",
+      "action": "proposed",
+      "ticker": "THRW",
+      "exchange": "LSE",
+      "asset_type": "ETF",
+      "isin": "IE000O50THD5",
+      "old_name": "iShares World Thematic Rotation Active UCITS ETF USD (Acc)",
+      "new_name": "ISHARES III PLC ISHRES WRLD THM ROT ACT UCITS ETF USD A",
+      "source_key": "lse_price_explorer",
+      "reference_scope": "exchange_directory",
+      "source_url": "https://www.londonstockexchange.com/live-markets/market-data-dashboard/price-explorer",
+      "observation_id": "cc2e0a35407b3e681c63033a",
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
@@ -26974,6 +27019,21 @@
       "reference_scope": "listed_companies_subset",
       "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/1553442/2936716b8f6c2d7a0bb85337485bdcdb/data/Master_DataSheet_Download.xls",
       "observation_id": "ae35317d1444f3dc70d9b6d6",
+      "evidence_status": "active_official_exact_listing_isin_name"
+    },
+    {
+      "listing_key": "XETRA::EAGG",
+      "action": "proposed",
+      "ticker": "EAGG",
+      "exchange": "XETRA",
+      "asset_type": "ETF",
+      "isin": "IE000C9KZ7X1",
+      "old_name": "Franklin Euro Aggregate Bond UCITS ETF (Acc)",
+      "new_name": "FTI-F.EO AG.BD EOA",
+      "source_key": "deutsche_boerse_xetra_all_tradable_equities",
+      "reference_scope": "exchange_directory",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/1528/b52ea43a2edac92e8283d40645d1c076/data/t7-xetr-allTradableInstruments.csv",
+      "observation_id": "512d7338d56d57599440cfb2",
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
