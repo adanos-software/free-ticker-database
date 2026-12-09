@@ -384,6 +384,21 @@ def reconcile_references(
     ]
 
 
+
+def write_report_json(path: Path, summary: dict[str, Any], rows: list[dict[str, Any]]) -> None:
+    """Write {"summary", "rows"} as valid JSON with one compact row per line.
+
+    Pretty-printing every row with indent=2 pushed this report past GitHub's
+    100 MB per-file push limit; one row per line keeps diffs readable at a
+    fraction of the size.
+    """
+    summary_text = json.dumps(summary, indent=2, ensure_ascii=False).replace("\n", "\n  ")
+    with path.open("w", encoding="utf-8") as handle:
+        handle.write('{\n  "summary": ' + summary_text + ',\n  "rows": [')
+        for index, row in enumerate(rows):
+            handle.write(("," if index else "") + "\n    " + json.dumps(row, ensure_ascii=False, separators=(",", ":")))
+        handle.write("\n  ]\n}\n" if rows else "]\n}\n")
+
 def build(
     *,
     listings_csv: Path = LISTINGS_CSV,
@@ -437,7 +452,7 @@ def build(
     ]
     write_csv(out_csv, fieldnames, results)
     out_json.parent.mkdir(parents=True, exist_ok=True)
-    out_json.write_text(json.dumps({"summary": summary, "rows": results}, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    write_report_json(out_json, summary, results)
     lines = [
         "# Official reference reconciliation", "",
         f"- Active official source rows: **{len(references):,}**",
