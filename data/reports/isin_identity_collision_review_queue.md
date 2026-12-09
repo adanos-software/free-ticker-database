@@ -1,6 +1,6 @@
 # ISIN Identity Collision Review Queue
 
-Generated: `2026-12-09T11:13:04Z`
+Generated: `2026-12-09T21:19:49Z`
 
 Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by distinct issuer names (a provable anomaly) and applies no ISIN, country, or name change without official listing-keyed evidence.
 
@@ -8,10 +8,10 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 
 | Metric | Value |
 | --- | ---: |
-| Collision groups | 118 |
-| Listings involved | 346 |
+| Collision groups | 119 |
+| Listings involved | 349 |
 | Ticker-collision groups | 29 |
-| Open groups | 17 |
+| Open groups | 18 |
 | Closed same-issuer reviewed | 101 |
 | Direct identifier apply allowed rows | 0 |
 
@@ -19,7 +19,7 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 
 | Decision candidate | Groups |
 | --- | ---: |
-| isin_shared_by_distinct_issuers | 89 |
+| isin_shared_by_distinct_issuers | 90 |
 | ticker_collision_isin_misassignment_suspected | 29 |
 
 ## Next Review Batches
@@ -34,11 +34,11 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 | isin_shared_by_distinct_issuers | Sweden | 6 |
 | isin_shared_by_distinct_issuers | Cayman Islands | 5 |
 | isin_shared_by_distinct_issuers | France | 4 |
+| isin_shared_by_distinct_issuers | India | 4 |
 | isin_shared_by_distinct_issuers | Switzerland | 4 |
 | isin_shared_by_distinct_issuers | Australia | 3 |
 | isin_shared_by_distinct_issuers | Canada | 3 |
 | isin_shared_by_distinct_issuers | China | 3 |
-| isin_shared_by_distinct_issuers | India | 3 |
 | isin_shared_by_distinct_issuers | Italy | 3 |
 | ticker_collision_isin_misassignment_suspected | India | 3 |
 | isin_shared_by_distinct_issuers | Bermuda | 2 |
@@ -65,6 +65,7 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 | AN8068571086 | unknown | 4 | - | SLB Limited Common Shares \| Schlumberger Limited |
 | SG1T75931496 | Singapore | 4 | - | Singapore Telecommunications Limited \| Singtel 10 |
 | GRS298343005 | Greece | 3 | - | HELLENiQ ENERGY Holdings S.A. \| Hellenic Petroleum S.A |
+| INE288A01013 | India | 3 | - | Bajaj Nivesh Limited \| Maharashtra Scooters Limited |
 | INE398B01018 | India | 3 | - | MRO-TEK Networks Limited \| UMIYA BUILDCON LIMITED |
 | INE740X01023 | India | 3 | - | Lorenzini Apparels Ltd \| MONTEIL LIMITED |
 | US1307881029 | United States | 3 | - | California Water Service Group \| Watermark Utilities |

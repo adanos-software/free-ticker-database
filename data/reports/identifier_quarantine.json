@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-09T11:09:48Z",
+  "generated_at": "2026-12-09T21:16:26Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
-  "conflict_count": 2067,
-  "decision_rows": 6783,
+  "conflict_count": 2066,
+  "decision_rows": 6779,
   "action_counts": {
-    "kept_listing_keyed_identifier": 1335,
-    "proposed_clear_conflicting_identifier": 1072,
-    "quarantined_unresolved_identifier": 4376
+    "kept_listing_keyed_identifier": 1327,
+    "proposed_clear_conflicting_identifier": 1071,
+    "quarantined_unresolved_identifier": 4381
   },
   "cleared_rows": 0,
-  "proposed_clear_rows": 1072,
-  "quarantined_rows": 4376,
-  "retained_rows": 1335,
+  "proposed_clear_rows": 1071,
+  "quarantined_rows": 4381,
+  "retained_rows": 1327,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
     {
@@ -9089,58 +9089,6 @@
       "retained_isin": "CH1175448666"
     },
     {
-      "conflict_id": "843ec8f16e3edaf090a2",
-      "isin": "CH1199067674",
-      "listing_key": "LSE::CBTU",
-      "ticker": "CBTU",
-      "exchange": "LSE",
-      "name": "21Shares Bitcoin Core ETP USD",
-      "asset_type": "ETF",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "CH1199067674"
-    },
-    {
-      "conflict_id": "843ec8f16e3edaf090a2",
-      "isin": "CH1199067674",
-      "listing_key": "OTC::CBTC",
-      "ticker": "CBTC",
-      "exchange": "OTC",
-      "name": "XTRA Bitcoin Inc",
-      "asset_type": "Stock",
-      "action": "proposed_clear_conflicting_identifier",
-      "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "CH1199067674"
-    },
-    {
-      "conflict_id": "843ec8f16e3edaf090a2",
-      "isin": "CH1199067674",
-      "listing_key": "SIX::CBTC",
-      "ticker": "CBTC",
-      "exchange": "SIX",
-      "name": "21Shares Bitcoin Core ETP",
-      "asset_type": "ETF",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "CH1199067674"
-    },
-    {
-      "conflict_id": "843ec8f16e3edaf090a2",
-      "isin": "CH1199067674",
-      "listing_key": "XETRA::21BC",
-      "ticker": "21BC",
-      "exchange": "XETRA",
-      "name": "21Shares Bitcoin Core ETP EUR",
-      "asset_type": "ETF",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "CH1199067674"
-    },
-    {
       "conflict_id": "cb9df8ac181ff71f8ec5",
       "isin": "CH1243598427",
       "listing_key": "LSE::0SAN",
@@ -16460,7 +16408,7 @@
       "retained_isin": "DE000A40ZVU2"
     },
     {
-      "conflict_id": "d7f6e7614a05dda7b8c8",
+      "conflict_id": "81c337d3cdaa19267242",
       "isin": "DE000A41YDG0",
       "listing_key": "LSE::0CHZ",
       "ticker": "0CHZ",
@@ -16473,7 +16421,20 @@
       "retained_isin": "DE000A41YDG0"
     },
     {
-      "conflict_id": "d7f6e7614a05dda7b8c8",
+      "conflict_id": "81c337d3cdaa19267242",
+      "isin": "DE000A41YDG0",
+      "listing_key": "XETRA::QBY",
+      "ticker": "QBY",
+      "exchange": "XETRA",
+      "name": "q.beyond AG",
+      "asset_type": "Stock",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "DE000A41YDG0"
+    },
+    {
+      "conflict_id": "81c337d3cdaa19267242",
       "isin": "DE000A41YDG0",
       "listing_key": "XETRA::QBY0",
       "ticker": "QBY0",
@@ -16486,7 +16447,7 @@
       "retained_isin": "DE000A41YDG0"
     },
     {
-      "conflict_id": "d7f6e7614a05dda7b8c8",
+      "conflict_id": "81c337d3cdaa19267242",
       "isin": "DE000A41YDG0",
       "listing_key": "XETRA::QSC",
       "ticker": "QSC",
@@ -18683,71 +18644,6 @@
       "retained_isin": "ES0105848008"
     },
     {
-      "conflict_id": "75fe99b94a25d7c936a1",
-      "isin": "ES0109427734",
-      "listing_key": "BME::A3M",
-      "ticker": "A3M",
-      "exchange": "BME",
-      "name": "Atresmedia Corporación de Medios de Comunicación S.A.",
-      "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "ES0109427734"
-    },
-    {
-      "conflict_id": "75fe99b94a25d7c936a1",
-      "isin": "ES0109427734",
-      "listing_key": "FSX::YT2A",
-      "ticker": "YT2A",
-      "exchange": "FSX",
-      "name": "Atresmedia Corporación de Medios de Comunicación S.A",
-      "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "ES0109427734"
-    },
-    {
-      "conflict_id": "75fe99b94a25d7c936a1",
-      "isin": "ES0109427734",
-      "listing_key": "LSE::0MJT",
-      "ticker": "0MJT",
-      "exchange": "LSE",
-      "name": "Atresmedia",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "The listing identity is unresolved; the existing assertion is quarantined without mutation.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "ES0109427734"
-    },
-    {
-      "conflict_id": "75fe99b94a25d7c936a1",
-      "isin": "ES0109427734",
-      "listing_key": "OTC::AIOSF",
-      "ticker": "AIOSF",
-      "exchange": "OTC",
-      "name": "Atresmedia Corporación de Medios de Comunicación S.A",
-      "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "ES0109427734"
-    },
-    {
-      "conflict_id": "75fe99b94a25d7c936a1",
-      "isin": "ES0109427734",
-      "listing_key": "OTC::ATVDY",
-      "ticker": "ATVDY",
-      "exchange": "OTC",
-      "name": "Atresmedia Corporación de Medios de Comunicación S.A",
-      "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "ES0109427734"
-    },
-    {
       "conflict_id": "94c7650b4befba386aa9",
       "isin": "ES0113679I37",
       "listing_key": "BME::BKT",
@@ -20163,32 +20059,6 @@
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
       "evidence_status": "conflicting_official_exact_matches",
       "retained_isin": "FI0009007132"
-    },
-    {
-      "conflict_id": "1f02e990b58b8b47ead8",
-      "isin": "FI0009009559",
-      "listing_key": "FSX::5TQ",
-      "ticker": "5TQ",
-      "exchange": "FSX",
-      "name": "PARTNERA OY",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "The conflicting family lacks a full identity name, so destructive action is not justified.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "FI0009009559"
-    },
-    {
-      "conflict_id": "1f02e990b58b8b47ead8",
-      "isin": "FI0009009559",
-      "listing_key": "HEL::FOAMIT",
-      "ticker": "FOAMIT",
-      "exchange": "HEL",
-      "name": "Foamit Oyj",
-      "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "FI0009009559"
     },
     {
       "conflict_id": "7dd448fcc09225fa0e91",
@@ -35425,6 +35295,84 @@
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
       "evidence_status": "conflicting_official_exact_matches",
       "retained_isin": "INE264T01014"
+    },
+    {
+      "conflict_id": "e76008366558775c32b4",
+      "isin": "INE288A01013",
+      "listing_key": "BSE_IN::MAHSCOOTER",
+      "ticker": "MAHSCOOTER",
+      "exchange": "BSE_IN",
+      "name": "Maharashtra Scooters Ltd",
+      "asset_type": "Stock",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "INE288A01013"
+    },
+    {
+      "conflict_id": "e76008366558775c32b4",
+      "isin": "INE288A01013",
+      "listing_key": "NSE_IN::BAJAJNIV",
+      "ticker": "BAJAJNIV",
+      "exchange": "NSE_IN",
+      "name": "Bajaj Nivesh Limited",
+      "asset_type": "Stock",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "INE288A01013"
+    },
+    {
+      "conflict_id": "e76008366558775c32b4",
+      "isin": "INE288A01013",
+      "listing_key": "NSE_IN::MAHSCOOTER",
+      "ticker": "MAHSCOOTER",
+      "exchange": "NSE_IN",
+      "name": "Maharashtra Scooters Limited",
+      "asset_type": "Stock",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "INE288A01013"
+    },
+    {
+      "conflict_id": "73a56a7f145cec0120fc",
+      "isin": "INE294G01026",
+      "listing_key": "BSE_IN::ROML",
+      "ticker": "ROML",
+      "exchange": "BSE_IN",
+      "name": "Raj Oil Mills Ltd",
+      "asset_type": "Stock",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "INE294G01026"
+    },
+    {
+      "conflict_id": "73a56a7f145cec0120fc",
+      "isin": "INE294G01026",
+      "listing_key": "NSE_IN::RAJCC",
+      "ticker": "RAJCC",
+      "exchange": "NSE_IN",
+      "name": "Raj Consumer Care Limited",
+      "asset_type": "Stock",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "INE294G01026"
+    },
+    {
+      "conflict_id": "73a56a7f145cec0120fc",
+      "isin": "INE294G01026",
+      "listing_key": "NSE_IN::ROML",
+      "ticker": "ROML",
+      "exchange": "NSE_IN",
+      "name": "Raj Oil Mills Limited",
+      "asset_type": "Stock",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "INE294G01026"
     },
     {
       "conflict_id": "6f1701c3cc3c030f9449",
