@@ -1,51 +1,27 @@
 {
   "summary": {
-    "generated_at": "2026-12-08T18:15:13Z",
+    "generated_at": "2026-12-09T20:49:06Z",
     "dry_run": false,
     "changes_csv": "data/corporate_actions/symbol_changes.csv",
     "reference_csv": "data/masterfiles/reference.csv",
-    "accepted_rows": 1,
+    "accepted_rows": 0,
     "dropped_predecessor_rows": 0,
-    "blocked_rows": 422,
+    "blocked_rows": 423,
     "blocked_by_status": {
       "blocked_new_symbol_collision": 5,
       "blocked_new_symbol_not_active_in_official_master": 4,
-      "blocked_old_symbol_not_unique_in_us_scope": 325,
+      "blocked_old_symbol_not_unique_in_us_scope": 327,
       "manual_cross_venue_ticker_reuse": 6,
       "manual_missing_identity_evidence": 2,
-      "manual_non_us_or_unscoped_source": 59,
+      "manual_non_us_or_unscoped_source": 58,
       "manual_official_successor_name_mismatch": 1,
       "manual_successor_isin_mismatch": 7,
       "manual_ticker_reuse_name_mismatch": 2,
       "manual_transition_or_shell_name": 11
     },
-    "review_override_files_rekeyed": [
-      "metadata_updates.csv"
-    ]
+    "review_override_files_rekeyed": []
   },
-  "accepted": [
-    {
-      "change_id": "e15d432396208f14",
-      "effective_date": "2026-12-07",
-      "old_symbol": "JBDI",
-      "new_symbol": "ZYMX",
-      "new_company_name": "Jbdi Holdings Ltd.",
-      "status": "apply",
-      "exchange": "NASDAQ",
-      "old_listing_key": "NASDAQ::JBDI",
-      "new_listing_key": "NASDAQ::ZYMX",
-      "isin": "KYG508832097",
-      "identity_type": "same_isin",
-      "identity_value": "KYG508832097",
-      "transition_event_type": "symbol_changed",
-      "source_key": "nasdaq_listed",
-      "source_url": "https://www.nasdaqtrader.com/dynamic/symdir/nasdaqlisted.txt",
-      "new_official_name": "JBDI Holdings Limited - Class A Ordinary Shares",
-      "evidence": "live_official_directory_old_inactive_new_active_same_issuer",
-      "feed_source_key": "stockanalysis_symbol_changes",
-      "feed_source_url": "https://stockanalysis.com/actions/changes/"
-    }
-  ],
+  "accepted": [],
   "dropped_predecessors": [],
   "blocked": [
     {
@@ -62,7 +38,15 @@
       "old_symbol": "OMH",
       "new_symbol": "OMSW",
       "new_company_name": "Ohmyswift Ltd.",
-      "status": "manual_non_us_or_unscoped_source"
+      "status": "blocked_old_symbol_not_unique_in_us_scope"
+    },
+    {
+      "change_id": "e15d432396208f14",
+      "effective_date": "2026-12-07",
+      "old_symbol": "JBDI",
+      "new_symbol": "ZYMX",
+      "new_company_name": "Jbdi Holdings Ltd.",
+      "status": "blocked_old_symbol_not_unique_in_us_scope"
     },
     {
       "change_id": "390d501b7ee5ac28",
