@@ -1,23 +1,23 @@
 {
   "summary": {
-    "generated_at": "2026-12-09T21:20:59Z",
-    "rows": 7996,
+    "generated_at": "2026-12-09T21:41:17Z",
+    "rows": 8001,
     "field_totals": {
-      "missing_etf_category": 147,
-      "missing_isin_primary": 653,
+      "missing_etf_category": 148,
+      "missing_isin_primary": 654,
       "missing_sector_stock": 581,
-      "official_reference_gap": 6615
+      "official_reference_gap": 6618
     },
     "class_totals": {
       "adr_cdr_or_depositary_identifier_gap": 8,
       "adr_cdr_or_depositary_sector_gap": 6,
       "capital_pool_or_halted_identifier_gap": 28,
       "commodity_etf_category_gap": 6,
-      "debt_or_securitized_identifier_gap": 85,
+      "debt_or_securitized_identifier_gap": 86,
       "digital_asset_etf_category_gap": 1,
       "equity_etf_category_gap": 36,
       "exchange_industry_source_gap": 34,
-      "fixed_income_etf_category_gap": 7,
+      "fixed_income_etf_category_gap": 8,
       "fund_or_trust_identifier_gap": 368,
       "fundlike_stock_sector_gap": 32,
       "inactive_or_legacy_identifier_gap": 17,
@@ -27,8 +27,8 @@
       "official_identifier_source_gap": 1,
       "official_industry_taxonomy_unavailable_gap": 415,
       "official_product_taxonomy_unavailable_gap": 97,
-      "official_reference_symbol_collision_gap": 1237,
-      "official_reference_unmatched_source_gap": 5378,
+      "official_reference_symbol_collision_gap": 1239,
+      "official_reference_unmatched_source_gap": 5379,
       "otc_sector_source_gap": 87,
       "shell_or_cpc_sector_gap": 7
     },
@@ -36,11 +36,11 @@
       "missing_etf_category:commodity_etf_category_gap": 6,
       "missing_etf_category:digital_asset_etf_category_gap": 1,
       "missing_etf_category:equity_etf_category_gap": 36,
-      "missing_etf_category:fixed_income_etf_category_gap": 7,
+      "missing_etf_category:fixed_income_etf_category_gap": 8,
       "missing_etf_category:official_product_taxonomy_unavailable_gap": 97,
       "missing_isin_primary:adr_cdr_or_depositary_identifier_gap": 8,
       "missing_isin_primary:capital_pool_or_halted_identifier_gap": 28,
-      "missing_isin_primary:debt_or_securitized_identifier_gap": 85,
+      "missing_isin_primary:debt_or_securitized_identifier_gap": 86,
       "missing_isin_primary:fund_or_trust_identifier_gap": 368,
       "missing_isin_primary:inactive_or_legacy_identifier_gap": 17,
       "missing_isin_primary:official_current_directory_absent_identifier_gap": 2,
@@ -53,8 +53,8 @@
       "missing_sector_stock:official_industry_taxonomy_unavailable_gap": 415,
       "missing_sector_stock:otc_sector_source_gap": 87,
       "missing_sector_stock:shell_or_cpc_sector_gap": 7,
-      "official_reference_gap:official_reference_symbol_collision_gap": 1237,
-      "official_reference_gap:official_reference_unmatched_source_gap": 5378
+      "official_reference_gap:official_reference_symbol_collision_gap": 1239,
+      "official_reference_gap:official_reference_unmatched_source_gap": 5379
     },
     "top_exchanges_by_field": {
       "missing_etf_category": [
@@ -68,7 +68,7 @@
         },
         {
           "exchange": "NYSE ARCA",
-          "rows": 21
+          "rows": 22
         },
         {
           "exchange": "NASDAQ",
@@ -102,7 +102,7 @@
       "missing_isin_primary": [
         {
           "exchange": "NYSE ARCA",
-          "rows": 110
+          "rows": 111
         },
         {
           "exchange": "ASX",
@@ -186,7 +186,7 @@
       "official_reference_gap": [
         {
           "exchange": "OTC",
-          "rows": 3240
+          "rows": 3242
         },
         {
           "exchange": "FSX",
@@ -231,7 +231,7 @@
         "field": "official_reference_gap",
         "gap_class": "official_reference_unmatched_source_gap",
         "exchange": "OTC",
-        "rows": 3087,
+        "rows": 3089,
         "recommended_next_source": "Fresh official exchange directory, scoped alias review, or source-of-truth decision.",
         "source_gate": "Require an active official reference match for the listing key, or a documented blocker/out-of-scope decision."
       },
@@ -1600,6 +1600,23 @@
       "source_gap_context": "listing_key=NYSE ARCA::GCLO;exchange=NYSE ARCA;ticker=GCLO;asset_type=ETF;field=missing_etf_category;target_field=etf_category",
       "classification_context": "gap_class=official_product_taxonomy_unavailable_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=etf_category;gap_class=official_product_taxonomy_unavailable_gap"
+    },
+    {
+      "field": "missing_etf_category",
+      "target_field": "etf_category",
+      "listing_key": "NYSE ARCA::GICP",
+      "ticker": "GICP",
+      "exchange": "NYSE ARCA",
+      "asset_type": "ETF",
+      "name": "Guggenheim Core Plus Bond ETF",
+      "gap_class": "fixed_income_etf_category_gap",
+      "review_needed": "true",
+      "confidence_policy": "Require official fund asset class or deterministic bond/treasury product evidence.",
+      "recommended_next_source": "Official fund asset class or reviewed product profile.",
+      "source_gate": "Exact ETF symbol/name and deterministic fixed-income exposure evidence.",
+      "source_gap_context": "listing_key=NYSE ARCA::GICP;exchange=NYSE ARCA;ticker=GICP;asset_type=ETF;field=missing_etf_category;target_field=etf_category",
+      "classification_context": "gap_class=fixed_income_etf_category_gap;review_needed=true;confidence_policy_present=true;name_present=true",
+      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=etf_category;gap_class=fixed_income_etf_category_gap"
     },
     {
       "field": "missing_etf_category",
@@ -9284,6 +9301,23 @@
       "source_gap_context": "listing_key=NYSE ARCA::GGTL;exchange=NYSE ARCA;ticker=GGTL;asset_type=ETF;field=missing_isin_primary;target_field=isin",
       "classification_context": "gap_class=fund_or_trust_identifier_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=fund_or_trust_identifier_gap"
+    },
+    {
+      "field": "missing_isin_primary",
+      "target_field": "isin",
+      "listing_key": "NYSE ARCA::GICP",
+      "ticker": "GICP",
+      "exchange": "NYSE ARCA",
+      "asset_type": "ETF",
+      "name": "Guggenheim Core Plus Bond ETF",
+      "gap_class": "debt_or_securitized_identifier_gap",
+      "review_needed": "true",
+      "confidence_policy": "Require official debt/structured-product terms, exchange instrument file, or trustee/prospectus identifier; do not fill from issuer equity ISINs.",
+      "recommended_next_source": "Official debt/structured-product masterfile, trustee/prospectus, or reviewed identifier feed.",
+      "source_gate": "Exact instrument code/name and ISIN checksum; never issuer-equity propagation.",
+      "source_gap_context": "listing_key=NYSE ARCA::GICP;exchange=NYSE ARCA;ticker=GICP;asset_type=ETF;field=missing_isin_primary;target_field=isin",
+      "classification_context": "gap_class=debt_or_securitized_identifier_gap;review_needed=true;confidence_policy_present=true;name_present=true",
+      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=debt_or_securitized_identifier_gap"
     },
     {
       "field": "missing_isin_primary",
@@ -65274,14 +65308,14 @@
       "exchange": "NYSE",
       "asset_type": "Stock",
       "name": "Granite Point Mortgage Trust Inc",
-      "gap_class": "official_reference_unmatched_source_gap",
+      "gap_class": "official_reference_symbol_collision_gap",
       "review_needed": "true",
-      "confidence_policy": "An official venue source exists, but the row has no active exact official reference match; require refreshed official directory evidence, a scoped alias mapping, or a documented out-of-scope decision before changing the row.",
-      "recommended_next_source": "Fresh official exchange directory, scoped alias review, or source-of-truth decision.",
-      "source_gate": "Require an active official reference match for the listing key, or a documented blocker/out-of-scope decision.",
+      "confidence_policy": "The ticker exists in official evidence for a different exchange or security; do not resolve by symbol alone. Require listing-keyed official evidence or keep the row as a documented collision-hidden gap.",
+      "recommended_next_source": "Official exchange directory plus listing-key review for the row's exchange/security.",
+      "source_gate": "Do not close the gap from a same-symbol match on another exchange; require exact exchange/symbol/name/identifier evidence.",
       "source_gap_context": "listing_key=NYSE::GPMT;exchange=NYSE;ticker=GPMT;asset_type=Stock;field=official_reference_gap;target_field=official_reference",
-      "classification_context": "gap_class=official_reference_unmatched_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=official_reference;gap_class=official_reference_unmatched_source_gap"
+      "classification_context": "gap_class=official_reference_symbol_collision_gap;review_needed=true;confidence_policy_present=true;name_present=true",
+      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=official_reference;gap_class=official_reference_symbol_collision_gap"
     },
     {
       "field": "official_reference_gap",
@@ -65860,6 +65894,23 @@
       "source_gap_context": "listing_key=NYSE::SILA;exchange=NYSE;ticker=SILA;asset_type=Stock;field=official_reference_gap;target_field=official_reference",
       "classification_context": "gap_class=official_reference_unmatched_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=official_reference;gap_class=official_reference_unmatched_source_gap"
+    },
+    {
+      "field": "official_reference_gap",
+      "target_field": "official_reference",
+      "listing_key": "NYSE::SITC",
+      "ticker": "SITC",
+      "exchange": "NYSE",
+      "asset_type": "Stock",
+      "name": "Site Centers Corp",
+      "gap_class": "official_reference_symbol_collision_gap",
+      "review_needed": "true",
+      "confidence_policy": "The ticker exists in official evidence for a different exchange or security; do not resolve by symbol alone. Require listing-keyed official evidence or keep the row as a documented collision-hidden gap.",
+      "recommended_next_source": "Official exchange directory plus listing-key review for the row's exchange/security.",
+      "source_gate": "Do not close the gap from a same-symbol match on another exchange; require exact exchange/symbol/name/identifier evidence.",
+      "source_gap_context": "listing_key=NYSE::SITC;exchange=NYSE;ticker=SITC;asset_type=Stock;field=official_reference_gap;target_field=official_reference",
+      "classification_context": "gap_class=official_reference_symbol_collision_gap;review_needed=true;confidence_policy_present=true;name_present=true",
+      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=official_reference;gap_class=official_reference_symbol_collision_gap"
     },
     {
       "field": "official_reference_gap",
@@ -71757,6 +71808,23 @@
       "recommended_next_source": "Fresh official exchange directory, scoped alias review, or source-of-truth decision.",
       "source_gate": "Require an active official reference match for the listing key, or a documented blocker/out-of-scope decision.",
       "source_gap_context": "listing_key=OTC::ATCV;exchange=OTC;ticker=ATCV;asset_type=Stock;field=official_reference_gap;target_field=official_reference",
+      "classification_context": "gap_class=official_reference_unmatched_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
+      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=official_reference;gap_class=official_reference_unmatched_source_gap"
+    },
+    {
+      "field": "official_reference_gap",
+      "target_field": "official_reference",
+      "listing_key": "OTC::ATEKU",
+      "ticker": "ATEKU",
+      "exchange": "OTC",
+      "asset_type": "Stock",
+      "name": "Athena Technology Acquisition Corp. II",
+      "gap_class": "official_reference_unmatched_source_gap",
+      "review_needed": "true",
+      "confidence_policy": "An official venue source exists, but the row has no active exact official reference match; require refreshed official directory evidence, a scoped alias mapping, or a documented out-of-scope decision before changing the row.",
+      "recommended_next_source": "Fresh official exchange directory, scoped alias review, or source-of-truth decision.",
+      "source_gate": "Require an active official reference match for the listing key, or a documented blocker/out-of-scope decision.",
+      "source_gap_context": "listing_key=OTC::ATEKU;exchange=OTC;ticker=ATEKU;asset_type=Stock;field=official_reference_gap;target_field=official_reference",
       "classification_context": "gap_class=official_reference_unmatched_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=official_reference;gap_class=official_reference_unmatched_source_gap"
     },
@@ -93653,6 +93721,23 @@
       "recommended_next_source": "Fresh official exchange directory, scoped alias review, or source-of-truth decision.",
       "source_gate": "Require an active official reference match for the listing key, or a documented blocker/out-of-scope decision.",
       "source_gap_context": "listing_key=OTC::INTK;exchange=OTC;ticker=INTK;asset_type=Stock;field=official_reference_gap;target_field=official_reference",
+      "classification_context": "gap_class=official_reference_unmatched_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
+      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=official_reference;gap_class=official_reference_unmatched_source_gap"
+    },
+    {
+      "field": "official_reference_gap",
+      "target_field": "official_reference",
+      "listing_key": "OTC::INVLW",
+      "ticker": "INVLW",
+      "exchange": "OTC",
+      "asset_type": "Stock",
+      "name": "Innventure, Inc.",
+      "gap_class": "official_reference_unmatched_source_gap",
+      "review_needed": "true",
+      "confidence_policy": "An official venue source exists, but the row has no active exact official reference match; require refreshed official directory evidence, a scoped alias mapping, or a documented out-of-scope decision before changing the row.",
+      "recommended_next_source": "Fresh official exchange directory, scoped alias review, or source-of-truth decision.",
+      "source_gate": "Require an active official reference match for the listing key, or a documented blocker/out-of-scope decision.",
+      "source_gap_context": "listing_key=OTC::INVLW;exchange=OTC;ticker=INVLW;asset_type=Stock;field=official_reference_gap;target_field=official_reference",
       "classification_context": "gap_class=official_reference_unmatched_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=official_reference;gap_class=official_reference_unmatched_source_gap"
     },

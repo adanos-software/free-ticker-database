@@ -1,6 +1,6 @@
 # Identifier quarantine
 
-Generated: `2026-12-09T21:16:26Z`
+Generated: `2026-12-09T21:38:20Z`
 
 The canonical rebuild never guesses or transfers an ISIN by ticker alone. Unsupported assertions are quarantined without mutation. A conflicting assertion is cleared only in explicit apply mode when a different full-name family has decisive listing-keyed official or reviewed evidence.
 

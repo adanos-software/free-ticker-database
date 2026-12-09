@@ -1,12 +1,12 @@
 # Completion Backlog
 
-Generated at: `2026-12-09T21:20:59Z`
+Generated at: `2026-12-09T21:41:18Z`
 
 ## Summary
 
-- Missing primary ISIN rows: `653`
+- Missing primary ISIN rows: `654`
 - Missing stock sectors: `581`
-- Missing ETF categories: `147`
+- Missing ETF categories: `148`
 - Official symbol collisions tracked in exchange references: `11739`
 - Core rows hidden only by the legacy global-ticker compatibility export: `4874`
 
@@ -14,7 +14,7 @@ Generated at: `2026-12-09T21:20:59Z`
 
 | Rank | Exchange | Field | Missing | Safe action | Evidence path | Review |
 |---|---|---|---:|---|---|---|
-| 1 | NYSE ARCA | missing_isin_primary | 110 | candidate_for_official_followup | Official fund/trust masterfile, prospectus, or reviewed identifier feed. | yes |
+| 1 | NYSE ARCA | missing_isin_primary | 111 | candidate_for_official_followup | Official fund/trust masterfile, prospectus, or reviewed identifier feed. | yes |
 | 2 | ASX | missing_isin_primary | 98 | candidate_for_official_followup | asx_listed_companies plus reviewed scope decision for core, extended, or exclude before identifier work. | yes |
 | 3 | TSE | missing_sector_stock | 1 | candidate_for_official_followup | Official JPX listed-issues verification shows exact TSE matches but no JPX 33-industry values; use official REIT/infrastructure-fund taxonomy evidence before any stock_sector update. | yes |
 | 4 | FSX | missing_sector_stock | 194 | candidate_for_official_followup | Implemented official venue source layer; residual row needs a stronger official taxonomy/detail source. | yes |
@@ -33,7 +33,7 @@ These are orchestration candidates only. They do not authorize direct data chang
 
 | Rank | Exchange | Asset type | Missing | Venue | Source | Review |
 |---|---|---|---:|---|---|---|
-| 1 | NYSE ARCA | All | 110 | official_full | Official US exchange directories where available; EODHD or strict Yahoo for reviewed ETF residuals. | yes |
+| 1 | NYSE ARCA | All | 111 | official_full | Official US exchange directories where available; EODHD or strict Yahoo for reviewed ETF residuals. | yes |
 | 2 | ASX | All | 98 | official_partial | Official ASX ISIN workbook. | no |
 | 3 | NASDAQ | All | 92 | official_full | Official US exchange directories where available; EODHD or strict Yahoo for reviewed ETF residuals. | yes |
 | 4 | TSX | All | 73 | official_full | TMX official issuer/ETF feeds first; EODHD and strict Yahoo only as reviewed fallbacks. | yes |
@@ -69,7 +69,7 @@ These are orchestration candidates only. They do not authorize direct data chang
 |---|---|---|---:|---|---|---|
 | 1 | XETRA | ETF | 38 | official_full | Same-ISIN peer propagation plus a reviewed ETF-name category classifier; official fund category feeds where available. | yes |
 | 2 | BATS | ETF | 29 | official_full | Same-ISIN peer propagation plus a reviewed ETF-name category classifier; official fund category feeds where available. | yes |
-| 3 | NYSE ARCA | ETF | 21 | official_full | Same-ISIN peer propagation plus a reviewed ETF-name category classifier; official fund category feeds where available. | yes |
+| 3 | NYSE ARCA | ETF | 22 | official_full | Same-ISIN peer propagation plus a reviewed ETF-name category classifier; official fund category feeds where available. | yes |
 | 4 | NASDAQ | ETF | 18 | official_full | Same-ISIN peer propagation plus a reviewed ETF-name category classifier; official fund category feeds where available. | yes |
 | 5 | AMS | ETF | 17 | official_full | Same-ISIN peer propagation plus a reviewed ETF-name category classifier; official fund category feeds where available. | yes |
 | 6 | TSX | ETF | 14 | official_full | Same-ISIN peer propagation plus a reviewed ETF-name category classifier; official fund category feeds where available. | yes |
@@ -90,7 +90,7 @@ These are orchestration candidates only. They do not authorize direct data chang
 | 6 | NASDAQ | 38 | 20 | 18 | official_full |
 | 7 | BATS | 29 | 0 | 29 | official_full |
 | 8 | XSTU | 26 | 26 | 0 | missing |
-| 9 | NYSE ARCA | 21 | 0 | 21 | official_full |
+| 9 | NYSE ARCA | 22 | 0 | 22 | official_full |
 | 10 | CSE_LK | 20 | 20 | 0 | official_full |
 | 11 | AMS | 18 | 1 | 17 | official_full |
 | 12 | TSX | 18 | 4 | 14 | official_full |
