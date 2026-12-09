@@ -1,28 +1,28 @@
 # Source Gap Classification
 
-Generated at: `2026-12-09T21:20:59Z`
+Generated at: `2026-12-09T21:41:17Z`
 
 This report classifies residual metadata gaps after official and reviewed free-source backfills. It is a guardrail report: values remain empty unless a future source satisfies the listed source gate.
 
 ## Summary
 
-- Official reference-gap rows classified: `6615`
-- Missing primary ISIN rows classified: `653`
+- Official reference-gap rows classified: `6618`
+- Missing primary ISIN rows classified: `654`
 - Missing stock-sector rows classified: `581`
-- Missing ETF-category rows classified: `147`
+- Missing ETF-category rows classified: `148`
 
 ## Top Classes
 
 | Class | Rows |
 |---|---:|
-| official_reference_unmatched_source_gap | 5378 |
-| official_reference_symbol_collision_gap | 1237 |
+| official_reference_unmatched_source_gap | 5379 |
+| official_reference_symbol_collision_gap | 1239 |
 | official_industry_taxonomy_unavailable_gap | 415 |
 | fund_or_trust_identifier_gap | 368 |
 | official_identifier_not_exposed_source_gap | 130 |
 | official_product_taxonomy_unavailable_gap | 97 |
 | otc_sector_source_gap | 87 |
-| debt_or_securitized_identifier_gap | 85 |
+| debt_or_securitized_identifier_gap | 86 |
 | equity_etf_category_gap | 36 |
 | exchange_industry_source_gap | 34 |
 | fundlike_stock_sector_gap | 32 |
@@ -30,7 +30,7 @@ This report classifies residual metadata gaps after official and reviewed free-s
 | inactive_or_legacy_identifier_gap | 17 |
 | official_identifier_reference_unmatched_gap | 14 |
 | adr_cdr_or_depositary_identifier_gap | 8 |
-| fixed_income_etf_category_gap | 7 |
+| fixed_income_etf_category_gap | 8 |
 | shell_or_cpc_sector_gap | 7 |
 | adr_cdr_or_depositary_sector_gap | 6 |
 | commodity_etf_category_gap | 6 |
@@ -40,7 +40,7 @@ This report classifies residual metadata gaps after official and reviewed free-s
 
 | Field | Gap Class | Exchange | Rows | Recommended Next Source | Source Gate |
 |---|---|---|---:|---|---|
-| official_reference_gap | official_reference_unmatched_source_gap | OTC | 3087 | Fresh official exchange directory, scoped alias review, or source-of-truth decision. | Require an active official reference match for the listing key, or a documented blocker/out-of-scope decision. |
+| official_reference_gap | official_reference_unmatched_source_gap | OTC | 3089 | Fresh official exchange directory, scoped alias review, or source-of-truth decision. | Require an active official reference match for the listing key, or a documented blocker/out-of-scope decision. |
 | official_reference_gap | official_reference_unmatched_source_gap | FSX | 339 | Fresh official exchange directory, scoped alias review, or source-of-truth decision. | Require an active official reference match for the listing key, or a documented blocker/out-of-scope decision. |
 | missing_sector_stock | official_industry_taxonomy_unavailable_gap | FSX | 189 | Implemented official venue source layer; residual row needs a stronger official taxonomy/detail source. | Keep stock_sector blank until an official taxonomy source exposes a canonical mappable industry value. |
 | official_reference_gap | official_reference_symbol_collision_gap | AMS | 189 | Official exchange directory plus listing-key review for the row's exchange/security. | Do not close the gap from a same-symbol match on another exchange; require exact exchange/symbol/name/identifier evidence. |
