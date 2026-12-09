@@ -158,7 +158,7 @@
       "etf_missing_count": 6,
       "exchange": "NYSE",
       "field": "missing_isin_primary",
-      "missing_count": 25,
+      "missing_count": 23,
       "notes": "Residual US gaps are mostly ETF tails; keep in small batches.",
       "official_source_count": 3,
       "priority_bucket": "ranked_by_missing_count",
@@ -167,7 +167,7 @@
       "reference_scopes": "corporate_action_daily_list|exchange_directory",
       "review_needed": true,
       "script": "scripts/backfill_eodhd_metadata.py; scripts/backfill_yahoo_missing_isins.py",
-      "stock_missing_count": 19,
+      "stock_missing_count": 17,
       "target_field": "isin",
       "venue_status": "official_full"
     },
@@ -1320,11 +1320,11 @@
     },
     "field_totals": {
       "missing_etf_category": 143,
-      "missing_isin_primary": 656,
+      "missing_isin_primary": 654,
       "missing_sector_stock": 574
     },
-    "generated_at": "2026-12-08T23:01:45Z",
-    "legacy_primary_ticker_collision_rows": 4860,
+    "generated_at": "2026-12-09T08:31:48Z",
+    "legacy_primary_ticker_collision_rows": 4873,
     "model_notes": {
       "listing_key_first": "The core security model is now listing_key-first. Global ticker uniqueness only remains as a compatibility constraint in tickers.csv.",
       "sector_split": "Use stock_sector for stock rows and etf_category for ETF rows; the legacy sector export has been removed.",
@@ -1605,7 +1605,7 @@
         "why_next": "highest remaining missing-count workflow"
       }
     ],
-    "official_masterfile_collisions": 11728,
+    "official_masterfile_collisions": 11726,
     "rows": 69
   }
 }
