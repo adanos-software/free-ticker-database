@@ -7,11 +7,11 @@ Rows: `23`
 
 | Rank | Exchange | Collision-adjusted recall | True missing | Collision-hidden | Supplement lane |
 |---|---|---:|---:|---:|---|
-| 1 | FSX | 56.46 | 5988 | 4481 | refresh_only |
+| 1 | FSX | 56.32 | 6014 | 4492 | refresh_only |
 | 2 | OTC | 69.47 | 3633 | 25 | not_in_supplement_allowlist |
 | 3 | LSE | 66.63 | 3456 | 828 | not_in_supplement_allowlist |
 | 4 | NYSE | 60.07 | 1297 | 566 | not_in_supplement_allowlist |
-| 5 | NASDAQ | 82.64 | 966 | 60 | not_in_supplement_allowlist |
+| 5 | NASDAQ | 82.55 | 972 | 60 | not_in_supplement_allowlist |
 | 6 | Borsa Italiana | 23.8 | 778 | 1955 | not_in_supplement_allowlist |
 | 7 | B3 | 75.6 | 488 | 0 | collision_free_supplement |
 | 8 | Euronext | 80.77 | 315 | 382 | not_in_supplement_allowlist |
