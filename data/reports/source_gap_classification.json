@@ -1,15 +1,15 @@
 {
   "summary": {
-    "generated_at": "2026-12-08T23:01:45Z",
-    "rows": 7954,
+    "generated_at": "2026-12-09T06:54:45Z",
+    "rows": 7952,
     "field_totals": {
       "missing_etf_category": 143,
-      "missing_isin_primary": 656,
+      "missing_isin_primary": 654,
       "missing_sector_stock": 574,
       "official_reference_gap": 6581
     },
     "class_totals": {
-      "adr_cdr_or_depositary_identifier_gap": 9,
+      "adr_cdr_or_depositary_identifier_gap": 8,
       "adr_cdr_or_depositary_sector_gap": 6,
       "capital_pool_or_halted_identifier_gap": 28,
       "commodity_etf_category_gap": 6,
@@ -22,7 +22,7 @@
       "fundlike_stock_sector_gap": 32,
       "inactive_or_legacy_identifier_gap": 17,
       "official_current_directory_absent_identifier_gap": 2,
-      "official_identifier_not_exposed_source_gap": 132,
+      "official_identifier_not_exposed_source_gap": 131,
       "official_identifier_reference_unmatched_gap": 14,
       "official_identifier_source_gap": 1,
       "official_industry_taxonomy_unavailable_gap": 408,
@@ -38,13 +38,13 @@
       "missing_etf_category:equity_etf_category_gap": 36,
       "missing_etf_category:fixed_income_etf_category_gap": 7,
       "missing_etf_category:official_product_taxonomy_unavailable_gap": 93,
-      "missing_isin_primary:adr_cdr_or_depositary_identifier_gap": 9,
+      "missing_isin_primary:adr_cdr_or_depositary_identifier_gap": 8,
       "missing_isin_primary:capital_pool_or_halted_identifier_gap": 28,
       "missing_isin_primary:debt_or_securitized_identifier_gap": 85,
       "missing_isin_primary:fund_or_trust_identifier_gap": 368,
       "missing_isin_primary:inactive_or_legacy_identifier_gap": 17,
       "missing_isin_primary:official_current_directory_absent_identifier_gap": 2,
-      "missing_isin_primary:official_identifier_not_exposed_source_gap": 132,
+      "missing_isin_primary:official_identifier_not_exposed_source_gap": 131,
       "missing_isin_primary:official_identifier_reference_unmatched_gap": 14,
       "missing_isin_primary:official_identifier_source_gap": 1,
       "missing_sector_stock:adr_cdr_or_depositary_sector_gap": 6,
@@ -130,7 +130,7 @@
         },
         {
           "exchange": "NYSE",
-          "rows": 25
+          "rows": 23
         },
         {
           "exchange": "SSE_CL",
@@ -8532,40 +8532,6 @@
       "source_gap_context": "listing_key=NYSE::SKYD;exchange=NYSE;ticker=SKYD;asset_type=Stock;field=missing_isin_primary;target_field=isin",
       "classification_context": "gap_class=official_identifier_not_exposed_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=official_identifier_not_exposed_source_gap"
-    },
-    {
-      "field": "missing_isin_primary",
-      "target_field": "isin",
-      "listing_key": "NYSE::SLB",
-      "ticker": "SLB",
-      "exchange": "NYSE",
-      "asset_type": "Stock",
-      "name": "SLB Limited Common Shares",
-      "gap_class": "official_identifier_not_exposed_source_gap",
-      "review_needed": "true",
-      "confidence_policy": "An implemented official venue source covers the listing universe but does not expose ISIN for this residual identifier class; require a separate CSD/security registry before filling.",
-      "recommended_next_source": "Separate official CSD/security registry or exchange detail feed with ISIN.",
-      "source_gate": "Exact symbol/name and direct ISIN evidence; do not infer from issuer name or exchange membership.",
-      "source_gap_context": "listing_key=NYSE::SLB;exchange=NYSE;ticker=SLB;asset_type=Stock;field=missing_isin_primary;target_field=isin",
-      "classification_context": "gap_class=official_identifier_not_exposed_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=official_identifier_not_exposed_source_gap"
-    },
-    {
-      "field": "missing_isin_primary",
-      "target_field": "isin",
-      "listing_key": "NYSE::SMDS",
-      "ticker": "SMDS",
-      "exchange": "NYSE",
-      "asset_type": "Stock",
-      "name": "DS Smith plc American Depositary Shares, each representing five (5) ordinary shares",
-      "gap_class": "adr_cdr_or_depositary_identifier_gap",
-      "review_needed": "true",
-      "confidence_policy": "Do not infer ISIN from the underlying issuer; require the depositary/CDR program ISIN from an official listing, prospectus, depository, or reviewed identifier feed.",
-      "recommended_next_source": "Depositary/CDR program identifier source, not underlying equity ISIN.",
-      "source_gate": "Exact program symbol, issuer/program name, expected country prefix, and ISIN checksum.",
-      "source_gap_context": "listing_key=NYSE::SMDS;exchange=NYSE;ticker=SMDS;asset_type=Stock;field=missing_isin_primary;target_field=isin",
-      "classification_context": "gap_class=adr_cdr_or_depositary_identifier_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=adr_cdr_or_depositary_identifier_gap"
     },
     {
       "field": "missing_isin_primary",
