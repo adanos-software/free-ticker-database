@@ -1,45 +1,33 @@
 # Masterfile Rotation Diff
 
-- Generated at: `2026-12-08T18:16:10Z`
-- New rows: `289`
-- Vanished rows: `210`
-- Changed rows: `86`
+- Generated at: `2026-12-09T21:30:04Z`
+- New rows: `73`
+- Vanished rows: `25`
+- Changed rows: `19`
 - Vanished policy: `feed_delisting_classifier_not_direct_deletion`
 
 ## Changed By Type
 
 | Type | Rows |
 |---|---:|
-| field_change | 1 |
-| isin_change | 10 |
-| name_change | 78 |
+| name_change | 19 |
 
 ## New By Source
 
 | Source | Rows |
 |---|---:|
-| adx_market_watch | 2 |
-| bme_security_prices_directory | 4 |
-| euronext_equities | 1 |
-| hkex_securities_list | 3 |
-| set_dr_search | 31 |
-| set_listed_companies | 2 |
-| six_etf_products | 215 |
-| six_etp_products | 9 |
-| spotlight_companies_directory | 2 |
-| sse_a_share_list | 2 |
-| sse_etf_list | 18 |
+| cse_lk_company_info_summary | 1 |
+| deutsche_boerse_frankfurt_all_tradable_equities | 44 |
+| deutsche_boerse_xetra_all_tradable_equities | 13 |
+| nasdaq_listed | 6 |
+| nse_india_securities_available | 8 |
+| nse_ke_listed_companies | 1 |
 
 ## Vanished By Source
 
 | Source | Rows |
 |---|---:|
-| bme_security_prices_directory | 4 |
-| bolsa_santiago_instruments | 1 |
-| euronext_equities | 6 |
-| hkex_securities_list | 3 |
-| set_listed_companies | 3 |
-| six_etf_products | 188 |
-| six_etp_products | 3 |
-| spotlight_companies_directory | 1 |
-| sse_a_share_list | 1 |
+| deutsche_boerse_frankfurt_all_tradable_equities | 17 |
+| deutsche_boerse_xetra_all_tradable_equities | 1 |
+| nasdaq_listed | 5 |
+| nse_india_securities_available | 2 |
