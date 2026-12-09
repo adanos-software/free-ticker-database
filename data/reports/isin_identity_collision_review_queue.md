@@ -1,6 +1,6 @@
 # ISIN Identity Collision Review Queue
 
-Generated: `2026-12-08T23:00:36Z`
+Generated: `2026-12-09T08:14:26Z`
 
 Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by distinct issuer names (a provable anomaly) and applies no ISIN, country, or name change without official listing-keyed evidence.
 
@@ -8,10 +8,10 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 
 | Metric | Value |
 | --- | ---: |
-| Collision groups | 117 |
-| Listings involved | 342 |
+| Collision groups | 118 |
+| Listings involved | 346 |
 | Ticker-collision groups | 29 |
-| Open groups | 16 |
+| Open groups | 17 |
 | Closed same-issuer reviewed | 101 |
 | Direct identifier apply allowed rows | 0 |
 
@@ -19,7 +19,7 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 
 | Decision candidate | Groups |
 | --- | ---: |
-| isin_shared_by_distinct_issuers | 88 |
+| isin_shared_by_distinct_issuers | 89 |
 | ticker_collision_isin_misassignment_suspected | 29 |
 
 ## Next Review Batches
@@ -44,13 +44,13 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 | isin_shared_by_distinct_issuers | Bermuda | 2 |
 | isin_shared_by_distinct_issuers | Japan | 2 |
 | isin_shared_by_distinct_issuers | Mexico | 2 |
+| isin_shared_by_distinct_issuers | unknown | 2 |
 | ticker_collision_isin_misassignment_suspected | Canada | 2 |
 | ticker_collision_isin_misassignment_suspected | United Kingdom | 2 |
 | isin_shared_by_distinct_issuers | Belgium | 1 |
 | isin_shared_by_distinct_issuers | Denmark | 1 |
 | isin_shared_by_distinct_issuers | Greece | 1 |
 | isin_shared_by_distinct_issuers | Ireland | 1 |
-| isin_shared_by_distinct_issuers | Israel | 1 |
 
 ## Highest-Risk Groups
 
@@ -62,6 +62,7 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 | CA5910881096 | Canada | 2 | MERG | Merger Mines Corporation \| Metal Energy Corp |
 | DE000A40ZVU2 | Germany | 5 | - | UMT UTD MOB.TECHN.AG \| WAYDEAR AG |
 | US5049221055 | United States | 5 | - | Labcorp Holdings Inc. \| Laboratory Corp. of America Holdings |
+| AN8068571086 | unknown | 4 | - | SLB Limited Common Shares \| Schlumberger Limited |
 | SG1T75931496 | Singapore | 4 | - | Singapore Telecommunications Limited \| Singtel 10 |
 | GRS298343005 | Greece | 3 | - | HELLENiQ ENERGY Holdings S.A. \| Hellenic Petroleum S.A |
 | INE398B01018 | India | 3 | - | MRO-TEK Networks Limited \| UMIYA BUILDCON LIMITED |

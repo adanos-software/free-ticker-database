@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-08T22:34:28Z",
+  "generated_at": "2026-12-09T08:13:54Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
   "conflict_count": 2068,
-  "decision_rows": 6784,
+  "decision_rows": 6785,
   "action_counts": {
     "kept_listing_keyed_identifier": 1335,
-    "proposed_clear_conflicting_identifier": 1070,
+    "proposed_clear_conflicting_identifier": 1071,
     "quarantined_unresolved_identifier": 4379
   },
   "cleared_rows": 0,
-  "proposed_clear_rows": 1070,
+  "proposed_clear_rows": 1071,
   "quarantined_rows": 4379,
   "retained_rows": 1335,
   "csv": "data/reports/identifier_quarantine.csv",
@@ -41,7 +41,7 @@
       "retained_isin": "AEE000401019"
     },
     {
-      "conflict_id": "f219d8fcd3af0851cf05",
+      "conflict_id": "fa78729394c00c104f6e",
       "isin": "AN8068571086",
       "listing_key": "BMV::SLBN",
       "ticker": "SLBN",
@@ -54,7 +54,7 @@
       "retained_isin": "AN8068571086"
     },
     {
-      "conflict_id": "f219d8fcd3af0851cf05",
+      "conflict_id": "fa78729394c00c104f6e",
       "isin": "AN8068571086",
       "listing_key": "FSX::SCL",
       "ticker": "SCL",
@@ -67,7 +67,7 @@
       "retained_isin": "AN8068571086"
     },
     {
-      "conflict_id": "f219d8fcd3af0851cf05",
+      "conflict_id": "fa78729394c00c104f6e",
       "isin": "AN8068571086",
       "listing_key": "LSE::0SCL",
       "ticker": "0SCL",
@@ -80,7 +80,20 @@
       "retained_isin": "AN8068571086"
     },
     {
-      "conflict_id": "f219d8fcd3af0851cf05",
+      "conflict_id": "fa78729394c00c104f6e",
+      "isin": "AN8068571086",
+      "listing_key": "NYSE::SLB",
+      "ticker": "SLB",
+      "exchange": "NYSE",
+      "name": "SLB Limited Common Shares",
+      "asset_type": "Stock",
+      "action": "proposed_clear_conflicting_identifier",
+      "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
+      "evidence_status": "official_exact_listing_match",
+      "retained_isin": "AN8068571086"
+    },
+    {
+      "conflict_id": "fa78729394c00c104f6e",
       "isin": "AN8068571086",
       "listing_key": "XSTU::SCL",
       "ticker": "SCL",
