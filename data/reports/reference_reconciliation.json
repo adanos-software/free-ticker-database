@@ -5,17 +5,17 @@
     "classification_counts": {
       "alternate_listing_line": 3523,
       "ambiguous_same_venue_identifier": 196,
-      "exact_identity_conflict": 12452,
-      "exact_match": 100871,
-      "missing_from_database": 44903,
-      "normalization_candidate": 1906,
+      "exact_identity_conflict": 12451,
+      "exact_match": 100872,
+      "missing_from_database": 44901,
+      "normalization_candidate": 1908,
       "out_of_scope": 8197
     },
-    "coverage_credited_keys": 100871,
+    "coverage_credited_keys": 100872,
     "unclassified_rows": 0,
-    "in_scope_missing_rows": 44903,
-    "identity_conflict_rows": 12452,
-    "mapping_candidate_rows": 1906
+    "in_scope_missing_rows": 44901,
+    "identity_conflict_rows": 12451,
+    "mapping_candidate_rows": 1908
   },
   "rows": [
     {
@@ -2121517,10 +2121517,10 @@
       "isins": "",
       "reference_scopes": "exchange_directory",
       "source_row_count": 1,
-      "classification": "exact_identity_conflict",
-      "coverage_credit": "false",
+      "classification": "exact_match",
+      "coverage_credit": "true",
       "matched_listing_keys": "NASDAQ::TOP",
-      "evidence": "official and current names do not form one conservative identity family"
+      "evidence": "Venue, symbol, and instrument identity match exactly."
     },
     {
       "reconciliation_key": "sec_company_tickers_exchange::NASDAQ::TORO",
@@ -2135021,10 +2135021,10 @@
       "isins": "",
       "reference_scopes": "exchange_directory",
       "source_row_count": 1,
-      "classification": "missing_from_database",
+      "classification": "normalization_candidate",
       "coverage_credit": "false",
-      "matched_listing_keys": "",
-      "evidence": "No venue-specific identity-compatible listing was found."
+      "matched_listing_keys": "NYSE::BHR",
+      "evidence": "Discovery-only candidate; requires an explicit reviewed one-to-one mapping before coverage credit."
     },
     {
       "reconciliation_key": "sec_company_tickers_exchange::NYSE::BHR-PD",
@@ -2135037,10 +2135037,10 @@
       "isins": "",
       "reference_scopes": "exchange_directory",
       "source_row_count": 1,
-      "classification": "missing_from_database",
+      "classification": "normalization_candidate",
       "coverage_credit": "false",
-      "matched_listing_keys": "",
-      "evidence": "No venue-specific identity-compatible listing was found."
+      "matched_listing_keys": "NYSE::BHR",
+      "evidence": "Discovery-only candidate; requires an explicit reviewed one-to-one mapping before coverage credit."
     },
     {
       "reconciliation_key": "sec_company_tickers_exchange::NYSE::BHV",
