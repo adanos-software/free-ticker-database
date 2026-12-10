@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-09T21:38:20Z",
+  "generated_at": "2026-12-10T22:29:55Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
-  "conflict_count": 2066,
-  "decision_rows": 6779,
+  "conflict_count": 2076,
+  "decision_rows": 6796,
   "action_counts": {
-    "kept_listing_keyed_identifier": 1327,
-    "proposed_clear_conflicting_identifier": 1071,
-    "quarantined_unresolved_identifier": 4381
+    "kept_listing_keyed_identifier": 1328,
+    "proposed_clear_conflicting_identifier": 1072,
+    "quarantined_unresolved_identifier": 4396
   },
   "cleared_rows": 0,
-  "proposed_clear_rows": 1071,
-  "quarantined_rows": 4381,
-  "retained_rows": 1327,
+  "proposed_clear_rows": 1072,
+  "quarantined_rows": 4396,
+  "retained_rows": 1328,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
     {
@@ -9141,58 +9141,6 @@
       "retained_isin": "CH1243598427"
     },
     {
-      "conflict_id": "5a47c413f47d25fbccbb",
-      "isin": "CH1251125998",
-      "listing_key": "FSX::V6M",
-      "ticker": "V6M",
-      "exchange": "FSX",
-      "name": "MindMaze Therapeutics Holding SA",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "CH1251125998"
-    },
-    {
-      "conflict_id": "5a47c413f47d25fbccbb",
-      "isin": "CH1251125998",
-      "listing_key": "LSE::0QKQ",
-      "ticker": "0QKQ",
-      "exchange": "LSE",
-      "name": "RELIEF THERAPEUTICS Holding AG",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "CH1251125998"
-    },
-    {
-      "conflict_id": "5a47c413f47d25fbccbb",
-      "isin": "CH1251125998",
-      "listing_key": "OTC::RLFTY",
-      "ticker": "RLFTY",
-      "exchange": "OTC",
-      "name": "Relief Therapeutics Holding AG",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "CH1251125998"
-    },
-    {
-      "conflict_id": "5a47c413f47d25fbccbb",
-      "isin": "CH1251125998",
-      "listing_key": "SIX::MMTX",
-      "ticker": "MMTX",
-      "exchange": "SIX",
-      "name": "MINDMAZE THERAPEUTICS HOLDING SA",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "CH1251125998"
-    },
-    {
       "conflict_id": "af572b6e1bb30c40d009",
       "isin": "CH1256740924",
       "listing_key": "LSE::0QMI",
@@ -15524,58 +15472,6 @@
       "retained_isin": "DE000A12UPJ7"
     },
     {
-      "conflict_id": "3138dc18e5b0dc9519d7",
-      "isin": "DE000A14KRD3",
-      "listing_key": "FSX::DKG",
-      "ticker": "DKG",
-      "exchange": "FSX",
-      "name": "Deutsche Konsum REIT AG",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "DE000A14KRD3"
-    },
-    {
-      "conflict_id": "3138dc18e5b0dc9519d7",
-      "isin": "DE000A14KRD3",
-      "listing_key": "LSE::0RDE",
-      "ticker": "0RDE",
-      "exchange": "LSE",
-      "name": "Deutsche Konsum REIT-AG",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "DE000A14KRD3"
-    },
-    {
-      "conflict_id": "3138dc18e5b0dc9519d7",
-      "isin": "DE000A14KRD3",
-      "listing_key": "XETRA::DKG",
-      "ticker": "DKG",
-      "exchange": "XETRA",
-      "name": "DT. Konsum Real Estae AG",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "DE000A14KRD3"
-    },
-    {
-      "conflict_id": "3138dc18e5b0dc9519d7",
-      "isin": "DE000A14KRD3",
-      "listing_key": "XSTU::DKG",
-      "ticker": "DKG",
-      "exchange": "XSTU",
-      "name": "Deutsche Konsum REIT-AG",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "DE000A14KRD3"
-    },
-    {
       "conflict_id": "e71063e327b1ca52138f",
       "isin": "DE000A161N30",
       "listing_key": "FSX::GLJ",
@@ -16575,6 +16471,32 @@
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
       "evidence_status": "conflicting_official_exact_matches",
       "retained_isin": "DE000A41YFQ4"
+    },
+    {
+      "conflict_id": "e9d04d9911b925736077",
+      "isin": "DE000A41YGH1",
+      "listing_key": "XETRA::AMI",
+      "ticker": "AMI",
+      "exchange": "XETRA",
+      "name": "MEDONDO HOLDING AG",
+      "asset_type": "Stock",
+      "action": "proposed_clear_conflicting_identifier",
+      "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
+      "evidence_status": "official_exact_listing_match",
+      "retained_isin": "DE000A41YGH1"
+    },
+    {
+      "conflict_id": "e9d04d9911b925736077",
+      "isin": "DE000A41YGH1",
+      "listing_key": "XETRA::AMI0",
+      "ticker": "AMI0",
+      "exchange": "XETRA",
+      "name": "MEDONDO HLDG AG INH KONV.",
+      "asset_type": "Stock",
+      "action": "kept_listing_keyed_identifier",
+      "reason": "One coherent identity family has decisive listing-keyed evidence.",
+      "evidence_status": "official_exact_listing_match",
+      "retained_isin": "DE000A41YGH1"
     },
     {
       "conflict_id": "4f4fb4be0868f2fb4c1f",
@@ -30513,6 +30435,32 @@
       "retained_isin": "IE0000XTDDA8"
     },
     {
+      "conflict_id": "5823f0c399270c4f8049",
+      "isin": "IE0001Z91FY3",
+      "listing_key": "AMS::VAHD",
+      "ticker": "VAHD",
+      "exchange": "AMS",
+      "name": "Vanguard Active USD High Yield Corporate Bond UCITS ETF USD Distributing",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE0001Z91FY3"
+    },
+    {
+      "conflict_id": "5823f0c399270c4f8049",
+      "isin": "IE0001Z91FY3",
+      "listing_key": "XETRA::VUHD",
+      "ticker": "VUHD",
+      "exchange": "XETRA",
+      "name": "VA.ACDLHYCBE DLD",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE0001Z91FY3"
+    },
+    {
       "conflict_id": "76416ad4b725e5702efe",
       "isin": "IE00026BEVM6",
       "listing_key": "XETRA::MWOA",
@@ -30745,6 +30693,32 @@
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
       "evidence_status": "conflicting_official_exact_matches",
       "retained_isin": "IE0003XW12I8"
+    },
+    {
+      "conflict_id": "de294a28f3a552ca021b",
+      "isin": "IE0004NSES78",
+      "listing_key": "AMS::VAHA",
+      "ticker": "VAHA",
+      "exchange": "AMS",
+      "name": "Vanguard Active USD High Yield Corporate Bond UCITS ETF USD Accumulating",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE0004NSES78"
+    },
+    {
+      "conflict_id": "de294a28f3a552ca021b",
+      "isin": "IE0004NSES78",
+      "listing_key": "XETRA::VUHA",
+      "ticker": "VUHA",
+      "exchange": "XETRA",
+      "name": "VA.ACDLHYCBE DLA",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE0004NSES78"
     },
     {
       "conflict_id": "cb010371b3c8d40724b5",
@@ -31163,6 +31137,32 @@
       "retained_isin": "IE00082MOBL9"
     },
     {
+      "conflict_id": "8a00b120215cdbdbbeaf",
+      "isin": "IE0008JY19B2",
+      "listing_key": "AMS::VAEC",
+      "ticker": "VAEC",
+      "exchange": "AMS",
+      "name": "Vanguard Active EUR Corporate Bond UCITS ETF EUR Distributing",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE0008JY19B2"
+    },
+    {
+      "conflict_id": "8a00b120215cdbdbbeaf",
+      "isin": "IE0008JY19B2",
+      "listing_key": "XETRA::VAEC",
+      "ticker": "VAEC",
+      "exchange": "XETRA",
+      "name": "VA-V.AC EUR CBE EOD",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE0008JY19B2"
+    },
+    {
       "conflict_id": "fbafdccd00686e8e0e40",
       "isin": "IE000ANYHV73",
       "listing_key": "XETRA::MWOY",
@@ -31187,6 +31187,32 @@
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
       "evidence_status": "conflicting_official_exact_matches",
       "retained_isin": "IE000ANYHV73"
+    },
+    {
+      "conflict_id": "6ce9813f8a0ae42eda4e",
+      "isin": "IE000BHNZ4V0",
+      "listing_key": "AMS::VEHI",
+      "ticker": "VEHI",
+      "exchange": "AMS",
+      "name": "Vanguard EUR High Yield Corporate Bond UCITS ETF EUR Dist",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE000BHNZ4V0"
+    },
+    {
+      "conflict_id": "6ce9813f8a0ae42eda4e",
+      "isin": "IE000BHNZ4V0",
+      "listing_key": "XETRA::VEAI",
+      "ticker": "VEAI",
+      "exchange": "XETRA",
+      "name": "VANG-EUR HY.COR EOD",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE000BHNZ4V0"
     },
     {
       "conflict_id": "7cb3e080c0e61f75b40f",
@@ -31239,6 +31265,32 @@
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
       "evidence_status": "conflicting_official_exact_matches",
       "retained_isin": "IE000ENYES77"
+    },
+    {
+      "conflict_id": "fd662a0933f012efc77c",
+      "isin": "IE000GL5QEA4",
+      "listing_key": "AMS::VEHY",
+      "ticker": "VEHY",
+      "exchange": "AMS",
+      "name": "Vanguard EUR High Yield Corporate Bond UCITS ETF EUR Acc",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE000GL5QEA4"
+    },
+    {
+      "conflict_id": "fd662a0933f012efc77c",
+      "isin": "IE000GL5QEA4",
+      "listing_key": "XETRA::VEAY",
+      "ticker": "VEAY",
+      "exchange": "XETRA",
+      "name": "VANG-EUR HY.COR EOA",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE000GL5QEA4"
     },
     {
       "conflict_id": "94fe04bb7644f756222d",
@@ -31787,6 +31839,32 @@
       "retained_isin": "IE000RN58M26"
     },
     {
+      "conflict_id": "5e21a735996c9d3ae3f7",
+      "isin": "IE000SZPXXM4",
+      "listing_key": "AMS::WXTE",
+      "ticker": "WXTE",
+      "exchange": "AMS",
+      "name": "iShares MSCI World ex-USA Targeted Exclusions UCITS ETF EUR Hedged (Acc)",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE000SZPXXM4"
+    },
+    {
+      "conflict_id": "5e21a735996c9d3ae3f7",
+      "isin": "IE000SZPXXM4",
+      "listing_key": "XETRA::WXTE",
+      "ticker": "WXTE",
+      "exchange": "XETRA",
+      "name": "IS7-MSCIWEXUSTE UEHOA",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE000SZPXXM4"
+    },
+    {
       "conflict_id": "302643a706a6f61cf8e7",
       "isin": "IE000TF6B304",
       "listing_key": "AMS::VUYA",
@@ -32006,6 +32084,32 @@
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
       "evidence_status": "conflicting_official_exact_matches",
       "retained_isin": "IE000XZSV718"
+    },
+    {
+      "conflict_id": "4b59f88575db0cda8375",
+      "isin": "IE000Y090178",
+      "listing_key": "AMS::VAEA",
+      "ticker": "VAEA",
+      "exchange": "AMS",
+      "name": "Vanguard Active EUR Corporate Bond UCITS ETF EUR Accumulating",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE000Y090178"
+    },
+    {
+      "conflict_id": "4b59f88575db0cda8375",
+      "isin": "IE000Y090178",
+      "listing_key": "XETRA::VAEA",
+      "ticker": "VAEA",
+      "exchange": "XETRA",
+      "name": "VA-V.AC EUR CBE EOA",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE000Y090178"
     },
     {
       "conflict_id": "11940653c572f201b36c",
@@ -67719,7 +67823,7 @@
       "retained_isin": "US26441C2044"
     },
     {
-      "conflict_id": "52b0722e6a6aa2745102",
+      "conflict_id": "67e69dee5964f50bc0d0",
       "isin": "US26614N2018",
       "listing_key": "LSE::0A6B",
       "ticker": "0A6B",
@@ -67732,7 +67836,20 @@
       "retained_isin": "US26614N2018"
     },
     {
-      "conflict_id": "52b0722e6a6aa2745102",
+      "conflict_id": "67e69dee5964f50bc0d0",
+      "isin": "US26614N2018",
+      "listing_key": "NYSE::DD",
+      "ticker": "DD",
+      "exchange": "NYSE",
+      "name": "Dupont De Nemours Inc",
+      "asset_type": "Stock",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "US26614N2018"
+    },
+    {
+      "conflict_id": "67e69dee5964f50bc0d0",
       "isin": "US26614N2018",
       "listing_key": "XETRA::6D8",
       "ticker": "6D8",
@@ -87947,6 +88064,32 @@
       "retained_isin": "XS3306517338"
     },
     {
+      "conflict_id": "9bca6177daf078156163",
+      "isin": "XS3337234333",
+      "listing_key": "AMS::SHDY",
+      "ticker": "SHDY",
+      "exchange": "AMS",
+      "name": "IncomeShares US Dividend Leaders (SCHD) Options ETP",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "XS3337234333"
+    },
+    {
+      "conflict_id": "9bca6177daf078156163",
+      "isin": "XS3337234333",
+      "listing_key": "XETRA::YSHD",
+      "ticker": "YSHD",
+      "exchange": "XETRA",
+      "name": "LEVERAGE SHARES SCHD ETP",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "XS3337234333"
+    },
+    {
       "conflict_id": "3e4b1aa0a1c6eda80a26",
       "isin": "XS3467854462",
       "listing_key": "AMS::3DIS",
@@ -87997,6 +88140,84 @@
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
       "evidence_status": "conflicting_official_exact_matches",
       "retained_isin": "XS3467854462"
+    },
+    {
+      "conflict_id": "4e357effbbedaa564f50",
+      "isin": "XS3583398758",
+      "listing_key": "AMS::ITAY",
+      "ticker": "ITAY",
+      "exchange": "AMS",
+      "name": "IncomeShares Aerospace & Defense (ITA) Options ETP",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "XS3583398758"
+    },
+    {
+      "conflict_id": "4e357effbbedaa564f50",
+      "isin": "XS3583398758",
+      "listing_key": "XETRA::ITAY",
+      "ticker": "ITAY",
+      "exchange": "XETRA",
+      "name": "LEVERAGE SHARES ITA ETP",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "XS3583398758"
+    },
+    {
+      "conflict_id": "09a9170f7704708f7667",
+      "isin": "XS3583399053",
+      "listing_key": "AMS::VNQY",
+      "ticker": "VNQY",
+      "exchange": "AMS",
+      "name": "IncomeShares Vanguard Real Estate (VNQ) Options ETP",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "XS3583399053"
+    },
+    {
+      "conflict_id": "09a9170f7704708f7667",
+      "isin": "XS3583399053",
+      "listing_key": "XETRA::VNQY",
+      "ticker": "VNQY",
+      "exchange": "XETRA",
+      "name": "LEVERAGE SHARES VNQ ETP",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "XS3583399053"
+    },
+    {
+      "conflict_id": "03bf2d39c6a7335ba79e",
+      "isin": "XS3583399210",
+      "listing_key": "AMS::AMLY",
+      "ticker": "AMLY",
+      "exchange": "AMS",
+      "name": "IncomeShares MLP & Energy Infrastructure (AMLP) Options ETP",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "XS3583399210"
+    },
+    {
+      "conflict_id": "03bf2d39c6a7335ba79e",
+      "isin": "XS3583399210",
+      "listing_key": "XETRA::YALM",
+      "ticker": "YALM",
+      "exchange": "XETRA",
+      "name": "LEVERAGE SHARES AMLP ETP",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "XS3583399210"
     },
     {
       "conflict_id": "5155c2ccada563424add",

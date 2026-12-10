@@ -1,8 +1,8 @@
 # Nasdaq US New Listings Apply
 
-- Generated at: `2026-12-09T21:36:21Z`
-- New supported rows: `1`
-- Accepted rows: `1`
+- Generated at: `2026-12-10T22:27:59Z`
+- New supported rows: `0`
+- Accepted rows: `0`
 - Skipped rows: `0`
 - Detected symbol changes: `0`
 - Detected venue changes: `0`
@@ -10,9 +10,7 @@
 
 ## Accepted
 
-| Ticker | Exchange | Name | Asset type | Target | Source |
-|---|---|---|---|---|---|
-| GICP | NYSE ARCA | Guggenheim Core Plus Bond ETF | ETF | supplement | nasdaq_other_listed |
+No new listings were accepted.
 
 ## Skipped
 

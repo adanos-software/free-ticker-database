@@ -12,9 +12,9 @@ Rows: `23`
 | 3 | LSE | 66.63 | 3456 | 828 | not_in_supplement_allowlist |
 | 4 | NYSE | 60.1 | 1294 | 566 | not_in_supplement_allowlist |
 | 5 | NASDAQ | 82.59 | 969 | 60 | not_in_supplement_allowlist |
-| 6 | Borsa Italiana | 23.8 | 778 | 1955 | not_in_supplement_allowlist |
+| 6 | Borsa Italiana | 23.43 | 794 | 1973 | not_in_supplement_allowlist |
 | 7 | B3 | 75.6 | 488 | 0 | collision_free_supplement |
-| 8 | Euronext | 80.77 | 315 | 382 | not_in_supplement_allowlist |
+| 8 | Euronext | 79.43 | 342 | 387 | not_in_supplement_allowlist |
 | 9 | UPCOM | 0.68 | 293 | 523 | not_in_supplement_allowlist |
 | 10 | BATS | 83.17 | 276 | 59 | not_in_supplement_allowlist |
 | 11 | KOSDAQ | 87.34 | 230 | 3 | not_in_supplement_allowlist |
