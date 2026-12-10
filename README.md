@@ -16,9 +16,9 @@ Free stock and ETF ticker reference data with collision-safe core listings, lega
 | ETFs | 16,937 | Primary ticker rows where `asset_type=ETF`. |
 | Exchanges | 86 | Distinct primary-listing exchange codes in `data/tickers.csv`. |
 | Countries | 96 | Distinct non-empty `country` values in `data/tickers.csv`. |
-| Aliases | 129,956 | Rows in `data/aliases.csv`; structured alias/name/identifier lookup rows. |
+| Aliases | 129,958 | Rows in `data/aliases.csv`; structured alias/name/identifier lookup rows. |
 | ISIN coverage | 64,488 (98.0%) | Primary ticker rows with a non-empty `isin`. |
-| FIGI coverage | 64,503 | Listing-keyed rows in `data/identifiers_extended.csv` with OpenFIGI coverage. |
+| FIGI coverage | 64,500 | Listing-keyed rows in `data/identifiers_extended.csv` with OpenFIGI coverage. |
 | Sector/category coverage | 65,060 (98.9%) | Primary ticker rows with either `stock_sector` or `etf_category`. |
 | Stock sector coverage | 48,271 | Primary ticker rows with a non-empty `stock_sector`. |
 | ETF category coverage | 16,789 | Primary ticker rows with a non-empty `etf_category`. |
