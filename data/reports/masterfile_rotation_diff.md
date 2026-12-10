@@ -1,33 +1,35 @@
 # Masterfile Rotation Diff
 
-- Generated at: `2026-12-09T21:15:03Z`
-- New rows: `73`
-- Vanished rows: `25`
-- Changed rows: `19`
+- Generated at: `2026-12-10T22:27:53Z`
+- New rows: `128`
+- Vanished rows: `41`
+- Changed rows: `10`
 - Vanished policy: `feed_delisting_classifier_not_direct_deletion`
 
 ## Changed By Type
 
 | Type | Rows |
 |---|---:|
-| name_change | 19 |
+| isin_change | 1 |
+| name_change | 9 |
 
 ## New By Source
 
 | Source | Rows |
 |---|---:|
-| cse_lk_company_info_summary | 1 |
-| deutsche_boerse_frankfurt_all_tradable_equities | 44 |
-| deutsche_boerse_xetra_all_tradable_equities | 13 |
-| nasdaq_listed | 6 |
-| nse_india_securities_available | 8 |
-| nse_ke_listed_companies | 1 |
+| b3_listed_etfs | 17 |
+| euronext_etfs | 93 |
+| hose_etf_list | 1 |
+| idx_listed_companies | 1 |
+| szse_etf_list | 10 |
+| tase_etf_marketdata | 6 |
 
 ## Vanished By Source
 
 | Source | Rows |
 |---|---:|
-| deutsche_boerse_frankfurt_all_tradable_equities | 17 |
-| deutsche_boerse_xetra_all_tradable_equities | 1 |
-| nasdaq_listed | 5 |
-| nse_india_securities_available | 2 |
+| b3_listed_etfs | 1 |
+| euronext_etfs | 17 |
+| idx_listed_companies | 19 |
+| szse_etf_list | 1 |
+| tase_etf_marketdata | 3 |

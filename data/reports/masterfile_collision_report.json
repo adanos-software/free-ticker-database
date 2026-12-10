@@ -1,9 +1,9 @@
 {
   "global": {
-    "official_symbols": 101184,
-    "matched": 70770,
-    "collisions": 11739,
-    "missing": 18675
+    "official_symbols": 101260,
+    "matched": 70780,
+    "collisions": 11762,
+    "missing": 18718
   },
   "exchanges": [
     {
@@ -107,8 +107,8 @@
     },
     {
       "exchange": "AMS",
-      "official_symbols": 614,
-      "matched": 575,
+      "official_symbols": 626,
+      "matched": 587,
       "collisions": 35,
       "missing": 4,
       "collision_examples": [
@@ -1033,10 +1033,10 @@
     },
     {
       "exchange": "Borsa Italiana",
-      "official_symbols": 2976,
+      "official_symbols": 3010,
       "matched": 243,
-      "collisions": 1955,
-      "missing": 778,
+      "collisions": 1973,
+      "missing": 794,
       "collision_examples": [
         {
           "ticker": "1PAS",
@@ -1044,14 +1044,6 @@
           "target_exchange": "Borsa Italiana",
           "existing_exchanges": [
             "LSE"
-          ]
-        },
-        {
-          "ticker": "26TP",
-          "name": "iShares iBonds 26 \u20ac Italy Govt UCITS ETF",
-          "target_exchange": "Borsa Italiana",
-          "existing_exchanges": [
-            "XETRA"
           ]
         },
         {
@@ -1120,6 +1112,14 @@
           "existing_exchanges": [
             "LSE"
           ]
+        },
+        {
+          "ticker": "30IA",
+          "name": "iShares iBonds Dec 30 \u20ac Corp UCITS ETF A",
+          "target_exchange": "Borsa Italiana",
+          "existing_exchanges": [
+            "SIX"
+          ]
         }
       ],
       "missing_examples": [
@@ -1131,11 +1131,6 @@
         {
           "ticker": "1PUT",
           "name": "WisdomTree 1-Day Equity Put Premium",
-          "exchange": "Borsa Italiana"
-        },
-        {
-          "ticker": "26TA",
-          "name": "iShares iBnds 26 \u20ac Italy Gvt UCITS ETF A",
           "exchange": "Borsa Italiana"
         },
         {
@@ -1171,6 +1166,11 @@
         {
           "ticker": "3ITL",
           "name": "WISDOMTREE FTSE MIB 3X DAILY LEVERAGED",
+          "exchange": "Borsa Italiana"
+        },
+        {
+          "ticker": "3ITS",
+          "name": "WISDOMTREE FTSE MIB 3X DAILY SHORT",
           "exchange": "Borsa Italiana"
         }
       ]
@@ -1403,19 +1403,11 @@
     },
     {
       "exchange": "Euronext",
-      "official_symbols": 2020,
-      "matched": 1323,
-      "collisions": 382,
-      "missing": 315,
+      "official_symbols": 2050,
+      "matched": 1321,
+      "collisions": 387,
+      "missing": 342,
       "collision_examples": [
-        {
-          "ticker": "26TP",
-          "name": "iShares iBonds Dec 2026 Term EUR Italy Govt Bond UCITS ETF EUR (Dist)",
-          "target_exchange": "Euronext",
-          "existing_exchanges": [
-            "XETRA"
-          ]
-        },
         {
           "ticker": "27IT",
           "name": "iShares iBonds Dec 2027 Term $ Treasury UCITS ETF USD (Dist)",
@@ -1484,6 +1476,14 @@
         {
           "ticker": "3EUL",
           "name": "WisdomTree EURO STOXX 50 3x Daily Leveraged",
+          "target_exchange": "Euronext",
+          "existing_exchanges": [
+            "LSE"
+          ]
+        },
+        {
+          "ticker": "3EUS",
+          "name": "WisdomTree EURO STOXX 50 3x Daily Short",
           "target_exchange": "Euronext",
           "existing_exchanges": [
             "LSE"
