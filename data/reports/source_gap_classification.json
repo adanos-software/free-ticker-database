@@ -1,11 +1,11 @@
 {
   "summary": {
-    "generated_at": "2026-12-10T10:22:23Z",
-    "rows": 7996,
+    "generated_at": "2026-12-10T11:40:14Z",
+    "rows": 7994,
     "field_totals": {
       "missing_etf_category": 148,
       "missing_isin_primary": 653,
-      "missing_sector_stock": 577,
+      "missing_sector_stock": 575,
       "official_reference_gap": 6618
     },
     "class_totals": {
@@ -25,11 +25,11 @@
       "official_identifier_not_exposed_source_gap": 129,
       "official_identifier_reference_unmatched_gap": 14,
       "official_identifier_source_gap": 1,
-      "official_industry_taxonomy_unavailable_gap": 413,
+      "official_industry_taxonomy_unavailable_gap": 412,
       "official_product_taxonomy_unavailable_gap": 97,
       "official_reference_symbol_collision_gap": 1239,
       "official_reference_unmatched_source_gap": 5379,
-      "otc_sector_source_gap": 87,
+      "otc_sector_source_gap": 86,
       "shell_or_cpc_sector_gap": 7
     },
     "class_by_field": {
@@ -50,8 +50,8 @@
       "missing_sector_stock:adr_cdr_or_depositary_sector_gap": 6,
       "missing_sector_stock:exchange_industry_source_gap": 32,
       "missing_sector_stock:fundlike_stock_sector_gap": 32,
-      "missing_sector_stock:official_industry_taxonomy_unavailable_gap": 413,
-      "missing_sector_stock:otc_sector_source_gap": 87,
+      "missing_sector_stock:official_industry_taxonomy_unavailable_gap": 412,
+      "missing_sector_stock:otc_sector_source_gap": 86,
       "missing_sector_stock:shell_or_cpc_sector_gap": 7,
       "official_reference_gap:official_reference_symbol_collision_gap": 1239,
       "official_reference_gap:official_reference_unmatched_source_gap": 5379
@@ -148,7 +148,7 @@
         },
         {
           "exchange": "OTC",
-          "rows": 87
+          "rows": 86
         },
         {
           "exchange": "HKEX",
@@ -335,7 +335,7 @@
         "field": "missing_sector_stock",
         "gap_class": "otc_sector_source_gap",
         "exchange": "OTC",
-        "rows": 87,
+        "rows": 86,
         "recommended_next_source": "SEC SIC, issuer filings, OTCMarkets profile, or reviewed secondary company profile.",
         "source_gate": "Canonical stock sector only after exchange/name gate; no ticker/name-only inference."
       },
@@ -21579,23 +21579,6 @@
     {
       "field": "missing_sector_stock",
       "target_field": "stock_sector",
-      "listing_key": "OTC::CNTGF",
-      "ticker": "CNTGF",
-      "exchange": "OTC",
-      "asset_type": "Stock",
-      "name": "Centogene N.V.",
-      "gap_class": "otc_sector_source_gap",
-      "review_needed": "true",
-      "confidence_policy": "Require SEC SIC, issuer filing, OTCMarkets profile, or reviewed secondary profile data; no name-only sector guesses.",
-      "recommended_next_source": "SEC SIC, issuer filings, OTCMarkets profile, or reviewed secondary company profile.",
-      "source_gate": "Canonical stock sector only after exchange/name gate; no ticker/name-only inference.",
-      "source_gap_context": "listing_key=OTC::CNTGF;exchange=OTC;ticker=CNTGF;asset_type=Stock;field=missing_sector_stock;target_field=stock_sector",
-      "classification_context": "gap_class=otc_sector_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=stock_sector;gap_class=otc_sector_source_gap"
-    },
-    {
-      "field": "missing_sector_stock",
-      "target_field": "stock_sector",
       "listing_key": "OTC::CRCBY",
       "ticker": "CRCBY",
       "exchange": "OTC",
@@ -23222,23 +23205,6 @@
       "recommended_next_source": "Implemented official venue source layer; residual row needs a stronger official taxonomy/detail source.",
       "source_gate": "Keep stock_sector blank until an official taxonomy source exposes a canonical mappable industry value.",
       "source_gap_context": "listing_key=XETRA::ALFB;exchange=XETRA;ticker=ALFB;asset_type=Stock;field=missing_sector_stock;target_field=stock_sector",
-      "classification_context": "gap_class=official_industry_taxonomy_unavailable_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=stock_sector;gap_class=official_industry_taxonomy_unavailable_gap"
-    },
-    {
-      "field": "missing_sector_stock",
-      "target_field": "stock_sector",
-      "listing_key": "XETRA::AMI0",
-      "ticker": "AMI0",
-      "exchange": "XETRA",
-      "asset_type": "Stock",
-      "name": "MEDONDO HLDG AG INH KONV.",
-      "gap_class": "official_industry_taxonomy_unavailable_gap",
-      "review_needed": "true",
-      "confidence_policy": "An implemented official venue source already covers the listing, but the residual row has no canonical stock-sector value exposed or safely mappable; keep blank until a stronger official taxonomy source appears.",
-      "recommended_next_source": "Implemented official venue source layer; residual row needs a stronger official taxonomy/detail source.",
-      "source_gate": "Keep stock_sector blank until an official taxonomy source exposes a canonical mappable industry value.",
-      "source_gap_context": "listing_key=XETRA::AMI0;exchange=XETRA;ticker=AMI0;asset_type=Stock;field=missing_sector_stock;target_field=stock_sector",
       "classification_context": "gap_class=official_industry_taxonomy_unavailable_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=stock_sector;gap_class=official_industry_taxonomy_unavailable_gap"
     },
