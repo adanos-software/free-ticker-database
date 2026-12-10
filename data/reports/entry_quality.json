@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-10T10:22:16Z",
+    "generated_at": "2026-12-10T11:40:06Z",
     "rows": 98097,
     "csv_out": "data/reports/entry_quality.csv",
     "source_files": {
@@ -16,8 +16,8 @@
     "status_counts": {
       "notice": 14,
       "pass": 87146,
-      "source_gap": 10890,
-      "warn": 47
+      "source_gap": 10889,
+      "warn": 48
     },
     "evidence_level_counts": {
       "identifier_enriched": 4594,
@@ -26,18 +26,18 @@
       "valid_isin": 5040
     },
     "severity_counts": {
-      "high": 25,
+      "high": 26,
       "low": 15,
       "medium": 23,
-      "source_gap": 11266
+      "source_gap": 11265
     },
     "issue_counts": {
       "official_reference_gap": 6618,
       "venue_missing_official_source": 3287,
       "expected_missing_primary_isin": 653,
-      "missing_stock_sector": 551,
+      "missing_stock_sector": 550,
       "missing_etf_category": 157,
-      "official_isin_mismatch": 24,
+      "official_isin_mismatch": 25,
       "official_name_mismatch": 23,
       "low_company_name_overlap": 15,
       "country_isin_mismatch": 1
@@ -69,7 +69,8 @@
       {
         "exchange": "XETRA",
         "pass": 5432,
-        "source_gap": 260
+        "source_gap": 259,
+        "warn": 1
       },
       {
         "exchange": "BMV",
