@@ -1116,6 +1116,7 @@ MYND,NYSE,0.97,"Reviewed venue restore NYSE::MYND to NYSE MKT::MYND (NYSE Americ
 MYNZ,NASDAQ,0.97,"Stale old ticker; renamed to QUCY (Quantum Cyber N.V., same ISIN NL0015000LC2) which is already present -> QUCY becomes primary"
 MYPSW,NASDAQ,0.97,OpenFIGI securityType=Warrant (US W-suffix); warrants out of Stock scope
 MZYX-UN,NYSE,0.95,"US delisting-staleness audit 2026-06-19: noncommon (absent from current NASDAQ Trader master, web+adversarial verified)"
+NACB,OTC,0.99,"Reviewed delisting OTC::NACB after National Capital Bancorp, Inc. (Maryland) merged into ODNB Financial Corporation on 2026-12-08; the NACB symbol is re-used by the renamed successor on Nasdaq (NASDAQ::NACB, new CUSIP 67115G204). Exact evidence is recorded in listing_transitions.csv."
 NAKAW,NASDAQ,0.97,OpenFIGI securityType=Warrant (US W-suffix); warrants out of Stock scope
 NATL,NASDAQ,0.96,"Yahoo Finance resolves this symbol to NYSE rather than the current exchange, indicating the current listing is stale."
 NAVBQ,NASDAQ,0.98,Official US exchange directory does not list this stale non-common or bankruptcy line as an active common equity.
