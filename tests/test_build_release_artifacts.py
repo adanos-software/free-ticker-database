@@ -2,7 +2,7 @@ from __future__ import annotations
 
 from pathlib import Path
 
-from scripts.build_release_artifacts import build_release_artifacts
+from scripts.build_release_artifacts import DERIVED_ASSETS, ROOT, build_release_artifacts
 
 
 def test_build_release_artifacts_copies_derived_assets_and_zips_packages(tmp_path: Path) -> None:
@@ -27,3 +27,8 @@ def test_build_release_artifacts_copies_derived_assets_and_zips_packages(tmp_pat
     paths = {Path(item["path"]).name for item in manifest["assets"]}
     assert {"tickers.db", "tickers.json", "kaggle-dataset-package.zip", "huggingface-dataset-package.zip"} <= paths
     assert all(item["sha256"] for item in manifest["assets"])
+
+
+def test_release_attaches_the_canonical_core_listings_csv() -> None:
+    # releases/latest/download/core_listings.csv is linked from adanos.com; dropping the asset breaks that link
+    assert ROOT / "data" / "core_listings.csv" in DERIVED_ASSETS

@@ -15,7 +15,10 @@ except ModuleNotFoundError:  # pragma: no cover - script execution path
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_OUTPUT = ROOT / "output" / "release"
 PUBLIC_DATASET_OUTPUT = ROOT / "output" / "public_dataset"
+# core_listings.csv is git-maintained, but the release attaches it too: GitHub serves a release asset as a download, so
+# releases/latest/download/core_listings.csv starts the download of the canonical CSV in one click (adanos.com links it).
 DERIVED_ASSETS = [
+    ROOT / "data" / "core_listings.csv",
     ROOT / "data" / "tickers.db",
     ROOT / "data" / "tickers.json",
     ROOT / "data" / "core_listings.json",

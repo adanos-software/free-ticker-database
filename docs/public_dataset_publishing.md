@@ -35,7 +35,7 @@ Generated folders:
 
 The output directory is intentionally ignored by git.
 
-Generated JSON, SQLite, and Parquet files are not normal git-maintained artifacts. They are rebuilt during CI/release runs and attached to GitHub Releases by `scripts/build_release_artifacts.py`.
+Generated JSON, SQLite, and Parquet files are not normal git-maintained artifacts. They are rebuilt during CI/release runs and attached to GitHub Releases by `scripts/build_release_artifacts.py`. The same script also attaches the git-maintained `data/core_listings.csv`, so `releases/latest/download/core_listings.csv` is a direct download of the canonical CSV.
 
 The build validates each exported CSV header against the publishing schema before writing upload folders. If a source export changes columns or order, update `scripts/build_public_dataset_package.py` and this document intentionally instead of uploading stale metadata.
 

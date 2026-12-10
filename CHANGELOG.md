@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Added
+
+- GitHub Releases attach `data/core_listings.csv`, so `releases/latest/download/core_listings.csv` downloads the canonical CSV directly (adanos.com links it).
+
 ## [3.43.6] - 2026-12-04
 
 ### Summary
