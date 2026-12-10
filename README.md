@@ -59,6 +59,8 @@ Generated release assets:
 | `data/core_listings.parquet` | Collision-safe analytics export, built by CI/release workflows |
 | `data/tickers.db` | SQLite export, built by CI/release workflows |
 
+Each release also attaches `data/core_listings.csv`, so [`releases/latest/download/core_listings.csv`](https://github.com/adanos-software/free-ticker-database/releases/latest/download/core_listings.csv) downloads the canonical CSV of the latest release directly.
+
 Reference and audit files:
 
 | File | Use |
