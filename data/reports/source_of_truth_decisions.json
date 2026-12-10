@@ -1,11 +1,11 @@
 {
   "summary": {
-    "generated_at": "2026-12-10T07:44:06Z",
-    "rows": 7998,
+    "generated_at": "2026-12-10T08:41:11Z",
+    "rows": 7997,
     "outcome_totals": {
       "accepted_source_gap": 5122,
       "core_exclusion_candidate": 552,
-      "official_fill_required": 2324
+      "official_fill_required": 2323
     },
     "class_totals": {
       "adr_cdr_or_depositary_identifier_gap": 8,
@@ -15,7 +15,7 @@
       "debt_or_securitized_identifier_gap": 86,
       "digital_asset_etf_category_gap": 1,
       "equity_etf_category_gap": 36,
-      "exchange_industry_source_gap": 33,
+      "exchange_industry_source_gap": 32,
       "fixed_income_etf_category_gap": 8,
       "fund_or_trust_identifier_gap": 368,
       "fundlike_stock_sector_gap": 32,
@@ -38,7 +38,7 @@
       "missing_isin_primary:official_fill_required": 1,
       "missing_sector_stock:accepted_source_gap": 500,
       "missing_sector_stock:core_exclusion_candidate": 45,
-      "missing_sector_stock:official_fill_required": 33,
+      "missing_sector_stock:official_fill_required": 32,
       "official_reference_gap:accepted_source_gap": 4328,
       "official_reference_gap:official_fill_required": 2290
     },
@@ -97008,23 +97008,6 @@
       "exchange": "XSTU",
       "asset_type": "Stock",
       "name": "Light & Wonder Inc",
-      "gap_class": "exchange_industry_source_gap",
-      "source_of_truth_outcome": "official_fill_required",
-      "core_action": "keep_in_current_scope",
-      "fill_action": "fill_from_source",
-      "review_needed": "true",
-      "decision_policy": "Keep the row in scope and fill only from an official or reviewed source that satisfies the source gate.",
-      "next_action": "Prioritize source acquisition or parser work for this class before any manual override.",
-      "source_gate": "Exact exchange/symbol/name mapped to canonical stock sector."
-    },
-    {
-      "field": "missing_sector_stock",
-      "target_field": "stock_sector",
-      "listing_key": "XSTU::UW3",
-      "ticker": "UW3",
-      "exchange": "XSTU",
-      "asset_type": "Stock",
-      "name": "AS Rigas kugu buvetava",
       "gap_class": "exchange_industry_source_gap",
       "source_of_truth_outcome": "official_fill_required",
       "core_action": "keep_in_current_scope",
