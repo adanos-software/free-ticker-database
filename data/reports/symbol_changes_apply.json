@@ -1,12 +1,12 @@
 {
   "summary": {
-    "generated_at": "2026-12-09T20:49:06Z",
+    "generated_at": "2026-12-10T22:33:02Z",
     "dry_run": false,
     "changes_csv": "data/corporate_actions/symbol_changes.csv",
     "reference_csv": "data/masterfiles/reference.csv",
     "accepted_rows": 0,
     "dropped_predecessor_rows": 0,
-    "blocked_rows": 423,
+    "blocked_rows": 424,
     "blocked_by_status": {
       "blocked_new_symbol_collision": 5,
       "blocked_new_symbol_not_active_in_official_master": 4,
@@ -14,7 +14,7 @@
       "manual_cross_venue_ticker_reuse": 6,
       "manual_missing_identity_evidence": 2,
       "manual_non_us_or_unscoped_source": 58,
-      "manual_official_successor_name_mismatch": 1,
+      "manual_official_successor_name_mismatch": 2,
       "manual_successor_isin_mismatch": 7,
       "manual_ticker_reuse_name_mismatch": 2,
       "manual_transition_or_shell_name": 11
@@ -24,6 +24,20 @@
   "accepted": [],
   "dropped_predecessors": [],
   "blocked": [
+    {
+      "change_id": "9aa1c7fd39505e03",
+      "effective_date": "2026-12-08",
+      "old_symbol": "LAB",
+      "new_symbol": "TRLN",
+      "new_company_name": "Treeline Biosciences Inc",
+      "status": "manual_official_successor_name_mismatch",
+      "exchange": "NASDAQ",
+      "old_listing_key": "NASDAQ::LAB",
+      "new_listing_key": "NASDAQ::TRLN",
+      "isin": "US34385P1084",
+      "official_name": "Treeline Biosciences, Inc.  - Common Stock",
+      "evidence": "official_successor_name_is_different_issuer"
+    },
     {
       "change_id": "83827ac025133217",
       "effective_date": "2026-12-07",
