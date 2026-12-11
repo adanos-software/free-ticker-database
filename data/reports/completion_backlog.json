@@ -120,7 +120,7 @@
       "etf_missing_count": 15,
       "exchange": "SSE",
       "field": "missing_isin_primary",
-      "missing_count": 29,
+      "missing_count": 28,
       "notes": "China gaps are mixed stocks and ETFs; handle asset types separately.",
       "official_source_count": 2,
       "priority_bucket": "ranked_by_missing_count",
@@ -129,7 +129,7 @@
       "reference_scopes": "listed_companies_subset",
       "review_needed": true,
       "script": "scripts/fetch_exchange_masterfiles.py --source <sse_or_szse_feed>; scripts/backfill_eodhd_metadata.py",
-      "stock_missing_count": 14,
+      "stock_missing_count": 13,
       "target_field": "isin",
       "venue_status": "official_partial"
     },
@@ -519,7 +519,7 @@
       "etf_missing_count": 0,
       "exchange": "OTC",
       "field": "missing_sector_stock",
-      "missing_count": 87,
+      "missing_count": 86,
       "notes": "OTC is noisy; do not apply thin-name sector guesses without issuer evidence.",
       "official_source_count": 3,
       "priority_bucket": "ranked_by_missing_count",
@@ -528,7 +528,7 @@
       "reference_scopes": "exchange_directory|listed_companies_subset|security_lookup_subset",
       "review_needed": true,
       "script": "scripts/backfill_sec_sic_sectors.py; scripts/backfill_alphavantage_sectors.py; scripts/backfill_financedatabase_metadata.py",
-      "stock_missing_count": 87,
+      "stock_missing_count": 86,
       "target_field": "stock_sector",
       "venue_status": "official_full"
     },
@@ -557,7 +557,7 @@
       "etf_missing_count": 0,
       "exchange": "NSE_IN",
       "field": "missing_sector_stock",
-      "missing_count": 54,
+      "missing_count": 52,
       "notes": "Source research needed before applying.",
       "official_source_count": 1,
       "priority_bucket": "ranked_by_missing_count",
@@ -566,7 +566,7 @@
       "reference_scopes": "exchange_directory",
       "review_needed": true,
       "script": "scripts/fetch_exchange_masterfiles.py; scripts/backfill_financedatabase_metadata.py",
-      "stock_missing_count": 54,
+      "stock_missing_count": 52,
       "target_field": "stock_sector",
       "venue_status": "official_full"
     },
@@ -576,7 +576,7 @@
       "etf_missing_count": 0,
       "exchange": "XSTU",
       "field": "missing_sector_stock",
-      "missing_count": 26,
+      "missing_count": 24,
       "notes": "Source research needed before applying.",
       "official_source_count": 0,
       "priority_bucket": "ranked_by_missing_count",
@@ -585,7 +585,7 @@
       "reference_scopes": "",
       "review_needed": true,
       "script": "scripts/fetch_exchange_masterfiles.py; scripts/backfill_financedatabase_metadata.py",
-      "stock_missing_count": 26,
+      "stock_missing_count": 24,
       "target_field": "stock_sector",
       "venue_status": "missing"
     },
@@ -614,7 +614,7 @@
       "etf_missing_count": 0,
       "exchange": "NASDAQ",
       "field": "missing_sector_stock",
-      "missing_count": 20,
+      "missing_count": 19,
       "notes": "Source research needed before applying.",
       "official_source_count": 3,
       "priority_bucket": "ranked_by_missing_count",
@@ -623,7 +623,7 @@
       "reference_scopes": "corporate_action_daily_list|exchange_directory",
       "review_needed": true,
       "script": "scripts/fetch_exchange_masterfiles.py; scripts/backfill_financedatabase_metadata.py",
-      "stock_missing_count": 20,
+      "stock_missing_count": 19,
       "target_field": "stock_sector",
       "venue_status": "official_full"
     },
@@ -690,7 +690,7 @@
       "etf_missing_count": 0,
       "exchange": "XETRA",
       "field": "missing_sector_stock",
-      "missing_count": 12,
+      "missing_count": 11,
       "notes": "Good candidate for deterministic local review batches.",
       "official_source_count": 3,
       "priority_bucket": "ranked_by_missing_count",
@@ -699,7 +699,7 @@
       "reference_scopes": "exchange_directory|listed_companies_subset",
       "review_needed": true,
       "script": "scripts/backfill_financedatabase_metadata.py; scripts/backfill_sector_from_isin_peers.py",
-      "stock_missing_count": 12,
+      "stock_missing_count": 11,
       "target_field": "stock_sector",
       "venue_status": "official_full"
     },
@@ -1339,11 +1339,11 @@
     },
     "field_totals": {
       "missing_etf_category": 148,
-      "missing_isin_primary": 654,
-      "missing_sector_stock": 581
+      "missing_isin_primary": 653,
+      "missing_sector_stock": 574
     },
-    "generated_at": "2026-12-09T21:41:18Z",
-    "legacy_primary_ticker_collision_rows": 4874,
+    "generated_at": "2026-12-10T23:43:06Z",
+    "legacy_primary_ticker_collision_rows": 4873,
     "model_notes": {
       "listing_key_first": "The core security model is now listing_key-first. Global ticker uniqueness only remains as a compatibility constraint in tickers.csv.",
       "sector_split": "Use stock_sector for stock rows and etf_category for ETF rows; the legacy sector export has been removed.",
@@ -1483,7 +1483,7 @@
         "etf_missing_count": 0,
         "exchange": "OTC",
         "field": "missing_sector_stock",
-        "missing_count": 87,
+        "missing_count": 86,
         "official_source_count": 3,
         "recommended_source": "SEC SIC, issuer filings, OTCMarkets profile, or reviewed secondary company profile.",
         "residual_gate": "source_gap_classification_blocks_direct_apply",
@@ -1491,8 +1491,8 @@
         "safe_action": "candidate_for_official_followup",
         "script": "scripts/backfill_sec_sic_sectors.py; scripts/backfill_alphavantage_sectors.py; scripts/backfill_financedatabase_metadata.py",
         "source_gap_class": "otc_sector_source_gap",
-        "source_gap_rows": 87,
-        "stock_missing_count": 87,
+        "source_gap_rows": 86,
+        "stock_missing_count": 86,
         "target_field": "stock_sector",
         "venue_status": "official_full",
         "why_next": "source-gap classification review-gated workflow"
@@ -1570,13 +1570,13 @@
         "etf_missing_count": 0,
         "exchange": "NSE_IN",
         "field": "missing_sector_stock",
-        "missing_count": 54,
+        "missing_count": 52,
         "official_source_count": 1,
         "recommended_source": "Official industry classification or reviewed FinanceDatabase sector fallback.",
         "review_needed": true,
         "safe_action": "candidate_for_official_followup",
         "script": "scripts/fetch_exchange_masterfiles.py; scripts/backfill_financedatabase_metadata.py",
-        "stock_missing_count": 54,
+        "stock_missing_count": 52,
         "target_field": "stock_sector",
         "venue_status": "official_full",
         "why_next": "highest remaining missing-count workflow"
@@ -1624,7 +1624,7 @@
         "why_next": "highest remaining missing-count workflow"
       }
     ],
-    "official_masterfile_collisions": 11739,
+    "official_masterfile_collisions": 11740,
     "rows": 70
   }
 }

@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-09T21:38:20Z",
+  "generated_at": "2026-12-10T23:41:05Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
-  "conflict_count": 2066,
-  "decision_rows": 6779,
+  "conflict_count": 2065,
+  "decision_rows": 6774,
   "action_counts": {
-    "kept_listing_keyed_identifier": 1327,
-    "proposed_clear_conflicting_identifier": 1071,
-    "quarantined_unresolved_identifier": 4381
+    "kept_listing_keyed_identifier": 1328,
+    "proposed_clear_conflicting_identifier": 1072,
+    "quarantined_unresolved_identifier": 4374
   },
   "cleared_rows": 0,
-  "proposed_clear_rows": 1071,
-  "quarantined_rows": 4381,
-  "retained_rows": 1327,
+  "proposed_clear_rows": 1072,
+  "quarantined_rows": 4374,
+  "retained_rows": 1328,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
     {
@@ -9141,58 +9141,6 @@
       "retained_isin": "CH1243598427"
     },
     {
-      "conflict_id": "5a47c413f47d25fbccbb",
-      "isin": "CH1251125998",
-      "listing_key": "FSX::V6M",
-      "ticker": "V6M",
-      "exchange": "FSX",
-      "name": "MindMaze Therapeutics Holding SA",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "CH1251125998"
-    },
-    {
-      "conflict_id": "5a47c413f47d25fbccbb",
-      "isin": "CH1251125998",
-      "listing_key": "LSE::0QKQ",
-      "ticker": "0QKQ",
-      "exchange": "LSE",
-      "name": "RELIEF THERAPEUTICS Holding AG",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "CH1251125998"
-    },
-    {
-      "conflict_id": "5a47c413f47d25fbccbb",
-      "isin": "CH1251125998",
-      "listing_key": "OTC::RLFTY",
-      "ticker": "RLFTY",
-      "exchange": "OTC",
-      "name": "Relief Therapeutics Holding AG",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "CH1251125998"
-    },
-    {
-      "conflict_id": "5a47c413f47d25fbccbb",
-      "isin": "CH1251125998",
-      "listing_key": "SIX::MMTX",
-      "ticker": "MMTX",
-      "exchange": "SIX",
-      "name": "MINDMAZE THERAPEUTICS HOLDING SA",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "CH1251125998"
-    },
-    {
       "conflict_id": "af572b6e1bb30c40d009",
       "isin": "CH1256740924",
       "listing_key": "LSE::0QMI",
@@ -15524,58 +15472,6 @@
       "retained_isin": "DE000A12UPJ7"
     },
     {
-      "conflict_id": "3138dc18e5b0dc9519d7",
-      "isin": "DE000A14KRD3",
-      "listing_key": "FSX::DKG",
-      "ticker": "DKG",
-      "exchange": "FSX",
-      "name": "Deutsche Konsum REIT AG",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "DE000A14KRD3"
-    },
-    {
-      "conflict_id": "3138dc18e5b0dc9519d7",
-      "isin": "DE000A14KRD3",
-      "listing_key": "LSE::0RDE",
-      "ticker": "0RDE",
-      "exchange": "LSE",
-      "name": "Deutsche Konsum REIT-AG",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "DE000A14KRD3"
-    },
-    {
-      "conflict_id": "3138dc18e5b0dc9519d7",
-      "isin": "DE000A14KRD3",
-      "listing_key": "XETRA::DKG",
-      "ticker": "DKG",
-      "exchange": "XETRA",
-      "name": "DT. Konsum Real Estae AG",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "DE000A14KRD3"
-    },
-    {
-      "conflict_id": "3138dc18e5b0dc9519d7",
-      "isin": "DE000A14KRD3",
-      "listing_key": "XSTU::DKG",
-      "ticker": "DKG",
-      "exchange": "XSTU",
-      "name": "Deutsche Konsum REIT-AG",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "DE000A14KRD3"
-    },
-    {
       "conflict_id": "e71063e327b1ca52138f",
       "isin": "DE000A161N30",
       "listing_key": "FSX::GLJ",
@@ -16575,6 +16471,32 @@
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
       "evidence_status": "conflicting_official_exact_matches",
       "retained_isin": "DE000A41YFQ4"
+    },
+    {
+      "conflict_id": "e9d04d9911b925736077",
+      "isin": "DE000A41YGH1",
+      "listing_key": "XETRA::AMI",
+      "ticker": "AMI",
+      "exchange": "XETRA",
+      "name": "MEDONDO HOLDING AG",
+      "asset_type": "Stock",
+      "action": "proposed_clear_conflicting_identifier",
+      "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
+      "evidence_status": "official_exact_listing_match",
+      "retained_isin": "DE000A41YGH1"
+    },
+    {
+      "conflict_id": "e9d04d9911b925736077",
+      "isin": "DE000A41YGH1",
+      "listing_key": "XETRA::AMI0",
+      "ticker": "AMI0",
+      "exchange": "XETRA",
+      "name": "MEDONDO HLDG AG INH KONV.",
+      "asset_type": "Stock",
+      "action": "kept_listing_keyed_identifier",
+      "reason": "One coherent identity family has decisive listing-keyed evidence.",
+      "evidence_status": "official_exact_listing_match",
+      "retained_isin": "DE000A41YGH1"
     },
     {
       "conflict_id": "4f4fb4be0868f2fb4c1f",
@@ -67719,7 +67641,7 @@
       "retained_isin": "US26441C2044"
     },
     {
-      "conflict_id": "52b0722e6a6aa2745102",
+      "conflict_id": "67e69dee5964f50bc0d0",
       "isin": "US26614N2018",
       "listing_key": "LSE::0A6B",
       "ticker": "0A6B",
@@ -67732,7 +67654,20 @@
       "retained_isin": "US26614N2018"
     },
     {
-      "conflict_id": "52b0722e6a6aa2745102",
+      "conflict_id": "67e69dee5964f50bc0d0",
+      "isin": "US26614N2018",
+      "listing_key": "NYSE::DD",
+      "ticker": "DD",
+      "exchange": "NYSE",
+      "name": "Dupont De Nemours Inc",
+      "asset_type": "Stock",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "US26614N2018"
+    },
+    {
+      "conflict_id": "67e69dee5964f50bc0d0",
       "isin": "US26614N2018",
       "listing_key": "XETRA::6D8",
       "ticker": "6D8",

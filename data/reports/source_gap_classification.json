@@ -1,12 +1,12 @@
 {
   "summary": {
-    "generated_at": "2026-12-10T14:34:37Z",
-    "rows": 7993,
+    "generated_at": "2026-12-10T23:43:05Z",
+    "rows": 7994,
     "field_totals": {
       "missing_etf_category": 148,
       "missing_isin_primary": 653,
       "missing_sector_stock": 574,
-      "official_reference_gap": 6618
+      "official_reference_gap": 6619
     },
     "class_totals": {
       "adr_cdr_or_depositary_identifier_gap": 8,
@@ -27,7 +27,7 @@
       "official_identifier_source_gap": 1,
       "official_industry_taxonomy_unavailable_gap": 411,
       "official_product_taxonomy_unavailable_gap": 97,
-      "official_reference_symbol_collision_gap": 1239,
+      "official_reference_symbol_collision_gap": 1240,
       "official_reference_unmatched_source_gap": 5379,
       "otc_sector_source_gap": 86,
       "shell_or_cpc_sector_gap": 7
@@ -53,7 +53,7 @@
       "missing_sector_stock:official_industry_taxonomy_unavailable_gap": 411,
       "missing_sector_stock:otc_sector_source_gap": 86,
       "missing_sector_stock:shell_or_cpc_sector_gap": 7,
-      "official_reference_gap:official_reference_symbol_collision_gap": 1239,
+      "official_reference_gap:official_reference_symbol_collision_gap": 1240,
       "official_reference_gap:official_reference_unmatched_source_gap": 5379
     },
     "top_exchanges_by_field": {
@@ -210,7 +210,7 @@
         },
         {
           "exchange": "NASDAQ",
-          "rows": 178
+          "rows": 179
         },
         {
           "exchange": "LSE",
@@ -60996,6 +60996,23 @@
       "recommended_next_source": "Official exchange directory plus listing-key review for the row's exchange/security.",
       "source_gate": "Do not close the gap from a same-symbol match on another exchange; require exact exchange/symbol/name/identifier evidence.",
       "source_gap_context": "listing_key=NASDAQ::MRAI;exchange=NASDAQ;ticker=MRAI;asset_type=Stock;field=official_reference_gap;target_field=official_reference",
+      "classification_context": "gap_class=official_reference_symbol_collision_gap;review_needed=true;confidence_policy_present=true;name_present=true",
+      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=official_reference;gap_class=official_reference_symbol_collision_gap"
+    },
+    {
+      "field": "official_reference_gap",
+      "target_field": "official_reference",
+      "listing_key": "NASDAQ::NACB",
+      "ticker": "NACB",
+      "exchange": "NASDAQ",
+      "asset_type": "Stock",
+      "name": "National Capital Bancorp, Inc. - Common Stock",
+      "gap_class": "official_reference_symbol_collision_gap",
+      "review_needed": "true",
+      "confidence_policy": "The ticker exists in official evidence for a different exchange or security; do not resolve by symbol alone. Require listing-keyed official evidence or keep the row as a documented collision-hidden gap.",
+      "recommended_next_source": "Official exchange directory plus listing-key review for the row's exchange/security.",
+      "source_gate": "Do not close the gap from a same-symbol match on another exchange; require exact exchange/symbol/name/identifier evidence.",
+      "source_gap_context": "listing_key=NASDAQ::NACB;exchange=NASDAQ;ticker=NACB;asset_type=Stock;field=official_reference_gap;target_field=official_reference",
       "classification_context": "gap_class=official_reference_symbol_collision_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=official_reference;gap_class=official_reference_symbol_collision_gap"
     },

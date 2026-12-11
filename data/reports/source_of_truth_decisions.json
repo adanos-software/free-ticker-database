@@ -1,9 +1,9 @@
 {
   "summary": {
-    "generated_at": "2026-12-10T14:34:37Z",
-    "rows": 7993,
+    "generated_at": "2026-12-10T23:43:06Z",
+    "rows": 7994,
     "outcome_totals": {
-      "accepted_source_gap": 5118,
+      "accepted_source_gap": 5119,
       "core_exclusion_candidate": 552,
       "official_fill_required": 2323
     },
@@ -26,7 +26,7 @@
       "official_identifier_source_gap": 1,
       "official_industry_taxonomy_unavailable_gap": 411,
       "official_product_taxonomy_unavailable_gap": 97,
-      "official_reference_symbol_collision_gap": 1239,
+      "official_reference_symbol_collision_gap": 1240,
       "official_reference_unmatched_source_gap": 5379,
       "otc_sector_source_gap": 86,
       "shell_or_cpc_sector_gap": 7
@@ -39,7 +39,7 @@
       "missing_sector_stock:accepted_source_gap": 497,
       "missing_sector_stock:core_exclusion_candidate": 45,
       "missing_sector_stock:official_fill_required": 32,
-      "official_reference_gap:accepted_source_gap": 4328,
+      "official_reference_gap:accepted_source_gap": 4329,
       "official_reference_gap:official_fill_required": 2290
     },
     "policy": {
@@ -25897,6 +25897,23 @@
       "exchange": "NASDAQ",
       "asset_type": "Stock",
       "name": "Marpai Inc",
+      "gap_class": "official_reference_symbol_collision_gap",
+      "source_of_truth_outcome": "accepted_source_gap",
+      "core_action": "keep_in_current_scope",
+      "fill_action": "leave_blank_until_source_available",
+      "review_needed": "true",
+      "decision_policy": "Keep the row as an explicit, review-gated source gap until the named source becomes available.",
+      "next_action": "Leave metadata blank, preserve the classification, and revisit only when a stronger source is found.",
+      "source_gate": "Do not close the gap from a same-symbol match on another exchange; require exact exchange/symbol/name/identifier evidence."
+    },
+    {
+      "field": "official_reference_gap",
+      "target_field": "official_reference",
+      "listing_key": "NASDAQ::NACB",
+      "ticker": "NACB",
+      "exchange": "NASDAQ",
+      "asset_type": "Stock",
+      "name": "National Capital Bancorp, Inc. - Common Stock",
       "gap_class": "official_reference_symbol_collision_gap",
       "source_of_truth_outcome": "accepted_source_gap",
       "core_action": "keep_in_current_scope",
