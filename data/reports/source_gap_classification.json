@@ -1,12 +1,12 @@
 {
   "summary": {
-    "generated_at": "2026-12-11T06:28:51Z",
-    "rows": 8019,
+    "generated_at": "2026-12-11T08:08:24Z",
+    "rows": 8027,
     "field_totals": {
       "missing_etf_category": 159,
       "missing_isin_primary": 665,
       "missing_sector_stock": 575,
-      "official_reference_gap": 6620
+      "official_reference_gap": 6628
     },
     "class_totals": {
       "adr_cdr_or_depositary_identifier_gap": 8,
@@ -27,7 +27,7 @@
       "official_identifier_source_gap": 1,
       "official_industry_taxonomy_unavailable_gap": 412,
       "official_product_taxonomy_unavailable_gap": 105,
-      "official_reference_symbol_collision_gap": 1239,
+      "official_reference_symbol_collision_gap": 1247,
       "official_reference_unmatched_source_gap": 5381,
       "otc_sector_source_gap": 86,
       "shell_or_cpc_sector_gap": 7
@@ -53,7 +53,7 @@
       "missing_sector_stock:official_industry_taxonomy_unavailable_gap": 412,
       "missing_sector_stock:otc_sector_source_gap": 86,
       "missing_sector_stock:shell_or_cpc_sector_gap": 7,
-      "official_reference_gap:official_reference_symbol_collision_gap": 1239,
+      "official_reference_gap:official_reference_symbol_collision_gap": 1247,
       "official_reference_gap:official_reference_unmatched_source_gap": 5381
     },
     "top_exchanges_by_field": {
@@ -202,7 +202,7 @@
         },
         {
           "exchange": "AMS",
-          "rows": 196
+          "rows": 203
         },
         {
           "exchange": "BVB",
@@ -214,7 +214,7 @@
         },
         {
           "exchange": "LSE",
-          "rows": 145
+          "rows": 146
         },
         {
           "exchange": "Euronext",
@@ -244,20 +244,20 @@
         "source_gate": "Require an active official reference match for the listing key, or a documented blocker/out-of-scope decision."
       },
       {
+        "field": "official_reference_gap",
+        "gap_class": "official_reference_symbol_collision_gap",
+        "exchange": "AMS",
+        "rows": 196,
+        "recommended_next_source": "Official exchange directory plus listing-key review for the row's exchange/security.",
+        "source_gate": "Do not close the gap from a same-symbol match on another exchange; require exact exchange/symbol/name/identifier evidence."
+      },
+      {
         "field": "missing_sector_stock",
         "gap_class": "official_industry_taxonomy_unavailable_gap",
         "exchange": "FSX",
         "rows": 189,
         "recommended_next_source": "Implemented official venue source layer; residual row needs a stronger official taxonomy/detail source.",
         "source_gate": "Keep stock_sector blank until an official taxonomy source exposes a canonical mappable industry value."
-      },
-      {
-        "field": "official_reference_gap",
-        "gap_class": "official_reference_symbol_collision_gap",
-        "exchange": "AMS",
-        "rows": 189,
-        "recommended_next_source": "Official exchange directory plus listing-key review for the row's exchange/security.",
-        "source_gate": "Do not close the gap from a same-symbol match on another exchange; require exact exchange/symbol/name/identifier evidence."
       },
       {
         "field": "official_reference_gap",
@@ -24265,6 +24265,23 @@
     {
       "field": "official_reference_gap",
       "target_field": "official_reference",
+      "listing_key": "AMS::AFET",
+      "ticker": "AFET",
+      "exchange": "AMS",
+      "asset_type": "ETF",
+      "name": "21Shares Artificial Superintelligence Alliance ETP",
+      "gap_class": "official_reference_symbol_collision_gap",
+      "review_needed": "true",
+      "confidence_policy": "The ticker exists in official evidence for a different exchange or security; do not resolve by symbol alone. Require listing-keyed official evidence or keep the row as a documented collision-hidden gap.",
+      "recommended_next_source": "Official exchange directory plus listing-key review for the row's exchange/security.",
+      "source_gate": "Do not close the gap from a same-symbol match on another exchange; require exact exchange/symbol/name/identifier evidence.",
+      "source_gap_context": "listing_key=AMS::AFET;exchange=AMS;ticker=AFET;asset_type=ETF;field=official_reference_gap;target_field=official_reference",
+      "classification_context": "gap_class=official_reference_symbol_collision_gap;review_needed=true;confidence_policy_present=true;name_present=true",
+      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=official_reference;gap_class=official_reference_symbol_collision_gap"
+    },
+    {
+      "field": "official_reference_gap",
+      "target_field": "official_reference",
       "listing_key": "AMS::AGAC",
       "ticker": "AGAC",
       "exchange": "AMS",
@@ -24327,6 +24344,23 @@
       "recommended_next_source": "Official exchange directory plus listing-key review for the row's exchange/security.",
       "source_gate": "Do not close the gap from a same-symbol match on another exchange; require exact exchange/symbol/name/identifier evidence.",
       "source_gap_context": "listing_key=AMS::AGUG;exchange=AMS;ticker=AGUG;asset_type=ETF;field=official_reference_gap;target_field=official_reference",
+      "classification_context": "gap_class=official_reference_symbol_collision_gap;review_needed=true;confidence_policy_present=true;name_present=true",
+      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=official_reference;gap_class=official_reference_symbol_collision_gap"
+    },
+    {
+      "field": "official_reference_gap",
+      "target_field": "official_reference",
+      "listing_key": "AMS::AIAA",
+      "ticker": "AIAA",
+      "exchange": "AMS",
+      "asset_type": "ETF",
+      "name": "iShares AI Adopters & Applications UCITS ETF USD (Acc)",
+      "gap_class": "official_reference_symbol_collision_gap",
+      "review_needed": "true",
+      "confidence_policy": "The ticker exists in official evidence for a different exchange or security; do not resolve by symbol alone. Require listing-keyed official evidence or keep the row as a documented collision-hidden gap.",
+      "recommended_next_source": "Official exchange directory plus listing-key review for the row's exchange/security.",
+      "source_gate": "Do not close the gap from a same-symbol match on another exchange; require exact exchange/symbol/name/identifier evidence.",
+      "source_gap_context": "listing_key=AMS::AIAA;exchange=AMS;ticker=AIAA;asset_type=ETF;field=official_reference_gap;target_field=official_reference",
       "classification_context": "gap_class=official_reference_symbol_collision_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=official_reference;gap_class=official_reference_symbol_collision_gap"
     },
@@ -24871,6 +24905,40 @@
       "recommended_next_source": "Official exchange directory plus listing-key review for the row's exchange/security.",
       "source_gate": "Do not close the gap from a same-symbol match on another exchange; require exact exchange/symbol/name/identifier evidence.",
       "source_gap_context": "listing_key=AMS::FLXJ;exchange=AMS;ticker=FLXJ;asset_type=ETF;field=official_reference_gap;target_field=official_reference",
+      "classification_context": "gap_class=official_reference_symbol_collision_gap;review_needed=true;confidence_policy_present=true;name_present=true",
+      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=official_reference;gap_class=official_reference_symbol_collision_gap"
+    },
+    {
+      "field": "official_reference_gap",
+      "target_field": "official_reference",
+      "listing_key": "AMS::FTAW",
+      "ticker": "FTAW",
+      "exchange": "AMS",
+      "asset_type": "ETF",
+      "name": "iShares FTSE All World UCITS ETF USD (Acc)",
+      "gap_class": "official_reference_symbol_collision_gap",
+      "review_needed": "true",
+      "confidence_policy": "The ticker exists in official evidence for a different exchange or security; do not resolve by symbol alone. Require listing-keyed official evidence or keep the row as a documented collision-hidden gap.",
+      "recommended_next_source": "Official exchange directory plus listing-key review for the row's exchange/security.",
+      "source_gate": "Do not close the gap from a same-symbol match on another exchange; require exact exchange/symbol/name/identifier evidence.",
+      "source_gap_context": "listing_key=AMS::FTAW;exchange=AMS;ticker=FTAW;asset_type=ETF;field=official_reference_gap;target_field=official_reference",
+      "classification_context": "gap_class=official_reference_symbol_collision_gap;review_needed=true;confidence_policy_present=true;name_present=true",
+      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=official_reference;gap_class=official_reference_symbol_collision_gap"
+    },
+    {
+      "field": "official_reference_gap",
+      "target_field": "official_reference",
+      "listing_key": "AMS::FTSA",
+      "ticker": "FTSA",
+      "exchange": "AMS",
+      "asset_type": "ETF",
+      "name": "iShares FTSE All World UCITS ETF USD (Dist)",
+      "gap_class": "official_reference_symbol_collision_gap",
+      "review_needed": "true",
+      "confidence_policy": "The ticker exists in official evidence for a different exchange or security; do not resolve by symbol alone. Require listing-keyed official evidence or keep the row as a documented collision-hidden gap.",
+      "recommended_next_source": "Official exchange directory plus listing-key review for the row's exchange/security.",
+      "source_gate": "Do not close the gap from a same-symbol match on another exchange; require exact exchange/symbol/name/identifier evidence.",
+      "source_gap_context": "listing_key=AMS::FTSA;exchange=AMS;ticker=FTSA;asset_type=ETF;field=official_reference_gap;target_field=official_reference",
       "classification_context": "gap_class=official_reference_symbol_collision_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=official_reference;gap_class=official_reference_symbol_collision_gap"
     },
@@ -25455,6 +25523,23 @@
     {
       "field": "official_reference_gap",
       "target_field": "official_reference",
+      "listing_key": "AMS::JCTA",
+      "ticker": "JCTA",
+      "exchange": "AMS",
+      "asset_type": "ETF",
+      "name": "iShares MSCI Japan Climate Transition Aware UCITS ETF USD (Acc)",
+      "gap_class": "official_reference_symbol_collision_gap",
+      "review_needed": "true",
+      "confidence_policy": "The ticker exists in official evidence for a different exchange or security; do not resolve by symbol alone. Require listing-keyed official evidence or keep the row as a documented collision-hidden gap.",
+      "recommended_next_source": "Official exchange directory plus listing-key review for the row's exchange/security.",
+      "source_gate": "Do not close the gap from a same-symbol match on another exchange; require exact exchange/symbol/name/identifier evidence.",
+      "source_gap_context": "listing_key=AMS::JCTA;exchange=AMS;ticker=JCTA;asset_type=ETF;field=official_reference_gap;target_field=official_reference",
+      "classification_context": "gap_class=official_reference_symbol_collision_gap;review_needed=true;confidence_policy_present=true;name_present=true",
+      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=official_reference;gap_class=official_reference_symbol_collision_gap"
+    },
+    {
+      "field": "official_reference_gap",
+      "target_field": "official_reference",
       "listing_key": "AMS::JPXY",
       "ticker": "JPXY",
       "exchange": "AMS",
@@ -26033,6 +26118,23 @@
     {
       "field": "official_reference_gap",
       "target_field": "official_reference",
+      "listing_key": "AMS::SP4S",
+      "ticker": "SP4S",
+      "exchange": "AMS",
+      "asset_type": "ETF",
+      "name": "iShares S&P Mid Cap 400 Swap UCITS ETF USD (Acc)",
+      "gap_class": "official_reference_symbol_collision_gap",
+      "review_needed": "true",
+      "confidence_policy": "The ticker exists in official evidence for a different exchange or security; do not resolve by symbol alone. Require listing-keyed official evidence or keep the row as a documented collision-hidden gap.",
+      "recommended_next_source": "Official exchange directory plus listing-key review for the row's exchange/security.",
+      "source_gate": "Do not close the gap from a same-symbol match on another exchange; require exact exchange/symbol/name/identifier evidence.",
+      "source_gap_context": "listing_key=AMS::SP4S;exchange=AMS;ticker=SP4S;asset_type=ETF;field=official_reference_gap;target_field=official_reference",
+      "classification_context": "gap_class=official_reference_symbol_collision_gap;review_needed=true;confidence_policy_present=true;name_present=true",
+      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=official_reference;gap_class=official_reference_symbol_collision_gap"
+    },
+    {
+      "field": "official_reference_gap",
+      "target_field": "official_reference",
       "listing_key": "AMS::SRIL",
       "ticker": "SRIL",
       "exchange": "AMS",
@@ -26316,6 +26418,23 @@
       "recommended_next_source": "Official exchange directory plus listing-key review for the row's exchange/security.",
       "source_gate": "Do not close the gap from a same-symbol match on another exchange; require exact exchange/symbol/name/identifier evidence.",
       "source_gap_context": "listing_key=AMS::U13C;exchange=AMS;ticker=U13C;asset_type=ETF;field=official_reference_gap;target_field=official_reference",
+      "classification_context": "gap_class=official_reference_symbol_collision_gap;review_needed=true;confidence_policy_present=true;name_present=true",
+      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=official_reference;gap_class=official_reference_symbol_collision_gap"
+    },
+    {
+      "field": "official_reference_gap",
+      "target_field": "official_reference",
+      "listing_key": "AMS::UCTA",
+      "ticker": "UCTA",
+      "exchange": "AMS",
+      "asset_type": "ETF",
+      "name": "iShares MSCI USA Climate Transition Aware UCITS ETF USD (Acc)",
+      "gap_class": "official_reference_symbol_collision_gap",
+      "review_needed": "true",
+      "confidence_policy": "The ticker exists in official evidence for a different exchange or security; do not resolve by symbol alone. Require listing-keyed official evidence or keep the row as a documented collision-hidden gap.",
+      "recommended_next_source": "Official exchange directory plus listing-key review for the row's exchange/security.",
+      "source_gate": "Do not close the gap from a same-symbol match on another exchange; require exact exchange/symbol/name/identifier evidence.",
+      "source_gap_context": "listing_key=AMS::UCTA;exchange=AMS;ticker=UCTA;asset_type=ETF;field=official_reference_gap;target_field=official_reference",
       "classification_context": "gap_class=official_reference_symbol_collision_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=official_reference;gap_class=official_reference_symbol_collision_gap"
     },
@@ -57307,6 +57426,23 @@
       "recommended_next_source": "Official exchange directory plus listing-key review for the row's exchange/security.",
       "source_gate": "Do not close the gap from a same-symbol match on another exchange; require exact exchange/symbol/name/identifier evidence.",
       "source_gap_context": "listing_key=LSE::METR;exchange=LSE;ticker=METR;asset_type=ETF;field=official_reference_gap;target_field=official_reference",
+      "classification_context": "gap_class=official_reference_symbol_collision_gap;review_needed=true;confidence_policy_present=true;name_present=true",
+      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=official_reference;gap_class=official_reference_symbol_collision_gap"
+    },
+    {
+      "field": "official_reference_gap",
+      "target_field": "official_reference",
+      "listing_key": "LSE::MGIN",
+      "ticker": "MGIN",
+      "exchange": "LSE",
+      "asset_type": "ETF",
+      "name": "Man Active Global Infrastructure UCITS ETF I C USD",
+      "gap_class": "official_reference_symbol_collision_gap",
+      "review_needed": "true",
+      "confidence_policy": "The ticker exists in official evidence for a different exchange or security; do not resolve by symbol alone. Require listing-keyed official evidence or keep the row as a documented collision-hidden gap.",
+      "recommended_next_source": "Official exchange directory plus listing-key review for the row's exchange/security.",
+      "source_gate": "Do not close the gap from a same-symbol match on another exchange; require exact exchange/symbol/name/identifier evidence.",
+      "source_gap_context": "listing_key=LSE::MGIN;exchange=LSE;ticker=MGIN;asset_type=ETF;field=official_reference_gap;target_field=official_reference",
       "classification_context": "gap_class=official_reference_symbol_collision_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=official_reference;gap_class=official_reference_symbol_collision_gap"
     },
