@@ -7,45 +7,25 @@
   },
   "summary": {
     "before_rows": 98097,
-    "after_rows": 98097,
+    "after_rows": 98109,
     "overall_shrink_pct": 0.0,
-    "removed_rows": 1,
-    "evidenced_removed_rows": 1,
+    "removed_rows": 0,
+    "evidenced_removed_rows": 0,
     "unevidenced_removed_rows": 0,
     "critical_field_changes": 0,
     "unevidenced_critical_field_changes": 0,
     "before_duplicate_listing_keys": 0,
     "after_duplicate_listing_keys": 0,
     "generated_official_change_evidence_rows": 0,
-    "generated_reviewed_transition_evidence_rows": 1
+    "generated_reviewed_transition_evidence_rows": 0
   },
   "failures": [],
   "unevidenced_removed_listing_keys": [],
-  "evidenced_removed_listing_keys": [
-    "OTC::NACB"
-  ],
+  "evidenced_removed_listing_keys": [],
   "unevidenced_critical_field_changes": [],
   "critical_field_changes": [],
   "generated_official_change_evidence": [],
-  "generated_reviewed_transition_evidence": [
-    {
-      "listing_key": "OTC::NACB",
-      "ticker": "NACB",
-      "exchange": "OTC",
-      "event_type": "delisted",
-      "field_name": "",
-      "old_value": "National Capital Bank of Washington",
-      "new_value": "",
-      "before_row_sha256": "565607c6d2820e7808fbb08cbbb2dbd77ee919376c3efdf25da3d7a6a5bd60b7",
-      "effective_at": "",
-      "observed_at": "2026-12-10T23:41:05Z",
-      "source_key": "nasdaq_corporate_actions_alert",
-      "source_url": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-912",
-      "source_report": "data/review_overrides/listing_transitions.csv",
-      "observation_id": "9f74e7e546dfd84368e7ca65",
-      "evidence_status": "reviewed"
-    }
-  ],
+  "generated_reviewed_transition_evidence": [],
   "venue_findings": [
     {
       "exchange": "ADX",
@@ -95,7 +75,7 @@
     {
       "exchange": "BATS",
       "before_rows": 1370,
-      "after_rows": 1370,
+      "after_rows": 1372,
       "shrink_pct": 0.0,
       "removed_rows": 0,
       "unevidenced_removed_rows": 0,
@@ -445,8 +425,8 @@
     },
     {
       "exchange": "NASDAQ",
-      "before_rows": 4774,
-      "after_rows": 4775,
+      "before_rows": 4775,
+      "after_rows": 4783,
       "shrink_pct": 0.0,
       "removed_rows": 0,
       "unevidenced_removed_rows": 0,
@@ -509,7 +489,7 @@
     {
       "exchange": "NYSE ARCA",
       "before_rows": 2683,
-      "after_rows": 2683,
+      "after_rows": 2685,
       "shrink_pct": 0.0,
       "removed_rows": 0,
       "unevidenced_removed_rows": 0,
@@ -544,10 +524,10 @@
     },
     {
       "exchange": "OTC",
-      "before_rows": 11752,
+      "before_rows": 11751,
       "after_rows": 11751,
-      "shrink_pct": 0.008509,
-      "removed_rows": 1,
+      "shrink_pct": 0.0,
+      "removed_rows": 0,
       "unevidenced_removed_rows": 0,
       "status": "pass"
     },

@@ -11,17 +11,17 @@ Rows: `23`
 | 2 | OTC | 69.47 | 3633 | 26 | not_in_supplement_allowlist |
 | 3 | LSE | 66.63 | 3456 | 828 | not_in_supplement_allowlist |
 | 4 | NYSE | 60.1 | 1294 | 566 | not_in_supplement_allowlist |
-| 5 | NASDAQ | 82.59 | 969 | 60 | not_in_supplement_allowlist |
+| 5 | NASDAQ | 82.61 | 969 | 60 | not_in_supplement_allowlist |
 | 6 | Borsa Italiana | 23.8 | 778 | 1955 | not_in_supplement_allowlist |
 | 7 | B3 | 75.6 | 488 | 0 | collision_free_supplement |
 | 8 | Euronext | 80.77 | 315 | 382 | not_in_supplement_allowlist |
 | 9 | UPCOM | 0.68 | 293 | 523 | not_in_supplement_allowlist |
-| 10 | BATS | 83.17 | 276 | 59 | not_in_supplement_allowlist |
+| 10 | BATS | 83.19 | 276 | 59 | not_in_supplement_allowlist |
 | 11 | KOSDAQ | 87.34 | 230 | 3 | not_in_supplement_allowlist |
 | 12 | PSX | 67.13 | 191 | 143 | not_in_supplement_allowlist |
 | 13 | KRX | 91.47 | 181 | 14 | not_in_supplement_allowlist |
 | 14 | NEO | 54.99 | 167 | 71 | not_in_supplement_allowlist |
-| 15 | NYSE ARCA | 96.52 | 96 | 26 | not_in_supplement_allowlist |
+| 15 | NYSE ARCA | 96.53 | 96 | 26 | not_in_supplement_allowlist |
 | 16 | PSE | 64.26 | 94 | 121 | collision_free_supplement |
 | 17 | NYSE MKT | 81.75 | 50 | 34 | not_in_supplement_allowlist |
 | 18 | SET | 95.17 | 39 | 134 | not_in_supplement_allowlist |
