@@ -1,12 +1,12 @@
 {
   "summary": {
-    "generated_at": "2026-12-10T22:33:02Z",
+    "generated_at": "2026-12-11T23:22:23Z",
     "dry_run": false,
     "changes_csv": "data/corporate_actions/symbol_changes.csv",
     "reference_csv": "data/masterfiles/reference.csv",
     "accepted_rows": 0,
     "dropped_predecessor_rows": 0,
-    "blocked_rows": 424,
+    "blocked_rows": 425,
     "blocked_by_status": {
       "blocked_new_symbol_collision": 5,
       "blocked_new_symbol_not_active_in_official_master": 4,
@@ -16,7 +16,7 @@
       "manual_non_us_or_unscoped_source": 58,
       "manual_official_successor_name_mismatch": 2,
       "manual_successor_isin_mismatch": 7,
-      "manual_ticker_reuse_name_mismatch": 2,
+      "manual_ticker_reuse_name_mismatch": 3,
       "manual_transition_or_shell_name": 11
     },
     "review_override_files_rekeyed": []
@@ -24,6 +24,14 @@
   "accepted": [],
   "dropped_predecessors": [],
   "blocked": [
+    {
+      "change_id": "1896e63ae687004c",
+      "effective_date": "2026-12-09",
+      "old_symbol": "OMEX",
+      "new_symbol": "AOMC",
+      "new_company_name": "Odyssey Marine Exploration Inc",
+      "status": "manual_ticker_reuse_name_mismatch"
+    },
     {
       "change_id": "9aa1c7fd39505e03",
       "effective_date": "2026-12-08",

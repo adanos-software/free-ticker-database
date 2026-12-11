@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-10T22:32:54Z",
+    "generated_at": "2026-12-11T23:22:09Z",
     "source_url": "https://stockanalysis.com/actions/changes/",
     "source_files": {
       "listings_csv": "data/listings.csv",
@@ -10,13 +10,13 @@
     "policy": "Secondary symbol-change feed for review only. No ticker, name, listing, or corporate-action data is applied without listing-keyed official exchange or issuer evidence."
   },
   "summary": {
-    "fetched_rows": 250,
-    "merged_history_rows": 424,
-    "review_rows": 424,
+    "fetched_rows": 247,
+    "merged_history_rows": 425,
+    "review_rows": 425,
     "match_status_counts": {
       "new_symbol_present_old_symbol_missing": 336,
       "no_matching_listing": 16,
-      "old_and_new_symbols_present": 31,
+      "old_and_new_symbols_present": 32,
       "old_symbol_present_new_symbol_missing": 9,
       "symbol_present_only_outside_source_scope": 32
     },
@@ -25,25 +25,25 @@
       "blocked_missing_source_scope_mapping": 15,
       "blocked_out_of_scope_symbol_collision": 33,
       "document_no_dataset_match": 12,
-      "review_duplicate_or_cross_listing": 26,
+      "review_duplicate_or_cross_listing": 27,
       "review_verified_rename_or_delisting": 5
     },
     "symbol_change_backlog": {
       "status": "listing_keyed_symbol_change_review_queue_open",
-      "rows": 424,
+      "rows": 425,
       "verified_rename_or_delisting_review_rows": 5,
-      "duplicate_or_cross_listing_review_rows": 26,
+      "duplicate_or_cross_listing_review_rows": 27,
       "already_reflected_audit_rows": 333,
       "out_of_scope_collision_blocked_rows": 33,
       "missing_source_scope_mapping_rows": 15,
       "no_dataset_match_documentation_rows": 12,
-      "time_sensitive_review_rows": 18,
+      "time_sensitive_review_rows": 19,
       "direct_symbol_change_apply_allowed_rows": 0,
       "secondary_feed_apply_authorized": false,
       "source_gate": "Symbol-change feed rows are review signals only; ticker, name, listing, or alias changes require listing-keyed official venue or issuer evidence for old/new symbols and issuer identity."
     },
     "review_bucket_counts": {
-      "action_required_duplicate_or_cross_listing": 26,
+      "action_required_duplicate_or_cross_listing": 27,
       "action_required_possible_rename_or_delisting": 5,
       "already_reflected_in_scope_with_global_symbol_collision": 79,
       "already_reflected_in_source_scope": 254,
@@ -53,7 +53,7 @@
       "no_dataset_match_for_source_scope": 12
     },
     "review_priority_counts": {
-      "P1": 31,
+      "P1": 32,
       "P2": 48,
       "P3": 12,
       "P4": 333
@@ -71,13 +71,13 @@
     "recency_bucket_counts": {
       "older_than_90d": 239,
       "recent_30d": 45,
-      "recent_7d": 89,
+      "recent_7d": 90,
       "recent_90d": 51
     },
     "review_priority_recency_counts": {
       "P1:older_than_90d": 8,
       "P1:recent_30d": 7,
-      "P1:recent_7d": 11,
+      "P1:recent_7d": 12,
       "P1:recent_90d": 5,
       "P2:older_than_90d": 30,
       "P2:recent_30d": 5,
@@ -109,7 +109,7 @@
       "document_no_dataset_match:recent_90d": 2,
       "review_duplicate_or_cross_listing:older_than_90d": 8,
       "review_duplicate_or_cross_listing:recent_30d": 6,
-      "review_duplicate_or_cross_listing:recent_7d": 8,
+      "review_duplicate_or_cross_listing:recent_7d": 9,
       "review_duplicate_or_cross_listing:recent_90d": 4,
       "review_verified_rename_or_delisting:recent_30d": 1,
       "review_verified_rename_or_delisting:recent_7d": 3,
@@ -120,7 +120,7 @@
       "blocked_missing_source_scope_mapping:P2": 15,
       "blocked_out_of_scope_symbol_collision:P2": 33,
       "document_no_dataset_match:P3": 12,
-      "review_duplicate_or_cross_listing:P1": 26,
+      "review_duplicate_or_cross_listing:P1": 27,
       "review_verified_rename_or_delisting:P1": 5
     },
     "workflow_queue_scope_counts": {
@@ -129,7 +129,7 @@
       "blocked_missing_source_scope_mapping:unscoped_source_hint": 15,
       "blocked_out_of_scope_symbol_collision:global_symbol_collision_outside_source_scope": 33,
       "document_no_dataset_match:matches_within_source_scope": 12,
-      "review_duplicate_or_cross_listing:matches_within_source_scope": 26,
+      "review_duplicate_or_cross_listing:matches_within_source_scope": 27,
       "review_verified_rename_or_delisting:matches_within_source_scope": 5
     },
     "workflow_queue_match_status_counts": {
@@ -141,7 +141,7 @@
       "blocked_out_of_scope_symbol_collision:old_symbol_present_new_symbol_missing": 1,
       "blocked_out_of_scope_symbol_collision:symbol_present_only_outside_source_scope": 32,
       "document_no_dataset_match:no_matching_listing": 12,
-      "review_duplicate_or_cross_listing:old_and_new_symbols_present": 26,
+      "review_duplicate_or_cross_listing:old_and_new_symbols_present": 27,
       "review_verified_rename_or_delisting:old_symbol_present_new_symbol_missing": 5
     },
     "workflow_queue_source_hint_counts": {
@@ -161,7 +161,7 @@
         "US_LISTED": 7
       },
       "review_duplicate_or_cross_listing": {
-        "US_LISTED": 26
+        "US_LISTED": 27
       },
       "review_verified_rename_or_delisting": {
         "US_LISTED": 5
@@ -181,7 +181,7 @@
         "secondary_review": 12
       },
       "review_duplicate_or_cross_listing": {
-        "secondary_review": 26
+        "secondary_review": 27
       },
       "review_verified_rename_or_delisting": {
         "secondary_review": 5
@@ -208,7 +208,7 @@
       },
       "review_duplicate_or_cross_listing": {
         "feed_name_differs_from_scoped_listing_name": 1,
-        "feed_name_exactly_matches_scoped_listing_name": 6,
+        "feed_name_exactly_matches_scoped_listing_name": 7,
         "feed_name_partially_overlaps_scoped_listing_name": 19
       },
       "review_verified_rename_or_delisting": {
@@ -235,7 +235,7 @@
         "no_scoped_listing_key_match": 12
       },
       "review_duplicate_or_cross_listing": {
-        "old_and_new_scoped_listing_keys_present": 26
+        "old_and_new_scoped_listing_keys_present": 27
       },
       "review_verified_rename_or_delisting": {
         "old_scoped_listing_key_only": 5
@@ -255,7 +255,7 @@
         "document_no_dataset_match_without_canonical_action": 12
       },
       "review_duplicate_or_cross_listing": {
-        "resolve_duplicate_cross_listing_or_transition_before_any_symbol_change": 26
+        "resolve_duplicate_cross_listing_or_transition_before_any_symbol_change": 27
       },
       "review_verified_rename_or_delisting": {
         "verify_rename_or_delisting_with_official_venue_or_issuer_evidence": 5
@@ -267,7 +267,7 @@
         "review_priority": "P1",
         "recency_bucket": "recent_7d",
         "exchange_scope_status": "matches_within_source_scope",
-        "rows": 8,
+        "rows": 9,
         "review_strategy": "resolve_duplicate_cross_listing_or_transition_before_any_symbol_change",
         "evidence_required": "official_exchange_directory_plus_listing_key_review_to_distinguish_duplicate_cross_listing_or_transition",
         "recommended_next_source": "Official exchange directory records plus listing-key review for both symbols.",
@@ -542,33 +542,33 @@
       "audit_only_no_apply": 333,
       "blocked_until_exchange_scope_resolved": 48,
       "no_dataset_action_without_scope_mapping": 12,
-      "requires_official_venue_confirmation": 31
+      "requires_official_venue_confirmation": 32
     },
     "symbol_change_apply_readiness_counts": {
       "audit_only_no_canonical_change": 333,
-      "blocked_until_listing_keyed_official_symbol_change_evidence": 31,
+      "blocked_until_listing_keyed_official_symbol_change_evidence": 32,
       "blocked_until_source_exchange_scope_and_non_symbol_identity_evidence": 48,
       "document_or_ignore_until_scoped_official_dataset_match": 12
     },
     "verification_evidence_required_counts": {
       "audit_only_confirm_no_canonical_change_needed": 333,
-      "official_exchange_directory_plus_listing_key_review_to_distinguish_duplicate_cross_listing_or_transition": 26,
+      "official_exchange_directory_plus_listing_key_review_to_distinguish_duplicate_cross_listing_or_transition": 27,
       "official_exchange_notice_or_current_directory_showing_old_symbol_inactive_new_symbol_active_same_issuer": 5,
       "official_exchange_scope_and_non_symbol_identity_evidence_before_apply": 33,
       "official_exchange_scope_mapping_or_ignore_as_external_non_dataset_event": 12,
       "source_exchange_mapping_before_any_symbol_change_review": 15
     },
-    "time_sensitive_review_rows": 18,
+    "time_sensitive_review_rows": 19,
     "time_sensitive_workflow_queue_counts": {
-      "review_duplicate_or_cross_listing": 14,
+      "review_duplicate_or_cross_listing": 15,
       "review_verified_rename_or_delisting": 4
     },
     "time_sensitive_recency_counts": {
       "recent_30d": 7,
-      "recent_7d": 11
+      "recent_7d": 12
     },
     "time_sensitive_apply_readiness_counts": {
-      "blocked_until_listing_keyed_official_symbol_change_evidence": 18
+      "blocked_until_listing_keyed_official_symbol_change_evidence": 19
     },
     "top_time_sensitive_symbol_change_batches": [
       {
@@ -577,7 +577,7 @@
         "exchange_scope_status": "matches_within_source_scope",
         "match_status": "old_and_new_symbols_present",
         "listing_key_review_status": "old_and_new_scoped_listing_keys_present",
-        "rows": 8,
+        "rows": 9,
         "review_strategy": "resolve_duplicate_cross_listing_or_transition_before_any_symbol_change",
         "evidence_required": "official_exchange_directory_plus_listing_key_review_to_distinguish_duplicate_cross_listing_or_transition",
         "recommended_next_source": "Official exchange directory records plus listing-key review for both symbols.",
@@ -624,16 +624,30 @@
       "already_reflected_or_new_symbol_added_in_source_scope": 336,
       "do_not_apply_from_symbol_match_review_exchange_scope_first": 32,
       "ignore_or_map_exchange_scope_before_applying": 16,
-      "review_duplicate_or_cross_listing_state_in_source_scope": 31,
+      "review_duplicate_or_cross_listing_state_in_source_scope": 32,
       "review_possible_rename_or_delisting_in_source_scope": 9
     },
     "exchange_scope_status_counts": {
       "global_symbol_collision_outside_source_scope": 112,
-      "matches_within_source_scope": 297,
+      "matches_within_source_scope": 298,
       "unscoped_source_hint": 15
     }
   },
   "symbol_changes": [
+    {
+      "change_id": "1896e63ae687004c",
+      "effective_date": "2026-12-09",
+      "old_symbol": "OMEX",
+      "new_symbol": "AOMC",
+      "new_company_name": "Odyssey Marine Exploration Inc",
+      "source": "stockanalysis_symbol_changes",
+      "source_url": "https://stockanalysis.com/actions/changes/",
+      "new_symbol_url": "/stocks/aomc/",
+      "source_exchange_hint": "US_LISTED",
+      "source_confidence": "secondary_review",
+      "review_needed": "true",
+      "observed_at": "2026-12-11T23:22:09Z"
+    },
     {
       "change_id": "9aa1c7fd39505e03",
       "effective_date": "2026-12-08",
