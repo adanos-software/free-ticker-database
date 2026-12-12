@@ -1,6 +1,6 @@
 # ISIN Identity Collision Review Queue
 
-Generated: `2026-12-11T08:08:19Z`
+Generated: `2026-12-11T23:55:40Z`
 
 Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by distinct issuer names (a provable anomaly) and applies no ISIN, country, or name change without official listing-keyed evidence.
 
@@ -8,11 +8,11 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 
 | Metric | Value |
 | --- | ---: |
-| Collision groups | 119 |
-| Listings involved | 349 |
-| Ticker-collision groups | 29 |
+| Collision groups | 118 |
+| Listings involved | 345 |
+| Ticker-collision groups | 28 |
 | Open groups | 18 |
-| Closed same-issuer reviewed | 101 |
+| Closed same-issuer reviewed | 100 |
 | Direct identifier apply allowed rows | 0 |
 
 ## Decision Candidates
@@ -20,14 +20,14 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 | Decision candidate | Groups |
 | --- | ---: |
 | isin_shared_by_distinct_issuers | 90 |
-| ticker_collision_isin_misassignment_suspected | 29 |
+| ticker_collision_isin_misassignment_suspected | 28 |
 
 ## Next Review Batches
 
 | Decision candidate | Registered country | Groups |
 | --- | --- | ---: |
 | isin_shared_by_distinct_issuers | United States | 25 |
-| ticker_collision_isin_misassignment_suspected | United States | 13 |
+| ticker_collision_isin_misassignment_suspected | United States | 12 |
 | isin_shared_by_distinct_issuers | Singapore | 8 |
 | ticker_collision_isin_misassignment_suspected | Germany | 7 |
 | isin_shared_by_distinct_issuers | Germany | 6 |

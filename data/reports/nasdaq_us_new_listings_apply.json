@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generated_at": "2026-12-11T00:05:47Z",
+    "generated_at": "2026-12-11T23:52:57Z",
     "previous_reference_csv": "/tmp/reference-before-nasdaq-us.csv",
     "current_reference_csv": "data/masterfiles/reference.csv",
     "supplement_csv": "data/masterfiles/supplemental_listings.csv",
@@ -11,28 +11,27 @@
       "ETF",
       "Stock"
     ],
-    "new_supported_rows": 13,
-    "accepted_rows": 12,
-    "skipped_rows": 1,
+    "new_supported_rows": 17,
+    "accepted_rows": 17,
+    "skipped_rows": 0,
     "detected_symbol_changes": 0,
     "detected_venue_changes": 0,
     "review_override_files_rekeyed": [],
     "accepted_by_exchange": {
-      "BATS": 2,
-      "NASDAQ": 8,
-      "NYSE ARCA": 2
+      "BATS": 9,
+      "NASDAQ": 3,
+      "NYSE ARCA": 5
     },
     "accepted_by_target": {
-      "supplement": 12
+      "coverage_expansion": 4,
+      "supplement": 13
     },
-    "skipped_by_reason": {
-      "already_in_listings": 1
-    }
+    "skipped_by_reason": {}
   },
   "accepted": [
     {
-      "ticker": "QC",
-      "name": "Roundhill Quantum Computing ETF",
+      "ticker": "BITH",
+      "name": "3x Bitcoin ETF",
       "exchange": "BATS",
       "asset_type": "ETF",
       "sector": "",
@@ -46,8 +45,24 @@
       "apply_target": "supplement"
     },
     {
-      "ticker": "STSY",
-      "name": "iShares Systematic Treasury Active ETF",
+      "listing_key": "BATS::CAV",
+      "ticker": "CAV",
+      "exchange": "BATS",
+      "name": "VanEck California 0-5 Year Muni Ladder ETF",
+      "asset_type": "ETF",
+      "stock_sector": "",
+      "etf_category": "",
+      "country": "United States",
+      "country_code": "US",
+      "isin": "",
+      "aliases": "",
+      "source_key": "nasdaq_other_listed",
+      "source_url": "https://www.nasdaqtrader.com/dynamic/symdir/otherlisted.txt",
+      "apply_target": "coverage_expansion"
+    },
+    {
+      "ticker": "ETHK",
+      "name": "3x Ether ETF",
       "exchange": "BATS",
       "asset_type": "ETF",
       "sector": "",
@@ -61,8 +76,101 @@
       "apply_target": "supplement"
     },
     {
-      "ticker": "ACOR",
-      "name": "Allspring Large Cap Core Fund",
+      "listing_key": "BATS::GLDU",
+      "ticker": "GLDU",
+      "exchange": "BATS",
+      "name": "3x Gold ETF",
+      "asset_type": "ETF",
+      "stock_sector": "",
+      "etf_category": "",
+      "country": "United States",
+      "country_code": "US",
+      "isin": "",
+      "aliases": "",
+      "source_key": "nasdaq_other_listed",
+      "source_url": "https://www.nasdaqtrader.com/dynamic/symdir/otherlisted.txt",
+      "apply_target": "coverage_expansion"
+    },
+    {
+      "ticker": "NATX",
+      "name": "3x Natural Gas ETF",
+      "exchange": "BATS",
+      "asset_type": "ETF",
+      "sector": "",
+      "country": "United States",
+      "country_code": "US",
+      "isin": "",
+      "aliases": "",
+      "source_key": "nasdaq_other_listed",
+      "source_url": "https://www.nasdaqtrader.com/dynamic/symdir/otherlisted.txt",
+      "reference_scope": "exchange_directory",
+      "apply_target": "supplement"
+    },
+    {
+      "listing_key": "BATS::NYV",
+      "ticker": "NYV",
+      "exchange": "BATS",
+      "name": "VanEck New York 0-5 Year Muni Ladder ETF",
+      "asset_type": "ETF",
+      "stock_sector": "",
+      "etf_category": "",
+      "country": "United States",
+      "country_code": "US",
+      "isin": "",
+      "aliases": "",
+      "source_key": "nasdaq_other_listed",
+      "source_url": "https://www.nasdaqtrader.com/dynamic/symdir/otherlisted.txt",
+      "apply_target": "coverage_expansion"
+    },
+    {
+      "listing_key": "BATS::OILY",
+      "ticker": "OILY",
+      "exchange": "BATS",
+      "name": "3x Crude Oil ETF",
+      "asset_type": "ETF",
+      "stock_sector": "",
+      "etf_category": "",
+      "country": "United States",
+      "country_code": "US",
+      "isin": "",
+      "aliases": "",
+      "source_key": "nasdaq_other_listed",
+      "source_url": "https://www.nasdaqtrader.com/dynamic/symdir/otherlisted.txt",
+      "apply_target": "coverage_expansion"
+    },
+    {
+      "ticker": "PREI",
+      "name": "PGIM US Real Estate ETF",
+      "exchange": "BATS",
+      "asset_type": "ETF",
+      "sector": "",
+      "country": "United States",
+      "country_code": "US",
+      "isin": "",
+      "aliases": "",
+      "source_key": "nasdaq_other_listed",
+      "source_url": "https://www.nasdaqtrader.com/dynamic/symdir/otherlisted.txt",
+      "reference_scope": "exchange_directory",
+      "apply_target": "supplement"
+    },
+    {
+      "ticker": "SLVK",
+      "name": "3x Silver ETF",
+      "exchange": "BATS",
+      "asset_type": "ETF",
+      "sector": "",
+      "country": "United States",
+      "country_code": "US",
+      "isin": "",
+      "aliases": "",
+      "source_key": "nasdaq_other_listed",
+      "source_url": "https://www.nasdaqtrader.com/dynamic/symdir/otherlisted.txt",
+      "reference_scope": "exchange_directory",
+      "apply_target": "supplement"
+    },
+    {
+      "ticker": "DIRT",
+      "name": "Northern Trust Rare Earth & Critical Metals ETF",
       "exchange": "NASDAQ",
       "asset_type": "ETF",
       "sector": "",
@@ -76,13 +184,13 @@
       "apply_target": "supplement"
     },
     {
-      "ticker": "AOMC",
-      "name": "American Ocean Minerals Corporation - Common Stock",
+      "ticker": "GVAI",
+      "name": "Goodvision AI Holding Limited - Class A Ordinary shares",
       "exchange": "NASDAQ",
       "asset_type": "Stock",
       "sector": "",
-      "country": "United States",
-      "country_code": "US",
+      "country": "",
+      "country_code": "",
       "isin": "",
       "aliases": "",
       "source_key": "nasdaq_listed",
@@ -91,8 +199,8 @@
       "apply_target": "supplement"
     },
     {
-      "ticker": "APLG",
-      "name": "Allspring Premier Large Company Growth Fund",
+      "ticker": "GWTT",
+      "name": "Northern Trust US Gigawatt ETF",
       "exchange": "NASDAQ",
       "asset_type": "ETF",
       "sector": "",
@@ -106,83 +214,8 @@
       "apply_target": "supplement"
     },
     {
-      "ticker": "BWEM",
-      "name": "Brickworks Extended Market ETF",
-      "exchange": "NASDAQ",
-      "asset_type": "ETF",
-      "sector": "",
-      "country": "United States",
-      "country_code": "US",
-      "isin": "",
-      "aliases": "",
-      "source_key": "nasdaq_listed",
-      "source_url": "https://www.nasdaqtrader.com/dynamic/symdir/nasdaqlisted.txt",
-      "reference_scope": "exchange_directory",
-      "apply_target": "supplement"
-    },
-    {
-      "ticker": "DRTG",
-      "name": "WisdomTree Structured Gold Fund",
-      "exchange": "NASDAQ",
-      "asset_type": "ETF",
-      "sector": "",
-      "country": "United States",
-      "country_code": "US",
-      "isin": "",
-      "aliases": "",
-      "source_key": "nasdaq_listed",
-      "source_url": "https://www.nasdaqtrader.com/dynamic/symdir/nasdaqlisted.txt",
-      "reference_scope": "exchange_directory",
-      "apply_target": "supplement"
-    },
-    {
-      "ticker": "DRTU",
-      "name": "WisdomTree Unconstrained Defined Outcome Fund",
-      "exchange": "NASDAQ",
-      "asset_type": "ETF",
-      "sector": "",
-      "country": "United States",
-      "country_code": "US",
-      "isin": "",
-      "aliases": "",
-      "source_key": "nasdaq_listed",
-      "source_url": "https://www.nasdaqtrader.com/dynamic/symdir/nasdaqlisted.txt",
-      "reference_scope": "exchange_directory",
-      "apply_target": "supplement"
-    },
-    {
-      "ticker": "DRTW",
-      "name": "WisdomTree U.S. Core Defined Outcome Fund",
-      "exchange": "NASDAQ",
-      "asset_type": "ETF",
-      "sector": "",
-      "country": "United States",
-      "country_code": "US",
-      "isin": "",
-      "aliases": "",
-      "source_key": "nasdaq_listed",
-      "source_url": "https://www.nasdaqtrader.com/dynamic/symdir/nasdaqlisted.txt",
-      "reference_scope": "exchange_directory",
-      "apply_target": "supplement"
-    },
-    {
-      "ticker": "HWHY",
-      "name": "Hotchkis & Wiley High Yield Fund",
-      "exchange": "NASDAQ",
-      "asset_type": "ETF",
-      "sector": "",
-      "country": "United States",
-      "country_code": "US",
-      "isin": "",
-      "aliases": "",
-      "source_key": "nasdaq_listed",
-      "source_url": "https://www.nasdaqtrader.com/dynamic/symdir/nasdaqlisted.txt",
-      "reference_scope": "exchange_directory",
-      "apply_target": "supplement"
-    },
-    {
-      "ticker": "JHMC",
-      "name": "John Hancock Multi Asset Credit ETF",
+      "ticker": "CWEM",
+      "name": "Causeway Emerging Markets Equity ETF",
       "exchange": "NYSE ARCA",
       "asset_type": "ETF",
       "sector": "",
@@ -196,8 +229,53 @@
       "apply_target": "supplement"
     },
     {
-      "ticker": "WQLC",
-      "name": "Wermers Quantitative U.S. Large Cap ETF",
+      "ticker": "CWIE",
+      "name": "Causeway International Equity ETF",
+      "exchange": "NYSE ARCA",
+      "asset_type": "ETF",
+      "sector": "",
+      "country": "United States",
+      "country_code": "US",
+      "isin": "",
+      "aliases": "",
+      "source_key": "nasdaq_other_listed",
+      "source_url": "https://www.nasdaqtrader.com/dynamic/symdir/otherlisted.txt",
+      "reference_scope": "exchange_directory",
+      "apply_target": "supplement"
+    },
+    {
+      "ticker": "DWTS",
+      "name": "Medium-Term Senior Notes, Series N, REX 3x Inverse Crude Oil No K-1 ETNs linked to the MerQube WTI Crude Futures Enhanced Index due December 7, 2046",
+      "exchange": "NYSE ARCA",
+      "asset_type": "ETF",
+      "sector": "",
+      "country": "United States",
+      "country_code": "US",
+      "isin": "",
+      "aliases": "",
+      "source_key": "nasdaq_other_listed",
+      "source_url": "https://www.nasdaqtrader.com/dynamic/symdir/otherlisted.txt",
+      "reference_scope": "exchange_directory",
+      "apply_target": "supplement"
+    },
+    {
+      "ticker": "UWTU",
+      "name": "Medium-Term Senior Notes, Series N, REX 3x Long Crude Oil No K-1 ETNs linked to the MerQube WTI Crude Futures Enhanced Index due December 7, 2046",
+      "exchange": "NYSE ARCA",
+      "asset_type": "ETF",
+      "sector": "",
+      "country": "United States",
+      "country_code": "US",
+      "isin": "",
+      "aliases": "",
+      "source_key": "nasdaq_other_listed",
+      "source_url": "https://www.nasdaqtrader.com/dynamic/symdir/otherlisted.txt",
+      "reference_scope": "exchange_directory",
+      "apply_target": "supplement"
+    },
+    {
+      "ticker": "VUSM",
+      "name": "Vanguard U.S. Small-Mid Cap Active ETF",
       "exchange": "NYSE ARCA",
       "asset_type": "ETF",
       "sector": "",
@@ -211,14 +289,5 @@
       "apply_target": "supplement"
     }
   ],
-  "skipped": [
-    {
-      "ticker": "NACB",
-      "exchange": "NASDAQ",
-      "name": "National Capital Bancorp, Inc. - Common Stock",
-      "asset_type": "Stock",
-      "source_key": "nasdaq_listed",
-      "skip_reason": "already_in_listings"
-    }
-  ]
+  "skipped": []
 }
