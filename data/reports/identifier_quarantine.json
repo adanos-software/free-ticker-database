@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-11T08:07:40Z",
+  "generated_at": "2026-12-11T23:54:52Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
-  "conflict_count": 2069,
-  "decision_rows": 6795,
+  "conflict_count": 2066,
+  "decision_rows": 6786,
   "action_counts": {
-    "kept_listing_keyed_identifier": 1331,
-    "proposed_clear_conflicting_identifier": 1072,
-    "quarantined_unresolved_identifier": 4392
+    "kept_listing_keyed_identifier": 1328,
+    "proposed_clear_conflicting_identifier": 1071,
+    "quarantined_unresolved_identifier": 4387
   },
   "cleared_rows": 0,
-  "proposed_clear_rows": 1072,
-  "quarantined_rows": 4392,
-  "retained_rows": 1331,
+  "proposed_clear_rows": 1071,
+  "quarantined_rows": 4387,
+  "retained_rows": 1328,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
     {
@@ -30331,45 +30331,6 @@
       "retained_isin": "ID1000068703"
     },
     {
-      "conflict_id": "fac47461cb07641f2ce1",
-      "isin": "ID1000122807",
-      "listing_key": "FSX::ASJA",
-      "ticker": "ASJA",
-      "exchange": "FSX",
-      "name": "PT Astra International Tbk",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "ID1000122807"
-    },
-    {
-      "conflict_id": "fac47461cb07641f2ce1",
-      "isin": "ID1000122807",
-      "listing_key": "OTC::PTAIF",
-      "ticker": "PTAIF",
-      "exchange": "OTC",
-      "name": "PT Astra International Tbk",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "ID1000122807"
-    },
-    {
-      "conflict_id": "fac47461cb07641f2ce1",
-      "isin": "ID1000122807",
-      "listing_key": "XSTU::ASJA",
-      "ticker": "ASJA",
-      "exchange": "XSTU",
-      "name": "ASTRA INTERNATIONAL (ASJA.SG)",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "ID1000122807"
-    },
-    {
       "conflict_id": "b19751860c4a69f76024",
       "isin": "IE0000TZZ2B2",
       "listing_key": "LSE::RSPB",
@@ -42120,32 +42081,6 @@
       "reason": "The conflicting family lacks a full identity name, so destructive action is not justified.",
       "evidence_status": "official_exact_listing_match",
       "retained_isin": "IT0005445280"
-    },
-    {
-      "conflict_id": "7645f77a624b52194568",
-      "isin": "IT0005453235",
-      "listing_key": "Borsa Italiana::TIME",
-      "ticker": "TIME",
-      "exchange": "Borsa Italiana",
-      "name": "Compagnia dei Caraibi Spa",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "IT0005453235"
-    },
-    {
-      "conflict_id": "7645f77a624b52194568",
-      "isin": "IT0005453235",
-      "listing_key": "FSX::6R3",
-      "ticker": "6R3",
-      "exchange": "FSX",
-      "name": "COMPAGNIA D. C. S.P.A.",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "The listing identity is unresolved; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "IT0005453235"
     },
     {
       "conflict_id": "a045a3322f754bd284a5",
@@ -79092,58 +79027,6 @@
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
       "evidence_status": "conflicting_official_exact_matches",
       "retained_isin": "US69318G1067"
-    },
-    {
-      "conflict_id": "625154662be6a6c32fc8",
-      "isin": "US69331C1080",
-      "listing_key": "FSX::PCG",
-      "ticker": "PCG",
-      "exchange": "FSX",
-      "name": "PG&E Corporation",
-      "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "US69331C1080"
-    },
-    {
-      "conflict_id": "625154662be6a6c32fc8",
-      "isin": "US69331C1080",
-      "listing_key": "LSE::0QR3",
-      "ticker": "0QR3",
-      "exchange": "LSE",
-      "name": "PG&E Corp.",
-      "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "US69331C1080"
-    },
-    {
-      "conflict_id": "625154662be6a6c32fc8",
-      "isin": "US69331C1080",
-      "listing_key": "NYSE::PCG",
-      "ticker": "PCG",
-      "exchange": "NYSE",
-      "name": "Pacific Gas & Electric Co. Common Stock",
-      "asset_type": "Stock",
-      "action": "proposed_clear_conflicting_identifier",
-      "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "US69331C1080"
-    },
-    {
-      "conflict_id": "625154662be6a6c32fc8",
-      "isin": "US69331C1080",
-      "listing_key": "XETRA::PCG",
-      "ticker": "PCG",
-      "exchange": "XETRA",
-      "name": "PG + E CORP.",
-      "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "US69331C1080"
     },
     {
       "conflict_id": "a0b0a8a61d63316d733a",

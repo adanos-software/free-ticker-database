@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-11T08:08:19Z",
+    "generated_at": "2026-12-11T23:55:40Z",
     "policy": "ISIN identity collisions are reported for review only. No ISIN, country, name, or scope change is authorized without official listing-keyed evidence.",
     "source_files": {
       "listings_csv": "data/listings.csv",
@@ -520,62 +520,6 @@
       "review_gate": "Do not change, blank, or reassign any ISIN, country, or name until official listing-keyed identifier evidence (national numbering agency / issuer / exchange security master) confirms which listing holds the ISIN.",
       "review_queue": "manual_isin_identity_review",
       "shared_tickers": "NT4"
-    },
-    {
-      "_members": [
-        {
-          "asset_type": "Stock",
-          "country": "United States",
-          "country_code": "US",
-          "exchange": "FSX",
-          "listing_key": "FSX::PCG",
-          "name": "PG&E Corporation",
-          "ticker": "PCG"
-        },
-        {
-          "asset_type": "Stock",
-          "country": "United States",
-          "country_code": "US",
-          "exchange": "LSE",
-          "listing_key": "LSE::0QR3",
-          "name": "PG&E Corp.",
-          "ticker": "0QR3"
-        },
-        {
-          "asset_type": "Stock",
-          "country": "United States",
-          "country_code": "US",
-          "exchange": "NYSE",
-          "listing_key": "NYSE::PCG",
-          "name": "Pacific Gas & Electric Co. Common Stock",
-          "ticker": "PCG"
-        },
-        {
-          "asset_type": "Stock",
-          "country": "United States",
-          "country_code": "US",
-          "exchange": "XETRA",
-          "listing_key": "XETRA::PCG",
-          "name": "PG + E CORP.",
-          "ticker": "PCG"
-        }
-      ],
-      "closure_status": "closed_same_issuer_reviewed",
-      "cluster_count": "2",
-      "collision_signals": "name_clusters_disjoint;ticker_collision;registered_country_known",
-      "decision_candidate": "ticker_collision_isin_misassignment_suspected",
-      "isin": "US69331C1080",
-      "isin_valid": "true",
-      "listing_count": "4",
-      "listing_keys": "FSX::PCG|LSE::0QR3|NYSE::PCG|XETRA::PCG",
-      "member_exchanges": "FSX | LSE | NYSE | XETRA",
-      "member_names": "PG&E Corp. | Pacific Gas & Electric Co. Common Stock",
-      "member_tickers": "0QR3 | PCG",
-      "recommended_next_source": "Official national numbering agency (ISIN registry) or issuer/exchange security master keyed to the exact listing_key.",
-      "registered_country": "United States",
-      "review_gate": "Do not change, blank, or reassign any ISIN, country, or name until official listing-keyed identifier evidence (national numbering agency / issuer / exchange security master) confirms which listing holds the ISIN.",
-      "review_queue": "manual_isin_identity_review",
-      "shared_tickers": "PCG"
     },
     {
       "_members": [
@@ -5534,18 +5478,18 @@
     "advisory_policy": {
       "direct_identifier_apply_allowed_rows": 0,
       "identity_change_authorized": false,
-      "review_required_groups": 119,
+      "review_required_groups": 118,
       "source_gate": "ISIN identity collision rows are advisory only; apply no ISIN, country, name, scope, merge, or dedupe change without listing-keyed official identifier evidence and reviewer approval."
     },
-    "closed_groups": 101,
-    "collision_groups": 119,
+    "closed_groups": 100,
+    "collision_groups": 118,
     "decision_candidate_totals": {
       "isin_shared_by_distinct_issuers": 90,
-      "ticker_collision_isin_misassignment_suspected": 29
+      "ticker_collision_isin_misassignment_suspected": 28
     },
     "direct_identifier_apply_allowed_rows": 0,
-    "generated_at": "2026-12-11T08:08:19Z",
-    "listings_involved": 349,
+    "generated_at": "2026-12-11T23:55:40Z",
+    "listings_involved": 345,
     "next_review_batches": [
       {
         "collision_groups": 25,
@@ -5553,7 +5497,7 @@
         "registered_country": "United States"
       },
       {
-        "collision_groups": 13,
+        "collision_groups": 12,
         "decision_candidate": "ticker_collision_isin_misassignment_suspected",
         "registered_country": "United States"
       },
@@ -5729,9 +5673,9 @@
       "Sweden": 6,
       "Switzerland": 4,
       "United Kingdom": 2,
-      "United States": 38,
+      "United States": 37,
       "unknown": 2
     },
-    "ticker_collision_groups": 29
+    "ticker_collision_groups": 28
   }
 }
