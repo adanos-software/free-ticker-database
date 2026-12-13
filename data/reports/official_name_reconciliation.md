@@ -1,6 +1,6 @@
 # Official name reconciliation
 
-Generated: `2026-12-13T20:58:28Z`
+Generated: `2026-12-13T21:31:19Z`
 
 Names are changed only when active official evidence matches the exact listing key, asset type and current valid ISIN, and all official names form one coherent identity.
 
