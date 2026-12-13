@@ -1,29 +1,29 @@
 {
   "summary": {
-    "generated_at": "2026-12-04T15:05:14Z",
-    "rows": 89,
-    "open_review_rows": 71,
+    "generated_at": "2026-12-13T21:33:28Z",
+    "rows": 92,
+    "open_review_rows": 74,
     "closed_no_data_change_rows": 18,
     "open_review_source_presence_totals": {
-      "absent_from_all_b3_masterfile_sources": 71
+      "absent_from_all_b3_masterfile_sources": 74
     },
     "open_review_resolution_queue_totals": {
-      "absent_from_all_b3_sources_fund_or_receipt_source_gap": 34,
+      "absent_from_all_b3_sources_fund_or_receipt_source_gap": 37,
       "absent_from_all_b3_sources_local_share_source_gap": 37
     },
     "open_review_next_source_totals": {
       "Current B3 exchange directory, B3 issuer page, CVM filing, or issuer investor-relations listing evidence.": 37,
-      "Current B3 fund/ETF/BDR source, issuer/sponsor page, prospectus, or official product registry.": 34
+      "Current B3 fund/ETF/BDR source, issuer/sponsor page, prospectus, or official product registry.": 37
     },
     "open_review_evidence_path_totals": {
       "current_b3_exchange_directory_or_cvm_issuer_listing_evidence": 37,
-      "current_b3_product_registry_or_issuer_sponsor_evidence": 34
+      "current_b3_product_registry_or_issuer_sponsor_evidence": 37
     },
     "source_gap_resolution_gate_totals": {
       "close_directory_gap_only_after_scope_or_parser_review": 16,
       "close_directory_gap_only_keep_identifier_and_category_unchanged": 2,
       "do_not_delete_or_rename_until_current_b3_cvm_or_issuer_listing_evidence_is_reviewed": 37,
-      "do_not_delete_or_rename_until_current_product_registry_or_issuer_sponsor_evidence_is_reviewed": 34
+      "do_not_delete_or_rename_until_current_product_registry_or_issuer_sponsor_evidence_is_reviewed": 37
     },
     "top_open_b3_masterfile_review_rows": [
       {
@@ -403,16 +403,16 @@
       }
     ],
     "source_presence_totals": {
-      "absent_from_all_b3_masterfile_sources": 71,
+      "absent_from_all_b3_masterfile_sources": 74,
       "present_only_in_non_exchange_directory_source": 18
     },
     "b3_gap_category_totals": {
       "bdr_or_foreign_receipt": 4,
       "local_share_line": 37,
-      "unit_or_fund_line": 48
+      "unit_or_fund_line": 51
     },
     "asset_type_totals": {
-      "ETF": 52,
+      "ETF": 55,
       "Stock": 37
     },
     "candidate_source_totals": {
@@ -422,29 +422,29 @@
     "candidate_sector_present_rows": 16,
     "candidate_isin_present_rows": 0,
     "candidate_category_review_decision_totals": {
-      "no_official_candidate_category": 73,
+      "no_official_candidate_category": 76,
       "official_candidate_category_already_reflected": 16
     },
     "official_subset_review_decision_totals": {
-      "not_official_subset_source_gap": 71,
+      "not_official_subset_source_gap": 74,
       "official_subset_bdr_without_category_no_data_change": 2,
       "official_subset_category_already_reflected_no_data_change": 16
     },
     "official_subset_closure_eligibility_totals": {
-      "blocked_until_current_official_active_source_evidence": 71,
+      "blocked_until_current_official_active_source_evidence": 74,
       "closure_ready_official_subset_bdr_without_category_source_gap": 2,
       "closure_ready_official_subset_category_already_reflected": 16
     },
     "official_subset_closure_ready_rows": 18,
     "b3_resolution_queue_totals": {
-      "absent_from_all_b3_sources_fund_or_receipt_source_gap": 34,
+      "absent_from_all_b3_sources_fund_or_receipt_source_gap": 37,
       "absent_from_all_b3_sources_local_share_source_gap": 37,
       "official_bdr_subset_without_category_source_gap_closed": 2,
       "official_subset_category_already_reflected_scope_review": 16
     },
     "b3_resolution_queue_asset_type_totals": {
       "absent_from_all_b3_sources_fund_or_receipt_source_gap": {
-        "ETF": 34
+        "ETF": 37
       },
       "absent_from_all_b3_sources_local_share_source_gap": {
         "Stock": 37
@@ -459,7 +459,7 @@
     "b3_resolution_queue_gap_category_totals": {
       "absent_from_all_b3_sources_fund_or_receipt_source_gap": {
         "bdr_or_foreign_receipt": 2,
-        "unit_or_fund_line": 32
+        "unit_or_fund_line": 35
       },
       "absent_from_all_b3_sources_local_share_source_gap": {
         "local_share_line": 37
@@ -474,15 +474,15 @@
     "candidate_category_mismatch_rows": 0,
     "candidate_category_mismatch_examples": [],
     "coverage_snapshot": {
-      "dataset_rows": 1598,
-      "active_exchange_directory_rows": 1998,
-      "all_b3_masterfile_rows": 2555,
-      "active_directory_matched_dataset_rows": 1509,
-      "active_directory_missing_dataset_rows": 89,
-      "active_directory_match_rate": 94.43,
-      "official_any_source_matched_dataset_rows": 1527,
-      "official_any_source_missing_dataset_rows": 71,
-      "official_any_source_match_rate": 95.56,
+      "dataset_rows": 1604,
+      "active_exchange_directory_rows": 2000,
+      "all_b3_masterfile_rows": 2557,
+      "active_directory_matched_dataset_rows": 1512,
+      "active_directory_missing_dataset_rows": 92,
+      "active_directory_match_rate": 94.26,
+      "official_any_source_matched_dataset_rows": 1530,
+      "official_any_source_missing_dataset_rows": 74,
+      "official_any_source_match_rate": 95.39,
       "active_exchange_directory_source_keys": [
         "b3_instruments_equities"
       ],
@@ -490,52 +490,52 @@
         "b3_bdr_etfs",
         "b3_listed_etfs"
       ],
-      "active_directory_gap_rows": 89,
+      "active_directory_gap_rows": 92,
       "official_non_directory_gap_rows": 18,
-      "absent_from_all_b3_source_gap_rows": 71,
+      "absent_from_all_b3_source_gap_rows": 74,
       "diagnosis": "Active B3 exchange-directory coverage is measured against b3_instruments_equities; rows found only in official ETF/BDR subset sources remain parser/scope review cases, and rows absent from all B3 sources remain source gaps."
     },
     "coverage_diagnosis": {
       "status": "active_directory_coverage_has_official_subset_parser_or_scope_gap",
-      "dataset_rows": 1598,
-      "active_directory_match_rate": 94.43,
-      "active_directory_missing_dataset_rows": 89,
-      "open_review_rows": 71,
+      "dataset_rows": 1604,
+      "active_directory_match_rate": 94.26,
+      "active_directory_missing_dataset_rows": 92,
+      "open_review_rows": 74,
       "closed_no_data_change_rows": 18,
       "official_non_directory_gap_rows": 18,
-      "absent_from_all_b3_source_gap_rows": 71,
+      "absent_from_all_b3_source_gap_rows": 74,
       "official_subset_candidate_isin_rows": 0,
       "official_subset_candidate_sector_rows": 16,
       "rows_requiring_parser_or_scope_review": 0,
-      "rows_requiring_external_active_evidence": 71,
+      "rows_requiring_external_active_evidence": 74,
       "data_change_authorized": false,
       "root_cause": "Residual B3 coverage gaps split between official B3 subset rows outside the active exchange-directory parser scope and listings absent from all current B3 masterfile sources.",
       "source_gate": "No B3 ISIN, sector, category, name, symbol, or scope change is authorized until the exact listing-keyed official source evidence and apply gate are reviewed."
     },
     "residual_decision_totals": {
-      "accepted_source_gap_not_in_any_current_b3_masterfile_source": 71,
+      "accepted_source_gap_not_in_any_current_b3_masterfile_source": 74,
       "official_b3_non_directory_source_requires_scope_or_parser_review": 18
     },
     "review_bucket_totals": {
-      "missing_from_all_b3_masterfile_sources_source_gap": 71,
+      "missing_from_all_b3_masterfile_sources_source_gap": 74,
       "official_b3_non_directory_source_review": 18
     },
     "review_priority_totals": {
       "P2": 18,
-      "P3": 71
+      "P3": 74
     },
     "review_strategy_totals": {
       "close_bdr_subset_gap_without_data_change_keep_category_source_gap": 2,
       "confirm_official_subset_scope_or_parser_gap_before_closing_directory_gap": 16,
-      "keep_fund_or_receipt_gap_until_current_official_b3_or_issuer_evidence": 34,
+      "keep_fund_or_receipt_gap_until_current_official_b3_or_issuer_evidence": 37,
       "keep_local_share_gap_until_current_official_b3_or_issuer_evidence": 37
     },
     "apply_eligibility_totals": {
       "review_scope_or_parser_before_any_data_change": 18,
-      "source_gap_keep_existing_dataset_row_until_official_active_source_evidence": 71
+      "source_gap_keep_existing_dataset_row_until_official_active_source_evidence": 74
     },
     "verification_evidence_required_totals": {
-      "new_current_b3_directory_or_official_issuer_exchange_evidence_for_exact_listing_key": 71,
+      "new_current_b3_directory_or_official_issuer_exchange_evidence_for_exact_listing_key": 74,
       "official_b3_source_row_plus_scope_decision_or_parser_fix_before_reclassifying_gap": 18
     },
     "top_b3_masterfile_gap_review_batches": [
@@ -559,7 +559,7 @@
         "asset_type": "ETF",
         "b3_gap_category": "unit_or_fund_line",
         "source_presence": "absent_from_all_b3_masterfile_sources",
-        "rows": 32,
+        "rows": 35,
         "review_strategy": "keep_fund_or_receipt_gap_until_current_official_b3_or_issuer_evidence",
         "verification_evidence_required": "new_current_b3_directory_or_official_issuer_exchange_evidence_for_exact_listing_key",
         "b3_source_gap_evidence_path": "current_b3_product_registry_or_issuer_sponsor_evidence",
@@ -631,7 +631,7 @@
         "asset_type": "ETF",
         "b3_gap_category": "unit_or_fund_line",
         "source_presence": "absent_from_all_b3_masterfile_sources",
-        "rows": 32,
+        "rows": 35,
         "review_strategy": "keep_fund_or_receipt_gap_until_current_official_b3_or_issuer_evidence",
         "verification_evidence_required": "new_current_b3_directory_or_official_issuer_exchange_evidence_for_exact_listing_key",
         "b3_source_gap_evidence_path": "current_b3_product_registry_or_issuer_sponsor_evidence",
@@ -3532,6 +3532,41 @@
       "review_gate_context": "b3_resolution_queue=absent_from_all_b3_sources_fund_or_receipt_source_gap;residual_decision=accepted_source_gap_not_in_any_current_b3_masterfile_source;review_bucket=missing_from_all_b3_masterfile_sources_source_gap;official_subset_review_decision=not_official_subset_source_gap;official_subset_closure_eligibility=blocked_until_current_official_active_source_evidence;apply_eligibility=source_gap_keep_existing_dataset_row_until_official_active_source_evidence;verification_evidence_required=new_current_b3_directory_or_official_issuer_exchange_evidence_for_exact_listing_key"
     },
     {
+      "listing_key": "B3::RBRR11",
+      "ticker": "RBRR11",
+      "exchange": "B3",
+      "asset_type": "ETF",
+      "name": "FDO INV IMOB - FII RBR RENDIMENTO HIGH GRADE",
+      "current_etf_category": "Fixed Income",
+      "b3_gap_category": "unit_or_fund_line",
+      "source_presence": "absent_from_all_b3_masterfile_sources",
+      "candidate_sources": "",
+      "candidate_source_urls": "",
+      "candidate_names": "",
+      "candidate_asset_types": "",
+      "candidate_isins": "",
+      "candidate_sectors": "",
+      "candidate_category_review_decision": "no_official_candidate_category",
+      "official_subset_review_decision": "not_official_subset_source_gap",
+      "official_subset_closure_eligibility": "blocked_until_current_official_active_source_evidence",
+      "active_exchange_directory_match": "false",
+      "any_official_b3_source_match": "false",
+      "b3_resolution_queue": "absent_from_all_b3_sources_fund_or_receipt_source_gap",
+      "residual_decision": "accepted_source_gap_not_in_any_current_b3_masterfile_source",
+      "review_bucket": "missing_from_all_b3_masterfile_sources_source_gap",
+      "review_priority": "P3",
+      "review_strategy": "keep_fund_or_receipt_gap_until_current_official_b3_or_issuer_evidence",
+      "apply_eligibility": "source_gap_keep_existing_dataset_row_until_official_active_source_evidence",
+      "verification_evidence_required": "new_current_b3_directory_or_official_issuer_exchange_evidence_for_exact_listing_key",
+      "b3_source_gap_evidence_path": "current_b3_product_registry_or_issuer_sponsor_evidence",
+      "source_gap_resolution_gate": "do_not_delete_or_rename_until_current_product_registry_or_issuer_sponsor_evidence_is_reviewed",
+      "recommended_next_source": "Current B3 fund/ETF/BDR source, issuer/sponsor page, prospectus, or official product registry.",
+      "source_gate": "Keep row as source gap until current official product evidence proves active fund, ETF, BDR, or receipt listing.",
+      "b3_listing_context": "listing_key=B3::RBRR11;ticker=RBRR11;asset_type=ETF;b3_gap_category=unit_or_fund_line;current_etf_category=Fixed Income",
+      "official_candidate_context": "source_presence=absent_from_all_b3_masterfile_sources;candidate_sources=none;candidate_isins_present=false;candidate_sectors_present=false;active_exchange_directory_match=false;any_official_b3_source_match=false",
+      "review_gate_context": "b3_resolution_queue=absent_from_all_b3_sources_fund_or_receipt_source_gap;residual_decision=accepted_source_gap_not_in_any_current_b3_masterfile_source;review_bucket=missing_from_all_b3_masterfile_sources_source_gap;official_subset_review_decision=not_official_subset_source_gap;official_subset_closure_eligibility=blocked_until_current_official_active_source_evidence;apply_eligibility=source_gap_keep_existing_dataset_row_until_official_active_source_evidence;verification_evidence_required=new_current_b3_directory_or_official_issuer_exchange_evidence_for_exact_listing_key"
+    },
+    {
       "listing_key": "B3::RELG11",
       "ticker": "RELG11",
       "exchange": "B3",
@@ -3563,6 +3598,41 @@
       "recommended_next_source": "Current B3 fund/ETF/BDR source, issuer/sponsor page, prospectus, or official product registry.",
       "source_gate": "Keep row as source gap until current official product evidence proves active fund, ETF, BDR, or receipt listing.",
       "b3_listing_context": "listing_key=B3::RELG11;ticker=RELG11;asset_type=ETF;b3_gap_category=unit_or_fund_line;current_etf_category=Real Estate",
+      "official_candidate_context": "source_presence=absent_from_all_b3_masterfile_sources;candidate_sources=none;candidate_isins_present=false;candidate_sectors_present=false;active_exchange_directory_match=false;any_official_b3_source_match=false",
+      "review_gate_context": "b3_resolution_queue=absent_from_all_b3_sources_fund_or_receipt_source_gap;residual_decision=accepted_source_gap_not_in_any_current_b3_masterfile_source;review_bucket=missing_from_all_b3_masterfile_sources_source_gap;official_subset_review_decision=not_official_subset_source_gap;official_subset_closure_eligibility=blocked_until_current_official_active_source_evidence;apply_eligibility=source_gap_keep_existing_dataset_row_until_official_active_source_evidence;verification_evidence_required=new_current_b3_directory_or_official_issuer_exchange_evidence_for_exact_listing_key"
+    },
+    {
+      "listing_key": "B3::RPRI11",
+      "ticker": "RPRI11",
+      "exchange": "B3",
+      "asset_type": "ETF",
+      "name": "RBR PREMIUM RECEBÍVEIS IMOBILIÁRIOS FII RESP LIM",
+      "current_etf_category": "Real Estate",
+      "b3_gap_category": "unit_or_fund_line",
+      "source_presence": "absent_from_all_b3_masterfile_sources",
+      "candidate_sources": "",
+      "candidate_source_urls": "",
+      "candidate_names": "",
+      "candidate_asset_types": "",
+      "candidate_isins": "",
+      "candidate_sectors": "",
+      "candidate_category_review_decision": "no_official_candidate_category",
+      "official_subset_review_decision": "not_official_subset_source_gap",
+      "official_subset_closure_eligibility": "blocked_until_current_official_active_source_evidence",
+      "active_exchange_directory_match": "false",
+      "any_official_b3_source_match": "false",
+      "b3_resolution_queue": "absent_from_all_b3_sources_fund_or_receipt_source_gap",
+      "residual_decision": "accepted_source_gap_not_in_any_current_b3_masterfile_source",
+      "review_bucket": "missing_from_all_b3_masterfile_sources_source_gap",
+      "review_priority": "P3",
+      "review_strategy": "keep_fund_or_receipt_gap_until_current_official_b3_or_issuer_evidence",
+      "apply_eligibility": "source_gap_keep_existing_dataset_row_until_official_active_source_evidence",
+      "verification_evidence_required": "new_current_b3_directory_or_official_issuer_exchange_evidence_for_exact_listing_key",
+      "b3_source_gap_evidence_path": "current_b3_product_registry_or_issuer_sponsor_evidence",
+      "source_gap_resolution_gate": "do_not_delete_or_rename_until_current_product_registry_or_issuer_sponsor_evidence_is_reviewed",
+      "recommended_next_source": "Current B3 fund/ETF/BDR source, issuer/sponsor page, prospectus, or official product registry.",
+      "source_gate": "Keep row as source gap until current official product evidence proves active fund, ETF, BDR, or receipt listing.",
+      "b3_listing_context": "listing_key=B3::RPRI11;ticker=RPRI11;asset_type=ETF;b3_gap_category=unit_or_fund_line;current_etf_category=Real Estate",
       "official_candidate_context": "source_presence=absent_from_all_b3_masterfile_sources;candidate_sources=none;candidate_isins_present=false;candidate_sectors_present=false;active_exchange_directory_match=false;any_official_b3_source_match=false",
       "review_gate_context": "b3_resolution_queue=absent_from_all_b3_sources_fund_or_receipt_source_gap;residual_decision=accepted_source_gap_not_in_any_current_b3_masterfile_source;review_bucket=missing_from_all_b3_masterfile_sources_source_gap;official_subset_review_decision=not_official_subset_source_gap;official_subset_closure_eligibility=blocked_until_current_official_active_source_evidence;apply_eligibility=source_gap_keep_existing_dataset_row_until_official_active_source_evidence;verification_evidence_required=new_current_b3_directory_or_official_issuer_exchange_evidence_for_exact_listing_key"
     },
@@ -3773,6 +3843,41 @@
       "recommended_next_source": "Current B3 fund/ETF/BDR source, issuer/sponsor page, prospectus, or official product registry.",
       "source_gate": "Keep row as source gap until current official product evidence proves active fund, ETF, BDR, or receipt listing.",
       "b3_listing_context": "listing_key=B3::USAL11;ticker=USAL11;asset_type=ETF;b3_gap_category=unit_or_fund_line;current_etf_category=Equity",
+      "official_candidate_context": "source_presence=absent_from_all_b3_masterfile_sources;candidate_sources=none;candidate_isins_present=false;candidate_sectors_present=false;active_exchange_directory_match=false;any_official_b3_source_match=false",
+      "review_gate_context": "b3_resolution_queue=absent_from_all_b3_sources_fund_or_receipt_source_gap;residual_decision=accepted_source_gap_not_in_any_current_b3_masterfile_source;review_bucket=missing_from_all_b3_masterfile_sources_source_gap;official_subset_review_decision=not_official_subset_source_gap;official_subset_closure_eligibility=blocked_until_current_official_active_source_evidence;apply_eligibility=source_gap_keep_existing_dataset_row_until_official_active_source_evidence;verification_evidence_required=new_current_b3_directory_or_official_issuer_exchange_evidence_for_exact_listing_key"
+    },
+    {
+      "listing_key": "B3::VCJR11",
+      "ticker": "VCJR11",
+      "exchange": "B3",
+      "asset_type": "ETF",
+      "name": "VECTIS JUROS REAL FII RESP LIM",
+      "current_etf_category": "Real Estate",
+      "b3_gap_category": "unit_or_fund_line",
+      "source_presence": "absent_from_all_b3_masterfile_sources",
+      "candidate_sources": "",
+      "candidate_source_urls": "",
+      "candidate_names": "",
+      "candidate_asset_types": "",
+      "candidate_isins": "",
+      "candidate_sectors": "",
+      "candidate_category_review_decision": "no_official_candidate_category",
+      "official_subset_review_decision": "not_official_subset_source_gap",
+      "official_subset_closure_eligibility": "blocked_until_current_official_active_source_evidence",
+      "active_exchange_directory_match": "false",
+      "any_official_b3_source_match": "false",
+      "b3_resolution_queue": "absent_from_all_b3_sources_fund_or_receipt_source_gap",
+      "residual_decision": "accepted_source_gap_not_in_any_current_b3_masterfile_source",
+      "review_bucket": "missing_from_all_b3_masterfile_sources_source_gap",
+      "review_priority": "P3",
+      "review_strategy": "keep_fund_or_receipt_gap_until_current_official_b3_or_issuer_evidence",
+      "apply_eligibility": "source_gap_keep_existing_dataset_row_until_official_active_source_evidence",
+      "verification_evidence_required": "new_current_b3_directory_or_official_issuer_exchange_evidence_for_exact_listing_key",
+      "b3_source_gap_evidence_path": "current_b3_product_registry_or_issuer_sponsor_evidence",
+      "source_gap_resolution_gate": "do_not_delete_or_rename_until_current_product_registry_or_issuer_sponsor_evidence_is_reviewed",
+      "recommended_next_source": "Current B3 fund/ETF/BDR source, issuer/sponsor page, prospectus, or official product registry.",
+      "source_gate": "Keep row as source gap until current official product evidence proves active fund, ETF, BDR, or receipt listing.",
+      "b3_listing_context": "listing_key=B3::VCJR11;ticker=VCJR11;asset_type=ETF;b3_gap_category=unit_or_fund_line;current_etf_category=Real Estate",
       "official_candidate_context": "source_presence=absent_from_all_b3_masterfile_sources;candidate_sources=none;candidate_isins_present=false;candidate_sectors_present=false;active_exchange_directory_match=false;any_official_b3_source_match=false",
       "review_gate_context": "b3_resolution_queue=absent_from_all_b3_sources_fund_or_receipt_source_gap;residual_decision=accepted_source_gap_not_in_any_current_b3_masterfile_source;review_bucket=missing_from_all_b3_masterfile_sources_source_gap;official_subset_review_decision=not_official_subset_source_gap;official_subset_closure_eligibility=blocked_until_current_official_active_source_evidence;apply_eligibility=source_gap_keep_existing_dataset_row_until_official_active_source_evidence;verification_evidence_required=new_current_b3_directory_or_official_issuer_exchange_evidence_for_exact_listing_key"
     }

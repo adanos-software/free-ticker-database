@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-04T15:08:44Z",
+    "generated_at": "2026-12-13T21:53:44Z",
     "policy": "Acceptance summary only. It does not replace pytest or command execution output.",
     "source_reports": {
       "validation_report": "data/reports/validation_report.json",
@@ -256,25 +256,25 @@
     },
     "release_metadata_consistency": {
       "passed": true,
-      "version": "3.43.6",
+      "version": "3.43.7",
       "version_valid": true,
       "changelog_has_version": true,
-      "changelog_section_pattern": "^##\\s+\\[3\\.43\\.6\\]\\s+-\\s+\\d{4}-\\d{2}-\\d{2}\\s*$"
+      "changelog_section_pattern": "^##\\s+\\[3\\.43\\.7\\]\\s+-\\s+\\d{4}-\\d{2}-\\d{2}\\s*$"
     },
     "release_source_report_integrity": {
       "passed": true,
-      "release_generated_at": "2026-12-04T15:08:44Z",
+      "release_generated_at": "2026-12-13T21:53:44Z",
       "release_generated_at_invalid": false,
       "checked": {
         "validation_report": {
           "path": "data/reports/validation_report.json",
           "exists": true,
-          "generated_at": "2026-12-04T15:00:09Z"
+          "generated_at": "2026-12-13T21:51:42Z"
         },
         "entry_quality_gate": {
           "path": "data/reports/entry_quality_gate.json",
           "exists": true,
-          "generated_at": "2026-12-04T15:08:39Z"
+          "generated_at": "2026-12-13T21:46:11Z"
         },
         "improvement_baseline": {
           "path": "data/reports/improvement_baseline.json",
@@ -289,17 +289,17 @@
         "improvement_campaigns": {
           "path": "data/reports/improvement_campaigns.json",
           "exists": true,
-          "generated_at": "2026-12-04T15:05:15Z"
+          "generated_at": "2026-12-13T21:52:21Z"
         },
         "completion_backlog": {
           "path": "data/reports/completion_backlog.json",
           "exists": true,
-          "generated_at": "2026-12-04T14:52:07Z"
+          "generated_at": "2026-12-13T21:33:14Z"
         },
         "source_inventory_gap": {
           "path": "data/reports/source_inventory_gap.json",
           "exists": true,
-          "generated_at": "2026-12-04T14:52:03Z"
+          "generated_at": "2026-12-13T21:33:11Z"
         },
         "tse_sector_backfill": {
           "path": "data/reports/tse_sector_backfill.json",
@@ -314,17 +314,17 @@
         "official_name_mismatch_backfill": {
           "path": "data/reports/official_name_mismatch_backfill.json",
           "exists": true,
-          "generated_at": "2026-12-02T02:08:29Z"
+          "generated_at": "2026-12-13T21:03:23Z"
         },
         "source_gap_classification": {
           "path": "data/reports/source_gap_classification.json",
           "exists": true,
-          "generated_at": "2026-12-04T14:52:06Z"
+          "generated_at": "2026-12-13T21:46:17Z"
         },
         "pending_renames_manual_review": {
           "path": "data/reports/pending_renames_manual_review.json",
           "exists": true,
-          "generated_at": "2026-11-30T20:24:10Z"
+          "generated_at": "2026-12-07T20:54:07Z"
         },
         "deepseek_review_summary": {
           "path": "data/reports/deepseek_review_summary.json",
@@ -359,7 +359,7 @@
         "isin_validation_report": {
           "path": "data/reports/isin_validation_report.json",
           "exists": true,
-          "generated_at": "2026-11-30T20:39:33Z"
+          "generated_at": "2026-12-07T18:24:20Z"
         },
         "twelvedata_all_batches_review_rollup": {
           "path": "data/reports/twelvedata_all_batches_review_rollup.json",
@@ -399,12 +399,12 @@
         "symbol_changes_review": {
           "path": "data/reports/symbol_changes_review.json",
           "exists": true,
-          "generated_at": "2026-12-02T03:17:45Z"
+          "generated_at": "2026-12-11T23:22:09Z"
         },
         "masterfile_vanished_delisting_review": {
           "path": "data/reports/masterfile_vanished_delisting_review.json",
           "exists": true,
-          "generated_at": "2026-12-02T02:04:54Z"
+          "generated_at": "2026-12-09T21:15:05Z"
         },
         "otc_name_mismatch_review": {
           "path": "data/reports/otc_name_mismatch_review.json",
@@ -434,7 +434,7 @@
         "isin_identity_collision_review_queue": {
           "path": "data/reports/isin_identity_collision_review_queue.json",
           "exists": true,
-          "generated_at": "2026-12-04T14:52:22Z"
+          "generated_at": "2026-12-13T21:46:11Z"
         },
         "isin_identity_issue449_review": {
           "path": "data/reports/isin_identity_issue449_review.json",
@@ -509,7 +509,7 @@
         "b3_masterfile_gap_review": {
           "path": "data/reports/b3_masterfile_gap_review.json",
           "exists": true,
-          "generated_at": "2026-12-04T15:05:14Z"
+          "generated_at": "2026-12-13T21:33:28Z"
         },
         "b3_core_scope_review_queue": {
           "path": "data/reports/b3_core_scope_review_queue.json",
@@ -554,7 +554,7 @@
         "official_full_recall_action_queue": {
           "path": "data/reports/official_full_recall_action_queue.json",
           "exists": true,
-          "generated_at": "2026-12-04T14:50:13Z"
+          "generated_at": "2026-12-13T21:45:57Z"
         },
         "adanos_alias_audit": {
           "path": "data/reports/adanos_alias_audit.json",
@@ -569,32 +569,32 @@
         "m3_correctness_campaigns": {
           "path": "data/reports/m3_correctness_campaigns.json",
           "exists": true,
-          "generated_at": "2026-12-04T15:08:40Z"
+          "generated_at": "2026-12-13T21:53:41Z"
         },
         "m3_sector_category_campaign": {
           "path": "data/reports/m3_sector_category_campaign.json",
           "exists": true,
-          "generated_at": "2026-12-04T15:08:40Z"
+          "generated_at": "2026-12-13T21:53:41Z"
         },
         "m3_name_freshness_campaign": {
           "path": "data/reports/m3_name_freshness_campaign.json",
           "exists": true,
-          "generated_at": "2026-12-04T15:08:40Z"
+          "generated_at": "2026-12-13T21:53:41Z"
         },
         "m3_identity_residual_campaign": {
           "path": "data/reports/m3_identity_residual_campaign.json",
           "exists": true,
-          "generated_at": "2026-12-04T15:08:40Z"
+          "generated_at": "2026-12-13T21:53:41Z"
         },
         "m3_non_equity_leakage_guard": {
           "path": "data/reports/m3_non_equity_leakage_guard.json",
           "exists": true,
-          "generated_at": "2026-12-04T15:08:40Z"
+          "generated_at": "2026-12-13T21:53:41Z"
         },
         "m3_correctness_audit": {
           "path": "data/reports/m3_correctness_audit.json",
           "exists": true,
-          "generated_at": "2026-12-04T15:08:40Z"
+          "generated_at": "2026-12-13T21:53:41Z"
         },
         "primary_isin_completeness": {
           "path": "data/reports/primary_isin_completeness.json",
@@ -693,16 +693,16 @@
     "isin_validation_residual_triage_gate": {
       "passed": true,
       "partial": false,
-      "mismatch_count": 131,
-      "no_data_count": 1611,
+      "mismatch_count": 130,
+      "no_data_count": 1566,
       "residual_triage": {
-        "mismatch_rows": 131,
-        "no_data_rows": 1611,
+        "mismatch_rows": 130,
+        "no_data_rows": 1566,
         "mismatch_triage_decision_totals": {
-          "review_required_openfigi_resolves_different_security": 131
+          "review_required_openfigi_resolves_different_security": 130
         },
         "no_data_triage_decision_totals": {
-          "provider_coverage_gap_openfigi_no_data": 1611
+          "provider_coverage_gap_openfigi_no_data": 1566
         },
         "remaining_unclassified_residuals": 0
       },
@@ -732,9 +732,9 @@
       "invalid_correctness_claims": {},
       "report_row_counts": {
         "m3_correctness_campaigns": 5,
-        "m3_sector_category_campaign": 7129,
-        "m3_name_freshness_campaign": 440,
-        "m3_identity_residual_campaign": 2692,
+        "m3_sector_category_campaign": 7100,
+        "m3_name_freshness_campaign": 448,
+        "m3_identity_residual_campaign": 2688,
         "m3_non_equity_leakage_guard": 30,
         "m3_correctness_audit": 4
       },
@@ -812,17 +812,17 @@
     },
     "entry_quality_command_report": {
       "passed": true,
-      "generated_at": "2026-12-04T15:08:39Z",
+      "generated_at": "2026-12-13T21:46:11Z",
       "missing_meta_keys": [],
       "missing_keys": [],
       "mismatched_counts": {},
       "command_report": {
-        "allowed_warn_count": 45,
+        "allowed_warn_count": 48,
         "passed": true,
         "quarantine_count": 0,
         "stale_allowlist_count": 0,
         "unexpected_warn_count": 0,
-        "warn_count": 45
+        "warn_count": 48
       },
       "expected_counts_from_validation": {
         "quarantine_count": 0,
@@ -889,34 +889,35 @@
       "missing_b3_diagnostic_keys": [],
       "b3_diagnostic_gaps": [],
       "b3_masterfile_diagnostics": {
-        "dataset_rows": 1598,
-        "active_exchange_directory_rows": 1998,
-        "matched_dataset_rows": 1509,
-        "missing_dataset_rows": 89,
-        "dataset_match_rate": 94.43,
-        "official_any_source_matched_dataset_rows": 1527,
-        "official_any_source_missing_dataset_rows": 71,
-        "official_any_source_match_rate": 95.56,
+        "dataset_rows": 1604,
+        "active_exchange_directory_rows": 2000,
+        "matched_dataset_rows": 1512,
+        "missing_dataset_rows": 92,
+        "dataset_match_rate": 94.26,
+        "official_any_source_matched_dataset_rows": 1530,
+        "official_any_source_missing_dataset_rows": 74,
+        "official_any_source_match_rate": 95.39,
         "missing_category_totals": {
           "bdr_or_foreign_receipt": 4,
           "local_share_line": 41,
           "other": 2,
-          "unit_or_fund_line": 42
+          "unit_or_fund_line": 45
         },
         "missing_source_presence_totals": {
-          "absent_from_all_b3_masterfile_sources": 71,
+          "absent_from_all_b3_masterfile_sources": 74,
           "present_only_in_non_exchange_directory_source": 18
         }
       },
       "source_freshness_status_totals": {
         "fresh": 3,
-        "stale": 67,
-        "old": 68
+        "old": 98,
+        "stale": 37
       },
       "source_age_bucket_totals": {
         "age_0_48h": 3,
-        "age_48_168h": 67,
-        "age_over_336h": 68
+        "age_over_336h": 82,
+        "age_48_168h": 37,
+        "age_168_336h": 16
       },
       "source_refresh_priority_totals": {
         "P4": 3,
@@ -975,11 +976,13 @@
           "age_0_48h": 3
         },
         "refresh_official_subset_before_gap_enrichment": {
-          "age_48_168h": 67,
-          "age_over_336h": 28
+          "age_over_336h": 44,
+          "age_48_168h": 37,
+          "age_168_336h": 14
         },
         "restore_or_replace_unavailable_source_before_data_fill": {
-          "age_over_336h": 40
+          "age_over_336h": 38,
+          "age_168_336h": 2
         }
       },
       "source_refresh_queue_review_strategy_totals": {
@@ -1162,7 +1165,7 @@
     },
     "source_gap_traceability": {
       "passed": true,
-      "rows": 7888,
+      "rows": 8058,
       "missing_summary_keys": [],
       "row_count_mismatch": {},
       "row_gaps": [],
@@ -1209,7 +1212,7 @@
       "source_file_mismatches": {},
       "unexpected_source_files": [],
       "policy_missing_markers": [],
-      "rows": 417,
+      "rows": 425,
       "missing_summary_keys": [],
       "row_count_mismatch": {},
       "row_gaps": [],
@@ -1477,10 +1480,10 @@
     },
     "isin_identity_collision_gate": {
       "passed": true,
-      "collision_groups": 120,
-      "items": 120,
-      "open_groups": 16,
-      "closed_groups": 104,
+      "collision_groups": 118,
+      "items": 118,
+      "open_groups": 18,
+      "closed_groups": 100,
       "advisory_gaps": [],
       "policy_missing_markers": [],
       "source_gate_missing_markers": [],
@@ -1681,10 +1684,10 @@
     },
     "b3_masterfile_gap_review_gate": {
       "passed": true,
-      "rows": 89,
-      "row_count": 89,
-      "open_review_rows": 71,
-      "open_review_row_count": 71,
+      "rows": 92,
+      "row_count": 92,
+      "open_review_rows": 74,
+      "open_review_row_count": 74,
       "closed_no_data_change_rows": 18,
       "closed_no_data_change_row_count": 18,
       "coverage_data_change_authorized": false,
@@ -2126,8 +2129,8 @@
       "passed": true,
       "batches": 10,
       "summary_next_review_batches": 10,
-      "summary_next_review_batch_rows": 33641,
-      "computed_next_review_batch_rows": 33641,
+      "summary_next_review_batch_rows": 33822,
+      "computed_next_review_batch_rows": 33822,
       "observed_campaign_keys_by_priority": {
         "1": "b3",
         "2": "otc",

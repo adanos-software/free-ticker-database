@@ -2,9 +2,42 @@
 
 ## [Unreleased]
 
+## [3.43.7] - 2026-12-13
+
+### Summary
+
+**Weekly patch of validation batches, UCITS ETF coverage expansion, rotations and listing refreshes, and reviewed corporate-action transitions.** Publishes the dual-source validation batches, ETF curation, official masterfile rotations, Nasdaq US listing supplements, symbol-change reviews, weekly reports, and reviewed data and tooling fixes merged since v3.43.6 (76 pull requests, #890–#981, excluding closed #963 and open draft #973; open #982 is not included). Listing rows went from **97,785** to **98,270** (**+523**, **−38**; 30 of the removals are ETFs, each with reviewed transition evidence). This remains a `merge` claim, not `stable` or `complete`: official-full contracts stay license-blocked, unresolved source gaps stay explicit, and automation does not remove or critically recode a listing without exact evidence.
+
 ### Added
 
-- GitHub Releases attach `data/core_listings.csv`, so `releases/latest/download/core_listings.csv` downloads the canonical CSV directly (adanos.com links it).
+- ETF curation added **407** reviewed ETF listings through `data/coverage_expansion_listings.csv`, each confirmed by the official venue list and the fund's justETF profile: **151** UCITS lines (42 funds new to TKDB; LSE 61, SIX 41, XETRA 38, Euronext Paris 10, Euronext Amsterdam 1) in #942, **112** (50 funds new to TKDB; LSE 36, SIX 34, Euronext Amsterdam 20, XETRA 16, Euronext Paris 6) in #954, and **144** (29 funds new to TKDB, 87 extra lines of 43 flagship funds; LSE 69, SIX 44, XETRA 14, Euronext Paris 9, Euronext Amsterdam 8) in #977. Alias tie guards on the new lines keep established different-ISIN holders' aliases.
+- Nasdaq US new-listing refreshes accepted **39** supported Stock/ETF rows (#932: 9 accepted, 3 skipped; #964: 1, `NYSE ARCA::GICP`; #975: 12, 1 skipped; #980: 17). #932 also removed delisted `NASDAQ::OMH`.
+- Official masterfile rotations added **75** listing rows net (#890: +29; #915: +20; #935: +4 / −2, moving `MYND` from NYSE MKT to NYSE; #938: none; #950: +2, `ADX::GBTC` and `HKEX::00977`; #962: +20).
+- Reviewed StockAnalysis Monday backfill wrote empty-field fills only: **11** ISINs, **9** stock sectors, and **9** ETF categories (#930).
+- GitHub Releases attach `data/core_listings.csv`, so `releases/latest/download/core_listings.csv` downloads the canonical CSV directly (adanos.com links it) (#968).
+
+### Changed
+
+- **40** scheduled stock-validation batches applied dual-source metadata fixes plus same-ISIN peer follow-ups: #901, #904, #905, #906, #907, #909, #910, #911, #912, #916, #917, #919, #920, #921, #922, #923, #924, #939, #941, #943, #944, #945, #946, #947, #948, #952, #953, #955, #956, #957, #958, #959, #965, #966, #967, #969, #970, #971, #976, #978. Summed per batch, they changed **388** `stock_sector`, **174** `name`, **97** `isin`, and **7** `country` values in `listings.csv`, and removed or added no listing rows.
+- ETF curation (#908, #918) cleaned **148** trademark-sign ETF names (129 in #908, 19 in #918) and fixed categories (6 Direxion categories in #908; `FFTY`/`BOUT` names and ISINs and `IFLN`/`RNMN` categories in #918).
+- **6** official masterfile rotations (#890, #915, #935, #938, #950, #962). Vanished directory rows stay classified for delisting review and are not deleted by the rotation. Directory diffs: #890 +83 new / 47 vanished, #915 +59 / 42, #935 +21 / 30, #938 +2 / 3, #950 +289 / 210, #962 +73 / 25.
+- Daily symbol-change refreshes accepted one rename, `NASDAQ::JBDI`→`NASDAQ::ZYMX` (#949); #913, #927, #960, #972, and #979 accepted none.
+- Weekly reports refreshed: drift and freshness (#925 and #934; drift detected, **0** feed renames pending apply), delisting candidates (#926: **296** candidates; #936: **293**), and OpenFIGI ISIN validation (#928: **64,404** validated, **62,708** match, **130** mismatches, **1,566** no-data; detection only).
+
+### Fixed
+
+- ETF curation removed **30** liquidated or stale US ETF rows through reviewed transition evidence: **14** in #908 and **16** in #918.
+- Reviewed corporate-action fixes: HKEX `01351` ISIN corrected to `KYG136931170` (#914); `NYSE::BIPC` delisting, `FNGR`/`SLE`/`IPXG` renames, and the `DPAY.V` share-class ISIN bridge, adding `NASDAQ::BFLR` (#929); restored `NYSE MKT::MYND` (#937); `AMS::HAL` now HAL Holding N.V. with ISIN `CWN3916K1077` after the HAL Trust termination, `ADX::GBTC` country set to United States by country override instead of an allowlist row (#951); `OTC::NACB` removed after its merger, successor `NASDAQ::NACB` (#974).
+- Stale allowlist rows removed: `NSE_IN::DHTL` (#940) and `BSE_IN::NOVARTIND` (#951).
+- `reference_reconciliation.json` size fix with a 95 MiB guard so the committed report stays under GitHub's file-size limit (#961).
+- `tickers.csv` regression from #977: five funds whose primary row had moved onto a coverage-expansion venue line whose symbol is held by a US title (`XETRA::BCFP`, `XETRA::WTI2`, `XETRA::NBTK`, `LSE::GOVU`, `XETRA::VGSD`) dropped out of the one-row-per-symbol compatibility export. Reviewed primary listing overrides restore their previous primary listings; the five rows are back in `tickers.csv` and the US symbol holders (`NASDAQ::QQQA`, `BATS::INTL`, `NYSE ARCA::SBIO`, `NYSE ARCA::GGOV`, `OTC::VSMD`) are unchanged (#981).
+- Release prep removed the stale `OTC::ACBM` row from `entry_quality_warn_allowlist.csv`: SEC again publishes ACRO BIOMEDICAL CO., LTD., the listing no longer raises `official_name_mismatch`, and the stale entry made `build_release_acceptance_report.py --fail-on-failure` fail.
+
+### Scope
+
+- This remains a `merge` claim, not `stable` or `complete`. Source licensing, `official_reference_gap` recall, and missing identifiers stay explicit. OpenFIGI mismatches, delisting candidates, and StockAnalysis backfill rows are review evidence, not automatic identifier or listing changes.
+- Not in this release: draft masterfile rotation review #973 was still open (draft, conflicting) when this section was written; its 12 AMS ETF listings are not included. Validation backlog PR #982 was still open and is not included. `IDX::LAPD` keeps the name Leyand International Tbk.; a rename in the IDX feed is not confirmed by two independent sources.
+- Snapshot versus v3.43.6, counted from `tickers.csv`, `listings.csv`, `aliases.csv`, and `entry_quality.json`: primary tickers 65,695 → **65,827** (+132; stocks 48,832 → 48,849, ETFs 16,863 → 16,978), listing rows 97,785 → **98,270** (+485; 523 added and 38 removed, of which 30 removed rows are ETFs and 8 are stocks), primary ISINs 64,390 → **64,505** (98.0%), sector/category values 65,001 → **65,081** (98.9%), aliases 129,759 → **130,009**, entry-quality warnings 45 → **48** (all allowlisted, 0 unexpected), source-gap rows 10,783 → **10,928**, and `official_reference_gap` rows 6,534 → **6,630**.
 
 ## [3.43.6] - 2026-12-04
 
