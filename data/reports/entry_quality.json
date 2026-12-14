@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "generated_at": "2026-12-13T21:46:10Z",
-    "rows": 98270,
+    "generated_at": "2026-12-14T08:26:40Z",
+    "rows": 98416,
     "csv_out": "data/reports/entry_quality.csv",
     "source_files": {
       "listings_csv": "data/listings.csv",
@@ -15,28 +15,28 @@
   "summary": {
     "status_counts": {
       "notice": 14,
-      "pass": 87280,
-      "source_gap": 10928,
+      "pass": 87283,
+      "source_gap": 11071,
       "warn": 48
     },
     "evidence_level_counts": {
       "identifier_enriched": 4594,
-      "official_reference": 88353,
-      "scoped_source_gap": 271,
+      "official_reference": 88486,
+      "scoped_source_gap": 284,
       "valid_isin": 5052
     },
     "severity_counts": {
       "high": 26,
       "low": 15,
       "medium": 23,
-      "source_gap": 11333
+      "source_gap": 11490
     },
     "issue_counts": {
-      "official_reference_gap": 6630,
+      "official_reference_gap": 6643,
       "venue_missing_official_source": 3287,
-      "expected_missing_primary_isin": 682,
-      "missing_stock_sector": 550,
-      "missing_etf_category": 184,
+      "expected_missing_primary_isin": 826,
+      "missing_stock_sector": 549,
+      "missing_etf_category": 185,
       "official_isin_mismatch": 25,
       "official_name_mismatch": 23,
       "low_company_name_overlap": 15,
@@ -58,6 +58,12 @@
         "exchange": "FSX",
         "source_gap": 543,
         "pass": 7600
+      },
+      {
+        "exchange": "TSX",
+        "pass": 2294,
+        "source_gap": 309,
+        "warn": 1
       },
       {
         "exchange": "NASDAQ",
@@ -94,12 +100,6 @@
         "exchange": "BVB",
         "source_gap": 192,
         "pass": 55
-      },
-      {
-        "exchange": "TSX",
-        "pass": 2292,
-        "source_gap": 165,
-        "warn": 1
       },
       {
         "exchange": "ASX",
@@ -146,8 +146,8 @@
       },
       {
         "exchange": "NSE_IN",
-        "pass": 3469,
-        "source_gap": 97
+        "pass": 3470,
+        "source_gap": 96
       },
       {
         "exchange": "TASE",
