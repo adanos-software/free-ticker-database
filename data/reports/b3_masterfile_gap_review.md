@@ -1,28 +1,28 @@
 # B3 Masterfile Gap Review
 
-Generated at: `2026-12-04T15:05:14Z`
+Generated at: `2026-12-13T21:33:28Z`
 
 This report tracks B3 listings absent from the active B3 exchange-directory source. It does not fill or delete data.
 
 ## Summary
 
-- Active-directory missing B3 listings: `89`
+- Active-directory missing B3 listings: `92`
 
 ## Coverage Snapshot
 
 | Metric | Value |
 |---|---:|
-| dataset_rows | 1598 |
-| active_exchange_directory_rows | 1998 |
-| all_b3_masterfile_rows | 2555 |
-| active_directory_matched_dataset_rows | 1509 |
-| active_directory_missing_dataset_rows | 89 |
-| active_directory_match_rate | 94.43 |
-| official_any_source_matched_dataset_rows | 1527 |
-| official_any_source_missing_dataset_rows | 71 |
-| official_any_source_match_rate | 95.56 |
+| dataset_rows | 1604 |
+| active_exchange_directory_rows | 2000 |
+| all_b3_masterfile_rows | 2557 |
+| active_directory_matched_dataset_rows | 1512 |
+| active_directory_missing_dataset_rows | 92 |
+| active_directory_match_rate | 94.26 |
+| official_any_source_matched_dataset_rows | 1530 |
+| official_any_source_missing_dataset_rows | 74 |
+| official_any_source_match_rate | 95.39 |
 | official_non_directory_gap_rows | 18 |
-| absent_from_all_b3_source_gap_rows | 71 |
+| absent_from_all_b3_source_gap_rows | 74 |
 
 - Active directory sources: `b3_instruments_equities`
 - Official non-directory sources: `b3_bdr_etfs, b3_listed_etfs`
@@ -33,17 +33,17 @@ This report tracks B3 listings absent from the active B3 exchange-directory sour
 | Metric | Value |
 |---|---:|
 | status | active_directory_coverage_has_official_subset_parser_or_scope_gap |
-| dataset_rows | 1598 |
-| active_directory_match_rate | 94.43 |
-| active_directory_missing_dataset_rows | 89 |
-| open_review_rows | 71 |
+| dataset_rows | 1604 |
+| active_directory_match_rate | 94.26 |
+| active_directory_missing_dataset_rows | 92 |
+| open_review_rows | 74 |
 | closed_no_data_change_rows | 18 |
 | official_non_directory_gap_rows | 18 |
-| absent_from_all_b3_source_gap_rows | 71 |
+| absent_from_all_b3_source_gap_rows | 74 |
 | official_subset_candidate_isin_rows | 0 |
 | official_subset_candidate_sector_rows | 16 |
 | rows_requiring_parser_or_scope_review | 0 |
-| rows_requiring_external_active_evidence | 71 |
+| rows_requiring_external_active_evidence | 74 |
 | data_change_authorized | False |
 
 - Root cause: Residual B3 coverage gaps split between official B3 subset rows outside the active exchange-directory parser scope and listings absent from all current B3 masterfile sources.
@@ -53,14 +53,14 @@ This report tracks B3 listings absent from the active B3 exchange-directory sour
 
 | Source presence | Rows |
 |---|---:|
-| absent_from_all_b3_masterfile_sources | 71 |
+| absent_from_all_b3_masterfile_sources | 74 |
 | present_only_in_non_exchange_directory_source | 18 |
 
 ## B3 Resolution Queues
 
 | Queue | Rows |
 |---|---:|
-| absent_from_all_b3_sources_fund_or_receipt_source_gap | 34 |
+| absent_from_all_b3_sources_fund_or_receipt_source_gap | 37 |
 | absent_from_all_b3_sources_local_share_source_gap | 37 |
 | official_bdr_subset_without_category_source_gap_closed | 2 |
 | official_subset_category_already_reflected_scope_review | 16 |
@@ -69,7 +69,7 @@ This report tracks B3 listings absent from the active B3 exchange-directory sour
 
 | Queue | Rows |
 |---|---:|
-| absent_from_all_b3_sources_fund_or_receipt_source_gap | 34 |
+| absent_from_all_b3_sources_fund_or_receipt_source_gap | 37 |
 | absent_from_all_b3_sources_local_share_source_gap | 37 |
 
 ## Open B3 Next Sources
@@ -77,14 +77,14 @@ This report tracks B3 listings absent from the active B3 exchange-directory sour
 | Recommended next source | Rows |
 |---|---:|
 | Current B3 exchange directory, B3 issuer page, CVM filing, or issuer investor-relations listing evidence. | 37 |
-| Current B3 fund/ETF/BDR source, issuer/sponsor page, prospectus, or official product registry. | 34 |
+| Current B3 fund/ETF/BDR source, issuer/sponsor page, prospectus, or official product registry. | 37 |
 
 ## Open B3 Evidence Paths
 
 | Evidence path | Rows |
 |---|---:|
 | current_b3_exchange_directory_or_cvm_issuer_listing_evidence | 37 |
-| current_b3_product_registry_or_issuer_sponsor_evidence | 34 |
+| current_b3_product_registry_or_issuer_sponsor_evidence | 37 |
 
 ## Source Gap Resolution Gates
 
@@ -93,13 +93,13 @@ This report tracks B3 listings absent from the active B3 exchange-directory sour
 | close_directory_gap_only_after_scope_or_parser_review | 16 |
 | close_directory_gap_only_keep_identifier_and_category_unchanged | 2 |
 | do_not_delete_or_rename_until_current_b3_cvm_or_issuer_listing_evidence_is_reviewed | 37 |
-| do_not_delete_or_rename_until_current_product_registry_or_issuer_sponsor_evidence_is_reviewed | 34 |
+| do_not_delete_or_rename_until_current_product_registry_or_issuer_sponsor_evidence_is_reviewed | 37 |
 
 ## B3 Resolution Queue By Asset Type
 
 | Queue | Asset Type | Rows |
 |---|---|---:|
-| absent_from_all_b3_sources_fund_or_receipt_source_gap | ETF | 34 |
+| absent_from_all_b3_sources_fund_or_receipt_source_gap | ETF | 37 |
 | absent_from_all_b3_sources_local_share_source_gap | Stock | 37 |
 | official_bdr_subset_without_category_source_gap_closed | ETF | 2 |
 | official_subset_category_already_reflected_scope_review | ETF | 16 |
@@ -109,7 +109,7 @@ This report tracks B3 listings absent from the active B3 exchange-directory sour
 | Queue | Gap category | Rows |
 |---|---|---:|
 | absent_from_all_b3_sources_fund_or_receipt_source_gap | bdr_or_foreign_receipt | 2 |
-| absent_from_all_b3_sources_fund_or_receipt_source_gap | unit_or_fund_line | 32 |
+| absent_from_all_b3_sources_fund_or_receipt_source_gap | unit_or_fund_line | 35 |
 | absent_from_all_b3_sources_local_share_source_gap | local_share_line | 37 |
 | official_bdr_subset_without_category_source_gap_closed | bdr_or_foreign_receipt | 2 |
 | official_subset_category_already_reflected_scope_review | unit_or_fund_line | 16 |
@@ -118,7 +118,7 @@ This report tracks B3 listings absent from the active B3 exchange-directory sour
 
 | Bucket | Rows |
 |---|---:|
-| missing_from_all_b3_masterfile_sources_source_gap | 71 |
+| missing_from_all_b3_masterfile_sources_source_gap | 74 |
 | official_b3_non_directory_source_review | 18 |
 
 ## Review Strategies
@@ -127,7 +127,7 @@ This report tracks B3 listings absent from the active B3 exchange-directory sour
 |---|---:|
 | close_bdr_subset_gap_without_data_change_keep_category_source_gap | 2 |
 | confirm_official_subset_scope_or_parser_gap_before_closing_directory_gap | 16 |
-| keep_fund_or_receipt_gap_until_current_official_b3_or_issuer_evidence | 34 |
+| keep_fund_or_receipt_gap_until_current_official_b3_or_issuer_evidence | 37 |
 | keep_local_share_gap_until_current_official_b3_or_issuer_evidence | 37 |
 
 ## Candidate Evidence
@@ -142,14 +142,14 @@ This report tracks B3 listings absent from the active B3 exchange-directory sour
 
 | Decision | Rows |
 |---|---:|
-| no_official_candidate_category | 73 |
+| no_official_candidate_category | 76 |
 | official_candidate_category_already_reflected | 16 |
 
 ## Official Subset Review Decisions
 
 | Decision | Rows |
 |---|---:|
-| not_official_subset_source_gap | 71 |
+| not_official_subset_source_gap | 74 |
 | official_subset_bdr_without_category_no_data_change | 2 |
 | official_subset_category_already_reflected_no_data_change | 16 |
 
@@ -157,7 +157,7 @@ This report tracks B3 listings absent from the active B3 exchange-directory sour
 
 | Eligibility | Rows |
 |---|---:|
-| blocked_until_current_official_active_source_evidence | 71 |
+| blocked_until_current_official_active_source_evidence | 74 |
 | closure_ready_official_subset_bdr_without_category_source_gap | 2 |
 | closure_ready_official_subset_category_already_reflected | 16 |
 
@@ -173,7 +173,7 @@ This report tracks B3 listings absent from the active B3 exchange-directory sour
 | Priority | Queue | Asset type | Gap category | Source presence | Rows | Strategy | Evidence required | Recommended next source | Source gate |
 |---|---|---|---|---|---:|---|---|---|---|
 | P3 | absent_from_all_b3_sources_local_share_source_gap | Stock | local_share_line | absent_from_all_b3_masterfile_sources | 37 | keep_local_share_gap_until_current_official_b3_or_issuer_evidence | new_current_b3_directory_or_official_issuer_exchange_evidence_for_exact_listing_key | Current B3 exchange directory, B3 issuer page, CVM filing, or issuer investor-relations listing evidence. | Keep row as source gap until current official B3 or issuer evidence proves the active local-share listing. |
-| P3 | absent_from_all_b3_sources_fund_or_receipt_source_gap | ETF | unit_or_fund_line | absent_from_all_b3_masterfile_sources | 32 | keep_fund_or_receipt_gap_until_current_official_b3_or_issuer_evidence | new_current_b3_directory_or_official_issuer_exchange_evidence_for_exact_listing_key | Current B3 fund/ETF/BDR source, issuer/sponsor page, prospectus, or official product registry. | Keep row as source gap until current official product evidence proves active fund, ETF, BDR, or receipt listing. |
+| P3 | absent_from_all_b3_sources_fund_or_receipt_source_gap | ETF | unit_or_fund_line | absent_from_all_b3_masterfile_sources | 35 | keep_fund_or_receipt_gap_until_current_official_b3_or_issuer_evidence | new_current_b3_directory_or_official_issuer_exchange_evidence_for_exact_listing_key | Current B3 fund/ETF/BDR source, issuer/sponsor page, prospectus, or official product registry. | Keep row as source gap until current official product evidence proves active fund, ETF, BDR, or receipt listing. |
 | P2 | official_subset_category_already_reflected_scope_review | ETF | unit_or_fund_line | present_only_in_non_exchange_directory_source | 16 | confirm_official_subset_scope_or_parser_gap_before_closing_directory_gap | official_b3_source_row_plus_scope_decision_or_parser_fix_before_reclassifying_gap | Current active B3 exchange directory or reviewed parser/scope evidence for the listed ETF/fund subset. | Close the directory gap only after confirming the subset is intentionally outside the active directory or parser-scoped. |
 | P2 | official_bdr_subset_without_category_source_gap_closed | ETF | bdr_or_foreign_receipt | present_only_in_non_exchange_directory_source | 2 | close_bdr_subset_gap_without_data_change_keep_category_source_gap | official_b3_source_row_plus_scope_decision_or_parser_fix_before_reclassifying_gap | Official B3 BDR/ETF subset confirms the listing; keep category/ISIN unchanged until stronger B3 or issuer evidence exposes them. | No B3 category, ISIN, name, symbol, or scope change is authorized; the official BDR subset evidence only closes the active-directory gap. |
 | P3 | absent_from_all_b3_sources_fund_or_receipt_source_gap | ETF | bdr_or_foreign_receipt | absent_from_all_b3_masterfile_sources | 2 | keep_fund_or_receipt_gap_until_current_official_b3_or_issuer_evidence | new_current_b3_directory_or_official_issuer_exchange_evidence_for_exact_listing_key | Current B3 fund/ETF/BDR source, issuer/sponsor page, prospectus, or official product registry. | Keep row as source gap until current official product evidence proves active fund, ETF, BDR, or receipt listing. |
@@ -183,7 +183,7 @@ This report tracks B3 listings absent from the active B3 exchange-directory sour
 | Priority | Queue | Asset type | Gap category | Source presence | Rows | Strategy | Evidence required | Recommended next source | Source gate |
 |---|---|---|---|---|---:|---|---|---|---|
 | P3 | absent_from_all_b3_sources_local_share_source_gap | Stock | local_share_line | absent_from_all_b3_masterfile_sources | 37 | keep_local_share_gap_until_current_official_b3_or_issuer_evidence | new_current_b3_directory_or_official_issuer_exchange_evidence_for_exact_listing_key | Current B3 exchange directory, B3 issuer page, CVM filing, or issuer investor-relations listing evidence. | Keep row as source gap until current official B3 or issuer evidence proves the active local-share listing. |
-| P3 | absent_from_all_b3_sources_fund_or_receipt_source_gap | ETF | unit_or_fund_line | absent_from_all_b3_masterfile_sources | 32 | keep_fund_or_receipt_gap_until_current_official_b3_or_issuer_evidence | new_current_b3_directory_or_official_issuer_exchange_evidence_for_exact_listing_key | Current B3 fund/ETF/BDR source, issuer/sponsor page, prospectus, or official product registry. | Keep row as source gap until current official product evidence proves active fund, ETF, BDR, or receipt listing. |
+| P3 | absent_from_all_b3_sources_fund_or_receipt_source_gap | ETF | unit_or_fund_line | absent_from_all_b3_masterfile_sources | 35 | keep_fund_or_receipt_gap_until_current_official_b3_or_issuer_evidence | new_current_b3_directory_or_official_issuer_exchange_evidence_for_exact_listing_key | Current B3 fund/ETF/BDR source, issuer/sponsor page, prospectus, or official product registry. | Keep row as source gap until current official product evidence proves active fund, ETF, BDR, or receipt listing. |
 | P3 | absent_from_all_b3_sources_fund_or_receipt_source_gap | ETF | bdr_or_foreign_receipt | absent_from_all_b3_masterfile_sources | 2 | keep_fund_or_receipt_gap_until_current_official_b3_or_issuer_evidence | new_current_b3_directory_or_official_issuer_exchange_evidence_for_exact_listing_key | Current B3 fund/ETF/BDR source, issuer/sponsor page, prospectus, or official product registry. | Keep row as source gap until current official product evidence proves active fund, ETF, BDR, or receipt listing. |
 
 ## Top Open Review Rows
@@ -302,13 +302,16 @@ This report tracks B3 listings absent from the active B3 exchange-directory sour
 | B3::META11 | P3 | unit_or_fund_line | Alternative |  | no_official_candidate_category |  | HASHDEX CRYPTO METAVERSE FUNDO DE ÍNDICE RESP LIM |
 | B3::NAVT11 | P3 | unit_or_fund_line | Fixed Income |  | no_official_candidate_category |  | NAVI IMOBILIÁRIO TOTAL RETURN FII RESP LIM |
 | B3::OULG11B | P3 | unit_or_fund_line | Real Estate |  | no_official_candidate_category |  | Pedra Dourada Fundo De Investimento Imobiliário - FII |
+| B3::RBRR11 | P3 | unit_or_fund_line | Fixed Income |  | no_official_candidate_category |  | FDO INV IMOB - FII RBR RENDIMENTO HIGH GRADE |
 | B3::RELG11 | P3 | unit_or_fund_line | Real Estate |  | no_official_candidate_category |  | FDO INV. IMOB. REC LOGISTICA |
+| B3::RPRI11 | P3 | unit_or_fund_line | Real Estate |  | no_official_candidate_category |  | RBR PREMIUM RECEBÍVEIS IMOBILIÁRIOS FII RESP LIM |
 | B3::SHDP11 | P3 | unit_or_fund_line | Real Estate |  | no_official_candidate_category |  | FII SHOPPING PARQUE D. PEDRO RESP LIM |
 | B3::SHOP11 | P3 | unit_or_fund_line | Real Estate |  | no_official_candidate_category |  | MULTI SHOPPINGS FDO INV IMOB - FII |
 | B3::SNFF11 | P3 | unit_or_fund_line | Real Estate |  | no_official_candidate_category |  | SUNO FUNDO DE FII RESP LIM |
 | B3::SPGM11 | P3 | unit_or_fund_line | Real Estate |  | no_official_candidate_category |  | SPGM FDO DE INV IMOB – RESP LIM |
 | B3::TIRB11 | P3 | unit_or_fund_line | Equity |  | no_official_candidate_category |  | BTG PACTUAL TEVA DIVID ATIVOS REAIS LIST FDO IND |
 | B3::USAL11 | P3 | unit_or_fund_line | Equity |  | no_official_candidate_category |  | TREND ETF CRSP U.S. LARGE CAP FDO INV IND |
+| B3::VCJR11 | P3 | unit_or_fund_line | Real Estate |  | no_official_candidate_category |  | VECTIS JUROS REAL FII RESP LIM |
 
 ## Policy
 

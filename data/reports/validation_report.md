@@ -1,6 +1,6 @@
 # Database Validation Report
 
-Generated at: `2026-12-13T21:09:58Z`
+Generated at: `2026-12-13T21:51:42Z`
 
 Status: `PASS`
 
@@ -98,7 +98,7 @@ Status: `PASS`
 | missing_stock_sector | info | PASS | 550 |  |
 | missing_etf_category | info | PASS | 184 |  |
 | source_gap_rows | info | PASS | 10928 |  |
-| allowed_warn_rows | info | PASS | 49 |  |
+| allowed_warn_rows | info | PASS | 48 |  |
 | duplicate_core_listing_key_count | error | PASS | 0 | 0 |
 | core_listing_key_format_mismatch_count | error | PASS | 0 | 0 |
 | core_listing_rows_missing_listing | error | PASS | 0 | 0 |
