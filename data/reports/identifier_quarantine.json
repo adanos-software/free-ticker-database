@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-13T21:31:19Z",
+  "generated_at": "2026-12-14T08:24:43Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
-  "conflict_count": 2066,
-  "decision_rows": 6786,
+  "conflict_count": 2065,
+  "decision_rows": 6784,
   "action_counts": {
     "kept_listing_keyed_identifier": 1328,
     "proposed_clear_conflicting_identifier": 1071,
-    "quarantined_unresolved_identifier": 4387
+    "quarantined_unresolved_identifier": 4385
   },
   "cleared_rows": 0,
   "proposed_clear_rows": 1071,
-  "quarantined_rows": 4387,
+  "quarantined_rows": 4385,
   "retained_rows": 1328,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
@@ -79573,32 +79573,6 @@
       "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
       "evidence_status": "official_exact_listing_match",
       "retained_isin": "US70438V1061"
-    },
-    {
-      "conflict_id": "8612b7fc2741af014c06",
-      "isin": "US70932M1071",
-      "listing_key": "FSX::1AC",
-      "ticker": "1AC",
-      "exchange": "FSX",
-      "name": "PennyMac Financial Services Inc",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "US70932M1071"
-    },
-    {
-      "conflict_id": "8612b7fc2741af014c06",
-      "isin": "US70932M1071",
-      "listing_key": "NYSE::PFSI",
-      "ticker": "PFSI",
-      "exchange": "NYSE",
-      "name": "PennyMac Finl Svcs Inc",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "US70932M1071"
     },
     {
       "conflict_id": "40601b588f8b32f7aed9",
