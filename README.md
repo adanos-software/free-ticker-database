@@ -16,9 +16,9 @@ Free stock and ETF ticker reference data with collision-safe core listings, lega
 | ETFs | 16,986 | Primary ticker rows where `asset_type=ETF`. |
 | Exchanges | 86 | Distinct primary-listing exchange codes in `data/tickers.csv`. |
 | Countries | 97 | Distinct non-empty `country` values in `data/tickers.csv`. |
-| Aliases | 130,026 | Rows in `data/aliases.csv`; structured alias/name/identifier lookup rows. |
+| Aliases | 130,027 | Rows in `data/aliases.csv`; structured alias/name/identifier lookup rows. |
 | ISIN coverage | 64,502 (98.0%) | Primary ticker rows with a non-empty `isin`. |
-| FIGI coverage | 64,488 | Listing-keyed rows in `data/identifiers_extended.csv` with OpenFIGI coverage. |
+| FIGI coverage | 64,486 | Listing-keyed rows in `data/identifiers_extended.csv` with OpenFIGI coverage. |
 | Sector/category coverage | 65,089 (98.9%) | Primary ticker rows with either `stock_sector` or `etf_category`. |
 | Stock sector coverage | 48,274 | Primary ticker rows with a non-empty `stock_sector`. |
 | ETF category coverage | 16,815 | Primary ticker rows with a non-empty `etf_category`. |
@@ -203,9 +203,9 @@ Top exchanges by primary ticker count:
 
 | Exchange | Tickers |
 |---|---:|
-| OTC | 6,890 |
+| OTC | 6,889 |
 | NASDAQ | 4,612 |
-| LSE | 3,611 |
+| LSE | 3,612 |
 | TSE | 3,258 |
 | SZSE | 3,111 |
 | HKEX | 3,024 |
