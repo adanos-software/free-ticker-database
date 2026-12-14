@@ -1,11 +1,11 @@
 {
   "summary": {
-    "generated_at": "2026-12-14T06:26:52Z",
-    "rows": 8032,
+    "generated_at": "2026-12-14T08:44:44Z",
+    "rows": 8031,
     "field_totals": {
       "missing_etf_category": 171,
       "missing_isin_primary": 676,
-      "missing_sector_stock": 555,
+      "missing_sector_stock": 554,
       "official_reference_gap": 6630
     },
     "class_totals": {
@@ -25,7 +25,7 @@
       "official_identifier_not_exposed_source_gap": 128,
       "official_identifier_reference_unmatched_gap": 14,
       "official_identifier_source_gap": 1,
-      "official_industry_taxonomy_unavailable_gap": 394,
+      "official_industry_taxonomy_unavailable_gap": 393,
       "official_product_taxonomy_unavailable_gap": 109,
       "official_reference_symbol_collision_gap": 1248,
       "official_reference_unmatched_source_gap": 5382,
@@ -50,7 +50,7 @@
       "missing_sector_stock:adr_cdr_or_depositary_sector_gap": 6,
       "missing_sector_stock:exchange_industry_source_gap": 30,
       "missing_sector_stock:fundlike_stock_sector_gap": 32,
-      "missing_sector_stock:official_industry_taxonomy_unavailable_gap": 394,
+      "missing_sector_stock:official_industry_taxonomy_unavailable_gap": 393,
       "missing_sector_stock:otc_sector_source_gap": 86,
       "missing_sector_stock:shell_or_cpc_sector_gap": 7,
       "official_reference_gap:official_reference_symbol_collision_gap": 1248,
@@ -156,7 +156,7 @@
         },
         {
           "exchange": "NSE_IN",
-          "rows": 47
+          "rows": 46
         },
         {
           "exchange": "XSTU",
@@ -21369,23 +21369,6 @@
       "recommended_next_source": "Implemented official venue source layer; residual row needs a stronger official taxonomy/detail source.",
       "source_gate": "Keep stock_sector blank until an official taxonomy source exposes a canonical mappable industry value.",
       "source_gap_context": "listing_key=NSE_IN::MATANGI;exchange=NSE_IN;ticker=MATANGI;asset_type=Stock;field=missing_sector_stock;target_field=stock_sector",
-      "classification_context": "gap_class=official_industry_taxonomy_unavailable_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=stock_sector;gap_class=official_industry_taxonomy_unavailable_gap"
-    },
-    {
-      "field": "missing_sector_stock",
-      "target_field": "stock_sector",
-      "listing_key": "NSE_IN::MAXENGS",
-      "ticker": "MAXENGS",
-      "exchange": "NSE_IN",
-      "asset_type": "Stock",
-      "name": "Maxwell Engineering Solutions Limited",
-      "gap_class": "official_industry_taxonomy_unavailable_gap",
-      "review_needed": "true",
-      "confidence_policy": "An implemented official venue source already covers the listing, but the residual row has no canonical stock-sector value exposed or safely mappable; keep blank until a stronger official taxonomy source appears.",
-      "recommended_next_source": "Implemented official venue source layer; residual row needs a stronger official taxonomy/detail source.",
-      "source_gate": "Keep stock_sector blank until an official taxonomy source exposes a canonical mappable industry value.",
-      "source_gap_context": "listing_key=NSE_IN::MAXENGS;exchange=NSE_IN;ticker=MAXENGS;asset_type=Stock;field=missing_sector_stock;target_field=stock_sector",
       "classification_context": "gap_class=official_industry_taxonomy_unavailable_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=stock_sector;gap_class=official_industry_taxonomy_unavailable_gap"
     },
