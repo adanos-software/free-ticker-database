@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-15T08:35:10Z",
+    "generated_at": "2026-12-15T09:03:20Z",
     "source_files": {
       "listings_csv": "data/listings.csv",
       "instrument_scopes_csv": "data/instrument_scopes.csv",
@@ -27,30 +27,30 @@
   ],
   "universe": {
     "name": "instrument_scope=core",
-    "rows": 63964,
-    "joined_listings": 63964,
-    "scope_rows": 63964
+    "rows": 63963,
+    "joined_listings": 63963,
+    "scope_rows": 63963
   },
   "completeness": {
     "isin": {
-      "n": 63964,
-      "filled": 63278,
+      "n": 63963,
+      "filled": 63277,
       "missing": 686,
       "pct": 98.93,
       "fills_needed_for_99": 47,
       "pass": false
     },
     "country": {
-      "n": 63964,
-      "filled": 63922,
+      "n": 63963,
+      "filled": 63921,
       "missing": 42,
       "pct": 99.93,
       "fills_needed_for_99": 0,
       "pass": true
     },
     "taxonomy": {
-      "n": 63964,
-      "filled": 63237,
+      "n": 63963,
+      "filled": 63236,
       "missing": 727,
       "pct": 98.86,
       "fills_needed_for_99": 88,
@@ -100,11 +100,11 @@
     "official_name_mismatch": 12,
     "open_collision_groups": 18,
     "quarantine_unresolved": 1213,
-    "quarantine_proposed_clear": 285,
-    "quarantine_kept": 543
+    "quarantine_proposed_clear": 286,
+    "quarantine_kept": 542
   },
   "entry_quality_status": {
-    "pass": 60340,
+    "pass": 60339,
     "source_gap": 3577,
     "warn": 35,
     "notice": 12
@@ -137,8 +137,8 @@
       "name": "core_isin_coverage_99",
       "status": "fail",
       "details": {
-        "n": 63964,
-        "filled": 63278,
+        "n": 63963,
+        "filled": 63277,
         "missing": 686,
         "pct": 98.93,
         "fills_needed_for_99": 47,
@@ -149,8 +149,8 @@
       "name": "core_taxonomy_coverage_99",
       "status": "fail",
       "details": {
-        "n": 63964,
-        "filled": 63237,
+        "n": 63963,
+        "filled": 63236,
         "missing": 727,
         "pct": 98.86,
         "fills_needed_for_99": 88,
@@ -161,8 +161,8 @@
       "name": "core_country_coverage_99",
       "status": "pass",
       "details": {
-        "n": 63964,
-        "filled": 63922,
+        "n": 63963,
+        "filled": 63921,
         "missing": 42,
         "pct": 99.93,
         "fills_needed_for_99": 0,
