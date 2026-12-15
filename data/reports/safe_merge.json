@@ -9,56 +9,84 @@
     "before_rows": 98597,
     "after_rows": 98597,
     "overall_shrink_pct": 0.0,
-    "removed_rows": 1,
-    "evidenced_removed_rows": 1,
+    "removed_rows": 0,
+    "evidenced_removed_rows": 0,
     "unevidenced_removed_rows": 0,
-    "critical_field_changes": 2,
+    "critical_field_changes": 10,
     "unevidenced_critical_field_changes": 0,
     "before_duplicate_listing_keys": 0,
     "after_duplicate_listing_keys": 0,
     "generated_official_change_evidence_rows": 0,
-    "generated_reviewed_transition_evidence_rows": 1
+    "generated_reviewed_transition_evidence_rows": 0
   },
   "failures": [],
   "unevidenced_removed_listing_keys": [],
-  "evidenced_removed_listing_keys": [
-    "NASDAQ::LAB"
-  ],
+  "evidenced_removed_listing_keys": [],
   "unevidenced_critical_field_changes": [],
   "critical_field_changes": [
     {
-      "listing_key": "NASDAQ::BLNK",
-      "field_name": "name",
-      "old_value": "Blink Charging Co",
-      "new_value": "Blink Energy Co."
+      "listing_key": "Bursa::9261",
+      "field_name": "stock_sector",
+      "old_value": "Consumer Discretionary",
+      "new_value": "Industrials"
     },
     {
-      "listing_key": "NASDAQ::BLNK",
+      "listing_key": "HKEX::00455",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
+      "new_value": "Health Care"
+    },
+    {
+      "listing_key": "NASDAQ::NVVE",
       "field_name": "isin",
-      "old_value": "US09354A1007",
-      "new_value": "US09354A2096"
+      "old_value": "US67079Y4070",
+      "new_value": "US67079Y5069"
+    },
+    {
+      "listing_key": "NSE_IN::HIRECT",
+      "field_name": "name",
+      "old_value": "Hind Rectifiers Limited",
+      "new_value": "Hirect Limited"
+    },
+    {
+      "listing_key": "SSE::603528",
+      "field_name": "name",
+      "old_value": "Nanjing Doron Technology Corp",
+      "new_value": "Duolun Technology Corporation Ltd."
+    },
+    {
+      "listing_key": "SZSE::000430",
+      "field_name": "stock_sector",
+      "old_value": "Utilities",
+      "new_value": "Consumer Discretionary"
+    },
+    {
+      "listing_key": "TPEX::3558",
+      "field_name": "stock_sector",
+      "old_value": "Financials",
+      "new_value": "Information Technology"
+    },
+    {
+      "listing_key": "TSE::5956",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
+      "new_value": "Consumer Discretionary"
+    },
+    {
+      "listing_key": "XETRA::4P41",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Health Care"
+    },
+    {
+      "listing_key": "XETRA::SVHH",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Financials"
     }
   ],
   "generated_official_change_evidence": [],
-  "generated_reviewed_transition_evidence": [
-    {
-      "listing_key": "NASDAQ::LAB",
-      "ticker": "LAB",
-      "exchange": "NASDAQ",
-      "event_type": "delisted",
-      "field_name": "",
-      "old_value": "Standard Biotools Inc",
-      "new_value": "",
-      "before_row_sha256": "f6b890c6a35d53135cb1ed0f360159fd61d6ee8a940ca68158110a535cd8fb02",
-      "effective_at": "",
-      "observed_at": "2026-12-15T10:25:38Z",
-      "source_key": "nasdaq_corporate_actions_alert",
-      "source_url": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-914",
-      "source_report": "data/review_overrides/listing_transitions.csv",
-      "observation_id": "ac60b2b4f2bbfb3599c10a07",
-      "evidence_status": "reviewed"
-    }
-  ],
+  "generated_reviewed_transition_evidence": [],
   "venue_findings": [
     {
       "exchange": "ADX",
@@ -461,7 +489,7 @@
       "before_rows": 4786,
       "after_rows": 4786,
       "shrink_pct": 0.0,
-      "removed_rows": 1,
+      "removed_rows": 0,
       "unevidenced_removed_rows": 0,
       "status": "pass"
     },
