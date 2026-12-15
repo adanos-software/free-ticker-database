@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-15T06:52:11Z",
+    "generated_at": "2026-12-15T07:17:09Z",
     "rows": 98416,
     "csv_out": "data/reports/entry_quality.csv",
     "source_files": {
@@ -15,9 +15,9 @@
   "summary": {
     "status_counts": {
       "notice": 14,
-      "pass": 87415,
-      "source_gap": 10939,
-      "warn": 48
+      "pass": 87417,
+      "source_gap": 10938,
+      "warn": 47
     },
     "evidence_level_counts": {
       "identifier_enriched": 4591,
@@ -26,18 +26,18 @@
       "valid_isin": 5065
     },
     "severity_counts": {
-      "high": 26,
+      "high": 25,
       "low": 15,
       "medium": 23,
-      "source_gap": 11344
+      "source_gap": 11342
     },
     "issue_counts": {
       "official_reference_gap": 6643,
       "venue_missing_official_source": 3287,
       "expected_missing_primary_isin": 686,
-      "missing_stock_sector": 546,
+      "missing_stock_sector": 544,
       "missing_etf_category": 182,
-      "official_isin_mismatch": 25,
+      "official_isin_mismatch": 24,
       "official_name_mismatch": 23,
       "low_company_name_overlap": 15,
       "country_isin_mismatch": 1
@@ -56,8 +56,8 @@
       },
       {
         "exchange": "FSX",
-        "source_gap": 543,
-        "pass": 7600
+        "source_gap": 542,
+        "pass": 7601
       },
       {
         "exchange": "NASDAQ",
@@ -9423,24 +9423,6 @@
       ]
     },
     {
-      "listing_key": "TPEX::2938",
-      "ticker": "2938",
-      "exchange": "TPEX",
-      "asset_type": "Stock",
-      "quality_status": "warn",
-      "quality_score": 40,
-      "recommended_action": "review_or_backfill",
-      "issues": [
-        {
-          "issue_type": "official_isin_mismatch",
-          "severity": "high",
-          "field": "isin",
-          "value": "TW0002938B10",
-          "message": "Listing ISIN disagrees with official active reference ISIN(s): TW0002938008."
-        }
-      ]
-    },
-    {
       "listing_key": "XSTU::294",
       "ticker": "294",
       "exchange": "XSTU",
@@ -18545,6 +18527,24 @@
           "severity": "source_gap",
           "field": "exchange",
           "value": "XDUS",
+          "message": "Venue has no official source coverage in the current masterfile layer."
+        }
+      ]
+    },
+    {
+      "listing_key": "XSTU::6F1",
+      "ticker": "6F1",
+      "exchange": "XSTU",
+      "asset_type": "Stock",
+      "quality_status": "source_gap",
+      "quality_score": 90,
+      "recommended_action": "find_source_or_keep_scoped_gap",
+      "issues": [
+        {
+          "issue_type": "venue_missing_official_source",
+          "severity": "source_gap",
+          "field": "exchange",
+          "value": "XSTU",
           "message": "Venue has no official source coverage in the current masterfile layer."
         }
       ]
