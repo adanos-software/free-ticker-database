@@ -1,9 +1,9 @@
 # Symbol Changes Apply
 
-- Generated at: `2026-12-11T23:22:23Z`
+- Generated at: `2026-12-15T01:31:02Z`
 - Dry run: `false`
 - Accepted rows: `0`
-- Blocked/manual rows: `425`
+- Blocked/manual rows: `426`
 
 ## Accepted
 
@@ -15,7 +15,7 @@ No rename rows satisfied the official-evidence apply gate.
 |---|---:|
 | blocked_new_symbol_collision | 5 |
 | blocked_new_symbol_not_active_in_official_master | 4 |
-| blocked_old_symbol_not_unique_in_us_scope | 327 |
+| blocked_old_symbol_not_unique_in_us_scope | 328 |
 | manual_cross_venue_ticker_reuse | 6 |
 | manual_missing_identity_evidence | 2 |
 | manual_non_us_or_unscoped_source | 58 |
