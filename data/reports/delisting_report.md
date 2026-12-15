@@ -1,13 +1,13 @@
 # Delisting-candidate report
 
-Generated: 2026-12-07T21:00:54Z
+Generated: 2026-12-15T04:02:24Z
 
 **delisting_detected: True**
 
 Markets checked: US, ASX, NSE_IN, US_NASDAQ_DELETES
 Markets skipped: TSE (fetch failed: XLRDError); BSE_IN (fetch failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0))
 
-Candidates: 293 (delisted=2, suspended=0, master_absent=291)
+Candidates: 310 (delisted=1, suspended=0, master_absent=309)
 
 Detection only — verify each (delisting vs rename vs SME/suspended) and apply via the override/verify pipeline. BSE ListofScripData Delisted rows are drop-ready; Nasdaq Trader Delete rows require manual corporate-action review; `master_absent` need rename-vs-delisting verification; `suspended` are kept by policy (can resume).
 
@@ -18,6 +18,7 @@ Detection only — verify each (delisting vs rename vs SME/suspended) and apply 
 | ASX | AQI | master_absent | ALICANTO MINERALS LIMITED | AU000000AQI2 |
 | ASX | AS2 | master_absent | ASKARI METALS LIMITED | AU0000153256 |
 | ASX | ASK | master_absent | ABACUS STORAGE KING | AU0000286213 |
+| ASX | AUC | master_absent | AUSGOLD LIMITED | AU000000AUC7 |
 | ASX | AUK | master_absent | Aumake Ltd | AU0000123432 |
 | ASX | AX8 | master_absent | ACCELERATE RESOURCES LIMITED | AU000000AX84 |
 | ASX | BCB | master_absent | BOWEN COKING COAL LIMITED | AU000000BCB5 |
@@ -76,6 +77,7 @@ Detection only — verify each (delisting vs rename vs SME/suspended) and apply 
 | NASDAQ | AIXC | master_absent | AIxCrypto Holdings, Inc. | US74754R3012 |
 | NASDAQ | ALCY | master_absent | Alchemy Investments Acquisition Corp 1 C | KYG0232F1090 |
 | NASDAQ | ALDF | master_absent | Aldel Financial II Inc. Class A Ordinary | KYG015581088 |
+| NASDAQ | ALIS | master_absent | Calisa Acquisition Corp Ordinary shares | KYG1771C1015 |
 | NASDAQ | ALOT | master_absent | AstroNova Inc | US04638F1084 |
 | NASDAQ | ANSC | master_absent | Agriculture & Natural Solutions Acquisit | KYG0131Y1008 |
 | NASDAQ | AREB | master_absent | American Rebel Holdings Inc | US02919L8853 |
@@ -85,6 +87,7 @@ Detection only — verify each (delisting vs rename vs SME/suspended) and apply 
 | NASDAQ | BAYA | master_absent | Bayview Acquisition Corp Class A Ordinar | KY07323B1007 |
 | NASDAQ | BCAR | master_absent | D. Boral ARC Acquisition I Corp. Class A | VGG2616F1018 |
 | NASDAQ | BCOW | master_absent | 1895 of Wisconsin Inc Bancorp | US28253R1059 |
+| NASDAQ | BFLR | master_absent | BlueFlare, Inc. - Common Stock | US31788K1088 |
 | NASDAQ | BLFS | master_absent | BioLife Solutions Inc | US09062W2044 |
 | NASDAQ | BNBX | master_absent | BNB Plus Corp. | US03815U6073 |
 | NASDAQ | BOCN | master_absent | Blue Ocean Acquisition Corp | KYG1330L1059 |
@@ -104,6 +107,7 @@ Detection only — verify each (delisting vs rename vs SME/suspended) and apply 
 | NASDAQ | CULL | master_absent | Cullman Bancorp Inc. | US2301531081 |
 | NASDAQ | DEVS | master_absent | DevvStream Corp. Common Stock | CA25189R1001 |
 | NASDAQ | DRCT | master_absent | Direct Digital Holdings Inc | US25461T3032 |
+| NASDAQ | DRMA | delisted | Dermata Therapeutics Inc | US2498455045 |
 | NASDAQ | DSGR | master_absent | Distribution Solutions Group Inc | US5207761058 |
 | NASDAQ | DVLT | master_absent | Datavault AI Inc. | US86633R6099 |
 | NASDAQ | DYNC | master_absent | Dynamix Corporation - Class A Ordinary S | KYG2949D1126 |
@@ -119,8 +123,9 @@ Detection only — verify each (delisting vs rename vs SME/suspended) and apply 
 | NASDAQ | FGNX | master_absent | FG Nexus Inc. | US30329Y4035 |
 | NASDAQ | FLZH | master_absent | Flash Sports & Media Holdings, Inc. | US91704K3014 |
 | NASDAQ | FSEA | master_absent | First Seacoast Bancorp | US33631F1049 |
-| NASDAQ | FTHM | delisted | Fathom Holdings Inc | US31189V1098 |
+| NASDAQ | FTHM | master_absent | Fathom Holdings Inc | US31189V1098 |
 | NASDAQ | FTRK | master_absent | FAST TRACK GROUP | KYG333801093 |
+| NASDAQ | FULC | master_absent | Fulcrum Therapeutics Inc | US3596161097 |
 | NASDAQ | GAMB | master_absent | Grandstand Limited | JE00BL970N11 |
 | NASDAQ | GBNY | master_absent | Generations Bancorp NY Inc | US37149G1085 |
 | NASDAQ | GCTK | master_absent | GlucoTrack Inc | US45824Q8042 |
@@ -133,10 +138,13 @@ Detection only — verify each (delisting vs rename vs SME/suspended) and apply 
 | NASDAQ | HWH | master_absent | HWH International Inc | US44852G1013 |
 | NASDAQ | INDV | master_absent | Indivior PLC Ordinary Shares | GB00BN4HT335 |
 | NASDAQ | INM | master_absent | InMed Pharmaceuticals Inc | CA4576377002 |
+| NASDAQ | INV | master_absent | Innventure, Inc. | US45784M1080 |
 | NASDAQ | IPFX | master_absent | Inflection Point Acquisition Corp. VI | KYG4790S1075 |
 | NASDAQ | ITRM | master_absent | Iterum Therapeutics PLC | IE000TTOOBX0 |
+| NASDAQ | JATT | master_absent | JATT II Acquisition Corp | KYG507651092 |
 | NASDAQ | KPTI | master_absent | Karyopharm Therapeutics Inc | US48576U2050 |
 | NASDAQ | KVAC | master_absent | Keen Vision Acquisition Corporation Ordi | VGG524431191 |
+| NASDAQ | LAB | master_absent | Standard Biotools Inc | US34385P1084 |
 | NASDAQ | LBRDA | master_absent | Liberty Broadband Srs A | US5303071071 |
 | NASDAQ | LBRDK | master_absent | Liberty Broadband Srs C | US5303073051 |
 | NASDAQ | LESL | master_absent | Leslies Inc | US5270642086 |
@@ -162,10 +170,12 @@ Detection only — verify each (delisting vs rename vs SME/suspended) and apply 
 | NASDAQ | NVNI | master_absent | Nvni Group Limited Ordinary Shares | KYG507161282 |
 | NASDAQ | NVVE | master_absent | Nuvve Holding Corp | US67079Y4070 |
 | NASDAQ | NWE | master_absent | NorthWestern Corporation | US6680743050 |
+| NASDAQ | NXTC | master_absent | NextCure  Inc | US65343E1082 |
 | NASDAQ | NXXT | master_absent | NextNRG Inc. | US6529411059 |
 | NASDAQ | OLPX | master_absent | Olaplex Holdings Inc | US6793691089 |
+| NASDAQ | OMEX | master_absent | Odyssey Marine Exploration Inc | US6761182012 |
 | NASDAQ | ORGN | master_absent | Origin Materials Inc | US68622D1063 |
-| NASDAQ | ORIS | master_absent | Oriental Rise Holdings Limited Ordinary  | KYG6781A1105 |
+| NASDAQ | ORIS | master_absent | Oriental Rise Holdings Limited Ordinary  | KYG6781A1287 |
 | NASDAQ | OSRH | master_absent | OSR Holdings Inc | US68840D1028 |
 | NASDAQ | PAIYY | master_absent | Aesthetic Medical International Holdings | US00809M1045 |
 | NASDAQ | PCRX | master_absent | Pacira BioSciences, Inc. | US6951271005 |
@@ -181,9 +191,11 @@ Detection only — verify each (delisting vs rename vs SME/suspended) and apply 
 | NASDAQ | QVC | master_absent | QVC Group, Inc. - Common Stock |  |
 | NASDAQ | QVCAQ | master_absent | QVC Group Inc | US74915M6057 |
 | NASDAQ | REE | master_absent | Ree Automotive Holding Inc | IL0011786154 |
-| NASDAQ | RITR | master_absent | Reitar Logtech Holdings Limited Ordinary | KYG7486B1225 |
+| NASDAQ | REFR | master_absent | Research Frontiers Incorporated | US7609111072 |
 | NASDAQ | ROKU | master_absent | Roku Inc | US77543R1023 |
+| NASDAQ | RPID | master_absent | Rapid Micro Biosystems Inc | US75340L1044 |
 | NASDAQ | RVPH | master_absent | Reviva Pharmaceuticals Holdings Inc. | US76152G2093 |
+| NASDAQ | RYET | master_absent | Ruanyun Edai Technology Inc. Ordinary sh | KYG7710T1058 |
 | NASDAQ | SAFX | master_absent | XCF Global, Inc. Class A Common Stock | US98400U1034 |
 | NASDAQ | SCKT | master_absent | Socket Mobile Inc | US83368E2000 |
 | NASDAQ | SDM | master_absent | Smart Digital Group Limited Ordinary Sha | KYG5006S1049 |
@@ -201,16 +213,4 @@ Detection only — verify each (delisting vs rename vs SME/suspended) and apply 
 | NASDAQ | STRS | master_absent | Stratus Properties Inc | US8631672016 |
 | NASDAQ | TALK | master_absent | Talkspace Inc | US87427V1035 |
 | NASDAQ | TBPH | master_absent | Theravance Biopharma Inc | KYG8807B1068 |
-| NASDAQ | TBRG | master_absent | TruBridge Inc. | US2053061030 |
-| NASDAQ | TCBI | master_absent | Texas Capital Bancshares Inc | US88224Q1076 |
-| NASDAQ | TECH | master_absent | Bio-Techne Corp | US09073M1045 |
-| NASDAQ | TGL | master_absent | Treasure Global Inc. | US89458T4031 |
-| NASDAQ | TIRX | master_absent | Tian Ruixiang Holdings Ltd | KYG8884K1444 |
-| NASDAQ | TWNP | master_absent | Twin Hospitality Group Inc. | US9016431069 |
-| NASDAQ | UHGWW | master_absent | United Homes Group Inc. | US91060H1086 |
-| NASDAQ | UOKA | master_absent | MDJM Ltd | KYG592901253 |
-| NASDAQ | VACH | master_absent | Voyager Acquisition Corp |  |
-| NASDAQ | VRME | master_absent | VerifyMe Inc | US92346X2062 |
-| NASDAQ | VSEE | master_absent | VSee Health, Inc. | US92919Y1029 |
-| NASDAQ | VSTD | master_absent | Vestand Inc. | US98740Y3027 |
-| … | … | … | (+93 more) | |
+| … | … | … | (+110 more) | |

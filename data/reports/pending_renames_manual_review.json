@@ -1,6 +1,40 @@
 {
-  "generated_at": "2026-12-07T20:54:07Z",
+  "generated_at": "2026-12-15T03:52:59Z",
   "manual_review_items": [
+    {
+      "apply_status": "blocked_old_symbol_not_unique_in_us_scope",
+      "apply_status_source": "available",
+      "blocker_reason": "blocked: old symbol is not unique in the scoped US listing universe: OTC::AASP",
+      "effective_date": "2026-12-14",
+      "exchange_scope_status": "global_symbol_collision_outside_source_scope",
+      "match_status": "symbol_present_only_outside_source_scope",
+      "new_company_name": "Agassi Sports Entertainment Corp",
+      "new_listing_keys": "",
+      "new_symbol": "AASE",
+      "old_listing_keys": "OTC::AASP",
+      "old_symbol": "AASP",
+      "source_exchange_hint": "US_LISTED",
+      "symbol_change_workflow_queue": "blocked_out_of_scope_symbol_collision",
+      "triage_source": "symbol_changes_review",
+      "triage_status": "blocked_or_manual"
+    },
+    {
+      "apply_status": "manual_official_successor_name_mismatch",
+      "apply_status_source": "available",
+      "blocker_reason": "Do not rename until official listing-keyed evidence proves old inactive and new active for the same issuer.",
+      "effective_date": "2026-12-08",
+      "exchange_scope_status": "matches_within_source_scope",
+      "match_status": "old_symbol_present_new_symbol_missing",
+      "new_company_name": "Treeline Biosciences Inc",
+      "new_listing_keys": "",
+      "new_symbol": "TRLN",
+      "old_listing_keys": "BME::LAB|NASDAQ::LAB|TSXV::LAB|WSE::LAB",
+      "old_symbol": "LAB",
+      "source_exchange_hint": "US_LISTED",
+      "symbol_change_workflow_queue": "review_verified_rename_or_delisting",
+      "triage_source": "symbol_changes_review",
+      "triage_status": "blocked_or_manual"
+    },
     {
       "apply_status": "manual_non_us_or_unscoped_source",
       "apply_status_source": "available",
@@ -377,5 +411,5 @@
     }
   ],
   "policy": "Blocked/manual rename rows are not canonical ticker changes. Apply only after listing-keyed official old-inactive/new-active same-issuer evidence, with no collision.",
-  "rows": 22
+  "rows": 24
 }
