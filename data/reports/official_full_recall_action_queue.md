@@ -11,7 +11,7 @@ Rows: `23`
 | 2 | OTC | 69.47 | 3633 | 26 | not_in_supplement_allowlist |
 | 3 | LSE | 67.15 | 3417 | 783 | not_in_supplement_allowlist |
 | 4 | NYSE | 60.14 | 1292 | 566 | not_in_supplement_allowlist |
-| 5 | NASDAQ | 82.62 | 969 | 60 | not_in_supplement_allowlist |
+| 5 | NASDAQ | 82.64 | 968 | 61 | not_in_supplement_allowlist |
 | 6 | Borsa Italiana | 38.49 | 636 | 1942 | not_in_supplement_allowlist |
 | 7 | B3 | 75.6 | 488 | 0 | collision_free_supplement |
 | 8 | Euronext | 81.27 | 307 | 381 | not_in_supplement_allowlist |
