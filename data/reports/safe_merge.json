@@ -9,56 +9,96 @@
     "before_rows": 98597,
     "after_rows": 98597,
     "overall_shrink_pct": 0.0,
-    "removed_rows": 1,
-    "evidenced_removed_rows": 1,
+    "removed_rows": 0,
+    "evidenced_removed_rows": 0,
     "unevidenced_removed_rows": 0,
-    "critical_field_changes": 2,
+    "critical_field_changes": 12,
     "unevidenced_critical_field_changes": 0,
     "before_duplicate_listing_keys": 0,
     "after_duplicate_listing_keys": 0,
     "generated_official_change_evidence_rows": 0,
-    "generated_reviewed_transition_evidence_rows": 1
+    "generated_reviewed_transition_evidence_rows": 0
   },
   "failures": [],
   "unevidenced_removed_listing_keys": [],
-  "evidenced_removed_listing_keys": [
-    "NASDAQ::LAB"
-  ],
+  "evidenced_removed_listing_keys": [],
   "unevidenced_critical_field_changes": [],
   "critical_field_changes": [
     {
-      "listing_key": "NASDAQ::BLNK",
-      "field_name": "name",
-      "old_value": "Blink Charging Co",
-      "new_value": "Blink Energy Co."
+      "listing_key": "ASX::RGT",
+      "field_name": "isin",
+      "old_value": "AU000000MXC6",
+      "new_value": "AU0000326647"
     },
     {
-      "listing_key": "NASDAQ::BLNK",
-      "field_name": "isin",
-      "old_value": "US09354A1007",
-      "new_value": "US09354A2096"
+      "listing_key": "FSX::6BG",
+      "field_name": "name",
+      "old_value": "Lytix Biopharma AS",
+      "new_value": "Lytix Biopharma ASA"
+    },
+    {
+      "listing_key": "KOSDAQ::234690",
+      "field_name": "name",
+      "old_value": "Green Cross Wellbeing Corp.",
+      "new_value": "GC WellBeing Corporation"
+    },
+    {
+      "listing_key": "NSE_IN::CMLL",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Energy"
+    },
+    {
+      "listing_key": "NSE_IN::TONBO",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Industrials"
+    },
+    {
+      "listing_key": "NSE_IN::VCL",
+      "field_name": "stock_sector",
+      "old_value": "Materials",
+      "new_value": "Consumer Discretionary"
+    },
+    {
+      "listing_key": "SSE::601366",
+      "field_name": "name",
+      "old_value": "Qingdao Liqun Department Store Group Co Ltd",
+      "new_value": "Liqun Commercial Group Co.,Ltd."
+    },
+    {
+      "listing_key": "SZSE::000524",
+      "field_name": "name",
+      "old_value": "Guangzhou Dongfang Hotel Co Ltd",
+      "new_value": "Guangzhou Lingnan Group Holdings Company Limited"
+    },
+    {
+      "listing_key": "SZSE::002168",
+      "field_name": "name",
+      "old_value": "Shenzhen Hifuture Electric",
+      "new_value": "Chongqing Hifuture Information Technology Co., Ltd."
+    },
+    {
+      "listing_key": "TPEX::6227",
+      "field_name": "name",
+      "old_value": "Galaxy Far East",
+      "new_value": "Macnica Galaxy Inc."
+    },
+    {
+      "listing_key": "TSE::4994",
+      "field_name": "name",
+      "old_value": "Taisei Lamick Group",
+      "new_value": "Taisei Lamick Group Head Quarter & Innovation Co.,Ltd."
+    },
+    {
+      "listing_key": "TSXV::GPS",
+      "field_name": "stock_sector",
+      "old_value": "Consumer Discretionary",
+      "new_value": "Materials"
     }
   ],
   "generated_official_change_evidence": [],
-  "generated_reviewed_transition_evidence": [
-    {
-      "listing_key": "NASDAQ::LAB",
-      "ticker": "LAB",
-      "exchange": "NASDAQ",
-      "event_type": "delisted",
-      "field_name": "",
-      "old_value": "Standard Biotools Inc",
-      "new_value": "",
-      "before_row_sha256": "f6b890c6a35d53135cb1ed0f360159fd61d6ee8a940ca68158110a535cd8fb02",
-      "effective_at": "",
-      "observed_at": "2026-12-15T10:25:38Z",
-      "source_key": "nasdaq_corporate_actions_alert",
-      "source_url": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-914",
-      "source_report": "data/review_overrides/listing_transitions.csv",
-      "observation_id": "ac60b2b4f2bbfb3599c10a07",
-      "evidence_status": "reviewed"
-    }
-  ],
+  "generated_reviewed_transition_evidence": [],
   "venue_findings": [
     {
       "exchange": "ADX",
@@ -461,7 +501,7 @@
       "before_rows": 4786,
       "after_rows": 4786,
       "shrink_pct": 0.0,
-      "removed_rows": 1,
+      "removed_rows": 0,
       "unevidenced_removed_rows": 0,
       "status": "pass"
     },
