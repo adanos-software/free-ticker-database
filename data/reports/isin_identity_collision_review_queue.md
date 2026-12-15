@@ -1,6 +1,6 @@
 # ISIN Identity Collision Review Queue
 
-Generated: `2026-12-15T10:34:01Z`
+Generated: `2026-12-15T12:29:02Z`
 
 Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by distinct issuer names (a provable anomaly) and applies no ISIN, country, or name change without official listing-keyed evidence.
 
@@ -8,18 +8,18 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 
 | Metric | Value |
 | --- | ---: |
-| Collision groups | 117 |
-| Listings involved | 343 |
+| Collision groups | 116 |
+| Listings involved | 341 |
 | Ticker-collision groups | 27 |
 | Open groups | 18 |
-| Closed same-issuer reviewed | 99 |
+| Closed same-issuer reviewed | 98 |
 | Direct identifier apply allowed rows | 0 |
 
 ## Decision Candidates
 
 | Decision candidate | Groups |
 | --- | ---: |
-| isin_shared_by_distinct_issuers | 90 |
+| isin_shared_by_distinct_issuers | 89 |
 | ticker_collision_isin_misassignment_suspected | 27 |
 
 ## Next Review Batches
