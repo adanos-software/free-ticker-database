@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-15T08:37:56Z",
+    "generated_at": "2026-12-15T09:05:25Z",
     "policy": "ISIN identity collisions are reported for review only. No ISIN, country, name, or scope change is authorized without official listing-keyed evidence.",
     "source_files": {
       "listings_csv": "data/listings.csv",
@@ -1187,44 +1187,6 @@
       "review_gate": "Do not change, blank, or reassign any ISIN, country, or name until official listing-keyed identifier evidence (national numbering agency / issuer / exchange security master) confirms which listing holds the ISIN.",
       "review_queue": "manual_isin_identity_review",
       "shared_tickers": "MERG"
-    },
-    {
-      "_members": [
-        {
-          "asset_type": "Stock",
-          "country": "Germany",
-          "country_code": "DE",
-          "exchange": "FSX",
-          "listing_key": "FSX::CFC",
-          "name": "UET United Electronic Technology AG",
-          "ticker": "CFC"
-        },
-        {
-          "asset_type": "Stock",
-          "country": "Germany",
-          "country_code": "DE",
-          "exchange": "XETRA",
-          "listing_key": "XETRA::CFC",
-          "name": "aconnic AG",
-          "ticker": "CFC"
-        }
-      ],
-      "closure_status": "closed_same_issuer_reviewed",
-      "cluster_count": "2",
-      "collision_signals": "name_clusters_disjoint;ticker_collision;registered_country_known",
-      "decision_candidate": "ticker_collision_isin_misassignment_suspected",
-      "isin": "DE000A0LBKW6",
-      "isin_valid": "true",
-      "listing_count": "2",
-      "listing_keys": "FSX::CFC|XETRA::CFC",
-      "member_exchanges": "FSX | XETRA",
-      "member_names": "UET United Electronic Technology AG | aconnic AG",
-      "member_tickers": "CFC",
-      "recommended_next_source": "Official national numbering agency (ISIN registry) or issuer/exchange security master keyed to the exact listing_key.",
-      "registered_country": "Germany",
-      "review_gate": "Do not change, blank, or reassign any ISIN, country, or name until official listing-keyed identifier evidence (national numbering agency / issuer / exchange security master) confirms which listing holds the ISIN.",
-      "review_queue": "manual_isin_identity_review",
-      "shared_tickers": "CFC"
     },
     {
       "_members": [
@@ -5478,18 +5440,18 @@
     "advisory_policy": {
       "direct_identifier_apply_allowed_rows": 0,
       "identity_change_authorized": false,
-      "review_required_groups": 118,
+      "review_required_groups": 117,
       "source_gate": "ISIN identity collision rows are advisory only; apply no ISIN, country, name, scope, merge, or dedupe change without listing-keyed official identifier evidence and reviewer approval."
     },
-    "closed_groups": 100,
-    "collision_groups": 118,
+    "closed_groups": 99,
+    "collision_groups": 117,
     "decision_candidate_totals": {
       "isin_shared_by_distinct_issuers": 90,
-      "ticker_collision_isin_misassignment_suspected": 28
+      "ticker_collision_isin_misassignment_suspected": 27
     },
     "direct_identifier_apply_allowed_rows": 0,
-    "generated_at": "2026-12-15T08:37:56Z",
-    "listings_involved": 345,
+    "generated_at": "2026-12-15T09:05:25Z",
+    "listings_involved": 343,
     "next_review_batches": [
       {
         "collision_groups": 25,
@@ -5507,11 +5469,6 @@
         "registered_country": "Singapore"
       },
       {
-        "collision_groups": 7,
-        "decision_candidate": "ticker_collision_isin_misassignment_suspected",
-        "registered_country": "Germany"
-      },
-      {
         "collision_groups": 6,
         "decision_candidate": "isin_shared_by_distinct_issuers",
         "registered_country": "Germany"
@@ -5520,6 +5477,11 @@
         "collision_groups": 6,
         "decision_candidate": "isin_shared_by_distinct_issuers",
         "registered_country": "Sweden"
+      },
+      {
+        "collision_groups": 6,
+        "decision_candidate": "ticker_collision_isin_misassignment_suspected",
+        "registered_country": "Germany"
       },
       {
         "collision_groups": 5,
@@ -5658,7 +5620,7 @@
       "China": 3,
       "Denmark": 1,
       "France": 4,
-      "Germany": 13,
+      "Germany": 12,
       "Greece": 1,
       "India": 7,
       "Ireland": 1,
@@ -5676,6 +5638,6 @@
       "United States": 37,
       "unknown": 2
     },
-    "ticker_collision_groups": 28
+    "ticker_collision_groups": 27
   }
 }

@@ -1,6 +1,6 @@
 # Database Validation Report
 
-Generated at: `2026-12-15T08:42:42Z`
+Generated at: `2026-12-15T09:10:18Z`
 
 Status: `PASS`
 
@@ -8,9 +8,9 @@ Status: `PASS`
 
 | Metric | Value |
 |---|---:|
-| ticker_rows | 65,960 |
+| ticker_rows | 65,958 |
 | listing_rows | 98,597 |
-| adanos_reference_rows | 65,960 |
+| adanos_reference_rows | 65,958 |
 | entry_quality_rows | 98,597 |
 | error_gates | 88 |
 | failed_error_gates | 0 |
