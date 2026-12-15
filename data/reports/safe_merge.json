@@ -7,902 +7,94 @@
   },
   "summary": {
     "before_rows": 98416,
-    "after_rows": 98416,
+    "after_rows": 98597,
     "overall_shrink_pct": 0.0,
-    "removed_rows": 0,
-    "evidenced_removed_rows": 0,
+    "removed_rows": 3,
+    "evidenced_removed_rows": 3,
     "unevidenced_removed_rows": 0,
-    "critical_field_changes": 146,
+    "critical_field_changes": 2,
     "unevidenced_critical_field_changes": 0,
     "before_duplicate_listing_keys": 0,
     "after_duplicate_listing_keys": 0,
     "generated_official_change_evidence_rows": 0,
-    "generated_reviewed_transition_evidence_rows": 0
+    "generated_reviewed_transition_evidence_rows": 3
   },
   "failures": [],
   "unevidenced_removed_listing_keys": [],
-  "evidenced_removed_listing_keys": [],
+  "evidenced_removed_listing_keys": [
+    "TSX::COPP",
+    "TSX::HURA",
+    "TSX::RBOT"
+  ],
   "unevidenced_critical_field_changes": [],
   "critical_field_changes": [
     {
-      "listing_key": "HKEX::03364",
-      "field_name": "stock_sector",
-      "old_value": "",
-      "new_value": "Consumer Discretionary"
-    },
-    {
-      "listing_key": "NSE_IN::BAJAJNIV",
-      "field_name": "stock_sector",
-      "old_value": "",
-      "new_value": "Financials"
-    },
-    {
-      "listing_key": "OTC::CBRA",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "US14216J1097"
-    },
-    {
-      "listing_key": "OTC::HMKIY",
-      "field_name": "stock_sector",
-      "old_value": "",
-      "new_value": "Consumer Discretionary"
-    },
-    {
-      "listing_key": "TSX::AAPU",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA54315B7714"
-    },
-    {
-      "listing_key": "TSX::AEME",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA4179161035"
-    },
-    {
-      "listing_key": "TSX::AGCC",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA3799611056"
-    },
-    {
-      "listing_key": "TSX::AIQ",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA37949S1048"
-    },
-    {
-      "listing_key": "TSX::AMDY",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA4175171095"
-    },
-    {
-      "listing_key": "TSX::AMZP",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA3799671027"
-    },
-    {
-      "listing_key": "TSX::AMZU",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA54315B7631"
-    },
-    {
-      "listing_key": "TSX::ANTE",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA41752B1094"
-    },
-    {
-      "listing_key": "TSX::ANTE",
-      "field_name": "etf_category",
-      "old_value": "",
-      "new_value": "Equity"
-    },
-    {
-      "listing_key": "TSX::ANTU",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA54315B3838"
-    },
-    {
-      "listing_key": "TSX::APLE",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA41751Y1007"
-    },
-    {
-      "listing_key": "TSX::ASHR",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA62579C1041"
-    },
-    {
-      "listing_key": "TSX::ASME",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA41752D1050"
-    },
-    {
-      "listing_key": "TSX::AVGY",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA41757J1075"
-    },
-    {
-      "listing_key": "TSX::BIGY",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA30054D1033"
-    },
-    {
-      "listing_key": "TSX::BNKU",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA54315B6070"
-    },
-    {
-      "listing_key": "TSX::BOTZ",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA37893B1076"
-    },
-    {
-      "listing_key": "TSX::BTCC",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA74642C1023"
-    },
-    {
-      "listing_key": "TSX::CAGR",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA0539201040"
-    },
-    {
-      "listing_key": "TSX::CAKE",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA0539271092"
-    },
-    {
-      "listing_key": "TSX::CAPN",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA14023D1050"
-    },
-    {
-      "listing_key": "TSX::CAPU",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA14022P1099"
-    },
-    {
-      "listing_key": "TSX::CBL",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA3525642078"
-    },
-    {
-      "listing_key": "TSX::CCHI",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA6539443060"
-    },
-    {
-      "listing_key": "TSX::CGMU",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA54315B7060"
-    },
-    {
-      "listing_key": "TSX::CHPS",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA3799331044"
-    },
-    {
-      "listing_key": "TSX::CLHI",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA6539448507"
-    },
-    {
-      "listing_key": "TSX::CMCL",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA37966M1059"
-    },
-    {
-      "listing_key": "TSX::CMCX",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA17165B3083"
-    },
-    {
-      "listing_key": "TSX::CNYE",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA4179081001"
-    },
-    {
-      "listing_key": "TSX::COMX",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA37966Q1063"
-    },
-    {
-      "listing_key": "TSX::CONY",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA41756U1030"
-    },
-    {
-      "listing_key": "TSX::COPX",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA37962M1095"
-    },
-    {
-      "listing_key": "TSX::CRCY",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA41757K1049"
-    },
-    {
-      "listing_key": "TSX::CSHI",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA6539448358"
-    },
-    {
-      "listing_key": "TSX::DACL",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA25060Y1097"
-    },
-    {
-      "listing_key": "TSX::DCC",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA25058M1095"
-    },
-    {
-      "listing_key": "TSX::DGR",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA12559L2021"
-    },
-    {
-      "listing_key": "TSX::DJEQ",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA2509221016"
-    },
-    {
-      "listing_key": "TSX::DJGR",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA25060P1080"
-    },
-    {
-      "listing_key": "TSX::DPAY.V",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA26800A2039"
-    },
-    {
-      "listing_key": "TSX::DPAY.V",
-      "field_name": "etf_category",
-      "old_value": "",
-      "new_value": "Equity"
-    },
-    {
-      "listing_key": "TSX::DRAM",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA37967B1085"
-    },
-    {
-      "listing_key": "TSX::EASY",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA30054W1014"
-    },
-    {
-      "listing_key": "TSX::EBIT",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA09175J1084"
-    },
-    {
-      "listing_key": "TSX::EGHI",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA65445H1082"
-    },
-    {
-      "listing_key": "TSX::EGHI",
-      "field_name": "etf_category",
-      "old_value": "",
-      "new_value": "Equity"
-    },
-    {
-      "listing_key": "TSX::ENHI",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA6539446030"
-    },
-    {
-      "listing_key": "TSX::EPHI",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA65445D1078"
-    },
-    {
-      "listing_key": "TSX::EQHI",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA65445F1027"
-    },
-    {
-      "listing_key": "TSX::EQLT",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA67120W1032"
-    },
-    {
-      "listing_key": "TSX::ESGE",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA05600J1012"
-    },
-    {
-      "listing_key": "TSX::ESGG",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA09662J1084"
-    },
-    {
-      "listing_key": "TSX::EUHI",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA65445G1000"
-    },
-    {
-      "listing_key": "TSX::FGBL",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA3469281040"
-    },
-    {
-      "listing_key": "TSX::FHI",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA17162H1001"
-    },
-    {
-      "listing_key": "TSX::FORU",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA34513J1075"
-    },
-    {
-      "listing_key": "TSX::FTLS",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA33744B1076"
-    },
-    {
-      "listing_key": "TSX::GOGY",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA41751X1024"
-    },
-    {
-      "listing_key": "TSX::GOOP",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA3799701063"
-    },
-    {
-      "listing_key": "TSX::GRO",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA35353L2012"
-    },
-    {
-      "listing_key": "TSX::HALO",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA78249Y1025"
-    },
-    {
-      "listing_key": "TSX::HTB",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA37963U1003"
-    },
-    {
-      "listing_key": "TSX::IGET",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA4612921045"
-    },
-    {
-      "listing_key": "TSX::IMAX",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA40745E1051"
-    },
-    {
-      "listing_key": "TSX::INTE",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA41757U1021"
-    },
-    {
-      "listing_key": "TSX::IUMF",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA46147A1049"
-    },
-    {
-      "listing_key": "TSX::JAVA",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA46658V1094"
-    },
-    {
-      "listing_key": "TSX::JBND",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA4812CD1029"
-    },
-    {
-      "listing_key": "TSX::JGLO",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA48130J1003"
-    },
-    {
-      "listing_key": "TSX::JGRO",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA4812CC1046"
-    },
-    {
-      "listing_key": "TSX::JIDE",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA48090B1058"
-    },
-    {
-      "listing_key": "TSX::JPHE",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA4179211038"
-    },
-    {
-      "listing_key": "TSX::JPIE",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA46660V1058"
-    },
-    {
-      "listing_key": "TSX::JPST",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA4812CE1002"
-    },
-    {
-      "listing_key": "TSX::KGHI",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA6539448275"
-    },
-    {
-      "listing_key": "TSX::LITX",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA3799471048"
-    },
-    {
-      "listing_key": "TSX::MBAP",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA56503B1094"
-    },
-    {
-      "listing_key": "TSX::MBND",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA56501G1000"
-    },
-    {
-      "listing_key": "TSX::MCAP",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA5649311035"
-    },
-    {
-      "listing_key": "TSX::MEDX",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA3799411077"
-    },
-    {
-      "listing_key": "TSX::METU",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA54315B4257"
-    },
-    {
-      "listing_key": "TSX::MINT",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA56502M1068"
-    },
-    {
-      "listing_key": "TSX::MMID",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA55843F2008"
-    },
-    {
-      "listing_key": "TSX::MMSD",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA55454R1055"
-    },
-    {
-      "listing_key": "TSX::MOAT",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA6069531078"
-    },
-    {
-      "listing_key": "TSX::MORE",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA55454B1004"
-    },
-    {
-      "listing_key": "TSX::MSFU",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA54315B7482"
-    },
-    {
-      "listing_key": "TSX::MSTU",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA54315B3341"
-    },
-    {
-      "listing_key": "TSX::MSTY",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA41757A1066"
-    },
-    {
-      "listing_key": "TSX::MSTZ",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA54315B6310"
-    },
-    {
-      "listing_key": "TSX::MTRX",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA37966A1012"
-    },
-    {
-      "listing_key": "TSX::MUU",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA54315B3754"
-    },
-    {
-      "listing_key": "TSX::NBIX",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA62881E1034"
-    },
-    {
-      "listing_key": "TSX::NFLY",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA41757E1088"
-    },
-    {
-      "listing_key": "TSX::NMBL",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA59002Q1063"
-    },
-    {
-      "listing_key": "TSX::NVDD",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA54315B6807"
-    },
-    {
-      "listing_key": "TSX::NVDU",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA54315B7227"
-    },
-    {
-      "listing_key": "TSX::OILD",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA54315B3267"
-    },
-    {
-      "listing_key": "TSX::ORBX",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA37966L1076"
-    },
-    {
-      "listing_key": "TSX::PAYS",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA3799371057"
-    },
-    {
-      "listing_key": "TSX::PAYT",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA11223M1095"
-    },
-    {
-      "listing_key": "TSX::PLTU",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA54315B4174"
-    },
-    {
-      "listing_key": "TSX::PREF",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA74739R1038"
-    },
-    {
-      "listing_key": "TSX::PXS",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA46141V1040"
-    },
-    {
-      "listing_key": "TSX::QQQD",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA54315B8050"
-    },
-    {
-      "listing_key": "TSX::QQQT",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA30054M2022"
-    },
-    {
-      "listing_key": "TSX::QQQU",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA54315B2012"
-    },
-    {
-      "listing_key": "TSX::RCTR",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA3369301021"
-    },
-    {
-      "listing_key": "TSX::REIT",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA3799521040"
-    },
-    {
-      "listing_key": "TSX::SBT",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA74641C1032"
-    },
-    {
-      "listing_key": "TSX::SBUL",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA65444H1091"
-    },
-    {
-      "listing_key": "TSX::SCND",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA0866031077"
-    },
-    {
-      "listing_key": "TSX::SHLD",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA3799561053"
-    },
-    {
-      "listing_key": "TSX::SHPU",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA54315B5403"
-    },
-    {
-      "listing_key": "TSX::SLVX",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA3799601073"
-    },
-    {
-      "listing_key": "TSX::SNDU",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA54315B3184"
-    },
-    {
-      "listing_key": "TSX::SPFD",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA62580M2085"
-    },
-    {
-      "listing_key": "TSX::SPXE",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA4179391053"
-    },
-    {
-      "listing_key": "TSX::SPYD",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA54315B8886"
-    },
-    {
-      "listing_key": "TSX::SPYU",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA54315B3002"
-    },
-    {
-      "listing_key": "TSX::SQQQ",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA0869041099"
-    },
-    {
-      "listing_key": "TSX::SVCC",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA37966W1032"
-    },
-    {
-      "listing_key": "TSX::TBCG",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA87252C1059"
-    },
-    {
-      "listing_key": "TSX::TBCH",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA87252P1062"
-    },
-    {
-      "listing_key": "TSX::TBIL",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA41753K1084"
-    },
-    {
-      "listing_key": "TSX::TCB",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA87818U1021"
-    },
-    {
-      "listing_key": "TSX::TECY",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA3009251040"
-    },
-    {
-      "listing_key": "TSX::TLTX",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA37966J1021"
-    },
-    {
-      "listing_key": "TSX::TQQQ",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA0869121024"
-    },
-    {
-      "listing_key": "TSX::TSLD",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA54315B6724"
-    },
-    {
-      "listing_key": "TSX::TSLP",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA3799801053"
-    },
-    {
-      "listing_key": "TSX::TSLY",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA41756Q1028"
-    },
-    {
-      "listing_key": "TSX::TSPX",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA0869101067"
-    },
-    {
-      "listing_key": "TSX::UTES",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA30054A1093"
-    },
-    {
-      "listing_key": "TSX::VCOR",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA92214K1049"
-    },
-    {
-      "listing_key": "TSX::VEM",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA92214B1040"
-    },
-    {
-      "listing_key": "TSX::WXM",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA12554M1068"
-    },
-    {
-      "listing_key": "TSX::XINT",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA46390B1067"
-    },
-    {
-      "listing_key": "TSX::XRP",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA2999351141"
-    },
-    {
-      "listing_key": "TSX::ZGLD",
+      "listing_key": "TSX::CLUP",
       "field_name": "isin",
       "old_value": "",
-      "new_value": "CA05611P2035"
+      "new_value": "CA54315B8472"
     },
     {
-      "listing_key": "TSX::ZINC",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA09656D1096"
+      "listing_key": "TSX::SAFE",
+      "field_name": "name",
+      "old_value": "Global X Equal Weight Canadian Insurance Index ETF",
+      "new_value": "Global X Equal Weight Canadian Life Insurance Index ETF"
     }
   ],
   "generated_official_change_evidence": [],
-  "generated_reviewed_transition_evidence": [],
+  "generated_reviewed_transition_evidence": [
+    {
+      "listing_key": "TSX::HURA",
+      "ticker": "HURA",
+      "exchange": "TSX",
+      "event_type": "delisted",
+      "field_name": "",
+      "old_value": "Global X Uranium Index ETF",
+      "new_value": "",
+      "before_row_sha256": "05a88d30f9936083933e449e1acbf0a4ca972927d06f0b5b4fb001eba998ec93",
+      "effective_at": "",
+      "observed_at": "2026-12-15T08:34:02Z",
+      "source_key": "globalx_press_release",
+      "source_url": "https://www.globalx.ca/news/press-releases/global-x-completes-changes-for-five-etfs",
+      "source_report": "data/review_overrides/listing_transitions.csv",
+      "observation_id": "9360be24e8bbe715a8253ee2",
+      "evidence_status": "reviewed"
+    },
+    {
+      "listing_key": "TSX::RBOT",
+      "ticker": "RBOT",
+      "exchange": "TSX",
+      "event_type": "delisted",
+      "field_name": "",
+      "old_value": "Global X Robotics & AI Index ETF",
+      "new_value": "",
+      "before_row_sha256": "bc6bee30f42821610f7d9c53cab8f6cbef6c25d5d1bc2f676a636790367b4074",
+      "effective_at": "",
+      "observed_at": "2026-12-15T08:34:02Z",
+      "source_key": "globalx_press_release",
+      "source_url": "https://www.globalx.ca/news/press-releases/global-x-completes-changes-for-five-etfs",
+      "source_report": "data/review_overrides/listing_transitions.csv",
+      "observation_id": "b24d0e97f4dfff560c93ddf6",
+      "evidence_status": "reviewed"
+    },
+    {
+      "listing_key": "TSX::COPP",
+      "ticker": "COPP",
+      "exchange": "TSX",
+      "event_type": "delisted",
+      "field_name": "",
+      "old_value": "Global X Copper Producers Index ETF",
+      "new_value": "",
+      "before_row_sha256": "74e54993b33b8d859e05640cc1008723f4ce2da7522d0c0177034ec9673a0cb4",
+      "effective_at": "",
+      "observed_at": "2026-12-15T08:34:02Z",
+      "source_key": "globalx_press_release",
+      "source_url": "https://www.globalx.ca/news/press-releases/global-x-completes-changes-for-five-etfs",
+      "source_report": "data/review_overrides/listing_transitions.csv",
+      "observation_id": "d08b1ee4b5d51df7061d0606",
+      "evidence_status": "reviewed"
+    }
+  ],
   "venue_findings": [
     {
       "exchange": "ADX",
@@ -916,7 +108,7 @@
     {
       "exchange": "AMS",
       "before_rows": 779,
-      "after_rows": 779,
+      "after_rows": 782,
       "shrink_pct": 0.0,
       "removed_rows": 0,
       "unevidenced_removed_rows": 0,
@@ -1069,7 +261,7 @@
     {
       "exchange": "Borsa Italiana",
       "before_rows": 278,
-      "after_rows": 278,
+      "after_rows": 433,
       "shrink_pct": 0.0,
       "removed_rows": 0,
       "unevidenced_removed_rows": 0,
@@ -1258,7 +450,7 @@
     {
       "exchange": "LSE",
       "before_rows": 7190,
-      "after_rows": 7190,
+      "after_rows": 7206,
       "shrink_pct": 0.0,
       "removed_rows": 0,
       "unevidenced_removed_rows": 0,
@@ -1483,7 +675,7 @@
     {
       "exchange": "SIX",
       "before_rows": 1382,
-      "after_rows": 1382,
+      "after_rows": 1388,
       "shrink_pct": 0.0,
       "removed_rows": 0,
       "unevidenced_removed_rows": 0,
@@ -1564,9 +756,9 @@
     {
       "exchange": "TSX",
       "before_rows": 2604,
-      "after_rows": 2604,
-      "shrink_pct": 0.0,
-      "removed_rows": 0,
+      "after_rows": 2602,
+      "shrink_pct": 0.076805,
+      "removed_rows": 3,
       "unevidenced_removed_rows": 0,
       "status": "pass"
     },
@@ -1636,7 +828,7 @@
     {
       "exchange": "XETRA",
       "before_rows": 5706,
-      "after_rows": 5706,
+      "after_rows": 5709,
       "shrink_pct": 0.0,
       "removed_rows": 0,
       "unevidenced_removed_rows": 0,

@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "generated_at": "2026-12-15T07:17:09Z",
-    "rows": 98416,
+    "generated_at": "2026-12-15T08:39:19Z",
+    "rows": 98597,
     "csv_out": "data/reports/entry_quality.csv",
     "source_files": {
       "listings_csv": "data/listings.csv",
@@ -15,26 +15,26 @@
   "summary": {
     "status_counts": {
       "notice": 14,
-      "pass": 87417,
-      "source_gap": 10938,
+      "pass": 87594,
+      "source_gap": 10942,
       "warn": 47
     },
     "evidence_level_counts": {
       "identifier_enriched": 4591,
-      "official_reference": 88486,
-      "scoped_source_gap": 274,
-      "valid_isin": 5065
+      "official_reference": 88663,
+      "scoped_source_gap": 273,
+      "valid_isin": 5070
     },
     "severity_counts": {
       "high": 25,
       "low": 15,
       "medium": 23,
-      "source_gap": 11342
+      "source_gap": 11345
     },
     "issue_counts": {
-      "official_reference_gap": 6643,
+      "official_reference_gap": 6647,
       "venue_missing_official_source": 3287,
-      "expected_missing_primary_isin": 686,
+      "expected_missing_primary_isin": 685,
       "missing_stock_sector": 544,
       "missing_etf_category": 182,
       "official_isin_mismatch": 24,
@@ -68,7 +68,7 @@
       },
       {
         "exchange": "XETRA",
-        "pass": 5446,
+        "pass": 5449,
         "source_gap": 259,
         "warn": 1
       },
@@ -84,7 +84,7 @@
       {
         "exchange": "AMS",
         "pass": 559,
-        "source_gap": 220
+        "source_gap": 223
       },
       {
         "exchange": "XDUS",
@@ -97,8 +97,8 @@
       },
       {
         "exchange": "TSX",
-        "pass": 2423,
-        "source_gap": 180,
+        "pass": 2420,
+        "source_gap": 181,
         "warn": 1
       },
       {
@@ -110,7 +110,7 @@
       },
       {
         "exchange": "LSE",
-        "pass": 7035,
+        "pass": 7051,
         "source_gap": 153,
         "warn": 2
       },
