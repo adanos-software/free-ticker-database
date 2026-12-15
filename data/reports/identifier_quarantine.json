@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-14T08:24:43Z",
+  "generated_at": "2026-12-15T05:13:51Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
   "conflict_count": 2065,
-  "decision_rows": 6784,
+  "decision_rows": 6783,
   "action_counts": {
     "kept_listing_keyed_identifier": 1328,
     "proposed_clear_conflicting_identifier": 1071,
-    "quarantined_unresolved_identifier": 4385
+    "quarantined_unresolved_identifier": 4384
   },
   "cleared_rows": 0,
   "proposed_clear_rows": 1071,
-  "quarantined_rows": 4385,
+  "quarantined_rows": 4384,
   "retained_rows": 1328,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
@@ -19268,6 +19268,45 @@
       "retained_isin": "ES0137650018"
     },
     {
+      "conflict_id": "6010c01110a953da3a3d",
+      "isin": "ES0139140174",
+      "listing_key": "BME::COL",
+      "ticker": "COL",
+      "exchange": "BME",
+      "name": "Inmobiliaria Colonial SA",
+      "asset_type": "Stock",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "ES0139140174"
+    },
+    {
+      "conflict_id": "6010c01110a953da3a3d",
+      "isin": "ES0139140174",
+      "listing_key": "LSE::0RID",
+      "ticker": "0RID",
+      "exchange": "LSE",
+      "name": "Colonial SFL SOCIMI S.A.",
+      "asset_type": "Stock",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "ES0139140174"
+    },
+    {
+      "conflict_id": "6010c01110a953da3a3d",
+      "isin": "ES0139140174",
+      "listing_key": "OTC::IMQCF",
+      "ticker": "IMQCF",
+      "exchange": "OTC",
+      "name": "Inmobiliaria Colonial SOCIMI S.A",
+      "asset_type": "Stock",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "ES0139140174"
+    },
+    {
       "conflict_id": "5bf981e678b6c6ea213c",
       "isin": "ES0157261019",
       "listing_key": "BME::ROVI",
@@ -19520,7 +19559,7 @@
       "listing_key": "LSE::0RI5",
       "ticker": "0RI5",
       "exchange": "LSE",
-      "name": "Red Electrica Corporacion SA",
+      "name": "Redeia Corporacion SA",
       "asset_type": "Stock",
       "action": "quarantined_unresolved_identifier",
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
@@ -82747,58 +82786,6 @@
       "retained_isin": "US83088M1027"
     },
     {
-      "conflict_id": "514a659b266f13f6a89e",
-      "isin": "US8318652091",
-      "listing_key": "LSE::0L7A",
-      "ticker": "0L7A",
-      "exchange": "LSE",
-      "name": "A.O. Smith Corp.",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "US8318652091"
-    },
-    {
-      "conflict_id": "514a659b266f13f6a89e",
-      "isin": "US8318652091",
-      "listing_key": "NYSE::AOS",
-      "ticker": "AOS",
-      "exchange": "NYSE",
-      "name": "Smith AO Corporation",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "US8318652091"
-    },
-    {
-      "conflict_id": "514a659b266f13f6a89e",
-      "isin": "US8318652091",
-      "listing_key": "XETRA::3SM",
-      "ticker": "3SM",
-      "exchange": "XETRA",
-      "name": "SMITH -A.O.- CORP.   DL 1",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "US8318652091"
-    },
-    {
-      "conflict_id": "514a659b266f13f6a89e",
-      "isin": "US8318652091",
-      "listing_key": "XSTU::3SM",
-      "ticker": "3SM",
-      "exchange": "XSTU",
-      "name": "A.O. Smith Corp",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "US8318652091"
-    },
-    {
       "conflict_id": "ae0f1afd1bfdd43b88cd",
       "isin": "US83417M1045",
       "listing_key": "FSX::2ED",
@@ -84468,7 +84455,7 @@
       "listing_key": "NYSE::TPL",
       "ticker": "TPL",
       "exchange": "NYSE",
-      "name": "Texas Pacific Land Trust",
+      "name": "Texas Pacific Land Corporation",
       "asset_type": "Stock",
       "action": "proposed_clear_conflicting_identifier",
       "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
