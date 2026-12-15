@@ -1,11 +1,11 @@
 {
   "summary": {
-    "generated_at": "2026-12-15T14:22:43Z",
-    "rows": 8123,
+    "generated_at": "2026-12-15T15:44:12Z",
+    "rows": 8121,
     "field_totals": {
       "missing_etf_category": 173,
-      "missing_isin_primary": 696,
-      "missing_sector_stock": 574,
+      "missing_isin_primary": 695,
+      "missing_sector_stock": 573,
       "official_reference_gap": 6680
     },
     "class_totals": {
@@ -22,7 +22,7 @@
       "fundlike_stock_sector_gap": 32,
       "inactive_or_legacy_identifier_gap": 17,
       "official_current_directory_absent_identifier_gap": 2,
-      "official_identifier_not_exposed_source_gap": 135,
+      "official_identifier_not_exposed_source_gap": 134,
       "official_identifier_reference_unmatched_gap": 14,
       "official_identifier_source_gap": 1,
       "official_industry_taxonomy_unavailable_gap": 411,
@@ -30,7 +30,7 @@
       "official_reference_symbol_collision_gap": 1271,
       "official_reference_unmatched_source_gap": 5409,
       "otc_sector_source_gap": 85,
-      "shell_or_cpc_sector_gap": 8
+      "shell_or_cpc_sector_gap": 7
     },
     "class_by_field": {
       "missing_etf_category:commodity_etf_category_gap": 11,
@@ -44,7 +44,7 @@
       "missing_isin_primary:fund_or_trust_identifier_gap": 400,
       "missing_isin_primary:inactive_or_legacy_identifier_gap": 17,
       "missing_isin_primary:official_current_directory_absent_identifier_gap": 2,
-      "missing_isin_primary:official_identifier_not_exposed_source_gap": 135,
+      "missing_isin_primary:official_identifier_not_exposed_source_gap": 134,
       "missing_isin_primary:official_identifier_reference_unmatched_gap": 14,
       "missing_isin_primary:official_identifier_source_gap": 1,
       "missing_sector_stock:adr_cdr_or_depositary_sector_gap": 6,
@@ -52,7 +52,7 @@
       "missing_sector_stock:fundlike_stock_sector_gap": 32,
       "missing_sector_stock:official_industry_taxonomy_unavailable_gap": 411,
       "missing_sector_stock:otc_sector_source_gap": 85,
-      "missing_sector_stock:shell_or_cpc_sector_gap": 8,
+      "missing_sector_stock:shell_or_cpc_sector_gap": 7,
       "official_reference_gap:official_reference_symbol_collision_gap": 1271,
       "official_reference_gap:official_reference_unmatched_source_gap": 5409
     },
@@ -106,7 +106,7 @@
         },
         {
           "exchange": "NASDAQ",
-          "rows": 109
+          "rows": 108
         },
         {
           "exchange": "ASX",
@@ -160,7 +160,7 @@
         },
         {
           "exchange": "NASDAQ",
-          "rows": 26
+          "rows": 25
         },
         {
           "exchange": "XSTU",
@@ -8313,23 +8313,6 @@
       "recommended_next_source": "Separate official CSD/security registry or exchange detail feed with ISIN.",
       "source_gate": "Exact symbol/name and direct ISIN evidence; do not infer from issuer name or exchange membership.",
       "source_gap_context": "listing_key=NASDAQ::FLD;exchange=NASDAQ;ticker=FLD;asset_type=Stock;field=missing_isin_primary;target_field=isin",
-      "classification_context": "gap_class=official_identifier_not_exposed_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=official_identifier_not_exposed_source_gap"
-    },
-    {
-      "field": "missing_isin_primary",
-      "target_field": "isin",
-      "listing_key": "NASDAQ::FMND",
-      "ticker": "FMND",
-      "exchange": "NASDAQ",
-      "asset_type": "Stock",
-      "name": "Formind Group Inc. - Class A Ordinary Shares",
-      "gap_class": "official_identifier_not_exposed_source_gap",
-      "review_needed": "true",
-      "confidence_policy": "An implemented official venue source covers the listing universe but does not expose ISIN for this residual identifier class; require a separate CSD/security registry before filling.",
-      "recommended_next_source": "Separate official CSD/security registry or exchange detail feed with ISIN.",
-      "source_gate": "Exact symbol/name and direct ISIN evidence; do not infer from issuer name or exchange membership.",
-      "source_gap_context": "listing_key=NASDAQ::FMND;exchange=NASDAQ;ticker=FMND;asset_type=Stock;field=missing_isin_primary;target_field=isin",
       "classification_context": "gap_class=official_identifier_not_exposed_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=official_identifier_not_exposed_source_gap"
     },
@@ -21269,23 +21252,6 @@
       "source_gap_context": "listing_key=NASDAQ::EVRL;exchange=NASDAQ;ticker=EVRL;asset_type=Stock;field=missing_sector_stock;target_field=stock_sector",
       "classification_context": "gap_class=official_industry_taxonomy_unavailable_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=stock_sector;gap_class=official_industry_taxonomy_unavailable_gap"
-    },
-    {
-      "field": "missing_sector_stock",
-      "target_field": "stock_sector",
-      "listing_key": "NASDAQ::FBLL",
-      "ticker": "FBLL",
-      "exchange": "NASDAQ",
-      "asset_type": "Stock",
-      "name": "Football Manager SPAC Inc. - Class A ordinary shares",
-      "gap_class": "shell_or_cpc_sector_gap",
-      "review_needed": "true",
-      "confidence_policy": "Require current issuer business classification; shell, SPAC, and capital-pool rows must stay unfilled without reviewed evidence.",
-      "recommended_next_source": "Current issuer business description or official industry classification.",
-      "source_gate": "Canonical sector requires active operating-business evidence.",
-      "source_gap_context": "listing_key=NASDAQ::FBLL;exchange=NASDAQ;ticker=FBLL;asset_type=Stock;field=missing_sector_stock;target_field=stock_sector",
-      "classification_context": "gap_class=shell_or_cpc_sector_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=stock_sector;gap_class=shell_or_cpc_sector_gap"
     },
     {
       "field": "missing_sector_stock",
