@@ -1,12 +1,12 @@
 {
   "summary": {
-    "generated_at": "2026-12-15T09:04:47Z",
-    "rows": 8067,
+    "generated_at": "2026-12-15T10:34:06Z",
+    "rows": 8070,
     "field_totals": {
       "missing_etf_category": 168,
-      "missing_isin_primary": 686,
+      "missing_isin_primary": 685,
       "missing_sector_stock": 570,
-      "official_reference_gap": 6643
+      "official_reference_gap": 6647
     },
     "class_totals": {
       "adr_cdr_or_depositary_identifier_gap": 8,
@@ -18,7 +18,7 @@
       "equity_etf_category_gap": 37,
       "exchange_industry_source_gap": 32,
       "fixed_income_etf_category_gap": 10,
-      "fund_or_trust_identifier_gap": 395,
+      "fund_or_trust_identifier_gap": 394,
       "fundlike_stock_sector_gap": 32,
       "inactive_or_legacy_identifier_gap": 17,
       "official_current_directory_absent_identifier_gap": 2,
@@ -27,7 +27,7 @@
       "official_identifier_source_gap": 1,
       "official_industry_taxonomy_unavailable_gap": 408,
       "official_product_taxonomy_unavailable_gap": 107,
-      "official_reference_symbol_collision_gap": 1253,
+      "official_reference_symbol_collision_gap": 1257,
       "official_reference_unmatched_source_gap": 5390,
       "otc_sector_source_gap": 85,
       "shell_or_cpc_sector_gap": 7
@@ -41,7 +41,7 @@
       "missing_isin_primary:adr_cdr_or_depositary_identifier_gap": 8,
       "missing_isin_primary:capital_pool_or_halted_identifier_gap": 28,
       "missing_isin_primary:debt_or_securitized_identifier_gap": 91,
-      "missing_isin_primary:fund_or_trust_identifier_gap": 395,
+      "missing_isin_primary:fund_or_trust_identifier_gap": 394,
       "missing_isin_primary:inactive_or_legacy_identifier_gap": 17,
       "missing_isin_primary:official_current_directory_absent_identifier_gap": 2,
       "missing_isin_primary:official_identifier_not_exposed_source_gap": 130,
@@ -53,7 +53,7 @@
       "missing_sector_stock:official_industry_taxonomy_unavailable_gap": 408,
       "missing_sector_stock:otc_sector_source_gap": 85,
       "missing_sector_stock:shell_or_cpc_sector_gap": 7,
-      "official_reference_gap:official_reference_symbol_collision_gap": 1253,
+      "official_reference_gap:official_reference_symbol_collision_gap": 1257,
       "official_reference_gap:official_reference_unmatched_source_gap": 5390
     },
     "top_exchanges_by_field": {
@@ -118,7 +118,7 @@
         },
         {
           "exchange": "TSX",
-          "rows": 78
+          "rows": 77
         },
         {
           "exchange": "TSXV",
@@ -202,7 +202,7 @@
         },
         {
           "exchange": "AMS",
-          "rows": 203
+          "rows": 206
         },
         {
           "exchange": "BVB",
@@ -222,7 +222,7 @@
         },
         {
           "exchange": "TSX",
-          "rows": 122
+          "rows": 123
         }
       ]
     },
@@ -247,7 +247,7 @@
         "field": "official_reference_gap",
         "gap_class": "official_reference_symbol_collision_gap",
         "exchange": "AMS",
-        "rows": 196,
+        "rows": 199,
         "recommended_next_source": "Official exchange directory plus listing-key review for the row's exchange/security.",
         "source_gate": "Do not close the gap from a same-symbol match on another exchange; require exact exchange/symbol/name/identifier evidence."
       },
@@ -12756,23 +12756,6 @@
     {
       "field": "missing_isin_primary",
       "target_field": "isin",
-      "listing_key": "TSX::CLUP",
-      "ticker": "CLUP",
-      "exchange": "TSX",
-      "asset_type": "ETF",
-      "name": "SavvyLong Geared Crude Oil ETF",
-      "gap_class": "fund_or_trust_identifier_gap",
-      "review_needed": "true",
-      "confidence_policy": "Require fund/trust prospectus, exchange fund masterfile, or reviewed identifier feed; do not propagate from manager or parent-company ISINs.",
-      "recommended_next_source": "Official fund/trust masterfile, prospectus, or reviewed identifier feed.",
-      "source_gate": "Exact fund/trust symbol and product name with checksum.",
-      "source_gap_context": "listing_key=TSX::CLUP;exchange=TSX;ticker=CLUP;asset_type=ETF;field=missing_isin_primary;target_field=isin",
-      "classification_context": "gap_class=fund_or_trust_identifier_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=fund_or_trust_identifier_gap"
-    },
-    {
-      "field": "missing_isin_primary",
-      "target_field": "isin",
       "listing_key": "TSX::CUSD",
       "ticker": "CUSD",
       "exchange": "TSX",
@@ -24690,6 +24673,23 @@
     {
       "field": "official_reference_gap",
       "target_field": "official_reference",
+      "listing_key": "AMS::ACSW",
+      "ticker": "ACSW",
+      "exchange": "AMS",
+      "asset_type": "ETF",
+      "name": "iShares MSCI All Country World Swap UCITS ETF USD (Acc)",
+      "gap_class": "official_reference_symbol_collision_gap",
+      "review_needed": "true",
+      "confidence_policy": "The ticker exists in official evidence for a different exchange or security; do not resolve by symbol alone. Require listing-keyed official evidence or keep the row as a documented collision-hidden gap.",
+      "recommended_next_source": "Official exchange directory plus listing-key review for the row's exchange/security.",
+      "source_gate": "Do not close the gap from a same-symbol match on another exchange; require exact exchange/symbol/name/identifier evidence.",
+      "source_gap_context": "listing_key=AMS::ACSW;exchange=AMS;ticker=ACSW;asset_type=ETF;field=official_reference_gap;target_field=official_reference",
+      "classification_context": "gap_class=official_reference_symbol_collision_gap;review_needed=true;confidence_policy_present=true;name_present=true",
+      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=official_reference;gap_class=official_reference_symbol_collision_gap"
+    },
+    {
+      "field": "official_reference_gap",
+      "target_field": "official_reference",
       "listing_key": "AMS::AFET",
       "ticker": "AFET",
       "exchange": "AMS",
@@ -25160,6 +25160,23 @@
       "recommended_next_source": "Official exchange directory plus listing-key review for the row's exchange/security.",
       "source_gate": "Do not close the gap from a same-symbol match on another exchange; require exact exchange/symbol/name/identifier evidence.",
       "source_gap_context": "listing_key=AMS::DTM;exchange=AMS;ticker=DTM;asset_type=ETF;field=official_reference_gap;target_field=official_reference",
+      "classification_context": "gap_class=official_reference_symbol_collision_gap;review_needed=true;confidence_policy_present=true;name_present=true",
+      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=official_reference;gap_class=official_reference_symbol_collision_gap"
+    },
+    {
+      "field": "official_reference_gap",
+      "target_field": "official_reference",
+      "listing_key": "AMS::DXDC",
+      "ticker": "DXDC",
+      "exchange": "AMS",
+      "asset_type": "ETF",
+      "name": "D-X Bloomberg Diversified Commodities And Strategic Metals UCITS ETF X",
+      "gap_class": "official_reference_symbol_collision_gap",
+      "review_needed": "true",
+      "confidence_policy": "The ticker exists in official evidence for a different exchange or security; do not resolve by symbol alone. Require listing-keyed official evidence or keep the row as a documented collision-hidden gap.",
+      "recommended_next_source": "Official exchange directory plus listing-key review for the row's exchange/security.",
+      "source_gate": "Do not close the gap from a same-symbol match on another exchange; require exact exchange/symbol/name/identifier evidence.",
+      "source_gap_context": "listing_key=AMS::DXDC;exchange=AMS;ticker=DXDC;asset_type=ETF;field=official_reference_gap;target_field=official_reference",
       "classification_context": "gap_class=official_reference_symbol_collision_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=official_reference;gap_class=official_reference_symbol_collision_gap"
     },
@@ -26894,6 +26911,23 @@
       "recommended_next_source": "Official exchange directory plus listing-key review for the row's exchange/security.",
       "source_gate": "Do not close the gap from a same-symbol match on another exchange; require exact exchange/symbol/name/identifier evidence.",
       "source_gap_context": "listing_key=AMS::UHEB;exchange=AMS;ticker=UHEB;asset_type=ETF;field=official_reference_gap;target_field=official_reference",
+      "classification_context": "gap_class=official_reference_symbol_collision_gap;review_needed=true;confidence_policy_present=true;name_present=true",
+      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=official_reference;gap_class=official_reference_symbol_collision_gap"
+    },
+    {
+      "field": "official_reference_gap",
+      "target_field": "official_reference",
+      "listing_key": "AMS::UIGB",
+      "ticker": "UIGB",
+      "exchange": "AMS",
+      "asset_type": "ETF",
+      "name": "UTI India Sovereign Bond UCITS ETF Class A USD Accumulating",
+      "gap_class": "official_reference_symbol_collision_gap",
+      "review_needed": "true",
+      "confidence_policy": "The ticker exists in official evidence for a different exchange or security; do not resolve by symbol alone. Require listing-keyed official evidence or keep the row as a documented collision-hidden gap.",
+      "recommended_next_source": "Official exchange directory plus listing-key review for the row's exchange/security.",
+      "source_gate": "Do not close the gap from a same-symbol match on another exchange; require exact exchange/symbol/name/identifier evidence.",
+      "source_gap_context": "listing_key=AMS::UIGB;exchange=AMS;ticker=UIGB;asset_type=ETF;field=official_reference_gap;target_field=official_reference",
       "classification_context": "gap_class=official_reference_symbol_collision_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=official_reference;gap_class=official_reference_symbol_collision_gap"
     },
@@ -129933,6 +129967,23 @@
       "source_gap_context": "listing_key=TSX::U-UN;exchange=TSX;ticker=U-UN;asset_type=ETF;field=official_reference_gap;target_field=official_reference",
       "classification_context": "gap_class=official_reference_unmatched_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=official_reference;gap_class=official_reference_unmatched_source_gap"
+    },
+    {
+      "field": "official_reference_gap",
+      "target_field": "official_reference",
+      "listing_key": "TSX::URA",
+      "ticker": "URA",
+      "exchange": "TSX",
+      "asset_type": "ETF",
+      "name": "Global X Uranium Index ETF",
+      "gap_class": "official_reference_symbol_collision_gap",
+      "review_needed": "true",
+      "confidence_policy": "The ticker exists in official evidence for a different exchange or security; do not resolve by symbol alone. Require listing-keyed official evidence or keep the row as a documented collision-hidden gap.",
+      "recommended_next_source": "Official exchange directory plus listing-key review for the row's exchange/security.",
+      "source_gate": "Do not close the gap from a same-symbol match on another exchange; require exact exchange/symbol/name/identifier evidence.",
+      "source_gap_context": "listing_key=TSX::URA;exchange=TSX;ticker=URA;asset_type=ETF;field=official_reference_gap;target_field=official_reference",
+      "classification_context": "gap_class=official_reference_symbol_collision_gap;review_needed=true;confidence_policy_present=true;name_present=true",
+      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=official_reference;gap_class=official_reference_symbol_collision_gap"
     },
     {
       "field": "official_reference_gap",

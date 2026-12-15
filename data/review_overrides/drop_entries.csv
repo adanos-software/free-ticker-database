@@ -925,7 +925,6 @@ KWM,NASDAQ,0.99,Reviewed issuer ticker transition NASDAQ::KWM to NASDAQ::NXAT; e
 KYN,NYSE,0.95,OpenFIGI securityType=Mutual Fund; not common stock (CEF/unit/right/preferred/baby-bond) -> out of Stock scope
 KZR,NASDAQ,0.95,"US delisting-staleness audit 2026-06-19: acquired (absent from current NASDAQ Trader master, web+adversarial verified)"
 L38,SGX,0.99,Official SGX delisting announcement identifies AF Global Limited - SG1C01001033 - L38 and delists it from the Official List effective 24 April 2026; drop stale non-current row.
-LAB,NASDAQ,0.99,"Reviewed retired ticker NASDAQ::LAB (Standard BioTools Inc. reverse merger with Treeline Biosciences, now NASDAQ::TRLN with new CUSIP 89469J105, effective 2026-12-09); exact evidence is recorded in listing_transitions.csv."
 LACG,NASDAQ,0.98,"Reviewed delisted transition: US ETF delisting: SEC 497 supplement filed 2026-07-06 by the fund's trust: ""The Board has determined to liquidate the Funds with the liquidation payments to shareholders expected to take place on or about July 31, 2026 (the “Liquidation Date”)."" Row ISIN US88340F6622 matches exact_isin identity. Ticker absent from live Nasdaq Trader nasdaqlisted/otherlisted/nasdaqtraded. Evidence: sec_497_liquidation."
 LADYLU,STO,0.99,Official Nasdaq Nordic Stockholm directory lists ISIN SE0015797873 under the active ticker EMB; the remaining LADYLU row is a stale pre-rename ticker.
 LANDO,NASDAQ,0.95,OpenFIGI securityType=Preferred Stock; not common stock (CEF/unit/right/preferred/baby-bond) -> out of Stock scope
@@ -1849,3 +1848,7 @@ ZVZZT,NASDAQ,0.99,Official exchange directory marks this symbol as test.
 ZWZZT,NASDAQ,0.99,Official exchange directory marks this symbol as test.
 ZXZZT,NASDAQ,0.99,Official exchange directory marks this symbol as test.
 ZZZ,NYSE ARCA,0.97,ETF curation 2026-12-04: see listing_transitions NYSE ARCA::ZZZ -> NASDAQ::BBB (same ISIN US45407J4094).
+HURA,TSX,0.97,ETF curation 2026-12-15: see listing_transitions TSX::HURA delisted (exact_isin CA44055K1075); ticker changed to URA on 2026-12-01.
+RBOT,TSX,0.97,ETF curation 2026-12-15: see listing_transitions TSX::RBOT delisted (exact_isin CA44053Q1063); ticker changed to BOTZ on 2026-12-01.
+COPP,TSX,0.97,ETF curation 2026-12-15: see listing_transitions TSX::COPP delisted (exact_isin CA44057D1015); ticker changed to COPX on 2026-12-01.
+LAB,NASDAQ,0.99,"Reviewed retired ticker NASDAQ::LAB (Standard BioTools Inc. reverse merger with Treeline Biosciences, now NASDAQ::TRLN with new CUSIP 89469J105, effective 2026-12-09); exact evidence is recorded in listing_transitions.csv."
