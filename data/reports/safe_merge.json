@@ -6,92 +6,56 @@
     "large_evidenced_removal_override": false
   },
   "summary": {
-    "before_rows": 98416,
+    "before_rows": 98597,
     "after_rows": 98597,
     "overall_shrink_pct": 0.0,
-    "removed_rows": 3,
-    "evidenced_removed_rows": 3,
+    "removed_rows": 1,
+    "evidenced_removed_rows": 1,
     "unevidenced_removed_rows": 0,
     "critical_field_changes": 2,
     "unevidenced_critical_field_changes": 0,
     "before_duplicate_listing_keys": 0,
     "after_duplicate_listing_keys": 0,
     "generated_official_change_evidence_rows": 0,
-    "generated_reviewed_transition_evidence_rows": 3
+    "generated_reviewed_transition_evidence_rows": 1
   },
   "failures": [],
   "unevidenced_removed_listing_keys": [],
   "evidenced_removed_listing_keys": [
-    "TSX::COPP",
-    "TSX::HURA",
-    "TSX::RBOT"
+    "NASDAQ::LAB"
   ],
   "unevidenced_critical_field_changes": [],
   "critical_field_changes": [
     {
-      "listing_key": "TSX::CLUP",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "CA54315B8472"
+      "listing_key": "NASDAQ::BLNK",
+      "field_name": "name",
+      "old_value": "Blink Charging Co",
+      "new_value": "Blink Energy Co."
     },
     {
-      "listing_key": "TSX::SAFE",
-      "field_name": "name",
-      "old_value": "Global X Equal Weight Canadian Insurance Index ETF",
-      "new_value": "Global X Equal Weight Canadian Life Insurance Index ETF"
+      "listing_key": "NASDAQ::BLNK",
+      "field_name": "isin",
+      "old_value": "US09354A1007",
+      "new_value": "US09354A2096"
     }
   ],
   "generated_official_change_evidence": [],
   "generated_reviewed_transition_evidence": [
     {
-      "listing_key": "TSX::HURA",
-      "ticker": "HURA",
-      "exchange": "TSX",
+      "listing_key": "NASDAQ::LAB",
+      "ticker": "LAB",
+      "exchange": "NASDAQ",
       "event_type": "delisted",
       "field_name": "",
-      "old_value": "Global X Uranium Index ETF",
+      "old_value": "Standard Biotools Inc",
       "new_value": "",
-      "before_row_sha256": "05a88d30f9936083933e449e1acbf0a4ca972927d06f0b5b4fb001eba998ec93",
+      "before_row_sha256": "f6b890c6a35d53135cb1ed0f360159fd61d6ee8a940ca68158110a535cd8fb02",
       "effective_at": "",
-      "observed_at": "2026-12-15T09:01:19Z",
-      "source_key": "globalx_press_release",
-      "source_url": "https://www.globalx.ca/news/press-releases/global-x-completes-changes-for-five-etfs",
+      "observed_at": "2026-12-15T10:25:38Z",
+      "source_key": "nasdaq_corporate_actions_alert",
+      "source_url": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-914",
       "source_report": "data/review_overrides/listing_transitions.csv",
-      "observation_id": "9360be24e8bbe715a8253ee2",
-      "evidence_status": "reviewed"
-    },
-    {
-      "listing_key": "TSX::RBOT",
-      "ticker": "RBOT",
-      "exchange": "TSX",
-      "event_type": "delisted",
-      "field_name": "",
-      "old_value": "Global X Robotics & AI Index ETF",
-      "new_value": "",
-      "before_row_sha256": "bc6bee30f42821610f7d9c53cab8f6cbef6c25d5d1bc2f676a636790367b4074",
-      "effective_at": "",
-      "observed_at": "2026-12-15T09:01:19Z",
-      "source_key": "globalx_press_release",
-      "source_url": "https://www.globalx.ca/news/press-releases/global-x-completes-changes-for-five-etfs",
-      "source_report": "data/review_overrides/listing_transitions.csv",
-      "observation_id": "b24d0e97f4dfff560c93ddf6",
-      "evidence_status": "reviewed"
-    },
-    {
-      "listing_key": "TSX::COPP",
-      "ticker": "COPP",
-      "exchange": "TSX",
-      "event_type": "delisted",
-      "field_name": "",
-      "old_value": "Global X Copper Producers Index ETF",
-      "new_value": "",
-      "before_row_sha256": "74e54993b33b8d859e05640cc1008723f4ce2da7522d0c0177034ec9673a0cb4",
-      "effective_at": "",
-      "observed_at": "2026-12-15T09:01:19Z",
-      "source_key": "globalx_press_release",
-      "source_url": "https://www.globalx.ca/news/press-releases/global-x-completes-changes-for-five-etfs",
-      "source_report": "data/review_overrides/listing_transitions.csv",
-      "observation_id": "d08b1ee4b5d51df7061d0606",
+      "observation_id": "ac60b2b4f2bbfb3599c10a07",
       "evidence_status": "reviewed"
     }
   ],
@@ -107,7 +71,7 @@
     },
     {
       "exchange": "AMS",
-      "before_rows": 779,
+      "before_rows": 782,
       "after_rows": 782,
       "shrink_pct": 0.0,
       "removed_rows": 0,
@@ -260,7 +224,7 @@
     },
     {
       "exchange": "Borsa Italiana",
-      "before_rows": 278,
+      "before_rows": 433,
       "after_rows": 433,
       "shrink_pct": 0.0,
       "removed_rows": 0,
@@ -449,7 +413,7 @@
     },
     {
       "exchange": "LSE",
-      "before_rows": 7190,
+      "before_rows": 7206,
       "after_rows": 7206,
       "shrink_pct": 0.0,
       "removed_rows": 0,
@@ -497,7 +461,7 @@
       "before_rows": 4786,
       "after_rows": 4786,
       "shrink_pct": 0.0,
-      "removed_rows": 0,
+      "removed_rows": 1,
       "unevidenced_removed_rows": 0,
       "status": "pass"
     },
@@ -674,7 +638,7 @@
     },
     {
       "exchange": "SIX",
-      "before_rows": 1382,
+      "before_rows": 1388,
       "after_rows": 1388,
       "shrink_pct": 0.0,
       "removed_rows": 0,
@@ -755,10 +719,10 @@
     },
     {
       "exchange": "TSX",
-      "before_rows": 2604,
+      "before_rows": 2602,
       "after_rows": 2602,
-      "shrink_pct": 0.076805,
-      "removed_rows": 3,
+      "shrink_pct": 0.0,
+      "removed_rows": 0,
       "unevidenced_removed_rows": 0,
       "status": "pass"
     },
@@ -827,7 +791,7 @@
     },
     {
       "exchange": "XETRA",
-      "before_rows": 5706,
+      "before_rows": 5709,
       "after_rows": 5709,
       "shrink_pct": 0.0,
       "removed_rows": 0,
