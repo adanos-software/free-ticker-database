@@ -5,16 +5,16 @@
     "classification_counts": {
       "alternate_listing_line": 3697,
       "ambiguous_same_venue_identifier": 195,
-      "exact_identity_conflict": 12460,
-      "exact_match": 101415,
+      "exact_identity_conflict": 12459,
+      "exact_match": 101416,
       "missing_from_database": 44262,
       "normalization_candidate": 1889,
       "out_of_scope": 8196
     },
-    "coverage_credited_keys": 101415,
+    "coverage_credited_keys": 101416,
     "unclassified_rows": 0,
     "in_scope_missing_rows": 44262,
-    "identity_conflict_rows": 12460,
+    "identity_conflict_rows": 12459,
     "mapping_candidate_rows": 1889
   },
   "rows": [
@@ -73358,7 +73358,7 @@
     {"reconciliation_key":"lse_company_reports::LSE::0MN3","source_key":"lse_company_reports","reference_key":"LSE::0MN3","exchange":"LSE","ticker":"0MN3","asset_types":"Stock","names":"PGE POLSKA GRUPA ENERGETYCZNA SA PGE POLSKA GRUPA ENERGETYCZNA ORD SHS","isins":"","reference_scopes":"listed_companies_subset","source_row_count":1,"classification":"exact_match","coverage_credit":"true","matched_listing_keys":"LSE::0MN3","evidence":"Venue, symbol, and instrument identity match exactly."},
     {"reconciliation_key":"lse_company_reports::LSE::0MN4","source_key":"lse_company_reports","reference_key":"LSE::0MN4","exchange":"LSE","ticker":"0MN4","asset_types":"Stock","names":"REINHOLD EUROPE AB REINHOLD POLSKA ORD SHS","isins":"","reference_scopes":"listed_companies_subset","source_row_count":1,"classification":"missing_from_database","coverage_credit":"false","matched_listing_keys":"","evidence":"No venue-specific identity-compatible listing was found."},
     {"reconciliation_key":"lse_company_reports::LSE::0MN5","source_key":"lse_company_reports","reference_key":"LSE::0MN5","exchange":"LSE","ticker":"0MN5","asset_types":"Stock","names":"SWORD GROUP SE SWORD GROUP ORD SHS","isins":"","reference_scopes":"listed_companies_subset","source_row_count":1,"classification":"exact_identity_conflict","coverage_credit":"false","matched_listing_keys":"LSE::0MN5","evidence":"official and current names do not form one conservative identity family"},
-    {"reconciliation_key":"lse_company_reports::LSE::0MNA","source_key":"lse_company_reports","reference_key":"LSE::0MNA","exchange":"LSE","ticker":"0MNA","asset_types":"Stock","names":"GREEN EARTH GROUP N.V. GREEN EARTH GROUP N.V. ORD SHS","isins":"","reference_scopes":"listed_companies_subset","source_row_count":1,"classification":"exact_identity_conflict","coverage_credit":"false","matched_listing_keys":"LSE::0MNA","evidence":"official and current names do not form one conservative identity family"},
+    {"reconciliation_key":"lse_company_reports::LSE::0MNA","source_key":"lse_company_reports","reference_key":"LSE::0MNA","exchange":"LSE","ticker":"0MNA","asset_types":"Stock","names":"GREEN EARTH GROUP N.V. GREEN EARTH GROUP N.V. ORD SHS","isins":"","reference_scopes":"listed_companies_subset","source_row_count":1,"classification":"exact_match","coverage_credit":"true","matched_listing_keys":"LSE::0MNA","evidence":"Venue, symbol, and instrument identity match exactly."},
     {"reconciliation_key":"lse_company_reports::LSE::0MNC","source_key":"lse_company_reports","reference_key":"LSE::0MNC","exchange":"LSE","ticker":"0MNC","asset_types":"Stock","names":"RTL GROUP SA RTL GROUP ORD SHS","isins":"","reference_scopes":"listed_companies_subset","source_row_count":1,"classification":"exact_identity_conflict","coverage_credit":"false","matched_listing_keys":"LSE::0MNC","evidence":"official and current names do not form one conservative identity family"},
     {"reconciliation_key":"lse_company_reports::LSE::0MNG","source_key":"lse_company_reports","reference_key":"LSE::0MNG","exchange":"LSE","ticker":"0MNG","asset_types":"ETF","names":"ISHARES DOW JONES CHINA OFFSHORE 50 ISHARES DOW JONES CHINA OFFSHORE 50 UCIT","isins":"","reference_scopes":"listed_companies_subset","source_row_count":1,"classification":"normalization_candidate","coverage_credit":"false","matched_listing_keys":"LSE::MNG","evidence":"Discovery-only candidate; requires an explicit reviewed one-to-one mapping before coverage credit."},
     {"reconciliation_key":"lse_company_reports::LSE::0MNH","source_key":"lse_company_reports","reference_key":"LSE::0MNH","exchange":"LSE","ticker":"0MNH","asset_types":"ETF","names":"ISHARES NASDAQ-100 (DE) ISHARES NASDAQ-100 (DE)","isins":"","reference_scopes":"listed_companies_subset","source_row_count":1,"classification":"missing_from_database","coverage_credit":"false","matched_listing_keys":"","evidence":"No venue-specific identity-compatible listing was found."},

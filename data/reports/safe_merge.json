@@ -1,64 +1,972 @@
 {
-  "status": "pass",
+  "status": "fail",
   "thresholds": {
     "total_shrink_pct": 0.25,
     "venue_shrink_pct": 2.0,
     "large_evidenced_removal_override": false
   },
   "summary": {
-    "before_rows": 98597,
+    "before_rows": 98608,
     "after_rows": 98597,
-    "overall_shrink_pct": 0.0,
-    "removed_rows": 1,
-    "evidenced_removed_rows": 1,
-    "unevidenced_removed_rows": 0,
-    "critical_field_changes": 2,
-    "unevidenced_critical_field_changes": 0,
+    "overall_shrink_pct": 0.011155,
+    "removed_rows": 22,
+    "evidenced_removed_rows": 11,
+    "unevidenced_removed_rows": 11,
+    "critical_field_changes": 70,
+    "unevidenced_critical_field_changes": 47,
     "before_duplicate_listing_keys": 0,
     "after_duplicate_listing_keys": 0,
-    "generated_official_change_evidence_rows": 0,
-    "generated_reviewed_transition_evidence_rows": 1
+    "generated_official_change_evidence_rows": 11,
+    "generated_reviewed_transition_evidence_rows": 0
   },
-  "failures": [],
-  "unevidenced_removed_listing_keys": [],
-  "evidenced_removed_listing_keys": [
-    "NASDAQ::LAB"
+  "failures": [
+    "11 listing removals lack exact, current-row evidence",
+    "47 critical field changes lack exact evidence"
   ],
-  "unevidenced_critical_field_changes": [],
-  "critical_field_changes": [
+  "unevidenced_removed_listing_keys": [
+    "BATS::BIEQ",
+    "BATS::TBIT",
+    "NASDAQ::AASE",
+    "NASDAQ::AVRX",
+    "NASDAQ::BSML",
+    "NASDAQ::FBLL",
+    "NASDAQ::FMND",
+    "NASDAQ::SLTE",
+    "NASDAQ::WNTN",
+    "NYSE ARCA::GATR",
+    "NYSE ARCA::JBAI"
+  ],
+  "evidenced_removed_listing_keys": [
+    "NYSE ARCA::BUXX",
+    "NYSE ARCA::DRLL",
+    "NYSE ARCA::FTWO",
+    "NYSE ARCA::SHOC",
+    "NYSE ARCA::STXD",
+    "NYSE ARCA::STXE",
+    "NYSE ARCA::STXF",
+    "NYSE ARCA::STXG",
+    "NYSE ARCA::STXK",
+    "NYSE ARCA::STXT",
+    "NYSE ARCA::STXV"
+  ],
+  "unevidenced_critical_field_changes": [
     {
-      "listing_key": "NASDAQ::BLNK",
-      "field_name": "name",
-      "old_value": "Blink Charging Co",
-      "new_value": "Blink Energy Co."
+      "listing_key": "ASX::REV",
+      "field_name": "stock_sector",
+      "old_value": "Financials",
+      "new_value": ""
     },
     {
-      "listing_key": "NASDAQ::BLNK",
-      "field_name": "isin",
-      "old_value": "US09354A1007",
-      "new_value": "US09354A2096"
-    }
-  ],
-  "generated_official_change_evidence": [],
-  "generated_reviewed_transition_evidence": [
+      "listing_key": "BME::COL",
+      "field_name": "name",
+      "old_value": "Colonial SFL SOCIMI S.A.",
+      "new_value": "Inmobiliaria Colonial SA"
+    },
     {
-      "listing_key": "NASDAQ::LAB",
-      "ticker": "LAB",
-      "exchange": "NASDAQ",
-      "event_type": "delisted",
-      "field_name": "",
-      "old_value": "Standard Biotools Inc",
-      "new_value": "",
-      "before_row_sha256": "f6b890c6a35d53135cb1ed0f360159fd61d6ee8a940ca68158110a535cd8fb02",
-      "effective_at": "",
-      "observed_at": "2026-12-15T10:25:38Z",
-      "source_key": "nasdaq_corporate_actions_alert",
-      "source_url": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-914",
-      "source_report": "data/review_overrides/listing_transitions.csv",
-      "observation_id": "ac60b2b4f2bbfb3599c10a07",
-      "evidence_status": "reviewed"
+      "listing_key": "Bursa::4677",
+      "field_name": "stock_sector",
+      "old_value": "Utilities",
+      "new_value": "Industrials"
+    },
+    {
+      "listing_key": "Bursa::5173",
+      "field_name": "name",
+      "old_value": "Shin Yang Group Bhd",
+      "new_value": "Shin Yang Shipping Corporation Bhd"
+    },
+    {
+      "listing_key": "Bursa::5218",
+      "field_name": "name",
+      "old_value": "Vantris Energy Bhd",
+      "new_value": "Sapura Energy Bhd"
+    },
+    {
+      "listing_key": "Bursa::5218",
+      "field_name": "stock_sector",
+      "old_value": "Energy",
+      "new_value": "Consumer Discretionary"
+    },
+    {
+      "listing_key": "Bursa::7148",
+      "field_name": "stock_sector",
+      "old_value": "Health Care",
+      "new_value": "Consumer Discretionary"
+    },
+    {
+      "listing_key": "Bursa::9695",
+      "field_name": "stock_sector",
+      "old_value": "Consumer Staples",
+      "new_value": "Industrials"
+    },
+    {
+      "listing_key": "FSX::B4M1",
+      "field_name": "name",
+      "old_value": "SpareBank 1 Sør-Norge ASA",
+      "new_value": "SpareBank 1 SR-Bank ASA"
+    },
+    {
+      "listing_key": "FSX::SBW",
+      "field_name": "name",
+      "old_value": "Sapporo Breweries Limited",
+      "new_value": "Sapporo Holdings Limited"
+    },
+    {
+      "listing_key": "HKEX::00784",
+      "field_name": "name",
+      "old_value": "AiLife International Group Limited",
+      "new_value": "LING YUI"
+    },
+    {
+      "listing_key": "LSE::0LO9",
+      "field_name": "name",
+      "old_value": "AMG Critical Materials N.V.",
+      "new_value": "AMG Advanced Metallurgical Group NV"
+    },
+    {
+      "listing_key": "LSE::0NX1",
+      "field_name": "name",
+      "old_value": "Aalberts N.V.",
+      "new_value": "Aalberts Industries NV"
+    },
+    {
+      "listing_key": "LSE::0Q57",
+      "field_name": "name",
+      "old_value": "SpareBank 1 Sør-Norge ASA",
+      "new_value": "Sparebank 1 SR Bank ASA"
+    },
+    {
+      "listing_key": "LSE::0QOH",
+      "field_name": "name",
+      "old_value": "naturenergie holding AG",
+      "new_value": "EnergieDienst Holding AG"
+    },
+    {
+      "listing_key": "LSE::0RGI",
+      "field_name": "name",
+      "old_value": "Cosmo Pharmaceuticals N.V.",
+      "new_value": "COSMO Pharmaceuticals SA"
+    },
+    {
+      "listing_key": "NASDAQ::ADEA",
+      "field_name": "name",
+      "old_value": "Adeia Inc.",
+      "new_value": "ADEIA CORP"
+    },
+    {
+      "listing_key": "NSE_IN::GLOTTIS",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
+      "new_value": ""
+    },
+    {
+      "listing_key": "NSE_IN::TOLINS",
+      "field_name": "stock_sector",
+      "old_value": "Consumer Discretionary",
+      "new_value": ""
+    },
+    {
+      "listing_key": "NSE_IN::UDS",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
+      "new_value": ""
+    },
+    {
+      "listing_key": "NSE_IN::WEBELSOLAR",
+      "field_name": "stock_sector",
+      "old_value": "Information Technology",
+      "new_value": "Energy"
+    },
+    {
+      "listing_key": "OTC::DBCCF",
+      "field_name": "isin",
+      "old_value": "CA2434373080",
+      "new_value": "CA2434371001"
+    },
+    {
+      "listing_key": "OTC::IMQCF",
+      "field_name": "name",
+      "old_value": "Colonial SFL SOCIMI S.A.",
+      "new_value": "Inmobiliaria Colonial SOCIMI S.A"
+    },
+    {
+      "listing_key": "OTC::PYPTF",
+      "field_name": "isin",
+      "old_value": "GB00BVMTNR93",
+      "new_value": "GB00B02QND93"
+    },
+    {
+      "listing_key": "SSE::600223",
+      "field_name": "name",
+      "old_value": "Lushang Freda Pharmaceutical Co Ltd",
+      "new_value": "Lushang Property Co Ltd"
+    },
+    {
+      "listing_key": "SSE::603299",
+      "field_name": "name",
+      "old_value": "Jiang Su Suyan Jingshen Co., Ltd.",
+      "new_value": "Jingsu Jingshen Salt&Chem"
+    },
+    {
+      "listing_key": "SSE::688469",
+      "field_name": "name",
+      "old_value": "United Nova Technology Co.,Ltd.",
+      "new_value": "Semiconductor Manufacturing Electronics (Shaoxing) Corp. A"
+    },
+    {
+      "listing_key": "SZSE::002060",
+      "field_name": "name",
+      "old_value": "Guangdong Construction Engineering Group Co., Ltd.",
+      "new_value": "Guangdong No2 Hydropower Engineering Co Ltd"
+    },
+    {
+      "listing_key": "SZSE::300093",
+      "field_name": "name",
+      "old_value": "Gansu Jingang Solar Co., Ltd",
+      "new_value": "Gansu Golden Glass Technologies Co Ltd"
+    },
+    {
+      "listing_key": "SZSE::300093",
+      "field_name": "stock_sector",
+      "old_value": "Information Technology",
+      "new_value": "Industrials"
+    },
+    {
+      "listing_key": "SZSE::300969",
+      "field_name": "stock_sector",
+      "old_value": "Consumer Discretionary",
+      "new_value": "Materials"
+    },
+    {
+      "listing_key": "SZSE::301413",
+      "field_name": "stock_sector",
+      "old_value": "Information Technology",
+      "new_value": "Industrials"
+    },
+    {
+      "listing_key": "TPEX::3455",
+      "field_name": "stock_sector",
+      "old_value": "Information Technology",
+      "new_value": "Financials"
+    },
+    {
+      "listing_key": "TPEX::4150",
+      "field_name": "isin",
+      "old_value": "TW0004150008",
+      "new_value": "TW0004150B17"
+    },
+    {
+      "listing_key": "TPEX::6130",
+      "field_name": "name",
+      "old_value": "Shangya Technology Co., Ltd.",
+      "new_value": "Singbao International Co Ltd"
+    },
+    {
+      "listing_key": "TPEX::6130",
+      "field_name": "stock_sector",
+      "old_value": "Health Care",
+      "new_value": "Information Technology"
+    },
+    {
+      "listing_key": "TPEX::6222",
+      "field_name": "name",
+      "old_value": "Li Hsuan Development & Construction Co., Ltd.",
+      "new_value": "Soaring Technology Co.,Ltd."
+    },
+    {
+      "listing_key": "TSE::2501",
+      "field_name": "name",
+      "old_value": "Sapporo Breweries Limited",
+      "new_value": "Sapporo Holdings Ltd"
+    },
+    {
+      "listing_key": "TSXV::BBB",
+      "field_name": "isin",
+      "old_value": "CA11120Q7084",
+      "new_value": "CA11120Q3026"
+    },
+    {
+      "listing_key": "TSXV::DB",
+      "field_name": "isin",
+      "old_value": "CA2434373080",
+      "new_value": "CA2434371001"
+    },
+    {
+      "listing_key": "TSXV::PLUR",
+      "field_name": "isin",
+      "old_value": "CA72942L4001",
+      "new_value": "CA72942L1031"
+    },
+    {
+      "listing_key": "TSXV::ZENI.P",
+      "field_name": "stock_sector",
+      "old_value": "Financials",
+      "new_value": "Health Care"
+    },
+    {
+      "listing_key": "XETRA::2B4",
+      "field_name": "stock_sector",
+      "old_value": "Health Care",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::PLEK",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
+      "new_value": "Information Technology"
+    },
+    {
+      "listing_key": "XETRA::TH92",
+      "field_name": "stock_sector",
+      "old_value": "Communication Services",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XSTU::B4M1",
+      "field_name": "name",
+      "old_value": "SpareBank 1 Sør-Norge ASA",
+      "new_value": "SpareBank 1 SR Bank ASA"
+    },
+    {
+      "listing_key": "XSTU::SBW",
+      "field_name": "name",
+      "old_value": "Sapporo Breweries Limited",
+      "new_value": "SAPPORO HOLDINGS (SBW.SG)"
     }
   ],
+  "critical_field_changes": [
+    {
+      "listing_key": "ASX::REV",
+      "field_name": "stock_sector",
+      "old_value": "Financials",
+      "new_value": ""
+    },
+    {
+      "listing_key": "BME::COL",
+      "field_name": "name",
+      "old_value": "Colonial SFL SOCIMI S.A.",
+      "new_value": "Inmobiliaria Colonial SA"
+    },
+    {
+      "listing_key": "BSE_IN::LAHOTIOV",
+      "field_name": "stock_sector",
+      "old_value": "Consumer Discretionary",
+      "new_value": "Materials"
+    },
+    {
+      "listing_key": "Bursa::0041",
+      "field_name": "name",
+      "old_value": "Hong Seng Consolidated Berhad",
+      "new_value": "AIMAX Berhad"
+    },
+    {
+      "listing_key": "Bursa::4677",
+      "field_name": "stock_sector",
+      "old_value": "Utilities",
+      "new_value": "Industrials"
+    },
+    {
+      "listing_key": "Bursa::5173",
+      "field_name": "name",
+      "old_value": "Shin Yang Group Bhd",
+      "new_value": "Shin Yang Shipping Corporation Bhd"
+    },
+    {
+      "listing_key": "Bursa::5218",
+      "field_name": "name",
+      "old_value": "Vantris Energy Bhd",
+      "new_value": "Sapura Energy Bhd"
+    },
+    {
+      "listing_key": "Bursa::5218",
+      "field_name": "stock_sector",
+      "old_value": "Energy",
+      "new_value": "Consumer Discretionary"
+    },
+    {
+      "listing_key": "Bursa::7148",
+      "field_name": "stock_sector",
+      "old_value": "Health Care",
+      "new_value": "Consumer Discretionary"
+    },
+    {
+      "listing_key": "Bursa::9695",
+      "field_name": "stock_sector",
+      "old_value": "Consumer Staples",
+      "new_value": "Industrials"
+    },
+    {
+      "listing_key": "Euronext::ALCWE",
+      "field_name": "stock_sector",
+      "old_value": "Utilities",
+      "new_value": "Industrials"
+    },
+    {
+      "listing_key": "FSX::34M",
+      "field_name": "stock_sector",
+      "old_value": "Materials",
+      "new_value": "Industrials"
+    },
+    {
+      "listing_key": "FSX::8QG0",
+      "field_name": "stock_sector",
+      "old_value": "Consumer Staples",
+      "new_value": "Industrials"
+    },
+    {
+      "listing_key": "FSX::B4M1",
+      "field_name": "name",
+      "old_value": "SpareBank 1 Sør-Norge ASA",
+      "new_value": "SpareBank 1 SR-Bank ASA"
+    },
+    {
+      "listing_key": "FSX::QJ1",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
+      "new_value": "Materials"
+    },
+    {
+      "listing_key": "FSX::S2B",
+      "field_name": "stock_sector",
+      "old_value": "Real Estate",
+      "new_value": "Consumer Discretionary"
+    },
+    {
+      "listing_key": "FSX::SBW",
+      "field_name": "name",
+      "old_value": "Sapporo Breweries Limited",
+      "new_value": "Sapporo Holdings Limited"
+    },
+    {
+      "listing_key": "FSX::ZMM",
+      "field_name": "name",
+      "old_value": "Maisons du Monde France SA",
+      "new_value": "Maisons du Monde SA"
+    },
+    {
+      "listing_key": "HEL::LAPWALL",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
+      "new_value": "Materials"
+    },
+    {
+      "listing_key": "HKEX::00784",
+      "field_name": "name",
+      "old_value": "AiLife International Group Limited",
+      "new_value": "LING YUI"
+    },
+    {
+      "listing_key": "KOSDAQ::377030",
+      "field_name": "name",
+      "old_value": "Maxst Co. Ltd.",
+      "new_value": "Bitmax Co., Ltd."
+    },
+    {
+      "listing_key": "LSE::0ABE",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
+      "new_value": "Consumer Discretionary"
+    },
+    {
+      "listing_key": "LSE::0LO9",
+      "field_name": "name",
+      "old_value": "AMG Critical Materials N.V.",
+      "new_value": "AMG Advanced Metallurgical Group NV"
+    },
+    {
+      "listing_key": "LSE::0NX1",
+      "field_name": "name",
+      "old_value": "Aalberts N.V.",
+      "new_value": "Aalberts Industries NV"
+    },
+    {
+      "listing_key": "LSE::0Q57",
+      "field_name": "name",
+      "old_value": "SpareBank 1 Sør-Norge ASA",
+      "new_value": "Sparebank 1 SR Bank ASA"
+    },
+    {
+      "listing_key": "LSE::0Q92",
+      "field_name": "stock_sector",
+      "old_value": "Real Estate",
+      "new_value": "Consumer Discretionary"
+    },
+    {
+      "listing_key": "LSE::0QOH",
+      "field_name": "name",
+      "old_value": "naturenergie holding AG",
+      "new_value": "EnergieDienst Holding AG"
+    },
+    {
+      "listing_key": "LSE::0RGI",
+      "field_name": "name",
+      "old_value": "Cosmo Pharmaceuticals N.V.",
+      "new_value": "COSMO Pharmaceuticals SA"
+    },
+    {
+      "listing_key": "NASDAQ::ADEA",
+      "field_name": "name",
+      "old_value": "Adeia Inc.",
+      "new_value": "ADEIA CORP"
+    },
+    {
+      "listing_key": "NSE_IN::GLOTTIS",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
+      "new_value": ""
+    },
+    {
+      "listing_key": "NSE_IN::LAHOTIOV",
+      "field_name": "stock_sector",
+      "old_value": "Consumer Discretionary",
+      "new_value": "Materials"
+    },
+    {
+      "listing_key": "NSE_IN::ROLLT",
+      "field_name": "stock_sector",
+      "old_value": "Real Estate",
+      "new_value": "Materials"
+    },
+    {
+      "listing_key": "NSE_IN::TOLINS",
+      "field_name": "stock_sector",
+      "old_value": "Consumer Discretionary",
+      "new_value": ""
+    },
+    {
+      "listing_key": "NSE_IN::UDS",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
+      "new_value": ""
+    },
+    {
+      "listing_key": "NSE_IN::WEBELSOLAR",
+      "field_name": "stock_sector",
+      "old_value": "Information Technology",
+      "new_value": "Energy"
+    },
+    {
+      "listing_key": "OSL::SBO",
+      "field_name": "stock_sector",
+      "old_value": "Real Estate",
+      "new_value": "Consumer Discretionary"
+    },
+    {
+      "listing_key": "OTC::DBCCF",
+      "field_name": "isin",
+      "old_value": "CA2434373080",
+      "new_value": "CA2434371001"
+    },
+    {
+      "listing_key": "OTC::IMQCF",
+      "field_name": "name",
+      "old_value": "Colonial SFL SOCIMI S.A.",
+      "new_value": "Inmobiliaria Colonial SOCIMI S.A"
+    },
+    {
+      "listing_key": "OTC::PYPTF",
+      "field_name": "isin",
+      "old_value": "GB00BVMTNR93",
+      "new_value": "GB00B02QND93"
+    },
+    {
+      "listing_key": "SSE::600223",
+      "field_name": "name",
+      "old_value": "Lushang Freda Pharmaceutical Co Ltd",
+      "new_value": "Lushang Property Co Ltd"
+    },
+    {
+      "listing_key": "SSE::603299",
+      "field_name": "name",
+      "old_value": "Jiang Su Suyan Jingshen Co., Ltd.",
+      "new_value": "Jingsu Jingshen Salt&Chem"
+    },
+    {
+      "listing_key": "SSE::688469",
+      "field_name": "name",
+      "old_value": "United Nova Technology Co.,Ltd.",
+      "new_value": "Semiconductor Manufacturing Electronics (Shaoxing) Corp. A"
+    },
+    {
+      "listing_key": "STO::HAYPP",
+      "field_name": "stock_sector",
+      "old_value": "Consumer Staples",
+      "new_value": "Industrials"
+    },
+    {
+      "listing_key": "SZSE::002060",
+      "field_name": "name",
+      "old_value": "Guangdong Construction Engineering Group Co., Ltd.",
+      "new_value": "Guangdong No2 Hydropower Engineering Co Ltd"
+    },
+    {
+      "listing_key": "SZSE::300093",
+      "field_name": "name",
+      "old_value": "Gansu Jingang Solar Co., Ltd",
+      "new_value": "Gansu Golden Glass Technologies Co Ltd"
+    },
+    {
+      "listing_key": "SZSE::300093",
+      "field_name": "stock_sector",
+      "old_value": "Information Technology",
+      "new_value": "Industrials"
+    },
+    {
+      "listing_key": "SZSE::300969",
+      "field_name": "stock_sector",
+      "old_value": "Consumer Discretionary",
+      "new_value": "Materials"
+    },
+    {
+      "listing_key": "SZSE::301223",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
+      "new_value": "Materials"
+    },
+    {
+      "listing_key": "SZSE::301413",
+      "field_name": "stock_sector",
+      "old_value": "Information Technology",
+      "new_value": "Industrials"
+    },
+    {
+      "listing_key": "TPEX::3219",
+      "field_name": "name",
+      "old_value": "Service & Quality Technology Co Ltd",
+      "new_value": "Aethertek Technology Co., Ltd."
+    },
+    {
+      "listing_key": "TPEX::3455",
+      "field_name": "stock_sector",
+      "old_value": "Information Technology",
+      "new_value": "Financials"
+    },
+    {
+      "listing_key": "TPEX::4150",
+      "field_name": "isin",
+      "old_value": "TW0004150008",
+      "new_value": "TW0004150B17"
+    },
+    {
+      "listing_key": "TPEX::6130",
+      "field_name": "name",
+      "old_value": "Shangya Technology Co., Ltd.",
+      "new_value": "Singbao International Co Ltd"
+    },
+    {
+      "listing_key": "TPEX::6130",
+      "field_name": "stock_sector",
+      "old_value": "Health Care",
+      "new_value": "Information Technology"
+    },
+    {
+      "listing_key": "TPEX::6222",
+      "field_name": "name",
+      "old_value": "Li Hsuan Development & Construction Co., Ltd.",
+      "new_value": "Soaring Technology Co.,Ltd."
+    },
+    {
+      "listing_key": "TSE::2501",
+      "field_name": "name",
+      "old_value": "Sapporo Breweries Limited",
+      "new_value": "Sapporo Holdings Ltd"
+    },
+    {
+      "listing_key": "TSE::6549",
+      "field_name": "stock_sector",
+      "old_value": "Information Technology",
+      "new_value": "Communication Services"
+    },
+    {
+      "listing_key": "TSXV::BBB",
+      "field_name": "isin",
+      "old_value": "CA11120Q7084",
+      "new_value": "CA11120Q3026"
+    },
+    {
+      "listing_key": "TSXV::DB",
+      "field_name": "isin",
+      "old_value": "CA2434373080",
+      "new_value": "CA2434371001"
+    },
+    {
+      "listing_key": "TSXV::PLUR",
+      "field_name": "isin",
+      "old_value": "CA72942L4001",
+      "new_value": "CA72942L1031"
+    },
+    {
+      "listing_key": "TSXV::PTEC",
+      "field_name": "stock_sector",
+      "old_value": "Information Technology",
+      "new_value": "Health Care"
+    },
+    {
+      "listing_key": "TSXV::TDG",
+      "field_name": "stock_sector",
+      "old_value": "Materials",
+      "new_value": "Industrials"
+    },
+    {
+      "listing_key": "TSXV::ZENI.P",
+      "field_name": "stock_sector",
+      "old_value": "Financials",
+      "new_value": "Health Care"
+    },
+    {
+      "listing_key": "XETRA::2B4",
+      "field_name": "stock_sector",
+      "old_value": "Health Care",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::PLEK",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
+      "new_value": "Information Technology"
+    },
+    {
+      "listing_key": "XETRA::TH92",
+      "field_name": "stock_sector",
+      "old_value": "Communication Services",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::VOL1",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Industrials"
+    },
+    {
+      "listing_key": "XSTU::B4M1",
+      "field_name": "name",
+      "old_value": "SpareBank 1 Sør-Norge ASA",
+      "new_value": "SpareBank 1 SR Bank ASA"
+    },
+    {
+      "listing_key": "XSTU::SBW",
+      "field_name": "name",
+      "old_value": "Sapporo Breweries Limited",
+      "new_value": "SAPPORO HOLDINGS (SBW.SG)"
+    },
+    {
+      "listing_key": "XSTU::ZMM",
+      "field_name": "name",
+      "old_value": "Maisons du Monde France SA",
+      "new_value": "Maisons du Monde SA"
+    }
+  ],
+  "generated_official_change_evidence": [
+    {
+      "listing_key": "NYSE ARCA::BUXX",
+      "ticker": "BUXX",
+      "exchange": "NYSE ARCA",
+      "event_type": "venue_changed",
+      "field_name": "exchange",
+      "old_value": "NYSE ARCA",
+      "new_value": "NYSE",
+      "before_row_sha256": "921657ab127ac189e702281d1b651ff6071ff7b002ee1647ae84bd5ae61cf7ff",
+      "effective_at": "",
+      "observed_at": "2026-12-16T09:22:24Z",
+      "source_key": "nasdaq_other_listed",
+      "source_url": "https://www.nasdaqtrader.com/dynamic/symdir/otherlisted.txt",
+      "source_report": "data/masterfiles/reference.csv",
+      "previous_source_key": "nasdaq_other_listed",
+      "previous_source_url": "https://www.nasdaqtrader.com/dynamic/symdir/otherlisted.txt",
+      "observation_id": "21fc918bb2eecf5cd9f396ab",
+      "evidence_status": "official"
+    },
+    {
+      "listing_key": "NYSE ARCA::DRLL",
+      "ticker": "DRLL",
+      "exchange": "NYSE ARCA",
+      "event_type": "venue_changed",
+      "field_name": "exchange",
+      "old_value": "NYSE ARCA",
+      "new_value": "NYSE",
+      "before_row_sha256": "1e34ce324850909f0179764aff2897f7df5d19a259ee83bc99e5005ca5f4bf26",
+      "effective_at": "",
+      "observed_at": "2026-12-16T09:22:24Z",
+      "source_key": "nasdaq_other_listed",
+      "source_url": "https://www.nasdaqtrader.com/dynamic/symdir/otherlisted.txt",
+      "source_report": "data/masterfiles/reference.csv",
+      "previous_source_key": "nasdaq_other_listed",
+      "previous_source_url": "https://www.nasdaqtrader.com/dynamic/symdir/otherlisted.txt",
+      "observation_id": "7a80d5c3ba8db76ff74705d5",
+      "evidence_status": "official"
+    },
+    {
+      "listing_key": "NYSE ARCA::FTWO",
+      "ticker": "FTWO",
+      "exchange": "NYSE ARCA",
+      "event_type": "venue_changed",
+      "field_name": "exchange",
+      "old_value": "NYSE ARCA",
+      "new_value": "NYSE",
+      "before_row_sha256": "73d03f75d1104a9a2b813763304b1e477f0f349181c51367af9ae211beaf817c",
+      "effective_at": "",
+      "observed_at": "2026-12-16T09:22:24Z",
+      "source_key": "nasdaq_other_listed",
+      "source_url": "https://www.nasdaqtrader.com/dynamic/symdir/otherlisted.txt",
+      "source_report": "data/masterfiles/reference.csv",
+      "previous_source_key": "nasdaq_other_listed",
+      "previous_source_url": "https://www.nasdaqtrader.com/dynamic/symdir/otherlisted.txt",
+      "observation_id": "ad2a884890f0d498fdfcac09",
+      "evidence_status": "official"
+    },
+    {
+      "listing_key": "NYSE ARCA::SHOC",
+      "ticker": "SHOC",
+      "exchange": "NYSE ARCA",
+      "event_type": "venue_changed",
+      "field_name": "exchange",
+      "old_value": "NYSE ARCA",
+      "new_value": "NYSE",
+      "before_row_sha256": "5a66a2c26e38afb551a2d67d15bd69f50ef0d0fb69b80ff92b53b9e37c49ba51",
+      "effective_at": "",
+      "observed_at": "2026-12-16T09:22:24Z",
+      "source_key": "nasdaq_other_listed",
+      "source_url": "https://www.nasdaqtrader.com/dynamic/symdir/otherlisted.txt",
+      "source_report": "data/masterfiles/reference.csv",
+      "previous_source_key": "nasdaq_other_listed",
+      "previous_source_url": "https://www.nasdaqtrader.com/dynamic/symdir/otherlisted.txt",
+      "observation_id": "a23391e8b3ae27c77cb84f9a",
+      "evidence_status": "official"
+    },
+    {
+      "listing_key": "NYSE ARCA::STXD",
+      "ticker": "STXD",
+      "exchange": "NYSE ARCA",
+      "event_type": "venue_changed",
+      "field_name": "exchange",
+      "old_value": "NYSE ARCA",
+      "new_value": "NYSE",
+      "before_row_sha256": "37eb0ebe24221171b8450ba2c73e60d5ebe05645d6ca3694b12db40153d3ddab",
+      "effective_at": "",
+      "observed_at": "2026-12-16T09:22:24Z",
+      "source_key": "nasdaq_other_listed",
+      "source_url": "https://www.nasdaqtrader.com/dynamic/symdir/otherlisted.txt",
+      "source_report": "data/masterfiles/reference.csv",
+      "previous_source_key": "nasdaq_other_listed",
+      "previous_source_url": "https://www.nasdaqtrader.com/dynamic/symdir/otherlisted.txt",
+      "observation_id": "3176c665c4a8a0628e7a8e55",
+      "evidence_status": "official"
+    },
+    {
+      "listing_key": "NYSE ARCA::STXE",
+      "ticker": "STXE",
+      "exchange": "NYSE ARCA",
+      "event_type": "venue_changed",
+      "field_name": "exchange",
+      "old_value": "NYSE ARCA",
+      "new_value": "NYSE",
+      "before_row_sha256": "da2290f30559949a6cb6289c40702aef852353c97dc0d7346e09b9c2be065e47",
+      "effective_at": "",
+      "observed_at": "2026-12-16T09:22:24Z",
+      "source_key": "nasdaq_other_listed",
+      "source_url": "https://www.nasdaqtrader.com/dynamic/symdir/otherlisted.txt",
+      "source_report": "data/masterfiles/reference.csv",
+      "previous_source_key": "nasdaq_other_listed",
+      "previous_source_url": "https://www.nasdaqtrader.com/dynamic/symdir/otherlisted.txt",
+      "observation_id": "6aa75770b7d5f2fcc44ddf4f",
+      "evidence_status": "official"
+    },
+    {
+      "listing_key": "NYSE ARCA::STXF",
+      "ticker": "STXF",
+      "exchange": "NYSE ARCA",
+      "event_type": "venue_changed",
+      "field_name": "exchange",
+      "old_value": "NYSE ARCA",
+      "new_value": "NYSE",
+      "before_row_sha256": "7621c8053c028200a37d4c7116a5c4c07bd816d18c348849162a277efd3b0145",
+      "effective_at": "",
+      "observed_at": "2026-12-16T09:22:24Z",
+      "source_key": "nasdaq_other_listed",
+      "source_url": "https://www.nasdaqtrader.com/dynamic/symdir/otherlisted.txt",
+      "source_report": "data/masterfiles/reference.csv",
+      "previous_source_key": "nasdaq_other_listed",
+      "previous_source_url": "https://www.nasdaqtrader.com/dynamic/symdir/otherlisted.txt",
+      "observation_id": "c5b66a71f5ba6da42851f471",
+      "evidence_status": "official"
+    },
+    {
+      "listing_key": "NYSE ARCA::STXG",
+      "ticker": "STXG",
+      "exchange": "NYSE ARCA",
+      "event_type": "venue_changed",
+      "field_name": "exchange",
+      "old_value": "NYSE ARCA",
+      "new_value": "NYSE",
+      "before_row_sha256": "c8328b141c1c83a157d28f5430b5d0218f3e6396fa20f82e70c9bba580edb218",
+      "effective_at": "",
+      "observed_at": "2026-12-16T09:22:24Z",
+      "source_key": "nasdaq_other_listed",
+      "source_url": "https://www.nasdaqtrader.com/dynamic/symdir/otherlisted.txt",
+      "source_report": "data/masterfiles/reference.csv",
+      "previous_source_key": "nasdaq_other_listed",
+      "previous_source_url": "https://www.nasdaqtrader.com/dynamic/symdir/otherlisted.txt",
+      "observation_id": "d6c26476e54b80be5894409d",
+      "evidence_status": "official"
+    },
+    {
+      "listing_key": "NYSE ARCA::STXK",
+      "ticker": "STXK",
+      "exchange": "NYSE ARCA",
+      "event_type": "venue_changed",
+      "field_name": "exchange",
+      "old_value": "NYSE ARCA",
+      "new_value": "NYSE",
+      "before_row_sha256": "77f9c50b784a3c64f10e2db3162b674ac21296a717e16b76f0265fd98f8f5c66",
+      "effective_at": "",
+      "observed_at": "2026-12-16T09:22:24Z",
+      "source_key": "nasdaq_other_listed",
+      "source_url": "https://www.nasdaqtrader.com/dynamic/symdir/otherlisted.txt",
+      "source_report": "data/masterfiles/reference.csv",
+      "previous_source_key": "nasdaq_other_listed",
+      "previous_source_url": "https://www.nasdaqtrader.com/dynamic/symdir/otherlisted.txt",
+      "observation_id": "3f248e46922b80b8075eee03",
+      "evidence_status": "official"
+    },
+    {
+      "listing_key": "NYSE ARCA::STXT",
+      "ticker": "STXT",
+      "exchange": "NYSE ARCA",
+      "event_type": "venue_changed",
+      "field_name": "exchange",
+      "old_value": "NYSE ARCA",
+      "new_value": "NYSE",
+      "before_row_sha256": "7b3c9e12d0e51f06506b39f66debc120afcaad42349a65d18ac6ca86c656b5b6",
+      "effective_at": "",
+      "observed_at": "2026-12-16T09:22:24Z",
+      "source_key": "nasdaq_other_listed",
+      "source_url": "https://www.nasdaqtrader.com/dynamic/symdir/otherlisted.txt",
+      "source_report": "data/masterfiles/reference.csv",
+      "previous_source_key": "nasdaq_other_listed",
+      "previous_source_url": "https://www.nasdaqtrader.com/dynamic/symdir/otherlisted.txt",
+      "observation_id": "82aadda2479334c720284e7a",
+      "evidence_status": "official"
+    },
+    {
+      "listing_key": "NYSE ARCA::STXV",
+      "ticker": "STXV",
+      "exchange": "NYSE ARCA",
+      "event_type": "venue_changed",
+      "field_name": "exchange",
+      "old_value": "NYSE ARCA",
+      "new_value": "NYSE",
+      "before_row_sha256": "26ab87964d5d60d90581dccb7276c9d7d7855a7a31fae7e9ed3b499d65e44e01",
+      "effective_at": "",
+      "observed_at": "2026-12-16T09:22:24Z",
+      "source_key": "nasdaq_other_listed",
+      "source_url": "https://www.nasdaqtrader.com/dynamic/symdir/otherlisted.txt",
+      "source_report": "data/masterfiles/reference.csv",
+      "previous_source_key": "nasdaq_other_listed",
+      "previous_source_url": "https://www.nasdaqtrader.com/dynamic/symdir/otherlisted.txt",
+      "observation_id": "f03a4ebe186578bf285d0b7b",
+      "evidence_status": "official"
+    }
+  ],
+  "generated_reviewed_transition_evidence": [],
   "venue_findings": [
     {
       "exchange": "ADX",
@@ -107,11 +1015,11 @@
     },
     {
       "exchange": "BATS",
-      "before_rows": 1381,
+      "before_rows": 1383,
       "after_rows": 1381,
-      "shrink_pct": 0.0,
-      "removed_rows": 0,
-      "unevidenced_removed_rows": 0,
+      "shrink_pct": 0.144613,
+      "removed_rows": 2,
+      "unevidenced_removed_rows": 2,
       "status": "pass"
     },
     {
@@ -458,11 +1366,11 @@
     },
     {
       "exchange": "NASDAQ",
-      "before_rows": 4786,
+      "before_rows": 4793,
       "after_rows": 4786,
-      "shrink_pct": 0.0,
-      "removed_rows": 1,
-      "unevidenced_removed_rows": 0,
+      "shrink_pct": 0.146046,
+      "removed_rows": 7,
+      "unevidenced_removed_rows": 7,
       "status": "pass"
     },
     {
@@ -512,7 +1420,7 @@
     },
     {
       "exchange": "NYSE",
-      "before_rows": 2027,
+      "before_rows": 2016,
       "after_rows": 2027,
       "shrink_pct": 0.0,
       "removed_rows": 0,
@@ -521,11 +1429,11 @@
     },
     {
       "exchange": "NYSE ARCA",
-      "before_rows": 2690,
+      "before_rows": 2703,
       "after_rows": 2690,
-      "shrink_pct": 0.0,
-      "removed_rows": 0,
-      "unevidenced_removed_rows": 0,
+      "shrink_pct": 0.480947,
+      "removed_rows": 13,
+      "unevidenced_removed_rows": 2,
       "status": "pass"
     },
     {

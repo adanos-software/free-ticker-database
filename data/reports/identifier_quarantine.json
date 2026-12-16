@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-15T10:25:38Z",
+  "generated_at": "2026-12-15T12:57:29Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
-  "conflict_count": 2064,
-  "decision_rows": 6778,
+  "conflict_count": 2062,
+  "decision_rows": 6774,
   "action_counts": {
     "kept_listing_keyed_identifier": 1324,
     "proposed_clear_conflicting_identifier": 1071,
-    "quarantined_unresolved_identifier": 4383
+    "quarantined_unresolved_identifier": 4379
   },
   "cleared_rows": 0,
   "proposed_clear_rows": 1071,
-  "quarantined_rows": 4383,
+  "quarantined_rows": 4379,
   "retained_rows": 1324,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
@@ -35752,32 +35752,6 @@
       "retained_isin": "INE740X01023"
     },
     {
-      "conflict_id": "1857990c7753e8f75bfe",
-      "isin": "INE835D01023",
-      "listing_key": "BSE_IN::HIRECT",
-      "ticker": "HIRECT",
-      "exchange": "BSE_IN",
-      "name": "Hirect Ltd",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "INE835D01023"
-    },
-    {
-      "conflict_id": "1857990c7753e8f75bfe",
-      "isin": "INE835D01023",
-      "listing_key": "NSE_IN::HIRECT",
-      "ticker": "HIRECT",
-      "exchange": "NSE_IN",
-      "name": "Hind Rectifiers Limited",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "INE835D01023"
-    },
-    {
       "conflict_id": "8a6efc709891bc380b1e",
       "isin": "INE870H01013",
       "listing_key": "BSE_IN::NETWORK18",
@@ -51038,32 +51012,6 @@
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
       "evidence_status": "conflicting_official_exact_matches",
       "retained_isin": "NL0006294274"
-    },
-    {
-      "conflict_id": "53d2dbcd20c66aac19e8",
-      "isin": "NL0009169515",
-      "listing_key": "AMS::EARTH",
-      "ticker": "EARTH",
-      "exchange": "AMS",
-      "name": "GREEN EARTH GROUP",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "NL0009169515"
-    },
-    {
-      "conflict_id": "53d2dbcd20c66aac19e8",
-      "isin": "NL0009169515",
-      "listing_key": "LSE::0MNA",
-      "ticker": "0MNA",
-      "exchange": "LSE",
-      "name": "DGB Group N.V.",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "NL0009169515"
     },
     {
       "conflict_id": "c4aeafa4a8f4fe608521",
