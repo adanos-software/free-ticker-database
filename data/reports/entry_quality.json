@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-16T13:35:49Z",
+    "generated_at": "2026-12-16T14:48:41Z",
     "rows": 98608,
     "csv_out": "data/reports/entry_quality.csv",
     "source_files": {
@@ -15,26 +15,26 @@
   "summary": {
     "status_counts": {
       "notice": 14,
-      "pass": 87565,
-      "source_gap": 10983,
+      "pass": 87566,
+      "source_gap": 10982,
       "warn": 46
     },
     "evidence_level_counts": {
-      "identifier_enriched": 4614,
+      "identifier_enriched": 4613,
       "official_reference": 88641,
-      "scoped_source_gap": 273,
-      "valid_isin": 5080
+      "scoped_source_gap": 272,
+      "valid_isin": 5082
     },
     "severity_counts": {
       "high": 25,
       "low": 15,
       "medium": 22,
-      "source_gap": 11394
+      "source_gap": 11393
     },
     "issue_counts": {
       "official_reference_gap": 6680,
       "venue_missing_official_source": 3287,
-      "expected_missing_primary_isin": 694,
+      "expected_missing_primary_isin": 693,
       "missing_stock_sector": 545,
       "missing_etf_category": 188,
       "official_isin_mismatch": 24,
@@ -18183,24 +18183,6 @@
       ]
     },
     {
-      "listing_key": "SSE::688693",
-      "ticker": "688693",
-      "exchange": "SSE",
-      "asset_type": "Stock",
-      "quality_status": "source_gap",
-      "quality_score": 90,
-      "recommended_action": "find_source_or_keep_scoped_gap",
-      "issues": [
-        {
-          "issue_type": "expected_missing_primary_isin",
-          "severity": "source_gap",
-          "field": "isin",
-          "value": "",
-          "message": "Core primary listing is explicitly scoped as missing ISIN."
-        }
-      ]
-    },
-    {
       "listing_key": "XSTU::68V",
       "ticker": "68V",
       "exchange": "XSTU",
@@ -18534,6 +18516,24 @@
     {
       "listing_key": "XSTU::6F1",
       "ticker": "6F1",
+      "exchange": "XSTU",
+      "asset_type": "Stock",
+      "quality_status": "source_gap",
+      "quality_score": 90,
+      "recommended_action": "find_source_or_keep_scoped_gap",
+      "issues": [
+        {
+          "issue_type": "venue_missing_official_source",
+          "severity": "source_gap",
+          "field": "exchange",
+          "value": "XSTU",
+          "message": "Venue has no official source coverage in the current masterfile layer."
+        }
+      ]
+    },
+    {
+      "listing_key": "XSTU::6F6",
+      "ticker": "6F6",
       "exchange": "XSTU",
       "asset_type": "Stock",
       "quality_status": "source_gap",
