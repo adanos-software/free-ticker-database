@@ -1,11 +1,11 @@
 {
   "summary": {
-    "generated_at": "2026-12-16T07:49:10Z",
-    "rows": 8121,
+    "generated_at": "2026-12-16T08:04:25Z",
+    "rows": 8120,
     "field_totals": {
       "missing_etf_category": 173,
       "missing_isin_primary": 695,
-      "missing_sector_stock": 573,
+      "missing_sector_stock": 572,
       "official_reference_gap": 6680
     },
     "class_totals": {
@@ -19,7 +19,7 @@
       "exchange_industry_source_gap": 32,
       "fixed_income_etf_category_gap": 11,
       "fund_or_trust_identifier_gap": 400,
-      "fundlike_stock_sector_gap": 32,
+      "fundlike_stock_sector_gap": 31,
       "inactive_or_legacy_identifier_gap": 17,
       "official_current_directory_absent_identifier_gap": 2,
       "official_identifier_not_exposed_source_gap": 134,
@@ -49,7 +49,7 @@
       "missing_isin_primary:official_identifier_source_gap": 1,
       "missing_sector_stock:adr_cdr_or_depositary_sector_gap": 6,
       "missing_sector_stock:exchange_industry_source_gap": 32,
-      "missing_sector_stock:fundlike_stock_sector_gap": 32,
+      "missing_sector_stock:fundlike_stock_sector_gap": 31,
       "missing_sector_stock:official_industry_taxonomy_unavailable_gap": 411,
       "missing_sector_stock:otc_sector_source_gap": 85,
       "missing_sector_stock:shell_or_cpc_sector_gap": 7,
@@ -15249,23 +15249,6 @@
       "recommended_next_source": "Issuer classification from official exchange or reviewed profile source.",
       "source_gate": "Canonical stock sector only with issuer-level classification evidence.",
       "source_gap_context": "listing_key=ASX::QRI;exchange=ASX;ticker=QRI;asset_type=Stock;field=missing_sector_stock;target_field=stock_sector",
-      "classification_context": "gap_class=fundlike_stock_sector_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=stock_sector;gap_class=fundlike_stock_sector_gap"
-    },
-    {
-      "field": "missing_sector_stock",
-      "target_field": "stock_sector",
-      "listing_key": "ASX::REV",
-      "ticker": "REV",
-      "exchange": "ASX",
-      "asset_type": "Stock",
-      "name": "REVOLUTION PRIVATE CREDIT INCOME TRUST",
-      "gap_class": "fundlike_stock_sector_gap",
-      "review_needed": "true",
-      "confidence_policy": "Require issuer classification; do not map fund/trust-like stock rows from product-name tokens alone.",
-      "recommended_next_source": "Issuer classification from official exchange or reviewed profile source.",
-      "source_gate": "Canonical stock sector only with issuer-level classification evidence.",
-      "source_gap_context": "listing_key=ASX::REV;exchange=ASX;ticker=REV;asset_type=Stock;field=missing_sector_stock;target_field=stock_sector",
       "classification_context": "gap_class=fundlike_stock_sector_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=stock_sector;gap_class=fundlike_stock_sector_gap"
     },

@@ -1,10 +1,10 @@
 {
   "summary": {
-    "generated_at": "2026-12-16T07:49:11Z",
-    "rows": 8121,
+    "generated_at": "2026-12-16T08:04:26Z",
+    "rows": 8120,
     "outcome_totals": {
       "accepted_source_gap": 5180,
-      "core_exclusion_candidate": 589,
+      "core_exclusion_candidate": 588,
       "official_fill_required": 2352
     },
     "class_totals": {
@@ -18,7 +18,7 @@
       "exchange_industry_source_gap": 32,
       "fixed_income_etf_category_gap": 11,
       "fund_or_trust_identifier_gap": 400,
-      "fundlike_stock_sector_gap": 32,
+      "fundlike_stock_sector_gap": 31,
       "inactive_or_legacy_identifier_gap": 17,
       "official_current_directory_absent_identifier_gap": 2,
       "official_identifier_not_exposed_source_gap": 134,
@@ -37,7 +37,7 @@
       "missing_isin_primary:core_exclusion_candidate": 544,
       "missing_isin_primary:official_fill_required": 1,
       "missing_sector_stock:accepted_source_gap": 496,
-      "missing_sector_stock:core_exclusion_candidate": 45,
+      "missing_sector_stock:core_exclusion_candidate": 44,
       "missing_sector_stock:official_fill_required": 32,
       "official_reference_gap:accepted_source_gap": 4361,
       "official_reference_gap:official_fill_required": 2319
@@ -97433,23 +97433,6 @@
       "exchange": "ASX",
       "asset_type": "Stock",
       "name": "QUALITAS REAL ESTATE INCOME FUND",
-      "gap_class": "fundlike_stock_sector_gap",
-      "source_of_truth_outcome": "core_exclusion_candidate",
-      "core_action": "review_for_core_exclusion",
-      "fill_action": "do_not_fill_until_scope_review",
-      "review_needed": "true",
-      "decision_policy": "Do not remove automatically; create a reviewed drop/scope decision only after official status or instrument-kind evidence confirms it is outside core stock/ETF scope.",
-      "next_action": "Review official listing status/instrument type; if confirmed non-core, add a reviewed drop entry or future scope override.",
-      "source_gate": "Canonical stock sector only with issuer-level classification evidence."
-    },
-    {
-      "field": "missing_sector_stock",
-      "target_field": "stock_sector",
-      "listing_key": "ASX::REV",
-      "ticker": "REV",
-      "exchange": "ASX",
-      "asset_type": "Stock",
-      "name": "REVOLUTION PRIVATE CREDIT INCOME TRUST",
       "gap_class": "fundlike_stock_sector_gap",
       "source_of_truth_outcome": "core_exclusion_candidate",
       "core_action": "review_for_core_exclusion",
