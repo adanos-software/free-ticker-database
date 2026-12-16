@@ -10,18 +10,18 @@ Rows: `23`
 | 1 | FSX | 56.32 | 6014 | 4492 | refresh_only |
 | 2 | OTC | 69.47 | 3633 | 26 | not_in_supplement_allowlist |
 | 3 | LSE | 67.15 | 3417 | 783 | not_in_supplement_allowlist |
-| 4 | NYSE | 60.14 | 1292 | 566 | not_in_supplement_allowlist |
-| 5 | NASDAQ | 82.64 | 968 | 61 | not_in_supplement_allowlist |
+| 4 | NYSE | 60.01 | 1286 | 568 | not_in_supplement_allowlist |
+| 5 | NASDAQ | 82.76 | 957 | 60 | not_in_supplement_allowlist |
 | 6 | Borsa Italiana | 38.49 | 636 | 1942 | not_in_supplement_allowlist |
 | 7 | B3 | 75.6 | 488 | 0 | collision_free_supplement |
 | 8 | Euronext | 81.27 | 307 | 381 | not_in_supplement_allowlist |
 | 9 | UPCOM | 0.68 | 293 | 523 | not_in_supplement_allowlist |
-| 10 | BATS | 83.38 | 274 | 61 | not_in_supplement_allowlist |
+| 10 | BATS | 83.41 | 273 | 61 | not_in_supplement_allowlist |
 | 11 | KOSDAQ | 87.34 | 230 | 3 | not_in_supplement_allowlist |
 | 12 | PSX | 67.13 | 191 | 143 | not_in_supplement_allowlist |
 | 13 | KRX | 91.47 | 181 | 14 | not_in_supplement_allowlist |
 | 14 | NEO | 54.99 | 167 | 71 | not_in_supplement_allowlist |
-| 15 | NYSE ARCA | 96.53 | 96 | 26 | not_in_supplement_allowlist |
+| 15 | NYSE ARCA | 96.55 | 96 | 26 | not_in_supplement_allowlist |
 | 16 | PSE | 64.26 | 94 | 121 | collision_free_supplement |
 | 17 | NYSE MKT | 81.68 | 50 | 34 | not_in_supplement_allowlist |
 | 18 | SET | 95.17 | 39 | 134 | not_in_supplement_allowlist |

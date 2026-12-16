@@ -1,35 +1,42 @@
 # Nasdaq US New Listings Apply
 
-- Generated at: `2026-12-12T22:40:26Z`
-- New supported rows: `17`
-- Accepted rows: `17`
-- Skipped rows: `0`
+- Generated at: `2026-12-15T14:19:44Z`
+- New supported rows: `23`
+- Accepted rows: `22`
+- Skipped rows: `1`
 - Detected symbol changes: `0`
-- Detected venue changes: `0`
+- Detected venue changes: `11`
 - Supported asset types: `ETF, Stock`
 
 ## Accepted
 
 | Ticker | Exchange | Name | Asset type | Target | Source |
 |---|---|---|---|---|---|
-| BITH | BATS | 3x Bitcoin ETF | ETF | supplement | nasdaq_other_listed |
-| CAV | BATS | VanEck California 0-5 Year Muni Ladder ETF | ETF | coverage_expansion | nasdaq_other_listed |
-| ETHK | BATS | 3x Ether ETF | ETF | supplement | nasdaq_other_listed |
-| GLDU | BATS | 3x Gold ETF | ETF | coverage_expansion | nasdaq_other_listed |
-| NATX | BATS | 3x Natural Gas ETF | ETF | supplement | nasdaq_other_listed |
-| NYV | BATS | VanEck New York 0-5 Year Muni Ladder ETF | ETF | coverage_expansion | nasdaq_other_listed |
-| OILY | BATS | 3x Crude Oil ETF | ETF | coverage_expansion | nasdaq_other_listed |
-| PREI | BATS | PGIM US Real Estate ETF | ETF | supplement | nasdaq_other_listed |
-| SLVK | BATS | 3x Silver ETF | ETF | supplement | nasdaq_other_listed |
-| DIRT | NASDAQ | Northern Trust Rare Earth & Critical Metals ETF | ETF | supplement | nasdaq_listed |
-| GVAI | NASDAQ | Goodvision AI Holding Limited - Class A Ordinary shares | Stock | supplement | nasdaq_listed |
-| GWTT | NASDAQ | Northern Trust US Gigawatt ETF | ETF | supplement | nasdaq_listed |
-| CWEM | NYSE ARCA | Causeway Emerging Markets Equity ETF | ETF | supplement | nasdaq_other_listed |
-| CWIE | NYSE ARCA | Causeway International Equity ETF | ETF | supplement | nasdaq_other_listed |
-| DWTS | NYSE ARCA | Medium-Term Senior Notes, Series N, REX 3x Inverse Crude Oil No K-1 ETNs linked to the MerQube WTI Crude Futures Enhanced Index due December 7, 2046 | ETF | supplement | nasdaq_other_listed |
-| UWTU | NYSE ARCA | Medium-Term Senior Notes, Series N, REX 3x Long Crude Oil No K-1 ETNs linked to the MerQube WTI Crude Futures Enhanced Index due December 7, 2046 | ETF | supplement | nasdaq_other_listed |
-| VUSM | NYSE ARCA | Vanguard U.S. Small-Mid Cap Active ETF | ETF | supplement | nasdaq_other_listed |
+| BIEQ | BATS | BNY Mellon Active International Equity ETF | ETF | supplement | nasdaq_other_listed |
+| TBIT | BATS | 21shares Bitcoin ETF | ETF | supplement | nasdaq_other_listed |
+| AASE | NASDAQ | Agassi Sports Entertainment Corp. - Common stock | Stock | supplement | nasdaq_listed |
+| AVRX | NASDAQ | Avere Therapeutics, Inc. - Common Stock | Stock | supplement | nasdaq_listed |
+| BSML | NASDAQ | BNY Mellon Small Cap ETF | ETF | coverage_expansion | nasdaq_listed |
+| FBLL | NASDAQ | Football Manager SPAC Inc. - Class A ordinary shares | Stock | supplement | nasdaq_listed |
+| FMND | NASDAQ | Formind Group Inc. - Class A Ordinary Shares | Stock | supplement | nasdaq_listed |
+| SLTE | NASDAQ | Slate Medicines, Inc. - Common Stock | Stock | supplement | nasdaq_listed |
+| WNTN | NASDAQ | Winton Managed Futures ETF | ETF | supplement | nasdaq_listed |
+| BUXX | NYSE ARCA | Strive Enhanced Income Short Maturity ETF | ETF | supplement | nasdaq_other_listed |
+| DRLL | NYSE ARCA | Strive U.S. Energy ETF | ETF | supplement | nasdaq_other_listed |
+| FTWO | NYSE ARCA | Strive Natural Resources and Security ETF | ETF | supplement | nasdaq_other_listed |
+| GATR | NYSE ARCA | Gator Capital Long/Short ETF | ETF | supplement | nasdaq_other_listed |
+| JBAI | NYSE ARCA | Bitwise Janus Henderson AI Infrastructure Credit ETF | ETF | supplement | nasdaq_other_listed |
+| SHOC | NYSE ARCA | Strive U.S. Semiconductor ETF | ETF | supplement | nasdaq_other_listed |
+| STXD | NYSE ARCA | Strive 1000 Dividend Growth ETF | ETF | supplement | nasdaq_other_listed |
+| STXE | NYSE ARCA | Strive Emerging Markets Ex-China ETF | ETF | supplement | nasdaq_other_listed |
+| STXF | NYSE ARCA | Strive 500 ETF | ETF | supplement | nasdaq_other_listed |
+| STXG | NYSE ARCA | Strive 1000 Growth ETF | ETF | supplement | nasdaq_other_listed |
+| STXK | NYSE ARCA | Strive Small-Cap ETF | ETF | supplement | nasdaq_other_listed |
+| STXT | NYSE ARCA | Strive Total Return Bond ETF | ETF | supplement | nasdaq_other_listed |
+| STXV | NYSE ARCA | Strive 1000 Value ETF | ETF | supplement | nasdaq_other_listed |
 
 ## Skipped
 
-No supported new rows were skipped.
+| Reason | Rows |
+|---|---:|
+| excluded_non_common_stock | 1 |
