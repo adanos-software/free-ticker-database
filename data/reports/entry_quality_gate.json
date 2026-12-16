@@ -1,20 +1,21 @@
 {
   "_meta": {
     "entry_quality_csv": "data/reports/entry_quality.csv",
-    "generated_at": "2026-12-16T14:48:42Z",
+    "generated_at": "2026-12-16T15:55:58Z",
     "policy": "Command evidence for the entry-quality release gate. New warn rows or quarantine rows fail the gate.",
     "warn_allowlist_csv": "data/reports/entry_quality_warn_allowlist.csv"
   },
-  "allowed_warn_count": 48,
+  "allowed_warn_count": 50,
   "passed": true,
   "quarantine_count": 0,
   "quarantined": [],
   "stale_allowlist": [
     "NASDAQ::ASBP",
+    "OTC::BCHMY",
     "TPEX::2938"
   ],
-  "stale_allowlist_count": 2,
+  "stale_allowlist_count": 3,
   "unexpected_warn_count": 0,
   "unexpected_warns": [],
-  "warn_count": 46
+  "warn_count": 47
 }
