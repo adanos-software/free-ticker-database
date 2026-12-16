@@ -1,11 +1,11 @@
 {
   "version": "4.0.0",
-  "generated_at": "2026-12-15T14:20:56Z",
-  "git_commit": "481290388dacefaba827f7b94c9cbeeb5aac6308",
-  "source_dataset_sha256": "16c1ef0547731b8ccf1fe754604590694bb4860eaf683624457d04617ead91c1",
+  "generated_at": "2026-12-16T08:19:22Z",
+  "git_commit": "77130bda2cac7a547673d3bd4ef24649c3dd9bd1",
+  "source_dataset_sha256": "cdd95b6f15473e1cc0893c49242af4e1f01029065b801da17c6cc29516c64f72",
   "schema_contract_sha256": "fb37be89eeb2468747b935424ddefbc0b0dec5229de25459bac27b8d380daf34",
   "schema_sql_sha256": "4502f51da85227c10d0a29b651ef804a37fa4c1ab0f46d45a73168aacd5495f4",
-  "aggregate_sha256": "6a65e4baf281cef70a6a852af96e3a4f61a704fbeb9d75fdfcce45692eea988d",
+  "aggregate_sha256": "bfa24fd5e314582830dc29cf69274b32ed167cfe7b7adba5696503cdc3996527",
   "files": [
     {
       "path": "sources.csv",
@@ -14,8 +14,8 @@
     },
     {
       "path": "source_observations.csv",
-      "sha256": "ec264b9e398d9e153cfe09e4994073d851eef7f2add2c1a01ede8d3000af30f9",
-      "rows": 192357
+      "sha256": "62e0afa2924516ff834fbbeefe4b7897d9ba4808ed1695f5c3d8d69507eea095",
+      "rows": 192512
     },
     {
       "path": "venues.csv",
@@ -24,60 +24,60 @@
     },
     {
       "path": "issuers.csv",
-      "sha256": "7b0671eb61997ecec48f407b51e23d5f33ddc6ef04ab2d4295eeca03d43bfaef",
-      "rows": 75719
+      "sha256": "0c3a7cd5284df95b0280e15c0bab122cc7d107ed94657453980790b432cf2780",
+      "rows": 75792
     },
     {
       "path": "instruments.csv",
-      "sha256": "c71d05fc0043c1fe0be2eefa799603123a130cefca92880b93161deef5525cd0",
-      "rows": 75719
+      "sha256": "405fdc2e7d801996833f327c8b5046e9c2047fc6daf902e63a966aa6850cb2fd",
+      "rows": 75792
     },
     {
       "path": "listings.csv",
-      "sha256": "66ba5621386ba4dc8bcb51572a0b221b123042b5abb551d0db0bc4a450d4da88",
-      "rows": 98615
+      "sha256": "01649a858279a6a0e222cb9db350551a0104c00ee69c47564cbe80e0fae077d5",
+      "rows": 98711
     },
     {
       "path": "identifier_assertions.csv",
-      "sha256": "4884a70f3c4ab8a54260be33028a4872f2a3df013899af8c7f9b451c59e14921",
-      "rows": 168580
+      "sha256": "de28f0961f3f1f08fa7c23153d044754baa11c1982944fa26155635cdb078752",
+      "rows": 168658
     },
     {
       "path": "field_assertions.csv",
-      "sha256": "d66054cf9d6dd6e658e637a43257fe123cfaaace9e06054dae307205df45e9a6",
-      "rows": 226448
+      "sha256": "8300ce1306e5d7db1c0f4780d0ea94195e053dc06c81f8fab5f2037e3bb9222f",
+      "rows": 226666
     },
     {
       "path": "provenance_gaps.csv",
-      "sha256": "4af7cd04dace843dd6e894dc28172a97a716eac905de92a6a8929175211a47c8",
-      "rows": 294867
+      "sha256": "1d223351106550f1edd6c740103e000a4bf0181f5f5cc21a6e99186d2e798a20",
+      "rows": 295134
     },
     {
       "path": "listing_events.csv",
-      "sha256": "183ce9073a2d981ebe6389582aa6ad0ff2d375a7245afa4aa8585403d409559c",
-      "rows": 97951
+      "sha256": "c214355705d1526af3de3535a2eaaac8f8ec11527ad5d88e710ec534b8765092",
+      "rows": 98103
     },
     {
       "path": "coverage_contracts.csv",
-      "sha256": "4ff6845700da2578214a1c3f4ddbaba437489d11a1c6eac3c1ca0ece4cb9169e",
+      "sha256": "43c10b546b2419c34ac8102e04254f33786de957e2a833deb2f082fa84e49e7f",
       "rows": 136
     }
   ],
   "counts": {
     "sources": 147,
-    "source_observations": 192357,
+    "source_observations": 192512,
     "venues": 87,
-    "issuers": 75719,
-    "instruments": 75719,
-    "listings": 98615,
-    "identifier_assertions": 168580,
-    "field_assertions": 226448,
-    "provenance_gaps": 294867,
-    "listing_events": 97951,
+    "issuers": 75792,
+    "instruments": 75792,
+    "listings": 98711,
+    "identifier_assertions": 168658,
+    "field_assertions": 226666,
+    "provenance_gaps": 295134,
+    "listing_events": 98103,
     "coverage_contracts": 136
   },
   "identity_quarantine": {
-    "conflict_groups": 2025,
-    "listing_rows": 6695
+    "conflict_groups": 2022,
+    "listing_rows": 6684
   }
 }
