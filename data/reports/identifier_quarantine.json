@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-17T11:12:59Z",
+  "generated_at": "2026-12-17T12:25:57Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
-  "conflict_count": 2055,
-  "decision_rows": 6756,
+  "conflict_count": 2054,
+  "decision_rows": 6754,
   "action_counts": {
     "kept_listing_keyed_identifier": 1320,
     "proposed_clear_conflicting_identifier": 1069,
-    "quarantined_unresolved_identifier": 4367
+    "quarantined_unresolved_identifier": 4365
   },
   "cleared_rows": 0,
   "proposed_clear_rows": 1069,
-  "quarantined_rows": 4367,
+  "quarantined_rows": 4365,
   "retained_rows": 1320,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
@@ -52923,32 +52923,6 @@
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
       "evidence_status": "conflicting_official_exact_matches",
       "retained_isin": "NO0010582521"
-    },
-    {
-      "conflict_id": "bb3d9803b852bb2b24cf",
-      "isin": "NO0010597883",
-      "listing_key": "LSE::0R6Y",
-      "ticker": "0R6Y",
-      "exchange": "LSE",
-      "name": "Nordic Nanovector ASA",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "NO0010597883"
-    },
-    {
-      "conflict_id": "bb3d9803b852bb2b24cf",
-      "isin": "NO0010597883",
-      "listing_key": "OSL::TRMED",
-      "ticker": "TRMED",
-      "exchange": "OSL",
-      "name": "THOR MEDICAL",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "NO0010597883"
     },
     {
       "conflict_id": "77a22327c11400ec93b8",
