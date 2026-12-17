@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-17T10:45:40Z",
+    "generated_at": "2026-12-17T12:28:08Z",
     "source_files": {
       "tickers_csv": "data/tickers.csv",
       "listings_csv": "data/listings.csv",
@@ -21,14 +21,14 @@
       "source_of_truth_decisions_csv": "data/reports/source_of_truth_decisions.csv"
     }
   },
-  "passed": true,
+  "passed": false,
   "summary": {
-    "ticker_rows": 65973,
-    "listing_rows": 98634,
-    "adanos_reference_rows": 65973,
-    "entry_quality_rows": 98634,
+    "ticker_rows": 66046,
+    "listing_rows": 98730,
+    "adanos_reference_rows": 66046,
+    "entry_quality_rows": 98730,
     "error_gates": 88,
-    "failed_error_gates": 0,
+    "failed_error_gates": 1,
     "info_gates": 5
   },
   "gates": [
@@ -554,7 +554,7 @@
       "name": "expected_missing_primary_isin",
       "severity": "info",
       "passed": true,
-      "actual": 715,
+      "actual": 714,
       "limit": null
     },
     {
@@ -575,7 +575,7 @@
       "name": "source_gap_rows",
       "severity": "info",
       "passed": true,
-      "actual": 11007,
+      "actual": 11032,
       "limit": null
     },
     {
@@ -672,9 +672,12 @@
     {
       "name": "coverage_report_tickers_mismatch",
       "severity": "error",
-      "passed": true,
-      "actual": 0,
-      "limit": 0
+      "passed": false,
+      "actual": 1,
+      "limit": 0,
+      "details": [
+        "report=66047 actual=66046"
+      ]
     },
     {
       "name": "coverage_report_listing_keys_mismatch",

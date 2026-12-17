@@ -117,3 +117,18 @@ def test_duplicate_alias_owner_bonus_change_count_is_zero_on_current_dataset() -
         if before != after:
             changed += 1
     assert changed == 0
+
+
+def test_oilu_keeps_reviewed_clup_historical_ticker_alias() -> None:
+    # LongPoint renamed TSX CLUP -> OILU on 2025-11-17 (CUSIP unchanged, ISIN CA54315B8472).
+    listings = _listings()
+    assert "TSX::CLUP" not in listings
+    assert listings["TSX::OILU"]["isin"] == "CA54315B8472"
+    assert "clup" in _aliases(listings["TSX::OILU"])
+    transition = [
+        row for row in load_csv(TRANSITIONS) if row.get("old_listing_key") == "TSX::CLUP"
+    ]
+    assert len(transition) == 1
+    assert transition[0]["new_listing_key"] == "TSX::OILU"
+    assert transition[0]["event_type"] == "symbol_changed"
+    assert transition[0]["identity_type"] == "same_isin"

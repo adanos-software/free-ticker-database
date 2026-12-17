@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-17T10:34:27Z",
+    "generated_at": "2026-12-17T12:26:35Z",
     "source_files": {
       "listings_csv": "data/listings.csv",
       "instrument_scopes_csv": "data/instrument_scopes.csv",
@@ -27,33 +27,33 @@
   ],
   "universe": {
     "name": "instrument_scope=core",
-    "rows": 64140,
-    "joined_listings": 64140,
-    "scope_rows": 64140
+    "rows": 64222,
+    "joined_listings": 64222,
+    "scope_rows": 64222
   },
   "completeness": {
     "isin": {
-      "n": 64140,
-      "filled": 63425,
-      "missing": 715,
+      "n": 64222,
+      "filled": 63508,
+      "missing": 714,
       "pct": 98.89,
-      "fills_needed_for_99": 74,
+      "fills_needed_for_99": 72,
       "pass": false
     },
     "country": {
-      "n": 64140,
-      "filled": 64098,
+      "n": 64222,
+      "filled": 64180,
       "missing": 42,
       "pct": 99.93,
       "fills_needed_for_99": 0,
       "pass": true
     },
     "taxonomy": {
-      "n": 64140,
-      "filled": 63383,
+      "n": 64222,
+      "filled": 63465,
       "missing": 757,
       "pct": 98.82,
-      "fills_needed_for_99": 116,
+      "fills_needed_for_99": 115,
       "pass": false
     },
     "missing_isin_by_exchange": {
@@ -61,7 +61,7 @@
       "NASDAQ": 105,
       "BATS": 100,
       "ASX": 98,
-      "TSX": 77,
+      "TSX": 76,
       "TSXV": 51,
       "SSE": 27,
       "NEO": 25,
@@ -97,16 +97,16 @@
   },
   "identity": {
     "official_isin_mismatch": 23,
-    "official_name_mismatch": 12,
+    "official_name_mismatch": 13,
     "open_collision_groups": 18,
     "quarantine_unresolved": 1205,
     "quarantine_proposed_clear": 286,
     "quarantine_kept": 540
   },
   "entry_quality_status": {
-    "pass": 60449,
-    "source_gap": 3643,
-    "warn": 36,
+    "pass": 60508,
+    "source_gap": 3665,
+    "warn": 37,
     "notice": 12
   },
   "checks": [
@@ -137,11 +137,11 @@
       "name": "core_isin_coverage_99",
       "status": "fail",
       "details": {
-        "n": 64140,
-        "filled": 63425,
-        "missing": 715,
+        "n": 64222,
+        "filled": 63508,
+        "missing": 714,
         "pct": 98.89,
-        "fills_needed_for_99": 74,
+        "fills_needed_for_99": 72,
         "pass": false
       }
     },
@@ -149,11 +149,11 @@
       "name": "core_taxonomy_coverage_99",
       "status": "fail",
       "details": {
-        "n": 64140,
-        "filled": 63383,
+        "n": 64222,
+        "filled": 63465,
         "missing": 757,
         "pct": 98.82,
-        "fills_needed_for_99": 116,
+        "fills_needed_for_99": 115,
         "pass": false
       }
     },
@@ -161,8 +161,8 @@
       "name": "core_country_coverage_99",
       "status": "pass",
       "details": {
-        "n": 64140,
-        "filled": 64098,
+        "n": 64222,
+        "filled": 64180,
         "missing": 42,
         "pct": 99.93,
         "fills_needed_for_99": 0,
@@ -173,7 +173,7 @@
       "name": "core_official_name_hard_mismatches_zero",
       "status": "fail",
       "details": {
-        "official_name_mismatch": 12,
+        "official_name_mismatch": 13,
         "sample": [
           "TSXV::AXO",
           "NASDAQ::BNC",
@@ -181,10 +181,10 @@
           "ASX::DAF",
           "TSX::E",
           "ASX::GIB",
+          "ASX::MFG",
           "TSXV::MKT",
           "ASX::NAC",
-          "QSE::NLCS",
-          "PSX::TPLI"
+          "QSE::NLCS"
         ]
       }
     },
@@ -193,7 +193,7 @@
       "status": "fail",
       "details": {
         "status": "blocked_wrong_denominator",
-        "collision_adjusted_recall_pct": 79.37,
+        "collision_adjusted_recall_pct": 79.46,
         "reason": "Official recall still uses all-tradable directories, not common-stock+ETF."
       }
     },
