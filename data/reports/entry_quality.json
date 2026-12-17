@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-17T08:03:07Z",
+    "generated_at": "2026-12-17T08:31:02Z",
     "rows": 98634,
     "csv_out": "data/reports/entry_quality.csv",
     "source_files": {
@@ -15,9 +15,9 @@
   "summary": {
     "status_counts": {
       "notice": 14,
-      "pass": 87565,
+      "pass": 87564,
       "source_gap": 11008,
-      "warn": 47
+      "warn": 48
     },
     "evidence_level_counts": {
       "identifier_enriched": 4615,
@@ -26,7 +26,7 @@
       "valid_isin": 5084
     },
     "severity_counts": {
-      "high": 25,
+      "high": 26,
       "low": 15,
       "medium": 23,
       "source_gap": 11443
@@ -37,7 +37,7 @@
       "expected_missing_primary_isin": 716,
       "missing_stock_sector": 544,
       "missing_etf_category": 213,
-      "official_isin_mismatch": 24,
+      "official_isin_mismatch": 25,
       "official_name_mismatch": 23,
       "low_company_name_overlap": 15,
       "country_isin_mismatch": 1
