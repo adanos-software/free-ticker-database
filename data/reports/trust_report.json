@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-17T16:22:17Z",
+    "generated_at": "2026-12-17T17:27:35Z",
     "source_files": {
       "listings_csv": "data/listings.csv",
       "instrument_scopes_csv": "data/instrument_scopes.csv",
@@ -27,38 +27,38 @@
   ],
   "universe": {
     "name": "instrument_scope=core",
-    "rows": 64220,
-    "joined_listings": 64220,
-    "scope_rows": 64220
+    "rows": 64219,
+    "joined_listings": 64219,
+    "scope_rows": 64219
   },
   "completeness": {
     "isin": {
-      "n": 64220,
+      "n": 64219,
       "filled": 63507,
-      "missing": 713,
+      "missing": 712,
       "pct": 98.89,
-      "fills_needed_for_99": 71,
+      "fills_needed_for_99": 70,
       "pass": false
     },
     "country": {
-      "n": 64220,
-      "filled": 64178,
+      "n": 64219,
+      "filled": 64177,
       "missing": 42,
       "pct": 99.93,
       "fills_needed_for_99": 0,
       "pass": true
     },
     "taxonomy": {
-      "n": 64220,
+      "n": 64219,
       "filled": 63465,
-      "missing": 755,
-      "pct": 98.82,
-      "fills_needed_for_99": 113,
+      "missing": 754,
+      "pct": 98.83,
+      "fills_needed_for_99": 112,
       "pass": false
     },
     "missing_isin_by_exchange": {
       "NYSE ARCA": 127,
-      "NASDAQ": 105,
+      "NASDAQ": 104,
       "BATS": 100,
       "ASX": 98,
       "TSX": 76,
@@ -74,7 +74,7 @@
       "FSX": 204,
       "HKEX": 54,
       "NSE_IN": 49,
-      "NASDAQ": 33,
+      "NASDAQ": 32,
       "XSTU": 31,
       "CSE_LK": 20,
       "BSE_IN": 17,
@@ -105,7 +105,7 @@
   },
   "entry_quality_status": {
     "pass": 60509,
-    "source_gap": 3662,
+    "source_gap": 3661,
     "warn": 37,
     "notice": 12
   },
@@ -137,11 +137,11 @@
       "name": "core_isin_coverage_99",
       "status": "fail",
       "details": {
-        "n": 64220,
+        "n": 64219,
         "filled": 63507,
-        "missing": 713,
+        "missing": 712,
         "pct": 98.89,
-        "fills_needed_for_99": 71,
+        "fills_needed_for_99": 70,
         "pass": false
       }
     },
@@ -149,11 +149,11 @@
       "name": "core_taxonomy_coverage_99",
       "status": "fail",
       "details": {
-        "n": 64220,
+        "n": 64219,
         "filled": 63465,
-        "missing": 755,
-        "pct": 98.82,
-        "fills_needed_for_99": 113,
+        "missing": 754,
+        "pct": 98.83,
+        "fills_needed_for_99": 112,
         "pass": false
       }
     },
@@ -161,8 +161,8 @@
       "name": "core_country_coverage_99",
       "status": "pass",
       "details": {
-        "n": 64220,
-        "filled": 64178,
+        "n": 64219,
+        "filled": 64177,
         "missing": 42,
         "pct": 99.93,
         "fills_needed_for_99": 0,
