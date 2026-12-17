@@ -6,53 +6,123 @@
     "large_evidenced_removal_override": false
   },
   "summary": {
-    "before_rows": 98634,
+    "before_rows": 98730,
     "after_rows": 98730,
     "overall_shrink_pct": 0.0,
-    "removed_rows": 1,
-    "evidenced_removed_rows": 1,
+    "removed_rows": 0,
+    "evidenced_removed_rows": 0,
     "unevidenced_removed_rows": 0,
-    "critical_field_changes": 1,
+    "critical_field_changes": 16,
     "unevidenced_critical_field_changes": 0,
     "before_duplicate_listing_keys": 0,
     "after_duplicate_listing_keys": 0,
     "generated_official_change_evidence_rows": 0,
-    "generated_reviewed_transition_evidence_rows": 1
+    "generated_reviewed_transition_evidence_rows": 0
   },
   "failures": [],
   "unevidenced_removed_listing_keys": [],
-  "evidenced_removed_listing_keys": [
-    "TSX::CLUP"
-  ],
+  "evidenced_removed_listing_keys": [],
   "unevidenced_critical_field_changes": [],
   "critical_field_changes": [
     {
-      "listing_key": "TSX::ICBB",
+      "listing_key": "Bursa::5202",
+      "field_name": "stock_sector",
+      "old_value": "Consumer Discretionary",
+      "new_value": "Consumer Staples"
+    },
+    {
+      "listing_key": "FSX::0Q3",
       "field_name": "isin",
+      "old_value": "US08862E1091",
+      "new_value": "US08862E3071"
+    },
+    {
+      "listing_key": "FSX::H4M1",
+      "field_name": "name",
+      "old_value": "Central New Energy Holding Group Limited",
+      "new_value": "Central AI Technology Group Limited"
+    },
+    {
+      "listing_key": "HKEX::01735",
+      "field_name": "name",
+      "old_value": "CENTRAL NEW EGY",
+      "new_value": "CENTRAL AI"
+    },
+    {
+      "listing_key": "LSE::0R6Y",
+      "field_name": "name",
+      "old_value": "Nordic Nanovector ASA",
+      "new_value": "Thor Medical ASA"
+    },
+    {
+      "listing_key": "NASDAQ::BCAL",
+      "field_name": "name",
+      "old_value": "Southern California Bancorp Common Stock",
+      "new_value": "California BanCorp Common Stock"
+    },
+    {
+      "listing_key": "NASDAQ::BYND",
+      "field_name": "isin",
+      "old_value": "US08862E1091",
+      "new_value": "US08862E3071"
+    },
+    {
+      "listing_key": "NASDAQ::CLMT",
+      "field_name": "name",
+      "old_value": "Calumet Specialty Products Partners",
+      "new_value": "Calumet, Inc."
+    },
+    {
+      "listing_key": "NASDAQ::CLMT",
+      "field_name": "isin",
+      "old_value": "US1314761032",
+      "new_value": "US1314281049"
+    },
+    {
+      "listing_key": "NSE_IN::TPHQ",
+      "field_name": "stock_sector",
       "old_value": "",
-      "new_value": "CA46149G1090"
+      "new_value": "Industrials"
+    },
+    {
+      "listing_key": "SSE::601061",
+      "field_name": "stock_sector",
+      "old_value": "Consumer Discretionary",
+      "new_value": "Materials"
+    },
+    {
+      "listing_key": "TSE::7878",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
+      "new_value": "Consumer Discretionary"
+    },
+    {
+      "listing_key": "TSXV::EON",
+      "field_name": "stock_sector",
+      "old_value": "Utilities",
+      "new_value": "Materials"
+    },
+    {
+      "listing_key": "TWSE::1503",
+      "field_name": "stock_sector",
+      "old_value": "Information Technology",
+      "new_value": "Industrials"
+    },
+    {
+      "listing_key": "XETRA::0Q3",
+      "field_name": "isin",
+      "old_value": "US08862E1091",
+      "new_value": "US08862E3071"
+    },
+    {
+      "listing_key": "XSTU::0Q3",
+      "field_name": "isin",
+      "old_value": "US08862E1091",
+      "new_value": "US08862E3071"
     }
   ],
   "generated_official_change_evidence": [],
-  "generated_reviewed_transition_evidence": [
-    {
-      "listing_key": "TSX::CLUP",
-      "ticker": "CLUP",
-      "exchange": "TSX",
-      "event_type": "symbol_changed",
-      "field_name": "ticker",
-      "old_value": "CLUP",
-      "new_value": "OILU",
-      "before_row_sha256": "b8def3a7c9123385df605272b2fc882a257faa14fbfd97e41aff0f468188bd89",
-      "effective_at": "",
-      "observed_at": "2026-12-17T11:12:59Z",
-      "source_key": "longpoint_newsfile_release",
-      "source_url": "https://www.newsfilecorp.com/release/274074/LongPoint-Changes-Tickers-and-Reduces-Fees-on-Commodity-ETFs",
-      "source_report": "data/review_overrides/listing_transitions.csv",
-      "observation_id": "1efb986ae998ca91eec438fb",
-      "evidence_status": "reviewed"
-    }
-  ],
+  "generated_reviewed_transition_evidence": [],
   "venue_findings": [
     {
       "exchange": "ADX",
@@ -65,7 +135,7 @@
     },
     {
       "exchange": "AMS",
-      "before_rows": 782,
+      "before_rows": 787,
       "after_rows": 787,
       "shrink_pct": 0.0,
       "removed_rows": 0,
@@ -218,7 +288,7 @@
     },
     {
       "exchange": "Borsa Italiana",
-      "before_rows": 433,
+      "before_rows": 516,
       "after_rows": 516,
       "shrink_pct": 0.0,
       "removed_rows": 0,
@@ -290,7 +360,7 @@
     },
     {
       "exchange": "Euronext",
-      "before_rows": 1501,
+      "before_rows": 1509,
       "after_rows": 1509,
       "shrink_pct": 0.0,
       "removed_rows": 0,
@@ -716,7 +786,7 @@
       "before_rows": 2602,
       "after_rows": 2602,
       "shrink_pct": 0.0,
-      "removed_rows": 1,
+      "removed_rows": 0,
       "unevidenced_removed_rows": 0,
       "status": "pass"
     },
