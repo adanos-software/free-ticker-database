@@ -1,9 +1,9 @@
 # Symbol Changes Apply
 
-- Generated at: `2026-12-16T02:16:00Z`
+- Generated at: `2026-12-17T12:57:15Z`
 - Dry run: `false`
 - Accepted rows: `0`
-- Blocked/manual rows: `427`
+- Blocked/manual rows: `431`
 
 ## Accepted
 
@@ -21,5 +21,5 @@ No rename rows satisfied the official-evidence apply gate.
 | manual_non_us_or_unscoped_source | 58 |
 | manual_official_successor_name_mismatch | 1 |
 | manual_successor_isin_mismatch | 8 |
-| manual_ticker_reuse_name_mismatch | 3 |
-| manual_transition_or_shell_name | 11 |
+| manual_ticker_reuse_name_mismatch | 5 |
+| manual_transition_or_shell_name | 13 |
