@@ -1,6 +1,6 @@
 # ISIN Identity Collision Review Queue
 
-Generated: `2026-12-16T17:33:48Z`
+Generated: `2026-12-17T12:26:34Z`
 
 Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by distinct issuer names (a provable anomaly) and applies no ISIN, country, or name change without official listing-keyed evidence.
 
@@ -8,10 +8,10 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 
 | Metric | Value |
 | --- | ---: |
-| Collision groups | 116 |
-| Listings involved | 341 |
+| Collision groups | 115 |
+| Listings involved | 339 |
 | Ticker-collision groups | 26 |
-| Open groups | 19 |
+| Open groups | 18 |
 | Closed same-issuer reviewed | 97 |
 | Direct identifier apply allowed rows | 0 |
 
@@ -19,7 +19,7 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 
 | Decision candidate | Groups |
 | --- | ---: |
-| isin_shared_by_distinct_issuers | 90 |
+| isin_shared_by_distinct_issuers | 89 |
 | ticker_collision_isin_misassignment_suspected | 26 |
 
 ## Next Review Batches
@@ -33,9 +33,9 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 | isin_shared_by_distinct_issuers | Sweden | 6 |
 | ticker_collision_isin_misassignment_suspected | Germany | 6 |
 | isin_shared_by_distinct_issuers | Cayman Islands | 5 |
-| isin_shared_by_distinct_issuers | Switzerland | 5 |
 | isin_shared_by_distinct_issuers | France | 4 |
 | isin_shared_by_distinct_issuers | India | 4 |
+| isin_shared_by_distinct_issuers | Switzerland | 4 |
 | isin_shared_by_distinct_issuers | Australia | 3 |
 | isin_shared_by_distinct_issuers | Canada | 3 |
 | isin_shared_by_distinct_issuers | China | 3 |
@@ -70,7 +70,6 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 | INE740X01023 | India | 3 | - | Lorenzini Apparels Ltd \| MONTEIL LIMITED |
 | US1307881029 | United States | 3 | - | California Water Service Group \| Watermark Utilities |
 | CA83179X1087 | Canada | 2 | - | Smart REIT \| SmartCentres Real Estate Investment Trust |
-| CH0039651184 | Switzerland | 2 | - | Energiedienst Holding AG \| naturenergie holding AG |
 | DE000A12UPJ7 | Germany | 2 | - | SCP Standard Capital Partners AG \| VANEA AG INH O.N. |
 | IL0011313900 | Israel | 2 | - | Eocene Ltd. - Ordinary Shares \| Galmed Pharmaceuticals Ltd |
 | INE534A01028 | India | 2 | - | Grand Foundry Ltd \| Tikona Communication Limited |
