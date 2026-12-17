@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-16T17:33:11Z",
+  "generated_at": "2026-12-17T08:07:19Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
-  "conflict_count": 2057,
-  "decision_rows": 6761,
+  "conflict_count": 2056,
+  "decision_rows": 6758,
   "action_counts": {
-    "kept_listing_keyed_identifier": 1323,
-    "proposed_clear_conflicting_identifier": 1071,
+    "kept_listing_keyed_identifier": 1321,
+    "proposed_clear_conflicting_identifier": 1070,
     "quarantined_unresolved_identifier": 4367
   },
   "cleared_rows": 0,
-  "proposed_clear_rows": 1071,
+  "proposed_clear_rows": 1070,
   "quarantined_rows": 4367,
-  "retained_rows": 1323,
+  "retained_rows": 1321,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
     {
@@ -8099,45 +8099,6 @@
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
       "evidence_status": "conflicting_official_exact_matches",
       "retained_isin": "CH0038863350"
-    },
-    {
-      "conflict_id": "f78598279a6ce0246a34",
-      "isin": "CH0039651184",
-      "listing_key": "LSE::0QOH",
-      "ticker": "0QOH",
-      "exchange": "LSE",
-      "name": "naturenergie holding AG",
-      "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "CH0039651184"
-    },
-    {
-      "conflict_id": "f78598279a6ce0246a34",
-      "isin": "CH0039651184",
-      "listing_key": "OTC::ENGDF",
-      "ticker": "ENGDF",
-      "exchange": "OTC",
-      "name": "Energiedienst Holding AG",
-      "asset_type": "Stock",
-      "action": "proposed_clear_conflicting_identifier",
-      "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "CH0039651184"
-    },
-    {
-      "conflict_id": "f78598279a6ce0246a34",
-      "isin": "CH0039651184",
-      "listing_key": "SIX::NEAG",
-      "ticker": "NEAG",
-      "exchange": "SIX",
-      "name": "NATURENERGIE",
-      "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "CH0039651184"
     },
     {
       "conflict_id": "44b14858bb80350034dc",
