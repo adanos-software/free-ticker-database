@@ -529,10 +529,12 @@ TRUSTED_NON_LEXICAL_ALIASES: dict[str, set[str]] = {
         "spdr portfolio",
         "state street spdr portfolio s&p 500",
     },
+    "nextcure": {"avere therapeutics"},
+    "nxtc": {"avere therapeutics"},
     "banque cantonale du valais": {"walliser kantonalbank"},
     "clup": {"savvylong geared crude oil"},
 }
-REVIEWED_HISTORICAL_SYMBOL_ALIASES = {"alba", "clup", "splg", "tir"}
+REVIEWED_HISTORICAL_SYMBOL_ALIASES = {"alba", "clup", "nxtc", "splg", "tir"}
 ISIN_PREFIX_COUNTRIES = {
     "AI": "Anguilla",
     "AT": "Austria",
