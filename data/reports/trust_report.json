@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-16T17:33:49Z",
+    "generated_at": "2026-12-17T10:49:38Z",
     "source_files": {
       "listings_csv": "data/listings.csv",
       "instrument_scopes_csv": "data/instrument_scopes.csv",
@@ -27,51 +27,51 @@
   ],
   "universe": {
     "name": "instrument_scope=core",
-    "rows": 64147,
-    "joined_listings": 64147,
-    "scope_rows": 64147
+    "rows": 64224,
+    "joined_listings": 64224,
+    "scope_rows": 64224
   },
   "completeness": {
     "isin": {
-      "n": 64147,
-      "filled": 63429,
-      "missing": 718,
-      "pct": 98.88,
-      "fills_needed_for_99": 77,
+      "n": 64224,
+      "filled": 63510,
+      "missing": 714,
+      "pct": 98.89,
+      "fills_needed_for_99": 72,
       "pass": false
     },
     "country": {
-      "n": 64147,
-      "filled": 64105,
+      "n": 64224,
+      "filled": 64182,
       "missing": 42,
       "pct": 99.93,
       "fills_needed_for_99": 0,
       "pass": true
     },
     "taxonomy": {
-      "n": 64147,
-      "filled": 63389,
-      "missing": 758,
+      "n": 64224,
+      "filled": 63467,
+      "missing": 757,
       "pct": 98.82,
-      "fills_needed_for_99": 117,
+      "fills_needed_for_99": 115,
       "pass": false
     },
     "missing_isin_by_exchange": {
       "NYSE ARCA": 127,
-      "NASDAQ": 107,
+      "NASDAQ": 105,
       "BATS": 100,
       "ASX": 98,
-      "TSX": 77,
+      "TSX": 76,
       "TSXV": 51,
       "SSE": 27,
       "NEO": 25,
-      "NYSE": 23,
+      "NYSE": 22,
       "SSE_CL": 19,
       "B3": 12,
       "SZSE": 11
     },
     "missing_sector_by_exchange": {
-      "FSX": 205,
+      "FSX": 204,
       "HKEX": 54,
       "NSE_IN": 49,
       "NASDAQ": 33,
@@ -96,17 +96,17 @@
     }
   },
   "identity": {
-    "official_isin_mismatch": 22,
+    "official_isin_mismatch": 23,
     "official_name_mismatch": 12,
     "open_collision_groups": 18,
     "quarantine_unresolved": 1206,
     "quarantine_proposed_clear": 286,
-    "quarantine_kept": 542
+    "quarantine_kept": 540
   },
   "entry_quality_status": {
-    "pass": 60454,
-    "source_gap": 3646,
-    "warn": 35,
+    "pass": 60511,
+    "source_gap": 3665,
+    "warn": 36,
     "notice": 12
   },
   "checks": [
@@ -114,9 +114,9 @@
       "name": "core_identity_known_bugs_zero",
       "status": "fail",
       "details": {
-        "official_isin_mismatch": 22,
+        "official_isin_mismatch": 23,
         "official_isin_mismatch_unexpected": 0,
-        "official_isin_mismatch_reviewed_holds": 22,
+        "official_isin_mismatch_reviewed_holds": 23,
         "open_collision_groups": 18,
         "sample_mismatch": [],
         "sample_collision_isins": [
@@ -137,11 +137,11 @@
       "name": "core_isin_coverage_99",
       "status": "fail",
       "details": {
-        "n": 64147,
-        "filled": 63429,
-        "missing": 718,
-        "pct": 98.88,
-        "fills_needed_for_99": 77,
+        "n": 64224,
+        "filled": 63510,
+        "missing": 714,
+        "pct": 98.89,
+        "fills_needed_for_99": 72,
         "pass": false
       }
     },
@@ -149,11 +149,11 @@
       "name": "core_taxonomy_coverage_99",
       "status": "fail",
       "details": {
-        "n": 64147,
-        "filled": 63389,
-        "missing": 758,
+        "n": 64224,
+        "filled": 63467,
+        "missing": 757,
         "pct": 98.82,
-        "fills_needed_for_99": 117,
+        "fills_needed_for_99": 115,
         "pass": false
       }
     },
@@ -161,8 +161,8 @@
       "name": "core_country_coverage_99",
       "status": "pass",
       "details": {
-        "n": 64147,
-        "filled": 64105,
+        "n": 64224,
+        "filled": 64182,
         "missing": 42,
         "pct": 99.93,
         "fills_needed_for_99": 0,
@@ -193,7 +193,7 @@
       "status": "fail",
       "details": {
         "status": "blocked_wrong_denominator",
-        "collision_adjusted_recall_pct": 79.37,
+        "collision_adjusted_recall_pct": 79.46,
         "reason": "Official recall still uses all-tradable directories, not common-stock+ETF."
       }
     },
