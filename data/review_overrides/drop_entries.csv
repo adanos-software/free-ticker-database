@@ -857,6 +857,7 @@ JAIHINDS,BSE_IN,0.99,Reviewed issuer ticker transition BSE_IN::JAIHINDS to BSE_I
 JATT,NASDAQ,0.99,Detected official Nasdaq directory ticker change NASDAQ::JATT to NASDAQ::BHAI; exact evidence is recorded in listing_transitions.csv.
 JAX,TSXV,0.99,Official TMX listed-issuers and TMX Money references do not list this stale TSXV line as active.
 JBK,NYSE,0.95,OpenFIGI securityType=Preferred Stock; not common stock (CEF/unit/right/preferred/baby-bond) -> out of Stock scope
+JBND,NYSE,0.99,Detected official Nasdaq directory venue change NYSE::JBND to NYSE ARCA::JBND; exact evidence is recorded in listing_transitions.csv.
 JDT,STO,0.98,Official Nasdaq Nordic Stockholm search and Spotlight search do not return an active exact Stockholm share while the current NGM company directory exposes the JonDeTech company profile without an active primary symbol for this ticker; the remaining STO core row is stale.
 JENA-U,NYSE,0.98,Official US exchange directory does not list this stale non-common or bankruptcy line as an active common equity.
 JEPY,NYSE ARCA,0.99,"ETF curation 2026-10-29: renamed to WDTE (same ISIN US88636J1473, symbol_changed transition); JEPY is absent from the official Nasdaq Trader directory, SEC ticker files and OpenFIGI."
@@ -913,6 +914,7 @@ KOJAMO,HEL,0.99,Reviewed issuer ticker transition HEL::KOJAMO to HEL::LUMO; exac
 KOLL,STO,0.98,Official Nasdaq Nordic Stockholm search and Spotlight search do not return an active exact Stockholm share while the current NGM company directory exposes no active primary symbol for this ticker; the remaining STO core row is stale.
 KOYN,NASDAQ,0.99,Detected official Nasdaq directory ticker change NASDAQ::KOYN to NASDAQ::FDGX; exact evidence is recorded in listing_transitions.csv.
 KPDD,NASDAQ,0.98,"Reviewed delisted transition: US ETF delisting: SEC 497 supplement filed 2026-10-09 by the fund's trust names ""KraneShares 2x Long PDD Daily ETF"" (ticker not printed in the supplement): ""From the Closing Date through October 29, 2026 (“Liquidation Date”), shareholders may only be able to sell their shares to certain broker-dealers."" Row ISIN US5007673305 matches exact_isin identity. Ticker absent from live Nasdaq Trader nasdaqlisted/otherlisted/nasdaqtraded. Evidence: sec_497_liquidation."
+KRAQ,NASDAQ,0.99,Detected official Nasdaq directory ticker change NASDAQ::KRAQ to NASDAQ::NTAQ; exact evidence is recorded in listing_transitions.csv.
 KRMA,NASDAQ,0.99,"ETF curation 2026-10-29: renamed to CPTL (same ISIN US37954Y7316, symbol_changed transition); KRMA is absent from the official Nasdaq Trader directory, SEC ticker files and OpenFIGI."
 KRP,NYSE,0.95,OpenFIGI securityType=Unit; not common stock (CEF/unit/right/preferred/baby-bond) -> out of Stock scope
 KRSP-U,NYSE,0.98,Official US exchange directory does not list this stale non-common or bankruptcy line as an active common equity.

@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "generated_at": "2026-12-16T08:24:48Z",
-    "rows": 98704,
+    "generated_at": "2026-12-17T06:38:47Z",
+    "rows": 98634,
     "csv_out": "data/reports/entry_quality.csv",
     "source_files": {
       "listings_csv": "data/listings.csv",
@@ -15,28 +15,28 @@
   "summary": {
     "status_counts": {
       "notice": 14,
-      "pass": 87633,
-      "source_gap": 11010,
+      "pass": 87564,
+      "source_gap": 11009,
       "warn": 47
     },
     "evidence_level_counts": {
       "identifier_enriched": 4615,
-      "official_reference": 88712,
+      "official_reference": 88664,
       "scoped_source_gap": 272,
-      "valid_isin": 5105
+      "valid_isin": 5083
     },
     "severity_counts": {
       "high": 25,
       "low": 15,
       "medium": 23,
-      "source_gap": 11421
+      "source_gap": 11445
     },
     "issue_counts": {
-      "official_reference_gap": 6705,
+      "official_reference_gap": 6683,
       "venue_missing_official_source": 3287,
-      "expected_missing_primary_isin": 694,
-      "missing_stock_sector": 547,
-      "missing_etf_category": 188,
+      "expected_missing_primary_isin": 718,
+      "missing_stock_sector": 544,
+      "missing_etf_category": 213,
       "official_isin_mismatch": 24,
       "official_name_mismatch": 23,
       "low_company_name_overlap": 15,
@@ -56,14 +56,14 @@
       },
       {
         "exchange": "FSX",
-        "source_gap": 542,
-        "pass": 7601
+        "source_gap": 541,
+        "pass": 7602
       },
       {
         "exchange": "NASDAQ",
         "source_gap": 308,
-        "pass": 4476,
-        "warn": 3,
+        "pass": 4478,
+        "warn": 2,
         "notice": 6
       },
       {
@@ -78,12 +78,12 @@
         "source_gap": 253
       },
       {
-        "exchange": "AMS",
-        "pass": 559,
-        "source_gap": 228
+        "exchange": "Munich",
+        "source_gap": 223
       },
       {
-        "exchange": "Munich",
+        "exchange": "AMS",
+        "pass": 559,
         "source_gap": 223
       },
       {
@@ -97,15 +97,15 @@
       },
       {
         "exchange": "TSX",
-        "pass": 2421,
-        "source_gap": 180,
+        "pass": 2420,
+        "source_gap": 181,
         "warn": 1
       },
       {
         "exchange": "ASX",
-        "pass": 2099,
+        "pass": 2098,
         "source_gap": 156,
-        "warn": 2,
+        "warn": 3,
         "notice": 2
       },
       {
@@ -115,17 +115,17 @@
         "warn": 2
       },
       {
-        "exchange": "Euronext",
-        "pass": 1360,
-        "source_gap": 148,
-        "warn": 1
-      },
-      {
         "exchange": "NYSE ARCA",
         "pass": 2555,
-        "source_gap": 145,
+        "source_gap": 153,
         "warn": 1,
         "notice": 2
+      },
+      {
+        "exchange": "Euronext",
+        "pass": 1355,
+        "source_gap": 145,
+        "warn": 1
       },
       {
         "exchange": "TSXV",
@@ -142,17 +142,17 @@
       {
         "exchange": "NYSE",
         "pass": 1906,
-        "source_gap": 110
+        "source_gap": 109
+      },
+      {
+        "exchange": "BATS",
+        "pass": 1292,
+        "source_gap": 109
       },
       {
         "exchange": "NSE_IN",
         "pass": 3472,
         "source_gap": 94
-      },
-      {
-        "exchange": "BATS",
-        "pass": 1293,
-        "source_gap": 90
       }
     ]
   },
@@ -8313,24 +8313,6 @@
     {
       "listing_key": "FSX::1WH0",
       "ticker": "1WH0",
-      "exchange": "FSX",
-      "asset_type": "Stock",
-      "quality_status": "source_gap",
-      "quality_score": 90,
-      "recommended_action": "find_source_or_keep_scoped_gap",
-      "issues": [
-        {
-          "issue_type": "missing_stock_sector",
-          "severity": "source_gap",
-          "field": "stock_sector",
-          "value": "",
-          "message": "Core stock listing has no stock_sector."
-        }
-      ]
-    },
-    {
-      "listing_key": "FSX::1WV0",
-      "ticker": "1WV0",
       "exchange": "FSX",
       "asset_type": "Stock",
       "quality_status": "source_gap",
@@ -18183,24 +18165,6 @@
       ]
     },
     {
-      "listing_key": "SSE::688693",
-      "ticker": "688693",
-      "exchange": "SSE",
-      "asset_type": "Stock",
-      "quality_status": "source_gap",
-      "quality_score": 90,
-      "recommended_action": "find_source_or_keep_scoped_gap",
-      "issues": [
-        {
-          "issue_type": "expected_missing_primary_isin",
-          "severity": "source_gap",
-          "field": "isin",
-          "value": "",
-          "message": "Core primary listing is explicitly scoped as missing ISIN."
-        }
-      ]
-    },
-    {
       "listing_key": "XSTU::68V",
       "ticker": "68V",
       "exchange": "XSTU",
@@ -18534,6 +18498,42 @@
     {
       "listing_key": "XSTU::6F1",
       "ticker": "6F1",
+      "exchange": "XSTU",
+      "asset_type": "Stock",
+      "quality_status": "source_gap",
+      "quality_score": 90,
+      "recommended_action": "find_source_or_keep_scoped_gap",
+      "issues": [
+        {
+          "issue_type": "venue_missing_official_source",
+          "severity": "source_gap",
+          "field": "exchange",
+          "value": "XSTU",
+          "message": "Venue has no official source coverage in the current masterfile layer."
+        }
+      ]
+    },
+    {
+      "listing_key": "XSTU::6F6",
+      "ticker": "6F6",
+      "exchange": "XSTU",
+      "asset_type": "Stock",
+      "quality_status": "source_gap",
+      "quality_score": 90,
+      "recommended_action": "find_source_or_keep_scoped_gap",
+      "issues": [
+        {
+          "issue_type": "venue_missing_official_source",
+          "severity": "source_gap",
+          "field": "exchange",
+          "value": "XSTU",
+          "message": "Venue has no official source coverage in the current masterfile layer."
+        }
+      ]
+    },
+    {
+      "listing_key": "XSTU::6FJ",
+      "ticker": "6FJ",
       "exchange": "XSTU",
       "asset_type": "Stock",
       "quality_status": "source_gap",
