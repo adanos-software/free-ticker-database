@@ -6,59 +6,26 @@
     "large_evidenced_removal_override": false
   },
   "summary": {
-    "before_rows": 98730,
-    "after_rows": 98729,
-    "overall_shrink_pct": 0.001013,
-    "removed_rows": 1,
-    "evidenced_removed_rows": 1,
+    "before_rows": 98729,
+    "after_rows": 98734,
+    "overall_shrink_pct": 0.0,
+    "removed_rows": 0,
+    "evidenced_removed_rows": 0,
     "unevidenced_removed_rows": 0,
-    "critical_field_changes": 2,
+    "critical_field_changes": 0,
     "unevidenced_critical_field_changes": 0,
     "before_duplicate_listing_keys": 0,
     "after_duplicate_listing_keys": 0,
     "generated_official_change_evidence_rows": 0,
-    "generated_reviewed_transition_evidence_rows": 1
+    "generated_reviewed_transition_evidence_rows": 0
   },
   "failures": [],
   "unevidenced_removed_listing_keys": [],
-  "evidenced_removed_listing_keys": [
-    "NASDAQ::NXTC"
-  ],
+  "evidenced_removed_listing_keys": [],
   "unevidenced_critical_field_changes": [],
-  "critical_field_changes": [
-    {
-      "listing_key": "NASDAQ::AVRX",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "US65343E3062"
-    },
-    {
-      "listing_key": "NASDAQ::AVRX",
-      "field_name": "stock_sector",
-      "old_value": "",
-      "new_value": "Health Care"
-    }
-  ],
+  "critical_field_changes": [],
   "generated_official_change_evidence": [],
-  "generated_reviewed_transition_evidence": [
-    {
-      "listing_key": "NASDAQ::NXTC",
-      "ticker": "NXTC",
-      "exchange": "NASDAQ",
-      "event_type": "symbol_changed",
-      "field_name": "ticker",
-      "old_value": "NXTC",
-      "new_value": "AVRX",
-      "before_row_sha256": "c2d515cf042dc9ef5e995cceb6af4cf2ef159c1e45ee7ef7d4a17d89dc066656",
-      "effective_at": "",
-      "observed_at": "2026-12-17T17:20:02Z",
-      "source_key": "sec_8k_name_symbol_change",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1661059/000119312526500385/d190678d8k.htm",
-      "source_report": "data/review_overrides/listing_transitions.csv",
-      "observation_id": "dcb556b67231dbc726ba1d6d",
-      "evidence_status": "reviewed"
-    }
-  ],
+  "generated_reviewed_transition_evidence": [],
   "venue_findings": [
     {
       "exchange": "ADX",
@@ -108,7 +75,7 @@
     {
       "exchange": "BATS",
       "before_rows": 1401,
-      "after_rows": 1401,
+      "after_rows": 1403,
       "shrink_pct": 0.0,
       "removed_rows": 0,
       "unevidenced_removed_rows": 0,
@@ -458,10 +425,10 @@
     },
     {
       "exchange": "NASDAQ",
-      "before_rows": 4794,
-      "after_rows": 4793,
-      "shrink_pct": 0.020859,
-      "removed_rows": 1,
+      "before_rows": 4793,
+      "after_rows": 4794,
+      "shrink_pct": 0.0,
+      "removed_rows": 0,
       "unevidenced_removed_rows": 0,
       "status": "pass"
     },
@@ -513,7 +480,7 @@
     {
       "exchange": "NYSE",
       "before_rows": 2015,
-      "after_rows": 2015,
+      "after_rows": 2017,
       "shrink_pct": 0.0,
       "removed_rows": 0,
       "unevidenced_removed_rows": 0,
