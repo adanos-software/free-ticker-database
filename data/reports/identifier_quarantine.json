@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-17T15:18:39Z",
+  "generated_at": "2026-12-17T16:21:38Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
-  "conflict_count": 2053,
-  "decision_rows": 6749,
+  "conflict_count": 2054,
+  "decision_rows": 6753,
   "action_counts": {
-    "kept_listing_keyed_identifier": 1315,
-    "proposed_clear_conflicting_identifier": 1069,
+    "kept_listing_keyed_identifier": 1318,
+    "proposed_clear_conflicting_identifier": 1070,
     "quarantined_unresolved_identifier": 4365
   },
   "cleared_rows": 0,
-  "proposed_clear_rows": 1069,
+  "proposed_clear_rows": 1070,
   "quarantined_rows": 4365,
-  "retained_rows": 1315,
+  "retained_rows": 1318,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
     {
@@ -53222,6 +53222,58 @@
       "reason": "The listing identity is unresolved; the existing assertion is quarantined without mutation.",
       "evidence_status": "no_decisive_listing_keyed_evidence",
       "retained_isin": "PLLPP0000011"
+    },
+    {
+      "conflict_id": "0e99471f24373fe1c403",
+      "isin": "PLPEKAO00016",
+      "listing_key": "FSX::BP1",
+      "ticker": "BP1",
+      "exchange": "FSX",
+      "name": "Bank Polska Kasa Opieki SA",
+      "asset_type": "Stock",
+      "action": "kept_listing_keyed_identifier",
+      "reason": "One coherent identity family has decisive listing-keyed evidence.",
+      "evidence_status": "official_exact_listing_match",
+      "retained_isin": "PLPEKAO00016"
+    },
+    {
+      "conflict_id": "0e99471f24373fe1c403",
+      "isin": "PLPEKAO00016",
+      "listing_key": "LSE::0DP0",
+      "ticker": "0DP0",
+      "exchange": "LSE",
+      "name": "Bank Polska Kasa Opieki SA",
+      "asset_type": "Stock",
+      "action": "kept_listing_keyed_identifier",
+      "reason": "One coherent identity family has decisive listing-keyed evidence.",
+      "evidence_status": "official_exact_listing_match",
+      "retained_isin": "PLPEKAO00016"
+    },
+    {
+      "conflict_id": "0e99471f24373fe1c403",
+      "isin": "PLPEKAO00016",
+      "listing_key": "OTC::BKPKF",
+      "ticker": "BKPKF",
+      "exchange": "OTC",
+      "name": "Bank Pekao S.A./ADR",
+      "asset_type": "Stock",
+      "action": "proposed_clear_conflicting_identifier",
+      "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
+      "evidence_status": "official_exact_listing_match",
+      "retained_isin": "PLPEKAO00016"
+    },
+    {
+      "conflict_id": "0e99471f24373fe1c403",
+      "isin": "PLPEKAO00016",
+      "listing_key": "WSE::PEO",
+      "ticker": "PEO",
+      "exchange": "WSE",
+      "name": "Bank Polska Kasa Opieki SA",
+      "asset_type": "Stock",
+      "action": "kept_listing_keyed_identifier",
+      "reason": "One coherent identity family has decisive listing-keyed evidence.",
+      "evidence_status": "official_exact_listing_match",
+      "retained_isin": "PLPEKAO00016"
     },
     {
       "conflict_id": "d0bb013aeaefc5de7eae",
