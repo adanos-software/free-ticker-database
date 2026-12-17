@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "generated_at": "2026-12-17T10:44:18Z",
-    "rows": 98634,
+    "generated_at": "2026-12-17T11:28:41Z",
+    "rows": 98730,
     "csv_out": "data/reports/entry_quality.csv",
     "source_files": {
       "listings_csv": "data/listings.csv",
@@ -15,26 +15,26 @@
   "summary": {
     "status_counts": {
       "notice": 14,
-      "pass": 87564,
-      "source_gap": 11007,
+      "pass": 87635,
+      "source_gap": 11032,
       "warn": 49
     },
     "evidence_level_counts": {
-      "identifier_enriched": 4615,
-      "official_reference": 88664,
-      "scoped_source_gap": 271,
-      "valid_isin": 5084
+      "identifier_enriched": 4614,
+      "official_reference": 88735,
+      "scoped_source_gap": 270,
+      "valid_isin": 5111
     },
     "severity_counts": {
       "high": 26,
       "low": 15,
       "medium": 24,
-      "source_gap": 11442
+      "source_gap": 11466
     },
     "issue_counts": {
-      "official_reference_gap": 6683,
+      "official_reference_gap": 6708,
       "venue_missing_official_source": 3287,
-      "expected_missing_primary_isin": 715,
+      "expected_missing_primary_isin": 714,
       "missing_stock_sector": 544,
       "missing_etf_category": 213,
       "official_isin_mismatch": 25,
@@ -78,12 +78,12 @@
         "source_gap": 253
       },
       {
-        "exchange": "Munich",
-        "source_gap": 223
-      },
-      {
         "exchange": "AMS",
         "pass": 559,
+        "source_gap": 228
+      },
+      {
+        "exchange": "Munich",
         "source_gap": 223
       },
       {
@@ -97,8 +97,8 @@
       },
       {
         "exchange": "TSX",
-        "pass": 2420,
-        "source_gap": 181,
+        "pass": 2421,
+        "source_gap": 180,
         "warn": 1
       },
       {
@@ -123,8 +123,8 @@
       },
       {
         "exchange": "Euronext",
-        "pass": 1355,
-        "source_gap": 145,
+        "pass": 1360,
+        "source_gap": 148,
         "warn": 1
       },
       {
