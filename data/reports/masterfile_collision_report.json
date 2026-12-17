@@ -1,9 +1,9 @@
 {
   "global": {
-    "official_symbols": 101197,
-    "matched": 71132,
-    "collisions": 11677,
-    "missing": 18388
+    "official_symbols": 101180,
+    "matched": 71115,
+    "collisions": 11684,
+    "missing": 18381
   },
   "exchanges": [
     {
@@ -282,10 +282,10 @@
     },
     {
       "exchange": "BATS",
-      "official_symbols": 1724,
-      "matched": 1390,
+      "official_symbols": 1711,
+      "matched": 1378,
       "collisions": 61,
-      "missing": 273,
+      "missing": 272,
       "collision_examples": [
         {
           "ticker": "ALA",
@@ -1036,8 +1036,8 @@
       "exchange": "Borsa Italiana",
       "official_symbols": 2976,
       "matched": 463,
-      "collisions": 1936,
-      "missing": 577,
+      "collisions": 1938,
+      "missing": 575,
       "collision_examples": [
         {
           "ticker": "1PAS",
@@ -2336,8 +2336,8 @@
       "exchange": "LSE",
       "official_symbols": 11184,
       "matched": 6984,
-      "collisions": 799,
-      "missing": 3401,
+      "collisions": 801,
+      "missing": 3399,
       "collision_examples": [
         {
           "ticker": "0GZJ",
@@ -2576,10 +2576,10 @@
     },
     {
       "exchange": "NASDAQ",
-      "official_symbols": 5614,
-      "matched": 4593,
+      "official_symbols": 5611,
+      "matched": 4591,
       "collisions": 60,
-      "missing": 961,
+      "missing": 960,
       "collision_examples": [
         {
           "ticker": "AINF",
@@ -3077,10 +3077,10 @@
     },
     {
       "exchange": "NYSE",
-      "official_symbols": 3784,
-      "matched": 1929,
+      "official_symbols": 3785,
+      "matched": 1931,
       "collisions": 568,
-      "missing": 1287,
+      "missing": 1286,
       "collision_examples": [
         {
           "ticker": "AB",
@@ -3226,8 +3226,8 @@
     },
     {
       "exchange": "NYSE ARCA",
-      "official_symbols": 2814,
-      "matched": 2692,
+      "official_symbols": 2809,
+      "matched": 2687,
       "collisions": 26,
       "missing": 96,
       "collision_examples": [
@@ -4991,9 +4991,9 @@
     },
     {
       "exchange": "TXSE",
-      "official_symbols": 27,
+      "official_symbols": 30,
       "matched": 0,
-      "collisions": 16,
+      "collisions": 19,
       "missing": 11,
       "collision_examples": [
         {
@@ -5039,6 +5039,32 @@
           ]
         },
         {
+          "ticker": "GGUS",
+          "name": "Goldman Sachs MarketBeta Russell 1000 Growth Equity ETF",
+          "target_exchange": "TXSE",
+          "existing_exchanges": [
+            "ASX",
+            "NYSE ARCA"
+          ]
+        },
+        {
+          "ticker": "GSUS",
+          "name": "Goldman Sachs MarketBeta U.S. Equity ETF",
+          "target_exchange": "TXSE",
+          "existing_exchanges": [
+            "ASX",
+            "BATS"
+          ]
+        },
+        {
+          "ticker": "GVUS",
+          "name": "Goldman Sachs MarketBeta Russell 1000 Value Equity ETF",
+          "target_exchange": "TXSE",
+          "existing_exchanges": [
+            "NYSE ARCA"
+          ]
+        },
+        {
           "ticker": "IBOC",
           "name": "International Bancshares Corporation Common Stock",
           "target_exchange": "TXSE",
@@ -5052,31 +5078,6 @@
           "target_exchange": "TXSE",
           "existing_exchanges": [
             "LSE"
-          ]
-        },
-        {
-          "ticker": "ILS",
-          "name": "Brookmont Catastrophic Bond ETF",
-          "target_exchange": "TXSE",
-          "existing_exchanges": [
-            "LSE",
-            "NYSE ARCA"
-          ]
-        },
-        {
-          "ticker": "MBSX",
-          "name": "Regan Fixed Rate MBS ETF",
-          "target_exchange": "TXSE",
-          "existing_exchanges": [
-            "NYSE ARCA"
-          ]
-        },
-        {
-          "ticker": "NICO",
-          "name": "Hexis Active Nicotine Engagement ETF",
-          "target_exchange": "TXSE",
-          "existing_exchanges": [
-            "STO"
           ]
         }
       ],
