@@ -1,19 +1,19 @@
 # Database Validation Report
 
-Generated at: `2026-12-17T12:28:08Z`
+Generated at: `2026-12-17T11:33:05Z`
 
-Status: `FAIL`
+Status: `PASS`
 
 ## Summary
 
 | Metric | Value |
 |---|---:|
-| ticker_rows | 66,046 |
+| ticker_rows | 66,047 |
 | listing_rows | 98,730 |
-| adanos_reference_rows | 66,046 |
+| adanos_reference_rows | 66,047 |
 | entry_quality_rows | 98,730 |
 | error_gates | 88 |
-| failed_error_gates | 1 |
+| failed_error_gates | 0 |
 | info_gates | 5 |
 
 ## Gates
@@ -111,13 +111,9 @@ Status: `FAIL`
 | cross_listing_rows_missing_listing | error | PASS | 0 | 0 |
 | cross_listing_primary_group_errors | error | PASS | 0 | 0 |
 | cross_listing_pair_mismatch_count | error | PASS | 0 | 0 |
-| coverage_report_tickers_mismatch | error | FAIL | 1 | 0 |
+| coverage_report_tickers_mismatch | error | PASS | 0 | 0 |
 | coverage_report_listing_keys_mismatch | error | PASS | 0 | 0 |
 
 ## Failed Gate Details
 
-### coverage_report_tickers_mismatch
-
-- Actual: `1`
-- `report=66047 actual=66046`
-
+_No failed error gates._

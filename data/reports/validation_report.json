@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-17T12:28:08Z",
+    "generated_at": "2026-12-17T11:33:05Z",
     "source_files": {
       "tickers_csv": "data/tickers.csv",
       "listings_csv": "data/listings.csv",
@@ -21,14 +21,14 @@
       "source_of_truth_decisions_csv": "data/reports/source_of_truth_decisions.csv"
     }
   },
-  "passed": false,
+  "passed": true,
   "summary": {
-    "ticker_rows": 66046,
+    "ticker_rows": 66047,
     "listing_rows": 98730,
-    "adanos_reference_rows": 66046,
+    "adanos_reference_rows": 66047,
     "entry_quality_rows": 98730,
     "error_gates": 88,
-    "failed_error_gates": 1,
+    "failed_error_gates": 0,
     "info_gates": 5
   },
   "gates": [
@@ -672,12 +672,9 @@
     {
       "name": "coverage_report_tickers_mismatch",
       "severity": "error",
-      "passed": false,
-      "actual": 1,
-      "limit": 0,
-      "details": [
-        "report=66047 actual=66046"
-      ]
+      "passed": true,
+      "actual": 0,
+      "limit": 0
     },
     {
       "name": "coverage_report_listing_keys_mismatch",
