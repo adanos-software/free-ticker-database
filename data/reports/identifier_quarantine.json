@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-17T12:25:57Z",
+  "generated_at": "2026-12-17T16:21:38Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
   "conflict_count": 2054,
-  "decision_rows": 6754,
+  "decision_rows": 6753,
   "action_counts": {
-    "kept_listing_keyed_identifier": 1320,
-    "proposed_clear_conflicting_identifier": 1069,
+    "kept_listing_keyed_identifier": 1318,
+    "proposed_clear_conflicting_identifier": 1070,
     "quarantined_unresolved_identifier": 4365
   },
   "cleared_rows": 0,
-  "proposed_clear_rows": 1069,
+  "proposed_clear_rows": 1070,
   "quarantined_rows": 4365,
-  "retained_rows": 1320,
+  "retained_rows": 1318,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
     {
@@ -9245,7 +9245,7 @@
       "retained_isin": "CH1327686056"
     },
     {
-      "conflict_id": "3ede27646abb8e98808f",
+      "conflict_id": "f8477b5b1fdd99144df6",
       "isin": "CH1486524122",
       "listing_key": "FSX::KAB0",
       "ticker": "KAB0",
@@ -9258,7 +9258,7 @@
       "retained_isin": "CH1486524122"
     },
     {
-      "conflict_id": "3ede27646abb8e98808f",
+      "conflict_id": "f8477b5b1fdd99144df6",
       "isin": "CH1486524122",
       "listing_key": "LSE::0QMS",
       "ticker": "0QMS",
@@ -9271,7 +9271,20 @@
       "retained_isin": "CH1486524122"
     },
     {
-      "conflict_id": "3ede27646abb8e98808f",
+      "conflict_id": "f8477b5b1fdd99144df6",
+      "isin": "CH1486524122",
+      "listing_key": "OTC::DRMKY",
+      "ticker": "DRMKY",
+      "exchange": "OTC",
+      "name": "dormakaba Holding AG",
+      "asset_type": "Stock",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "CH1486524122"
+    },
+    {
+      "conflict_id": "f8477b5b1fdd99144df6",
       "isin": "CH1486524122",
       "listing_key": "SIX::DOKA",
       "ticker": "DOKA",
@@ -9284,7 +9297,7 @@
       "retained_isin": "CH1486524122"
     },
     {
-      "conflict_id": "3ede27646abb8e98808f",
+      "conflict_id": "f8477b5b1fdd99144df6",
       "isin": "CH1486524122",
       "listing_key": "XETRA::KAB0",
       "ticker": "KAB0",
@@ -53211,6 +53224,58 @@
       "retained_isin": "PLLPP0000011"
     },
     {
+      "conflict_id": "0e99471f24373fe1c403",
+      "isin": "PLPEKAO00016",
+      "listing_key": "FSX::BP1",
+      "ticker": "BP1",
+      "exchange": "FSX",
+      "name": "Bank Polska Kasa Opieki SA",
+      "asset_type": "Stock",
+      "action": "kept_listing_keyed_identifier",
+      "reason": "One coherent identity family has decisive listing-keyed evidence.",
+      "evidence_status": "official_exact_listing_match",
+      "retained_isin": "PLPEKAO00016"
+    },
+    {
+      "conflict_id": "0e99471f24373fe1c403",
+      "isin": "PLPEKAO00016",
+      "listing_key": "LSE::0DP0",
+      "ticker": "0DP0",
+      "exchange": "LSE",
+      "name": "Bank Polska Kasa Opieki SA",
+      "asset_type": "Stock",
+      "action": "kept_listing_keyed_identifier",
+      "reason": "One coherent identity family has decisive listing-keyed evidence.",
+      "evidence_status": "official_exact_listing_match",
+      "retained_isin": "PLPEKAO00016"
+    },
+    {
+      "conflict_id": "0e99471f24373fe1c403",
+      "isin": "PLPEKAO00016",
+      "listing_key": "OTC::BKPKF",
+      "ticker": "BKPKF",
+      "exchange": "OTC",
+      "name": "Bank Pekao S.A./ADR",
+      "asset_type": "Stock",
+      "action": "proposed_clear_conflicting_identifier",
+      "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
+      "evidence_status": "official_exact_listing_match",
+      "retained_isin": "PLPEKAO00016"
+    },
+    {
+      "conflict_id": "0e99471f24373fe1c403",
+      "isin": "PLPEKAO00016",
+      "listing_key": "WSE::PEO",
+      "ticker": "PEO",
+      "exchange": "WSE",
+      "name": "Bank Polska Kasa Opieki SA",
+      "asset_type": "Stock",
+      "action": "kept_listing_keyed_identifier",
+      "reason": "One coherent identity family has decisive listing-keyed evidence.",
+      "evidence_status": "official_exact_listing_match",
+      "retained_isin": "PLPEKAO00016"
+    },
+    {
       "conflict_id": "d0bb013aeaefc5de7eae",
       "isin": "PTIPR0AM0000",
       "listing_key": "Euronext::IPR",
@@ -54678,84 +54743,6 @@
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
       "evidence_status": "conflicting_official_exact_matches",
       "retained_isin": "SE0000565228"
-    },
-    {
-      "conflict_id": "939141e3d54b617dee3f",
-      "isin": "SE0000667891",
-      "listing_key": "FSX::SVKB",
-      "ticker": "SVKB",
-      "exchange": "FSX",
-      "name": "Sandvik AB (publ)",
-      "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "SE0000667891"
-    },
-    {
-      "conflict_id": "939141e3d54b617dee3f",
-      "isin": "SE0000667891",
-      "listing_key": "LSE::0HC0",
-      "ticker": "0HC0",
-      "exchange": "LSE",
-      "name": "Sandvik AB",
-      "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "SE0000667891"
-    },
-    {
-      "conflict_id": "939141e3d54b617dee3f",
-      "isin": "SE0000667891",
-      "listing_key": "OTC::SDVKF",
-      "ticker": "SDVKF",
-      "exchange": "OTC",
-      "name": "Sandvik AB (publ)",
-      "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "SE0000667891"
-    },
-    {
-      "conflict_id": "939141e3d54b617dee3f",
-      "isin": "SE0000667891",
-      "listing_key": "STO::SAND",
-      "ticker": "SAND",
-      "exchange": "STO",
-      "name": "Sandvik AB",
-      "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "SE0000667891"
-    },
-    {
-      "conflict_id": "939141e3d54b617dee3f",
-      "isin": "SE0000667891",
-      "listing_key": "XETRA::SVKB",
-      "ticker": "SVKB",
-      "exchange": "XETRA",
-      "name": "SANDVIK AB",
-      "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "SE0000667891"
-    },
-    {
-      "conflict_id": "939141e3d54b617dee3f",
-      "isin": "SE0000667891",
-      "listing_key": "XSTU::SVKB",
-      "ticker": "SVKB",
-      "exchange": "XSTU",
-      "name": "SANDVIK  (SVKB.SG)",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "The conflicting family lacks a full identity name, so destructive action is not justified.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "SE0000667891"
     },
     {
       "conflict_id": "3c42ebdc1e8d336aed16",
@@ -66346,7 +66333,7 @@
       "listing_key": "NYSE::CPNG",
       "ticker": "CPNG",
       "exchange": "NYSE",
-      "name": "Coupang LLC",
+      "name": "Coupang, Inc.",
       "asset_type": "Stock",
       "action": "proposed_clear_conflicting_identifier",
       "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",

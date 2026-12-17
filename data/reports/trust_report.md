@@ -1,20 +1,20 @@
 # Core trust report
 
-Generated at: `2026-12-17T12:26:35Z`
+Generated at: `2026-12-17T16:22:17Z`
 
 Trust is measured on instrument_scope=core only. accepted_source_gap does not count as filled. Known identity bugs must be zero; 99% completeness is a fill rate, not a correctness claim. This report does not authorize inferred identifiers, sectors, categories, names, or symbol changes. A failing trust report is not a merge blocker.
 
 Status: **FAIL**. Public 99% claim allowed: **no**.
 
-Universe: `instrument_scope=core` — 64,222 rows.
+Universe: `instrument_scope=core` — 64,220 rows.
 
 ## Completeness
 
 | Field | Filled | n | Pct | Missing | Fills to 99% | Pass |
 |---|---:|---:|---:|---:|---:|---|
-| isin | 63,508 | 64,222 | 98.89% | 714 | 72 | false |
-| country | 64,180 | 64,222 | 99.93% | 42 | 0 | true |
-| taxonomy | 63,465 | 64,222 | 98.82% | 757 | 115 | false |
+| isin | 63,507 | 64,220 | 98.89% | 713 | 71 | false |
+| country | 64,178 | 64,220 | 99.93% | 42 | 0 | true |
+| taxonomy | 63,465 | 64,220 | 98.82% | 755 | 113 | false |
 
 ## Identity
 
