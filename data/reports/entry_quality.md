@@ -1,15 +1,15 @@
 # Entry Quality Report
 
-Generated at: `2026-12-17T06:38:47Z`
+Generated at: `2026-12-17T07:47:55Z`
 
 ## Status Counts
 
 | Status | Rows |
 |---|---:|
 | notice | 14 |
-| pass | 87,564 |
+| pass | 87,563 |
 | source_gap | 11,009 |
-| warn | 47 |
+| warn | 48 |
 
 ## Issue Counts
 
@@ -20,7 +20,7 @@ Generated at: `2026-12-17T06:38:47Z`
 | expected_missing_primary_isin | 718 |
 | missing_stock_sector | 544 |
 | missing_etf_category | 213 |
-| official_isin_mismatch | 24 |
+| official_isin_mismatch | 25 |
 | official_name_mismatch | 23 |
 | low_company_name_overlap | 15 |
 | country_isin_mismatch | 1 |
