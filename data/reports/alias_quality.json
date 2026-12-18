@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "generated_at": "2026-12-18T13:21:30Z",
-    "rows": 130421,
+    "generated_at": "2026-12-18T21:14:54Z",
+    "rows": 130419,
     "source_files": {
       "tickers_csv": "data/tickers.csv",
       "aliases_csv": "data/aliases.csv"
@@ -10,18 +10,18 @@
   "summary": {
     "status_counts": {
       "reject": 68792,
-      "accept": 61147,
-      "review": 482
+      "accept": 61146,
+      "review": 481
     },
     "detection_policy_counts": {
       "identifier_only": 68792,
-      "safe_natural_language": 61147,
-      "symbol_alias_only": 482
+      "safe_natural_language": 61146,
+      "symbol_alias_only": 481
     },
     "reason_counts": {
       "identifier_alias": 68792,
-      "accepted_name_alias": 61147,
-      "same_as_ticker": 478,
+      "accepted_name_alias": 61146,
+      "same_as_ticker": 477,
       "exchange_ticker_alias": 4
     },
     "alias_type_status_counts": {
@@ -32,8 +32,8 @@
         "reject": 64697
       },
       "name": {
-        "accept": 61147,
-        "review": 478
+        "accept": 61146,
+        "review": 477
       },
       "wkn": {
         "reject": 4095
