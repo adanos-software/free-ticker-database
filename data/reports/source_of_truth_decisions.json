@@ -1,9 +1,9 @@
 {
   "summary": {
-    "generated_at": "2026-12-18T09:31:47Z",
-    "rows": 8210,
+    "generated_at": "2026-12-18T10:32:31Z",
+    "rows": 8209,
     "outcome_totals": {
-      "accepted_source_gap": 5208,
+      "accepted_source_gap": 5207,
       "core_exclusion_candidate": 617,
       "official_fill_required": 2385
     },
@@ -28,7 +28,7 @@
       "official_product_taxonomy_unavailable_gap": 128,
       "official_reference_symbol_collision_gap": 1285,
       "official_reference_unmatched_source_gap": 5443,
-      "otc_sector_source_gap": 85,
+      "otc_sector_source_gap": 84,
       "shell_or_cpc_sector_gap": 7
     },
     "field_outcomes": {
@@ -36,7 +36,7 @@
       "missing_isin_primary:accepted_source_gap": 142,
       "missing_isin_primary:core_exclusion_candidate": 573,
       "missing_isin_primary:official_fill_required": 1,
-      "missing_sector_stock:accepted_source_gap": 491,
+      "missing_sector_stock:accepted_source_gap": 490,
       "missing_sector_stock:core_exclusion_candidate": 44,
       "missing_sector_stock:official_fill_required": 31,
       "official_reference_gap:accepted_source_gap": 4375,
@@ -13674,23 +13674,6 @@
       "exchange": "OTC",
       "asset_type": "Stock",
       "name": "Tekfen Holding AS ADR",
-      "gap_class": "otc_sector_source_gap",
-      "source_of_truth_outcome": "accepted_source_gap",
-      "core_action": "keep_in_current_scope",
-      "fill_action": "leave_blank_until_source_available",
-      "review_needed": "true",
-      "decision_policy": "Keep the row as an explicit, review-gated source gap until the named source becomes available.",
-      "next_action": "Leave metadata blank, preserve the classification, and revisit only when a stronger source is found.",
-      "source_gate": "Canonical stock sector only after exchange/name gate; no ticker/name-only inference."
-    },
-    {
-      "field": "missing_sector_stock",
-      "target_field": "stock_sector",
-      "listing_key": "OTC::TNPGY",
-      "ticker": "TNPGY",
-      "exchange": "OTC",
-      "asset_type": "Stock",
-      "name": "TAURON Polska Energia S.A.",
       "gap_class": "otc_sector_source_gap",
       "source_of_truth_outcome": "accepted_source_gap",
       "core_action": "keep_in_current_scope",
