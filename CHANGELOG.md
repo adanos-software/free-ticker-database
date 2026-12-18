@@ -2,6 +2,38 @@
 
 ## [Unreleased]
 
+## [3.43.8] - 2026-12-18
+
+### Summary
+
+**Weekly patch of validation batches, ETF coverage expansion, Nasdaq listing refreshes, and reviewed corporate-action transitions.** Publishes the dual-source validation batches, ETF curation, Nasdaq US listing supplements, symbol-change reviews, weekly reports, reviewed StockAnalysis backfill, and CI tooling fixes merged since v3.43.7 (65 pull requests, #984–#1049; open draft #973 and open #982 are not included). Listing rows went from **98,270** to **98,734** (**+484**, **−20**; 17 of the removals are ETFs, each with reviewed transition or venue-move evidence). This remains a `merge` claim, not `stable` or `complete`: official-full contracts stay license-blocked, unresolved source gaps stay explicit, and automation does not remove or critically recode a listing without exact evidence.
+
+### Added
+
+- ETF curation added **427** reviewed ETF listings through `data/coverage_expansion_listings.csv`: **146** TSX CAD lines confirmed by the official TSX directory and OpenFIGI (#985), **184** (183 lines of 155 Milan-only UCITS funds plus `TSX::URA`; Borsa Italiana 155, LSE 16, SIX 6, XETRA 3, AMS 3) in #1002, and **97** (96 Milan/Euronext/AMS UCITS and ETP lines plus `TSX::OILU`) in #1013. Alias tie guards on the new lines keep established different-ISIN holders' aliases.
+- Nasdaq US new-listing refreshes accepted **56** supported Stock/ETF rows (#994: 22 accepted, 1 skipped; #1009: 28, 3 skipped; #1035: 5; #1047: 1, `NYSE::LCLG`). Examples: `BATS::BIEQ`/`TBIT`, `NASDAQ::AASE`/`AVRX`/`SLTE`, and coverage-expansion `NASDAQ::BSML` (#994); Corgi Bloomberg lines such as `BATS::FIV`/`OOOO`/`TOOO`, Direxion `BATS::AAIB`/`AMIB`/`MSIB`, and `NASDAQ::NTAQ` (#1009); `BATS::FYEG`/`WAGI` and `NYSE::JEMP`/`JOHI` (#1035).
+- Reviewed StockAnalysis Monday backfill wrote empty-field fills only: **140** ISINs, **3** stock sectors, and **3** ETF categories (#997).
+
+### Changed
+
+- **49** scheduled stock-validation batches applied dual-source metadata fixes plus same-ISIN peer follow-ups: #984, #986, #987, #988, #989, #990, #991, #992, #998, #999, #1000, #1003, #1004, #1005, #1006, #1007, #1010, #1011, #1012, #1014, #1015, #1016, #1017, #1018, #1019, #1020, #1021, #1022, #1023, #1024, #1026, #1027, #1028, #1029, #1030, #1031, #1032, #1034, #1036, #1037, #1040, #1041, #1042, #1043, #1044, #1045, #1046, #1048, #1049. Summed per batch, they changed **397** `stock_sector`, **214** `name`, **128** `isin`, and **12** `country` values in `listings.csv`, and removed or added no listing rows. Example from #984: `KRX::023590` moved Information Technology → Financials, and `NYSE::PFSI` renamed PennyMac Financial Services, Inc.
+- Nasdaq US new-listing refreshes also applied venue moves and one same-issuer rename: **11** Strive/JPMorgan ETF lines from NYSE to NYSE ARCA (#994), `NYSE::JBND`→`NYSE ARCA::JBND` and `NASDAQ::KRAQ`→`NASDAQ::NTAQ` (#1009), and `NYSE ARCA::LCLG`→`NYSE::LCLG` (#1047).
+- Daily symbol-change refreshes accepted no new renames (#993, #1008, #1033). Blocked or manual rows went from **426** (#993) to **431** (#1033).
+- Weekly reports refreshed: drift and freshness (#995; drift detected, **0** feed renames pending apply, **24** blocked/manual review rows) and delisting candidates (#996: **310** candidates, 4 markets checked, 2 skipped; **0** auto-drops).
+- CI and the release workflow pull `postgres:16` through `mirror.gcr.io/library/postgres:16` so Canonical v4 jobs no longer fail on Docker Hub anonymous rate limits (#1025).
+
+### Fixed
+
+- ETF curation removed **4** stale TSX ETF rows through reviewed transition evidence: `TSX::HURA`/`RBOT`/`COPP` after the Global X ticker changes (#1002) and `TSX::CLUP` after the LongPoint `CLUP`→`OILU` change (#1013). #1002 also filled `TSX::CLUP` ISIN; #1013 filled `TSX::ICBB` ISIN `CA46149G1090`.
+- Reviewed corporate-action fixes: `NASDAQ::BLNK` renamed Blink Energy Co. with ISIN `US09354A2096` after the 1-for-30 reverse split, `NASDAQ::LAB` retired after the Treeline reverse merger, and successor `NASDAQ::TRLN` added (#1001); `NASDAQ::NXTC` retired after the NextCure rename to `NASDAQ::AVRX`, with Health Care sector and ISIN `US65343E3062` on the successor (#1038).
+- Release prep removed three stale rows from `entry_quality_warn_allowlist.csv`: `NASDAQ::ASBP`, `OTC::BCHMY`, and `TPEX::2938`. Those listings no longer raise the allowlisted warnings, and the stale entries made `build_release_acceptance_report.py --fail-on-failure` fail. Allowed warnings now equal the **49** current warnings.
+
+### Scope
+
+- This remains a `merge` claim, not `stable` or `complete`. Source licensing, `official_reference_gap` recall, and missing identifiers stay explicit. OpenFIGI mismatches, delisting candidates, and StockAnalysis backfill rows are review evidence, not automatic identifier or listing changes.
+- Not in this release: draft masterfile rotation review #973 was still open (draft) when this section was written. Validation backlog PR #982 was still open and is not included. `TSX::ICBB` keeps the filled ISIN pending the `ICBB`→`ICGB` successor step from #1013. `XSTU::FLB` stays listed after the LAB→TRLN merger until Stuttgart evidence is reviewed (#1001).
+- Snapshot versus v3.43.7, counted from `tickers.csv`, `listings.csv`, `aliases.csv`, and `entry_quality.json`: primary tickers 65,827 → **66,039** (+212; stocks 48,849 → 48,814, ETFs 16,978 → 17,225), listing rows 98,270 → **98,734** (+464; 484 added and 20 removed, of which 17 removed rows are ETFs and 3 are stocks), primary ISINs 64,505 → **64,697** (98.0%), sector/category values 65,081 → **65,276** (98.8%), aliases 130,009 → **130,419**, entry-quality warnings 48 → **49** (all allowlisted, 0 unexpected), source-gap rows 10,928 → **11,058**, and `official_reference_gap` rows 6,630 → **6,736**.
+
 ## [3.43.7] - 2026-12-13
 
 ### Summary

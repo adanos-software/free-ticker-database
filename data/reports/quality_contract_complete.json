@@ -4,9 +4,9 @@
   "merge_status": "pass",
   "stable_status": "fail",
   "complete_status": "fail",
-  "dataset_sha256": "b063dcd2de4533151c2c9919cfc2d65cc5e0eccb5ee1da735934be064d0b07c1",
+  "dataset_sha256": "d503907dc0b6b4f9d8bf57bcd58a40bdf9b50009a922e17077bfeaaea799a258",
   "source_manifest_sha256": "b7d6982094a0f74f09e405315f28a78adb24a71e59491cc18ba6ced8d9c81fda",
-  "git_commit": "0d06516a808744ebfeec8e103e9b9a32acfd38a8",
+  "git_commit": "aceaf4828c0ea52be7c0d8ffe4e83d5e05a266d5",
   "summary": {
     "checks": 20,
     "merge_failures": 0,
@@ -21,10 +21,10 @@
       "status": "pass",
       "details": {
         "summary": {
-          "ticker_rows": 65827,
-          "listing_rows": 98270,
-          "adanos_reference_rows": 65827,
-          "entry_quality_rows": 98270,
+          "ticker_rows": 66039,
+          "listing_rows": 98734,
+          "adanos_reference_rows": 66039,
+          "entry_quality_rows": 98734,
           "error_gates": 88,
           "failed_error_gates": 0,
           "info_gates": 5
@@ -48,15 +48,15 @@
         "error": "",
         "counts": {
           "sources": 147,
-          "source_observations": 191629,
+          "source_observations": 192947,
           "venues": 87,
-          "issuers": 75431,
-          "instruments": 75431,
-          "listings": 98277,
-          "identifier_assertions": 168323,
-          "field_assertions": 225662,
-          "provenance_gaps": 293822,
-          "listing_events": 97205,
+          "issuers": 75781,
+          "instruments": 75781,
+          "listings": 98741,
+          "identifier_assertions": 168561,
+          "field_assertions": 226695,
+          "provenance_gaps": 295295,
+          "listing_events": 98606,
           "coverage_contracts": 136
         }
       }
@@ -68,8 +68,8 @@
       "details": {
         "status": "pass",
         "summary": {
-          "before_rows": 98270,
-          "after_rows": 98270,
+          "before_rows": 98734,
+          "after_rows": 98734,
           "overall_shrink_pct": 0.0,
           "removed_rows": 0,
           "evidenced_removed_rows": 0,
@@ -88,8 +88,8 @@
       "scope": "merge",
       "status": "pass",
       "details": {
-        "listings": 98270,
-        "snapshot": 98270,
+        "listings": 98734,
+        "snapshot": 98734,
         "missing": 0,
         "extra": 0,
         "duplicate_listing_keys": 0,
@@ -101,8 +101,8 @@
       "scope": "merge",
       "status": "pass",
       "details": {
-        "decisions": 6786,
-        "current_conflict_groups": 2066,
+        "decisions": 6749,
+        "current_conflict_groups": 2052,
         "failure_count": 0,
         "sample": []
       }
@@ -112,7 +112,7 @@
       "scope": "merge",
       "status": "pass",
       "details": {
-        "rows": 172114,
+        "rows": 172093,
         "unclassified": 0
       }
     },
@@ -131,7 +131,7 @@
       "scope": "stable",
       "status": "fail",
       "details": {
-        "conflict_groups": 2066,
+        "conflict_groups": 2052,
         "sample": [
           "AEE000401019",
           "AN8068571086",
@@ -191,7 +191,7 @@
       "scope": "stable",
       "status": "fail",
       "details": {
-        "proposed_rows": 1955,
+        "proposed_rows": 1950,
         "sample": [
           "ADX::GRMNY",
           "ADX::JPANI",
@@ -217,15 +217,20 @@
           "BVB::ICCROETF",
           "BVB::ICGROETF",
           "BVB::SMTL",
+          "Borsa Italiana::BTP10",
+          "Borsa Italiana::CLMD",
           "Borsa Italiana::DBA",
+          "Borsa Italiana::GHYEH",
           "Borsa Italiana::ICOP",
+          "Borsa Italiana::INFH",
+          "Borsa Italiana::ITPD",
           "Borsa Italiana::KME",
+          "Borsa Italiana::SCAR",
           "Bursa::0148",
           "Bursa::0154",
           "Bursa::0155",
           "Bursa::0158",
           "Bursa::0172",
-          "Bursa::0177",
           "Bursa::0196",
           "Bursa::0198",
           "Bursa::0212",
@@ -237,12 +242,7 @@
           "Bursa::0306",
           "Bursa::0373",
           "Bursa::0385",
-          "Bursa::1198",
-          "Bursa::2054",
-          "Bursa::2828",
-          "Bursa::3565",
-          "Bursa::4251",
-          "Bursa::5255"
+          "Bursa::1198"
         ]
       }
     },
@@ -523,7 +523,7 @@
       "scope": "stable",
       "status": "fail",
       "details": {
-        "gap_rows": 293822
+        "gap_rows": 295295
       }
     },
     {
@@ -540,7 +540,7 @@
       "scope": "complete",
       "status": "fail",
       "details": {
-        "missing_rows": 1380
+        "missing_rows": 1409
       }
     },
     {
@@ -548,7 +548,7 @@
       "scope": "complete",
       "status": "fail",
       "details": {
-        "missing_rows": 73
+        "missing_rows": 72
       }
     },
     {
@@ -556,7 +556,7 @@
       "scope": "complete",
       "status": "fail",
       "details": {
-        "missing_rows": 1373
+        "missing_rows": 1261
       }
     },
     {
@@ -564,7 +564,7 @@
       "scope": "complete",
       "status": "fail",
       "details": {
-        "missing_rows": 198
+        "missing_rows": 232
       }
     },
     {
@@ -572,7 +572,7 @@
       "scope": "complete",
       "status": "fail",
       "details": {
-        "missing_rows": 44598
+        "missing_rows": 44204
       }
     },
     {
