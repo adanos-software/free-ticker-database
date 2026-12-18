@@ -1,6 +1,6 @@
 # Exchange Source Audit
 
-Generated at: `2026-12-17T17:58:26Z`
+Generated at: `2026-12-18T13:21:17Z`
 
 - Venues: `88`
 - Venue status: `{"missing": 5, "official_full": 50, "official_partial": 33}`
@@ -13,7 +13,7 @@ Generated at: `2026-12-17T17:58:26Z`
 | ASX | official_partial | asx_investment_products|asx_listed_companies |  | 0 |  | asx_investment_products|asx_listed_companies | refresh_unavailable | blocked_source_unavailable |
 | ATHEX | official_partial | athex_sector_classification | ETF | 0 |  | athex_sector_classification | denominator_missing | blocked_nonfresh_source |
 | B3 | official_full | b3_bdr_etfs|b3_instruments_equities|b3_listed_etfs |  | 2000 | 75.6 | b3_bdr_etfs|b3_instruments_equities|b3_listed_etfs | refresh_unavailable | not_applicable |
-| BATS | official_full | nasdaq_other_listed |  | 1711 | 80.54 |  | maintain | not_applicable |
+| BATS | official_full | nasdaq_other_listed |  | 1709 | 80.51 |  | maintain | not_applicable |
 | BCBA | official_partial | byma_equity_details |  | 0 |  | byma_equity_details | denominator_missing | blocked_nonfresh_source |
 | BHB | official_full | bahrain_bourse_listed_companies |  | 41 | 75.61 | bahrain_bourse_listed_companies | refresh_required | not_applicable |
 | BIST | official_full | bist_kap_mkk_listed_securities |  | 663 | 96.68 | bist_kap_mkk_listed_securities | refresh_required | not_applicable |
@@ -58,8 +58,8 @@ Generated at: `2026-12-17T17:58:26Z`
 | NMFQS | official_partial | nasdaq_mutual_fund_quotes |  | 0 |  | nasdaq_mutual_fund_quotes | denominator_missing | blocked_nonfresh_source |
 | NSE_IN | official_full | nse_india_securities_available |  | 3593 | 98.0 | nse_india_securities_available | refresh_required | not_applicable |
 | NSE_KE | official_full | nse_ke_listed_companies |  | 71 | 66.2 | nse_ke_listed_companies | refresh_required | not_applicable |
-| NYSE | official_full | nasdaq_other_listed|nasdaq_trading_system_adds_deletes|sec_company_tickers_exchange |  | 3785 | 51.02 | nasdaq_trading_system_adds_deletes | refresh_required | not_applicable |
-| NYSE ARCA | official_full | nasdaq_other_listed |  | 2809 | 95.66 |  | maintain | not_applicable |
+| NYSE | official_full | nasdaq_other_listed|nasdaq_trading_system_adds_deletes|sec_company_tickers_exchange |  | 3786 | 51.03 | nasdaq_trading_system_adds_deletes | refresh_required | not_applicable |
+| NYSE ARCA | official_full | nasdaq_other_listed |  | 2800 | 95.64 |  | maintain | not_applicable |
 | NYSE MKT | official_full | nasdaq_other_listed | ETF | 307 | 72.64 |  | maintain | not_applicable |
 | NZX | official_full | nzx_instruments |  | 172 | 49.42 | nzx_instruments | refresh_required | not_applicable |
 | OSL | official_full | euronext_equities|euronext_etfs |  | 294 | 96.94 | euronext_equities|euronext_etfs | refresh_required | not_applicable |
@@ -84,7 +84,7 @@ Generated at: `2026-12-17T17:58:26Z`
 | TSX | official_full | tmx_etf_screener|tmx_interlisted_companies|tmx_listed_issuers |  | 785 | 75.16 | tmx_etf_screener|tmx_interlisted_companies|tmx_listed_issuers | refresh_required | not_applicable |
 | TSXV | official_full | tmx_interlisted_companies|tmx_listed_issuers |  | 1518 | 87.09 | tmx_interlisted_companies|tmx_listed_issuers | refresh_required | not_applicable |
 | TWSE | official_full | twse_etf_list|twse_listed_companies |  | 1098 | 96.81 | twse_etf_list|twse_listed_companies | refresh_required | not_applicable |
-| TXSE | official_full | nasdaq_other_listed |  | 30 | 0.0 |  | maintain | not_applicable |
+| TXSE | official_full | nasdaq_other_listed |  | 32 | 0.0 |  | maintain | not_applicable |
 | UPCOM | official_full | upcom_registered_securities |  | 818 | 0.24 | upcom_registered_securities | refresh_unavailable | not_applicable |
 | USE_UG | official_partial | use_ug_listed_companies |  | 0 |  | use_ug_listed_companies | denominator_missing | blocked_nonfresh_source |
 | VSE | official_partial | vienna_listed_companies | ETF | 0 |  | vienna_listed_companies | denominator_missing | blocked_nonfresh_source |

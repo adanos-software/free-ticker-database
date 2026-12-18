@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-17T17:56:37Z",
+  "generated_at": "2026-12-18T13:18:40Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
-  "conflict_count": 2054,
-  "decision_rows": 6753,
+  "conflict_count": 2052,
+  "decision_rows": 6749,
   "action_counts": {
-    "kept_listing_keyed_identifier": 1318,
+    "kept_listing_keyed_identifier": 1316,
     "proposed_clear_conflicting_identifier": 1070,
-    "quarantined_unresolved_identifier": 4365
+    "quarantined_unresolved_identifier": 4363
   },
   "cleared_rows": 0,
   "proposed_clear_rows": 1070,
-  "quarantined_rows": 4365,
-  "retained_rows": 1318,
+  "quarantined_rows": 4363,
+  "retained_rows": 1316,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
     {
@@ -13873,45 +13873,6 @@
       "retained_isin": "DE0006200108"
     },
     {
-      "conflict_id": "539a0da793a34f92936f",
-      "isin": "DE0006201106",
-      "listing_key": "FSX::CEA",
-      "ticker": "CEA",
-      "exchange": "FSX",
-      "name": "FRIWO AG",
-      "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "DE0006201106"
-    },
-    {
-      "conflict_id": "539a0da793a34f92936f",
-      "isin": "DE0006201106",
-      "listing_key": "XETRA::CEA",
-      "ticker": "CEA",
-      "exchange": "XETRA",
-      "name": "FRIWO AG O.N.",
-      "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "DE0006201106"
-    },
-    {
-      "conflict_id": "539a0da793a34f92936f",
-      "isin": "DE0006201106",
-      "listing_key": "XSTU::CEA",
-      "ticker": "CEA",
-      "exchange": "XSTU",
-      "name": "FRIWO (CEA.SG)",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "The conflicting family lacks a full identity name, so destructive action is not justified.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "DE0006201106"
-    },
-    {
       "conflict_id": "8a2f415fd764ed35de50",
       "isin": "DE0006208408",
       "listing_key": "FSX::IUR",
@@ -25885,7 +25846,7 @@
       "retained_isin": "GB00BMX86B70"
     },
     {
-      "conflict_id": "f40e5b84611ba57ba70a",
+      "conflict_id": "a9750ab69536d789caed",
       "isin": "GB00BNGDN821",
       "listing_key": "FSX::27M",
       "ticker": "27M",
@@ -25898,7 +25859,7 @@
       "retained_isin": "GB00BNGDN821"
     },
     {
-      "conflict_id": "f40e5b84611ba57ba70a",
+      "conflict_id": "a9750ab69536d789caed",
       "isin": "GB00BNGDN821",
       "listing_key": "LSE::MRO",
       "ticker": "MRO",
@@ -25911,7 +25872,20 @@
       "retained_isin": "GB00BNGDN821"
     },
     {
-      "conflict_id": "f40e5b84611ba57ba70a",
+      "conflict_id": "a9750ab69536d789caed",
+      "isin": "GB00BNGDN821",
+      "listing_key": "OTC::MLSPF",
+      "ticker": "MLSPF",
+      "exchange": "OTC",
+      "name": "Melrose Industries PLC",
+      "asset_type": "Stock",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "GB00BNGDN821"
+    },
+    {
+      "conflict_id": "a9750ab69536d789caed",
       "isin": "GB00BNGDN821",
       "listing_key": "XETRA::27M",
       "ticker": "27M",
@@ -35048,32 +35022,6 @@
       "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
       "evidence_status": "official_exact_listing_match",
       "retained_isin": "IL0011199242"
-    },
-    {
-      "conflict_id": "2ea5dc026f5fc15d2f4c",
-      "isin": "IL0011313900",
-      "listing_key": "FSX::GPH",
-      "ticker": "GPH",
-      "exchange": "FSX",
-      "name": "Galmed Pharmaceuticals Ltd",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "IL0011313900"
-    },
-    {
-      "conflict_id": "2ea5dc026f5fc15d2f4c",
-      "isin": "IL0011313900",
-      "listing_key": "NASDAQ::EOCN",
-      "ticker": "EOCN",
-      "exchange": "NASDAQ",
-      "name": "Eocene Ltd. - Ordinary Shares",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "IL0011313900"
     },
     {
       "conflict_id": "fbd08a1fc851a691d3d5",
@@ -61510,7 +61458,7 @@
       "listing_key": "NYSE::APO",
       "ticker": "APO",
       "exchange": "NYSE",
-      "name": "Apollo Global Management LLC Class A",
+      "name": "Apollo Global Management, Inc. Class A",
       "asset_type": "Stock",
       "action": "proposed_clear_conflicting_identifier",
       "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
@@ -82960,7 +82908,7 @@
       "listing_key": "NASDAQ::ASST",
       "ticker": "ASST",
       "exchange": "NASDAQ",
-      "name": "Strive Asset Management",
+      "name": "Strive Inc",
       "asset_type": "Stock",
       "action": "proposed_clear_conflicting_identifier",
       "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",

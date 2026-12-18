@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "generated_at": "2026-12-17T17:58:34Z",
-    "rows": 130422,
+    "generated_at": "2026-12-18T13:21:30Z",
+    "rows": 130421,
     "source_files": {
       "tickers_csv": "data/tickers.csv",
       "aliases_csv": "data/aliases.csv"
@@ -9,18 +9,18 @@
   },
   "summary": {
     "status_counts": {
-      "reject": 68801,
-      "accept": 61139,
+      "reject": 68792,
+      "accept": 61147,
       "review": 482
     },
     "detection_policy_counts": {
-      "identifier_only": 68801,
-      "safe_natural_language": 61139,
+      "identifier_only": 68792,
+      "safe_natural_language": 61147,
       "symbol_alias_only": 482
     },
     "reason_counts": {
-      "identifier_alias": 68801,
-      "accepted_name_alias": 61139,
+      "identifier_alias": 68792,
+      "accepted_name_alias": 61147,
       "same_as_ticker": 478,
       "exchange_ticker_alias": 4
     },
@@ -29,14 +29,14 @@
         "review": 4
       },
       "isin": {
-        "reject": 64702
+        "reject": 64697
       },
       "name": {
-        "accept": 61139,
+        "accept": 61147,
         "review": 478
       },
       "wkn": {
-        "reject": 4099
+        "reject": 4095
       }
     }
   },
@@ -558,6 +558,16 @@
       },
       {
         "ticker": "000004",
+        "alias": "shenzhen guohua network security technology",
+        "alias_type": "name",
+        "status": "accept",
+        "detection_policy": "safe_natural_language",
+        "confidence": "0.90",
+        "reason": "accepted_name_alias",
+        "duplicate_ticker_count": "1"
+      },
+      {
+        "ticker": "000004",
         "alias": "shenzhen cau technology",
         "alias_type": "name",
         "status": "accept",
@@ -779,16 +789,6 @@
       {
         "ticker": "000036",
         "alias": "china union holdings",
-        "alias_type": "name",
-        "status": "accept",
-        "detection_policy": "safe_natural_language",
-        "confidence": "0.90",
-        "reason": "accepted_name_alias",
-        "duplicate_ticker_count": "1"
-      },
-      {
-        "ticker": "000036",
-        "alias": "china union",
         "alias_type": "name",
         "status": "accept",
         "detection_policy": "safe_natural_language",
