@@ -6,26 +6,46 @@
     "large_evidenced_removal_override": false
   },
   "summary": {
-    "before_rows": 98729,
+    "before_rows": 98734,
     "after_rows": 98734,
     "overall_shrink_pct": 0.0,
-    "removed_rows": 0,
-    "evidenced_removed_rows": 0,
+    "removed_rows": 1,
+    "evidenced_removed_rows": 1,
     "unevidenced_removed_rows": 0,
     "critical_field_changes": 0,
     "unevidenced_critical_field_changes": 0,
     "before_duplicate_listing_keys": 0,
     "after_duplicate_listing_keys": 0,
     "generated_official_change_evidence_rows": 0,
-    "generated_reviewed_transition_evidence_rows": 0
+    "generated_reviewed_transition_evidence_rows": 1
   },
   "failures": [],
   "unevidenced_removed_listing_keys": [],
-  "evidenced_removed_listing_keys": [],
+  "evidenced_removed_listing_keys": [
+    "NYSE ARCA::LCLG"
+  ],
   "unevidenced_critical_field_changes": [],
   "critical_field_changes": [],
   "generated_official_change_evidence": [],
-  "generated_reviewed_transition_evidence": [],
+  "generated_reviewed_transition_evidence": [
+    {
+      "listing_key": "NYSE ARCA::LCLG",
+      "ticker": "LCLG",
+      "exchange": "NYSE ARCA",
+      "event_type": "venue_changed",
+      "field_name": "exchange",
+      "old_value": "NYSE ARCA",
+      "new_value": "NYSE",
+      "before_row_sha256": "07b5c934b6501ad2626fba481c81e31e0b8b67dd552f15980cb59c42d903b4f3",
+      "effective_at": "",
+      "observed_at": "2026-12-18T13:18:40Z",
+      "source_key": "nasdaq_other_listed",
+      "source_url": "https://www.nasdaqtrader.com/dynamic/symdir/otherlisted.txt",
+      "source_report": "data/review_overrides/listing_transitions.csv",
+      "observation_id": "65b5ca4b36c2b62a65b62397",
+      "evidence_status": "reviewed"
+    }
+  ],
   "venue_findings": [
     {
       "exchange": "ADX",
@@ -74,7 +94,7 @@
     },
     {
       "exchange": "BATS",
-      "before_rows": 1401,
+      "before_rows": 1403,
       "after_rows": 1403,
       "shrink_pct": 0.0,
       "removed_rows": 0,
@@ -425,7 +445,7 @@
     },
     {
       "exchange": "NASDAQ",
-      "before_rows": 4793,
+      "before_rows": 4794,
       "after_rows": 4794,
       "shrink_pct": 0.0,
       "removed_rows": 0,
@@ -479,8 +499,8 @@
     },
     {
       "exchange": "NYSE",
-      "before_rows": 2015,
-      "after_rows": 2017,
+      "before_rows": 2017,
+      "after_rows": 2018,
       "shrink_pct": 0.0,
       "removed_rows": 0,
       "unevidenced_removed_rows": 0,
@@ -489,9 +509,9 @@
     {
       "exchange": "NYSE ARCA",
       "before_rows": 2711,
-      "after_rows": 2711,
-      "shrink_pct": 0.0,
-      "removed_rows": 0,
+      "after_rows": 2710,
+      "shrink_pct": 0.036887,
+      "removed_rows": 1,
       "unevidenced_removed_rows": 0,
       "status": "pass"
     },

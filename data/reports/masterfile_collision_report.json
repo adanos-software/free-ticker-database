@@ -1,8 +1,8 @@
 {
   "global": {
-    "official_symbols": 101180,
-    "matched": 71115,
-    "collisions": 11684,
+    "official_symbols": 101172,
+    "matched": 71105,
+    "collisions": 11686,
     "missing": 18381
   },
   "exchanges": [
@@ -282,8 +282,8 @@
     },
     {
       "exchange": "BATS",
-      "official_symbols": 1711,
-      "matched": 1378,
+      "official_symbols": 1709,
+      "matched": 1376,
       "collisions": 61,
       "missing": 272,
       "collision_examples": [
@@ -3077,8 +3077,8 @@
     },
     {
       "exchange": "NYSE",
-      "official_symbols": 3785,
-      "matched": 1931,
+      "official_symbols": 3786,
+      "matched": 1932,
       "collisions": 568,
       "missing": 1286,
       "collision_examples": [
@@ -3226,8 +3226,8 @@
     },
     {
       "exchange": "NYSE ARCA",
-      "official_symbols": 2809,
-      "matched": 2687,
+      "official_symbols": 2800,
+      "matched": 2678,
       "collisions": 26,
       "missing": 96,
       "collision_examples": [
@@ -4991,11 +4991,20 @@
     },
     {
       "exchange": "TXSE",
-      "official_symbols": 30,
+      "official_symbols": 32,
       "matched": 0,
-      "collisions": 19,
+      "collisions": 21,
       "missing": 11,
       "collision_examples": [
+        {
+          "ticker": "ARCM",
+          "name": "Arrow Reserve Capital Management ETF",
+          "target_exchange": "TXSE",
+          "existing_exchanges": [
+            "BATS",
+            "LSE"
+          ]
+        },
         {
           "ticker": "CECO",
           "name": "CECO Environmental Corp. Common Stock",
@@ -5070,14 +5079,6 @@
           "target_exchange": "TXSE",
           "existing_exchanges": [
             "NASDAQ"
-          ]
-        },
-        {
-          "ticker": "ICOM",
-          "name": "Tema Commodity Income ETF",
-          "target_exchange": "TXSE",
-          "existing_exchanges": [
-            "LSE"
           ]
         }
       ],
