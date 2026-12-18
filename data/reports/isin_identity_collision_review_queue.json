@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-18T10:31:49Z",
+    "generated_at": "2026-12-18T12:48:51Z",
     "policy": "ISIN identity collisions are reported for review only. No ISIN, country, name, or scope change is authorized without official listing-keyed evidence.",
     "source_files": {
       "listings_csv": "data/listings.csv",
@@ -128,6 +128,62 @@
       "review_gate": "Do not change, blank, or reassign any ISIN, country, or name until official listing-keyed identifier evidence (national numbering agency / issuer / exchange security master) confirms which listing holds the ISIN.",
       "review_queue": "manual_isin_identity_review",
       "shared_tickers": "PBB"
+    },
+    {
+      "_members": [
+        {
+          "asset_type": "Stock",
+          "country": "United Kingdom",
+          "country_code": "GB",
+          "exchange": "FSX",
+          "listing_key": "FSX::27M",
+          "name": "Melrose Industries PLC",
+          "ticker": "27M"
+        },
+        {
+          "asset_type": "Stock",
+          "country": "United Kingdom",
+          "country_code": "GB",
+          "exchange": "LSE",
+          "listing_key": "LSE::MRO",
+          "name": "Melrose Industries PLC",
+          "ticker": "MRO"
+        },
+        {
+          "asset_type": "Stock",
+          "country": "United Kingdom",
+          "country_code": "GB",
+          "exchange": "OTC",
+          "listing_key": "OTC::MLSPF",
+          "name": "Melrose Industries PLC",
+          "ticker": "MLSPF"
+        },
+        {
+          "asset_type": "Stock",
+          "country": "United Kingdom",
+          "country_code": "GB",
+          "exchange": "XETRA",
+          "listing_key": "XETRA::27M",
+          "name": "MELR IN PLC LS-,001",
+          "ticker": "27M"
+        }
+      ],
+      "closure_status": "open_needs_official_identifier_evidence",
+      "cluster_count": "2",
+      "collision_signals": "name_clusters_disjoint;ticker_collision;registered_country_known",
+      "decision_candidate": "ticker_collision_isin_misassignment_suspected",
+      "isin": "GB00BNGDN821",
+      "isin_valid": "true",
+      "listing_count": "4",
+      "listing_keys": "FSX::27M|LSE::MRO|OTC::MLSPF|XETRA::27M",
+      "member_exchanges": "FSX | LSE | OTC | XETRA",
+      "member_names": "MELR IN PLC LS-,001 | Melrose Industries PLC",
+      "member_tickers": "27M | MLSPF | MRO",
+      "recommended_next_source": "Official national numbering agency (ISIN registry) or issuer/exchange security master keyed to the exact listing_key.",
+      "registered_country": "United Kingdom",
+      "review_gate": "Do not change, blank, or reassign any ISIN, country, or name until official listing-keyed identifier evidence (national numbering agency / issuer / exchange security master) confirms which listing holds the ISIN.",
+      "review_queue": "manual_isin_identity_review",
+      "shared_tickers": "27M"
     },
     {
       "_members": [
@@ -885,53 +941,6 @@
       "review_gate": "Do not change, blank, or reassign any ISIN, country, or name until official listing-keyed identifier evidence (national numbering agency / issuer / exchange security master) confirms which listing holds the ISIN.",
       "review_queue": "manual_isin_identity_review",
       "shared_tickers": "SDF"
-    },
-    {
-      "_members": [
-        {
-          "asset_type": "Stock",
-          "country": "United Kingdom",
-          "country_code": "GB",
-          "exchange": "FSX",
-          "listing_key": "FSX::27M",
-          "name": "Melrose Industries PLC",
-          "ticker": "27M"
-        },
-        {
-          "asset_type": "Stock",
-          "country": "United Kingdom",
-          "country_code": "GB",
-          "exchange": "LSE",
-          "listing_key": "LSE::MRO",
-          "name": "Melrose Industries PLC",
-          "ticker": "MRO"
-        },
-        {
-          "asset_type": "Stock",
-          "country": "United Kingdom",
-          "country_code": "GB",
-          "exchange": "XETRA",
-          "listing_key": "XETRA::27M",
-          "name": "MELR IN PLC LS-,001",
-          "ticker": "27M"
-        }
-      ],
-      "closure_status": "closed_same_issuer_reviewed",
-      "cluster_count": "2",
-      "collision_signals": "name_clusters_disjoint;ticker_collision;registered_country_known",
-      "decision_candidate": "ticker_collision_isin_misassignment_suspected",
-      "isin": "GB00BNGDN821",
-      "isin_valid": "true",
-      "listing_count": "3",
-      "listing_keys": "FSX::27M|LSE::MRO|XETRA::27M",
-      "member_exchanges": "FSX | LSE | XETRA",
-      "member_names": "MELR IN PLC LS-,001 | Melrose Industries PLC",
-      "member_tickers": "27M | MRO",
-      "recommended_next_source": "Official national numbering agency (ISIN registry) or issuer/exchange security master keyed to the exact listing_key.",
-      "registered_country": "United Kingdom",
-      "review_gate": "Do not change, blank, or reassign any ISIN, country, or name until official listing-keyed identifier evidence (national numbering agency / issuer / exchange security master) confirms which listing holds the ISIN.",
-      "review_queue": "manual_isin_identity_review",
-      "shared_tickers": "27M"
     },
     {
       "_members": [
@@ -4147,44 +4156,6 @@
       "_members": [
         {
           "asset_type": "Stock",
-          "country": "Israel",
-          "country_code": "IL",
-          "exchange": "FSX",
-          "listing_key": "FSX::GPH",
-          "name": "Galmed Pharmaceuticals Ltd",
-          "ticker": "GPH"
-        },
-        {
-          "asset_type": "Stock",
-          "country": "Israel",
-          "country_code": "IL",
-          "exchange": "NASDAQ",
-          "listing_key": "NASDAQ::EOCN",
-          "name": "Eocene Ltd. - Ordinary Shares",
-          "ticker": "EOCN"
-        }
-      ],
-      "closure_status": "open_needs_official_identifier_evidence",
-      "cluster_count": "2",
-      "collision_signals": "name_clusters_disjoint;registered_country_known",
-      "decision_candidate": "isin_shared_by_distinct_issuers",
-      "isin": "IL0011313900",
-      "isin_valid": "true",
-      "listing_count": "2",
-      "listing_keys": "FSX::GPH|NASDAQ::EOCN",
-      "member_exchanges": "FSX | NASDAQ",
-      "member_names": "Eocene Ltd. - Ordinary Shares | Galmed Pharmaceuticals Ltd",
-      "member_tickers": "EOCN | GPH",
-      "recommended_next_source": "Official national numbering agency (ISIN registry) or issuer/exchange security master keyed to the exact listing_key.",
-      "registered_country": "Israel",
-      "review_gate": "Do not change, blank, or reassign any ISIN, country, or name until official listing-keyed identifier evidence (national numbering agency / issuer / exchange security master) confirms which listing holds the ISIN.",
-      "review_queue": "manual_isin_identity_review",
-      "shared_tickers": ""
-    },
-    {
-      "_members": [
-        {
-          "asset_type": "Stock",
           "country": "India",
           "country_code": "IN",
           "exchange": "BSE_IN",
@@ -5364,18 +5335,18 @@
     "advisory_policy": {
       "direct_identifier_apply_allowed_rows": 0,
       "identity_change_authorized": false,
-      "review_required_groups": 115,
+      "review_required_groups": 114,
       "source_gate": "ISIN identity collision rows are advisory only; apply no ISIN, country, name, scope, merge, or dedupe change without listing-keyed official identifier evidence and reviewer approval."
     },
-    "closed_groups": 97,
-    "collision_groups": 115,
+    "closed_groups": 96,
+    "collision_groups": 114,
     "decision_candidate_totals": {
-      "isin_shared_by_distinct_issuers": 89,
+      "isin_shared_by_distinct_issuers": 88,
       "ticker_collision_isin_misassignment_suspected": 26
     },
     "direct_identifier_apply_allowed_rows": 0,
-    "generated_at": "2026-12-18T10:31:49Z",
-    "listings_involved": 339,
+    "generated_at": "2026-12-18T12:48:51Z",
+    "listings_involved": 338,
     "next_review_batches": [
       {
         "collision_groups": 25,
@@ -5505,11 +5476,6 @@
       {
         "collision_groups": 1,
         "decision_candidate": "isin_shared_by_distinct_issuers",
-        "registered_country": "Israel"
-      },
-      {
-        "collision_groups": 1,
-        "decision_candidate": "isin_shared_by_distinct_issuers",
         "registered_country": "Luxembourg"
       },
       {
@@ -5543,7 +5509,6 @@
       "Greece": 1,
       "India": 6,
       "Ireland": 1,
-      "Israel": 1,
       "Italy": 4,
       "Japan": 2,
       "Luxembourg": 1,

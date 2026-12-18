@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-18T10:31:51Z",
+    "generated_at": "2026-12-18T12:48:52Z",
     "source_files": {
       "listings_csv": "data/listings.csv",
       "instrument_scopes_csv": "data/instrument_scopes.csv",
@@ -27,33 +27,33 @@
   ],
   "universe": {
     "name": "instrument_scope=core",
-    "rows": 64222,
-    "joined_listings": 64222,
-    "scope_rows": 64222
+    "rows": 64219,
+    "joined_listings": 64219,
+    "scope_rows": 64219
   },
   "completeness": {
     "isin": {
-      "n": 64222,
-      "filled": 63506,
+      "n": 64219,
+      "filled": 63503,
       "missing": 716,
       "pct": 98.89,
       "fills_needed_for_99": 74,
       "pass": false
     },
     "country": {
-      "n": 64222,
-      "filled": 64180,
+      "n": 64219,
+      "filled": 64177,
       "missing": 42,
       "pct": 99.93,
       "fills_needed_for_99": 0,
       "pass": true
     },
     "taxonomy": {
-      "n": 64222,
-      "filled": 63468,
-      "missing": 754,
+      "n": 64219,
+      "filled": 63466,
+      "missing": 753,
       "pct": 98.83,
-      "fills_needed_for_99": 112,
+      "fills_needed_for_99": 111,
       "pass": false
     },
     "missing_isin_by_exchange": {
@@ -75,7 +75,7 @@
       "HKEX": 54,
       "NSE_IN": 48,
       "NASDAQ": 32,
-      "XSTU": 30,
+      "XSTU": 29,
       "CSE_LK": 20,
       "BSE_IN": 17,
       "BVB": 15,
@@ -99,13 +99,13 @@
     "official_isin_mismatch": 23,
     "official_name_mismatch": 13,
     "open_collision_groups": 18,
-    "quarantine_unresolved": 1205,
+    "quarantine_unresolved": 1204,
     "quarantine_proposed_clear": 286,
-    "quarantine_kept": 540
+    "quarantine_kept": 539
   },
   "entry_quality_status": {
-    "pass": 60490,
-    "source_gap": 3683,
+    "pass": 60488,
+    "source_gap": 3682,
     "warn": 37,
     "notice": 12
   },
@@ -120,6 +120,7 @@
         "open_collision_groups": 18,
         "sample_mismatch": [],
         "sample_collision_isins": [
+          "GB00BNGDN821",
           "INE234A01025",
           "AU000000CRB1",
           "CA41752L1076",
@@ -128,8 +129,7 @@
           "US5049221055",
           "AN8068571086",
           "SG1T75931496",
-          "GRS298343005",
-          "INE288A01013"
+          "GRS298343005"
         ]
       }
     },
@@ -137,8 +137,8 @@
       "name": "core_isin_coverage_99",
       "status": "fail",
       "details": {
-        "n": 64222,
-        "filled": 63506,
+        "n": 64219,
+        "filled": 63503,
         "missing": 716,
         "pct": 98.89,
         "fills_needed_for_99": 74,
@@ -149,11 +149,11 @@
       "name": "core_taxonomy_coverage_99",
       "status": "fail",
       "details": {
-        "n": 64222,
-        "filled": 63468,
-        "missing": 754,
+        "n": 64219,
+        "filled": 63466,
+        "missing": 753,
         "pct": 98.83,
-        "fills_needed_for_99": 112,
+        "fills_needed_for_99": 111,
         "pass": false
       }
     },
@@ -161,8 +161,8 @@
       "name": "core_country_coverage_99",
       "status": "pass",
       "details": {
-        "n": 64222,
-        "filled": 64180,
+        "n": 64219,
+        "filled": 64177,
         "missing": 42,
         "pct": 99.93,
         "fills_needed_for_99": 0,

@@ -1,6 +1,6 @@
 # ISIN Identity Collision Review Queue
 
-Generated: `2026-12-18T10:31:49Z`
+Generated: `2026-12-18T12:48:51Z`
 
 Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by distinct issuer names (a provable anomaly) and applies no ISIN, country, or name change without official listing-keyed evidence.
 
@@ -8,18 +8,18 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 
 | Metric | Value |
 | --- | ---: |
-| Collision groups | 115 |
-| Listings involved | 339 |
+| Collision groups | 114 |
+| Listings involved | 338 |
 | Ticker-collision groups | 26 |
 | Open groups | 18 |
-| Closed same-issuer reviewed | 97 |
+| Closed same-issuer reviewed | 96 |
 | Direct identifier apply allowed rows | 0 |
 
 ## Decision Candidates
 
 | Decision candidate | Groups |
 | --- | ---: |
-| isin_shared_by_distinct_issuers | 89 |
+| isin_shared_by_distinct_issuers | 88 |
 | ticker_collision_isin_misassignment_suspected | 26 |
 
 ## Next Review Batches
@@ -56,6 +56,7 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 
 | ISIN | Registered country | Listings | Shared tickers | Names |
 | --- | --- | ---: | --- | --- |
+| GB00BNGDN821 | United Kingdom | 4 | 27M | MELR IN PLC LS-,001 \| Melrose Industries PLC |
 | INE234A01025 | India | 3 | NOVARTIND | Evonile Pharma Limited \| Novartis India Limited |
 | AU000000CRB1 | Australia | 2 | CRB | Carbine Resources Ltd \| Lyxor Commodities Refinitiv/CoreCommodity CRB TR UCITS ETF - Acc-EUR |
 | CA41752L1076 | Canada | 2 | HBIE | Hai Jia International Limited Company \| Harvest Balanced Income & Growth Enhanced ETF Class A |
@@ -71,7 +72,6 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 | US1307881029 | United States | 3 | - | California Water Service Group \| Watermark Utilities |
 | CA83179X1087 | Canada | 2 | - | Smart REIT \| SmartCentres Real Estate Investment Trust |
 | DE000A12UPJ7 | Germany | 2 | - | SCP Standard Capital Partners AG \| VANEA AG INH O.N. |
-| IL0011313900 | Israel | 2 | - | Eocene Ltd. - Ordinary Shares \| Galmed Pharmaceuticals Ltd |
 | INE534A01028 | India | 2 | - | Grand Foundry Ltd \| Tikona Communication Limited |
 | KW0EQ0501357 | unknown | 2 | - | Equipment Holding \| ZEMAM CAPITAL HOLDING Co. (K.S.C.P) |
 
