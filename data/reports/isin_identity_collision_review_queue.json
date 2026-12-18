@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-16T12:34:26Z",
+    "generated_at": "2026-12-18T10:31:49Z",
     "policy": "ISIN identity collisions are reported for review only. No ISIN, country, name, or scope change is authorized without official listing-keyed evidence.",
     "source_files": {
       "listings_csv": "data/listings.csv",
@@ -3960,44 +3960,6 @@
           "country": "Switzerland",
           "country_code": "CH",
           "exchange": "LSE",
-          "listing_key": "LSE::0QOH",
-          "name": "naturenergie holding AG",
-          "ticker": "0QOH"
-        },
-        {
-          "asset_type": "Stock",
-          "country": "Switzerland",
-          "country_code": "CH",
-          "exchange": "OTC",
-          "listing_key": "OTC::ENGDF",
-          "name": "Energiedienst Holding AG",
-          "ticker": "ENGDF"
-        }
-      ],
-      "closure_status": "open_needs_official_identifier_evidence",
-      "cluster_count": "2",
-      "collision_signals": "name_clusters_disjoint;registered_country_known",
-      "decision_candidate": "isin_shared_by_distinct_issuers",
-      "isin": "CH0039651184",
-      "isin_valid": "true",
-      "listing_count": "2",
-      "listing_keys": "LSE::0QOH|OTC::ENGDF",
-      "member_exchanges": "LSE | OTC",
-      "member_names": "Energiedienst Holding AG | naturenergie holding AG",
-      "member_tickers": "0QOH | ENGDF",
-      "recommended_next_source": "Official national numbering agency (ISIN registry) or issuer/exchange security master keyed to the exact listing_key.",
-      "registered_country": "Switzerland",
-      "review_gate": "Do not change, blank, or reassign any ISIN, country, or name until official listing-keyed identifier evidence (national numbering agency / issuer / exchange security master) confirms which listing holds the ISIN.",
-      "review_queue": "manual_isin_identity_review",
-      "shared_tickers": ""
-    },
-    {
-      "_members": [
-        {
-          "asset_type": "Stock",
-          "country": "Switzerland",
-          "country_code": "CH",
-          "exchange": "LSE",
           "listing_key": "LSE::0QQJ",
           "name": "Evolva Holding SA",
           "ticker": "0QQJ"
@@ -5402,18 +5364,18 @@
     "advisory_policy": {
       "direct_identifier_apply_allowed_rows": 0,
       "identity_change_authorized": false,
-      "review_required_groups": 116,
+      "review_required_groups": 115,
       "source_gate": "ISIN identity collision rows are advisory only; apply no ISIN, country, name, scope, merge, or dedupe change without listing-keyed official identifier evidence and reviewer approval."
     },
     "closed_groups": 97,
-    "collision_groups": 116,
+    "collision_groups": 115,
     "decision_candidate_totals": {
-      "isin_shared_by_distinct_issuers": 90,
+      "isin_shared_by_distinct_issuers": 89,
       "ticker_collision_isin_misassignment_suspected": 26
     },
     "direct_identifier_apply_allowed_rows": 0,
-    "generated_at": "2026-12-16T12:34:26Z",
-    "listings_involved": 341,
+    "generated_at": "2026-12-18T10:31:49Z",
+    "listings_involved": 339,
     "next_review_batches": [
       {
         "collision_groups": 25,
@@ -5451,11 +5413,6 @@
         "registered_country": "Cayman Islands"
       },
       {
-        "collision_groups": 5,
-        "decision_candidate": "isin_shared_by_distinct_issuers",
-        "registered_country": "Switzerland"
-      },
-      {
         "collision_groups": 4,
         "decision_candidate": "isin_shared_by_distinct_issuers",
         "registered_country": "France"
@@ -5464,6 +5421,11 @@
         "collision_groups": 4,
         "decision_candidate": "isin_shared_by_distinct_issuers",
         "registered_country": "India"
+      },
+      {
+        "collision_groups": 4,
+        "decision_candidate": "isin_shared_by_distinct_issuers",
+        "registered_country": "Switzerland"
       },
       {
         "collision_groups": 3,
@@ -5566,7 +5528,7 @@
         "registered_country": "Italy"
       }
     ],
-    "open_groups": 19,
+    "open_groups": 18,
     "policy": "An ISIN identifies exactly one issuer; an ISIN shared by distinct issuer names is a provable anomaly. This queue reports and gates the collisions and applies no ISIN, country, or name change without official listing-keyed evidence.",
     "registered_country_totals": {
       "Australia": 4,
@@ -5589,7 +5551,7 @@
       "Norway": 1,
       "Singapore": 8,
       "Sweden": 6,
-      "Switzerland": 5,
+      "Switzerland": 4,
       "United Kingdom": 2,
       "United States": 37,
       "unknown": 2

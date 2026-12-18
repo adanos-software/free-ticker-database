@@ -857,6 +857,7 @@ JAIHINDS,BSE_IN,0.99,Reviewed issuer ticker transition BSE_IN::JAIHINDS to BSE_I
 JATT,NASDAQ,0.99,Detected official Nasdaq directory ticker change NASDAQ::JATT to NASDAQ::BHAI; exact evidence is recorded in listing_transitions.csv.
 JAX,TSXV,0.99,Official TMX listed-issuers and TMX Money references do not list this stale TSXV line as active.
 JBK,NYSE,0.95,OpenFIGI securityType=Preferred Stock; not common stock (CEF/unit/right/preferred/baby-bond) -> out of Stock scope
+JBND,NYSE,0.99,Detected official Nasdaq directory venue change NYSE::JBND to NYSE ARCA::JBND; exact evidence is recorded in listing_transitions.csv.
 JDT,STO,0.98,Official Nasdaq Nordic Stockholm search and Spotlight search do not return an active exact Stockholm share while the current NGM company directory exposes the JonDeTech company profile without an active primary symbol for this ticker; the remaining STO core row is stale.
 JENA-U,NYSE,0.98,Official US exchange directory does not list this stale non-common or bankruptcy line as an active common equity.
 JEPY,NYSE ARCA,0.99,"ETF curation 2026-10-29: renamed to WDTE (same ISIN US88636J1473, symbol_changed transition); JEPY is absent from the official Nasdaq Trader directory, SEC ticker files and OpenFIGI."
@@ -913,6 +914,7 @@ KOJAMO,HEL,0.99,Reviewed issuer ticker transition HEL::KOJAMO to HEL::LUMO; exac
 KOLL,STO,0.98,Official Nasdaq Nordic Stockholm search and Spotlight search do not return an active exact Stockholm share while the current NGM company directory exposes no active primary symbol for this ticker; the remaining STO core row is stale.
 KOYN,NASDAQ,0.99,Detected official Nasdaq directory ticker change NASDAQ::KOYN to NASDAQ::FDGX; exact evidence is recorded in listing_transitions.csv.
 KPDD,NASDAQ,0.98,"Reviewed delisted transition: US ETF delisting: SEC 497 supplement filed 2026-10-09 by the fund's trust names ""KraneShares 2x Long PDD Daily ETF"" (ticker not printed in the supplement): ""From the Closing Date through October 29, 2026 (“Liquidation Date”), shareholders may only be able to sell their shares to certain broker-dealers."" Row ISIN US5007673305 matches exact_isin identity. Ticker absent from live Nasdaq Trader nasdaqlisted/otherlisted/nasdaqtraded. Evidence: sec_497_liquidation."
+KRAQ,NASDAQ,0.99,Detected official Nasdaq directory ticker change NASDAQ::KRAQ to NASDAQ::NTAQ; exact evidence is recorded in listing_transitions.csv.
 KRMA,NASDAQ,0.99,"ETF curation 2026-10-29: renamed to CPTL (same ISIN US37954Y7316, symbol_changed transition); KRMA is absent from the official Nasdaq Trader directory, SEC ticker files and OpenFIGI."
 KRP,NYSE,0.95,OpenFIGI securityType=Unit; not common stock (CEF/unit/right/preferred/baby-bond) -> out of Stock scope
 KRSP-U,NYSE,0.98,Official US exchange directory does not list this stale non-common or bankruptcy line as an active common equity.
@@ -1186,6 +1188,7 @@ NXDR,NYSE,0.99,Reviewed issuer venue transition NYSE::NXDR to NASDAQ::NXDR; exac
 NXG,NYSE,0.97,"Reviewed out_of_scope transition: Closed-end fund, not an ETF: SEC EDGAR CIK 1506488 (NXG NextGen Infrastructure Income Fund) registers under Form N-2 and files N-CSR (latest 2026-02-09); no N-1A open-end/ETF registration."
 NXP,NYSE,0.95,OpenFIGI securityType=Mutual Fund; not common stock (CEF/unit/right/preferred/baby-bond) -> out of Stock scope
 NXPLW,NASDAQ,0.95,OpenFIGI securityType=non-equity; not common stock (CEF/unit/right/preferred/baby-bond) -> out of Stock scope
+NXTC,NASDAQ,0.99,Reviewed predecessor drop NASDAQ::NXTC after successor NASDAQ::AVRX was already listed; exact evidence is recorded in listing_transitions.csv.
 NXTI,BATS,0.98,"Reviewed delisted transition: US ETF delisting: SEC 497 supplement filed 2026-10-09 by the fund's trust: ""The Board has determined to liquidate the Fund with the liquidation payment to shareholders expected to take place on or about November 6, 2026 (“Liquidation Date”)."" Row ISIN US82889N4759 matches exact_isin identity. Ticker absent from live Nasdaq Trader nasdaqlisted/otherlisted/nasdaqtraded. Evidence: sec_497_liquidation."
 NYIBDA,CPH,0.99,Official Nasdaq Nordic Copenhagen shares directory does not list this symbol as an active Copenhagen share and the remaining core row is a fund or investment-product line rather than a common equity.
 NYIDA,CPH,0.99,Official Nasdaq Nordic Copenhagen shares directory does not list this symbol as an active Copenhagen share and the remaining core row is a fund or investment-product line rather than a common equity.
@@ -1863,3 +1866,4 @@ ZVZZT,NASDAQ,0.99,Official exchange directory marks this symbol as test.
 ZWZZT,NASDAQ,0.99,Official exchange directory marks this symbol as test.
 ZXZZT,NASDAQ,0.99,Official exchange directory marks this symbol as test.
 ZZZ,NYSE ARCA,0.97,ETF curation 2026-12-04: see listing_transitions NYSE ARCA::ZZZ -> NASDAQ::BBB (same ISIN US45407J4094).
+CLUP,TSX,0.97,ETF curation 2026-12-16: see listing_transitions TSX::CLUP symbol_changed -> TSX::OILU (same_isin CA54315B8472); ticker changed 2025-11-17.

@@ -1,9 +1,9 @@
 {
   "global": {
-    "official_symbols": 101170,
-    "matched": 71040,
-    "collisions": 11667,
-    "missing": 18463
+    "official_symbols": 101180,
+    "matched": 71115,
+    "collisions": 11684,
+    "missing": 18381
   },
   "exchanges": [
     {
@@ -282,10 +282,10 @@
     },
     {
       "exchange": "BATS",
-      "official_symbols": 1707,
-      "matched": 1373,
+      "official_symbols": 1711,
+      "matched": 1378,
       "collisions": 61,
-      "missing": 273,
+      "missing": 272,
       "collision_examples": [
         {
           "ticker": "ALA",
@@ -1035,9 +1035,9 @@
     {
       "exchange": "Borsa Italiana",
       "official_symbols": 2976,
-      "matched": 398,
-      "collisions": 1942,
-      "missing": 636,
+      "matched": 463,
+      "collisions": 1938,
+      "missing": 575,
       "collision_examples": [
         {
           "ticker": "1PAS",
@@ -1140,21 +1140,6 @@
           "exchange": "Borsa Italiana"
         },
         {
-          "ticker": "3BTL",
-          "name": "WISDOMTREE BTP 10Y 3X DAILY LEVERAGED",
-          "exchange": "Borsa Italiana"
-        },
-        {
-          "ticker": "3BTS",
-          "name": "WISDOMTREE BTP 10Y 3X DAILY SHORT",
-          "exchange": "Borsa Italiana"
-        },
-        {
-          "ticker": "3BUL",
-          "name": "WISDOMTREE BUND 10Y 3X DAILY LEVERAGED",
-          "exchange": "Borsa Italiana"
-        },
-        {
           "ticker": "3BUS",
           "name": "WISDOMTREE BUND 10Y 3X DAILY SHORT",
           "exchange": "Borsa Italiana"
@@ -1172,6 +1157,21 @@
         {
           "ticker": "3LAA",
           "name": "GRANITESHARES 3X LONG ALIBABA DAILY ETP",
+          "exchange": "Borsa Italiana"
+        },
+        {
+          "ticker": "3LAL",
+          "name": "GRANITESHARES 3X LONG ALPHABET DAILY ETP",
+          "exchange": "Borsa Italiana"
+        },
+        {
+          "ticker": "3LAM",
+          "name": "GRANITESHARES 3X LONG AMD DAILY ETP",
+          "exchange": "Borsa Italiana"
+        },
+        {
+          "ticker": "3LAP",
+          "name": "GRANITESHARES 3X LONG APPLE ETP",
           "exchange": "Borsa Italiana"
         }
       ]
@@ -1405,9 +1405,9 @@
     {
       "exchange": "Euronext",
       "official_symbols": 2020,
-      "matched": 1332,
+      "matched": 1337,
       "collisions": 381,
-      "missing": 307,
+      "missing": 302,
       "collision_examples": [
         {
           "ticker": "26TP",
@@ -1548,8 +1548,8 @@
       "exchange": "FSX",
       "official_symbols": 18260,
       "matched": 7754,
-      "collisions": 4492,
-      "missing": 6014,
+      "collisions": 4493,
+      "missing": 6013,
       "collision_examples": [
         {
           "ticker": "0080",
@@ -2336,8 +2336,8 @@
       "exchange": "LSE",
       "official_symbols": 11184,
       "matched": 6984,
-      "collisions": 783,
-      "missing": 3417,
+      "collisions": 801,
+      "missing": 3399,
       "collision_examples": [
         {
           "ticker": "0GZJ",
@@ -2577,9 +2577,9 @@
     {
       "exchange": "NASDAQ",
       "official_symbols": 5611,
-      "matched": 4594,
+      "matched": 4591,
       "collisions": 60,
-      "missing": 957,
+      "missing": 960,
       "collision_examples": [
         {
           "ticker": "AINF",
@@ -3077,8 +3077,8 @@
     },
     {
       "exchange": "NYSE",
-      "official_symbols": 3784,
-      "matched": 1930,
+      "official_symbols": 3785,
+      "matched": 1931,
       "collisions": 568,
       "missing": 1286,
       "collision_examples": [
@@ -3226,8 +3226,8 @@
     },
     {
       "exchange": "NYSE ARCA",
-      "official_symbols": 2807,
-      "matched": 2685,
+      "official_symbols": 2809,
+      "matched": 2687,
       "collisions": 26,
       "missing": 96,
       "collision_examples": [
@@ -4991,9 +4991,9 @@
     },
     {
       "exchange": "TXSE",
-      "official_symbols": 27,
+      "official_symbols": 30,
       "matched": 0,
-      "collisions": 16,
+      "collisions": 19,
       "missing": 11,
       "collision_examples": [
         {
@@ -5039,6 +5039,32 @@
           ]
         },
         {
+          "ticker": "GGUS",
+          "name": "Goldman Sachs MarketBeta Russell 1000 Growth Equity ETF",
+          "target_exchange": "TXSE",
+          "existing_exchanges": [
+            "ASX",
+            "NYSE ARCA"
+          ]
+        },
+        {
+          "ticker": "GSUS",
+          "name": "Goldman Sachs MarketBeta U.S. Equity ETF",
+          "target_exchange": "TXSE",
+          "existing_exchanges": [
+            "ASX",
+            "BATS"
+          ]
+        },
+        {
+          "ticker": "GVUS",
+          "name": "Goldman Sachs MarketBeta Russell 1000 Value Equity ETF",
+          "target_exchange": "TXSE",
+          "existing_exchanges": [
+            "NYSE ARCA"
+          ]
+        },
+        {
           "ticker": "IBOC",
           "name": "International Bancshares Corporation Common Stock",
           "target_exchange": "TXSE",
@@ -5052,31 +5078,6 @@
           "target_exchange": "TXSE",
           "existing_exchanges": [
             "LSE"
-          ]
-        },
-        {
-          "ticker": "ILS",
-          "name": "Brookmont Catastrophic Bond ETF",
-          "target_exchange": "TXSE",
-          "existing_exchanges": [
-            "LSE",
-            "NYSE ARCA"
-          ]
-        },
-        {
-          "ticker": "MBSX",
-          "name": "Regan Fixed Rate MBS ETF",
-          "target_exchange": "TXSE",
-          "existing_exchanges": [
-            "NYSE ARCA"
-          ]
-        },
-        {
-          "ticker": "NICO",
-          "name": "Hexis Active Nicotine Engagement ETF",
-          "target_exchange": "TXSE",
-          "existing_exchanges": [
-            "STO"
           ]
         }
       ],
@@ -5296,8 +5297,8 @@
       "exchange": "XETRA",
       "official_symbols": 5589,
       "matched": 5406,
-      "collisions": 181,
-      "missing": 2,
+      "collisions": 180,
+      "missing": 3,
       "collision_examples": [
         {
           "ticker": "0GZK",
@@ -5389,6 +5390,11 @@
         {
           "ticker": "M5S",
           "name": "H2 CORE AG INH O.N.",
+          "exchange": "XETRA"
+        },
+        {
+          "ticker": "NXTC",
+          "name": "NXTASSETS ETP OPEN END",
           "exchange": "XETRA"
         },
         {
