@@ -1,11 +1,11 @@
 {
   "summary": {
-    "generated_at": "2026-12-18T07:38:23Z",
-    "rows": 8211,
+    "generated_at": "2026-12-18T08:38:36Z",
+    "rows": 8210,
     "outcome_totals": {
       "accepted_source_gap": 5208,
       "core_exclusion_candidate": 617,
-      "official_fill_required": 2386
+      "official_fill_required": 2385
     },
     "class_totals": {
       "adr_cdr_or_depositary_identifier_gap": 8,
@@ -15,7 +15,7 @@
       "debt_or_securitized_identifier_gap": 90,
       "digital_asset_etf_category_gap": 4,
       "equity_etf_category_gap": 45,
-      "exchange_industry_source_gap": 32,
+      "exchange_industry_source_gap": 31,
       "fixed_income_etf_category_gap": 11,
       "fund_or_trust_identifier_gap": 430,
       "fundlike_stock_sector_gap": 31,
@@ -38,7 +38,7 @@
       "missing_isin_primary:official_fill_required": 1,
       "missing_sector_stock:accepted_source_gap": 491,
       "missing_sector_stock:core_exclusion_candidate": 44,
-      "missing_sector_stock:official_fill_required": 32,
+      "missing_sector_stock:official_fill_required": 31,
       "official_reference_gap:accepted_source_gap": 4375,
       "official_reference_gap:official_fill_required": 2353
     },
@@ -99167,23 +99167,6 @@
       "exchange": "XDUS",
       "asset_type": "Stock",
       "name": "Philipp Holzmann AG",
-      "gap_class": "exchange_industry_source_gap",
-      "source_of_truth_outcome": "official_fill_required",
-      "core_action": "keep_in_current_scope",
-      "fill_action": "fill_from_source",
-      "review_needed": "true",
-      "decision_policy": "Keep the row in scope and fill only from an official or reviewed source that satisfies the source gate.",
-      "next_action": "Prioritize source acquisition or parser work for this class before any manual override.",
-      "source_gate": "Exact exchange/symbol/name mapped to canonical stock sector."
-    },
-    {
-      "field": "missing_sector_stock",
-      "target_field": "stock_sector",
-      "listing_key": "XHAM::GBQ",
-      "ticker": "GBQ",
-      "exchange": "XHAM",
-      "asset_type": "Stock",
-      "name": "GBK Beteiligungen AG",
       "gap_class": "exchange_industry_source_gap",
       "source_of_truth_outcome": "official_fill_required",
       "core_action": "keep_in_current_scope",
