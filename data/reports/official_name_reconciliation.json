@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-18T14:34:25Z",
+  "generated_at": "2026-12-18T16:27:11Z",
   "policy": "canonical names are changed only by active official evidence matching listing_key, asset_type and the current valid ISIN",
-  "reconciled_rows": 1949,
+  "reconciled_rows": 1950,
   "applied_rows": 0,
-  "proposed_rows": 1949,
+  "proposed_rows": 1950,
   "csv": "data/reports/official_name_reconciliation.csv",
   "rows": [
     {
@@ -23599,6 +23599,21 @@
       "reference_scope": "security_lookup_subset",
       "source_url": "https://www.otcmarkets.com/stock/RDEIY/security",
       "observation_id": "05a8c6141a4aaba2b5fb2a95",
+      "evidence_status": "active_official_exact_listing_isin_name"
+    },
+    {
+      "listing_key": "OTC::SHGR",
+      "action": "proposed",
+      "ticker": "SHGR",
+      "exchange": "OTC",
+      "asset_type": "Stock",
+      "isin": "US8645831095",
+      "old_name": "Success Hldg Grp",
+      "new_name": "Success Holding Group Corp.",
+      "source_key": "otc_markets_security_profile",
+      "reference_scope": "security_lookup_subset",
+      "source_url": "https://www.otcmarkets.com/stock/SHGR/security",
+      "observation_id": "6f3037d1f8a57a4551eadf9f",
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
