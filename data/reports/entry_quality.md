@@ -1,15 +1,15 @@
 # Entry Quality Report
 
-Generated at: `2026-12-19T06:32:48Z`
+Generated at: `2026-12-19T12:46:08Z`
 
 ## Status Counts
 
 | Status | Rows |
 |---|---:|
 | notice | 14 |
-| pass | 87,613 |
-| source_gap | 11,058 |
-| warn | 49 |
+| pass | 87,612 |
+| source_gap | 11,061 |
+| warn | 50 |
 
 ## Issue Counts
 
@@ -17,11 +17,11 @@ Generated at: `2026-12-19T06:32:48Z`
 |---|---:|
 | official_reference_gap | 6,736 |
 | venue_missing_official_source | 3,287 |
-| expected_missing_primary_isin | 716 |
-| missing_stock_sector | 533 |
-| missing_etf_category | 218 |
+| expected_missing_primary_isin | 719 |
+| missing_stock_sector | 534 |
+| missing_etf_category | 219 |
 | official_isin_mismatch | 25 |
-| official_name_mismatch | 24 |
+| official_name_mismatch | 25 |
 | low_company_name_overlap | 15 |
 | country_isin_mismatch | 1 |
 
@@ -32,7 +32,7 @@ Generated at: `2026-12-19T06:32:48Z`
 | OTC | 8,496 | 2 | 3,243 | 10 | 0 |
 | XSTU | 0 | 0 | 2,773 | 0 | 0 |
 | FSX | 7,604 | 0 | 539 | 0 | 0 |
-| NASDAQ | 4,476 | 6 | 310 | 2 | 0 |
+| NASDAQ | 4,475 | 6 | 313 | 3 | 0 |
 | XETRA | 5,449 | 0 | 259 | 1 | 0 |
 | BMV | 91 | 0 | 253 | 0 | 0 |
 | AMS | 559 | 0 | 228 | 0 | 0 |

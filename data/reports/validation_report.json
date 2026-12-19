@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-18T21:18:17Z",
+    "generated_at": "2026-12-19T12:50:06Z",
     "source_files": {
       "tickers_csv": "data/tickers.csv",
       "listings_csv": "data/listings.csv",
@@ -21,14 +21,14 @@
       "source_of_truth_decisions_csv": "data/reports/source_of_truth_decisions.csv"
     }
   },
-  "passed": true,
+  "passed": false,
   "summary": {
-    "ticker_rows": 66039,
-    "listing_rows": 98734,
-    "adanos_reference_rows": 66039,
-    "entry_quality_rows": 98734,
+    "ticker_rows": 66040,
+    "listing_rows": 98737,
+    "adanos_reference_rows": 66040,
+    "entry_quality_rows": 98737,
     "error_gates": 88,
-    "failed_error_gates": 0,
+    "failed_error_gates": 1,
     "info_gates": 5
   },
   "gates": [
@@ -518,9 +518,12 @@
     {
       "name": "entry_quality_unexpected_warn_count",
       "severity": "error",
-      "passed": true,
-      "actual": 0,
-      "limit": 0
+      "passed": false,
+      "actual": 1,
+      "limit": 0,
+      "details": [
+        "NASDAQ::ALIS"
+      ]
     },
     {
       "name": "adanos_alias_findings",
@@ -554,7 +557,7 @@
       "name": "expected_missing_primary_isin",
       "severity": "info",
       "passed": true,
-      "actual": 716,
+      "actual": 719,
       "limit": null
     },
     {
@@ -568,14 +571,14 @@
       "name": "missing_etf_category",
       "severity": "info",
       "passed": true,
-      "actual": 218,
+      "actual": 219,
       "limit": null
     },
     {
       "name": "source_gap_rows",
       "severity": "info",
       "passed": true,
-      "actual": 11058,
+      "actual": 11061,
       "limit": null
     },
     {
