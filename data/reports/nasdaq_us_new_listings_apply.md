@@ -1,19 +1,23 @@
 # Nasdaq US New Listings Apply
 
-- Generated at: `2026-12-18T13:16:43Z`
-- New supported rows: `1`
-- Accepted rows: `1`
-- Skipped rows: `0`
+- Generated at: `2026-12-19T12:42:32Z`
+- New supported rows: `4`
+- Accepted rows: `3`
+- Skipped rows: `1`
 - Detected symbol changes: `0`
-- Detected venue changes: `1`
+- Detected venue changes: `0`
 - Supported asset types: `ETF, Stock`
 
 ## Accepted
 
 | Ticker | Exchange | Name | Asset type | Target | Source |
 |---|---|---|---|---|---|
-| LCLG | NYSE | Logan Capital Large Cap Growth ETF | ETF | supplement | nasdaq_other_listed |
+| BELW | NASDAQ | Airo Bellwether ETF | ETF | supplement | nasdaq_listed |
+| FFM | NASDAQ | Fairmount Biotech Opportunities Corp. - Class A Ordinary Shares | Stock | coverage_expansion | nasdaq_listed |
+| RW | NASDAQ | Rainwater Equity ETF | ETF | coverage_expansion | nasdaq_listed |
 
 ## Skipped
 
-No supported new rows were skipped.
+| Reason | Rows |
+|---|---:|
+| excluded_non_common_stock | 1 |

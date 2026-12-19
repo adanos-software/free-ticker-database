@@ -1,21 +1,21 @@
 # Completion Backlog
 
-Generated at: `2026-12-18T21:14:48Z`
+Generated at: `2026-12-19T12:46:20Z`
 
 ## Summary
 
-- Missing primary ISIN rows: `716`
+- Missing primary ISIN rows: `719`
 - Missing stock sectors: `563`
-- Missing ETF categories: `200`
-- Official symbol collisions tracked in exchange references: `11686`
-- Core rows hidden only by the legacy global-ticker compatibility export: `5048`
+- Missing ETF categories: `201`
+- Official symbol collisions tracked in exchange references: `11682`
+- Core rows hidden only by the legacy global-ticker compatibility export: `5050`
 
 ## Next Safe Batches
 
 | Rank | Exchange | Field | Missing | Safe action | Evidence path | Review |
 |---|---|---|---:|---|---|---|
 | 1 | NYSE ARCA | missing_isin_primary | 127 | candidate_for_official_followup | Official fund/trust masterfile, prospectus, or reviewed identifier feed. | yes |
-| 2 | NASDAQ | missing_isin_primary | 105 | candidate_for_official_followup | Official US exchange directories where available; EODHD or strict Yahoo for reviewed ETF residuals. | yes |
+| 2 | NASDAQ | missing_isin_primary | 108 | candidate_for_official_followup | Official US exchange directories where available; EODHD or strict Yahoo for reviewed ETF residuals. | yes |
 | 3 | BATS | missing_isin_primary | 102 | candidate_for_official_followup | Official fund/trust masterfile, prospectus, or reviewed identifier feed. | yes |
 | 4 | ASX | missing_isin_primary | 98 | candidate_for_official_followup | asx_listed_companies plus reviewed scope decision for core, extended, or exclude before identifier work. | yes |
 | 5 | TSE | missing_sector_stock | 1 | candidate_for_official_followup | Official JPX listed-issues verification shows exact TSE matches but no JPX 33-industry values; use official REIT/infrastructure-fund taxonomy evidence before any stock_sector update. | yes |
@@ -34,7 +34,7 @@ These are orchestration candidates only. They do not authorize direct data chang
 | Rank | Exchange | Asset type | Missing | Venue | Source | Review |
 |---|---|---|---:|---|---|---|
 | 1 | NYSE ARCA | All | 127 | official_full | Official US exchange directories where available; EODHD or strict Yahoo for reviewed ETF residuals. | yes |
-| 2 | NASDAQ | All | 105 | official_full | Official US exchange directories where available; EODHD or strict Yahoo for reviewed ETF residuals. | yes |
+| 2 | NASDAQ | All | 108 | official_full | Official US exchange directories where available; EODHD or strict Yahoo for reviewed ETF residuals. | yes |
 | 3 | BATS | All | 102 | official_full | Official US exchange directories where available; EODHD or strict Yahoo for reviewed ETF residuals. | yes |
 | 4 | ASX | All | 98 | official_partial | Official ASX ISIN workbook. | no |
 | 5 | TSX | All | 76 | official_full | TMX official issuer/ETF feeds first; EODHD and strict Yahoo only as reviewed fallbacks. | yes |
@@ -70,7 +70,7 @@ These are orchestration candidates only. They do not authorize direct data chang
 | 1 | BATS | ETF | 56 | official_full | Same-ISIN peer propagation plus a reviewed ETF-name category classifier; official fund category feeds where available. | yes |
 | 2 | XETRA | ETF | 38 | official_full | Same-ISIN peer propagation plus a reviewed ETF-name category classifier; official fund category feeds where available. | yes |
 | 3 | NYSE ARCA | ETF | 37 | official_full | Same-ISIN peer propagation plus a reviewed ETF-name category classifier; official fund category feeds where available. | yes |
-| 4 | NASDAQ | ETF | 29 | official_full | Same-ISIN peer propagation plus a reviewed ETF-name category classifier; official fund category feeds where available. | yes |
+| 4 | NASDAQ | ETF | 30 | official_full | Same-ISIN peer propagation plus a reviewed ETF-name category classifier; official fund category feeds where available. | yes |
 | 5 | AMS | ETF | 17 | official_full | Same-ISIN peer propagation plus a reviewed ETF-name category classifier; official fund category feeds where available. | yes |
 | 6 | TSX | ETF | 11 | official_full | Same-ISIN peer propagation plus a reviewed ETF-name category classifier; official fund category feeds where available. | yes |
 | 7 | TSE | ETF | 7 | official_full | Same-ISIN peer propagation plus a reviewed ETF-name category classifier; official fund category feeds where available. | yes |
@@ -87,7 +87,7 @@ These are orchestration candidates only. They do not authorize direct data chang
 | 2 | OTC | 84 | 84 | 0 | official_full |
 | 3 | BATS | 56 | 0 | 56 | official_full |
 | 4 | HKEX | 54 | 54 | 0 | official_full |
-| 5 | NASDAQ | 51 | 22 | 29 | official_full |
+| 5 | NASDAQ | 52 | 22 | 30 | official_full |
 | 6 | XETRA | 49 | 11 | 38 | official_full |
 | 7 | NSE_IN | 48 | 48 | 0 | official_full |
 | 8 | NYSE ARCA | 37 | 0 | 37 | official_full |
