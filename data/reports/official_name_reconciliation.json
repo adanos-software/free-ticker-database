@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-20T17:37:20Z",
+  "generated_at": "2026-12-20T18:11:12Z",
   "policy": "canonical names are changed only by active official evidence matching listing_key, asset_type and the current valid ISIN",
-  "reconciled_rows": 1956,
+  "reconciled_rows": 1954,
   "applied_rows": 0,
-  "proposed_rows": 1956,
+  "proposed_rows": 1954,
   "csv": "data/reports/official_name_reconciliation.csv",
   "rows": [
     {
@@ -19627,21 +19627,6 @@
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
-      "listing_key": "LSE::EMLO",
-      "action": "proposed",
-      "ticker": "EMLO",
-      "exchange": "LSE",
-      "asset_type": "ETF",
-      "isin": "LU1720938841",
-      "old_name": "UBS(Lux)Fund Solutions – J.P. Morgan EM Multi-Factor Enhanced Local Currency Bd UCITS ETF(USD)A-dis",
-      "new_name": "UBS (LUX) FUND SOLUTIONS UBS JPM EM MLTI-ENH.LCL CCY BND ETF USD",
-      "source_key": "lse_price_explorer",
-      "reference_scope": "exchange_directory",
-      "source_url": "https://www.londonstockexchange.com/live-markets/market-data-dashboard/price-explorer",
-      "observation_id": "d829acb003de862d84cd917f",
-      "evidence_status": "active_official_exact_listing_isin_name"
-    },
-    {
       "listing_key": "LSE::ENOG",
       "action": "proposed",
       "ticker": "ENOG",
@@ -20962,21 +20947,6 @@
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
-      "listing_key": "LSE::IUCB",
-      "action": "proposed",
-      "ticker": "IUCB",
-      "exchange": "LSE",
-      "asset_type": "ETF",
-      "isin": "IE00BYV12Y75",
-      "old_name": "SPDR Barclays 3-10 U.S. Corporate Bond UCITS",
-      "new_name": "SSGA SPDR ETFS EUROPE I PLC SS SPDR BLOOM 1-10 US CORP BD UCITS ETF",
-      "source_key": "lse_price_explorer",
-      "reference_scope": "exchange_directory",
-      "source_url": "https://www.londonstockexchange.com/live-markets/market-data-dashboard/price-explorer",
-      "observation_id": "088eef79cf1e8459738b4984",
-      "evidence_status": "active_official_exact_listing_isin_name"
-    },
-    {
       "listing_key": "LSE::IUIT",
       "action": "proposed",
       "ticker": "IUIT",
@@ -21199,21 +21169,6 @@
       "reference_scope": "exchange_directory",
       "source_url": "https://www.londonstockexchange.com/live-markets/market-data-dashboard/price-explorer",
       "observation_id": "32dad87849354e130aca54df",
-      "evidence_status": "active_official_exact_listing_isin_name"
-    },
-    {
-      "listing_key": "LSE::LUTR",
-      "action": "proposed",
-      "ticker": "LUTR",
-      "exchange": "LSE",
-      "asset_type": "ETF",
-      "isin": "IE00BYSZ5V04",
-      "old_name": "SPDR Barclays 10+ U.S. Treasury Bond UCITS",
-      "new_name": "SSGA SPDR ETFS EUROPE I PLC SS SPDR BLOOM 10+ US TRSY BD UCITS ETF",
-      "source_key": "lse_price_explorer",
-      "reference_scope": "exchange_directory",
-      "source_url": "https://www.londonstockexchange.com/live-markets/market-data-dashboard/price-explorer",
-      "observation_id": "d5689b86525c5960e1e657dc",
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
@@ -23839,6 +23794,21 @@
       "reference_scope": "listed_companies_subset",
       "source_url": "https://www.six-group.com/fqs/ref.csv?select=FundLongName,ValorSymbol,FundReutersTicker,FundBloombergTicker,ValorNumber,ISIN,IssuerLongNameDesc,IssuerNameFull,TradingBaseCurrency,FundCurrency,ManagementFee,ReplicationMethodDesc,ManagementStyleDesc,MarketMakers,ClosingPrice,ClosingPerformance,ClosingDelta,FundUnderlyingDescription,BidVolume,BidPrice,AskVolume,AskPrice,MidSpread,PreviousClosingPrice,MarketDate,MarketTime,OpeningPrice,DailyLowPrice,OnMarketVolume,OffBookVolume,TotalTurnover,TotalTurnoverCHF,ProductLineDesc,AssetClassDesc,UnderlyingGeographicalDesc,LegalStructureCountryDesc,UnderlyingProviderDesc&where=ProductLine=ET*PortalSegment=FU&orderby=FundLongName&page=1&pagesize=99999",
       "observation_id": "9aba0b2adbbad76446a2c472",
+      "evidence_status": "active_official_exact_listing_isin_name"
+    },
+    {
+      "listing_key": "SIX::5ESGE",
+      "action": "proposed",
+      "ticker": "5ESGE",
+      "exchange": "SIX",
+      "asset_type": "ETF",
+      "isin": "IE00BHXMHQ65",
+      "old_name": "UBS (Irl) ETF plc - S&P 500 ESG UCITS ETF Hedged to EUR A Acc EUR",
+      "new_name": "UBS S&P 500 Scored & Screened UCITS ETF hEUR acc",
+      "source_key": "six_etf_products",
+      "reference_scope": "listed_companies_subset",
+      "source_url": "https://www.six-group.com/fqs/ref.csv?select=FundLongName,ValorSymbol,FundReutersTicker,FundBloombergTicker,ValorNumber,ISIN,IssuerLongNameDesc,IssuerNameFull,TradingBaseCurrency,FundCurrency,ManagementFee,ReplicationMethodDesc,ManagementStyleDesc,MarketMakers,ClosingPrice,ClosingPerformance,ClosingDelta,FundUnderlyingDescription,BidVolume,BidPrice,AskVolume,AskPrice,MidSpread,PreviousClosingPrice,MarketDate,MarketTime,OpeningPrice,DailyLowPrice,OnMarketVolume,OffBookVolume,TotalTurnover,TotalTurnoverCHF,ProductLineDesc,AssetClassDesc,UnderlyingGeographicalDesc,LegalStructureCountryDesc,UnderlyingProviderDesc&where=ProductLine=ET*PortalSegment=FU&orderby=FundLongName&page=1&pagesize=99999",
+      "observation_id": "bb74e4ce759e34206d39d461",
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
