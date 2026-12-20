@@ -9,27 +9,27 @@ Free stock and ETF ticker reference data with collision-safe core listings, lega
 
 | Metric | Value | Meaning |
 |---|---:|---|
-| Core listings | 64,342 | Rows in `data/core_listings.csv`; one collision-safe core row per security keyed by `listing_key`. |
-| Primary tickers | 66,126 | Rows in `data/tickers.csv`; one primary row per security. |
-| Full listing rows | 98,860 | Rows in `data/listings.csv`; venue-level rows keyed by `listing_key`, including cross/secondary listings. |
+| Core listings | 64,308 | Rows in `data/core_listings.csv`; one collision-safe core row per security keyed by `listing_key`. |
+| Primary tickers | 66,092 | Rows in `data/tickers.csv`; one primary row per security. |
+| Full listing rows | 98,815 | Rows in `data/listings.csv`; venue-level rows keyed by `listing_key`, including cross/secondary listings. |
 | Stocks | 48,811 | Primary ticker rows where `asset_type=Stock`. |
-| ETFs | 17,315 | Primary ticker rows where `asset_type=ETF`. |
+| ETFs | 17,281 | Primary ticker rows where `asset_type=ETF`. |
 | Exchanges | 86 | Distinct primary-listing exchange codes in `data/tickers.csv`. |
 | Countries | 97 | Distinct non-empty `country` values in `data/tickers.csv`. |
-| Aliases | 130,547 | Rows in `data/aliases.csv`; structured alias/name/identifier lookup rows. |
-| ISIN coverage | 64,697 (97.8%) | Primary ticker rows with a non-empty `isin`. |
-| FIGI coverage | 64,429 | Listing-keyed rows in `data/identifiers_extended.csv` with OpenFIGI coverage. |
-| Sector/category coverage | 65,429 (98.9%) | Primary ticker rows with either `stock_sector` or `etf_category`. |
+| Aliases | 130,501 | Rows in `data/aliases.csv`; structured alias/name/identifier lookup rows. |
+| ISIN coverage | 64,664 (97.8%) | Primary ticker rows with a non-empty `isin`. |
+| FIGI coverage | 64,385 | Listing-keyed rows in `data/identifiers_extended.csv` with OpenFIGI coverage. |
+| Sector/category coverage | 65,396 (98.9%) | Primary ticker rows with either `stock_sector` or `etf_category`. |
 | Stock sector coverage | 48,248 | Primary ticker rows with a non-empty `stock_sector`. |
-| ETF category coverage | 17,181 | Primary ticker rows with a non-empty `etf_category`. |
-| Core listing-scope rows | 64,342 | Rows in `data/instrument_scopes.csv` where `instrument_scope=core`. |
-| Core primary rows with ISIN | 63,503 | Core primary listing rows with an ISIN; tracked as `scope_reason=primary_listing`. |
-| Core primary rows missing ISIN | 839 | Core primary listing rows still missing ISIN; tracked as `scope_reason=primary_listing_missing_isin`. |
-| Extended listing-scope rows | 34,518 | Rows in `data/instrument_scopes.csv` where `instrument_scope=extended`. |
+| ETF category coverage | 17,148 | Primary ticker rows with a non-empty `etf_category`. |
+| Core listing-scope rows | 64,308 | Rows in `data/instrument_scopes.csv` where `instrument_scope=core`. |
+| Core primary rows with ISIN | 63,470 | Core primary listing rows with an ISIN; tracked as `scope_reason=primary_listing`. |
+| Core primary rows missing ISIN | 838 | Core primary listing rows still missing ISIN; tracked as `scope_reason=primary_listing_missing_isin`. |
+| Extended listing-scope rows | 34,507 | Rows in `data/instrument_scopes.csv` where `instrument_scope=extended`. |
 | Official full exchanges | 50 | Exchange codes backed by a complete official exchange directory. |
 | Official partial exchanges | 33 | Exchange codes backed by an official subset or security lookup, but not yet a proven complete directory. |
 | Missing current-scope exchanges | 5 | Exchange codes without official source coverage; see `data/reports/source_inventory_gap.md`. |
-| Entry quality source-gap rows | 11,112 | Listing-keyed rows that are structurally valid but retain explicit source or metadata gaps. |
+| Entry quality source-gap rows | 11,072 | Listing-keyed rows that are structurally valid but retain explicit source or metadata gaps. |
 | Entry quality warn rows | 49 | Listing-keyed rows with deterministic warnings requiring review/allowlist coverage. |
 
 Snapshot values are generated-report backed and intentionally human-formatted with comma separators and one-decimal coverage percentages. `data/reports/coverage_report.json`, `data/reports/source_inventory_gap.json`, and `data/reports/entry_quality.json` are the canonical machine-readable sources for these counts. `source_inventory_gap.md` is authoritative for current-scope source gaps; this snapshot must not claim zero missing current-scope sources while that report lists a missing source.
@@ -205,15 +205,15 @@ Top exchanges by primary ticker count:
 |---|---:|
 | OTC | 6,868 |
 | NASDAQ | 4,616 |
-| LSE | 3,611 |
+| LSE | 3,604 |
 | TSE | 3,258 |
 | SZSE | 3,111 |
-| HKEX | 3,024 |
+| HKEX | 3,019 |
 | SSE | 2,794 |
 | BSE_IN | 4,883 |
 | NYSE ARCA | 2,674 |
 | NSE_IN | 903 |
-| XETRA | 2,596 |
+| XETRA | 2,578 |
 | NYSE | 1,875 |
 | KRX | 1,990 |
 | TSX | 1,859 |
