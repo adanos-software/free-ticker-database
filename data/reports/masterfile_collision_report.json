@@ -2,8 +2,8 @@
   "global": {
     "official_symbols": 101172,
     "matched": 71729,
-    "collisions": 11376,
-    "missing": 18067
+    "collisions": 11373,
+    "missing": 18070
   },
   "exchanges": [
     {
@@ -613,8 +613,8 @@
       "exchange": "BK",
       "official_symbols": 140,
       "matched": 112,
-      "collisions": 28,
-      "missing": 0,
+      "collisions": 27,
+      "missing": 1,
       "collision_examples": [
         {
           "ticker": "ABK",
@@ -710,7 +710,13 @@
           ]
         }
       ],
-      "missing_examples": []
+      "missing_examples": [
+        {
+          "ticker": "PCEM",
+          "name": "Kuwait Portland Cement",
+          "exchange": "BK"
+        }
+      ]
     },
     {
       "exchange": "BME",
@@ -1033,8 +1039,8 @@
       "exchange": "Borsa Italiana",
       "official_symbols": 2976,
       "matched": 651,
-      "collisions": 1767,
-      "missing": 558,
+      "collisions": 1766,
+      "missing": 559,
       "collision_examples": [
         {
           "ticker": "1PAS",
@@ -2334,8 +2340,8 @@
       "exchange": "LSE",
       "official_symbols": 11184,
       "matched": 7070,
-      "collisions": 762,
-      "missing": 3352,
+      "collisions": 761,
+      "missing": 3353,
       "collision_examples": [
         {
           "ticker": "0GZJ",
