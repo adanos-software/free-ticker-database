@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "generated_at": "2026-12-20T13:49:23Z",
-    "rows": 98860,
+    "generated_at": "2026-12-20T14:13:01Z",
+    "rows": 98815,
     "csv_out": "data/reports/entry_quality.csv",
     "source_files": {
       "listings_csv": "data/listings.csv",
@@ -15,28 +15,28 @@
   "summary": {
     "status_counts": {
       "notice": 14,
-      "pass": 87684,
-      "source_gap": 11113,
+      "pass": 87679,
+      "source_gap": 11073,
       "warn": 49
     },
     "evidence_level_counts": {
-      "identifier_enriched": 4635,
-      "official_reference": 88839,
+      "identifier_enriched": 4597,
+      "official_reference": 88833,
       "scoped_source_gap": 270,
-      "valid_isin": 5116
+      "valid_isin": 5115
     },
     "severity_counts": {
       "high": 26,
       "low": 15,
       "medium": 24,
-      "source_gap": 11545
+      "source_gap": 11504
     },
     "issue_counts": {
-      "official_reference_gap": 6734,
+      "official_reference_gap": 6695,
       "venue_missing_official_source": 3287,
-      "expected_missing_primary_isin": 840,
+      "expected_missing_primary_isin": 839,
       "missing_stock_sector": 533,
-      "missing_etf_category": 151,
+      "missing_etf_category": 150,
       "official_isin_mismatch": 25,
       "official_name_mismatch": 24,
       "low_company_name_overlap": 15,
@@ -76,15 +76,15 @@
         "source_gap": 223
       },
       {
-        "exchange": "XETRA",
-        "pass": 5487,
-        "source_gap": 221,
-        "warn": 1
-      },
-      {
         "exchange": "AMS",
         "pass": 576,
-        "source_gap": 211
+        "source_gap": 209
+      },
+      {
+        "exchange": "XETRA",
+        "pass": 5487,
+        "source_gap": 198,
+        "warn": 1
       },
       {
         "exchange": "XDUS",
@@ -122,8 +122,8 @@
       },
       {
         "exchange": "LSE",
-        "pass": 7052,
-        "source_gap": 152,
+        "pass": 7046,
+        "source_gap": 148,
         "warn": 2
       },
       {
@@ -141,13 +141,13 @@
       {
         "exchange": "HKEX",
         "pass": 3148,
-        "source_gap": 129,
+        "source_gap": 123,
         "warn": 3
       },
       {
         "exchange": "BATS",
-        "pass": 1276,
-        "source_gap": 127
+        "pass": 1277,
+        "source_gap": 125
       },
       {
         "exchange": "NYSE",
@@ -2543,42 +2543,6 @@
       ]
     },
     {
-      "listing_key": "HKEX::03021",
-      "ticker": "03021",
-      "exchange": "HKEX",
-      "asset_type": "ETF",
-      "quality_status": "source_gap",
-      "quality_score": 90,
-      "recommended_action": "find_source_or_keep_scoped_gap",
-      "issues": [
-        {
-          "issue_type": "official_reference_gap",
-          "severity": "source_gap",
-          "field": "exchange",
-          "value": "HKEX",
-          "message": "Venue has official source coverage, but this row lacks an active official reference match."
-        }
-      ]
-    },
-    {
-      "listing_key": "HKEX::03038",
-      "ticker": "03038",
-      "exchange": "HKEX",
-      "asset_type": "ETF",
-      "quality_status": "source_gap",
-      "quality_score": 90,
-      "recommended_action": "find_source_or_keep_scoped_gap",
-      "issues": [
-        {
-          "issue_type": "official_reference_gap",
-          "severity": "source_gap",
-          "field": "exchange",
-          "value": "HKEX",
-          "message": "Venue has official source coverage, but this row lacks an active official reference match."
-        }
-      ]
-    },
-    {
       "listing_key": "KRX::031440",
       "ticker": "031440",
       "exchange": "KRX",
@@ -2592,24 +2556,6 @@
           "severity": "source_gap",
           "field": "exchange",
           "value": "KRX",
-          "message": "Venue has official source coverage, but this row lacks an active official reference match."
-        }
-      ]
-    },
-    {
-      "listing_key": "HKEX::03172",
-      "ticker": "03172",
-      "exchange": "HKEX",
-      "asset_type": "ETF",
-      "quality_status": "source_gap",
-      "quality_score": 90,
-      "recommended_action": "find_source_or_keep_scoped_gap",
-      "issues": [
-        {
-          "issue_type": "official_reference_gap",
-          "severity": "source_gap",
-          "field": "exchange",
-          "value": "HKEX",
           "message": "Venue has official source coverage, but this row lacks an active official reference match."
         }
       ]
@@ -2647,24 +2593,6 @@
           "field": "stock_sector",
           "value": "",
           "message": "Core stock listing has no stock_sector."
-        }
-      ]
-    },
-    {
-      "listing_key": "HKEX::03427",
-      "ticker": "03427",
-      "exchange": "HKEX",
-      "asset_type": "ETF",
-      "quality_status": "source_gap",
-      "quality_score": 90,
-      "recommended_action": "find_source_or_keep_scoped_gap",
-      "issues": [
-        {
-          "issue_type": "official_reference_gap",
-          "severity": "source_gap",
-          "field": "exchange",
-          "value": "HKEX",
-          "message": "Venue has official source coverage, but this row lacks an active official reference match."
         }
       ]
     },
@@ -16621,42 +16549,6 @@
       ]
     },
     {
-      "listing_key": "XETRA::5HEE",
-      "ticker": "5HEE",
-      "exchange": "XETRA",
-      "asset_type": "ETF",
-      "quality_status": "source_gap",
-      "quality_score": 90,
-      "recommended_action": "find_source_or_keep_scoped_gap",
-      "issues": [
-        {
-          "issue_type": "official_reference_gap",
-          "severity": "source_gap",
-          "field": "exchange",
-          "value": "XETRA",
-          "message": "Venue has official source coverage, but this row lacks an active official reference match."
-        }
-      ]
-    },
-    {
-      "listing_key": "XETRA::5HEU",
-      "ticker": "5HEU",
-      "exchange": "XETRA",
-      "asset_type": "ETF",
-      "quality_status": "source_gap",
-      "quality_score": 90,
-      "recommended_action": "find_source_or_keep_scoped_gap",
-      "issues": [
-        {
-          "issue_type": "official_reference_gap",
-          "severity": "source_gap",
-          "field": "exchange",
-          "value": "XETRA",
-          "message": "Venue has official source coverage, but this row lacks an active official reference match."
-        }
-      ]
-    },
-    {
       "listing_key": "FSX::5J3",
       "ticker": "5J3",
       "exchange": "FSX",
@@ -17469,24 +17361,6 @@
           "severity": "source_gap",
           "field": "exchange",
           "value": "TSE",
-          "message": "Venue has official source coverage, but this row lacks an active official reference match."
-        }
-      ]
-    },
-    {
-      "listing_key": "XETRA::619A",
-      "ticker": "619A",
-      "exchange": "XETRA",
-      "asset_type": "ETF",
-      "quality_status": "source_gap",
-      "quality_score": 90,
-      "recommended_action": "find_source_or_keep_scoped_gap",
-      "issues": [
-        {
-          "issue_type": "official_reference_gap",
-          "severity": "source_gap",
-          "field": "exchange",
-          "value": "XETRA",
           "message": "Venue has official source coverage, but this row lacks an active official reference match."
         }
       ]
@@ -18553,6 +18427,132 @@
           "field": "exchange",
           "value": "FSX",
           "message": "Venue has official source coverage, but this row lacks an active official reference match."
+        }
+      ]
+    },
+    {
+      "listing_key": "FSX::6HM",
+      "ticker": "6HM",
+      "exchange": "FSX",
+      "asset_type": "Stock",
+      "quality_status": "source_gap",
+      "quality_score": 90,
+      "recommended_action": "find_source_or_keep_scoped_gap",
+      "issues": [
+        {
+          "issue_type": "official_reference_gap",
+          "severity": "source_gap",
+          "field": "exchange",
+          "value": "FSX",
+          "message": "Venue has official source coverage, but this row lacks an active official reference match."
+        }
+      ]
+    },
+    {
+      "listing_key": "XSTU::6HM",
+      "ticker": "6HM",
+      "exchange": "XSTU",
+      "asset_type": "Stock",
+      "quality_status": "source_gap",
+      "quality_score": 90,
+      "recommended_action": "find_source_or_keep_scoped_gap",
+      "issues": [
+        {
+          "issue_type": "venue_missing_official_source",
+          "severity": "source_gap",
+          "field": "exchange",
+          "value": "XSTU",
+          "message": "Venue has no official source coverage in the current masterfile layer."
+        }
+      ]
+    },
+    {
+      "listing_key": "XSTU::6IB",
+      "ticker": "6IB",
+      "exchange": "XSTU",
+      "asset_type": "Stock",
+      "quality_status": "source_gap",
+      "quality_score": 90,
+      "recommended_action": "find_source_or_keep_scoped_gap",
+      "issues": [
+        {
+          "issue_type": "venue_missing_official_source",
+          "severity": "source_gap",
+          "field": "exchange",
+          "value": "XSTU",
+          "message": "Venue has no official source coverage in the current masterfile layer."
+        }
+      ]
+    },
+    {
+      "listing_key": "XSTU::6IC",
+      "ticker": "6IC",
+      "exchange": "XSTU",
+      "asset_type": "Stock",
+      "quality_status": "source_gap",
+      "quality_score": 90,
+      "recommended_action": "find_source_or_keep_scoped_gap",
+      "issues": [
+        {
+          "issue_type": "venue_missing_official_source",
+          "severity": "source_gap",
+          "field": "exchange",
+          "value": "XSTU",
+          "message": "Venue has no official source coverage in the current masterfile layer."
+        }
+      ]
+    },
+    {
+      "listing_key": "XSTU::6IO",
+      "ticker": "6IO",
+      "exchange": "XSTU",
+      "asset_type": "Stock",
+      "quality_status": "source_gap",
+      "quality_score": 90,
+      "recommended_action": "find_source_or_keep_scoped_gap",
+      "issues": [
+        {
+          "issue_type": "venue_missing_official_source",
+          "severity": "source_gap",
+          "field": "exchange",
+          "value": "XSTU",
+          "message": "Venue has no official source coverage in the current masterfile layer."
+        }
+      ]
+    },
+    {
+      "listing_key": "FSX::6JG",
+      "ticker": "6JG",
+      "exchange": "FSX",
+      "asset_type": "Stock",
+      "quality_status": "source_gap",
+      "quality_score": 90,
+      "recommended_action": "find_source_or_keep_scoped_gap",
+      "issues": [
+        {
+          "issue_type": "official_reference_gap",
+          "severity": "source_gap",
+          "field": "exchange",
+          "value": "FSX",
+          "message": "Venue has official source coverage, but this row lacks an active official reference match."
+        }
+      ]
+    },
+    {
+      "listing_key": "XSTU::6L8",
+      "ticker": "6L8",
+      "exchange": "XSTU",
+      "asset_type": "Stock",
+      "quality_status": "source_gap",
+      "quality_score": 90,
+      "recommended_action": "find_source_or_keep_scoped_gap",
+      "issues": [
+        {
+          "issue_type": "venue_missing_official_source",
+          "severity": "source_gap",
+          "field": "exchange",
+          "value": "XSTU",
+          "message": "Venue has no official source coverage in the current masterfile layer."
         }
       ]
     }
