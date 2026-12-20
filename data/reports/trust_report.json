@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-20T15:49:10Z",
+    "generated_at": "2026-12-20T17:20:29Z",
     "source_files": {
       "listings_csv": "data/listings.csv",
       "instrument_scopes_csv": "data/instrument_scopes.csv",
@@ -34,17 +34,17 @@
   "completeness": {
     "isin": {
       "n": 64499,
-      "filled": 63470,
-      "missing": 1029,
-      "pct": 98.4,
-      "fills_needed_for_99": 385,
+      "filled": 63643,
+      "missing": 856,
+      "pct": 98.67,
+      "fills_needed_for_99": 212,
       "pass": false
     },
     "country": {
       "n": 64499,
-      "filled": 64457,
-      "missing": 42,
-      "pct": 99.93,
+      "filled": 64459,
+      "missing": 40,
+      "pct": 99.94,
       "fills_needed_for_99": 0,
       "pass": true
     },
@@ -57,18 +57,18 @@
       "pass": false
     },
     "missing_isin_by_exchange": {
-      "BATS": 268,
-      "NEO": 149,
-      "NYSE ARCA": 140,
-      "NASDAQ": 116,
+      "BATS": 212,
+      "NEO": 147,
       "ASX": 98,
-      "TSX": 76,
+      "NASDAQ": 93,
+      "NYSE ARCA": 77,
+      "TSX": 69,
       "TSXV": 50,
-      "SSE": 27,
-      "NYSE": 22,
-      "SSE_CL": 19,
-      "B3": 12,
-      "SZSE": 11
+      "NYSE": 18,
+      "SSE_CL": 17,
+      "SSE": 13,
+      "SZSE": 11,
+      "B3": 10
     },
     "missing_sector_by_exchange": {
       "FSX": 202,
@@ -102,8 +102,8 @@
     "quarantine_kept": 539
   },
   "entry_quality_status": {
-    "pass": 60547,
-    "source_gap": 3903,
+    "pass": 60599,
+    "source_gap": 3851,
     "warn": 37,
     "notice": 12
   },
@@ -136,10 +136,10 @@
       "status": "fail",
       "details": {
         "n": 64499,
-        "filled": 63470,
-        "missing": 1029,
-        "pct": 98.4,
-        "fills_needed_for_99": 385,
+        "filled": 63643,
+        "missing": 856,
+        "pct": 98.67,
+        "fills_needed_for_99": 212,
         "pass": false
       }
     },
@@ -160,9 +160,9 @@
       "status": "pass",
       "details": {
         "n": 64499,
-        "filled": 64457,
-        "missing": 42,
-        "pct": 99.93,
+        "filled": 64459,
+        "missing": 40,
+        "pct": 99.94,
         "fills_needed_for_99": 0,
         "pass": true
       }
