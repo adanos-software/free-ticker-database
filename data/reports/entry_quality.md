@@ -1,25 +1,25 @@
 # Entry Quality Report
 
-Generated at: `2026-12-20T14:21:21Z`
+Generated at: `2026-12-20T14:44:32Z`
 
 ## Status Counts
 
 | Status | Rows |
 |---|---:|
 | notice | 14 |
-| pass | 87,684 |
-| source_gap | 11,085 |
+| pass | 87,679 |
+| source_gap | 11,045 |
 | warn | 49 |
 
 ## Issue Counts
 
 | Issue | Rows |
 |---|---:|
-| official_reference_gap | 6,706 |
+| official_reference_gap | 6,667 |
 | venue_missing_official_source | 3,287 |
-| expected_missing_primary_isin | 840 |
+| expected_missing_primary_isin | 839 |
 | missing_stock_sector | 533 |
-| missing_etf_category | 151 |
+| missing_etf_category | 150 |
 | official_isin_mismatch | 25 |
 | official_name_mismatch | 24 |
 | low_company_name_overlap | 15 |
@@ -35,20 +35,20 @@ Generated at: `2026-12-20T14:21:21Z`
 | NASDAQ | 4,475 | 6 | 300 | 2 | 0 |
 | BMV | 91 | 0 | 253 | 0 | 0 |
 | Munich | 0 | 0 | 223 | 0 | 0 |
-| XETRA | 5,487 | 0 | 221 | 1 | 0 |
-| AMS | 576 | 0 | 211 | 0 | 0 |
+| AMS | 576 | 0 | 209 | 0 | 0 |
+| XETRA | 5,487 | 0 | 198 | 1 | 0 |
 | XDUS | 0 | 0 | 199 | 0 | 0 |
 | BVB | 55 | 0 | 192 | 0 | 0 |
 | NEO | 183 | 0 | 191 | 0 | 0 |
 | TSX | 2,424 | 0 | 177 | 1 | 0 |
 | NYSE ARCA | 2,546 | 2 | 161 | 1 | 0 |
 | ASX | 2,098 | 2 | 155 | 4 | 0 |
-| LSE | 7,052 | 0 | 152 | 2 | 0 |
+| LSE | 7,046 | 0 | 148 | 2 | 0 |
 | Euronext | 1,360 | 0 | 148 | 1 | 0 |
 | TSXV | 1,281 | 0 | 137 | 4 | 0 |
-| HKEX | 3,148 | 0 | 129 | 3 | 0 |
+| HKEX | 3,148 | 0 | 123 | 3 | 0 |
 | NYSE | 1,909 | 0 | 109 | 0 | 0 |
-| BATS | 1,276 | 0 | 109 | 0 | 0 |
+| BATS | 1,277 | 0 | 107 | 0 | 0 |
 
 ## Notes
 
