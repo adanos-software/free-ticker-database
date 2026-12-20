@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-20T12:51:59Z",
+  "generated_at": "2026-12-20T17:37:44Z",
   "rows": [
     {
       "exchange": "FSX",
-      "collision_adjusted_recall_pct": 56.32,
-      "true_missing_excluding_collisions": 6013,
-      "collision_hidden_missing": 4493,
+      "collision_adjusted_recall_pct": 56.29,
+      "true_missing_excluding_collisions": 6022,
+      "collision_hidden_missing": 4484,
       "official_recall_pct": 42.46,
       "supplement_lane": "refresh_only",
       "next_action": "repair parser/source coverage or add reviewed official evidence for true missing active symbols.",
@@ -23,19 +23,19 @@
     },
     {
       "exchange": "LSE",
-      "collision_adjusted_recall_pct": 67.27,
-      "true_missing_excluding_collisions": 3398,
-      "collision_hidden_missing": 802,
-      "official_recall_pct": 62.45,
+      "collision_adjusted_recall_pct": 67.84,
+      "true_missing_excluding_collisions": 3352,
+      "collision_hidden_missing": 762,
+      "official_recall_pct": 63.22,
       "supplement_lane": "not_in_supplement_allowlist",
       "next_action": "repair parser/source coverage or add reviewed official evidence for true missing active symbols.",
       "rank": 3
     },
     {
       "exchange": "NYSE",
-      "collision_adjusted_recall_pct": 60.06,
-      "true_missing_excluding_collisions": 1285,
-      "collision_hidden_missing": 569,
+      "collision_adjusted_recall_pct": 60.07,
+      "true_missing_excluding_collisions": 1284,
+      "collision_hidden_missing": 570,
       "official_recall_pct": 51.03,
       "supplement_lane": "not_in_supplement_allowlist",
       "next_action": "repair parser/source coverage or add reviewed official evidence for true missing active symbols.",
@@ -43,20 +43,20 @@
     },
     {
       "exchange": "NASDAQ",
-      "collision_adjusted_recall_pct": 82.7,
-      "true_missing_excluding_collisions": 960,
-      "collision_hidden_missing": 61,
-      "official_recall_pct": 81.8,
+      "collision_adjusted_recall_pct": 82.83,
+      "true_missing_excluding_collisions": 954,
+      "collision_hidden_missing": 56,
+      "official_recall_pct": 82.0,
       "supplement_lane": "not_in_supplement_allowlist",
       "next_action": "repair parser/source coverage or add reviewed official evidence for true missing active symbols.",
       "rank": 5
     },
     {
       "exchange": "Borsa Italiana",
-      "collision_adjusted_recall_pct": 44.61,
-      "true_missing_excluding_collisions": 575,
-      "collision_hidden_missing": 1938,
-      "official_recall_pct": 15.56,
+      "collision_adjusted_recall_pct": 53.85,
+      "true_missing_excluding_collisions": 558,
+      "collision_hidden_missing": 1767,
+      "official_recall_pct": 21.88,
       "supplement_lane": "not_in_supplement_allowlist",
       "next_action": "repair parser/source coverage or add reviewed official evidence for true missing active symbols.",
       "rank": 6
@@ -73,10 +73,10 @@
     },
     {
       "exchange": "Euronext",
-      "collision_adjusted_recall_pct": 81.57,
-      "true_missing_excluding_collisions": 302,
-      "collision_hidden_missing": 381,
-      "official_recall_pct": 66.19,
+      "collision_adjusted_recall_pct": 82.23,
+      "true_missing_excluding_collisions": 293,
+      "collision_hidden_missing": 371,
+      "official_recall_pct": 67.13,
       "supplement_lane": "not_in_supplement_allowlist",
       "next_action": "repair parser/source coverage or add reviewed official evidence for true missing active symbols.",
       "rank": 8
@@ -92,16 +92,6 @@
       "rank": 9
     },
     {
-      "exchange": "BATS",
-      "collision_adjusted_recall_pct": 83.5,
-      "true_missing_excluding_collisions": 272,
-      "collision_hidden_missing": 61,
-      "official_recall_pct": 80.51,
-      "supplement_lane": "not_in_supplement_allowlist",
-      "next_action": "repair parser/source coverage or add reviewed official evidence for true missing active symbols.",
-      "rank": 10
-    },
-    {
       "exchange": "KOSDAQ",
       "collision_adjusted_recall_pct": 87.34,
       "true_missing_excluding_collisions": 230,
@@ -109,7 +99,7 @@
       "official_recall_pct": 87.2,
       "supplement_lane": "not_in_supplement_allowlist",
       "next_action": "repair parser/source coverage or add reviewed official evidence for true missing active symbols.",
-      "rank": 11
+      "rank": 10
     },
     {
       "exchange": "PSX",
@@ -119,7 +109,7 @@
       "official_recall_pct": 53.87,
       "supplement_lane": "not_in_supplement_allowlist",
       "next_action": "repair parser/source coverage or add reviewed official evidence for true missing active symbols.",
-      "rank": 12
+      "rank": 11
     },
     {
       "exchange": "KRX",
@@ -129,17 +119,17 @@
       "official_recall_pct": 90.87,
       "supplement_lane": "not_in_supplement_allowlist",
       "next_action": "repair parser/source coverage or add reviewed official evidence for true missing active symbols.",
-      "rank": 13
+      "rank": 12
     },
     {
-      "exchange": "NYSE ARCA",
-      "collision_adjusted_recall_pct": 96.54,
-      "true_missing_excluding_collisions": 96,
-      "collision_hidden_missing": 26,
-      "official_recall_pct": 95.64,
+      "exchange": "BATS",
+      "collision_adjusted_recall_pct": 92.28,
+      "true_missing_excluding_collisions": 129,
+      "collision_hidden_missing": 37,
+      "official_recall_pct": 90.29,
       "supplement_lane": "not_in_supplement_allowlist",
       "next_action": "repair parser/source coverage or add reviewed official evidence for true missing active symbols.",
-      "rank": 14
+      "rank": 13
     },
     {
       "exchange": "PSE",
@@ -148,6 +138,16 @@
       "collision_hidden_missing": 121,
       "official_recall_pct": 44.01,
       "supplement_lane": "collision_free_supplement",
+      "next_action": "repair parser/source coverage or add reviewed official evidence for true missing active symbols.",
+      "rank": 14
+    },
+    {
+      "exchange": "NYSE ARCA",
+      "collision_adjusted_recall_pct": 96.97,
+      "true_missing_excluding_collisions": 84,
+      "collision_hidden_missing": 25,
+      "official_recall_pct": 96.11,
+      "supplement_lane": "not_in_supplement_allowlist",
       "next_action": "repair parser/source coverage or add reviewed official evidence for true missing active symbols.",
       "rank": 15
     },
