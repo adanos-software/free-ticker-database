@@ -1,5 +1,5 @@
 {
-  "status": "fail",
+  "status": "pass",
   "thresholds": {
     "total_shrink_pct": 0.25,
     "venue_shrink_pct": 2.0,
@@ -12,69 +12,18 @@
     "removed_rows": 0,
     "evidenced_removed_rows": 0,
     "unevidenced_removed_rows": 0,
-    "critical_field_changes": 21,
-    "unevidenced_critical_field_changes": 6,
+    "critical_field_changes": 11,
+    "unevidenced_critical_field_changes": 0,
     "before_duplicate_listing_keys": 0,
     "after_duplicate_listing_keys": 0,
     "generated_official_change_evidence_rows": 0,
     "generated_reviewed_transition_evidence_rows": 0
   },
-  "failures": [
-    "6 critical field changes lack exact evidence"
-  ],
+  "failures": [],
   "unevidenced_removed_listing_keys": [],
   "evidenced_removed_listing_keys": [],
-  "unevidenced_critical_field_changes": [
-    {
-      "listing_key": "ASX::TLC",
-      "field_name": "stock_sector",
-      "old_value": "Consumer Discretionary",
-      "new_value": "Health Care"
-    },
-    {
-      "listing_key": "LSE::RTC",
-      "field_name": "stock_sector",
-      "old_value": "Industrials",
-      "new_value": "Materials"
-    },
-    {
-      "listing_key": "NSE_IN::LEXUS",
-      "field_name": "stock_sector",
-      "old_value": "Industrials",
-      "new_value": "Materials"
-    },
-    {
-      "listing_key": "SSE::601600",
-      "field_name": "stock_sector",
-      "old_value": "Materials",
-      "new_value": "Industrials"
-    },
-    {
-      "listing_key": "SZSE::000949",
-      "field_name": "stock_sector",
-      "old_value": "Consumer Discretionary",
-      "new_value": "Materials"
-    },
-    {
-      "listing_key": "TSXV::SUGR",
-      "field_name": "stock_sector",
-      "old_value": "Consumer Staples",
-      "new_value": "Health Care"
-    }
-  ],
+  "unevidenced_critical_field_changes": [],
   "critical_field_changes": [
-    {
-      "listing_key": "ASX::TLC",
-      "field_name": "stock_sector",
-      "old_value": "Consumer Discretionary",
-      "new_value": "Health Care"
-    },
-    {
-      "listing_key": "HKEX::01427",
-      "field_name": "stock_sector",
-      "old_value": "Real Estate",
-      "new_value": "Industrials"
-    },
     {
       "listing_key": "KOSDAQ::178320",
       "field_name": "stock_sector",
@@ -88,28 +37,10 @@
       "new_value": "Industrials"
     },
     {
-      "listing_key": "LSE::RTC",
-      "field_name": "stock_sector",
-      "old_value": "Industrials",
-      "new_value": "Materials"
-    },
-    {
       "listing_key": "LSE::VINO",
       "field_name": "stock_sector",
       "old_value": "Real Estate",
       "new_value": "Consumer Staples"
-    },
-    {
-      "listing_key": "NASDAQ::ACNT",
-      "field_name": "stock_sector",
-      "old_value": "Materials",
-      "new_value": "Industrials"
-    },
-    {
-      "listing_key": "NASDAQ::CHGA",
-      "field_name": "stock_sector",
-      "old_value": "Real Estate",
-      "new_value": "Health Care"
     },
     {
       "listing_key": "NSE_IN::LAL",
@@ -118,28 +49,10 @@
       "new_value": "Monteil Limited"
     },
     {
-      "listing_key": "NSE_IN::LEXUS",
-      "field_name": "stock_sector",
-      "old_value": "Industrials",
-      "new_value": "Materials"
-    },
-    {
       "listing_key": "OTC::KPELF",
       "field_name": "name",
       "old_value": "Keppel Corporation Limited",
       "new_value": "Keppel Ltd."
-    },
-    {
-      "listing_key": "SSE::601600",
-      "field_name": "stock_sector",
-      "old_value": "Materials",
-      "new_value": "Industrials"
-    },
-    {
-      "listing_key": "SZSE::000949",
-      "field_name": "stock_sector",
-      "old_value": "Consumer Discretionary",
-      "new_value": "Materials"
     },
     {
       "listing_key": "TSE::7047",
@@ -158,18 +71,6 @@
       "field_name": "isin",
       "old_value": "CA69440T1093",
       "new_value": "CA69440T2083"
-    },
-    {
-      "listing_key": "TSXV::RBZ",
-      "field_name": "stock_sector",
-      "old_value": "Materials",
-      "new_value": "Financials"
-    },
-    {
-      "listing_key": "TSXV::SUGR",
-      "field_name": "stock_sector",
-      "old_value": "Consumer Staples",
-      "new_value": "Health Care"
     },
     {
       "listing_key": "XETRA::6Q81",

@@ -1,6 +1,6 @@
 # ISIN Identity Collision Review Queue
 
-Generated: `2026-12-20T12:52:13Z`
+Generated: `2026-12-20T14:31:58Z`
 
 Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by distinct issuer names (a provable anomaly) and applies no ISIN, country, or name change without official listing-keyed evidence.
 
@@ -10,7 +10,7 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 | --- | ---: |
 | Collision groups | 114 |
 | Listings involved | 338 |
-| Ticker-collision groups | 26 |
+| Ticker-collision groups | 27 |
 | Open groups | 18 |
 | Closed same-issuer reviewed | 96 |
 | Direct identifier apply allowed rows | 0 |
@@ -19,8 +19,8 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 
 | Decision candidate | Groups |
 | --- | ---: |
-| isin_shared_by_distinct_issuers | 88 |
-| ticker_collision_isin_misassignment_suspected | 26 |
+| isin_shared_by_distinct_issuers | 87 |
+| ticker_collision_isin_misassignment_suspected | 27 |
 
 ## Next Review Batches
 
@@ -34,18 +34,18 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 | ticker_collision_isin_misassignment_suspected | Germany | 6 |
 | isin_shared_by_distinct_issuers | Cayman Islands | 5 |
 | isin_shared_by_distinct_issuers | France | 4 |
-| isin_shared_by_distinct_issuers | India | 4 |
 | isin_shared_by_distinct_issuers | Switzerland | 4 |
 | isin_shared_by_distinct_issuers | Australia | 3 |
 | isin_shared_by_distinct_issuers | Canada | 3 |
 | isin_shared_by_distinct_issuers | China | 3 |
+| isin_shared_by_distinct_issuers | India | 3 |
 | isin_shared_by_distinct_issuers | Italy | 3 |
+| ticker_collision_isin_misassignment_suspected | India | 3 |
 | isin_shared_by_distinct_issuers | Bermuda | 2 |
 | isin_shared_by_distinct_issuers | Japan | 2 |
 | isin_shared_by_distinct_issuers | Mexico | 2 |
 | isin_shared_by_distinct_issuers | unknown | 2 |
 | ticker_collision_isin_misassignment_suspected | Canada | 2 |
-| ticker_collision_isin_misassignment_suspected | India | 2 |
 | ticker_collision_isin_misassignment_suspected | United Kingdom | 2 |
 | isin_shared_by_distinct_issuers | Belgium | 1 |
 | isin_shared_by_distinct_issuers | Denmark | 1 |
@@ -58,6 +58,7 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 | --- | --- | ---: | --- | --- |
 | GB00BNGDN821 | United Kingdom | 4 | 27M | MELR IN PLC LS-,001 \| Melrose Industries PLC |
 | INE234A01025 | India | 3 | NOVARTIND | Evonile Pharma Limited \| Novartis India Limited |
+| INE740X01023 | India | 3 | LAL | Lorenzini Apparels Ltd \| Monteil Limited |
 | AU000000CRB1 | Australia | 2 | CRB | Carbine Resources Ltd \| Lyxor Commodities Refinitiv/CoreCommodity CRB TR UCITS ETF - Acc-EUR |
 | CA41752L1076 | Canada | 2 | HBIE | Hai Jia International Limited Company \| Harvest Balanced Income & Growth Enhanced ETF Class A |
 | CA5910881096 | Canada | 2 | MERG | Merger Mines Corporation \| Metal Energy Corp |
@@ -68,7 +69,6 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 | GRS298343005 | Greece | 3 | - | HELLENiQ ENERGY Holdings S.A. \| Hellenic Petroleum S.A |
 | INE288A01013 | India | 3 | - | Bajaj Nivesh Limited \| Maharashtra Scooters Limited |
 | INE398B01018 | India | 3 | - | MRO-TEK Networks Limited \| UMIYA BUILDCON LIMITED |
-| INE740X01023 | India | 3 | - | Lorenzini Apparels Ltd \| MONTEIL LIMITED |
 | US1307881029 | United States | 3 | - | California Water Service Group \| Watermark Utilities |
 | CA83179X1087 | Canada | 2 | - | Smart REIT \| SmartCentres Real Estate Investment Trust |
 | DE000A12UPJ7 | Germany | 2 | - | SCP Standard Capital Partners AG \| VANEA AG INH O.N. |

@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-20T12:52:15Z",
+    "generated_at": "2026-12-20T14:32:00Z",
     "source_files": {
       "listings_csv": "data/listings.csv",
       "instrument_scopes_csv": "data/instrument_scopes.csv",
@@ -27,33 +27,33 @@
   ],
   "universe": {
     "name": "instrument_scope=core",
-    "rows": 64343,
-    "joined_listings": 64343,
-    "scope_rows": 64343
+    "rows": 64344,
+    "joined_listings": 64344,
+    "scope_rows": 64344
   },
   "completeness": {
     "isin": {
-      "n": 64343,
-      "filled": 63503,
+      "n": 64344,
+      "filled": 63504,
       "missing": 840,
       "pct": 98.69,
       "fills_needed_for_99": 197,
       "pass": false
     },
     "country": {
-      "n": 64343,
-      "filled": 64301,
+      "n": 64344,
+      "filled": 64302,
       "missing": 42,
       "pct": 99.93,
       "fills_needed_for_99": 0,
       "pass": true
     },
     "taxonomy": {
-      "n": 64343,
-      "filled": 63592,
-      "missing": 751,
-      "pct": 98.83,
-      "fills_needed_for_99": 108,
+      "n": 64344,
+      "filled": 63660,
+      "missing": 684,
+      "pct": 98.94,
+      "fills_needed_for_99": 41,
       "pass": false
     },
     "missing_isin_by_exchange": {
@@ -86,13 +86,11 @@
     },
     "missing_category_by_exchange": {
       "BATS": 62,
-      "NYSE ARCA": 42,
-      "XETRA": 38,
+      "NYSE ARCA": 41,
       "NASDAQ": 35,
-      "AMS": 17,
-      "TSX": 12,
-      "TSE": 7,
-      "NYSE": 2
+      "TSX": 10,
+      "NYSE": 2,
+      "Euronext": 1
     }
   },
   "identity": {
@@ -104,8 +102,8 @@
     "quarantine_kept": 539
   },
   "entry_quality_status": {
-    "pass": 60482,
-    "source_gap": 3812,
+    "pass": 60550,
+    "source_gap": 3745,
     "warn": 37,
     "notice": 12
   },
@@ -122,14 +120,14 @@
         "sample_collision_isins": [
           "GB00BNGDN821",
           "INE234A01025",
+          "INE740X01023",
           "AU000000CRB1",
           "CA41752L1076",
           "CA5910881096",
           "DE000A40ZVU2",
           "US5049221055",
           "AN8068571086",
-          "SG1T75931496",
-          "GRS298343005"
+          "SG1T75931496"
         ]
       }
     },
@@ -137,8 +135,8 @@
       "name": "core_isin_coverage_99",
       "status": "fail",
       "details": {
-        "n": 64343,
-        "filled": 63503,
+        "n": 64344,
+        "filled": 63504,
         "missing": 840,
         "pct": 98.69,
         "fills_needed_for_99": 197,
@@ -149,11 +147,11 @@
       "name": "core_taxonomy_coverage_99",
       "status": "fail",
       "details": {
-        "n": 64343,
-        "filled": 63592,
-        "missing": 751,
-        "pct": 98.83,
-        "fills_needed_for_99": 108,
+        "n": 64344,
+        "filled": 63660,
+        "missing": 684,
+        "pct": 98.94,
+        "fills_needed_for_99": 41,
         "pass": false
       }
     },
@@ -161,8 +159,8 @@
       "name": "core_country_coverage_99",
       "status": "pass",
       "details": {
-        "n": 64343,
-        "filled": 64301,
+        "n": 64344,
+        "filled": 64302,
         "missing": 42,
         "pct": 99.93,
         "fills_needed_for_99": 0,
