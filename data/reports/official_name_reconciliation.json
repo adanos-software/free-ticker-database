@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-20T16:17:44Z",
+  "generated_at": "2026-12-20T16:44:08Z",
   "policy": "canonical names are changed only by active official evidence matching listing_key, asset_type and the current valid ISIN",
-  "reconciled_rows": 1956,
+  "reconciled_rows": 1960,
   "applied_rows": 0,
-  "proposed_rows": 1956,
+  "proposed_rows": 1960,
   "csv": "data/reports/official_name_reconciliation.csv",
   "rows": [
     {
@@ -1399,6 +1399,21 @@
       "reference_scope": "exchange_directory",
       "source_url": "https://live.euronext.com/en/product_directory/data/etf-all-markets/download?mics=ALXA,ALXB,ALXL,ALXP,ATFX,BGEM,ENXB,ENXL,ETFP,ETLX,EXGM,MERK,MIVX,MLXB,MOTX,MTAA,MTAH,MTCH,SEDX,TNLA,TNLB,VPXB,WOMF,XACD,XAMC,XAMS,XATL,XBRU,XDUB,XESM,XLDN,XLIS,XMLI,XMOT,XMSM,XOAM,XOAS,XOBD,XOSL,XPAR,XPMC",
       "observation_id": "f2580a683c25214c7d866e7b",
+      "evidence_status": "active_official_exact_listing_isin_name"
+    },
+    {
+      "listing_key": "Euronext::BLTN",
+      "action": "proposed",
+      "ticker": "BLTN",
+      "exchange": "Euronext",
+      "asset_type": "ETF",
+      "isin": "DE000A2QP4D2",
+      "old_name": "iShares Brazil LTN BRL Government Bond UCITS ETF (DE) USD (Acc)",
+      "new_name": "iSh Brzil LTN BRL Gvt Bnd UCTS ETF US Ac",
+      "source_key": "euronext_etfs",
+      "reference_scope": "exchange_directory",
+      "source_url": "https://live.euronext.com/en/product_directory/data/etf-all-markets/download?mics=ALXA,ALXB,ALXL,ALXP,ATFX,BGEM,ENXB,ENXL,ETFP,ETLX,EXGM,MERK,MIVX,MLXB,MOTX,MTAA,MTAH,MTCH,SEDX,TNLA,TNLB,VPXB,WOMF,XACD,XAMC,XAMS,XATL,XBRU,XDUB,XESM,XLDN,XLIS,XMLI,XMOT,XMSM,XOAM,XOAS,XOBD,XOSL,XPAR,XPMC",
+      "observation_id": "252d916af744c91379d2aff4",
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
@@ -20257,6 +20272,21 @@
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
+      "listing_key": "LSE::GLFI",
+      "action": "proposed",
+      "ticker": "GLFI",
+      "exchange": "LSE",
+      "asset_type": "ETF",
+      "isin": "IE000KYX7IP4",
+      "old_name": "Amundi S&P Global Financials ESG UCITS ETF DR EUR (A)",
+      "new_name": "AMUNDI ETF ICAV AMUNDI S&P WORLD FINANCIALS SCREENED ETF",
+      "source_key": "lse_price_explorer",
+      "reference_scope": "exchange_directory",
+      "source_url": "https://www.londonstockexchange.com/live-markets/market-data-dashboard/price-explorer",
+      "observation_id": "304602126891c13e1fe528f4",
+      "evidence_status": "active_official_exact_listing_isin_name"
+    },
+    {
       "listing_key": "LSE::GOVG",
       "action": "proposed",
       "ticker": "GOVG",
@@ -20614,6 +20644,21 @@
       "reference_scope": "exchange_directory",
       "source_url": "https://www.londonstockexchange.com/live-markets/market-data-dashboard/price-explorer",
       "observation_id": "6b5f5d20d04465ea3166c968",
+      "evidence_status": "active_official_exact_listing_isin_name"
+    },
+    {
+      "listing_key": "LSE::ID26",
+      "action": "proposed",
+      "ticker": "ID26",
+      "exchange": "LSE",
+      "asset_type": "ETF",
+      "isin": "IE0007UPSEA3",
+      "old_name": "iShares iBonds Dec 2026 Term USD Corporate UCITS ETF USD (Dist)",
+      "new_name": "ISHARES V PLC ISH IBDS DEC26 TERM $ CRP UCT ETF US DIS",
+      "source_key": "lse_price_explorer",
+      "reference_scope": "exchange_directory",
+      "source_url": "https://www.londonstockexchange.com/live-markets/market-data-dashboard/price-explorer",
+      "observation_id": "cf5f19add732ec550cf68b80",
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
@@ -24304,6 +24349,21 @@
       "reference_scope": "listed_companies_subset",
       "source_url": "https://www.six-group.com/fqs/ref.csv?select=FundLongName,ValorSymbol,FundReutersTicker,FundBloombergTicker,ValorNumber,ISIN,IssuerLongNameDesc,IssuerNameFull,TradingBaseCurrency,FundCurrency,ManagementFee,ReplicationMethodDesc,ManagementStyleDesc,MarketMakers,ClosingPrice,ClosingPerformance,ClosingDelta,FundUnderlyingDescription,BidVolume,BidPrice,AskVolume,AskPrice,MidSpread,PreviousClosingPrice,MarketDate,MarketTime,OpeningPrice,DailyLowPrice,OnMarketVolume,OffBookVolume,TotalTurnover,TotalTurnoverCHF,ProductLineDesc,AssetClassDesc,UnderlyingGeographicalDesc,LegalStructureCountryDesc,UnderlyingProviderDesc&where=ProductLine=ET*PortalSegment=FU&orderby=FundLongName&page=1&pagesize=99999",
       "observation_id": "e2316323d372c7b020791b23",
+      "evidence_status": "active_official_exact_listing_isin_name"
+    },
+    {
+      "listing_key": "SIX::WEL7",
+      "action": "proposed",
+      "ticker": "WEL7",
+      "exchange": "SIX",
+      "asset_type": "ETF",
+      "isin": "IE000KYX7IP4",
+      "old_name": "Amundi S&P Global Financials ESG UCITS ETF DR EUR (A)",
+      "new_name": "Amundi S&P World Financials Screened UCITS ETF Acc",
+      "source_key": "six_etf_products",
+      "reference_scope": "listed_companies_subset",
+      "source_url": "https://www.six-group.com/fqs/ref.csv?select=FundLongName,ValorSymbol,FundReutersTicker,FundBloombergTicker,ValorNumber,ISIN,IssuerLongNameDesc,IssuerNameFull,TradingBaseCurrency,FundCurrency,ManagementFee,ReplicationMethodDesc,ManagementStyleDesc,MarketMakers,ClosingPrice,ClosingPerformance,ClosingDelta,FundUnderlyingDescription,BidVolume,BidPrice,AskVolume,AskPrice,MidSpread,PreviousClosingPrice,MarketDate,MarketTime,OpeningPrice,DailyLowPrice,OnMarketVolume,OffBookVolume,TotalTurnover,TotalTurnoverCHF,ProductLineDesc,AssetClassDesc,UnderlyingGeographicalDesc,LegalStructureCountryDesc,UnderlyingProviderDesc&where=ProductLine=ET*PortalSegment=FU&orderby=FundLongName&page=1&pagesize=99999",
+      "observation_id": "bd772f2ee82fba860ed9c88c",
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {

@@ -1,14 +1,14 @@
 # Identifier quarantine
 
-Generated: `2026-12-20T16:17:44Z`
+Generated: `2026-12-20T16:44:08Z`
 
 The canonical rebuild never guesses or transfers an ISIN by ticker alone. Unsupported assertions are quarantined without mutation. A conflicting assertion is cleared only in explicit apply mode when a different full-name family has decisive listing-keyed official or reviewed evidence.
 
-- Conflict groups adjudicated: **2,052**
-- Listing decisions: **6,768**
+- Conflict groups adjudicated: **2,056**
+- Listing decisions: **6,790**
 - Identifier assertions cleared in explicit apply mode: **0**
 - Proposed clears: **1,070**
-- Quarantined unresolved assertions: **4,377**
+- Quarantined unresolved assertions: **4,399**
 - Identifier assertions retained with decisive evidence: **1,321**
 
 ## Actions
@@ -17,6 +17,6 @@ The canonical rebuild never guesses or transfers an ISIN by ticker alone. Unsupp
 |---|---:|
 | `kept_listing_keyed_identifier` | 1,321 |
 | `proposed_clear_conflicting_identifier` | 1,070 |
-| `quarantined_unresolved_identifier` | 4,377 |
+| `quarantined_unresolved_identifier` | 4,399 |
 
 The complete row-level ledger is `data/reports/identifier_quarantine.csv`.

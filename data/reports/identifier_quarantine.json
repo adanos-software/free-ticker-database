@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-20T16:17:44Z",
+  "generated_at": "2026-12-20T16:44:08Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
-  "conflict_count": 2052,
-  "decision_rows": 6768,
+  "conflict_count": 2056,
+  "decision_rows": 6790,
   "action_counts": {
     "kept_listing_keyed_identifier": 1321,
     "proposed_clear_conflicting_identifier": 1070,
-    "quarantined_unresolved_identifier": 4377
+    "quarantined_unresolved_identifier": 4399
   },
   "cleared_rows": 0,
   "proposed_clear_rows": 1070,
-  "quarantined_rows": 4377,
+  "quarantined_rows": 4399,
   "retained_rows": 1321,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
@@ -16070,6 +16070,58 @@
       "retained_isin": "DE000A2G8ZX8"
     },
     {
+      "conflict_id": "d8931833659a33a26070",
+      "isin": "DE000A2QP4D2",
+      "listing_key": "AMS::BLNT",
+      "ticker": "BLNT",
+      "exchange": "AMS",
+      "name": "iSh Brzil LTN BRL Gvt Bnd UCTS ETF US Ac",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "DE000A2QP4D2"
+    },
+    {
+      "conflict_id": "d8931833659a33a26070",
+      "isin": "DE000A2QP4D2",
+      "listing_key": "AMS::BLTN",
+      "ticker": "BLTN",
+      "exchange": "AMS",
+      "name": "iSh Brzil LTN BRL Gvt Bnd",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "DE000A2QP4D2"
+    },
+    {
+      "conflict_id": "d8931833659a33a26070",
+      "isin": "DE000A2QP4D2",
+      "listing_key": "Euronext::BLTN",
+      "ticker": "BLTN",
+      "exchange": "Euronext",
+      "name": "iShares Brazil LTN BRL Government Bond UCITS ETF (DE) USD (Acc)",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "DE000A2QP4D2"
+    },
+    {
+      "conflict_id": "d8931833659a33a26070",
+      "isin": "DE000A2QP4D2",
+      "listing_key": "SIX::BLTN",
+      "ticker": "BLTN",
+      "exchange": "SIX",
+      "name": "iShares Brazil LTN BRL Government Bond UCITS ETF (DE) USD (Acc)",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "DE000A2QP4D2"
+    },
+    {
       "conflict_id": "9c51ccc7e119edb2ac9f",
       "isin": "DE000A3E5D64",
       "listing_key": "OTC::FUPEF",
@@ -30227,7 +30279,7 @@
       "retained_isin": "ID1000068703"
     },
     {
-      "conflict_id": "b19751860c4a69f76024",
+      "conflict_id": "6e0f25343b1dfc462027",
       "isin": "IE0000TZZ2B2",
       "listing_key": "LSE::RSPB",
       "ticker": "RSPB",
@@ -30240,7 +30292,33 @@
       "retained_isin": "IE0000TZZ2B2"
     },
     {
-      "conflict_id": "b19751860c4a69f76024",
+      "conflict_id": "6e0f25343b1dfc462027",
+      "isin": "IE0000TZZ2B2",
+      "listing_key": "LSE::SPWS",
+      "ticker": "SPWS",
+      "exchange": "LSE",
+      "name": "Invesco S&P 500 Equal Weight Swap UCITS ETF Acc",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE0000TZZ2B2"
+    },
+    {
+      "conflict_id": "6e0f25343b1dfc462027",
+      "isin": "IE0000TZZ2B2",
+      "listing_key": "SIX::RSPS",
+      "ticker": "RSPS",
+      "exchange": "SIX",
+      "name": "Invesco S&P 500 Equal Weight Swap UCITS ETF Acc",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE0000TZZ2B2"
+    },
+    {
+      "conflict_id": "6e0f25343b1dfc462027",
       "isin": "IE0000TZZ2B2",
       "listing_key": "XETRA::RSPS",
       "ticker": "RSPS",
@@ -30316,6 +30394,58 @@
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
       "evidence_status": "conflicting_official_exact_matches",
       "retained_isin": "IE00026BEVM6"
+    },
+    {
+      "conflict_id": "cc4c172b9e3bcccaa63e",
+      "isin": "IE0002QTP7B2",
+      "listing_key": "LSE::IQWX",
+      "ticker": "IQWX",
+      "exchange": "LSE",
+      "name": "Invesco Global ex USA Enhanced Equity UCITS ETF Acc",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE0002QTP7B2"
+    },
+    {
+      "conflict_id": "cc4c172b9e3bcccaa63e",
+      "isin": "IE0002QTP7B2",
+      "listing_key": "LSE::IQXU",
+      "ticker": "IQXU",
+      "exchange": "LSE",
+      "name": "Invesco Global ex USA Enhanced Equity UCITS ETF Acc",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE0002QTP7B2"
+    },
+    {
+      "conflict_id": "cc4c172b9e3bcccaa63e",
+      "isin": "IE0002QTP7B2",
+      "listing_key": "SIX::IQXU",
+      "ticker": "IQXU",
+      "exchange": "SIX",
+      "name": "Invesco Global ex USA Enhanced Equity UCITS ETF Acc",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE0002QTP7B2"
+    },
+    {
+      "conflict_id": "cc4c172b9e3bcccaa63e",
+      "isin": "IE0002QTP7B2",
+      "listing_key": "XETRA::IQGU",
+      "ticker": "IQGU",
+      "exchange": "XETRA",
+      "name": "IM2-IGLEX USEEQ DLA",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE0002QTP7B2"
     },
     {
       "conflict_id": "ac338964f81467df73fb",
@@ -30604,6 +30734,58 @@
       "retained_isin": "IE0004U3TX15"
     },
     {
+      "conflict_id": "fa26c74c4de4bafac29e",
+      "isin": "IE0004VOU3Y2",
+      "listing_key": "LSE::GQWX",
+      "ticker": "GQWX",
+      "exchange": "LSE",
+      "name": "Goldman Sachs Alpha Enhanced World ex USA Equity Active UCITS ETF Class USD (Acc)",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE0004VOU3Y2"
+    },
+    {
+      "conflict_id": "fa26c74c4de4bafac29e",
+      "isin": "IE0004VOU3Y2",
+      "listing_key": "LSE::GSWX",
+      "ticker": "GSWX",
+      "exchange": "LSE",
+      "name": "Goldman Sachs Alpha Enhanced World ex USA Equity Active UCITS ETF Class USD (Acc)",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE0004VOU3Y2"
+    },
+    {
+      "conflict_id": "fa26c74c4de4bafac29e",
+      "isin": "IE0004VOU3Y2",
+      "listing_key": "SIX::GQWX",
+      "ticker": "GQWX",
+      "exchange": "SIX",
+      "name": "Goldman Sachs Alpha Enhanced World ex USA Equity Active UCITS ETF Class USD (Acc)",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE0004VOU3Y2"
+    },
+    {
+      "conflict_id": "fa26c74c4de4bafac29e",
+      "isin": "IE0004VOU3Y2",
+      "listing_key": "XETRA::GQWX",
+      "ticker": "GQWX",
+      "exchange": "XETRA",
+      "name": "GSAENH US EQ.AC EOA",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE0004VOU3Y2"
+    },
+    {
       "conflict_id": "26daddebc40a72357911",
       "isin": "IE00052T92P8",
       "listing_key": "XETRA::MWOI",
@@ -30825,7 +31007,20 @@
       "retained_isin": "IE0007ULOZS8"
     },
     {
-      "conflict_id": "11ba60930e9b03b10e4b",
+      "conflict_id": "a38a513e80394078a7f0",
+      "isin": "IE0007UPSEA3",
+      "listing_key": "LSE::ID26",
+      "ticker": "ID26",
+      "exchange": "LSE",
+      "name": "iShares iBonds Dec 2026 Term USD Corporate UCITS ETF USD (Dist)",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE0007UPSEA3"
+    },
+    {
+      "conflict_id": "a38a513e80394078a7f0",
       "isin": "IE0007UPSEA3",
       "listing_key": "SIX::ID26",
       "ticker": "ID26",
@@ -30838,7 +31033,7 @@
       "retained_isin": "IE0007UPSEA3"
     },
     {
-      "conflict_id": "11ba60930e9b03b10e4b",
+      "conflict_id": "a38a513e80394078a7f0",
       "isin": "IE0007UPSEA3",
       "listing_key": "XETRA::CBU8",
       "ticker": "CBU8",
@@ -31475,7 +31670,7 @@
       "retained_isin": "IE000KHX9DX6"
     },
     {
-      "conflict_id": "88b1636d090414ca6671",
+      "conflict_id": "1f92865957662e9c4fbc",
       "isin": "IE000KXCEXR3",
       "listing_key": "Euronext::S500",
       "ticker": "S500",
@@ -31488,7 +31683,33 @@
       "retained_isin": "IE000KXCEXR3"
     },
     {
-      "conflict_id": "88b1636d090414ca6671",
+      "conflict_id": "1f92865957662e9c4fbc",
+      "isin": "IE000KXCEXR3",
+      "listing_key": "Euronext::U500",
+      "ticker": "U500",
+      "exchange": "Euronext",
+      "name": "Amundi S&P 500 Screened UCITS ETF Acc",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE000KXCEXR3"
+    },
+    {
+      "conflict_id": "1f92865957662e9c4fbc",
+      "isin": "IE000KXCEXR3",
+      "listing_key": "SIX::F500",
+      "ticker": "F500",
+      "exchange": "SIX",
+      "name": "Amundi S&P 500 Screened UCITS ETF Acc",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE000KXCEXR3"
+    },
+    {
+      "conflict_id": "1f92865957662e9c4fbc",
       "isin": "IE000KXCEXR3",
       "listing_key": "XETRA::F500",
       "ticker": "F500",
@@ -31499,6 +31720,71 @@
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
       "evidence_status": "conflicting_official_exact_matches",
       "retained_isin": "IE000KXCEXR3"
+    },
+    {
+      "conflict_id": "f92823a69eb35df9de71",
+      "isin": "IE000KYX7IP4",
+      "listing_key": "Euronext::GLFI",
+      "ticker": "GLFI",
+      "exchange": "Euronext",
+      "name": "Amundi S&P World Financials Screened UCITS ETF Acc",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE000KYX7IP4"
+    },
+    {
+      "conflict_id": "f92823a69eb35df9de71",
+      "isin": "IE000KYX7IP4",
+      "listing_key": "LSE::GLFI",
+      "ticker": "GLFI",
+      "exchange": "LSE",
+      "name": "Amundi S&P Global Financials ESG UCITS ETF DR EUR (A)",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE000KYX7IP4"
+    },
+    {
+      "conflict_id": "f92823a69eb35df9de71",
+      "isin": "IE000KYX7IP4",
+      "listing_key": "SIX::WEL7",
+      "ticker": "WEL7",
+      "exchange": "SIX",
+      "name": "Amundi S&P Global Financials ESG UCITS ETF DR EUR (A)",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE000KYX7IP4"
+    },
+    {
+      "conflict_id": "f92823a69eb35df9de71",
+      "isin": "IE000KYX7IP4",
+      "listing_key": "XETRA::WEL7",
+      "ticker": "WEL7",
+      "exchange": "XETRA",
+      "name": "Amundi S&P World Financials Screened UCITS ETF Acc",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE000KYX7IP4"
+    },
+    {
+      "conflict_id": "f92823a69eb35df9de71",
+      "isin": "IE000KYX7IP4",
+      "listing_key": "XETRA::WELK",
+      "ticker": "WELK",
+      "exchange": "XETRA",
+      "name": "Amundi S&P Global Financials ESG UCITS ETF DR EUR Acc",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE000KYX7IP4"
     },
     {
       "conflict_id": "422b545d412d6e283393",
