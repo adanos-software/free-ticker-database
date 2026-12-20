@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "generated_at": "2026-12-18T21:14:54Z",
-    "rows": 130419,
+    "generated_at": "2026-12-20T17:10:56Z",
+    "rows": 130967,
     "source_files": {
       "tickers_csv": "data/tickers.csv",
       "aliases_csv": "data/aliases.csv"
@@ -9,31 +9,36 @@
   },
   "summary": {
     "status_counts": {
-      "reject": 68792,
-      "accept": 61146,
-      "review": 481
+      "reject": 68761,
+      "accept": 61722,
+      "review": 484
     },
     "detection_policy_counts": {
-      "identifier_only": 68792,
-      "safe_natural_language": 61146,
-      "symbol_alias_only": 481
+      "identifier_only": 68759,
+      "safe_natural_language": 61722,
+      "symbol_alias_only": 483,
+      "blocked": 2,
+      "context_required": 1
     },
     "reason_counts": {
-      "identifier_alias": 68792,
-      "accepted_name_alias": 61146,
+      "identifier_alias": 68759,
+      "accepted_name_alias": 61722,
       "same_as_ticker": 477,
-      "exchange_ticker_alias": 4
+      "exchange_ticker_alias": 6,
+      "generic_fund_or_trust_wrapper": 2,
+      "short_single_word_alias": 1
     },
     "alias_type_status_counts": {
       "exchange_ticker": {
-        "review": 4
+        "review": 6
       },
       "isin": {
-        "reject": 64697
+        "reject": 64664
       },
       "name": {
-        "accept": 61146,
-        "review": 477
+        "accept": 61722,
+        "review": 478,
+        "reject": 2
       },
       "wkn": {
         "reject": 4095
