@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-20T16:17:52Z",
+  "generated_at": "2026-12-20T17:16:39Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
-  "conflict_count": 2052,
-  "decision_rows": 6768,
+  "conflict_count": 2054,
+  "decision_rows": 6777,
   "action_counts": {
-    "kept_listing_keyed_identifier": 1321,
-    "proposed_clear_conflicting_identifier": 1070,
-    "quarantined_unresolved_identifier": 4377
+    "kept_listing_keyed_identifier": 1324,
+    "proposed_clear_conflicting_identifier": 1071,
+    "quarantined_unresolved_identifier": 4382
   },
   "cleared_rows": 0,
-  "proposed_clear_rows": 1070,
-  "quarantined_rows": 4377,
-  "retained_rows": 1321,
+  "proposed_clear_rows": 1071,
+  "quarantined_rows": 4382,
+  "retained_rows": 1324,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
     {
@@ -31072,6 +31072,32 @@
       "retained_isin": "IE000ENYES77"
     },
     {
+      "conflict_id": "5316fdec678e2e1d633f",
+      "isin": "IE000GEHNQU9",
+      "listing_key": "XETRA::MWOC",
+      "ticker": "MWOC",
+      "exchange": "XETRA",
+      "name": "Amundi S&P World Information technology Screened UCITS ETF Dist",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE000GEHNQU9"
+    },
+    {
+      "conflict_id": "5316fdec678e2e1d633f",
+      "isin": "IE000GEHNQU9",
+      "listing_key": "XETRA::WELL",
+      "ticker": "WELL",
+      "exchange": "XETRA",
+      "name": "Amundi S&P Global Information Technology ESG UCITS ETF DR EUR (D)",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE000GEHNQU9"
+    },
+    {
       "conflict_id": "85908be099cba18b400b",
       "isin": "IE000I8KRLL9",
       "listing_key": "AMS::SEMI",
@@ -34543,6 +34569,58 @@
       "retained_isin": "IE00BKX55T58"
     },
     {
+      "conflict_id": "a42c560560aac69f64e7",
+      "isin": "IE00BL643144",
+      "listing_key": "LSE::PIGI",
+      "ticker": "PIGI",
+      "exchange": "LSE",
+      "name": "Digital Infrastructure and Connectivity UCITS ETF - Accumulating GBP",
+      "asset_type": "ETF",
+      "action": "proposed_clear_conflicting_identifier",
+      "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
+      "evidence_status": "official_exact_listing_match",
+      "retained_isin": "IE00BL643144"
+    },
+    {
+      "conflict_id": "a42c560560aac69f64e7",
+      "isin": "IE00BL643144",
+      "listing_key": "LSE::ROE",
+      "ticker": "ROE",
+      "exchange": "LSE",
+      "name": "Goshawk Global Balanced Fund UCITS ETF Accumulating",
+      "asset_type": "ETF",
+      "action": "kept_listing_keyed_identifier",
+      "reason": "One coherent identity family has decisive listing-keyed evidence.",
+      "evidence_status": "official_exact_listing_match",
+      "retained_isin": "IE00BL643144"
+    },
+    {
+      "conflict_id": "a42c560560aac69f64e7",
+      "isin": "IE00BL643144",
+      "listing_key": "LSE::ROES",
+      "ticker": "ROES",
+      "exchange": "LSE",
+      "name": "Goshawk Global Balanced Fund UCITS ETF Accumulating",
+      "asset_type": "ETF",
+      "action": "kept_listing_keyed_identifier",
+      "reason": "One coherent identity family has decisive listing-keyed evidence.",
+      "evidence_status": "official_exact_listing_match",
+      "retained_isin": "IE00BL643144"
+    },
+    {
+      "conflict_id": "a42c560560aac69f64e7",
+      "isin": "IE00BL643144",
+      "listing_key": "XETRA::ROE",
+      "ticker": "ROE",
+      "exchange": "XETRA",
+      "name": "Goshawk Global Balanced Fund UCITS ETF Accumulating",
+      "asset_type": "ETF",
+      "action": "kept_listing_keyed_identifier",
+      "reason": "One coherent identity family has decisive listing-keyed evidence.",
+      "evidence_status": "official_exact_listing_match",
+      "retained_isin": "IE00BL643144"
+    },
+    {
       "conflict_id": "a2fe7557b827a13a2493",
       "isin": "IE00BLNMYC90",
       "listing_key": "LSE::XDEW",
@@ -34842,7 +34920,20 @@
       "retained_isin": "IE00BM67HJ62"
     },
     {
-      "conflict_id": "a84f157c7dcb6630c1ba",
+      "conflict_id": "57c1338a06ca5c5e1fe9",
+      "isin": "IE00BMDKNW35",
+      "listing_key": "Euronext::DAPP",
+      "ticker": "DAPP",
+      "exchange": "Euronext",
+      "name": "VanEck Crypto and Blockchain Innovators UCITS ETF",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE00BMDKNW35"
+    },
+    {
+      "conflict_id": "57c1338a06ca5c5e1fe9",
       "isin": "IE00BMDKNW35",
       "listing_key": "LSE::DAGB",
       "ticker": "DAGB",
@@ -34855,7 +34946,33 @@
       "retained_isin": "IE00BMDKNW35"
     },
     {
-      "conflict_id": "a84f157c7dcb6630c1ba",
+      "conflict_id": "57c1338a06ca5c5e1fe9",
+      "isin": "IE00BMDKNW35",
+      "listing_key": "LSE::DAPP",
+      "ticker": "DAPP",
+      "exchange": "LSE",
+      "name": "VanEck Crypto and Blockchain Innovators UCITS ETF",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE00BMDKNW35"
+    },
+    {
+      "conflict_id": "57c1338a06ca5c5e1fe9",
+      "isin": "IE00BMDKNW35",
+      "listing_key": "SIX::DAPP",
+      "ticker": "DAPP",
+      "exchange": "SIX",
+      "name": "VanEck Crypto and Blockchain Innovators UCITS ETF",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE00BMDKNW35"
+    },
+    {
+      "conflict_id": "57c1338a06ca5c5e1fe9",
       "isin": "IE00BMDKNW35",
       "listing_key": "XETRA::DAVV",
       "ticker": "DAVV",

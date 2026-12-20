@@ -1,9 +1,9 @@
 {
   "global": {
     "official_symbols": 101172,
-    "matched": 71740,
-    "collisions": 11438,
-    "missing": 17994
+    "matched": 71859,
+    "collisions": 11381,
+    "missing": 17932
   },
   "exchanges": [
     {
@@ -1033,8 +1033,8 @@
       "exchange": "Borsa Italiana",
       "official_symbols": 2976,
       "matched": 651,
-      "collisions": 1763,
-      "missing": 562,
+      "collisions": 1768,
+      "missing": 557,
       "collision_examples": [
         {
           "ticker": "1PAS",
@@ -1401,9 +1401,9 @@
     {
       "exchange": "Euronext",
       "official_symbols": 2020,
-      "matched": 1338,
-      "collisions": 409,
-      "missing": 273,
+      "matched": 1357,
+      "collisions": 400,
+      "missing": 263,
       "collision_examples": [
         {
           "ticker": "26TP",
@@ -1908,7 +1908,9 @@
           "name": "PT Aspirasi Hidup Indonesia Tbk",
           "target_exchange": "IDX",
           "existing_exchanges": [
-            "NYSE ARCA"
+            "Euronext",
+            "NYSE ARCA",
+            "SIX"
           ]
         },
         {
@@ -2331,9 +2333,9 @@
     {
       "exchange": "LSE",
       "official_symbols": 11184,
-      "matched": 7106,
-      "collisions": 784,
-      "missing": 3294,
+      "matched": 7192,
+      "collisions": 744,
+      "missing": 3248,
       "collision_examples": [
         {
           "ticker": "0GZJ",
@@ -2574,8 +2576,8 @@
       "exchange": "NASDAQ",
       "official_symbols": 5611,
       "matched": 4601,
-      "collisions": 55,
-      "missing": 955,
+      "collisions": 56,
+      "missing": 954,
       "collision_examples": [
         {
           "ticker": "AMEI",
@@ -3783,7 +3785,8 @@
           "name": "ELECTRIC METALS USA LTD",
           "target_exchange": "OTC",
           "existing_exchanges": [
-            "LSE"
+            "LSE",
+            "XETRA"
           ]
         },
         {
@@ -5296,8 +5299,8 @@
     {
       "exchange": "XETRA",
       "official_symbols": 5589,
-      "matched": 5413,
-      "collisions": 173,
+      "matched": 5427,
+      "collisions": 159,
       "missing": 3,
       "collision_examples": [
         {
