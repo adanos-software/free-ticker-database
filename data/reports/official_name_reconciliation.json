@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-20T15:48:28Z",
+  "generated_at": "2026-12-20T16:25:20Z",
   "policy": "canonical names are changed only by active official evidence matching listing_key, asset_type and the current valid ISIN",
-  "reconciled_rows": 1951,
+  "reconciled_rows": 1954,
   "applied_rows": 0,
-  "proposed_rows": 1951,
+  "proposed_rows": 1954,
   "csv": "data/reports/official_name_reconciliation.csv",
   "rows": [
     {
@@ -19192,6 +19192,21 @@
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
+      "listing_key": "LSE::DEAM",
+      "action": "proposed",
+      "ticker": "DEAM",
+      "exchange": "LSE",
+      "asset_type": "ETF",
+      "isin": "IE00BHJYDV33",
+      "old_name": "Invesco MDAX UCITS ETF",
+      "new_name": "INVESCO MARKETS II PLC INVESCO MDAX UCITS ETF ACC",
+      "source_key": "lse_price_explorer",
+      "reference_scope": "exchange_directory",
+      "source_url": "https://www.londonstockexchange.com/live-markets/market-data-dashboard/price-explorer",
+      "observation_id": "4eb5224e43d806f65d4e819b",
+      "evidence_status": "active_official_exact_listing_isin_name"
+    },
+    {
       "listing_key": "LSE::DH2O",
       "action": "proposed",
       "ticker": "DH2O",
@@ -21397,21 +21412,6 @@
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
-      "listing_key": "LSE::PRFP",
-      "action": "proposed",
-      "ticker": "PRFP",
-      "exchange": "LSE",
-      "asset_type": "ETF",
-      "isin": "IE00BDVJF675",
-      "old_name": "PowerShares Preferred Shares UCITS",
-      "new_name": "INVESCO MARKETS II PLC INVESCO PREFERRED SHARES UCITS ETF DIST",
-      "source_key": "lse_price_explorer",
-      "reference_scope": "exchange_directory",
-      "source_url": "https://www.londonstockexchange.com/live-markets/market-data-dashboard/price-explorer",
-      "observation_id": "1d3bb2e03c65c0d48399cde9",
-      "evidence_status": "active_official_exact_listing_isin_name"
-    },
-    {
       "listing_key": "LSE::PRIS",
       "action": "proposed",
       "ticker": "PRIS",
@@ -23227,6 +23227,36 @@
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
+      "listing_key": "LSE::ZAPG",
+      "action": "proposed",
+      "ticker": "ZAPG",
+      "exchange": "LSE",
+      "asset_type": "ETF",
+      "isin": "IE00070SLDT6",
+      "old_name": "Global X U.S. Electrification UCITS ETF USD Accumulating",
+      "new_name": "GLOBAL X ETFS ICAV GX U.S. ELECTRIFICATION UCITS ETF",
+      "source_key": "lse_price_explorer",
+      "reference_scope": "exchange_directory",
+      "source_url": "https://www.londonstockexchange.com/live-markets/market-data-dashboard/price-explorer",
+      "observation_id": "3f1aa5e81ce31eddabecafab",
+      "evidence_status": "active_official_exact_listing_isin_name"
+    },
+    {
+      "listing_key": "LSE::ZAPP",
+      "action": "proposed",
+      "ticker": "ZAPP",
+      "exchange": "LSE",
+      "asset_type": "ETF",
+      "isin": "IE00070SLDT6",
+      "old_name": "Global X U.S. Electrification UCITS ETF USD Accumulating",
+      "new_name": "GLOBAL X ETFS ICAV GX U.S. ELECTRIFICATION UCITS ETF",
+      "source_key": "lse_price_explorer",
+      "reference_scope": "exchange_directory",
+      "source_url": "https://www.londonstockexchange.com/live-markets/market-data-dashboard/price-explorer",
+      "observation_id": "4cbbad5ca2849b338037740d",
+      "evidence_status": "active_official_exact_listing_isin_name"
+    },
+    {
       "listing_key": "LUSE::DCZM",
       "action": "proposed",
       "ticker": "DCZM",
@@ -24289,6 +24319,21 @@
       "reference_scope": "listed_companies_subset",
       "source_url": "https://www.six-group.com/fqs/ref.csv?select=FundLongName,ValorSymbol,FundReutersTicker,FundBloombergTicker,ValorNumber,ISIN,IssuerLongNameDesc,IssuerNameFull,TradingBaseCurrency,FundCurrency,ManagementFee,ReplicationMethodDesc,ManagementStyleDesc,MarketMakers,ClosingPrice,ClosingPerformance,ClosingDelta,FundUnderlyingDescription,BidVolume,BidPrice,AskVolume,AskPrice,MidSpread,PreviousClosingPrice,MarketDate,MarketTime,OpeningPrice,DailyLowPrice,OnMarketVolume,OffBookVolume,TotalTurnover,TotalTurnoverCHF,ProductLineDesc,AssetClassDesc,UnderlyingGeographicalDesc,LegalStructureCountryDesc,UnderlyingProviderDesc&where=ProductLine=ET*PortalSegment=FU&orderby=FundLongName&page=1&pagesize=99999",
       "observation_id": "59107d066ba8a5a69e6183ad",
+      "evidence_status": "active_official_exact_listing_isin_name"
+    },
+    {
+      "listing_key": "SIX::ZAPP",
+      "action": "proposed",
+      "ticker": "ZAPP",
+      "exchange": "SIX",
+      "asset_type": "ETF",
+      "isin": "IE00070SLDT6",
+      "old_name": "Global X U.S. Electrification UCITS ETF USD Accumulating",
+      "new_name": "GLOBAL X U.S. ELECTRIFICATION UCITS ETF",
+      "source_key": "six_etf_products",
+      "reference_scope": "listed_companies_subset",
+      "source_url": "https://www.six-group.com/fqs/ref.csv?select=FundLongName,ValorSymbol,FundReutersTicker,FundBloombergTicker,ValorNumber,ISIN,IssuerLongNameDesc,IssuerNameFull,TradingBaseCurrency,FundCurrency,ManagementFee,ReplicationMethodDesc,ManagementStyleDesc,MarketMakers,ClosingPrice,ClosingPerformance,ClosingDelta,FundUnderlyingDescription,BidVolume,BidPrice,AskVolume,AskPrice,MidSpread,PreviousClosingPrice,MarketDate,MarketTime,OpeningPrice,DailyLowPrice,OnMarketVolume,OffBookVolume,TotalTurnover,TotalTurnoverCHF,ProductLineDesc,AssetClassDesc,UnderlyingGeographicalDesc,LegalStructureCountryDesc,UnderlyingProviderDesc&where=ProductLine=ET*PortalSegment=FU&orderby=FundLongName&page=1&pagesize=99999",
+      "observation_id": "6524a5323167d6765176fae9",
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
