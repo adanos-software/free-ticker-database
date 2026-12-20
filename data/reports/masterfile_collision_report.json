@@ -1,9 +1,9 @@
 {
   "global": {
     "official_symbols": 101172,
-    "matched": 71231,
-    "collisions": 11637,
-    "missing": 18304
+    "matched": 71350,
+    "collisions": 11580,
+    "missing": 18242
   },
   "exchanges": [
     {
@@ -1036,8 +1036,8 @@
       "exchange": "Borsa Italiana",
       "official_symbols": 2976,
       "matched": 463,
-      "collisions": 1938,
-      "missing": 575,
+      "collisions": 1943,
+      "missing": 570,
       "collision_examples": [
         {
           "ticker": "1PAS",
@@ -1405,9 +1405,9 @@
     {
       "exchange": "Euronext",
       "official_symbols": 2020,
-      "matched": 1337,
-      "collisions": 380,
-      "missing": 303,
+      "matched": 1356,
+      "collisions": 371,
+      "missing": 293,
       "collision_examples": [
         {
           "ticker": "26TP",
@@ -1912,7 +1912,9 @@
           "name": "PT Aspirasi Hidup Indonesia Tbk",
           "target_exchange": "IDX",
           "existing_exchanges": [
-            "NYSE ARCA"
+            "Euronext",
+            "NYSE ARCA",
+            "SIX"
           ]
         },
         {
@@ -2335,9 +2337,9 @@
     {
       "exchange": "LSE",
       "official_symbols": 11184,
-      "matched": 6984,
-      "collisions": 801,
-      "missing": 3399,
+      "matched": 7070,
+      "collisions": 761,
+      "missing": 3353,
       "collision_examples": [
         {
           "ticker": "0GZJ",
@@ -2578,8 +2580,8 @@
       "exchange": "NASDAQ",
       "official_symbols": 5611,
       "matched": 4590,
-      "collisions": 61,
-      "missing": 960,
+      "collisions": 62,
+      "missing": 959,
       "collision_examples": [
         {
           "ticker": "AINF",
@@ -3263,6 +3265,7 @@
           "name": "Climate Global - Climate Resilient REIT Index ETF",
           "target_exchange": "NYSE ARCA",
           "existing_exchanges": [
+            "Euronext",
             "LSE",
             "SIX"
           ]
@@ -3785,7 +3788,8 @@
           "name": "ELECTRIC METALS USA LTD",
           "target_exchange": "OTC",
           "existing_exchanges": [
-            "LSE"
+            "LSE",
+            "XETRA"
           ]
         },
         {
@@ -5298,8 +5302,8 @@
     {
       "exchange": "XETRA",
       "official_symbols": 5589,
-      "matched": 5406,
-      "collisions": 180,
+      "matched": 5420,
+      "collisions": 166,
       "missing": 3,
       "collision_examples": [
         {

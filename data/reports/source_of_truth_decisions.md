@@ -1,6 +1,6 @@
 # Source-of-Truth Decisions
 
-Generated at: `2026-12-20T14:42:42Z`
+Generated at: `2026-12-20T15:08:37Z`
 
 This report converts residual source-gap classes into release-trackable outcomes. It does not fill fields and does not drop rows automatically.
 
@@ -8,7 +8,7 @@ This report converts residual source-gap classes into release-trackable outcomes
 
 | Value | Rows |
 |---|---:|
-| accepted_source_gap | 5132 |
+| accepted_source_gap | 5145 |
 | official_fill_required | 2358 |
 | core_exclusion_candidate | 740 |
 
@@ -17,7 +17,7 @@ This report converts residual source-gap classes into release-trackable outcomes
 | Value | Rows |
 |---|---:|
 | official_reference_unmatched_source_gap | 5416 |
-| official_reference_symbol_collision_gap | 1279 |
+| official_reference_symbol_collision_gap | 1292 |
 | fund_or_trust_identifier_gap | 521 |
 | official_industry_taxonomy_unavailable_gap | 404 |
 | official_identifier_not_exposed_source_gap | 127 |
