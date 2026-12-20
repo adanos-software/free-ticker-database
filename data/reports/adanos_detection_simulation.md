@@ -1,6 +1,6 @@
 # Adanos Detection Simulation
 
-Generated at: `2026-12-20T18:12:00Z`
+Generated at: `2026-12-20T18:41:00Z`
 
 This report smoke-tests natural-language aliases from `data/adanos/ticker_reference.csv` against positive and negative text probes.
 
