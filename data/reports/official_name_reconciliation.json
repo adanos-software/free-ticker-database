@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-20T16:19:50Z",
+  "generated_at": "2026-12-20T17:19:33Z",
   "policy": "canonical names are changed only by active official evidence matching listing_key, asset_type and the current valid ISIN",
-  "reconciled_rows": 1956,
+  "reconciled_rows": 1965,
   "applied_rows": 0,
-  "proposed_rows": 1956,
+  "proposed_rows": 1965,
   "csv": "data/reports/official_name_reconciliation.csv",
   "rows": [
     {
@@ -604,6 +604,21 @@
       "reference_scope": "exchange_directory",
       "source_url": "https://live.euronext.com/en/product_directory/data/etf-all-markets/download?mics=ALXA,ALXB,ALXL,ALXP,ATFX,BGEM,ENXB,ENXL,ETFP,ETLX,EXGM,MERK,MIVX,MLXB,MOTX,MTAA,MTAH,MTCH,SEDX,TNLA,TNLB,VPXB,WOMF,XACD,XAMC,XAMS,XATL,XBRU,XDUB,XESM,XLDN,XLIS,XMLI,XMOT,XMSM,XOAM,XOAS,XOBD,XOSL,XPAR,XPMC",
       "observation_id": "7d97cb8c654962042df5605c",
+      "evidence_status": "active_official_exact_listing_isin_name"
+    },
+    {
+      "listing_key": "Borsa Italiana::XDAX",
+      "action": "proposed",
+      "ticker": "XDAX",
+      "exchange": "Borsa Italiana",
+      "asset_type": "ETF",
+      "isin": "LU0274211480",
+      "old_name": "Xtrackers DAX UCITS ETF 1C",
+      "new_name": "XTRACKERS DAX UCITS ETF",
+      "source_key": "euronext_etfs",
+      "reference_scope": "exchange_directory",
+      "source_url": "https://live.euronext.com/en/product_directory/data/etf-all-markets/download?mics=ALXA,ALXB,ALXL,ALXP,ATFX,BGEM,ENXB,ENXL,ETFP,ETLX,EXGM,MERK,MIVX,MLXB,MOTX,MTAA,MTAH,MTCH,SEDX,TNLA,TNLB,VPXB,WOMF,XACD,XAMC,XAMS,XATL,XBRU,XDUB,XESM,XLDN,XLIS,XMLI,XMOT,XMSM,XOAM,XOAS,XOBD,XOSL,XPAR,XPMC",
+      "observation_id": "5f01a55b90826f31df53ff01",
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
@@ -1519,6 +1534,21 @@
       "reference_scope": "exchange_directory",
       "source_url": "https://live.euronext.com/pd_es/data/stocks/download?mics=dm_all_stock",
       "observation_id": "a89184d1a2fe49b80300020a",
+      "evidence_status": "active_official_exact_listing_isin_name"
+    },
+    {
+      "listing_key": "Euronext::DSD",
+      "action": "proposed",
+      "ticker": "DSD",
+      "exchange": "Euronext",
+      "asset_type": "ETF",
+      "isin": "FR0010869495",
+      "old_name": "Lyxor UCITS Daily ShortDAX x2 C-EUR",
+      "new_name": "Amundi ShortDAX Daily (-2x) Inverse UCITS ETF Acc",
+      "source_key": "euronext_etfs",
+      "reference_scope": "exchange_directory",
+      "source_url": "https://live.euronext.com/en/product_directory/data/etf-all-markets/download?mics=ALXA,ALXB,ALXL,ALXP,ATFX,BGEM,ENXB,ENXL,ETFP,ETLX,EXGM,MERK,MIVX,MLXB,MOTX,MTAA,MTAH,MTCH,SEDX,TNLA,TNLB,VPXB,WOMF,XACD,XAMC,XAMS,XATL,XBRU,XDUB,XESM,XLDN,XLIS,XMLI,XMOT,XMSM,XOAM,XOAS,XOBD,XOSL,XPAR,XPMC",
+      "observation_id": "a0229df143c94023e919632a",
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
@@ -11992,6 +12022,21 @@
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
+      "listing_key": "FSX::SELD",
+      "action": "proposed",
+      "ticker": "SELD",
+      "exchange": "FSX",
+      "asset_type": "ETF",
+      "isin": "LU1812092168",
+      "old_name": "Lyxor Index Fund- Lyxor STOXX Europe Select Dividend 30 UCITS ETF",
+      "new_name": "AIS-AM SE DIV30 ETFD",
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "reference_scope": "exchange_directory",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "observation_id": "7ba6d7acae07dc8b98a5fed9",
+      "evidence_status": "active_official_exact_listing_isin_name"
+    },
+    {
       "listing_key": "FSX::SEO",
       "action": "proposed",
       "ticker": "SEO",
@@ -20092,6 +20137,36 @@
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
+      "listing_key": "LSE::GGRP",
+      "action": "proposed",
+      "ticker": "GGRP",
+      "exchange": "LSE",
+      "asset_type": "ETF",
+      "isin": "IE00BZ56RN96",
+      "old_name": "WisdomTree Global Quality Dividend Growth UCITS ETF - USD",
+      "new_name": "WISDOMTREE ISSUER ICAV WT GLOBAL QD GROWTH UCITS ETF - USD",
+      "source_key": "lse_price_explorer",
+      "reference_scope": "exchange_directory",
+      "source_url": "https://www.londonstockexchange.com/live-markets/market-data-dashboard/price-explorer",
+      "observation_id": "cfdb0d42bfb8085e7c391514",
+      "evidence_status": "active_official_exact_listing_isin_name"
+    },
+    {
+      "listing_key": "LSE::GGRW",
+      "action": "proposed",
+      "ticker": "GGRW",
+      "exchange": "LSE",
+      "asset_type": "ETF",
+      "isin": "IE00BZ56RN96",
+      "old_name": "WisdomTree Global Quality Dividend Growth UCITS ETF - USD",
+      "new_name": "WISDOMTREE ISSUER ICAV WT GLOBAL QD GROWTH UCITS ETF - USD",
+      "source_key": "lse_price_explorer",
+      "reference_scope": "exchange_directory",
+      "source_url": "https://www.londonstockexchange.com/live-markets/market-data-dashboard/price-explorer",
+      "observation_id": "19f5a9e0509d3cbdd95f1db9",
+      "evidence_status": "active_official_exact_listing_isin_name"
+    },
+    {
       "listing_key": "LSE::GHYG",
       "action": "proposed",
       "ticker": "GHYG",
@@ -20182,21 +20257,6 @@
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
-      "listing_key": "LSE::GLAG",
-      "action": "proposed",
-      "ticker": "GLAG",
-      "exchange": "LSE",
-      "asset_type": "ETF",
-      "isin": "IE00B43QJJ40",
-      "old_name": "SPDR Bloomberg Barclays Global Aggregate Bond UCITS USD unhedged",
-      "new_name": "SSGA SPDR ETFS EUROPE I PLC SS SPDR BLOOM GLOBAL AGG UCITS ETF",
-      "source_key": "lse_price_explorer",
-      "reference_scope": "exchange_directory",
-      "source_url": "https://www.londonstockexchange.com/live-markets/market-data-dashboard/price-explorer",
-      "observation_id": "1d7680daf059ffab15dd6ca8",
-      "evidence_status": "active_official_exact_listing_isin_name"
-    },
-    {
       "listing_key": "LSE::GLAU",
       "action": "proposed",
       "ticker": "GLAU",
@@ -20209,21 +20269,6 @@
       "reference_scope": "exchange_directory",
       "source_url": "https://www.londonstockexchange.com/live-markets/market-data-dashboard/price-explorer",
       "observation_id": "15b568c671b4b90191eac765",
-      "evidence_status": "active_official_exact_listing_isin_name"
-    },
-    {
-      "listing_key": "LSE::GLBL",
-      "action": "proposed",
-      "ticker": "GLBL",
-      "exchange": "LSE",
-      "asset_type": "ETF",
-      "isin": "IE00B43QJJ40",
-      "old_name": "SPDR Bloomberg Barclays Global Aggregate Bond UCITS USD unhedged",
-      "new_name": "SSGA SPDR ETFS EUROPE I PLC SS SPDR BLOOM GLOBAL AGG UCITS ETF",
-      "source_key": "lse_price_explorer",
-      "reference_scope": "exchange_directory",
-      "source_url": "https://www.londonstockexchange.com/live-markets/market-data-dashboard/price-explorer",
-      "observation_id": "a197cd4b2a451c2a49cce606",
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
@@ -20389,21 +20434,6 @@
       "reference_scope": "exchange_directory",
       "source_url": "https://www.londonstockexchange.com/live-markets/market-data-dashboard/price-explorer",
       "observation_id": "abbac85457911bb4e046481a",
-      "evidence_status": "active_official_exact_listing_isin_name"
-    },
-    {
-      "listing_key": "LSE::HGVU",
-      "action": "proposed",
-      "ticker": "HGVU",
-      "exchange": "LSE",
-      "asset_type": "ETF",
-      "isin": "IE0006NCFSW9",
-      "old_name": "HSBC Global Government Bond UCITS ETF C USD Hedged",
-      "new_name": "HSBC GLOBAL FUNDS ICAV HSBC ICAV GLOBAL GOV BOND ETF ETFCH",
-      "source_key": "lse_price_explorer",
-      "reference_scope": "exchange_directory",
-      "source_url": "https://www.londonstockexchange.com/live-markets/market-data-dashboard/price-explorer",
-      "observation_id": "5ad516da89b519793e3ab0b2",
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
@@ -21187,21 +21217,6 @@
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
-      "listing_key": "LSE::LUSC",
-      "action": "proposed",
-      "ticker": "LUSC",
-      "exchange": "LSE",
-      "asset_type": "ETF",
-      "isin": "IE00BZ0G8860",
-      "old_name": "SPDR Barclays 10+ U.S. Corporate Bond UCITS",
-      "new_name": "SSGA SPDR ETFS EUROPE I PLC SS SPDR BLOOM 10+ US CORP BD UCITS ETF",
-      "source_key": "lse_price_explorer",
-      "reference_scope": "exchange_directory",
-      "source_url": "https://www.londonstockexchange.com/live-markets/market-data-dashboard/price-explorer",
-      "observation_id": "32dad87849354e130aca54df",
-      "evidence_status": "active_official_exact_listing_isin_name"
-    },
-    {
       "listing_key": "LSE::LUTR",
       "action": "proposed",
       "ticker": "LUTR",
@@ -21457,6 +21472,21 @@
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
+      "listing_key": "LSE::PRIP",
+      "action": "proposed",
+      "ticker": "PRIP",
+      "exchange": "LSE",
+      "asset_type": "ETF",
+      "isin": "LU2037749152",
+      "old_name": "Amundi Index Solutions - Amundi Prime US Corporates UCITS ETF DR GBP",
+      "new_name": "AMUNDI INDEX SOLUTIONS AMUNDI CORE USD CORPORATE BOND ETF DIST",
+      "source_key": "lse_price_explorer",
+      "reference_scope": "exchange_directory",
+      "source_url": "https://www.londonstockexchange.com/live-markets/market-data-dashboard/price-explorer",
+      "observation_id": "0736d760e5955de1d8562b19",
+      "evidence_status": "active_official_exact_listing_isin_name"
+    },
+    {
       "listing_key": "LSE::PRIS",
       "action": "proposed",
       "ticker": "PRIS",
@@ -21484,6 +21514,21 @@
       "reference_scope": "exchange_directory",
       "source_url": "https://www.londonstockexchange.com/live-markets/market-data-dashboard/price-explorer",
       "observation_id": "1374ce93c6ceb7e2f9c1d720",
+      "evidence_status": "active_official_exact_listing_isin_name"
+    },
+    {
+      "listing_key": "LSE::PRUC",
+      "action": "proposed",
+      "ticker": "PRUC",
+      "exchange": "LSE",
+      "asset_type": "ETF",
+      "isin": "LU2037749152",
+      "old_name": "Amundi Index Solutions - Amundi Prime US Corporates UCITS ETF DR USD",
+      "new_name": "AMUNDI INDEX SOLUTIONS AMUNDI CORE USD CORPORATE BOND ETF DIST",
+      "source_key": "lse_price_explorer",
+      "reference_scope": "exchange_directory",
+      "source_url": "https://www.londonstockexchange.com/live-markets/market-data-dashboard/price-explorer",
+      "observation_id": "a8dd17f44ab57c59c9d03297",
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
@@ -21574,6 +21619,36 @@
       "reference_scope": "exchange_directory",
       "source_url": "https://www.londonstockexchange.com/live-markets/market-data-dashboard/price-explorer",
       "observation_id": "9b6ad2fa934f2ed4a17abdef",
+      "evidence_status": "active_official_exact_listing_isin_name"
+    },
+    {
+      "listing_key": "LSE::RIEG",
+      "action": "proposed",
+      "ticker": "RIEG",
+      "exchange": "LSE",
+      "asset_type": "ETF",
+      "isin": "IE00BKLTRN76",
+      "old_name": "L&G Europe ESG Exclusions Paris Aligned UCITS ETF Share Class EUR Accumulating GBP",
+      "new_name": "LEGAL & GENERAL UCITS ETF PLC LG MSCI EUROPE SELECT UCITS ETF",
+      "source_key": "lse_price_explorer",
+      "reference_scope": "exchange_directory",
+      "source_url": "https://www.londonstockexchange.com/live-markets/market-data-dashboard/price-explorer",
+      "observation_id": "286224034495d39941a47ed4",
+      "evidence_status": "active_official_exact_listing_isin_name"
+    },
+    {
+      "listing_key": "LSE::RIEU",
+      "action": "proposed",
+      "ticker": "RIEU",
+      "exchange": "LSE",
+      "asset_type": "ETF",
+      "isin": "IE00BKLTRN76",
+      "old_name": "L&G Europe ESG Exclusions Paris Aligned UCITS ETF Share Class EUR Accumulating",
+      "new_name": "LEGAL & GENERAL UCITS ETF PLC LG MSCI EUROPE SELECT UCITS ETF",
+      "source_key": "lse_price_explorer",
+      "reference_scope": "exchange_directory",
+      "source_url": "https://www.londonstockexchange.com/live-markets/market-data-dashboard/price-explorer",
+      "observation_id": "4c1c3d350c38c4ca5c552b4f",
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
@@ -22747,6 +22822,51 @@
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
+      "listing_key": "LSE::V3MA",
+      "action": "proposed",
+      "ticker": "V3MA",
+      "exchange": "LSE",
+      "asset_type": "ETF",
+      "isin": "IE000KPJJWM6",
+      "old_name": "Vanguard ESG Emerging Markets All Cap UCITS ETF (USD) Accumulating",
+      "new_name": "VANGUARD FUNDS PLC VGI ESG EM ALL CAP ETF (USD) ACC",
+      "source_key": "lse_price_explorer",
+      "reference_scope": "exchange_directory",
+      "source_url": "https://www.londonstockexchange.com/live-markets/market-data-dashboard/price-explorer",
+      "observation_id": "b1b870a5e16e7f3a7a915959",
+      "evidence_status": "active_official_exact_listing_isin_name"
+    },
+    {
+      "listing_key": "LSE::V3MB",
+      "action": "proposed",
+      "ticker": "V3MB",
+      "exchange": "LSE",
+      "asset_type": "ETF",
+      "isin": "IE000KPJJWM6",
+      "old_name": "Vanguard ESG Emerging Markets All Cap UCITS ETF USD Acc GBP",
+      "new_name": "VANGUARD FUNDS PLC VGI ESG EM ALL CAP ETF (USD) ACC",
+      "source_key": "lse_price_explorer",
+      "reference_scope": "exchange_directory",
+      "source_url": "https://www.londonstockexchange.com/live-markets/market-data-dashboard/price-explorer",
+      "observation_id": "d58b50e81c4992674345a33c",
+      "evidence_status": "active_official_exact_listing_isin_name"
+    },
+    {
+      "listing_key": "LSE::V3MM",
+      "action": "proposed",
+      "ticker": "V3MM",
+      "exchange": "LSE",
+      "asset_type": "ETF",
+      "isin": "IE0001VXZTV7",
+      "old_name": "Vanguard ESG Emerging Markets All Cap UCITS ETF USD Inc GBP",
+      "new_name": "VANGUARD FUNDS PLC VGI ESG EM ALL CAP ETF (USD) DIST",
+      "source_key": "lse_price_explorer",
+      "reference_scope": "exchange_directory",
+      "source_url": "https://www.londonstockexchange.com/live-markets/market-data-dashboard/price-explorer",
+      "observation_id": "5b8d67d23d8b8f767248f8c3",
+      "evidence_status": "active_official_exact_listing_isin_name"
+    },
+    {
       "listing_key": "LSE::VAGP",
       "action": "proposed",
       "ticker": "VAGP",
@@ -22804,6 +22924,21 @@
       "reference_scope": "exchange_directory",
       "source_url": "https://www.londonstockexchange.com/live-markets/market-data-dashboard/price-explorer",
       "observation_id": "353068bf66dbbd80d10c4e62",
+      "evidence_status": "active_official_exact_listing_isin_name"
+    },
+    {
+      "listing_key": "LSE::VDST",
+      "action": "proposed",
+      "ticker": "VDST",
+      "exchange": "LSE",
+      "asset_type": "ETF",
+      "isin": "IE00BLRPPV00",
+      "old_name": "Vanguard U.S. Treasury 0-1 Year Bond UCITS ETF USD Accumulating",
+      "new_name": "VANGUARD FUNDS PLC VANGUARD U.S. TSY 0-1 YR BOND UCITS ETF",
+      "source_key": "lse_price_explorer",
+      "reference_scope": "exchange_directory",
+      "source_url": "https://www.londonstockexchange.com/live-markets/market-data-dashboard/price-explorer",
+      "observation_id": "7af5a0d309b8beeeaa1615e7",
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
@@ -23164,36 +23299,6 @@
       "reference_scope": "exchange_directory",
       "source_url": "https://www.londonstockexchange.com/live-markets/market-data-dashboard/price-explorer",
       "observation_id": "0e46bc4fec4d420574790fd3",
-      "evidence_status": "active_official_exact_listing_isin_name"
-    },
-    {
-      "listing_key": "LSE::XDNS",
-      "action": "proposed",
-      "ticker": "XDNS",
-      "exchange": "LSE",
-      "asset_type": "ETF",
-      "isin": "IE00BPVLQD13",
-      "old_name": "Xtrackers MSCI Japan ESG Screened UCITS ETF 1D",
-      "new_name": "XTRACKERS (IE) PLC X JPX NIKKEI 400",
-      "source_key": "lse_price_explorer",
-      "reference_scope": "exchange_directory",
-      "source_url": "https://www.londonstockexchange.com/live-markets/market-data-dashboard/price-explorer",
-      "observation_id": "72e53e61333941b69511da8a",
-      "evidence_status": "active_official_exact_listing_isin_name"
-    },
-    {
-      "listing_key": "LSE::XDNY",
-      "action": "proposed",
-      "ticker": "XDNY",
-      "exchange": "LSE",
-      "asset_type": "ETF",
-      "isin": "IE00BPVLQD13",
-      "old_name": "Xtrackers MSCI Japan ESG Screened UCITS ETF 1D",
-      "new_name": "XTRACKERS (IE) PLC X JPX NIKKEI 400",
-      "source_key": "lse_price_explorer",
-      "reference_scope": "exchange_directory",
-      "source_url": "https://www.londonstockexchange.com/live-markets/market-data-dashboard/price-explorer",
-      "observation_id": "1f48e478c56568971f334b3b",
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
@@ -27967,6 +28072,21 @@
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
+      "listing_key": "XETRA::LYQL",
+      "action": "proposed",
+      "ticker": "LYQL",
+      "exchange": "XETRA",
+      "asset_type": "ETF",
+      "isin": "FR0010869495",
+      "old_name": "LYXOR DAILY SHORTDAX X2 UCITS ETF",
+      "new_name": "Amundi ShortDAX Daily (-2x) Inverse UCITS ETF Acc",
+      "source_key": "deutsche_boerse_etfs_etps",
+      "reference_scope": "listed_companies_subset",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/1553442/2936716b8f6c2d7a0bb85337485bdcdb/data/Master_DataSheet_Download.xls",
+      "observation_id": "4dabcb5a1d0a575252be2d6c",
+      "evidence_status": "active_official_exact_listing_isin_name"
+    },
+    {
       "listing_key": "XETRA::LYY8",
       "action": "proposed",
       "ticker": "LYY8",
@@ -29044,6 +29164,21 @@
       "reference_scope": "listed_companies_subset",
       "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/1553442/2936716b8f6c2d7a0bb85337485bdcdb/data/Master_DataSheet_Download.xls",
       "observation_id": "eee6a873c7d20c35db2504a0",
+      "evidence_status": "active_official_exact_listing_isin_name"
+    },
+    {
+      "listing_key": "XETRA::WTD9",
+      "action": "proposed",
+      "ticker": "WTD9",
+      "exchange": "XETRA",
+      "asset_type": "ETF",
+      "isin": "IE00BD6RZT93",
+      "old_name": "WisdomTree Issuer ICAV - WisdomTree US Equity Income UCITS ETF",
+      "new_name": "WisdomTree US High Dividend UCITS ETF - Acc",
+      "source_key": "deutsche_boerse_etfs_etps",
+      "reference_scope": "listed_companies_subset",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/1553442/2936716b8f6c2d7a0bb85337485bdcdb/data/Master_DataSheet_Download.xls",
+      "observation_id": "53a5789ab920debdb7e76535",
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {

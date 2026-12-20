@@ -1,9 +1,9 @@
 {
   "global": {
     "official_symbols": 101172,
-    "matched": 71729,
-    "collisions": 11376,
-    "missing": 18067
+    "matched": 71919,
+    "collisions": 11212,
+    "missing": 18041
   },
   "exchanges": [
     {
@@ -1032,9 +1032,9 @@
     {
       "exchange": "Borsa Italiana",
       "official_symbols": 2976,
-      "matched": 651,
-      "collisions": 1767,
-      "missing": 558,
+      "matched": 841,
+      "collisions": 1601,
+      "missing": 534,
       "collision_examples": [
         {
           "ticker": "1PAS",
@@ -1121,11 +1121,6 @@
       ],
       "missing_examples": [
         {
-          "ticker": "100EUA",
-          "name": "UBS FTSE 100 UCITS ETF GBP dis",
-          "exchange": "Borsa Italiana"
-        },
-        {
           "ticker": "1PUT",
           "name": "WisdomTree 1-Day Equity Put Premium",
           "exchange": "Borsa Italiana"
@@ -1168,6 +1163,11 @@
         {
           "ticker": "3LAP",
           "name": "GRANITESHARES 3X LONG APPLE ETP",
+          "exchange": "Borsa Italiana"
+        },
+        {
+          "ticker": "3LCO",
+          "name": "GRANITESHARES 3X LONG COINBASE DAILY ETP",
           "exchange": "Borsa Italiana"
         }
       ]
@@ -2334,8 +2334,8 @@
       "exchange": "LSE",
       "official_symbols": 11184,
       "matched": 7070,
-      "collisions": 762,
-      "missing": 3352,
+      "collisions": 763,
+      "missing": 3351,
       "collision_examples": [
         {
           "ticker": "0GZJ",
@@ -2576,8 +2576,8 @@
       "exchange": "NASDAQ",
       "official_symbols": 5611,
       "matched": 4601,
-      "collisions": 56,
-      "missing": 954,
+      "collisions": 57,
+      "missing": 953,
       "collision_examples": [
         {
           "ticker": "AMEI",
@@ -3785,6 +3785,7 @@
           "name": "ELECTRIC METALS USA LTD",
           "target_exchange": "OTC",
           "existing_exchanges": [
+            "Borsa Italiana",
             "LSE",
             "XETRA"
           ]
