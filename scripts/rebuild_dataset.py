@@ -531,10 +531,12 @@ TRUSTED_NON_LEXICAL_ALIASES: dict[str, set[str]] = {
     },
     "nextcure": {"avere therapeutics"},
     "nxtc": {"avere therapeutics"},
+    "calisa acquisition": {"goodvision ai holding"},
+    "alis": {"goodvision ai holding"},
     "banque cantonale du valais": {"walliser kantonalbank"},
     "clup": {"savvylong geared crude oil"},
 }
-REVIEWED_HISTORICAL_SYMBOL_ALIASES = {"alba", "clup", "nxtc", "splg", "tir"}
+REVIEWED_HISTORICAL_SYMBOL_ALIASES = {"alba", "alis", "clup", "nxtc", "splg", "tir"}
 ISIN_PREFIX_COUNTRIES = {
     "AI": "Anguilla",
     "AT": "Austria",
