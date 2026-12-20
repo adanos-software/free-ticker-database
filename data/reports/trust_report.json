@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-20T19:16:27Z",
+    "generated_at": "2026-12-20T19:34:24Z",
     "source_files": {
       "listings_csv": "data/listings.csv",
       "instrument_scopes_csv": "data/instrument_scopes.csv",
@@ -27,30 +27,30 @@
   ],
   "universe": {
     "name": "instrument_scope=core",
-    "rows": 64469,
-    "joined_listings": 64469,
-    "scope_rows": 64469
+    "rows": 64470,
+    "joined_listings": 64470,
+    "scope_rows": 64470
   },
   "completeness": {
     "isin": {
-      "n": 64469,
-      "filled": 63651,
+      "n": 64470,
+      "filled": 63652,
       "missing": 818,
       "pct": 98.73,
       "fills_needed_for_99": 174,
       "pass": false
     },
     "country": {
-      "n": 64469,
-      "filled": 64428,
+      "n": 64470,
+      "filled": 64429,
       "missing": 41,
       "pct": 99.94,
       "fills_needed_for_99": 0,
       "pass": true
     },
     "taxonomy": {
-      "n": 64469,
-      "filled": 63788,
+      "n": 64470,
+      "filled": 63789,
       "missing": 681,
       "pct": 98.94,
       "fills_needed_for_99": 37,
@@ -96,14 +96,14 @@
   "identity": {
     "official_isin_mismatch": 23,
     "official_name_mismatch": 13,
-    "open_collision_groups": 18,
-    "quarantine_unresolved": 1205,
+    "open_collision_groups": 20,
+    "quarantine_unresolved": 1213,
     "quarantine_proposed_clear": 287,
     "quarantine_kept": 539
   },
   "entry_quality_status": {
-    "pass": 60727,
-    "source_gap": 3693,
+    "pass": 60729,
+    "source_gap": 3692,
     "warn": 37,
     "notice": 12
   },
@@ -115,7 +115,7 @@
         "official_isin_mismatch": 23,
         "official_isin_mismatch_unexpected": 0,
         "official_isin_mismatch_reviewed_holds": 23,
-        "open_collision_groups": 18,
+        "open_collision_groups": 20,
         "sample_mismatch": [],
         "sample_collision_isins": [
           "GB00BNGDN821",
@@ -123,11 +123,11 @@
           "AU000000CRB1",
           "CA41752L1076",
           "CA5910881096",
+          "IE00076HZIP3",
           "DE000A40ZVU2",
           "US5049221055",
           "AN8068571086",
-          "SG1T75931496",
-          "GRS298343005"
+          "SG1T75931496"
         ]
       }
     },
@@ -135,8 +135,8 @@
       "name": "core_isin_coverage_99",
       "status": "fail",
       "details": {
-        "n": 64469,
-        "filled": 63651,
+        "n": 64470,
+        "filled": 63652,
         "missing": 818,
         "pct": 98.73,
         "fills_needed_for_99": 174,
@@ -147,8 +147,8 @@
       "name": "core_taxonomy_coverage_99",
       "status": "fail",
       "details": {
-        "n": 64469,
-        "filled": 63788,
+        "n": 64470,
+        "filled": 63789,
         "missing": 681,
         "pct": 98.94,
         "fills_needed_for_99": 37,
@@ -159,8 +159,8 @@
       "name": "core_country_coverage_99",
       "status": "pass",
       "details": {
-        "n": 64469,
-        "filled": 64428,
+        "n": 64470,
+        "filled": 64429,
         "missing": 41,
         "pct": 99.94,
         "fills_needed_for_99": 0,
@@ -191,7 +191,7 @@
       "status": "fail",
       "details": {
         "status": "blocked_wrong_denominator",
-        "collision_adjusted_recall_pct": 79.88,
+        "collision_adjusted_recall_pct": 80.0,
         "reason": "Official recall still uses all-tradable directories, not common-stock+ETF."
       }
     },
