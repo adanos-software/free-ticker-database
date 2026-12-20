@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-20T14:24:16Z",
+    "generated_at": "2026-12-20T14:56:49Z",
     "source_files": {
       "tickers_csv": "data/tickers.csv",
       "listings_csv": "data/listings.csv",
@@ -23,10 +23,10 @@
   },
   "passed": true,
   "summary": {
-    "ticker_rows": 66222,
-    "listing_rows": 98960,
-    "adanos_reference_rows": 66222,
-    "entry_quality_rows": 98960,
+    "ticker_rows": 66188,
+    "listing_rows": 98915,
+    "adanos_reference_rows": 66188,
+    "entry_quality_rows": 98915,
     "error_gates": 88,
     "failed_error_gates": 0,
     "info_gates": 5
@@ -554,7 +554,7 @@
       "name": "expected_missing_primary_isin",
       "severity": "info",
       "passed": true,
-      "actual": 840,
+      "actual": 839,
       "limit": null
     },
     {
@@ -568,14 +568,14 @@
       "name": "missing_etf_category",
       "severity": "info",
       "passed": true,
-      "actual": 151,
+      "actual": 150,
       "limit": null
     },
     {
       "name": "source_gap_rows",
       "severity": "info",
       "passed": true,
-      "actual": 11115,
+      "actual": 11075,
       "limit": null
     },
     {
