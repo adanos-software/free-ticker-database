@@ -1,6 +1,6 @@
 # ISIN Identity Collision Review Queue
 
-Generated: `2026-12-20T15:49:08Z`
+Generated: `2026-12-20T16:35:12Z`
 
 Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by distinct issuer names (a provable anomaly) and applies no ISIN, country, or name change without official listing-keyed evidence.
 
@@ -9,10 +9,10 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 | Metric | Value |
 | --- | ---: |
 | Collision groups | 114 |
-| Listings involved | 338 |
+| Listings involved | 339 |
 | Ticker-collision groups | 26 |
-| Open groups | 18 |
-| Closed same-issuer reviewed | 96 |
+| Open groups | 19 |
+| Closed same-issuer reviewed | 95 |
 | Direct identifier apply allowed rows | 0 |
 
 ## Decision Candidates
@@ -61,6 +61,7 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 | AU000000CRB1 | Australia | 2 | CRB | Carbine Resources Ltd \| Lyxor Commodities Refinitiv/CoreCommodity CRB TR UCITS ETF - Acc-EUR |
 | CA41752L1076 | Canada | 2 | HBIE | Hai Jia International Limited Company \| Harvest Balanced Income & Growth Enhanced ETF Class A |
 | CA5910881096 | Canada | 2 | MERG | Merger Mines Corporation \| Metal Energy Corp |
+| IE00BX7RRJ27 | Ireland | 6 | - | UBS (Irl) ETF plc - Factor MSCI USA Quality UCITS ETF (USD) A-dis \| UBSETF MS US QLUSDd |
 | DE000A40ZVU2 | Germany | 5 | - | UMT UTD MOB.TECHN.AG \| WAYDEAR AG |
 | US5049221055 | United States | 5 | - | Labcorp Holdings Inc. \| Laboratory Corp. of America Holdings |
 | AN8068571086 | unknown | 4 | - | SLB Limited Common Shares \| Schlumberger Limited |

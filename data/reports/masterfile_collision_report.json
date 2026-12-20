@@ -1,9 +1,9 @@
 {
   "global": {
     "official_symbols": 101172,
-    "matched": 71422,
-    "collisions": 11608,
-    "missing": 18142
+    "matched": 71612,
+    "collisions": 11446,
+    "missing": 18114
   },
   "exchanges": [
     {
@@ -1032,9 +1032,9 @@
     {
       "exchange": "Borsa Italiana",
       "official_symbols": 2976,
-      "matched": 463,
-      "collisions": 1938,
-      "missing": 575,
+      "matched": 653,
+      "collisions": 1772,
+      "missing": 551,
       "collision_examples": [
         {
           "ticker": "1PAS",
@@ -1059,14 +1059,6 @@
           "existing_exchanges": [
             "Euronext",
             "XETRA"
-          ]
-        },
-        {
-          "ticker": "29GA",
-          "name": "iShares iBonds Dec 29 \u20ac Corp UCITS ETF A",
-          "target_exchange": "Borsa Italiana",
-          "existing_exchanges": [
-            "SIX"
           ]
         },
         {
@@ -1117,6 +1109,15 @@
           "target_exchange": "Borsa Italiana",
           "existing_exchanges": [
             "LSE"
+          ]
+        },
+        {
+          "ticker": "30IG",
+          "name": "iShares iBonds Dec 30 EUR Corp UCITS ETF",
+          "target_exchange": "Borsa Italiana",
+          "existing_exchanges": [
+            "Euronext",
+            "XETRA"
           ]
         }
       ],
@@ -1403,8 +1404,8 @@
       "exchange": "Euronext",
       "official_symbols": 2020,
       "matched": 1337,
-      "collisions": 380,
-      "missing": 303,
+      "collisions": 383,
+      "missing": 300,
       "collision_examples": [
         {
           "ticker": "26TP",
@@ -2333,8 +2334,8 @@
       "exchange": "LSE",
       "official_symbols": 11184,
       "matched": 6984,
-      "collisions": 801,
-      "missing": 3399,
+      "collisions": 802,
+      "missing": 3398,
       "collision_examples": [
         {
           "ticker": "0GZJ",
@@ -2633,6 +2634,7 @@
           "existing_exchanges": [
             "AMS",
             "ATHEX",
+            "Borsa Italiana",
             "LSE",
             "SIX"
           ]
@@ -3245,6 +3247,7 @@
           "name": "ProShares S&P 500 Buyback Aristocrats ETF",
           "target_exchange": "NYSE ARCA",
           "existing_exchanges": [
+            "Borsa Italiana",
             "LSE",
             "SIX"
           ]

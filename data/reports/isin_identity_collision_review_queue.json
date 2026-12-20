@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-20T15:49:08Z",
+    "generated_at": "2026-12-20T16:35:12Z",
     "policy": "ISIN identity collisions are reported for review only. No ISIN, country, name, or scope change is authorized without official listing-keyed evidence.",
     "source_files": {
       "listings_csv": "data/listings.csv",
@@ -1314,6 +1314,80 @@
     {
       "_members": [
         {
+          "asset_type": "ETF",
+          "country": "Ireland",
+          "country_code": "IE",
+          "exchange": "AMS",
+          "listing_key": "AMS::UBUT",
+          "name": "UBS Factor MSCI USA Quality Screened UCITS ETF USD dis",
+          "ticker": "UBUT"
+        },
+        {
+          "asset_type": "ETF",
+          "country": "Ireland",
+          "country_code": "IE",
+          "exchange": "Borsa Italiana",
+          "listing_key": "Borsa Italiana::UQLTD",
+          "name": "UBS Factor MSCI USA Quality Screened UCITS ETF USD dis",
+          "ticker": "UQLTD"
+        },
+        {
+          "asset_type": "ETF",
+          "country": "Ireland",
+          "country_code": "IE",
+          "exchange": "FSX",
+          "listing_key": "FSX::UBUT",
+          "name": "UBS (Irl) ETF plc - Factor MSCI USA Quality UCITS ETF (USD) A-dis",
+          "ticker": "UBUT"
+        },
+        {
+          "asset_type": "ETF",
+          "country": "Ireland",
+          "country_code": "IE",
+          "exchange": "LSE",
+          "listing_key": "LSE::UC99",
+          "name": "UBS (Irl) ETF plc - Factor MSCI USA Quality UCITS ETF (USD) A-dis",
+          "ticker": "UC99"
+        },
+        {
+          "asset_type": "ETF",
+          "country": "Ireland",
+          "country_code": "IE",
+          "exchange": "SIX",
+          "listing_key": "SIX::UQLTD-USD",
+          "name": "UBSETF MS US QLUSDd",
+          "ticker": "UQLTD-USD"
+        },
+        {
+          "asset_type": "ETF",
+          "country": "Ireland",
+          "country_code": "IE",
+          "exchange": "XETRA",
+          "listing_key": "XETRA::UBUT",
+          "name": "UBS (Irl) ETF plc - Factor MSCI USA Quality UCITS ETF (USD) A-dis",
+          "ticker": "UBUT"
+        }
+      ],
+      "closure_status": "open_needs_official_identifier_evidence",
+      "cluster_count": "2",
+      "collision_signals": "name_clusters_disjoint;registered_country_known",
+      "decision_candidate": "isin_shared_by_distinct_issuers",
+      "isin": "IE00BX7RRJ27",
+      "isin_valid": "true",
+      "listing_count": "6",
+      "listing_keys": "AMS::UBUT|Borsa Italiana::UQLTD|FSX::UBUT|LSE::UC99|SIX::UQLTD-USD|XETRA::UBUT",
+      "member_exchanges": "AMS | Borsa Italiana | FSX | LSE | SIX | XETRA",
+      "member_names": "UBS (Irl) ETF plc - Factor MSCI USA Quality UCITS ETF (USD) A-dis | UBSETF MS US QLUSDd",
+      "member_tickers": "UBUT | UC99 | UQLTD | UQLTD-USD",
+      "recommended_next_source": "Official national numbering agency (ISIN registry) or issuer/exchange security master keyed to the exact listing_key.",
+      "registered_country": "Ireland",
+      "review_gate": "Do not change, blank, or reassign any ISIN, country, or name until official listing-keyed identifier evidence (national numbering agency / issuer / exchange security master) confirms which listing holds the ISIN.",
+      "review_queue": "manual_isin_identity_review",
+      "shared_tickers": ""
+    },
+    {
+      "_members": [
+        {
           "asset_type": "Stock",
           "country": "Bermuda",
           "country_code": "BM",
@@ -1502,71 +1576,6 @@
       "member_tickers": "UMD | WAI",
       "recommended_next_source": "Official national numbering agency (ISIN registry) or issuer/exchange security master keyed to the exact listing_key.",
       "registered_country": "Germany",
-      "review_gate": "Do not change, blank, or reassign any ISIN, country, or name until official listing-keyed identifier evidence (national numbering agency / issuer / exchange security master) confirms which listing holds the ISIN.",
-      "review_queue": "manual_isin_identity_review",
-      "shared_tickers": ""
-    },
-    {
-      "_members": [
-        {
-          "asset_type": "ETF",
-          "country": "Ireland",
-          "country_code": "IE",
-          "exchange": "AMS",
-          "listing_key": "AMS::UBUT",
-          "name": "UBS Factor MSCI USA Quality Screened UCITS ETF USD dis",
-          "ticker": "UBUT"
-        },
-        {
-          "asset_type": "ETF",
-          "country": "Ireland",
-          "country_code": "IE",
-          "exchange": "FSX",
-          "listing_key": "FSX::UBUT",
-          "name": "UBS (Irl) ETF plc - Factor MSCI USA Quality UCITS ETF (USD) A-dis",
-          "ticker": "UBUT"
-        },
-        {
-          "asset_type": "ETF",
-          "country": "Ireland",
-          "country_code": "IE",
-          "exchange": "LSE",
-          "listing_key": "LSE::UC99",
-          "name": "UBS (Irl) ETF plc - Factor MSCI USA Quality UCITS ETF (USD) A-dis",
-          "ticker": "UC99"
-        },
-        {
-          "asset_type": "ETF",
-          "country": "Ireland",
-          "country_code": "IE",
-          "exchange": "SIX",
-          "listing_key": "SIX::UQLTD-USD",
-          "name": "UBSETF MS US QLUSDd",
-          "ticker": "UQLTD-USD"
-        },
-        {
-          "asset_type": "ETF",
-          "country": "Ireland",
-          "country_code": "IE",
-          "exchange": "XETRA",
-          "listing_key": "XETRA::UBUT",
-          "name": "UBS (Irl) ETF plc - Factor MSCI USA Quality UCITS ETF (USD) A-dis",
-          "ticker": "UBUT"
-        }
-      ],
-      "closure_status": "closed_same_issuer_reviewed",
-      "cluster_count": "2",
-      "collision_signals": "name_clusters_disjoint;registered_country_known",
-      "decision_candidate": "isin_shared_by_distinct_issuers",
-      "isin": "IE00BX7RRJ27",
-      "isin_valid": "true",
-      "listing_count": "5",
-      "listing_keys": "AMS::UBUT|FSX::UBUT|LSE::UC99|SIX::UQLTD-USD|XETRA::UBUT",
-      "member_exchanges": "AMS | FSX | LSE | SIX | XETRA",
-      "member_names": "UBS (Irl) ETF plc - Factor MSCI USA Quality UCITS ETF (USD) A-dis | UBSETF MS US QLUSDd",
-      "member_tickers": "UBUT | UC99 | UQLTD-USD",
-      "recommended_next_source": "Official national numbering agency (ISIN registry) or issuer/exchange security master keyed to the exact listing_key.",
-      "registered_country": "Ireland",
       "review_gate": "Do not change, blank, or reassign any ISIN, country, or name until official listing-keyed identifier evidence (national numbering agency / issuer / exchange security master) confirms which listing holds the ISIN.",
       "review_queue": "manual_isin_identity_review",
       "shared_tickers": ""
@@ -5338,15 +5347,15 @@
       "review_required_groups": 114,
       "source_gate": "ISIN identity collision rows are advisory only; apply no ISIN, country, name, scope, merge, or dedupe change without listing-keyed official identifier evidence and reviewer approval."
     },
-    "closed_groups": 96,
+    "closed_groups": 95,
     "collision_groups": 114,
     "decision_candidate_totals": {
       "isin_shared_by_distinct_issuers": 88,
       "ticker_collision_isin_misassignment_suspected": 26
     },
     "direct_identifier_apply_allowed_rows": 0,
-    "generated_at": "2026-12-20T15:49:08Z",
-    "listings_involved": 338,
+    "generated_at": "2026-12-20T16:35:12Z",
+    "listings_involved": 339,
     "next_review_batches": [
       {
         "collision_groups": 25,
@@ -5494,7 +5503,7 @@
         "registered_country": "Italy"
       }
     ],
-    "open_groups": 18,
+    "open_groups": 19,
     "policy": "An ISIN identifies exactly one issuer; an ISIN shared by distinct issuer names is a provable anomaly. This queue reports and gates the collisions and applies no ISIN, country, or name change without official listing-keyed evidence.",
     "registered_country_totals": {
       "Australia": 4,

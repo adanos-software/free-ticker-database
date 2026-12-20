@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-20T15:49:10Z",
+    "generated_at": "2026-12-20T16:35:14Z",
     "source_files": {
       "listings_csv": "data/listings.csv",
       "instrument_scopes_csv": "data/instrument_scopes.csv",
@@ -96,8 +96,8 @@
   "identity": {
     "official_isin_mismatch": 23,
     "official_name_mismatch": 13,
-    "open_collision_groups": 18,
-    "quarantine_unresolved": 1204,
+    "open_collision_groups": 19,
+    "quarantine_unresolved": 1207,
     "quarantine_proposed_clear": 286,
     "quarantine_kept": 539
   },
@@ -115,7 +115,7 @@
         "official_isin_mismatch": 23,
         "official_isin_mismatch_unexpected": 0,
         "official_isin_mismatch_reviewed_holds": 23,
-        "open_collision_groups": 18,
+        "open_collision_groups": 19,
         "sample_mismatch": [],
         "sample_collision_isins": [
           "GB00BNGDN821",
@@ -123,11 +123,11 @@
           "AU000000CRB1",
           "CA41752L1076",
           "CA5910881096",
+          "IE00BX7RRJ27",
           "DE000A40ZVU2",
           "US5049221055",
           "AN8068571086",
-          "SG1T75931496",
-          "GRS298343005"
+          "SG1T75931496"
         ]
       }
     },
@@ -191,7 +191,7 @@
       "status": "fail",
       "details": {
         "status": "blocked_wrong_denominator",
-        "collision_adjusted_recall_pct": 79.74,
+        "collision_adjusted_recall_pct": 79.81,
         "reason": "Official recall still uses all-tradable directories, not common-stock+ETF."
       }
     },
