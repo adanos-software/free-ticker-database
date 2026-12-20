@@ -1,12 +1,12 @@
 # Source Gap Classification
 
-Generated at: `2026-12-20T17:11:59Z`
+Generated at: `2026-12-20T18:04:37Z`
 
 This report classifies residual metadata gaps after official and reviewed free-source backfills. It is a guardrail report: values remain empty unless a future source satisfies the listed source gate.
 
 ## Summary
 
-- Official reference-gap rows classified: `6708`
+- Official reference-gap rows classified: `6735`
 - Missing primary ISIN rows classified: `1029`
 - Missing stock-sector rows classified: `563`
 - Missing ETF-category rows classified: `133`
@@ -15,8 +15,8 @@ This report classifies residual metadata gaps after official and reviewed free-s
 
 | Class | Rows |
 |---|---:|
-| official_reference_unmatched_source_gap | 5416 |
-| official_reference_symbol_collision_gap | 1292 |
+| official_reference_unmatched_source_gap | 5438 |
+| official_reference_symbol_collision_gap | 1297 |
 | fund_or_trust_identifier_gap | 704 |
 | official_industry_taxonomy_unavailable_gap | 404 |
 | debt_or_securitized_identifier_gap | 128 |
@@ -52,8 +52,8 @@ This report classifies residual metadata gaps after official and reviewed free-s
 | missing_isin_primary | fund_or_trust_identifier_gap | NYSE ARCA | 131 | Official fund/trust masterfile, prospectus, or reviewed identifier feed. | Exact fund/trust symbol and product name with checksum. |
 | official_reference_gap | official_reference_unmatched_source_gap | NASDAQ | 131 | Fresh official exchange directory, scoped alias review, or source-of-truth decision. | Require an active official reference match for the listing key, or a documented blocker/out-of-scope decision. |
 | missing_isin_primary | fund_or_trust_identifier_gap | NEO | 106 | Official fund/trust masterfile, prospectus, or reviewed identifier feed. | Exact fund/trust symbol and product name with checksum. |
+| official_reference_gap | official_reference_unmatched_source_gap | HKEX | 105 | Fresh official exchange directory, scoped alias review, or source-of-truth decision. | Require an active official reference match for the listing key, or a documented blocker/out-of-scope decision. |
 | official_reference_gap | official_reference_unmatched_source_gap | TSX | 100 | Fresh official exchange directory, scoped alias review, or source-of-truth decision. | Require an active official reference match for the listing key, or a documented blocker/out-of-scope decision. |
-| official_reference_gap | official_reference_unmatched_source_gap | HKEX | 97 | Fresh official exchange directory, scoped alias review, or source-of-truth decision. | Require an active official reference match for the listing key, or a documented blocker/out-of-scope decision. |
 | official_reference_gap | official_reference_unmatched_source_gap | Euronext | 93 | Fresh official exchange directory, scoped alias review, or source-of-truth decision. | Require an active official reference match for the listing key, or a documented blocker/out-of-scope decision. |
 | official_reference_gap | official_reference_unmatched_source_gap | TSXV | 86 | Fresh official exchange directory, scoped alias review, or source-of-truth decision. | Require an active official reference match for the listing key, or a documented blocker/out-of-scope decision. |
 | official_reference_gap | official_reference_unmatched_source_gap | BMV | 85 | Fresh official exchange directory, scoped alias review, or source-of-truth decision. | Require an active official reference match for the listing key, or a documented blocker/out-of-scope decision. |

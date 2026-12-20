@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-20T17:11:11Z",
+  "generated_at": "2026-12-20T18:03:55Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
-  "conflict_count": 2054,
-  "decision_rows": 6777,
+  "conflict_count": 2058,
+  "decision_rows": 6788,
   "action_counts": {
     "kept_listing_keyed_identifier": 1324,
     "proposed_clear_conflicting_identifier": 1071,
-    "quarantined_unresolved_identifier": 4382
+    "quarantined_unresolved_identifier": 4393
   },
   "cleared_rows": 0,
   "proposed_clear_rows": 1071,
-  "quarantined_rows": 4382,
+  "quarantined_rows": 4393,
   "retained_rows": 1324,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
@@ -31995,7 +31995,7 @@
       "retained_isin": "IE000YDZG487"
     },
     {
-      "conflict_id": "813bfc9f7f0f39e45577",
+      "conflict_id": "ee98855bdb4d674d4bec",
       "isin": "IE000Z9SJA06",
       "listing_key": "LSE::XDPP",
       "ticker": "XDPP",
@@ -32008,7 +32008,7 @@
       "retained_isin": "IE000Z9SJA06"
     },
     {
-      "conflict_id": "813bfc9f7f0f39e45577",
+      "conflict_id": "ee98855bdb4d674d4bec",
       "isin": "IE000Z9SJA06",
       "listing_key": "LSE::XDPU",
       "ticker": "XDPU",
@@ -32021,7 +32021,20 @@
       "retained_isin": "IE000Z9SJA06"
     },
     {
-      "conflict_id": "813bfc9f7f0f39e45577",
+      "conflict_id": "ee98855bdb4d674d4bec",
+      "isin": "IE000Z9SJA06",
+      "listing_key": "SGX::XUS",
+      "ticker": "XUS",
+      "exchange": "SGX",
+      "name": "Xtrackers S&P 500 UCITS ETF (SGD)",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE000Z9SJA06"
+    },
+    {
+      "conflict_id": "ee98855bdb4d674d4bec",
       "isin": "IE000Z9SJA06",
       "listing_key": "SIX::XDPU",
       "ticker": "XDPU",
@@ -32034,7 +32047,7 @@
       "retained_isin": "IE000Z9SJA06"
     },
     {
-      "conflict_id": "813bfc9f7f0f39e45577",
+      "conflict_id": "ee98855bdb4d674d4bec",
       "isin": "IE000Z9SJA06",
       "listing_key": "XETRA::XDPU",
       "ticker": "XDPU",
@@ -48947,7 +48960,7 @@
       "retained_isin": "LU0584671464"
     },
     {
-      "conflict_id": "8a9d5cdaf4c5d3f2311c",
+      "conflict_id": "1982ea55b6bf9718ebac",
       "isin": "LU0659578842",
       "listing_key": "SGX::O9A",
       "ticker": "O9A",
@@ -48960,7 +48973,20 @@
       "retained_isin": "LU0659578842"
     },
     {
-      "conflict_id": "8a9d5cdaf4c5d3f2311c",
+      "conflict_id": "1982ea55b6bf9718ebac",
+      "isin": "LU0659578842",
+      "listing_key": "SGX::XSG",
+      "ticker": "XSG",
+      "exchange": "SGX",
+      "name": "Xtrackers MSCI Singapore UCITS ETF (SGD)",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "LU0659578842"
+    },
+    {
+      "conflict_id": "1982ea55b6bf9718ebac",
       "isin": "LU0659578842",
       "listing_key": "XETRA::XBAM",
       "ticker": "XBAM",
@@ -48973,7 +48999,7 @@
       "retained_isin": "LU0659578842"
     },
     {
-      "conflict_id": "8a9d5cdaf4c5d3f2311c",
+      "conflict_id": "1982ea55b6bf9718ebac",
       "isin": "LU0659578842",
       "listing_key": "XETRA::XBAS",
       "ticker": "XBAS",
@@ -59464,6 +59490,32 @@
       "retained_isin": "SG9999014831"
     },
     {
+      "conflict_id": "6d028419b52f4da256f2",
+      "isin": "SGXC29409643",
+      "listing_key": "SGX::ZHD",
+      "ticker": "ZHD",
+      "exchange": "SGX",
+      "name": "Amova-ICBCSG CNB US$",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "SGXC29409643"
+    },
+    {
+      "conflict_id": "6d028419b52f4da256f2",
+      "isin": "SGXC29409643",
+      "listing_key": "SGX::ZHY",
+      "ticker": "ZHY",
+      "exchange": "SGX",
+      "name": "Amova-ICBC SG China Bond ETF (RMB)",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "SGXC29409643"
+    },
+    {
       "conflict_id": "266bc39c4e85d6b72549",
       "isin": "SGXC50067435",
       "listing_key": "OTC::DGTCF",
@@ -59488,6 +59540,84 @@
       "reason": "One coherent identity family has decisive listing-keyed evidence.",
       "evidence_status": "official_exact_listing_match",
       "retained_isin": "SGXC50067435"
+    },
+    {
+      "conflict_id": "780a53e095c8805a79c6",
+      "isin": "SGXC60722623",
+      "listing_key": "SGX::GLS",
+      "ticker": "GLS",
+      "exchange": "SGX",
+      "name": "LionGlobal Singapore Physical Gold ETF (SGD)",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "SGXC60722623"
+    },
+    {
+      "conflict_id": "780a53e095c8805a79c6",
+      "isin": "SGXC60722623",
+      "listing_key": "SGX::GLU",
+      "ticker": "GLU",
+      "exchange": "SGX",
+      "name": "Lion SG Phy Gold US$",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "SGXC60722623"
+    },
+    {
+      "conflict_id": "7dfdc5943eeda2104dc7",
+      "isin": "SGXC76498291",
+      "listing_key": "SGX::CXN",
+      "ticker": "CXN",
+      "exchange": "SGX",
+      "name": "AmovaEFund ChiNext CNY",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "SGXC76498291"
+    },
+    {
+      "conflict_id": "7dfdc5943eeda2104dc7",
+      "isin": "SGXC76498291",
+      "listing_key": "SGX::CXO",
+      "ticker": "CXO",
+      "exchange": "SGX",
+      "name": "Amova E Fund ChiNext Index ETF (USD)",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "SGXC76498291"
+    },
+    {
+      "conflict_id": "cc2eded64152287791c3",
+      "isin": "SGXC89667486",
+      "listing_key": "SGX::GRO",
+      "ticker": "GRO",
+      "exchange": "SGX",
+      "name": "CGS Fullgoal CSI 1000 ETF (SGD)",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "SGXC89667486"
+    },
+    {
+      "conflict_id": "cc2eded64152287791c3",
+      "isin": "SGXC89667486",
+      "listing_key": "SGX::GRU",
+      "ticker": "GRU",
+      "exchange": "SGX",
+      "name": "CGS FG CSI1000 US$",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "SGXC89667486"
     },
     {
       "conflict_id": "2df77a955d38759dcbca",
@@ -81876,7 +82006,7 @@
       "retained_isin": "US78462F1030"
     },
     {
-      "conflict_id": "c1bf2c838420174047c6",
+      "conflict_id": "3f263a6a131ae276fc60",
       "isin": "US78463V1070",
       "listing_key": "HKEX::02840",
       "ticker": "02840",
@@ -81889,7 +82019,7 @@
       "retained_isin": "US78463V1070"
     },
     {
-      "conflict_id": "c1bf2c838420174047c6",
+      "conflict_id": "3f263a6a131ae276fc60",
       "isin": "US78463V1070",
       "listing_key": "HKEX::09840",
       "ticker": "09840",
@@ -81902,7 +82032,7 @@
       "retained_isin": "US78463V1070"
     },
     {
-      "conflict_id": "c1bf2c838420174047c6",
+      "conflict_id": "3f263a6a131ae276fc60",
       "isin": "US78463V1070",
       "listing_key": "HKEX::82840",
       "ticker": "82840",
@@ -81915,7 +82045,7 @@
       "retained_isin": "US78463V1070"
     },
     {
-      "conflict_id": "c1bf2c838420174047c6",
+      "conflict_id": "3f263a6a131ae276fc60",
       "isin": "US78463V1070",
       "listing_key": "NYSE ARCA::GLD",
       "ticker": "GLD",
@@ -81928,7 +82058,20 @@
       "retained_isin": "US78463V1070"
     },
     {
-      "conflict_id": "c1bf2c838420174047c6",
+      "conflict_id": "3f263a6a131ae276fc60",
+      "isin": "US78463V1070",
+      "listing_key": "SGX::GSD",
+      "ticker": "GSD",
+      "exchange": "SGX",
+      "name": "SPDR Gold Shares (SGD)",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "US78463V1070"
+    },
+    {
+      "conflict_id": "3f263a6a131ae276fc60",
       "isin": "US78463V1070",
       "listing_key": "SGX::O87",
       "ticker": "O87",

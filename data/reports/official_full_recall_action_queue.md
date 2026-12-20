@@ -18,7 +18,7 @@ Rows: `23`
 | 9 | UPCOM | 0.68 | 293 | 523 | not_in_supplement_allowlist |
 | 10 | KOSDAQ | 87.34 | 230 | 3 | not_in_supplement_allowlist |
 | 11 | PSX | 67.13 | 191 | 143 | not_in_supplement_allowlist |
-| 12 | KRX | 91.47 | 181 | 14 | not_in_supplement_allowlist |
+| 12 | KRX | 91.8 | 174 | 14 | not_in_supplement_allowlist |
 | 13 | BATS | 92.28 | 129 | 37 | not_in_supplement_allowlist |
 | 14 | PSE | 64.26 | 94 | 121 | collision_free_supplement |
 | 15 | NYSE ARCA | 96.97 | 84 | 25 | not_in_supplement_allowlist |

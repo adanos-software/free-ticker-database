@@ -1,9 +1,9 @@
 {
   "global": {
     "official_symbols": 101172,
-    "matched": 71729,
-    "collisions": 11376,
-    "missing": 18067
+    "matched": 71813,
+    "collisions": 11299,
+    "missing": 18060
   },
   "exchanges": [
     {
@@ -1684,8 +1684,8 @@
     {
       "exchange": "HKEX",
       "official_symbols": 3244,
-      "matched": 3175,
-      "collisions": 68,
+      "matched": 3176,
+      "collisions": 67,
       "missing": 1,
       "collision_examples": [
         {
@@ -2192,9 +2192,9 @@
     {
       "exchange": "KRX",
       "official_symbols": 2135,
-      "matched": 1940,
+      "matched": 1947,
       "collisions": 14,
-      "missing": 181,
+      "missing": 174,
       "collision_examples": [
         {
           "ticker": "000850",
@@ -4361,8 +4361,8 @@
     {
       "exchange": "SGX",
       "official_symbols": 769,
-      "matched": 638,
-      "collisions": 131,
+      "matched": 689,
+      "collisions": 80,
       "missing": 0,
       "collision_examples": [
         {
@@ -4561,8 +4561,8 @@
     {
       "exchange": "TSE",
       "official_symbols": 4444,
-      "matched": 4103,
-      "collisions": 340,
+      "matched": 4128,
+      "collisions": 315,
       "missing": 1,
       "collision_examples": [
         {
@@ -4622,14 +4622,6 @@
           ]
         },
         {
-          "ticker": "1368",
-          "name": "iFreeETF TOPIX Double Inverse (-2x) Index",
-          "target_exchange": "TSE",
-          "existing_exchanges": [
-            "Bursa"
-          ]
-        },
-        {
           "ticker": "1414",
           "name": "SHO-BOND Holdings Co.,Ltd.",
           "target_exchange": "TSE",
@@ -4640,6 +4632,14 @@
         {
           "ticker": "1417",
           "name": "MIRAIT ONE Corporation",
+          "target_exchange": "TSE",
+          "existing_exchanges": [
+            "TWSE"
+          ]
+        },
+        {
+          "ticker": "1432",
+          "name": "DORYOKU Co.,Ltd.",
           "target_exchange": "TSE",
           "existing_exchanges": [
             "TWSE"
