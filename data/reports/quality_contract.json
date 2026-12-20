@@ -4,9 +4,9 @@
   "merge_status": "pass",
   "stable_status": "fail",
   "complete_status": "fail",
-  "dataset_sha256": "663f6a4b751be2fd640f05eeff46bac66c889643ee65075c83cdd500c4e94066",
+  "dataset_sha256": "e5cc6ff76ec37dcfce01dbd4364c445efcaf61ceaf3cfbe319408cf32c9d9f43",
   "source_manifest_sha256": "b7d6982094a0f74f09e405315f28a78adb24a71e59491cc18ba6ced8d9c81fda",
-  "git_commit": "caa6317d12a807fa937685bc0826bb4ccfeea998",
+  "git_commit": "e88b44e95f412fd614a1ed38d21f425beeafc42a",
   "summary": {
     "checks": 20,
     "merge_failures": 0,
@@ -21,9 +21,9 @@
       "status": "pass",
       "details": {
         "summary": {
-          "ticker_rows": 66094,
+          "ticker_rows": 66092,
           "listing_rows": 98815,
-          "adanos_reference_rows": 66094,
+          "adanos_reference_rows": 66092,
           "entry_quality_rows": 98815,
           "error_gates": 88,
           "failed_error_gates": 0,
@@ -48,15 +48,15 @@
         "error": "",
         "counts": {
           "sources": 147,
-          "source_observations": 193206,
+          "source_observations": 193218,
           "venues": 87,
-          "issuers": 75872,
-          "instruments": 75872,
+          "issuers": 75870,
+          "instruments": 75870,
           "listings": 98822,
-          "identifier_assertions": 168472,
-          "field_assertions": 226902,
-          "provenance_gaps": 295457,
-          "listing_events": 98922,
+          "identifier_assertions": 168470,
+          "field_assertions": 226899,
+          "provenance_gaps": 295465,
+          "listing_events": 98935,
           "coverage_contracts": 136
         }
       }
@@ -191,7 +191,7 @@
       "scope": "stable",
       "status": "fail",
       "details": {
-        "proposed_rows": 1952,
+        "proposed_rows": 1951,
         "sample": [
           "ADX::GRMNY",
           "ADX::JPANI",
@@ -523,7 +523,7 @@
       "scope": "stable",
       "status": "fail",
       "details": {
-        "gap_rows": 295457
+        "gap_rows": 295465
       }
     },
     {
@@ -540,7 +540,7 @@
       "scope": "complete",
       "status": "fail",
       "details": {
-        "missing_rows": 1532
+        "missing_rows": 1531
       }
     },
     {
@@ -556,7 +556,7 @@
       "scope": "complete",
       "status": "fail",
       "details": {
-        "missing_rows": 1258
+        "missing_rows": 1253
       }
     },
     {
