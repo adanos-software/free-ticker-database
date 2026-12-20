@@ -6,13 +6,13 @@
     "large_evidenced_removal_override": false
   },
   "summary": {
-    "before_rows": 98734,
-    "after_rows": 98734,
+    "before_rows": 98861,
+    "after_rows": 98861,
     "overall_shrink_pct": 0.0,
     "removed_rows": 0,
     "evidenced_removed_rows": 0,
     "unevidenced_removed_rows": 0,
-    "critical_field_changes": 0,
+    "critical_field_changes": 7,
     "unevidenced_critical_field_changes": 0,
     "before_duplicate_listing_keys": 0,
     "after_duplicate_listing_keys": 0,
@@ -23,7 +23,50 @@
   "unevidenced_removed_listing_keys": [],
   "evidenced_removed_listing_keys": [],
   "unevidenced_critical_field_changes": [],
-  "critical_field_changes": [],
+  "critical_field_changes": [
+    {
+      "listing_key": "ASX::MAQ",
+      "field_name": "stock_sector",
+      "old_value": "Communication Services",
+      "new_value": "Information Technology"
+    },
+    {
+      "listing_key": "NASDAQ::LAWR",
+      "field_name": "stock_sector",
+      "old_value": "Information Technology",
+      "new_value": "Industrials"
+    },
+    {
+      "listing_key": "SSE::603190",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
+      "new_value": "Consumer Discretionary"
+    },
+    {
+      "listing_key": "SSE::688196",
+      "field_name": "stock_sector",
+      "old_value": "Energy",
+      "new_value": "Materials"
+    },
+    {
+      "listing_key": "SZSE::300889",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
+      "new_value": "Information Technology"
+    },
+    {
+      "listing_key": "TSE::331A",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
+      "new_value": "Communication Services"
+    },
+    {
+      "listing_key": "XETRA::30G",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Industrials"
+    }
+  ],
   "generated_official_change_evidence": [],
   "generated_reviewed_transition_evidence": [],
   "venue_findings": [
@@ -434,8 +477,8 @@
     },
     {
       "exchange": "NEO",
-      "before_rows": 247,
-      "after_rows": 247,
+      "before_rows": 374,
+      "after_rows": 374,
       "shrink_pct": 0.0,
       "removed_rows": 0,
       "unevidenced_removed_rows": 0,
