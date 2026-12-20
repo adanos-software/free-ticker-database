@@ -1,1558 +1,724 @@
 {
-  "status": "fail",
+  "status": "pass",
   "thresholds": {
     "total_shrink_pct": 0.25,
     "venue_shrink_pct": 2.0,
     "large_evidenced_removal_override": false
   },
   "summary": {
-    "before_rows": 98861,
-    "after_rows": 98734,
-    "overall_shrink_pct": 0.128463,
-    "removed_rows": 128,
-    "evidenced_removed_rows": 0,
-    "unevidenced_removed_rows": 128,
-    "critical_field_changes": 120,
-    "unevidenced_critical_field_changes": 112,
+    "before_rows": 98734,
+    "after_rows": 98861,
+    "overall_shrink_pct": 0.0,
+    "removed_rows": 1,
+    "evidenced_removed_rows": 1,
+    "unevidenced_removed_rows": 0,
+    "critical_field_changes": 112,
+    "unevidenced_critical_field_changes": 0,
     "before_duplicate_listing_keys": 0,
     "after_duplicate_listing_keys": 0,
     "generated_official_change_evidence_rows": 0,
-    "generated_reviewed_transition_evidence_rows": 0
+    "generated_reviewed_transition_evidence_rows": 1
   },
-  "failures": [
-    "128 listing removals lack exact, current-row evidence",
-    "112 critical field changes lack exact evidence",
-    "NEO row shrink 33.957% exceeds review threshold 2.000%"
+  "failures": [],
+  "unevidenced_removed_listing_keys": [],
+  "evidenced_removed_listing_keys": [
+    "TSX::ICBB"
   ],
-  "unevidenced_removed_listing_keys": [
-    "NEO::ANTY",
-    "NEO::APLY",
-    "NEO::ASMD",
-    "NEO::ATAP",
-    "NEO::ATRB",
-    "NEO::BCCC",
-    "NEO::BCCL-U",
-    "NEO::BDAY",
-    "NEO::BUFR",
-    "NEO::BYLD",
-    "NEO::CCBA",
-    "NEO::CCLO",
-    "NEO::CGSB",
-    "NEO::CLBF",
-    "NEO::CSTB",
-    "NEO::CTBC",
-    "NEO::CTBD",
-    "NEO::CTBE",
-    "NEO::CTBF",
-    "NEO::CTBG",
-    "NEO::CTUE-U",
-    "NEO::CTUF-U",
-    "NEO::CTUG-U",
-    "NEO::CTUH-U",
-    "NEO::CTUI-U",
-    "NEO::CUSA",
-    "NEO::CUSA-B",
-    "NEO::CUSM-B",
-    "NEO::CYLD",
-    "NEO::EACL",
-    "NEO::EQE-F",
-    "NEO::FCGB-U",
-    "NEO::FCGS-U",
-    "NEO::FCIG-U",
-    "NEO::FCMO-U",
-    "NEO::FCUL",
-    "NEO::FCUL-U",
-    "NEO::FDIV",
-    "NEO::FEPY-U",
-    "NEO::FGLS",
-    "NEO::FID",
-    "NEO::FINN-U",
-    "NEO::FJFB",
-    "NEO::FLEM",
-    "NEO::FLSA",
-    "NEO::FLSA-U",
-    "NEO::FLVU",
-    "NEO::FMID",
-    "NEO::GBFF",
-    "NEO::GBND",
-    "NEO::GDIV",
-    "NEO::GIIF",
-    "NEO::GRNI",
-    "NEO::HISA-L",
-    "NEO::IBIT",
-    "NEO::MCKG",
-    "NEO::MINN",
-    "NEO::MSFY",
-    "NEO::MUY",
-    "NEO::NVIA",
-    "NEO::OPPS",
-    "NEO::PLTA",
-    "NEO::PLUS",
-    "NEO::RCEI",
-    "NEO::RCLO",
-    "NEO::RCNS",
-    "NEO::RCOR",
-    "NEO::REM",
-    "NEO::REMB",
-    "NEO::REMD",
-    "NEO::RENG",
-    "NEO::RGCB",
-    "NEO::RGLE",
-    "NEO::RGPM",
-    "NEO::RHYB",
-    "NEO::RINT",
-    "NEO::RNAG",
-    "NEO::RNAV",
-    "NEO::RNWH",
-    "NEO::RPLS",
-    "NEO::RSSX",
-    "NEO::RYY",
-    "NEO::SBBA",
-    "NEO::SBCN",
-    "NEO::SBEQ",
-    "NEO::SBGR",
-    "NEO::SCGG",
-    "NEO::SCNA",
-    "NEO::SDVD",
-    "NEO::SDVY",
-    "NEO::SDVY-F",
-    "NEO::SRIB",
-    "NEO::SRIC",
-    "NEO::SRII",
-    "NEO::STLT",
-    "NEO::STRT",
-    "NEO::TDY",
-    "NEO::TESA",
-    "NEO::TTLT",
-    "NEO::TY",
-    "NEO::UYLD",
-    "NEO::UYLD-B",
-    "NEO::UYLD-U",
-    "NEO::WOMN",
-    "NEO::YAMD",
-    "NEO::YAVG",
-    "NEO::YMAG",
-    "NEO::ZAAA-U",
-    "NEO::ZBBZ",
-    "NEO::ZBBZ-U",
-    "NEO::ZBCB",
-    "NEO::ZBDU",
-    "NEO::ZBDU-F",
-    "NEO::ZBEC",
-    "NEO::ZBEU",
-    "NEO::ZBEU-F",
-    "NEO::ZBVU",
-    "NEO::ZCOM-F",
-    "NEO::ZGHC",
-    "NEO::ZGIF",
-    "NEO::ZGIN",
-    "NEO::ZGRT",
-    "NEO::ZMPG",
-    "NEO::ZMPI",
-    "NEO::ZMPU-U",
-    "NEO::ZMSB",
-    "NEO::ZOCT",
-    "TSX::ICGB"
-  ],
-  "evidenced_removed_listing_keys": [],
-  "unevidenced_critical_field_changes": [
-    {
-      "listing_key": "Borsa Italiana::5ITL",
-      "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
-    },
-    {
-      "listing_key": "Borsa Italiana::5ITL",
-      "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
-    },
-    {
-      "listing_key": "Borsa Italiana::5ITS",
-      "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
-    },
-    {
-      "listing_key": "Borsa Italiana::5ITS",
-      "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
-    },
-    {
-      "listing_key": "Borsa Italiana::5MIB",
-      "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
-    },
-    {
-      "listing_key": "Borsa Italiana::5MIB",
-      "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
-    },
-    {
-      "listing_key": "Borsa Italiana::5SIT",
-      "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
-    },
-    {
-      "listing_key": "Borsa Italiana::5SIT",
-      "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
-    },
-    {
-      "listing_key": "Borsa Italiana::5SX5",
-      "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
-    },
-    {
-      "listing_key": "Borsa Italiana::5SX5",
-      "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
-    },
-    {
-      "listing_key": "Borsa Italiana::ANT3",
-      "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
-    },
-    {
-      "listing_key": "Borsa Italiana::ANT3",
-      "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
-    },
-    {
-      "listing_key": "Borsa Italiana::ANTL",
-      "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
-    },
-    {
-      "listing_key": "Borsa Italiana::ANTL",
-      "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
-    },
-    {
-      "listing_key": "Borsa Italiana::ARM3",
-      "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
-    },
-    {
-      "listing_key": "Borsa Italiana::ARM3",
-      "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
-    },
-    {
-      "listing_key": "Borsa Italiana::ASL3",
-      "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
-    },
-    {
-      "listing_key": "Borsa Italiana::ASL3",
-      "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
-    },
-    {
-      "listing_key": "Borsa Italiana::ASMS",
-      "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
-    },
-    {
-      "listing_key": "Borsa Italiana::ASMS",
-      "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
-    },
-    {
-      "listing_key": "Borsa Italiana::AVG3",
-      "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
-    },
-    {
-      "listing_key": "Borsa Italiana::AVG3",
-      "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
-    },
-    {
-      "listing_key": "Borsa Italiana::AVOS",
-      "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
-    },
-    {
-      "listing_key": "Borsa Italiana::AVOS",
-      "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
-    },
-    {
-      "listing_key": "Borsa Italiana::CLAS",
-      "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
-    },
-    {
-      "listing_key": "Borsa Italiana::CLAS",
-      "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
-    },
-    {
-      "listing_key": "Borsa Italiana::CPER",
-      "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
-    },
-    {
-      "listing_key": "Borsa Italiana::CPER",
-      "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
-    },
-    {
-      "listing_key": "Borsa Italiana::ENI3L",
-      "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Luxembourg"
-    },
-    {
-      "listing_key": "Borsa Italiana::ENI3L",
-      "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "LU"
-    },
-    {
-      "listing_key": "Borsa Italiana::ENI3S",
-      "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Luxembourg"
-    },
-    {
-      "listing_key": "Borsa Italiana::ENI3S",
-      "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "LU"
-    },
-    {
-      "listing_key": "Borsa Italiana::ENL3L",
-      "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Luxembourg"
-    },
-    {
-      "listing_key": "Borsa Italiana::ENL3L",
-      "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "LU"
-    },
-    {
-      "listing_key": "Borsa Italiana::ENL3S",
-      "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Luxembourg"
-    },
-    {
-      "listing_key": "Borsa Italiana::ENL3S",
-      "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "LU"
-    },
-    {
-      "listing_key": "Borsa Italiana::FER3L",
-      "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Luxembourg"
-    },
-    {
-      "listing_key": "Borsa Italiana::FER3L",
-      "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "LU"
-    },
-    {
-      "listing_key": "Borsa Italiana::FER3S",
-      "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Luxembourg"
-    },
-    {
-      "listing_key": "Borsa Italiana::FER3S",
-      "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "LU"
-    },
-    {
-      "listing_key": "Borsa Italiana::FUT3",
-      "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
-    },
-    {
-      "listing_key": "Borsa Italiana::FUT3",
-      "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
-    },
-    {
-      "listing_key": "Borsa Italiana::GAS",
-      "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
-    },
-    {
-      "listing_key": "Borsa Italiana::GAS",
-      "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
-    },
-    {
-      "listing_key": "Borsa Italiana::GEN3L",
-      "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Luxembourg"
-    },
-    {
-      "listing_key": "Borsa Italiana::GEN3L",
-      "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "LU"
-    },
-    {
-      "listing_key": "Borsa Italiana::GEN3S",
-      "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Luxembourg"
-    },
-    {
-      "listing_key": "Borsa Italiana::GEN3S",
-      "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "LU"
-    },
-    {
-      "listing_key": "Borsa Italiana::HIM3",
-      "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
-    },
-    {
-      "listing_key": "Borsa Italiana::HIM3",
-      "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
-    },
-    {
-      "listing_key": "Borsa Italiana::HOD3",
-      "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
-    },
-    {
-      "listing_key": "Borsa Italiana::HOD3",
-      "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
-    },
-    {
-      "listing_key": "Borsa Italiana::INTS",
-      "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
-    },
-    {
-      "listing_key": "Borsa Italiana::INTS",
-      "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
-    },
-    {
-      "listing_key": "Borsa Italiana::ISP3L",
-      "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Luxembourg"
-    },
-    {
-      "listing_key": "Borsa Italiana::ISP3L",
-      "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "LU"
-    },
-    {
-      "listing_key": "Borsa Italiana::ISP3S",
-      "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Luxembourg"
-    },
-    {
-      "listing_key": "Borsa Italiana::ISP3S",
-      "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "LU"
-    },
-    {
-      "listing_key": "Borsa Italiana::LDO3L",
-      "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Luxembourg"
-    },
-    {
-      "listing_key": "Borsa Italiana::LDO3L",
-      "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "LU"
-    },
-    {
-      "listing_key": "Borsa Italiana::LDO3S",
-      "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Luxembourg"
-    },
-    {
-      "listing_key": "Borsa Italiana::LDO3S",
-      "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "LU"
-    },
-    {
-      "listing_key": "Borsa Italiana::LEO2",
-      "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
-    },
-    {
-      "listing_key": "Borsa Italiana::LEO2",
-      "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
-    },
-    {
-      "listing_key": "Borsa Italiana::LEOS",
-      "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
-    },
-    {
-      "listing_key": "Borsa Italiana::LEOS",
-      "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
-    },
-    {
-      "listing_key": "Borsa Italiana::LLY3",
-      "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
-    },
-    {
-      "listing_key": "Borsa Italiana::LLY3",
-      "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
-    },
-    {
-      "listing_key": "Borsa Italiana::LLYS",
-      "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
-    },
-    {
-      "listing_key": "Borsa Italiana::LLYS",
-      "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
-    },
-    {
-      "listing_key": "Borsa Italiana::MIB5",
-      "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
-    },
-    {
-      "listing_key": "Borsa Italiana::MIB5",
-      "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
-    },
-    {
-      "listing_key": "Borsa Italiana::MIBS",
-      "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
-    },
-    {
-      "listing_key": "Borsa Italiana::MIBS",
-      "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
-    },
-    {
-      "listing_key": "Borsa Italiana::NVYB",
-      "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
-    },
-    {
-      "listing_key": "Borsa Italiana::NVYB",
-      "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
-    },
-    {
-      "listing_key": "Borsa Italiana::PRY3L",
-      "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Luxembourg"
-    },
-    {
-      "listing_key": "Borsa Italiana::PRY3L",
-      "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "LU"
-    },
-    {
-      "listing_key": "Borsa Italiana::PRY3S",
-      "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Luxembourg"
-    },
-    {
-      "listing_key": "Borsa Italiana::PRY3S",
-      "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "LU"
-    },
-    {
-      "listing_key": "Borsa Italiana::RHM3",
-      "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
-    },
-    {
-      "listing_key": "Borsa Italiana::RHM3",
-      "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
-    },
-    {
-      "listing_key": "Borsa Italiana::SANT",
-      "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
-    },
-    {
-      "listing_key": "Borsa Italiana::SANT",
-      "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
-    },
-    {
-      "listing_key": "Borsa Italiana::SNK3",
-      "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
-    },
-    {
-      "listing_key": "Borsa Italiana::SNK3",
-      "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
-    },
-    {
-      "listing_key": "Borsa Italiana::SPX3",
-      "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
-    },
-    {
-      "listing_key": "Borsa Italiana::SPX3",
-      "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
-    },
-    {
-      "listing_key": "Borsa Italiana::ST3S",
-      "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
-    },
-    {
-      "listing_key": "Borsa Italiana::ST3S",
-      "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
-    },
-    {
-      "listing_key": "Borsa Italiana::STL3L",
-      "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Luxembourg"
-    },
-    {
-      "listing_key": "Borsa Italiana::STL3L",
-      "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "LU"
-    },
-    {
-      "listing_key": "Borsa Italiana::STL3S",
-      "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Luxembourg"
-    },
-    {
-      "listing_key": "Borsa Italiana::STL3S",
-      "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "LU"
-    },
-    {
-      "listing_key": "Borsa Italiana::STM3L",
-      "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Luxembourg"
-    },
-    {
-      "listing_key": "Borsa Italiana::STM3L",
-      "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "LU"
-    },
-    {
-      "listing_key": "Borsa Italiana::STM3S",
-      "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Luxembourg"
-    },
-    {
-      "listing_key": "Borsa Italiana::STM3S",
-      "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "LU"
-    },
-    {
-      "listing_key": "Borsa Italiana::UNH3",
-      "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
-    },
-    {
-      "listing_key": "Borsa Italiana::UNH3",
-      "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
-    },
-    {
-      "listing_key": "Borsa Italiana::UNI3S",
-      "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Luxembourg"
-    },
-    {
-      "listing_key": "Borsa Italiana::UNI3S",
-      "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "LU"
-    },
-    {
-      "listing_key": "Borsa Italiana::WNAS",
-      "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
-    },
-    {
-      "listing_key": "Borsa Italiana::WNAS",
-      "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
-    },
-    {
-      "listing_key": "Borsa Italiana::WRTY",
-      "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
-    },
-    {
-      "listing_key": "Borsa Italiana::WRTY",
-      "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
-    },
-    {
-      "listing_key": "Borsa Italiana::WSPE",
-      "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
-    },
-    {
-      "listing_key": "Borsa Italiana::WSPE",
-      "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
-    },
-    {
-      "listing_key": "Borsa Italiana::WTI",
-      "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
-    },
-    {
-      "listing_key": "Borsa Italiana::WTI",
-      "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
-    },
-    {
-      "listing_key": "Borsa Italiana::WWRD",
-      "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
-    },
-    {
-      "listing_key": "Borsa Italiana::WWRD",
-      "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
-    }
-  ],
+  "unevidenced_critical_field_changes": [],
   "critical_field_changes": [
     {
-      "listing_key": "BSE_IN::STERPOW",
-      "field_name": "stock_sector",
-      "old_value": "Industrials",
-      "new_value": "Information Technology"
-    },
-    {
       "listing_key": "Borsa Italiana::5ITL",
       "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
+      "old_value": "Ireland",
+      "new_value": "Italy"
     },
     {
       "listing_key": "Borsa Italiana::5ITL",
       "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
+      "old_value": "IE",
+      "new_value": "IT"
     },
     {
       "listing_key": "Borsa Italiana::5ITS",
       "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
+      "old_value": "Ireland",
+      "new_value": "Italy"
     },
     {
       "listing_key": "Borsa Italiana::5ITS",
       "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
+      "old_value": "IE",
+      "new_value": "IT"
     },
     {
       "listing_key": "Borsa Italiana::5MIB",
       "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
+      "old_value": "Ireland",
+      "new_value": "Italy"
     },
     {
       "listing_key": "Borsa Italiana::5MIB",
       "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
+      "old_value": "IE",
+      "new_value": "IT"
     },
     {
       "listing_key": "Borsa Italiana::5SIT",
       "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
+      "old_value": "Ireland",
+      "new_value": "Italy"
     },
     {
       "listing_key": "Borsa Italiana::5SIT",
       "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
+      "old_value": "IE",
+      "new_value": "IT"
     },
     {
       "listing_key": "Borsa Italiana::5SX5",
       "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
+      "old_value": "Ireland",
+      "new_value": "Italy"
     },
     {
       "listing_key": "Borsa Italiana::5SX5",
       "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
+      "old_value": "IE",
+      "new_value": "IT"
     },
     {
       "listing_key": "Borsa Italiana::ANT3",
       "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
+      "old_value": "Ireland",
+      "new_value": "Italy"
     },
     {
       "listing_key": "Borsa Italiana::ANT3",
       "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
+      "old_value": "IE",
+      "new_value": "IT"
     },
     {
       "listing_key": "Borsa Italiana::ANTL",
       "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
+      "old_value": "Ireland",
+      "new_value": "Italy"
     },
     {
       "listing_key": "Borsa Italiana::ANTL",
       "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
+      "old_value": "IE",
+      "new_value": "IT"
     },
     {
       "listing_key": "Borsa Italiana::ARM3",
       "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
+      "old_value": "Ireland",
+      "new_value": "Italy"
     },
     {
       "listing_key": "Borsa Italiana::ARM3",
       "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
+      "old_value": "IE",
+      "new_value": "IT"
     },
     {
       "listing_key": "Borsa Italiana::ASL3",
       "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
+      "old_value": "Ireland",
+      "new_value": "Italy"
     },
     {
       "listing_key": "Borsa Italiana::ASL3",
       "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
+      "old_value": "IE",
+      "new_value": "IT"
     },
     {
       "listing_key": "Borsa Italiana::ASMS",
       "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
+      "old_value": "Ireland",
+      "new_value": "Italy"
     },
     {
       "listing_key": "Borsa Italiana::ASMS",
       "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
+      "old_value": "IE",
+      "new_value": "IT"
     },
     {
       "listing_key": "Borsa Italiana::AVG3",
       "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
+      "old_value": "Ireland",
+      "new_value": "Italy"
     },
     {
       "listing_key": "Borsa Italiana::AVG3",
       "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
+      "old_value": "IE",
+      "new_value": "IT"
     },
     {
       "listing_key": "Borsa Italiana::AVOS",
       "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
+      "old_value": "Ireland",
+      "new_value": "Italy"
     },
     {
       "listing_key": "Borsa Italiana::AVOS",
       "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
+      "old_value": "IE",
+      "new_value": "IT"
     },
     {
       "listing_key": "Borsa Italiana::CLAS",
       "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
+      "old_value": "Ireland",
+      "new_value": "Italy"
     },
     {
       "listing_key": "Borsa Italiana::CLAS",
       "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
+      "old_value": "IE",
+      "new_value": "IT"
     },
     {
       "listing_key": "Borsa Italiana::CPER",
       "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
+      "old_value": "Ireland",
+      "new_value": "Italy"
     },
     {
       "listing_key": "Borsa Italiana::CPER",
       "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
+      "old_value": "IE",
+      "new_value": "IT"
     },
     {
       "listing_key": "Borsa Italiana::ENI3L",
       "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Luxembourg"
+      "old_value": "Luxembourg",
+      "new_value": "Italy"
     },
     {
       "listing_key": "Borsa Italiana::ENI3L",
       "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "LU"
+      "old_value": "LU",
+      "new_value": "IT"
     },
     {
       "listing_key": "Borsa Italiana::ENI3S",
       "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Luxembourg"
+      "old_value": "Luxembourg",
+      "new_value": "Italy"
     },
     {
       "listing_key": "Borsa Italiana::ENI3S",
       "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "LU"
+      "old_value": "LU",
+      "new_value": "IT"
     },
     {
       "listing_key": "Borsa Italiana::ENL3L",
       "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Luxembourg"
+      "old_value": "Luxembourg",
+      "new_value": "Italy"
     },
     {
       "listing_key": "Borsa Italiana::ENL3L",
       "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "LU"
+      "old_value": "LU",
+      "new_value": "IT"
     },
     {
       "listing_key": "Borsa Italiana::ENL3S",
       "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Luxembourg"
+      "old_value": "Luxembourg",
+      "new_value": "Italy"
     },
     {
       "listing_key": "Borsa Italiana::ENL3S",
       "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "LU"
+      "old_value": "LU",
+      "new_value": "IT"
     },
     {
       "listing_key": "Borsa Italiana::FER3L",
       "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Luxembourg"
+      "old_value": "Luxembourg",
+      "new_value": "Italy"
     },
     {
       "listing_key": "Borsa Italiana::FER3L",
       "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "LU"
+      "old_value": "LU",
+      "new_value": "IT"
     },
     {
       "listing_key": "Borsa Italiana::FER3S",
       "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Luxembourg"
+      "old_value": "Luxembourg",
+      "new_value": "Italy"
     },
     {
       "listing_key": "Borsa Italiana::FER3S",
       "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "LU"
+      "old_value": "LU",
+      "new_value": "IT"
     },
     {
       "listing_key": "Borsa Italiana::FUT3",
       "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
+      "old_value": "Ireland",
+      "new_value": "Italy"
     },
     {
       "listing_key": "Borsa Italiana::FUT3",
       "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
+      "old_value": "IE",
+      "new_value": "IT"
     },
     {
       "listing_key": "Borsa Italiana::GAS",
       "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
+      "old_value": "Ireland",
+      "new_value": "Italy"
     },
     {
       "listing_key": "Borsa Italiana::GAS",
       "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
+      "old_value": "IE",
+      "new_value": "IT"
     },
     {
       "listing_key": "Borsa Italiana::GEN3L",
       "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Luxembourg"
+      "old_value": "Luxembourg",
+      "new_value": "Italy"
     },
     {
       "listing_key": "Borsa Italiana::GEN3L",
       "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "LU"
+      "old_value": "LU",
+      "new_value": "IT"
     },
     {
       "listing_key": "Borsa Italiana::GEN3S",
       "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Luxembourg"
+      "old_value": "Luxembourg",
+      "new_value": "Italy"
     },
     {
       "listing_key": "Borsa Italiana::GEN3S",
       "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "LU"
+      "old_value": "LU",
+      "new_value": "IT"
     },
     {
       "listing_key": "Borsa Italiana::HIM3",
       "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
+      "old_value": "Ireland",
+      "new_value": "Italy"
     },
     {
       "listing_key": "Borsa Italiana::HIM3",
       "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
+      "old_value": "IE",
+      "new_value": "IT"
     },
     {
       "listing_key": "Borsa Italiana::HOD3",
       "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
+      "old_value": "Ireland",
+      "new_value": "Italy"
     },
     {
       "listing_key": "Borsa Italiana::HOD3",
       "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
+      "old_value": "IE",
+      "new_value": "IT"
     },
     {
       "listing_key": "Borsa Italiana::INTS",
       "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
+      "old_value": "Ireland",
+      "new_value": "Italy"
     },
     {
       "listing_key": "Borsa Italiana::INTS",
       "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
+      "old_value": "IE",
+      "new_value": "IT"
     },
     {
       "listing_key": "Borsa Italiana::ISP3L",
       "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Luxembourg"
+      "old_value": "Luxembourg",
+      "new_value": "Italy"
     },
     {
       "listing_key": "Borsa Italiana::ISP3L",
       "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "LU"
+      "old_value": "LU",
+      "new_value": "IT"
     },
     {
       "listing_key": "Borsa Italiana::ISP3S",
       "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Luxembourg"
+      "old_value": "Luxembourg",
+      "new_value": "Italy"
     },
     {
       "listing_key": "Borsa Italiana::ISP3S",
       "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "LU"
+      "old_value": "LU",
+      "new_value": "IT"
     },
     {
       "listing_key": "Borsa Italiana::LDO3L",
       "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Luxembourg"
+      "old_value": "Luxembourg",
+      "new_value": "Italy"
     },
     {
       "listing_key": "Borsa Italiana::LDO3L",
       "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "LU"
+      "old_value": "LU",
+      "new_value": "IT"
     },
     {
       "listing_key": "Borsa Italiana::LDO3S",
       "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Luxembourg"
+      "old_value": "Luxembourg",
+      "new_value": "Italy"
     },
     {
       "listing_key": "Borsa Italiana::LDO3S",
       "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "LU"
+      "old_value": "LU",
+      "new_value": "IT"
     },
     {
       "listing_key": "Borsa Italiana::LEO2",
       "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
+      "old_value": "Ireland",
+      "new_value": "Italy"
     },
     {
       "listing_key": "Borsa Italiana::LEO2",
       "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
+      "old_value": "IE",
+      "new_value": "IT"
     },
     {
       "listing_key": "Borsa Italiana::LEOS",
       "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
+      "old_value": "Ireland",
+      "new_value": "Italy"
     },
     {
       "listing_key": "Borsa Italiana::LEOS",
       "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
+      "old_value": "IE",
+      "new_value": "IT"
     },
     {
       "listing_key": "Borsa Italiana::LLY3",
       "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
+      "old_value": "Ireland",
+      "new_value": "Italy"
     },
     {
       "listing_key": "Borsa Italiana::LLY3",
       "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
+      "old_value": "IE",
+      "new_value": "IT"
     },
     {
       "listing_key": "Borsa Italiana::LLYS",
       "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
+      "old_value": "Ireland",
+      "new_value": "Italy"
     },
     {
       "listing_key": "Borsa Italiana::LLYS",
       "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
+      "old_value": "IE",
+      "new_value": "IT"
     },
     {
       "listing_key": "Borsa Italiana::MIB5",
       "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
+      "old_value": "Ireland",
+      "new_value": "Italy"
     },
     {
       "listing_key": "Borsa Italiana::MIB5",
       "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
+      "old_value": "IE",
+      "new_value": "IT"
     },
     {
       "listing_key": "Borsa Italiana::MIBS",
       "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
+      "old_value": "Ireland",
+      "new_value": "Italy"
     },
     {
       "listing_key": "Borsa Italiana::MIBS",
       "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
+      "old_value": "IE",
+      "new_value": "IT"
     },
     {
       "listing_key": "Borsa Italiana::NVYB",
       "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
+      "old_value": "Ireland",
+      "new_value": "Italy"
     },
     {
       "listing_key": "Borsa Italiana::NVYB",
       "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
+      "old_value": "IE",
+      "new_value": "IT"
     },
     {
       "listing_key": "Borsa Italiana::PRY3L",
       "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Luxembourg"
+      "old_value": "Luxembourg",
+      "new_value": "Italy"
     },
     {
       "listing_key": "Borsa Italiana::PRY3L",
       "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "LU"
+      "old_value": "LU",
+      "new_value": "IT"
     },
     {
       "listing_key": "Borsa Italiana::PRY3S",
       "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Luxembourg"
+      "old_value": "Luxembourg",
+      "new_value": "Italy"
     },
     {
       "listing_key": "Borsa Italiana::PRY3S",
       "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "LU"
+      "old_value": "LU",
+      "new_value": "IT"
     },
     {
       "listing_key": "Borsa Italiana::RHM3",
       "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
+      "old_value": "Ireland",
+      "new_value": "Italy"
     },
     {
       "listing_key": "Borsa Italiana::RHM3",
       "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
+      "old_value": "IE",
+      "new_value": "IT"
     },
     {
       "listing_key": "Borsa Italiana::SANT",
       "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
+      "old_value": "Ireland",
+      "new_value": "Italy"
     },
     {
       "listing_key": "Borsa Italiana::SANT",
       "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
+      "old_value": "IE",
+      "new_value": "IT"
     },
     {
       "listing_key": "Borsa Italiana::SNK3",
       "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
+      "old_value": "Ireland",
+      "new_value": "Italy"
     },
     {
       "listing_key": "Borsa Italiana::SNK3",
       "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
+      "old_value": "IE",
+      "new_value": "IT"
     },
     {
       "listing_key": "Borsa Italiana::SPX3",
       "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
+      "old_value": "Ireland",
+      "new_value": "Italy"
     },
     {
       "listing_key": "Borsa Italiana::SPX3",
       "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
+      "old_value": "IE",
+      "new_value": "IT"
     },
     {
       "listing_key": "Borsa Italiana::ST3S",
       "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
+      "old_value": "Ireland",
+      "new_value": "Italy"
     },
     {
       "listing_key": "Borsa Italiana::ST3S",
       "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
+      "old_value": "IE",
+      "new_value": "IT"
     },
     {
       "listing_key": "Borsa Italiana::STL3L",
       "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Luxembourg"
+      "old_value": "Luxembourg",
+      "new_value": "Italy"
     },
     {
       "listing_key": "Borsa Italiana::STL3L",
       "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "LU"
+      "old_value": "LU",
+      "new_value": "IT"
     },
     {
       "listing_key": "Borsa Italiana::STL3S",
       "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Luxembourg"
+      "old_value": "Luxembourg",
+      "new_value": "Italy"
     },
     {
       "listing_key": "Borsa Italiana::STL3S",
       "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "LU"
+      "old_value": "LU",
+      "new_value": "IT"
     },
     {
       "listing_key": "Borsa Italiana::STM3L",
       "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Luxembourg"
+      "old_value": "Luxembourg",
+      "new_value": "Italy"
     },
     {
       "listing_key": "Borsa Italiana::STM3L",
       "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "LU"
+      "old_value": "LU",
+      "new_value": "IT"
     },
     {
       "listing_key": "Borsa Italiana::STM3S",
       "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Luxembourg"
+      "old_value": "Luxembourg",
+      "new_value": "Italy"
     },
     {
       "listing_key": "Borsa Italiana::STM3S",
       "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "LU"
+      "old_value": "LU",
+      "new_value": "IT"
     },
     {
       "listing_key": "Borsa Italiana::UNH3",
       "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
+      "old_value": "Ireland",
+      "new_value": "Italy"
     },
     {
       "listing_key": "Borsa Italiana::UNH3",
       "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
+      "old_value": "IE",
+      "new_value": "IT"
     },
     {
       "listing_key": "Borsa Italiana::UNI3S",
       "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Luxembourg"
+      "old_value": "Luxembourg",
+      "new_value": "Italy"
     },
     {
       "listing_key": "Borsa Italiana::UNI3S",
       "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "LU"
+      "old_value": "LU",
+      "new_value": "IT"
     },
     {
       "listing_key": "Borsa Italiana::WNAS",
       "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
+      "old_value": "Ireland",
+      "new_value": "Italy"
     },
     {
       "listing_key": "Borsa Italiana::WNAS",
       "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
+      "old_value": "IE",
+      "new_value": "IT"
     },
     {
       "listing_key": "Borsa Italiana::WRTY",
       "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
+      "old_value": "Ireland",
+      "new_value": "Italy"
     },
     {
       "listing_key": "Borsa Italiana::WRTY",
       "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
+      "old_value": "IE",
+      "new_value": "IT"
     },
     {
       "listing_key": "Borsa Italiana::WSPE",
       "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
+      "old_value": "Ireland",
+      "new_value": "Italy"
     },
     {
       "listing_key": "Borsa Italiana::WSPE",
       "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
+      "old_value": "IE",
+      "new_value": "IT"
     },
     {
       "listing_key": "Borsa Italiana::WTI",
       "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
+      "old_value": "Ireland",
+      "new_value": "Italy"
     },
     {
       "listing_key": "Borsa Italiana::WTI",
       "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
+      "old_value": "IE",
+      "new_value": "IT"
     },
     {
       "listing_key": "Borsa Italiana::WWRD",
       "field_name": "country",
-      "old_value": "Italy",
-      "new_value": "Ireland"
+      "old_value": "Ireland",
+      "new_value": "Italy"
     },
     {
       "listing_key": "Borsa Italiana::WWRD",
       "field_name": "country_code",
-      "old_value": "IT",
-      "new_value": "IE"
-    },
-    {
-      "listing_key": "HKEX::08121",
-      "field_name": "stock_sector",
-      "old_value": "Consumer Discretionary",
-      "new_value": "Communication Services"
-    },
-    {
-      "listing_key": "KOSDAQ::306620",
-      "field_name": "stock_sector",
-      "old_value": "Industrials",
-      "new_value": "Information Technology"
-    },
-    {
-      "listing_key": "NASDAQ::YHGJ",
-      "field_name": "stock_sector",
-      "old_value": "Industrials",
-      "new_value": "Consumer Discretionary"
-    },
-    {
-      "listing_key": "SSE::600576",
-      "field_name": "stock_sector",
-      "old_value": "Communication Services",
-      "new_value": "Consumer Discretionary"
-    },
-    {
-      "listing_key": "SSE::603061",
-      "field_name": "stock_sector",
-      "old_value": "Industrials",
-      "new_value": "Information Technology"
-    },
-    {
-      "listing_key": "XETRA::BRH",
-      "field_name": "stock_sector",
-      "old_value": "",
-      "new_value": "Financials"
-    },
-    {
-      "listing_key": "XETRA::FMQ",
-      "field_name": "stock_sector",
-      "old_value": "",
-      "new_value": "Materials"
+      "old_value": "IE",
+      "new_value": "IT"
     }
   ],
   "generated_official_change_evidence": [],
-  "generated_reviewed_transition_evidence": [],
+  "generated_reviewed_transition_evidence": [
+    {
+      "listing_key": "TSX::ICBB",
+      "ticker": "ICBB",
+      "exchange": "TSX",
+      "event_type": "symbol_changed",
+      "field_name": "ticker",
+      "old_value": "ICBB",
+      "new_value": "ICGB",
+      "before_row_sha256": "379dafa8c2f3f28733e13aca96572ac071f003300405d7382a0f877655267cf7",
+      "effective_at": "",
+      "observed_at": "2026-12-20T12:24:19Z",
+      "source_key": "ci_gam_fund_page",
+      "source_url": "https://funds.cifinancial.com/en/funds/ETFS/InvescoGlobalBondETF.html",
+      "source_report": "data/review_overrides/listing_transitions.csv",
+      "observation_id": "321c88d44fcde89f78ca0e95",
+      "evidence_status": "reviewed"
+    }
+  ],
   "venue_findings": [
     {
       "exchange": "ADX",
@@ -1961,12 +1127,12 @@
     },
     {
       "exchange": "NEO",
-      "before_rows": 374,
-      "after_rows": 247,
-      "shrink_pct": 33.957219,
-      "removed_rows": 127,
-      "unevidenced_removed_rows": 127,
-      "status": "fail"
+      "before_rows": 247,
+      "after_rows": 374,
+      "shrink_pct": 0.0,
+      "removed_rows": 0,
+      "unevidenced_removed_rows": 0,
+      "status": "pass"
     },
     {
       "exchange": "NGX",
@@ -2217,7 +1383,7 @@
       "after_rows": 2602,
       "shrink_pct": 0.0,
       "removed_rows": 1,
-      "unevidenced_removed_rows": 1,
+      "unevidenced_removed_rows": 0,
       "status": "pass"
     },
     {
