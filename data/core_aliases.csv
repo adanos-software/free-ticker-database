@@ -570,6 +570,7 @@ AMS::SOLVE,SOLVE,AMS,valour solana,name
 AMS::SP4S,SP4S,AMS,IE000H444PH5,isin
 AMS::SP4S,SP4S,AMS,s&p mid cap 400 swap,name
 AMS::SPLR,SPLR,AMS,XS3172423520,isin
+AMS::SPLR,SPLR,AMS,leverage shares -1x short palantir,name
 AMS::STEC,STEC,AMS,DE000A2QP398,isin
 AMS::STEC,STEC,AMS,A2QP39,wkn
 AMS::STOR,STOR,AMS,IE000DR59CI3,isin
@@ -28995,6 +28996,7 @@ Euronext::CAP,CAP,Euronext,FR0000125338,isin
 Euronext::CAP,CAP,Euronext,869858,wkn
 Euronext::CAP,CAP,Euronext,capgemini,name
 Euronext::CAPH,CAPH,Euronext,LU1446552652,isin
+Euronext::CAPH,CAPH,Euronext,ossiam shiller barclays cape us sector value tr,name
 Euronext::CARM,CARM,Euronext,FR0010828137,isin
 Euronext::CARM,CARM,Euronext,carmila,name
 Euronext::CAT31,CAT31,Euronext,FR0000045544,isin
@@ -30016,7 +30018,9 @@ Euronext::WHATS,WHATS,Euronext,whats cooking group,name
 Euronext::WLD,WLD,Euronext,FR0010315770,isin
 Euronext::WLDC,WLDC,Euronext,FR0014003IY1,isin
 Euronext::WLDH,WLDH,Euronext,FR0011660927,isin
+Euronext::WLDH,WLDH,Euronext,amundi msci world ii,name
 Euronext::WLDHC,WLDHC,Euronext,FR0014003N93,isin
+Euronext::WLDHC,WLDHC,Euronext,amundi msci world eur hedged,name
 Euronext::WLN,WLN,Euronext,FR00140182K6,isin
 Euronext::WLN,WLN,Euronext,worldline,name
 Euronext::WLSC,WLSC,Euronext,IE000QWCYQT0,isin
@@ -48272,7 +48276,11 @@ KRX::900140,900140,KRX,lvmc holdings,name
 KRX::950210,950210,KRX,KR8702070002,isin
 KRX::950210,950210,KRX,prestige biopharma,name
 LSE::020Y,020Y,LSE,IE00BSKRJX20,isin
+LSE::020Y,020Y,LSE,euro government bond 20yr target duration,name
+LSE::020Y,020Y,LSE,ishares euro government bond 20yr target duration,name
 LSE::0A06,0A06,LSE,IE00BDDRH631,isin
+LSE::0A06,0A06,LSE,short duration corporate bond,name
+LSE::0A06,0A06,LSE,ishares usd short duration corporate bond,name
 LSE::0A07,0A07,LSE,IE00BDDRH961,isin
 LSE::0A07,0A07,LSE,high yield bond mxn,name
 LSE::0A0K,0A0K,LSE,SE0011426428,isin
@@ -48998,6 +49006,8 @@ LSE::2AAP,2AAP,LSE,2x apple etp scs,name
 LSE::2AMD,2AMD,LSE,IE00BKT6ZG93,isin
 LSE::2AMD,2AMD,LSE,2x advanced micro devices etc,name
 LSE::2AMZ,2AMZ,LSE,IE00BF03XH11,isin
+LSE::2AMZ,2AMZ,LSE,2x amazon,name
+LSE::2AMZ,2AMZ,LSE,leverage shares 2x amazon,name
 LSE::2BAB,2BAB,LSE,IE00BK5C1C97,isin
 LSE::2BAB,2BAB,LSE,2x alibaba etc,name
 LSE::2BRE,2BRE,LSE,XS2399369110,isin
@@ -49005,13 +49015,19 @@ LSE::2BRE,2BRE,LSE,2x long berkshire hathaway brk-b etc,name
 LSE::2CAR,2CAR,LSE,XS2427363895,isin
 LSE::2CAR,2CAR,LSE,stoxx europe automobiles 2x leveraged,name
 LSE::2FB,2FB,LSE,IE00BF03XP94,isin
+LSE::2FB,2FB,LSE,2x facebook,name
+LSE::2FB,2FB,LSE,leverage shares 2x facebook,name
 LSE::2GOO,2GOO,LSE,IE00BF01VY89,isin
+LSE::2GOO,2GOO,LSE,2x alphabet,name
+LSE::2GOO,2GOO,LSE,leverage shares 2x alphabet,name
 LSE::2MCL,2MCL,LSE,IE00B94QKJ52,isin
 LSE::2MCL,2MCL,LSE,ftse 250 2x leveraged,name
 LSE::2MSF,2MSF,LSE,XS2820605314,isin
 LSE::2MU,2MU,LSE,IE00BKT66K01,isin
 LSE::2MU,2MU,LSE,2x micron technology etc,name
 LSE::2NFL,2NFL,LSE,IE00BD09ZW40,isin
+LSE::2NFL,2NFL,LSE,2x netflix,name
+LSE::2NFL,2NFL,LSE,leverage shares 2x netflix,name
 LSE::2OIG,2OIG,LSE,XS2427474023,isin
 LSE::2OIG,2OIG,LSE,stoxx europe oil & gas 2x short,name
 LSE::2PAL,2PAL,LSE,IE00B94QLN63,isin
@@ -49718,6 +49734,7 @@ LSE::BAB,BAB,LSE,babcock international group,name
 LSE::BABI,BABI,LSE,XS3068774887,isin
 LSE::BABI,BABI,LSE,incomeshares alibaba baba options etp,name
 LSE::BAES,BAES,LSE,XS2297551454,isin
+LSE::BAES,BAES,LSE,leverage shares -1x short boeing,name
 LSE::BAF,BAF,LSE,GB0000653112,isin
 LSE::BAF,BAF,LSE,british and american investment trust,name
 LSE::BAG,BAG,LSE,GB00B6XZKY75,isin
@@ -49736,6 +49753,7 @@ LSE::BB3M,BB3M,LSE,IE00BMD8KM66,isin
 LSE::BB3M,BB3M,LSE,jpm betabuilders us treasury bond 0-3 months,name
 LSE::BBCS,BBCS,LSE,IE000JNKVS10,isin
 LSE::BBDD,BBDD,LSE,IE00BJK9H860,isin
+LSE::BBDD,BBDD,LSE,jpmorgan betabuilders us equity,name
 LSE::BBDS,BBDS,LSE,IE0001O84583,isin
 LSE::BBDS,BBDS,LSE,jpmorgan etfs ireland icav - betabuilders us small cap equity,name
 LSE::BBGE,BBGE,LSE,IE00BJK9HD13,isin
@@ -50274,6 +50292,8 @@ LSE::CNYB,CNYB,LSE,IE00BYPC1H27,isin
 LSE::CO2,CO2,LSE,XS2353177293,isin
 LSE::CO2,CO2,LSE,sparkchange physical carbon eua etc,name
 LSE::CO3S,CO3S,LSE,XS3107206156,isin
+LSE::CO3S,CO3S,LSE,3x short coinbase,name
+LSE::CO3S,CO3S,LSE,leverage shares -3x short coinbase,name
 LSE::COA,COA,LSE,GB00B4YZN328,isin
 LSE::COA,COA,LSE,coats group,name
 LSE::COA,COA,LSE,coats,name
@@ -50702,6 +50722,7 @@ LSE::EGL,EGL,LSE,ecofin global utilities and infrastructure trust,name
 LSE::EGLN,EGLN,LSE,IE00B4ND3602,isin
 LSE::EGMW,EGMW,LSE,IE00BHZPJ569,isin
 LSE::EGOG,EGOG,LSE,LU1974694637,isin
+LSE::EGOG,EGOG,LSE,ubs j.p. morgan global government esg liquid bond,name
 LSE::EGOV,EGOV,LSE,LU1974693662,isin
 LSE::EGOV,EGOV,LSE,ubs sicav - j.p. morgan global government esg liquid bond,name
 LSE::EGRA,EGRA,LSE,IE00BZ56TQ67,isin
@@ -51003,7 +51024,10 @@ LSE::FANE,FANE,LSE,graniteshares faang etc,name
 LSE::FAR,FAR,LSE,GG00BGDYDZ69,isin
 LSE::FAR,FAR,LSE,ferro-alloy resources,name
 LSE::FASA,FASA,LSE,IE0003RA2ZR3,isin
+LSE::FASA,FASA,LSE,invesco ftse all esg climate,name
+LSE::FASA,FASA,LSE,invesco ftse all share esg climate,name
 LSE::FASE,FASE,LSE,IE00BN7J5Z03,isin
+LSE::FASE,FASE,LSE,invesco markets ii - invesco ftse all esg climate,name
 LSE::FBRT,FBRT,LSE,JE00B78CP782,isin
 LSE::FBRT,FBRT,LSE,brent crude oil longer dated,name
 LSE::FBT,FBT,LSE,IE00BL0L0H60,isin
@@ -51519,6 +51543,8 @@ LSE::GRP,GRP,LSE,greencoat renewables,name
 LSE::GRWY,GRWY,LSE,XS3337374774,isin
 LSE::GRWY,GRWY,LSE,incomeshares 75/10/15 multi-asset growth etp,name
 LSE::GS2,GS2,LSE,IE00BF03XR19,isin
+LSE::GS2,GS2,LSE,2x goldman sachs,name
+LSE::GS2,GS2,LSE,leverage shares 2x goldman sachs,name
 LSE::GSC,GSC,LSE,GB00BP38X172,isin
 LSE::GSC,GSC,LSE,gs chain,name
 LSE::GSCT,GSCT,LSE,GB00BKLXD974,isin
@@ -51876,6 +51902,7 @@ LSE::IAUP,IAUP,LSE,ishares gold producers,name
 LSE::IAUS,IAUS,LSE,IE00B5377D42,isin
 LSE::IB01,IB01,LSE,IE00BGSF1X88,isin
 LSE::IB1T,IB1T,LSE,XS2940466316,isin
+LSE::IB1T,IB1T,LSE,bitcoin etp,name
 LSE::IBCI,IBCI,LSE,IE00B0M62X26,isin
 LSE::IBCI,IBCI,LSE,inflation linked govt bond,name
 LSE::IBCX,IBCX,LSE,IE0032523478,isin
@@ -52384,12 +52411,14 @@ LSE::JOG,JOG,LSE,jersey oil and gas,name
 LSE::JPAS,JPAS,LSE,IE00BG8BCY43,isin
 LSE::JPBM,JPBM,LSE,IE00BDFC6G93,isin
 LSE::JPCT,JPCT,LSE,IE00BMDWYZ92,isin
+LSE::JPCT,JPCT,LSE,jpm carbon transition global equity ctb,name
 LSE::JPEA,JPEA,LSE,IE00BYXYYK40,isin
 LSE::JPEL,JPEL,LSE,GG00BVPBWF31,isin
 LSE::JPEL,JPEL,LSE,jpel private equity,name
 LSE::JPGB,JPGB,LSE,JE00B3QBQJ84,isin
 LSE::JPGL,JPGL,LSE,IE00BJRCLL96,isin
 LSE::JPHG,JPHG,LSE,LU1681039308,isin
+LSE::JPHG,JPHG,LSE,amundi jpx-nikkei 400 gbp daily hedged,name
 LSE::JPHU,JPHU,LSE,LU1681039217,isin
 LSE::JPHY,JPHY,LSE,IE000LZI2UH4,isin
 LSE::JPHY,JPHY,LSE,jpmorgan high yield bond active,name
@@ -52422,6 +52451,8 @@ LSE::JRDM,JRDM,LSE,jpmorgan etfs ireland icav - global emerging markets research
 LSE::JRDU,JRDU,LSE,IE00BJ06C044,isin
 LSE::JRDU,JRDU,LSE,jpmorgan etfs ireland icav jpm us rei equity esg,name
 LSE::JRDZ,JRDZ,LSE,IE000783LRG9,isin
+LSE::JRDZ,JRDZ,LSE,jpmorgan eurozone research enhanced equity,name
+LSE::JRDZ,JRDZ,LSE,jpmorgan eurozone research enhanced index equity,name
 LSE::JREI,JREI,LSE,IE00005YSIA4,isin
 LSE::JREJ,JREJ,LSE,IE00BP2NF958,isin
 LSE::JREU,JREU,LSE,IE00BF4G7076,isin
@@ -52449,7 +52480,9 @@ LSE::JUES,JUES,LSE,IE000RSCXLM4,isin
 LSE::JUGI,JUGI,LSE,GB00BF7L8P11,isin
 LSE::JUGI,JUGI,LSE,jpmorgan uk small cap growth & income,name
 LSE::JUKC,JUKC,LSE,IE0009YQE5W1,isin
+LSE::JUKC,JUKC,LSE,jpmorgan uk equity core,name
 LSE::JUKE,JUKE,LSE,IE000TZT3JJ0,isin
+LSE::JUKE,JUKE,LSE,jpmorgan etfs ireland icav - uk equity core,name
 LSE::JUP,JUP,LSE,GB00B53P2009,isin
 LSE::JUP,JUP,LSE,jupiter fund management,name
 LSE::JUSC,JUSC,LSE,GB00BJL5F346,isin
@@ -53166,6 +53199,8 @@ LSE::NUCG,NUCG,LSE,IE000M7V94E1,isin
 LSE::NV3S,NV3S,LSE,XS2944874416,isin
 LSE::NV3S,NV3S,LSE,3x short nvidia nvda etp securities,name
 LSE::NVD2,NVD2,LSE,XS2820604853,isin
+LSE::NVD2,NVD2,LSE,2x nvidia,name
+LSE::NVD2,NVD2,LSE,leverage shares 2x nvidia,name
 LSE::NVDI,NVDI,LSE,XS2852999692,isin
 LSE::NVDI,NVDI,LSE,incomeshares nvidia nvda options etp,name
 LSE::NWF,NWF,LSE,GB0006523608,isin
@@ -53311,6 +53346,7 @@ LSE::PAUS,PAUS,LSE,invesco msci usa esg climate paris aligned,name
 LSE::PAVE,PAVE,LSE,IE00BLCHJ534,isin
 LSE::PAVE,PAVE,LSE,u.s. infrastructure development accumulating,name
 LSE::PAVG,PAVG,LSE,IE00BLCHJ641,isin
+LSE::PAVG,PAVG,LSE,global x u.s. infrastructure development,name
 LSE::PAWD,PAWD,LSE,IE000V93BNU0,isin
 LSE::PAWD,PAWD,LSE,invesco msci world esg climate paris aligned,name
 LSE::PAXG,PAXG,LSE,LU1220245556,isin
@@ -53320,6 +53356,7 @@ LSE::PBEE,PBEE,LSE,GB00BNDRLN84,isin
 LSE::PBEE,PBEE,LSE,pensionbee group,name
 LSE::PBEE,PBEE,LSE,pensionbee,name
 LSE::PBRT,PBRT,LSE,JE00B766LB87,isin
+LSE::PBRT,PBRT,LSE,wisdomtree brent crude oil gbp daily hedged,name
 LSE::PCA,PCA,LSE,GB00BF5SGF06,isin
 LSE::PCA,PCA,LSE,palace capital,name
 LSE::PCFT,PCFT,LSE,GB00B9XQT119,isin
@@ -53404,6 +53441,7 @@ LSE::PIGI,PIGI,LSE,IE00BL643144,isin
 LSE::PIGI,PIGI,LSE,digital infrastructure and connectivity - accumulating,name
 LSE::PIKA,PIKA,LSE,IE000YYVSM16,isin
 LSE::PIMT,PIMT,LSE,JE00B63MJ075,isin
+LSE::PIMT,PIMT,LSE,wisdomtree industrial metals gbp daily hedged,name
 LSE::PINE,PINE,LSE,GB00BSB7BS06,isin
 LSE::PINE,PINE,LSE,pinewood technologies group,name
 LSE::PINT,PINT,LSE,GB00BLNNFL88,isin
@@ -53849,6 +53887,7 @@ LSE::SBIA,SBIA,LSE,state bank of india each 10 inr1,name
 LSE::SBID,SBID,LSE,US8565522039,isin
 LSE::SBID,SBID,LSE,state bank of india,name
 LSE::SBIE,SBIE,LSE,XS2337093525,isin
+LSE::SBIE,SBIE,LSE,leverage shares -1x short baidu,name
 LSE::SBO,SBO,LSE,GB00BN7JZR28,isin
 LSE::SBO,SBO,LSE,schroder british opportunities trus,name
 LSE::SBRE,SBRE,LSE,GB00BYWVDP49,isin
@@ -53898,6 +53937,8 @@ LSE::SDGX,SDGX,LSE,xtrackers msci global sdgs,name
 LSE::SDHA,SDHA,LSE,IE00BZ17CN18,isin
 LSE::SDHG,SDHG,LSE,IE00BCRY6003,isin
 LSE::SDHG,SDHG,LSE,A1W373,wkn
+LSE::SDHG,SDHG,LSE,short duration high yield corporate bond,name
+LSE::SDHG,SDHG,LSE,ishares usd short duration high yield corporate bond,name
 LSE::SDI,SDI,LSE,GB00B3FBWW43,isin
 LSE::SDI,SDI,LSE,sdi group,name
 LSE::SDIA,SDIA,LSE,IE00BYXYYP94,isin
@@ -53976,6 +54017,7 @@ LSE::SGQX,SGQX,LSE,LU1040688639,isin
 LSE::SGRO,SGRO,LSE,GB00B5ZN1N88,isin
 LSE::SGRO,SGRO,LSE,segro,name
 LSE::SGSE,SGSE,LSE,XS2297553153,isin
+LSE::SGSE,SGSE,LSE,leverage shares -1x short goldman sachs,name
 LSE::SGSU,SGSU,LSE,IE00BK7Y2S64,isin
 LSE::SGWS,SGWS,LSE,IE00BMZ17T93,isin
 LSE::SHAW,SHAW,LSE,GB00BV9DPV21,isin
@@ -54040,6 +54082,7 @@ LSE::SMSD,SMSD,LSE,796050,wkn
 LSE::SMT,SMT,LSE,GB00BLDYK618,isin
 LSE::SMT,SMT,LSE,scottish mortgage investment trust,name
 LSE::SMTC,SMTC,LSE,LU1248511575,isin
+LSE::SMTC,SMTC,LSE,amundi smart overnight return usd hedged,name
 LSE::SMTV,SMTV,LSE,IE000SBU19F7,isin
 LSE::SMUD,SMUD,LSE,IE00BFNM3C07,isin
 LSE::SMV,SMV,LSE,GB00BNG8T458,isin
@@ -54103,6 +54146,7 @@ LSE::SP5G,SP5G,LSE,LU1950341179,isin
 LSE::SP5G,SP5G,LSE,s&p 500 - to,name
 LSE::SPA,SPA,LSE,GB00BFZ45C84,isin
 LSE::SPAP,SPAP,LSE,IE00B4LJS984,isin
+LSE::SPAP,SPAP,LSE,source physical palladium p,name
 LSE::SPDA,SPDA,LSE,IE000JQ2IJD3,isin
 LSE::SPDA,SPDA,LSE,ubs irl ubsetf s&p usa dividend esg elite,name
 LSE::SPDI,SPDI,LSE,CY0102102213,isin
@@ -54210,6 +54254,7 @@ LSE::STB,STB,LSE,secure trust bank,name
 LSE::STCM,STCM,LSE,MYA004433001,isin
 LSE::STCM,STCM,LSE,steppe cement,name
 LSE::STEA,STEA,LSE,IE00BD26N851,isin
+LSE::STEA,STEA,LSE,pimco short-term high yield corporate bond index source,name
 LSE::STEM,STEM,LSE,GB00B0KM9T71,isin
 LSE::STEM,STEM,LSE,sthree,name
 LSE::STEN,STEN,LSE,IE000Z6ZLD60,isin
@@ -54437,8 +54482,11 @@ LSE::TINM,TINM,LSE,JE00B2QY0H68,isin
 LSE::TIP5,TIP5,LSE,IE00BDQYWQ65,isin
 LSE::TIP5,TIP5,LSE,tips 0-5 class,name
 LSE::TIPA,TIPA,LSE,LU1452600197,isin
+LSE::TIPA,TIPA,LSE,lyxor core us tips,name
 LSE::TIPG,TIPG,LSE,LU1452600270,isin
 LSE::TIPH,TIPH,LSE,LU1452600601,isin
+LSE::TIPH,TIPH,LSE,us tips,name
+LSE::TIPH,TIPH,LSE,lyxor us tips,name
 LSE::TIPX,TIPX,LSE,IE00090GHHQ4,isin
 LSE::TIPX,TIPX,LSE,state street spdr bloomberg u.s. tips,name
 LSE::TIR,TIR,LSE,GB0002308525,isin
@@ -54610,6 +54658,7 @@ LSE::U13G,U13G,LSE,LU1407887162,isin
 LSE::U13G,U13G,LSE,iboxx treasuries 1-3y,name
 LSE::U37G,U37G,LSE,LU1407888996,isin
 LSE::U37H,U37H,LSE,LU1407889457,isin
+LSE::U37H,U37H,LSE,lyxor us treasury 3-7y,name
 LSE::U71G,U71G,LSE,LU1407888053,isin
 LSE::U71G,U71G,LSE,us treasury 7-10y,name
 LSE::U71H,U71H,LSE,LU1407888483,isin
@@ -54674,6 +54723,7 @@ LSE::UC96,UC96,LSE,IE00BX7RR706,isin
 LSE::UC97,UC97,LSE,LU1215461085,isin
 LSE::UC99,UC99,LSE,IE00BX7RRJ27,isin
 LSE::UCRP,UCRP,LSE,LU1806495575,isin
+LSE::UCRP,UCRP,LSE,amundi solutions - amundi us sri,name
 LSE::UD02,UD02,LSE,LU1215454460,isin
 LSE::UD03,UD03,LSE,LU1215452928,isin
 LSE::UD04,UD04,LSE,LU1215451524,isin
@@ -55642,6 +55692,8 @@ LSE::XZEZ,XZEZ,LSE,IE00BNC1G699,isin
 LSE::XZEZ,XZEZ,LSE,xtrackers msci emu esg 1c,name
 LSE::XZHE,XZHE,LSE,IE0006GNB732,isin
 LSE::XZHS,XZHS,LSE,IE0006YM7D84,isin
+LSE::XZHS,XZHS,LSE,xtrackers esg high yield corporate bond,name
+LSE::XZHS,XZHS,LSE,xtrackers esg usd high yield corporate bond,name
 LSE::XZMD,XZMD,LSE,IE000UMV0L21,isin
 LSE::XZMD,XZMD,LSE,xtrackers msci usa esg 1d,name
 LSE::XZSP,XZSP,LSE,IE0007ULOZS8,isin
@@ -86517,6 +86569,7 @@ SIX::ARYN,ARYN,SIX,aryzta,name
 SIX::ASCN,ASCN,SIX,CH0011339204,isin
 SIX::ASCN,ASCN,SIX,ascom holding,name
 SIX::ASOL,ASOL,SIX,CH1114873776,isin
+SIX::ASOL,ASOL,SIX,21shares solana staking,name
 SIX::ASWN,ASWN,SIX,CH0404880129,isin
 SIX::ASWN,ASWN,SIX,asmallworld,name
 SIX::AT1C,AT1C,SIX,IE00BLM1CB28,isin
@@ -86722,6 +86775,7 @@ SIX::DTLC,DTLC,SIX,IE00BD8PH067,isin
 SIX::DXJD,DXJD,SIX,IE00BYQCZL35,isin
 SIX::E50CC,E50CC,SIX,IE00BLDGHQ61,isin
 SIX::EAST,EAST,SIX,LU2090063160,isin
+SIX::EAST,EAST,SIX,lyxor msci eastern europe ex russia,name
 SIX::EBB,EBB,SIX,CH0597194171,isin
 SIX::EBB,EBB,SIX,empire brand building,name
 SIX::EFGN,EFGN,SIX,CH0022268228,isin
@@ -86889,6 +86943,8 @@ SIX::IWDC,IWDC,SIX,IE00B8BVCK12,isin
 SIX::JFN,JFN,SIX,CH0017875789,isin
 SIX::JFN,JFN,SIX,jungfraubahn holding,name
 SIX::JJEC,JJEC,SIX,IE0003B6RHN4,isin
+SIX::JJEC,JJEC,SIX,jpmorgan japan research enhanced equity,name
+SIX::JJEC,JJEC,SIX,jpmorgan japan research enhanced index equity chf hedged,name
 SIX::JMBC,JMBC,SIX,IE00BL2F2474,isin
 SIX::JPEUR,JPEUR,SIX,LU1169822001,isin
 SIX::JPNCHF,JPNCHF,SIX,LU1169821888,isin
@@ -87059,6 +87115,7 @@ SIX::SEAN,SEAN,SIX,swiss estates,name
 SIX::SECM,SECM,SIX,LU3121015302,isin
 SIX::SECM,SECM,SIX,state street emerging markets systematic equity tilted enhanced,name
 SIX::SEMD,SEMD,SIX,LU2090063327,isin
+SIX::SEMD,SEMD,SIX,lyxor msci semiconductors esg filtered,name
 SIX::SEMR,SEMR,SIX,LU3121015211,isin
 SIX::SEMR,SEMR,SIX,state street emerging markets screened enhanced equity,name
 SIX::SENS,SENS,SIX,CH0406705126,isin
@@ -123368,14 +123425,19 @@ XETRA::00X0,00X0,XETRA,industrial metals - etc,name
 XETRA::00XJ,00XJ,XETRA,JE00B78NPY84,isin
 XETRA::00XJ,00XJ,XETRA,agriculture etc,name
 XETRA::00XK,00XK,XETRA,JE00B78NNS84,isin
+XETRA::00XK,00XK,XETRA,wisdomtree broad commodities eur daily hedged,name
 XETRA::00XL,00XL,XETRA,JE00B4PDKD43,isin
+XETRA::00XL,00XL,XETRA,wisdomtree copper eur daily hedged,name
 XETRA::00XM,00XM,XETRA,JE00B44F1611,isin
 XETRA::00XM,00XM,XETRA,wti crude oil - etc,name
 XETRA::00XN,00XN,XETRA,JE00B4RKQV36,isin
+XETRA::00XN,00XN,XETRA,wisdomtree gold eur daily hedged,name
 XETRA::00XP,00XP,XETRA,JE00B6XF0923,isin
+XETRA::00XP,00XP,XETRA,wisdomtree natural gas eur daily hedged,name
 XETRA::00XQ,00XQ,XETRA,JE00B78NPQ01,isin
 XETRA::00XQ,00XQ,XETRA,precious metals - etc,name
 XETRA::00XR,00XR,XETRA,JE00B5SV2703,isin
+XETRA::00XR,00XR,XETRA,wisdomtree silver eur daily hedged,name
 XETRA::00XS,00XS,XETRA,JE00B78NNK09,isin
 XETRA::00XT,00XT,XETRA,JE00B7305Z55,isin
 XETRA::02P,02P,XETRA,DE000A0AFGF3,isin
@@ -123409,8 +123471,12 @@ XETRA::0GZL,0GZL,XETRA,bnpp rici enhanced metals er hedge etc,name
 XETRA::0M0,0M0,XETRA,DE000A3ESL51,isin
 XETRA::0M0,0M0,XETRA,averdion inh,name
 XETRA::0NS,0NS,XETRA,LU2451511526,isin
+XETRA::0NS,0NS,XETRA,amundi prime us treasury bond 0-1 y sgd,name
+XETRA::0NS,0NS,XETRA,amundi prime us treasury bond 0-1 y sgd hedged,name
 XETRA::0SWE,0SWE,XETRA,LU3078637660,isin
+XETRA::0SWE,0SWE,XETRA,ossiam msci world - 1c,name
 XETRA::0SWU,0SWU,XETRA,LU3078637405,isin
+XETRA::0SWU,0SWU,XETRA,ossiam msci world,name
 XETRA::0USE,0USE,XETRA,LU2997383372,isin
 XETRA::0USE,0USE,XETRA,ossiam s&p500 - 1c,name
 XETRA::0USU,0USU,XETRA,LU2997383455,isin
@@ -123420,6 +123486,7 @@ XETRA::10AK,10AK,XETRA,LU1737653631,isin
 XETRA::10AL,10AL,XETRA,LU1737653714,isin
 XETRA::10AL,10AL,XETRA,amundi solutions - amundi jp morgan emu govies 1-10,name
 XETRA::10AM,10AM,XETRA,LU1737654019,isin
+XETRA::10AM,10AM,XETRA,amundi solutions - amundi global agg 500m,name
 XETRA::123F,123F,XETRA,DE000A2P4HL9,isin
 XETRA::123F,123F,XETRA,123fahrschule,name
 XETRA::14D,14D,XETRA,DE000A3CN9R8,isin
@@ -123621,6 +123688,7 @@ XETRA::75S,75S,XETRA,DE000A3CM708,isin
 XETRA::7LI,7LI,XETRA,US50212V1008,isin
 XETRA::7LI,7LI,XETRA,lpl financial hlds dl- 01,name
 XETRA::7USH,7USH,XETRA,LU1407888137,isin
+XETRA::7USH,7USH,XETRA,amundi us treasury bond 7-10y eur hedged,name
 XETRA::7V0,7V0,XETRA,DE000A3C35W0,isin
 XETRA::7V0,7V0,XETRA,novogenia,name
 XETRA::81D,81D,XETRA,CH0451123589,isin
@@ -123631,6 +123699,8 @@ XETRA::8PSA,8PSA,XETRA,invesco physical platinum etc,name
 XETRA::8PSE,8PSE,XETRA,XS2183935274,isin
 XETRA::8PSG,8PSG,XETRA,IE00B579F325,isin
 XETRA::8R80,8R80,XETRA,LU1646360039,isin
+XETRA::8R80,8R80,XETRA,amundi msci japan sri pab,name
+XETRA::8R80,8R80,XETRA,amundi index msci japan sri pab,name
 XETRA::8TRA,8TRA,XETRA,DE000TRAT0N7,isin
 XETRA::8TRA,8TRA,XETRA,traton inh,name
 XETRA::8TRA,8TRA,XETRA,traton,name
@@ -123757,6 +123827,7 @@ XETRA::AHYS,AHYS,XETRA,LU1617164998,isin
 XETRA::AHYT,AHYT,XETRA,IE000IAPH329,isin
 XETRA::AHYW,AHYW,XETRA,LU3206582846,isin
 XETRA::AHYY,AHYY,XETRA,LU3206582929,isin
+XETRA::AHYY,AHYY,XETRA,amundi core msci world swap eur hedged,name
 XETRA::AHYZ,AHYZ,XETRA,LU2490201840,isin
 XETRA::AHYZ,AHYZ,XETRA,amundi solutions - amundi msci japan esg broad ctb,name
 XETRA::AICT,AICT,XETRA,IE00018U4PN8,isin
@@ -123851,6 +123922,7 @@ XETRA::ASR3,ASR3,XETRA,bnp paribas easy bond sri fossil free 1-3y,name
 XETRA::ASR5,ASR5,XETRA,LU2008761053,isin
 XETRA::ASR5,ASR5,XETRA,bnp paribas easy bond sri fossil free 3-5y,name
 XETRA::ASRC,ASRC,XETRA,LU1547515053,isin
+XETRA::ASRC,ASRC,XETRA,bnp paribas easy jpm esg embi global diversified composite,name
 XETRA::ASRD,ASRD,XETRA,LU1547515137,isin
 XETRA::ASRE,ASRE,XETRA,LU2244387457,isin
 XETRA::ASRE,ASRE,XETRA,bnp paribas easy jpm esg emu government bond ig 3-5 y capitalisation,name
@@ -123858,6 +123930,7 @@ XETRA::ASRE,ASRE,XETRA,bnp paribas easy jpm esg emu government bond ig 3-5y cap,
 XETRA::ASRF,ASRF,XETRA,LU2244386053,isin
 XETRA::ASRF,ASRF,XETRA,bnp paribas easy high yield sri fossil free,name
 XETRA::ASRG,ASRG,XETRA,LU2244386137,isin
+XETRA::ASRG,ASRG,XETRA,bnp paribas easy eur corp bond sri fossil free,name
 XETRA::ASRI,ASRI,XETRA,LU1859444769,isin
 XETRA::ASRI,ASRI,XETRA,bnp paribas easy corporate bond sri fossil free,name
 XETRA::ASRN,ASRN,XETRA,LU2365458731,isin
@@ -123873,6 +123946,7 @@ XETRA::ASRT,ASRT,XETRA,bnp paribas easy corporate bond sri pab,name
 XETRA::ASRX,ASRX,XETRA,LU2446383338,isin
 XETRA::ASRX,ASRX,XETRA,bnp paribas easy bond sri pab 3-5y,name
 XETRA::ASRY,ASRY,XETRA,IE000W8HP9L8,isin
+XETRA::ASRY,ASRY,XETRA,bnp paribas easy msci world esg filtered min te,name
 XETRA::ASRZ,ASRZ,XETRA,LU2533813023,isin
 XETRA::ASWA,ASWA,XETRA,IE0006WPPA00,isin
 XETRA::ASWA,ASWA,XETRA,european green deal,name
@@ -124107,7 +124181,9 @@ XETRA::BIKE,BIKE,XETRA,bike24 holding,name
 XETRA::BJL0,BJL0,XETRA,LU2823898437,isin
 XETRA::BJL0,BJL0,XETRA,bnp paribas easy esg enhanced bond 2027 - distribution,name
 XETRA::BJL1,BJL1,XETRA,LU2868143954,isin
+XETRA::BJL1,BJL1,XETRA,bnp paribas easy jpm screened embi global diversified composite,name
 XETRA::BJL2,BJL2,XETRA,LU2868144093,isin
+XETRA::BJL2,BJL2,XETRA,bnp paribas easy jpm screened embi global diversified composite - capitalisation,name
 XETRA::BJL5,BJL5,XETRA,LU2929405640,isin
 XETRA::BJL5,BJL5,XETRA,bnp paribas easy jpm screened embi global diversified composite - cap,name
 XETRA::BJL6,BJL6,XETRA,LU2881684745,isin
@@ -124119,6 +124195,7 @@ XETRA::BJL9,BJL9,XETRA,bnp paribas easy jpm esg emu government bond ig 5-7y,name
 XETRA::BJLB,BJLB,XETRA,IE0006O3TTP9,isin
 XETRA::BJLC,BJLC,XETRA,LU2533810276,isin
 XETRA::BJLD,BJLD,XETRA,LU2533812728,isin
+XETRA::BJLD,BJLD,XETRA,bnp paribas easy aggregate bond sri fossil free,name
 XETRA::BJLE,BJLE,XETRA,LU2194447293,isin
 XETRA::BJLE,BJLE,XETRA,bnp paribas easy - ecpi global esg blue economy cap,name
 XETRA::BJLF,BJLF,XETRA,LU2533812991,isin
@@ -124128,6 +124205,7 @@ XETRA::BJLI,BJLI,XETRA,LU2533812058,isin
 XETRA::BJLJ,BJLJ,XETRA,LU2616774076,isin
 XETRA::BJLK,BJLK,XETRA,LU2616776444,isin
 XETRA::BJLL,BJLL,XETRA,LU2533811910,isin
+XETRA::BJLL,BJLL,XETRA,bnp paribas easy eur corp bond sri fossil free ultrashort duration,name
 XETRA::BJLP,BJLP,XETRA,LU2697596828,isin
 XETRA::BJLP,BJLP,XETRA,bnp paribas easy esg enhanced corporate,name
 XETRA::BJLQ,BJLQ,XETRA,LU2697597719,isin
@@ -124293,6 +124371,7 @@ XETRA::C099,C099,XETRA,amundi bloomberg equal-weight commodity ex-agriculture eu
 XETRA::C0M,C0M,XETRA,DE000A2QDNX9,isin
 XETRA::C0M,C0M,XETRA,ccs abwicklungs,name
 XETRA::C101,C101,XETRA,LU2090062352,isin
+XETRA::C101,C101,XETRA,lyxor fed funds us dollar cash,name
 XETRA::C1V0,C1V0,XETRA,DE000A0KE043,isin
 XETRA::C1V0,C1V0,XETRA,mvise,name
 XETRA::C3R,C3R,XETRA,DE000A41YFJ9,isin
@@ -124764,6 +124843,8 @@ XETRA::E8X,E8X,XETRA,DE000A0KFKH0,isin
 XETRA::E8X,E8X,XETRA,elexxion,name
 XETRA::E903,E903,XETRA,DE000ETF9033,isin
 XETRA::E907,E907,XETRA,DE000ETF9074,isin
+XETRA::E907,E907,XETRA,1 mdax,name
+XETRA::E907,E907,XETRA,lyxor 1 mdax,name
 XETRA::E908,E908,XETRA,DE000ETF9082,isin
 XETRA::E909,E909,XETRA,DE000ETF9090,isin
 XETRA::E960,E960,XETRA,DE000ETF9603,isin
@@ -124799,6 +124880,7 @@ XETRA::ECMS,ECMS,XETRA,IE000PA766T7,isin
 XETRA::ECMS,ECMS,XETRA,invesco corporate bond short duration esg multi-factor,name
 XETRA::ECR1,ECR1,XETRA,LU2300294316,isin
 XETRA::ECR3,ECR3,XETRA,LU2037748774,isin
+XETRA::ECR3,ECR3,XETRA,amundi index euro corporate sri 0-3 y,name
 XETRA::ECTA,ECTA,XETRA,IE000U3XZQN5,isin
 XETRA::ECTD,ECTD,XETRA,IE000ZQF1PE1,isin
 XETRA::ECX,ECX,XETRA,DE000A37FT41,isin
@@ -124807,6 +124889,7 @@ XETRA::ED4,ED4,XETRA,CH0303692047,isin
 XETRA::ED4,ED4,XETRA,edag engineering g.sf- 04,name
 XETRA::ED4,ED4,XETRA,edag engineering group,name
 XETRA::EDE0,EDE0,XETRA,LU2823895250,isin
+XETRA::EDE0,EDE0,XETRA,bnp paribas easy global aggregate bond sri fossil free,name
 XETRA::EDEA,EDEA,XETRA,LU2993390843,isin
 XETRA::EDEC,EDEC,XETRA,LU2993390686,isin
 XETRA::EDEC,EDEC,XETRA,bnp paribas easy s&p 500 ii,name
@@ -124824,6 +124907,7 @@ XETRA::EDEK,EDEK,XETRA,bnp paribas easy alpha enhanced a corporate bond capitali
 XETRA::EDEN,EDEN,XETRA,LU3025346910,isin
 XETRA::EDEN,EDEN,XETRA,bnp paribas easy jpm esg emu government bond ig 1-10y,name
 XETRA::EDEP,EDEP,XETRA,LU3086271106,isin
+XETRA::EDEP,EDEP,XETRA,bnp paribas easy msci world ii,name
 XETRA::EDEQ,EDEQ,XETRA,LU3086268227,isin
 XETRA::EDEQ,EDEQ,XETRA,bnp paribas easy esg enhanced emu capitalisation,name
 XETRA::EDET,EDET,XETRA,LU3025345789,isin
@@ -124851,6 +124935,7 @@ XETRA::EDMC,EDMC,XETRA,ishs 3-wehie hgdeod,name
 XETRA::EDMJ,EDMJ,XETRA,IE00BHZPJ452,isin
 XETRA::EDMU,EDMU,XETRA,IE00BHZPJ908,isin
 XETRA::EEA0,EEA0,XETRA,LU3405561609,isin
+XETRA::EEA0,EEA0,XETRA,bnp paribas easy global equity long/short,name
 XETRA::EEA1,EEA1,XETRA,LU3215533467,isin
 XETRA::EEA1,EEA1,XETRA,bnp paribas easy msci china a capitalization,name
 XETRA::EEA3,EEA3,XETRA,LU2446383254,isin
@@ -124860,9 +124945,11 @@ XETRA::EEAA,EEAA,XETRA,A1W15E,wkn
 XETRA::EEAA,EEAA,XETRA,bnp paribas easy ftse epra/nareit eurozone capped cap,name
 XETRA::EEAB,EEAB,XETRA,LU3243907741,isin
 XETRA::EEAC,EEAC,XETRA,LU3250315499,isin
+XETRA::EEAC,EEAC,XETRA,bnp paribas easy global aggregate bond sri fossil free capitalisation,name
 XETRA::EEAD,EEAD,XETRA,LU3257630510,isin
 XETRA::EEAE,EEAE,XETRA,LU3257630437,isin
 XETRA::EEAF,EEAF,XETRA,LU3173209654,isin
+XETRA::EEAF,EEAF,XETRA,bnp paribas easy msci world ii capitalisation,name
 XETRA::EEAH,EEAH,XETRA,LU3086271288,isin
 XETRA::EEAH,EEAH,XETRA,bnp paribas easy msci world ii distribution,name
 XETRA::EEAI,EEAI,XETRA,LU3215529275,isin
@@ -124878,6 +124965,8 @@ XETRA::EEAR,EEAR,XETRA,LU3256186639,isin
 XETRA::EEAS,EEAS,XETRA,LU3307220965,isin
 XETRA::EEAS,EEAS,XETRA,bnp paribas easy global equity long/short capitalisation,name
 XETRA::EEAT,EEAT,XETRA,LU3307215619,isin
+XETRA::EEAT,EEAT,XETRA,bnp paribas easy european equity buffer,name
+XETRA::EEAT,EEAT,XETRA,bnp paribas easy european equity buffer june,name
 XETRA::EEAU,EEAU,XETRA,LU3307218399,isin
 XETRA::EEAU,EEAU,XETRA,bnp paribas easy managed futures capitalisation,name
 XETRA::EEAV,EEAV,XETRA,LU3307219520,isin
@@ -124885,6 +124974,7 @@ XETRA::EEAV,EEAV,XETRA,bnp paribas easy equity premium income capitalisation,nam
 XETRA::EEAW,EEAW,XETRA,LU3307219793,isin
 XETRA::EEAW,EEAW,XETRA,bnp paribas easy equity premium income distribution,name
 XETRA::EEAX,EEAX,XETRA,LU3307215700,isin
+XETRA::EEAX,EEAX,XETRA,bnp paribas easy european equity buffer capitalisation,name
 XETRA::EEAY,EEAY,XETRA,LU3307214216,isin
 XETRA::EEAY,EEAY,XETRA,bnp paribas easy msci world ex usa min te capitalisation,name
 XETRA::EEAZ,EEAZ,XETRA,LU3351069201,isin
@@ -124926,6 +125016,7 @@ XETRA::EGVD,EGVD,XETRA,invesco government and related green transition,name
 XETRA::EH1Y,EH1Y,XETRA,IE00BG0J4B71,isin
 XETRA::EHBA,EHBA,XETRA,IE00BKWD3B81,isin
 XETRA::EHEN,EHEN,XETRA,JE00B78NNV14,isin
+XETRA::EHEN,EHEN,XETRA,wisdomtree energy eur daily hedged,name
 XETRA::EHF1,EHF1,XETRA,LU1681041973,isin
 XETRA::EHF1,EHF1,XETRA,amundi msci europe high dividend,name
 XETRA::EHFC,EHFC,XETRA,LU3402750635,isin
@@ -125098,11 +125189,17 @@ XETRA::ESAD,ESAD,XETRA,bnp paribas easy ftse epra nareit global developed green 
 XETRA::ESAE,ESAE,XETRA,IE0008D0AIU9,isin
 XETRA::ESAE,ESAE,XETRA,bnp paribas easy msci world equal weight select,name
 XETRA::ESAG,ESAG,XETRA,IE00050J4789,isin
+XETRA::ESAG,ESAG,XETRA,bnp paribas easy msci usa small cap min te capitalisation,name
 XETRA::ESAH,ESAH,XETRA,IE000ZME9TM4,isin
+XETRA::ESAH,ESAH,XETRA,bnp paribas easy msci usa small cap min te,name
 XETRA::ESAI,ESAI,XETRA,IE000V3AQGW3,isin
+XETRA::ESAI,ESAI,XETRA,bnp paribas easy alpha enhanced us,name
 XETRA::ESAJ,ESAJ,XETRA,IE00032YLFR3,isin
+XETRA::ESAJ,ESAJ,XETRA,bnp paribas easy alpha enhanced us capitalisation,name
 XETRA::ESAK,ESAK,XETRA,IE0002DDYPW4,isin
+XETRA::ESAK,ESAK,XETRA,bnp paribas easy alpha enhanced world,name
 XETRA::ESAL,ESAL,XETRA,IE0009WYJCP8,isin
+XETRA::ESAL,ESAL,XETRA,bnp paribas easy alpha enhanced world capitalisation,name
 XETRA::ESAN,ESAN,XETRA,IE000A0GH076,isin
 XETRA::ESAR,ESAR,XETRA,IE000M46QA27,isin
 XETRA::ESAS,ESAS,XETRA,IE000TY2UEX5,isin
@@ -125118,6 +125215,7 @@ XETRA::ESTD,ESTD,XETRA,IE000XE5BZ07,isin
 XETRA::ESUF,ESUF,XETRA,IE000UKN7GP4,isin
 XETRA::ESUF,ESUF,XETRA,erste us equities,name
 XETRA::ET0X,ET0X,XETRA,GB00BLBDZW12,isin
+XETRA::ET0X,ET0X,XETRA,global x ether etn,name
 XETRA::ET32,ET32,XETRA,DE000A3G90G9,isin
 XETRA::ET32,ET32,XETRA,bitwise ethereum staking etc,name
 XETRA::ETF1,ETF1,XETRA,DE000A423220,isin
@@ -125156,11 +125254,15 @@ XETRA::EUNA,EUNA,XETRA,IE00BDBRDM35,isin
 XETRA::EUNS,EUNS,XETRA,IE00B4L5ZY03,isin
 XETRA::EUNS,EUNS,XETRA,bond ex-financials 1-5yr esg,name
 XETRA::EUP0,EUP0,XETRA,IE000IVQPCG4,isin
+XETRA::EUP0,EUP0,XETRA,ossiam bloomberg world pab 1a,name
 XETRA::EUP1,EUP1,XETRA,IE000OXJ91D7,isin
+XETRA::EUP1,EUP1,XETRA,ossiam bloomberg world pab,name
 XETRA::EUPB,EUPB,XETRA,LU2555926455,isin
 XETRA::EUPB,EUPB,XETRA,ossiam shiller barclays cape global sector value 1c,name
 XETRA::EUPD,EUPD,XETRA,IE0000GXRR13,isin
+XETRA::EUPD,EUPD,XETRA,ossiam shiller barclays cape us sector screened,name
 XETRA::EUPF,EUPF,XETRA,IE000N990RE2,isin
+XETRA::EUPF,EUPF,XETRA,ossiam shiller barclays cape us sector screened 1a,name
 XETRA::EUTA,EUTA,XETRA,IE000M284BG0,isin
 XETRA::EUTD,EUTD,XETRA,IE000Z6C4D62,isin
 XETRA::EUZ,EUZ,XETRA,DE0005659700,isin
@@ -125216,6 +125318,7 @@ XETRA::EXI1,EXI1,XETRA,DE0005933964,isin
 XETRA::EXI2,EXI2,XETRA,DE0006289382,isin
 XETRA::EXI3,EXI3,XETRA,DE0006289390,isin
 XETRA::EXI5,EXI5,XETRA,DE000A0Q4R44,isin
+XETRA::EXI5,EXI5,XETRA,stoxx europe 600 real estate,name
 XETRA::EXIA,EXIA,XETRA,DE000A0Q4R69,isin
 XETRA::EXIA,EXIA,XETRA,dax esg,name
 XETRA::EXIB,EXIB,XETRA,DE000A2QP323,isin
@@ -125246,7 +125349,9 @@ XETRA::EXSH,EXSH,XETRA,DE0002635299,isin
 XETRA::EXSI,EXSI,XETRA,DE000A0D8Q07,isin
 XETRA::EXSI,EXSI,XETRA,euro stoxx,name
 XETRA::EXV1,EXV1,XETRA,DE000A0F5UJ7,isin
+XETRA::EXV1,EXV1,XETRA,stoxx europe 600 banks,name
 XETRA::EXV2,EXV2,XETRA,DE000A0H08R2,isin
+XETRA::EXV2,EXV2,XETRA,stoxx europe 600 telecommunications,name
 XETRA::EXV3,EXV3,XETRA,DE000A0H08Q4,isin
 XETRA::EXV3,EXV3,XETRA,stoxx europe 600 technology,name
 XETRA::EXV4,EXV4,XETRA,DE000A0Q4R36,isin
@@ -125488,6 +125593,7 @@ XETRA::GBAE,GBAE,XETRA,IE000Y72CV05,isin
 XETRA::GBAE,GBAE,XETRA,ish2-eog.bdace eod,name
 XETRA::GBF,GBF,XETRA,DE0005909006,isin
 XETRA::GBSE,GBSE,XETRA,JE00B8DFY052,isin
+XETRA::GBSE,GBSE,XETRA,wisdomtree physical gold eur daily hedged,name
 XETRA::GC40,GC40,XETRA,LU1681046931,isin
 XETRA::GCAG,GCAG,XETRA,IE000CWXN435,isin
 XETRA::GCAG,GCAG,XETRA,goldman sachs global credit plus active,name
@@ -125539,6 +125645,7 @@ XETRA::GLAD,GLAD,XETRA,sicav i - global research advanced equity accumulation,na
 XETRA::GLBD,GLBD,XETRA,IE000FVQW7E7,isin
 XETRA::GLBD,GLBD,XETRA,invesco global corporate bond esg climate transition,name
 XETRA::GLIG,GLIG,XETRA,LU3322522080,isin
+XETRA::GLIG,GLIG,XETRA,ab global corporate bond portfolio,name
 XETRA::GLJ,GLJ,XETRA,DE000A161N30,isin
 XETRA::GLJ,GLJ,XETRA,grenke,name
 XETRA::GLUX,GLUX,XETRA,LU1681048630,isin
@@ -125680,6 +125787,7 @@ XETRA::HLG,HLG,XETRA,highlight communications,name
 XETRA::HMU,HMU,XETRA,DE0006061104,isin
 XETRA::HMU,HMU,XETRA,hms bergbau,name
 XETRA::HNDX,HNDX,XETRA,LU1681038599,isin
+XETRA::HNDX,HNDX,XETRA,amundi nasdaq-100 eur hedged daily,name
 XETRA::HNL,HNL,XETRA,DE0005157101,isin
 XETRA::HNL,HNL,XETRA,hoenle,name
 XETRA::HNR1,HNR1,XETRA,DE0008402215,isin
@@ -125703,6 +125811,7 @@ XETRA::HUBE,HUBE,XETRA,expat hungary bux,name
 XETRA::HVB,HVB,XETRA,DE0008250002,isin
 XETRA::HVB,HVB,XETRA,ustra hannoversche verkehrsbetriebe,name
 XETRA::HX60,HX60,XETRA,IE000Z7P04F4,isin
+XETRA::HX60,HX60,XETRA,ishares nasdaq top 30,name
 XETRA::HYHE,HYHE,XETRA,IE000EVUY6K9,isin
 XETRA::HYLE,HYLE,XETRA,IE00BJSFR200,isin
 XETRA::HYPE,HYPE,XETRA,IE000H92C4B8,isin
@@ -125943,6 +126052,7 @@ XETRA::JPAW,JPAW,XETRA,IE0002VU15G5,isin
 XETRA::JPAW,JPAW,XETRA,jpmorgan all country rei paris aligned equity active,name
 XETRA::JPCE,JPCE,XETRA,IE000W95TAE6,isin
 XETRA::JPEC,JPEC,XETRA,IE0009TJ5T70,isin
+XETRA::JPEC,JPEC,XETRA,jpmorgan carbon transition global equity,name
 XETRA::JPEY,JPEY,XETRA,IE000R7DCW45,isin
 XETRA::JPEY,JPEY,XETRA,jpmorgan etfs ireland icav - high yield bond active,name
 XETRA::JPGH,JPGH,XETRA,IE000UZZ5SU2,isin
@@ -126050,6 +126160,8 @@ XETRA::LEC,LEC,XETRA,DE0006458003,isin
 XETRA::LEC,LEC,XETRA,lechwerke,name
 XETRA::LEER,LEER,XETRA,LU1900066462,isin
 XETRA::LEEU,LEEU,XETRA,LU1812091194,isin
+XETRA::LEEU,LEEU,XETRA,lyxor stoxx europe 600 real estate,name
+XETRA::LEEU,LEEU,XETRA,lyxor index fund lyxor stoxx europe 600 real estate,name
 XETRA::LEG,LEG,XETRA,DE000LEG1110,isin
 XETRA::LEG,LEG,XETRA,leg immobilien,name
 XETRA::LEH,LEH,XETRA,DE000A2DA406,isin
@@ -126072,9 +126184,11 @@ XETRA::LGWS,LGWS,XETRA,amundi msci emu value factor distribution,name
 XETRA::LGWT,LGWT,XETRA,LU1598688189,isin
 XETRA::LGWT,LGWT,XETRA,amundi msci europe growth,name
 XETRA::LGWU,LGWU,XETRA,LU1598689153,isin
+XETRA::LGWU,LGWU,XETRA,amundi msci emu small cap esg ctb net zero ambition,name
 XETRA::LHA,LHA,XETRA,DE0008232125,isin
 XETRA::LHA,LHA,XETRA,lufthansa,name
 XETRA::LHKG,LHKG,XETRA,LU1900067940,isin
+XETRA::LHKG,LHKG,XETRA,lyxor msci china esg leaders extra,name
 XETRA::LI0X,LI0X,XETRA,GB00BM9JYJ86,isin
 XETRA::LI0X,LI0X,XETRA,chainlink etp,name
 XETRA::LIGS,LIGS,XETRA,LU1834987890,isin
@@ -126091,7 +126205,9 @@ XETRA::LK5A,LK5A,XETRA,d.i.st.res. u.etfeoa,name
 XETRA::LM0F,LM0F,XETRA,US5312297550,isin
 XETRA::LM0F,LM0F,XETRA,liberty med.c formula one,name
 XETRA::LM9B,LM9B,XETRA,IE000629MKR4,isin
+XETRA::LM9B,LM9B,XETRA,bnp paribas easy esg enhanced world,name
 XETRA::LM9C,LM9C,XETRA,IE0007QB4QS2,isin
+XETRA::LM9C,LM9C,XETRA,bnp paribas easy esg enhanced world capitalisation,name
 XETRA::LM9D,LM9D,XETRA,IE0000LVTJ08,isin
 XETRA::LMEM,LMEM,XETRA,IE000BP0WGL6,isin
 XETRA::LMEM,LMEM,XETRA,lgue-lgemqdue m dld,name
@@ -126147,6 +126263,7 @@ XETRA::LUTL,LUTL,XETRA,LU2082999215,isin
 XETRA::LUXX,LUXX,XETRA,IE000LVB7GJ9,isin
 XETRA::LUXX,LUXX,XETRA,boreas s&p absolute luxury,name
 XETRA::LVDX,LVDX,XETRA,LU2090062600,isin
+XETRA::LVDX,LVDX,XETRA,lyxor daily levdax,name
 XETRA::LVLD,LVLD,XETRA,IE0005KF09R2,isin
 XETRA::LVLD,LVLD,XETRA,invesco global active defensive esg equity,name
 XETRA::LVLE,LVLE,XETRA,IE000XIBT2R7,isin
@@ -126163,6 +126280,8 @@ XETRA::LYP2,LYP2,XETRA,LU0959211243,isin
 XETRA::LYPD,LYPD,XETRA,LU0533032859,isin
 XETRA::LYPD,LYPD,XETRA,msci world financials tr,name
 XETRA::LYPE,LYPE,XETRA,LU0533033238,isin
+XETRA::LYPE,LYPE,XETRA,msci world health care tr,name
+XETRA::LYPE,LYPE,XETRA,lyxor msci world health care tr,name
 XETRA::LYPG,LYPG,XETRA,LU0533033667,isin
 XETRA::LYPG,LYPG,XETRA,amundi msci world information technology,name
 XETRA::LYPS,LYPS,XETRA,LU0496786574,isin
@@ -126177,6 +126296,8 @@ XETRA::LYS5,LYS5,XETRA,LU1829219713,isin
 XETRA::LYS5,LYS5,XETRA,euromts highest rated macro-weighted govt bond 3-5y,name
 XETRA::LYX4,LYX4,XETRA,LU2082996542,isin
 XETRA::LYXA,LYXA,XETRA,LU1287023342,isin
+XETRA::LYXA,LYXA,XETRA,euromts highest rated macro-weighted government bond,name
+XETRA::LYXA,LYXA,XETRA,lyxor euromts highest rated macro-weighted government bond,name
 XETRA::LYXC,LYXC,XETRA,LU1287023003,isin
 XETRA::LYXC,LYXC,XETRA,LYX0VG,wkn
 XETRA::LYXD,LYXD,XETRA,LU1287023185,isin
@@ -126184,6 +126305,7 @@ XETRA::LYXD,LYXD,XETRA,amundi euro government bond 7-10y,name
 XETRA::LYXE,LYXE,XETRA,LU1435356495,isin
 XETRA::LYXF,LYXF,XETRA,LU1287023268,isin
 XETRA::LYXI,LYXI,XETRA,LU1900065811,isin
+XETRA::LYXI,LYXI,XETRA,lyxor msci indonesia,name
 XETRA::LYY0,LYY0,XETRA,LU1829220216,isin
 XETRA::LYY8,LYY8,XETRA,LU0252634307,isin
 XETRA::LYYB,LYYB,XETRA,IE000QQ8Z0D8,isin
@@ -126302,6 +126424,7 @@ XETRA::MSLP,MSLP,XETRA,m.s.e.-e.t.p.e. eoa,name
 XETRA::MSMW,MSMW,XETRA,IE000M404MN7,isin
 XETRA::MSMW,MSMW,XETRA,m.s.e.-m.p.w.e. dla,name
 XETRA::MSSE,MSSE,XETRA,IE00BKTW9M13,isin
+XETRA::MSSE,MSSE,XETRA,leverage shares -1x microsoft,name
 XETRA::MTDD,MTDD,XETRA,LU2090062949,isin
 XETRA::MTDD,MTDD,XETRA,euro government bond 7-10y 2,name
 XETRA::MTX,MTX,XETRA,DE000A0D9PT0,isin
@@ -126346,6 +126469,7 @@ XETRA::MWON,MWON,XETRA,amundi s&p smallcap 600 esg,name
 XETRA::MWOP,MWOP,XETRA,IE00016PSX47,isin
 XETRA::MWOP,MWOP,XETRA,amundi msci world esg leaders,name
 XETRA::MWOQ,MWOQ,XETRA,IE000M86QRT4,isin
+XETRA::MWOQ,MWOQ,XETRA,amundi s&p 500 equal weight esg leaders eur hedged,name
 XETRA::MWOS,MWOS,XETRA,IE0004CIQ1O4,isin
 XETRA::MWOS,MWOS,XETRA,amundi msci world esg selection,name
 XETRA::MWOU,MWOU,XETRA,IE0004TFW0R5,isin
@@ -126372,6 +126496,7 @@ XETRA::NA9A,NA9A,XETRA,DE000A41YFS0,isin
 XETRA::NA9A,NA9A,XETRA,nagarro z.vk,name
 XETRA::NADA,NADA,XETRA,LU2090063673,isin
 XETRA::NADB,NADB,XETRA,LU1650489898,isin
+XETRA::NADB,NADB,XETRA,lyxor euro government bond 10-15y,name
 XETRA::NADQ,NADQ,XETRA,LU2197908721,isin
 XETRA::NB2,NB2,XETRA,DE000A0SMU87,isin
 XETRA::NB2,NB2,XETRA,northern data,name
@@ -126472,6 +126597,7 @@ XETRA::OP5E,OP5E,XETRA,ossiam lux ossiam msci japan nr,name
 XETRA::OP5H,OP5H,XETRA,LU1655103726,isin
 XETRA::OP5H,OP5H,XETRA,ossiam msci japan nr 1c,name
 XETRA::OP6E,OP6E,XETRA,LU2491210618,isin
+XETRA::OP6E,OP6E,XETRA,ossiam lux bloomberg asia pacific ex japan pab nr,name
 XETRA::OP7E,OP7E,XETRA,IE000IIED424,isin
 XETRA::OP7U,OP7U,XETRA,IE000IF5WTI9,isin
 XETRA::OP7U,OP7U,XETRA,ossiam bloomberg usa pab,name
@@ -126831,7 +126957,9 @@ XETRA::SHL,SHL,XETRA,siemens health,name
 XETRA::SHOR,SHOR,XETRA,IE000E02WFD5,isin
 XETRA::SHOR,SHOR,XETRA,franklin us treasury 0-1 year,name
 XETRA::SHTE,SHTE,XETRA,LU3046618446,isin
+XETRA::SHTE,SHTE,XETRA,ossiam shiller barclays cape us sector tilted tr,name
 XETRA::SHTU,SHTU,XETRA,LU3046618362,isin
+XETRA::SHTU,SHTU,XETRA,ossiam shiller barclays cape us sector tilted tr - 1c,name
 XETRA::SHYB,SHYB,XETRA,LU3277835305,isin
 XETRA::SICE,SICE,XETRA,IE0002U1PIC8,isin
 XETRA::SICE,SICE,XETRA,schroder global investment grade corporate bond active,name
@@ -126959,6 +127087,7 @@ XETRA::STO3,STO3,XETRA,sto + vzo,name
 XETRA::STXH,STXH,XETRA,LU1574142243,isin
 XETRA::SUA0,SUA0,XETRA,IE000L2TO2T2,isin
 XETRA::SUBR,SUBR,XETRA,IE00BKT66R79,isin
+XETRA::SUBR,SUBR,XETRA,leverage shares -1x uber,name
 XETRA::SUR,SUR,XETRA,DE0005176903,isin
 XETRA::SUR,SUR,XETRA,surteco group inh,name
 XETRA::SUR,SUR,XETRA,surteco group,name
@@ -127141,6 +127270,8 @@ XETRA::UBUV,UBUV,XETRA,IE00BWT3KJ20,isin
 XETRA::UBUW,UBUW,XETRA,IE00BWT3KL42,isin
 XETRA::UBUX,UBUX,XETRA,IE00BWT3KN65,isin
 XETRA::UCRH,UCRH,XETRA,LU2297533809,isin
+XETRA::UCRH,UCRH,XETRA,amundi us sri,name
+XETRA::UCRH,UCRH,XETRA,amundi index us corp sri,name
 XETRA::UEEA,UEEA,XETRA,IE00BMZ17W23,isin
 XETRA::UEEF,UEEF,XETRA,IE00BMDFDY08,isin
 XETRA::UEEG,UEEG,XETRA,IE00BMCZLH06,isin
@@ -127158,11 +127289,13 @@ XETRA::UET0,UET0,XETRA,LU1215461325,isin
 XETRA::UET1,UET1,XETRA,LU1280303014,isin
 XETRA::UET5,UET5,XETRA,LU1971906802,isin
 XETRA::UETE,UETE,XETRA,LU1048313974,isin
+XETRA::UETE,UETE,XETRA,ubs msci emerging markets socially responsible,name
 XETRA::UF1A,UF1A,XETRA,DE000A42MF17,isin
 XETRA::UF1A,UF1A,XETRA,acatis euro short durat,name
 XETRA::UFMA,UFMA,XETRA,LU1169822266,isin
 XETRA::UFMB,UFMB,XETRA,LU1169821292,isin
 XETRA::UGOV,UGOV,XETRA,IE000WOBV8X1,isin
+XETRA::UGOV,UGOV,XETRA,jupiter global government bond active eur hedged,name
 XETRA::UIC1,UIC1,XETRA,LU2265794946,isin
 XETRA::UIMC,UIMC,XETRA,LU1484799769,isin
 XETRA::UIMF,UIMF,XETRA,LU1600334798,isin
@@ -127262,9 +127395,13 @@ XETRA::VALU,VALU,XETRA,LU1377382285,isin
 XETRA::VALU,VALU,XETRA,bnp paribas easy esg equity value europe cap,name
 XETRA::VALU,VALU,XETRA,bnp paribas easy esg value europe,name
 XETRA::VAVA,VAVA,XETRA,DE000A3GV1T7,isin
+XETRA::VAVA,VAVA,XETRA,vaneck avalanche,name
+XETRA::VAVA,VAVA,XETRA,vaneck avalanche etn,name
 XETRA::VBNB,VBNB,XETRA,SE0027598202,isin
 XETRA::VBNB,VBNB,XETRA,virtune bnb etp,name
 XETRA::VBTC,VBTC,XETRA,DE000A28M8D0,isin
+XETRA::VBTC,VBTC,XETRA,vaneck vectors bitcoin,name
+XETRA::VBTC,VBTC,XETRA,vaneck vectors bitcoin etn,name
 XETRA::VCAA,VCAA,XETRA,IE000SOORXS0,isin
 XETRA::VCAA,VCAA,XETRA,vanguard cash,name
 XETRA::VCAS,VCAS,XETRA,IE000AFVKJZ0,isin
@@ -127272,6 +127409,8 @@ XETRA::VCAS,VCAS,XETRA,vanguard cash distributing,name
 XETRA::VCDE,VCDE,XETRA,IE00BGYWSW13,isin
 XETRA::VDCE,VDCE,XETRA,IE00BGYWFL94,isin
 XETRA::VDOT,VDOT,XETRA,DE000A3GSUC5,isin
+XETRA::VDOT,VDOT,XETRA,vaneck polkadot,name
+XETRA::VDOT,VDOT,XETRA,vaneck polkadot etn,name
 XETRA::VDTE,VDTE,XETRA,IE00BMX0B631,isin
 XETRA::VEAI,VEAI,XETRA,IE000BHNZ4V0,isin
 XETRA::VEAI,VEAI,XETRA,vang- hy.cor eod,name
@@ -127289,6 +127428,8 @@ XETRA::VEGF,VEGF,XETRA,vanguard eurozone government 1-3 year bond accumulating,n
 XETRA::VESU,VESU,XETRA,DE000A4A5Z72,isin
 XETRA::VESU,VESU,XETRA,vaneck sui,name
 XETRA::VETH,VETH,XETRA,DE000A3GPSP7,isin
+XETRA::VETH,VETH,XETRA,vaneck vectors ethereum,name
+XETRA::VETH,VETH,XETRA,vaneck vectors ethereum etn,name
 XETRA::VEXA,VEXA,XETRA,IE000Q4J3CW6,isin
 XETRA::VEXA,VEXA,XETRA,vanguard ftse eurozone accumulating,name
 XETRA::VEXD,VEXD,XETRA,IE000VH3JSL8,isin
@@ -127380,19 +127521,28 @@ XETRA::VRTE,VRTE,XETRA,virtune staked ethereum etp,name
 XETRA::VRTH,VRTH,XETRA,SE0028425314,isin
 XETRA::VRTH,VRTH,XETRA,virtune hyperliquid etp,name
 XETRA::VRTI,VRTI,XETRA,SE0030936779,isin
+XETRA::VRTI,VRTI,XETRA,virtune o.end,name
+XETRA::VRTI,VRTI,XETRA,virtune ab o.end,name
 XETRA::VRTN,VRTN,XETRA,SE0026821282,isin
 XETRA::VRTN,VRTN,XETRA,virtune stablecoin etp,name
 XETRA::VRTR,VRTR,XETRA,SE0025837735,isin
+XETRA::VRTR,VRTR,XETRA,virtune o.end etp,name
 XETRA::VRTU,VRTU,XETRA,SE0025159833,isin
 XETRA::VRTU,VRTU,XETRA,virtune sui etp,name
 XETRA::VRV,VRV,XETRA,IE000ZVY0237,isin
 XETRA::VRV,VRV,XETRA,verve group media,name
 XETRA::VRV,VRV,XETRA,verve group,name
 XETRA::VS0L,VS0L,XETRA,DE000A3GSUD3,isin
+XETRA::VS0L,VS0L,XETRA,vaneck solana,name
+XETRA::VS0L,VS0L,XETRA,vaneck solana etn,name
 XETRA::VSMA,VSMA,XETRA,DE000A3GXNT4,isin
 XETRA::VSMA,VSMA,XETRA,vaneck smart contract leaders,name
 XETRA::VT0P,VT0P,XETRA,DE000A3GWEU3,isin
+XETRA::VT0P,VT0P,XETRA,vaneck crypto leaders,name
+XETRA::VT0P,VT0P,XETRA,vaneck crypto leaders etn,name
 XETRA::VTRX,VTRX,XETRA,DE000A3GSUE1,isin
+XETRA::VTRX,VTRX,XETRA,vaneck tron,name
+XETRA::VTRX,VTRX,XETRA,vaneck tron etn,name
 XETRA::VUDE,VUDE,XETRA,IE000TAV7246,isin
 XETRA::VUDP,VUDP,XETRA,IE000M6STPW4,isin
 XETRA::VUDS,VUDS,XETRA,IE000H3Q3AF6,isin
@@ -127563,6 +127713,7 @@ XETRA::X03B,X03B,XETRA,xtrackers ii eurozone government bond 1-3 1d,name
 XETRA::X03C,X03C,XETRA,LU0614173895,isin
 XETRA::X03C,X03C,XETRA,xtrackers ii eurozone government bond 3-5 1d,name
 XETRA::X03F,X03F,XETRA,LU0643975591,isin
+XETRA::X03F,X03F,XETRA,db x-trackers ii iboxx sovereigns eurozone,name
 XETRA::X03G,X03G,XETRA,LU0643975161,isin
 XETRA::X03G,X03G,XETRA,xtrackers ii germany government bond 1c,name
 XETRA::X1GD,X1GD,XETRA,LU1681046857,isin
@@ -127596,6 +127747,7 @@ XETRA::XAM0,XAM0,XETRA,IE000Y77LGG9,isin
 XETRA::XASB,XASB,XETRA,LU3123443510,isin
 XETRA::XASB,XASB,XETRA,xtrackers ii salam global aggregate sukuk 1d,name
 XETRA::XAT1,XAT1,XETRA,IE00BFZPF439,isin
+XETRA::XAT1,XAT1,XETRA,invesco at1 capital bond eur hedged,name
 XETRA::XB27,XB27,XETRA,LU2673523218,isin
 XETRA::XB27,XB27,XETRA,xtrackers ii target maturity sept 2027 corporate bond 1d,name
 XETRA::XB28,XB28,XETRA,LU2810185665,isin
@@ -127952,6 +128104,7 @@ XETRA::YALM,YALM,XETRA,XS3583399210,isin
 XETRA::YALM,YALM,XETRA,amlp etp,name
 XETRA::YCHP,YCHP,XETRA,IE000T8QD852,isin
 XETRA::YCSH,YCSH,XETRA,IE000JJPY166,isin
+XETRA::YCSH,YCSH,XETRA,ishares eur cash,name
 XETRA::YLDU,YLDU,XETRA,IE000N0LED67,isin
 XETRA::YLDU,YLDU,XETRA,ame.i.-spushdy dld,name
 XETRA::YOC,YOC,XETRA,DE0005932735,isin
