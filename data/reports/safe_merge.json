@@ -6,13 +6,13 @@
     "large_evidenced_removal_override": false
   },
   "summary": {
-    "before_rows": 98861,
+    "before_rows": 98860,
     "after_rows": 98860,
-    "overall_shrink_pct": 0.001012,
+    "overall_shrink_pct": 0.0,
     "removed_rows": 1,
     "evidenced_removed_rows": 1,
     "unevidenced_removed_rows": 0,
-    "critical_field_changes": 0,
+    "critical_field_changes": 81,
     "unevidenced_critical_field_changes": 0,
     "before_duplicate_listing_keys": 0,
     "after_duplicate_listing_keys": 0,
@@ -22,27 +22,514 @@
   "failures": [],
   "unevidenced_removed_listing_keys": [],
   "evidenced_removed_listing_keys": [
-    "NASDAQ::ALIS"
+    "ASX::FRGG"
   ],
   "unevidenced_critical_field_changes": [],
-  "critical_field_changes": [],
+  "critical_field_changes": [
+    {
+      "listing_key": "AMS::2TSL",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Equity"
+    },
+    {
+      "listing_key": "AMS::2VIS",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Equity"
+    },
+    {
+      "listing_key": "AMS::3GDX",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Equity"
+    },
+    {
+      "listing_key": "AMS::3KWE",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Equity"
+    },
+    {
+      "listing_key": "AMS::3NFL",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Equity"
+    },
+    {
+      "listing_key": "AMS::3SMH",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Equity"
+    },
+    {
+      "listing_key": "AMS::5SPY",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Equity"
+    },
+    {
+      "listing_key": "AMS::BLC3",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Equity"
+    },
+    {
+      "listing_key": "AMS::GLDY",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Alternative"
+    },
+    {
+      "listing_key": "AMS::JOB3",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Equity"
+    },
+    {
+      "listing_key": "AMS::LUM3",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Equity"
+    },
+    {
+      "listing_key": "AMS::MAR3",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Equity"
+    },
+    {
+      "listing_key": "AMS::MAV3",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Equity"
+    },
+    {
+      "listing_key": "AMS::MIC3",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Equity"
+    },
+    {
+      "listing_key": "AMS::OKL3",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Equity"
+    },
+    {
+      "listing_key": "AMS::ORC3",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Equity"
+    },
+    {
+      "listing_key": "AMS::QBT3",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Equity"
+    },
+    {
+      "listing_key": "AMS::RGT3",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Equity"
+    },
+    {
+      "listing_key": "AMS::RKL3",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Equity"
+    },
+    {
+      "listing_key": "AMS::SAMD",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Equity"
+    },
+    {
+      "listing_key": "AMS::SAN2",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Equity"
+    },
+    {
+      "listing_key": "AMS::SANS",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Equity"
+    },
+    {
+      "listing_key": "AMS::SLM3",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Equity"
+    },
+    {
+      "listing_key": "AMS::SLMS",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Equity"
+    },
+    {
+      "listing_key": "AMS::SMR3",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Equity"
+    },
+    {
+      "listing_key": "AMS::STSL",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Equity"
+    },
+    {
+      "listing_key": "AMS::STSM",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Equity"
+    },
+    {
+      "listing_key": "AMS::VTV3",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Equity"
+    },
+    {
+      "listing_key": "NSE_KE::WSAB.E0000",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Equity"
+    },
+    {
+      "listing_key": "NYSE ARCA::GMIX",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Multi-Asset"
+    },
+    {
+      "listing_key": "TSE::564A",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Equity"
+    },
+    {
+      "listing_key": "TSE::579A",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Equity"
+    },
+    {
+      "listing_key": "TSE::580A",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Equity"
+    },
+    {
+      "listing_key": "TSE::606A",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Commodity"
+    },
+    {
+      "listing_key": "TSE::608A",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Real Estate"
+    },
+    {
+      "listing_key": "TSE::609A",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Equity"
+    },
+    {
+      "listing_key": "TSE::612A",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Fixed Income"
+    },
+    {
+      "listing_key": "TSX::EBAL",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Multi-Asset"
+    },
+    {
+      "listing_key": "TSX::ZINC",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Multi-Asset"
+    },
+    {
+      "listing_key": "WSE::ETFPZUGOLD",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Commodity"
+    },
+    {
+      "listing_key": "XETRA::ACIE",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Equity"
+    },
+    {
+      "listing_key": "XETRA::ACIM",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Equity"
+    },
+    {
+      "listing_key": "XETRA::ASWH",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Equity"
+    },
+    {
+      "listing_key": "XETRA::AZBW",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Equity"
+    },
+    {
+      "listing_key": "XETRA::BPPE",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Equity"
+    },
+    {
+      "listing_key": "XETRA::BRGN",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Equity"
+    },
+    {
+      "listing_key": "XETRA::CTCH",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Equity"
+    },
+    {
+      "listing_key": "XETRA::D1ST",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Multi-Asset"
+    },
+    {
+      "listing_key": "XETRA::DDEF",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Multi-Asset"
+    },
+    {
+      "listing_key": "XETRA::DDYN",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Multi-Asset"
+    },
+    {
+      "listing_key": "XETRA::DNGB",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Equity"
+    },
+    {
+      "listing_key": "XETRA::DNGE",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Equity"
+    },
+    {
+      "listing_key": "XETRA::ESA7",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Equity"
+    },
+    {
+      "listing_key": "XETRA::ETF1",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Equity"
+    },
+    {
+      "listing_key": "XETRA::FGZU",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Alternative"
+    },
+    {
+      "listing_key": "XETRA::FGZV",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Alternative"
+    },
+    {
+      "listing_key": "XETRA::FGZW",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Alternative"
+    },
+    {
+      "listing_key": "XETRA::FGZX",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Alternative"
+    },
+    {
+      "listing_key": "XETRA::GDRT",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Alternative"
+    },
+    {
+      "listing_key": "XETRA::IWLL",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Equity"
+    },
+    {
+      "listing_key": "XETRA::JOGM",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Equity"
+    },
+    {
+      "listing_key": "XETRA::JOGX",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Equity"
+    },
+    {
+      "listing_key": "XETRA::LK5A",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Commodity"
+    },
+    {
+      "listing_key": "XETRA::LOVL",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Equity"
+    },
+    {
+      "listing_key": "XETRA::MAAF",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Alternative"
+    },
+    {
+      "listing_key": "XETRA::MWAC",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Equity"
+    },
+    {
+      "listing_key": "XETRA::QLYE",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Equity"
+    },
+    {
+      "listing_key": "XETRA::QLYT",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Equity"
+    },
+    {
+      "listing_key": "XETRA::QSME",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Equity"
+    },
+    {
+      "listing_key": "XETRA::QSMG",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Equity"
+    },
+    {
+      "listing_key": "XETRA::TRNE",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Equity"
+    },
+    {
+      "listing_key": "XETRA::UADV",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Equity"
+    },
+    {
+      "listing_key": "XETRA::UQV1",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Equity"
+    },
+    {
+      "listing_key": "XETRA::W56A",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Alternative"
+    },
+    {
+      "listing_key": "XETRA::W56B",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Alternative"
+    },
+    {
+      "listing_key": "XETRA::WDRG",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Alternative"
+    },
+    {
+      "listing_key": "XETRA::WNUE",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Equity"
+    },
+    {
+      "listing_key": "XETRA::WTPM",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Commodity"
+    },
+    {
+      "listing_key": "XETRA::WXTC",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Equity"
+    },
+    {
+      "listing_key": "XETRA::WXTE",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Equity"
+    },
+    {
+      "listing_key": "XETRA::WXTS",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Equity"
+    }
+  ],
   "generated_official_change_evidence": [],
   "generated_reviewed_transition_evidence": [
     {
-      "listing_key": "NASDAQ::ALIS",
-      "ticker": "ALIS",
-      "exchange": "NASDAQ",
+      "listing_key": "ASX::FRGG",
+      "ticker": "FRGG",
+      "exchange": "ASX",
       "event_type": "symbol_changed",
       "field_name": "ticker",
-      "old_value": "ALIS",
-      "new_value": "GVAI",
-      "before_row_sha256": "6dd7af31f1c25179a3705ba6d2cab3538ca1f8a4ac72448f0a788db406cfac18",
+      "old_value": "FRGG",
+      "new_value": "FTPG",
+      "before_row_sha256": "25a27278b3f8e6a5061e0e9653a6b4ef916d0fd488ccac4da1e6c873d0ea4afe",
       "effective_at": "",
-      "observed_at": "2026-12-20T12:51:35Z",
-      "source_key": "sec_8k_name_symbol_change",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/2026767/000149315226057073/form8-k.htm",
+      "observed_at": "2026-12-20T13:48:46Z",
+      "source_key": "franklin_templeton_au",
+      "source_url": "https://etf.franklintempleton.com/ftpg/",
       "source_report": "data/review_overrides/listing_transitions.csv",
-      "observation_id": "9c382e4a3c20e2ca8d6e9feb",
+      "observation_id": "8a0661f2c9716bb1f4b76471",
       "evidence_status": "reviewed"
     }
   ],
@@ -70,7 +557,7 @@
       "before_rows": 2259,
       "after_rows": 2259,
       "shrink_pct": 0.0,
-      "removed_rows": 0,
+      "removed_rows": 1,
       "unevidenced_removed_rows": 0,
       "status": "pass"
     },
@@ -445,10 +932,10 @@
     },
     {
       "exchange": "NASDAQ",
-      "before_rows": 4794,
+      "before_rows": 4793,
       "after_rows": 4793,
-      "shrink_pct": 0.020859,
-      "removed_rows": 1,
+      "shrink_pct": 0.0,
+      "removed_rows": 0,
       "unevidenced_removed_rows": 0,
       "status": "pass"
     },
