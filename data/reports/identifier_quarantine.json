@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-20T13:48:46Z",
+  "generated_at": "2026-12-20T14:32:39Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
-  "conflict_count": 2052,
-  "decision_rows": 6749,
+  "conflict_count": 2053,
+  "decision_rows": 6757,
   "action_counts": {
     "kept_listing_keyed_identifier": 1316,
     "proposed_clear_conflicting_identifier": 1070,
-    "quarantined_unresolved_identifier": 4363
+    "quarantined_unresolved_identifier": 4371
   },
   "cleared_rows": 0,
   "proposed_clear_rows": 1070,
-  "quarantined_rows": 4363,
+  "quarantined_rows": 4371,
   "retained_rows": 1316,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
@@ -31982,7 +31982,59 @@
       "retained_isin": "IE000Z9SJA06"
     },
     {
-      "conflict_id": "97dfa58c971882e5a3cf",
+      "conflict_id": "bb5f57fac967bfce8c72",
+      "isin": "IE000ZUTO1I5",
+      "listing_key": "Euronext::GQJY",
+      "ticker": "GQJY",
+      "exchange": "Euronext",
+      "name": "Goldman Sachs Alpha Enhanced Japan Equity Active UCITS ETF JPY (Acc)",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE000ZUTO1I5"
+    },
+    {
+      "conflict_id": "bb5f57fac967bfce8c72",
+      "isin": "IE000ZUTO1I5",
+      "listing_key": "LSE::GQJU",
+      "ticker": "GQJU",
+      "exchange": "LSE",
+      "name": "Goldman Sachs Alpha Enhanced Japan Equity Active UCITS ETF JPY (Acc)",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE000ZUTO1I5"
+    },
+    {
+      "conflict_id": "bb5f57fac967bfce8c72",
+      "isin": "IE000ZUTO1I5",
+      "listing_key": "LSE::GQJY",
+      "ticker": "GQJY",
+      "exchange": "LSE",
+      "name": "Goldman Sachs Alpha Enhanced Japan Equity Active UCITS ETF JPY (Acc)",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE000ZUTO1I5"
+    },
+    {
+      "conflict_id": "bb5f57fac967bfce8c72",
+      "isin": "IE000ZUTO1I5",
+      "listing_key": "SIX::GQJY",
+      "ticker": "GQJY",
+      "exchange": "SIX",
+      "name": "Goldman Sachs Alpha Enhanced Japan Equity Active UCITS ETF JPY (Acc)",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE000ZUTO1I5"
+    },
+    {
+      "conflict_id": "bb5f57fac967bfce8c72",
       "isin": "IE000ZUTO1I5",
       "listing_key": "XETRA::GQJJ",
       "ticker": "GQJJ",
@@ -31995,7 +32047,7 @@
       "retained_isin": "IE000ZUTO1I5"
     },
     {
-      "conflict_id": "97dfa58c971882e5a3cf",
+      "conflict_id": "bb5f57fac967bfce8c72",
       "isin": "IE000ZUTO1I5",
       "listing_key": "XETRA::GQJY",
       "ticker": "GQJY",
@@ -34125,6 +34177,58 @@
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
       "evidence_status": "conflicting_official_exact_matches",
       "retained_isin": "IE00BKM4H197"
+    },
+    {
+      "conflict_id": "07173e85e3307596bd07",
+      "isin": "IE00BKS7L097",
+      "listing_key": "LSE::SPEP",
+      "ticker": "SPEP",
+      "exchange": "LSE",
+      "name": "Invesco S&P 500 ESG UCITS ETF Acc GBP",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE00BKS7L097"
+    },
+    {
+      "conflict_id": "07173e85e3307596bd07",
+      "isin": "IE00BKS7L097",
+      "listing_key": "LSE::SPXE",
+      "ticker": "SPXE",
+      "exchange": "LSE",
+      "name": "Invesco S&P 500 ESG UCITS ETF Acc",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE00BKS7L097"
+    },
+    {
+      "conflict_id": "07173e85e3307596bd07",
+      "isin": "IE00BKS7L097",
+      "listing_key": "SIX::5PXE",
+      "ticker": "5PXE",
+      "exchange": "SIX",
+      "name": "Invesco S&P 500 Scored & Screened UCITS ETF Acc",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE00BKS7L097"
+    },
+    {
+      "conflict_id": "07173e85e3307596bd07",
+      "isin": "IE00BKS7L097",
+      "listing_key": "XETRA::5ESG",
+      "ticker": "5ESG",
+      "exchange": "XETRA",
+      "name": "Invesco S&P 500 Scored & Screened UCITS ETF Acc",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE00BKS7L097"
     },
     {
       "conflict_id": "138d67a9eb78505556fb",
