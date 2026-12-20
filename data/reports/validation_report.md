@@ -1,6 +1,6 @@
 # Database Validation Report
 
-Generated at: `2026-12-20T15:05:59Z`
+Generated at: `2026-12-20T15:31:49Z`
 
 Status: `PASS`
 
@@ -8,10 +8,10 @@ Status: `PASS`
 
 | Metric | Value |
 |---|---:|
-| ticker_rows | 66,094 |
-| listing_rows | 98,815 |
-| adanos_reference_rows | 66,094 |
-| entry_quality_rows | 98,815 |
+| ticker_rows | 66,086 |
+| listing_rows | 98,767 |
+| adanos_reference_rows | 66,086 |
+| entry_quality_rows | 98,767 |
 | error_gates | 88 |
 | failed_error_gates | 0 |
 | info_gates | 5 |
@@ -97,8 +97,8 @@ Status: `PASS`
 | expected_missing_primary_isin | info | PASS | 839 |  |
 | missing_stock_sector | info | PASS | 533 |  |
 | missing_etf_category | info | PASS | 150 |  |
-| source_gap_rows | info | PASS | 11073 |  |
-| allowed_warn_rows | info | PASS | 49 |  |
+| source_gap_rows | info | PASS | 11029 |  |
+| allowed_warn_rows | info | PASS | 50 |  |
 | duplicate_core_listing_key_count | error | PASS | 0 | 0 |
 | core_listing_key_format_mismatch_count | error | PASS | 0 | 0 |
 | core_listing_rows_missing_listing | error | PASS | 0 | 0 |
