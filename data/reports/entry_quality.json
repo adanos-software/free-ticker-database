@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "generated_at": "2026-12-20T15:49:42Z",
-    "rows": 98787,
+    "generated_at": "2026-12-20T16:20:08Z",
+    "rows": 98978,
     "csv_out": "data/reports/entry_quality.csv",
     "source_files": {
       "listings_csv": "data/listings.csv",
@@ -16,12 +16,12 @@
     "status_counts": {
       "notice": 14,
       "pass": 87680,
-      "source_gap": 11044,
+      "source_gap": 11235,
       "warn": 49
     },
     "evidence_level_counts": {
       "identifier_enriched": 4573,
-      "official_reference": 88833,
+      "official_reference": 89024,
       "scoped_source_gap": 270,
       "valid_isin": 5111
     },
@@ -29,12 +29,12 @@
       "high": 26,
       "low": 15,
       "medium": 24,
-      "source_gap": 11474
+      "source_gap": 11665
     },
     "issue_counts": {
       "official_reference_gap": 6667,
       "venue_missing_official_source": 3287,
-      "expected_missing_primary_isin": 838,
+      "expected_missing_primary_isin": 1029,
       "missing_stock_sector": 532,
       "missing_etf_category": 150,
       "official_isin_mismatch": 25,
@@ -61,10 +61,15 @@
       },
       {
         "exchange": "NASDAQ",
-        "source_gap": 300,
+        "source_gap": 311,
         "pass": 4475,
         "warn": 2,
         "notice": 6
+      },
+      {
+        "exchange": "BATS",
+        "pass": 1277,
+        "source_gap": 274
       },
       {
         "exchange": "BMV",
@@ -109,7 +114,7 @@
       {
         "exchange": "NYSE ARCA",
         "pass": 2546,
-        "source_gap": 161,
+        "source_gap": 174,
         "warn": 1,
         "notice": 2
       },
@@ -148,11 +153,6 @@
         "exchange": "NYSE",
         "pass": 1910,
         "source_gap": 108
-      },
-      {
-        "exchange": "BATS",
-        "pass": 1277,
-        "source_gap": 107
       }
     ]
   },

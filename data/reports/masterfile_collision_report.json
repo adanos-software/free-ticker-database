@@ -1,9 +1,9 @@
 {
   "global": {
     "official_symbols": 101172,
-    "matched": 71231,
-    "collisions": 11636,
-    "missing": 18305
+    "matched": 71422,
+    "collisions": 11607,
+    "missing": 18143
   },
   "exchanges": [
     {
@@ -283,68 +283,10 @@
     {
       "exchange": "BATS",
       "official_symbols": 1709,
-      "matched": 1376,
-      "collisions": 61,
-      "missing": 272,
+      "matched": 1543,
+      "collisions": 37,
+      "missing": 129,
       "collision_examples": [
-        {
-          "ticker": "ALA",
-          "name": "Corgi ALAB 2x Daily ETF",
-          "target_exchange": "BATS",
-          "existing_exchanges": [
-            "ASX",
-            "Borsa Italiana",
-            "TSX"
-          ]
-        },
-        {
-          "ticker": "APMI",
-          "name": "Corgi AMAT 2x Daily ETF",
-          "target_exchange": "BATS",
-          "existing_exchanges": [
-            "TSXV"
-          ]
-        },
-        {
-          "ticker": "APPC",
-          "name": "Corgi APP 2x Daily ETF",
-          "target_exchange": "BATS",
-          "existing_exchanges": [
-            "EGX"
-          ]
-        },
-        {
-          "ticker": "ARKI",
-          "name": "ARK DIET Q2 Buffer ETF",
-          "target_exchange": "BATS",
-          "existing_exchanges": [
-            "LSE"
-          ]
-        },
-        {
-          "ticker": "AUGC",
-          "name": "Corgi U.S. Equities 10% Structured Buffer ETF - August Series",
-          "target_exchange": "BATS",
-          "existing_exchanges": [
-            "TSXV"
-          ]
-        },
-        {
-          "ticker": "AV",
-          "name": "Corgi Aerospace & Commercial Aviation ETF",
-          "target_exchange": "BATS",
-          "existing_exchanges": [
-            "LSE"
-          ]
-        },
-        {
-          "ticker": "AVGC",
-          "name": "Corgi AVGO 2x Daily ETF",
-          "target_exchange": "BATS",
-          "existing_exchanges": [
-            "LSE"
-          ]
-        },
         {
           "ticker": "BAY",
           "name": "Corgi Bay Area Based ETF",
@@ -353,16 +295,6 @@
             "LSE",
             "SET",
             "TSXV"
-          ]
-        },
-        {
-          "ticker": "BEC",
-          "name": "Corgi BE 2x Daily ETF",
-          "target_exchange": "BATS",
-          "existing_exchanges": [
-            "Borsa Italiana",
-            "SET",
-            "SGX"
           ]
         },
         {
@@ -377,14 +309,73 @@
             "XETRA",
             "XSTU"
           ]
+        },
+        {
+          "ticker": "BZZ",
+          "name": "Corgi Drones & Urban Air Mobility ETF",
+          "target_exchange": "BATS",
+          "existing_exchanges": [
+            "FSX"
+          ]
+        },
+        {
+          "ticker": "CBIL",
+          "name": "Corgi 3-12 Month T-Bill ETF",
+          "target_exchange": "BATS",
+          "existing_exchanges": [
+            "TSX"
+          ]
+        },
+        {
+          "ticker": "CBOX",
+          "name": "Calamos Tax-Aware Collateral ETF",
+          "target_exchange": "BATS",
+          "existing_exchanges": [
+            "LSE"
+          ]
+        },
+        {
+          "ticker": "CBRX",
+          "name": "Tradr 2X Long CBRS Daily ETF",
+          "target_exchange": "BATS",
+          "existing_exchanges": [
+            "LSE"
+          ]
+        },
+        {
+          "ticker": "CGOV",
+          "name": "Corgi 0-3 Month T-Bill ETF",
+          "target_exchange": "BATS",
+          "existing_exchanges": [
+            "TSX"
+          ]
+        },
+        {
+          "ticker": "CIEI",
+          "name": "Corgi 3-7 Year Treasury Bond ETF",
+          "target_exchange": "BATS",
+          "existing_exchanges": [
+            "TSX"
+          ]
+        },
+        {
+          "ticker": "CMAG",
+          "name": "Corgi Mag 7 ETF",
+          "target_exchange": "BATS",
+          "existing_exchanges": [
+            "TSX"
+          ]
+        },
+        {
+          "ticker": "DRAL",
+          "name": "Defiance Daily Target 2X Long DRAM ETF",
+          "target_exchange": "BATS",
+          "existing_exchanges": [
+            "TASE"
+          ]
         }
       ],
       "missing_examples": [
-        {
-          "ticker": "AAAB",
-          "name": "Corgi FTSE Aaa-A Intermediate Corporate Bond ETF",
-          "exchange": "BATS"
-        },
         {
           "ticker": "AAOG",
           "name": "Leverage Shares 2X Long AAOI Daily ETF",
@@ -406,11 +397,6 @@
           "exchange": "BATS"
         },
         {
-          "ticker": "ACHX",
-          "name": "Corgi ACHR 2x Daily ETF",
-          "exchange": "BATS"
-        },
-        {
           "ticker": "ACIN",
           "name": "Hartford Alpha Capture International Equity ETF",
           "exchange": "BATS"
@@ -421,13 +407,23 @@
           "exchange": "BATS"
         },
         {
-          "ticker": "ACLZ",
-          "name": "Corgi ACLS 2x Daily ETF",
+          "ticker": "AEHG",
+          "name": "Leverage Shares 2X Long AEHR Daily ETF",
           "exchange": "BATS"
         },
         {
-          "ticker": "ACMM",
-          "name": "Corgi ACMR 2x Daily ETF",
+          "ticker": "ALDB",
+          "name": "Aptus Laddered Deep Buffer ETF",
+          "exchange": "BATS"
+        },
+        {
+          "ticker": "AMAU",
+          "name": "Leverage Shares 2X Long AMAT Daily ETF",
+          "exchange": "BATS"
+        },
+        {
+          "ticker": "AMDC",
+          "name": "Corgi AMD 2x Daily ETF",
           "exchange": "BATS"
         }
       ]
@@ -664,6 +660,7 @@
           "target_exchange": "BK",
           "existing_exchanges": [
             "ASX",
+            "NASDAQ",
             "WSE"
           ]
         },
@@ -1548,8 +1545,8 @@
       "exchange": "FSX",
       "official_symbols": 18260,
       "matched": 7754,
-      "collisions": 4483,
-      "missing": 6023,
+      "collisions": 4484,
+      "missing": 6022,
       "collision_examples": [
         {
           "ticker": "0080",
@@ -2577,27 +2574,10 @@
     {
       "exchange": "NASDAQ",
       "official_symbols": 5611,
-      "matched": 4590,
-      "collisions": 61,
-      "missing": 960,
+      "matched": 4601,
+      "collisions": 55,
+      "missing": 955,
       "collision_examples": [
-        {
-          "ticker": "AINF",
-          "name": "Defiance Inference AI Chip ETF",
-          "target_exchange": "NASDAQ",
-          "existing_exchanges": [
-            "AMS",
-            "LSE"
-          ]
-        },
-        {
-          "ticker": "AIX",
-          "name": "Defiance US 100 Tech AI Moat ETF",
-          "target_exchange": "NASDAQ",
-          "existing_exchanges": [
-            "OSL"
-          ]
-        },
         {
           "ticker": "AMEI",
           "name": "Amana Equity Income ETF",
@@ -2631,23 +2611,6 @@
           ]
         },
         {
-          "ticker": "ASD",
-          "name": "Defiance Autism Impact ETF",
-          "target_exchange": "NASDAQ",
-          "existing_exchanges": [
-            "NZX"
-          ]
-        },
-        {
-          "ticker": "ATC",
-          "name": "GraniteShares Autocallable COIN ETF",
-          "target_exchange": "NASDAQ",
-          "existing_exchanges": [
-            "ASX",
-            "WSE"
-          ]
-        },
-        {
           "ticker": "BGCG",
           "name": "Baillie Gifford International Concentrated Growth ETF",
           "target_exchange": "NASDAQ",
@@ -2661,6 +2624,43 @@
           "target_exchange": "NASDAQ",
           "existing_exchanges": [
             "HOSE"
+          ]
+        },
+        {
+          "ticker": "BIOT",
+          "name": "Instinct Bio Technical Company Holdings Inc. - Common stock",
+          "target_exchange": "NASDAQ",
+          "existing_exchanges": [
+            "AMS",
+            "ATHEX",
+            "LSE",
+            "SIX"
+          ]
+        },
+        {
+          "ticker": "BSEM",
+          "name": "BioStem Technologies, Inc. - Common Stock",
+          "target_exchange": "NASDAQ",
+          "existing_exchanges": [
+            "OTC"
+          ]
+        },
+        {
+          "ticker": "CAE",
+          "name": "CAE Inc - Common Shares",
+          "target_exchange": "NASDAQ",
+          "existing_exchanges": [
+            "ASX",
+            "NYSE",
+            "TSX"
+          ]
+        },
+        {
+          "ticker": "CCD",
+          "name": "Calamos Dynamic Convertible & Income Fund - Closed End Fund",
+          "target_exchange": "NASDAQ",
+          "existing_exchanges": [
+            "TSXV"
           ]
         }
       ],
@@ -3080,8 +3080,8 @@
       "exchange": "NYSE",
       "official_symbols": 3786,
       "matched": 1932,
-      "collisions": 569,
-      "missing": 1285,
+      "collisions": 570,
+      "missing": 1284,
       "collision_examples": [
         {
           "ticker": "AB",
@@ -3228,9 +3228,9 @@
     {
       "exchange": "NYSE ARCA",
       "official_symbols": 2800,
-      "matched": 2678,
-      "collisions": 26,
-      "missing": 96,
+      "matched": 2691,
+      "collisions": 25,
+      "missing": 84,
       "collision_examples": [
         {
           "ticker": "AIQU",
@@ -3256,15 +3256,6 @@
           "existing_exchanges": [
             "BVB",
             "TSX"
-          ]
-        },
-        {
-          "ticker": "CLIM",
-          "name": "Climate Global - Climate Resilient REIT Index ETF",
-          "target_exchange": "NYSE ARCA",
-          "existing_exchanges": [
-            "LSE",
-            "SIX"
           ]
         },
         {
@@ -3314,6 +3305,14 @@
           "target_exchange": "NYSE ARCA",
           "existing_exchanges": [
             "TSX"
+          ]
+        },
+        {
+          "ticker": "IVEP",
+          "name": "Dan IVES Wedbush AI Power & Infrastructure ETF",
+          "target_exchange": "NYSE ARCA",
+          "existing_exchanges": [
+            "LSE"
           ]
         }
       ],
