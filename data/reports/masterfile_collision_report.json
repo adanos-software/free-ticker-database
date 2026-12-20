@@ -1,9 +1,9 @@
 {
   "global": {
     "official_symbols": 101172,
-    "matched": 71534,
-    "collisions": 11560,
-    "missing": 18078
+    "matched": 71722,
+    "collisions": 11385,
+    "missing": 18065
   },
   "exchanges": [
     {
@@ -1032,9 +1032,9 @@
     {
       "exchange": "Borsa Italiana",
       "official_symbols": 2976,
-      "matched": 463,
-      "collisions": 1950,
-      "missing": 563,
+      "matched": 651,
+      "collisions": 1774,
+      "missing": 551,
       "collision_examples": [
         {
           "ticker": "1PAS",
@@ -1053,29 +1053,11 @@
           ]
         },
         {
-          "ticker": "28IY",
-          "name": "iShares iBonds 28 \u20ac Italy Govt UCITS ETF",
-          "target_exchange": "Borsa Italiana",
-          "existing_exchanges": [
-            "Euronext",
-            "XETRA"
-          ]
-        },
-        {
           "ticker": "29GA",
           "name": "iShares iBonds Dec 29 \u20ac Corp UCITS ETF A",
           "target_exchange": "Borsa Italiana",
           "existing_exchanges": [
             "SIX"
-          ]
-        },
-        {
-          "ticker": "29GI",
-          "name": "iShares iBonds Dec 29 EUR Corp UCITS ETF",
-          "target_exchange": "Borsa Italiana",
-          "existing_exchanges": [
-            "Euronext",
-            "XETRA"
           ]
         },
         {
@@ -1116,6 +1098,23 @@
           "name": "WISDOMTREE STOXX EUROPE TRAVEL & LEIS 2X",
           "target_exchange": "Borsa Italiana",
           "existing_exchanges": [
+            "LSE"
+          ]
+        },
+        {
+          "ticker": "30IA",
+          "name": "iShares iBonds Dec 30 \u20ac Corp UCITS ETF A",
+          "target_exchange": "Borsa Italiana",
+          "existing_exchanges": [
+            "SIX"
+          ]
+        },
+        {
+          "ticker": "3AAP",
+          "name": "LEVERAGE SHARES 3X APPLE ETP",
+          "target_exchange": "Borsa Italiana",
+          "existing_exchanges": [
+            "AMS",
             "LSE"
           ]
         }
@@ -2333,8 +2332,8 @@
       "exchange": "LSE",
       "official_symbols": 11184,
       "matched": 7083,
-      "collisions": 749,
-      "missing": 3352,
+      "collisions": 750,
+      "missing": 3351,
       "collision_examples": [
         {
           "ticker": "0GZJ",
