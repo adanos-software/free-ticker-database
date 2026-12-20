@@ -1,9 +1,9 @@
 {
   "global": {
     "official_symbols": 101172,
-    "matched": 71231,
-    "collisions": 11637,
-    "missing": 18304
+    "matched": 71414,
+    "collisions": 11592,
+    "missing": 18166
   },
   "exchanges": [
     {
@@ -283,9 +283,9 @@
     {
       "exchange": "BATS",
       "official_symbols": 1709,
-      "matched": 1376,
-      "collisions": 61,
-      "missing": 272,
+      "matched": 1487,
+      "collisions": 36,
+      "missing": 186,
       "collision_examples": [
         {
           "ticker": "ALA",
@@ -346,16 +346,6 @@
           ]
         },
         {
-          "ticker": "BAY",
-          "name": "Corgi Bay Area Based ETF",
-          "target_exchange": "BATS",
-          "existing_exchanges": [
-            "LSE",
-            "SET",
-            "TSXV"
-          ]
-        },
-        {
           "ticker": "BEC",
           "name": "Corgi BE 2x Daily ETF",
           "target_exchange": "BATS",
@@ -366,16 +356,19 @@
           ]
         },
         {
-          "ticker": "BEZ",
-          "name": "Tradr 2X Short BE Daily ETF",
+          "ticker": "BLCK",
+          "name": "Corgi Crypto Infrastructure ETF",
           "target_exchange": "BATS",
           "existing_exchanges": [
-            "ASX",
-            "FSX",
-            "LSE",
-            "SGX",
-            "XETRA",
-            "XSTU"
+            "TSX"
+          ]
+        },
+        {
+          "ticker": "CAUG",
+          "name": "Corgi U.S. Equities 15% Structured Buffer ETF - August Series",
+          "target_exchange": "BATS",
+          "existing_exchanges": [
+            "LSE"
           ]
         }
       ],
@@ -383,11 +376,6 @@
         {
           "ticker": "AAAB",
           "name": "Corgi FTSE Aaa-A Intermediate Corporate Bond ETF",
-          "exchange": "BATS"
-        },
-        {
-          "ticker": "AAOG",
-          "name": "Leverage Shares 2X Long AAOI Daily ETF",
           "exchange": "BATS"
         },
         {
@@ -428,6 +416,11 @@
         {
           "ticker": "ACMM",
           "name": "Corgi ACMR 2x Daily ETF",
+          "exchange": "BATS"
+        },
+        {
+          "ticker": "ADIU",
+          "name": "Leverage Shares 2X Long ADI Daily ETF",
           "exchange": "BATS"
         }
       ]
@@ -1036,8 +1029,8 @@
       "exchange": "Borsa Italiana",
       "official_symbols": 2976,
       "matched": 463,
-      "collisions": 1938,
-      "missing": 575,
+      "collisions": 1940,
+      "missing": 573,
       "collision_examples": [
         {
           "ticker": "1PAS",
@@ -2336,8 +2329,8 @@
       "exchange": "LSE",
       "official_symbols": 11184,
       "matched": 6984,
-      "collisions": 801,
-      "missing": 3399,
+      "collisions": 803,
+      "missing": 3397,
       "collision_examples": [
         {
           "ticker": "0GZJ",
@@ -2577,9 +2570,9 @@
     {
       "exchange": "NASDAQ",
       "official_symbols": 5611,
-      "matched": 4590,
-      "collisions": 61,
-      "missing": 960,
+      "matched": 4619,
+      "collisions": 50,
+      "missing": 942,
       "collision_examples": [
         {
           "ticker": "AINF",
@@ -2596,38 +2589,6 @@
           "target_exchange": "NASDAQ",
           "existing_exchanges": [
             "OSL"
-          ]
-        },
-        {
-          "ticker": "AMEI",
-          "name": "Amana Equity Income ETF",
-          "target_exchange": "NASDAQ",
-          "existing_exchanges": [
-            "XETRA"
-          ]
-        },
-        {
-          "ticker": "AMEM",
-          "name": "Amana Developing World ETF",
-          "target_exchange": "NASDAQ",
-          "existing_exchanges": [
-            "XETRA"
-          ]
-        },
-        {
-          "ticker": "AMGR",
-          "name": "Amana Growth ETF",
-          "target_exchange": "NASDAQ",
-          "existing_exchanges": [
-            "TSX"
-          ]
-        },
-        {
-          "ticker": "ANV",
-          "name": "GraniteShares Autocallable NVDA ETF",
-          "target_exchange": "NASDAQ",
-          "existing_exchanges": [
-            "HOSE"
           ]
         },
         {
@@ -2661,6 +2622,43 @@
           "target_exchange": "NASDAQ",
           "existing_exchanges": [
             "HOSE"
+          ]
+        },
+        {
+          "ticker": "BIOT",
+          "name": "Instinct Bio Technical Company Holdings Inc. - Common stock",
+          "target_exchange": "NASDAQ",
+          "existing_exchanges": [
+            "AMS",
+            "ATHEX",
+            "LSE",
+            "SIX"
+          ]
+        },
+        {
+          "ticker": "BSEM",
+          "name": "BioStem Technologies, Inc. - Common Stock",
+          "target_exchange": "NASDAQ",
+          "existing_exchanges": [
+            "OTC"
+          ]
+        },
+        {
+          "ticker": "CAE",
+          "name": "CAE Inc - Common Shares",
+          "target_exchange": "NASDAQ",
+          "existing_exchanges": [
+            "ASX",
+            "NYSE",
+            "TSX"
+          ]
+        },
+        {
+          "ticker": "CCD",
+          "name": "Calamos Dynamic Convertible & Income Fund - Closed End Fund",
+          "target_exchange": "NASDAQ",
+          "existing_exchanges": [
+            "TSXV"
           ]
         }
       ],
@@ -3228,18 +3226,10 @@
     {
       "exchange": "NYSE ARCA",
       "official_symbols": 2800,
-      "matched": 2678,
-      "collisions": 26,
-      "missing": 96,
+      "matched": 2721,
+      "collisions": 13,
+      "missing": 66,
       "collision_examples": [
-        {
-          "ticker": "AIQU",
-          "name": "MicroSectors 3? Long Artificial Intelligence (AI) ETNs",
-          "target_exchange": "NYSE ARCA",
-          "existing_exchanges": [
-            "LSE"
-          ]
-        },
         {
           "ticker": "BUYB",
           "name": "ProShares S&P 500 Buyback Aristocrats ETF",
@@ -3268,35 +3258,11 @@
           ]
         },
         {
-          "ticker": "CLUB",
-          "name": "Billionaires Club ETF",
-          "target_exchange": "NYSE ARCA",
-          "existing_exchanges": [
-            "BVB"
-          ]
-        },
-        {
           "ticker": "CSRA",
           "name": "Cohen & Steers Real Assets Active ETF",
           "target_exchange": "NYSE ARCA",
           "existing_exchanges": [
             "IDX"
-          ]
-        },
-        {
-          "ticker": "FECM",
-          "name": "First Eagle Core Municipal ETF",
-          "target_exchange": "NYSE ARCA",
-          "existing_exchanges": [
-            "PSX"
-          ]
-        },
-        {
-          "ticker": "GGM",
-          "name": "GGM Macro Alignment ETF",
-          "target_exchange": "NYSE ARCA",
-          "existing_exchanges": [
-            "TSXV"
           ]
         },
         {
@@ -3309,11 +3275,46 @@
           ]
         },
         {
-          "ticker": "HBIL",
-          "name": "Harbor Short Term Treasury ETF",
+          "ticker": "KWIN",
+          "name": "KraneShares Wahed Alternative Income Index ETF",
           "target_exchange": "NYSE ARCA",
           "existing_exchanges": [
-            "TSX"
+            "EGX"
+          ]
+        },
+        {
+          "ticker": "MIGO",
+          "name": "MIG Core ETF",
+          "target_exchange": "NYSE ARCA",
+          "existing_exchanges": [
+            "LSE"
+          ]
+        },
+        {
+          "ticker": "MSSE",
+          "name": "Morgan Stanley Ethereum Trust",
+          "target_exchange": "NYSE ARCA",
+          "existing_exchanges": [
+            "XETRA"
+          ]
+        },
+        {
+          "ticker": "NASA",
+          "name": "Tema Space Innovators ETF",
+          "target_exchange": "NYSE ARCA",
+          "existing_exchanges": [
+            "IDX"
+          ]
+        },
+        {
+          "ticker": "NYSX",
+          "name": "Global X NYSE 100 ETF",
+          "target_exchange": "NYSE ARCA",
+          "existing_exchanges": [
+            "LSE",
+            "SIX",
+            "TSX",
+            "XETRA"
           ]
         }
       ],
@@ -3324,28 +3325,13 @@
           "exchange": "NYSE ARCA"
         },
         {
-          "ticker": "ACOM",
-          "name": "Harbor Active Commodity ETF",
-          "exchange": "NYSE ARCA"
-        },
-        {
           "ticker": "ACTS",
           "name": "FIS Tactical Equity ETF",
           "exchange": "NYSE ARCA"
         },
         {
-          "ticker": "AIBN",
-          "name": "Defiance AI Infrastructure Bond ETF",
-          "exchange": "NYSE ARCA"
-        },
-        {
           "ticker": "AIQD",
           "name": "MicroSectors -3? Short Artificial Intelligence (AI) ETNs",
-          "exchange": "NYSE ARCA"
-        },
-        {
-          "ticker": "AMHI",
-          "name": "American Beacon Aberdeen Municipal High Income ETF",
           "exchange": "NYSE ARCA"
         },
         {
@@ -3364,8 +3350,23 @@
           "exchange": "NYSE ARCA"
         },
         {
-          "ticker": "BKLG",
-          "name": "BNY Mellon US Large Cap Equity Growth ETF",
+          "ticker": "BRSM",
+          "name": "MFS Blended Research Small-Mid Cap ETF",
+          "exchange": "NYSE ARCA"
+        },
+        {
+          "ticker": "BTCK",
+          "name": "7RCC Spot Bitcoin and Carbon Credit Futures ETF",
+          "exchange": "NYSE ARCA"
+        },
+        {
+          "ticker": "CGMI",
+          "name": "Capital Group Multi-Asset Income ETF",
+          "exchange": "NYSE ARCA"
+        },
+        {
+          "ticker": "CLOO",
+          "name": "NYLIM Investment Grade CLO ETF",
           "exchange": "NYSE ARCA"
         }
       ]
