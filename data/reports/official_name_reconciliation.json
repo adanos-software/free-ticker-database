@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-20T13:48:46Z",
+  "generated_at": "2026-12-20T14:28:26Z",
   "policy": "canonical names are changed only by active official evidence matching listing_key, asset_type and the current valid ISIN",
-  "reconciled_rows": 1950,
+  "reconciled_rows": 1952,
   "applied_rows": 0,
-  "proposed_rows": 1950,
+  "proposed_rows": 1952,
   "csv": "data/reports/official_name_reconciliation.csv",
   "rows": [
     {
@@ -1342,6 +1342,21 @@
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
+      "listing_key": "Euronext::C4D",
+      "action": "proposed",
+      "ticker": "C4D",
+      "exchange": "Euronext",
+      "asset_type": "ETF",
+      "isin": "LU1681047079",
+      "old_name": "Amundi Index Solutions - AMUNDI CAC 40 ESG UCITS ETF DR - EUR (D)",
+      "new_name": "AMUNDI CAC 40 ESG UCITS ETF Dist",
+      "source_key": "euronext_etfs",
+      "reference_scope": "exchange_directory",
+      "source_url": "https://live.euronext.com/en/product_directory/data/etf-all-markets/download?mics=ALXA,ALXB,ALXL,ALXP,ATFX,BGEM,ENXB,ENXL,ETFP,ETLX,EXGM,MERK,MIVX,MLXB,MOTX,MTAA,MTAH,MTCH,SEDX,TNLA,TNLB,VPXB,WOMF,XACD,XAMC,XAMS,XATL,XBRU,XDUB,XESM,XLDN,XLIS,XMLI,XMOT,XMSM,XOAM,XOAS,XOBD,XOSL,XPAR,XPMC",
+      "observation_id": "dcbda3705dff78306aaadfc8",
+      "evidence_status": "active_official_exact_listing_isin_name"
+    },
+    {
       "listing_key": "Euronext::CACC",
       "action": "proposed",
       "ticker": "CACC",
@@ -1414,6 +1429,21 @@
       "reference_scope": "exchange_directory",
       "source_url": "https://live.euronext.com/pd_es/data/stocks/download?mics=dm_all_stock",
       "observation_id": "a89184d1a2fe49b80300020a",
+      "evidence_status": "active_official_exact_listing_isin_name"
+    },
+    {
+      "listing_key": "Euronext::CWE",
+      "action": "proposed",
+      "ticker": "CWE",
+      "exchange": "Euronext",
+      "asset_type": "ETF",
+      "isin": "LU1681046006",
+      "old_name": "Amundi Index Solutions - Amundi MSCI World Energy UCITS ETF-C EUR",
+      "new_name": "Amundi Global Bioenergy UCITS ETF EUR Acc",
+      "source_key": "euronext_etfs",
+      "reference_scope": "exchange_directory",
+      "source_url": "https://live.euronext.com/en/product_directory/data/etf-all-markets/download?mics=ALXA,ALXB,ALXL,ALXP,ATFX,BGEM,ENXB,ENXL,ETFP,ETLX,EXGM,MERK,MIVX,MLXB,MOTX,MTAA,MTAH,MTCH,SEDX,TNLA,TNLB,VPXB,WOMF,XACD,XAMC,XAMS,XATL,XBRU,XDUB,XESM,XLDN,XLIS,XMLI,XMOT,XMSM,XOAM,XOAS,XOBD,XOSL,XPAR,XPMC",
+      "observation_id": "2f043b87d7a57efa0f1d628c",
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
@@ -22987,21 +23017,6 @@
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
-      "listing_key": "LSE::XCO2",
-      "action": "proposed",
-      "ticker": "XCO2",
-      "exchange": "LSE",
-      "asset_type": "ETF",
-      "isin": "LU1981859819",
-      "old_name": "Lyxor Global Green Bond 1-10Y (DR) UCITS ETF - Acc GBP",
-      "new_name": "MULTI UNITS LUXEMBOURG AMUNDI GLOBAL AGGREGATE PROCEEDS 1-10Y C",
-      "source_key": "lse_price_explorer",
-      "reference_scope": "exchange_directory",
-      "source_url": "https://www.londonstockexchange.com/live-markets/market-data-dashboard/price-explorer",
-      "observation_id": "67fca0572f167b0f661cde92",
-      "evidence_status": "active_official_exact_listing_isin_name"
-    },
-    {
       "listing_key": "LSE::XCOG",
       "action": "proposed",
       "ticker": "XCOG",
@@ -28429,6 +28444,21 @@
       "reference_scope": "listed_companies_subset",
       "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/1553442/2936716b8f6c2d7a0bb85337485bdcdb/data/Master_DataSheet_Download.xls",
       "observation_id": "615c10be4a77878cd28f939a",
+      "evidence_status": "active_official_exact_listing_isin_name"
+    },
+    {
+      "listing_key": "XETRA::SMF3",
+      "action": "proposed",
+      "ticker": "SMF3",
+      "exchange": "XETRA",
+      "asset_type": "ETF",
+      "isin": "XS3541284116",
+      "old_name": "Leverage Shares -3x Short Microsoft (MSFT) ETP Securities",
+      "new_name": "LEVERAGE SHARES -3MSFTETP",
+      "source_key": "deutsche_boerse_xetra_all_tradable_equities",
+      "reference_scope": "exchange_directory",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/1528/b52ea43a2edac92e8283d40645d1c076/data/t7-xetr-allTradableInstruments.csv",
+      "observation_id": "9468e2f7a27a37290a8e232a",
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {

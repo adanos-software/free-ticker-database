@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-20T13:48:46Z",
+  "generated_at": "2026-12-20T14:28:26Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
-  "conflict_count": 2052,
-  "decision_rows": 6749,
+  "conflict_count": 2050,
+  "decision_rows": 6742,
   "action_counts": {
     "kept_listing_keyed_identifier": 1316,
     "proposed_clear_conflicting_identifier": 1070,
-    "quarantined_unresolved_identifier": 4363
+    "quarantined_unresolved_identifier": 4356
   },
   "cleared_rows": 0,
   "proposed_clear_rows": 1070,
-  "quarantined_rows": 4363,
+  "quarantined_rows": 4356,
   "retained_rows": 1316,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
@@ -819,32 +819,6 @@
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
       "evidence_status": "no_decisive_listing_keyed_evidence",
       "retained_isin": "AU000000BPT9"
-    },
-    {
-      "conflict_id": "6f9389df7c15026e1b8e",
-      "isin": "AU000000CRB1",
-      "listing_key": "ASX::CRB",
-      "ticker": "CRB",
-      "exchange": "ASX",
-      "name": "Carbine Resources Ltd",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "AU000000CRB1"
-    },
-    {
-      "conflict_id": "6f9389df7c15026e1b8e",
-      "isin": "AU000000CRB1",
-      "listing_key": "Euronext::CRB",
-      "ticker": "CRB",
-      "exchange": "Euronext",
-      "name": "Lyxor Commodities Refinitiv/CoreCommodity CRB TR UCITS ETF - Acc-EUR",
-      "asset_type": "ETF",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "AU000000CRB1"
     },
     {
       "conflict_id": "e4c5b693e26424f730db",
@@ -22128,7 +22102,7 @@
       "retained_isin": "FR0010307819"
     },
     {
-      "conflict_id": "18836d3ce64eea5d4d22",
+      "conflict_id": "2750ff9fedcd82b3f751",
       "isin": "FR0010375766",
       "listing_key": "LSE::INRL",
       "ticker": "INRL",
@@ -22141,7 +22115,7 @@
       "retained_isin": "FR0010375766"
     },
     {
-      "conflict_id": "18836d3ce64eea5d4d22",
+      "conflict_id": "2750ff9fedcd82b3f751",
       "isin": "FR0010375766",
       "listing_key": "LSE::INRU",
       "ticker": "INRU",
@@ -22154,25 +22128,12 @@
       "retained_isin": "FR0010375766"
     },
     {
-      "conflict_id": "18836d3ce64eea5d4d22",
+      "conflict_id": "2750ff9fedcd82b3f751",
       "isin": "FR0010375766",
       "listing_key": "SGX::G1N",
       "ticker": "G1N",
       "exchange": "SGX",
       "name": "Amundi MSIndia Sw US$",
-      "asset_type": "ETF",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "FR0010375766"
-    },
-    {
-      "conflict_id": "18836d3ce64eea5d4d22",
-      "isin": "FR0010375766",
-      "listing_key": "SIX::LYINR",
-      "ticker": "LYINR",
-      "exchange": "SIX",
-      "name": "Lyxor MSCI India UCITS ETF Acc USD",
       "asset_type": "ETF",
       "action": "quarantined_unresolved_identifier",
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
@@ -22388,7 +22349,7 @@
       "retained_isin": "FR0010425595"
     },
     {
-      "conflict_id": "7f0148341875727baf31",
+      "conflict_id": "7e88ebe31924d7503ab0",
       "isin": "FR0010435297",
       "listing_key": "LSE::LEMD",
       "ticker": "LEMD",
@@ -22401,7 +22362,7 @@
       "retained_isin": "FR0010435297"
     },
     {
-      "conflict_id": "7f0148341875727baf31",
+      "conflict_id": "7e88ebe31924d7503ab0",
       "isin": "FR0010435297",
       "listing_key": "LSE::LEML",
       "ticker": "LEML",
@@ -22414,25 +22375,12 @@
       "retained_isin": "FR0010435297"
     },
     {
-      "conflict_id": "7f0148341875727baf31",
+      "conflict_id": "7e88ebe31924d7503ab0",
       "isin": "FR0010435297",
       "listing_key": "SGX::H1N",
       "ticker": "H1N",
       "exchange": "SGX",
       "name": "Amundi EM Mkt Sw US$",
-      "asset_type": "ETF",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "FR0010435297"
-    },
-    {
-      "conflict_id": "7f0148341875727baf31",
-      "isin": "FR0010435297",
-      "listing_key": "SIX::LYLEM",
-      "ticker": "LYLEM",
-      "exchange": "SIX",
-      "name": "Lyxor MSCI Emerging Markets UCITS ETF Acc USD",
       "asset_type": "ETF",
       "action": "quarantined_unresolved_identifier",
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
@@ -48219,32 +48167,6 @@
       "retained_isin": "LU0292109856"
     },
     {
-      "conflict_id": "7f57a2d1f7d388a8b44c",
-      "isin": "LU0321463506",
-      "listing_key": "XETRA::DXSW",
-      "ticker": "DXSW",
-      "exchange": "XETRA",
-      "name": "Xtrackers II - iBoxx Germany Covered Bond Swap UCITS ETF",
-      "asset_type": "ETF",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "LU0321463506"
-    },
-    {
-      "conflict_id": "7f57a2d1f7d388a8b44c",
-      "isin": "LU0321463506",
-      "listing_key": "XETRA::XBCT",
-      "ticker": "XBCT",
-      "exchange": "XETRA",
-      "name": "Xtrackers iBoxx Ger Cov Bd Swp ETF 1C",
-      "asset_type": "ETF",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "LU0321463506"
-    },
-    {
       "conflict_id": "80e254c4736cddff6c90",
       "isin": "LU0322252924",
       "listing_key": "HKEX::03087",
@@ -49168,7 +49090,7 @@
       "retained_isin": "LU1900066207"
     },
     {
-      "conflict_id": "c93e061b805b593f7b3e",
+      "conflict_id": "72c619254e90355de6a3",
       "isin": "LU1900068914",
       "listing_key": "Euronext::ASI",
       "ticker": "ASI",
@@ -49181,7 +49103,7 @@
       "retained_isin": "LU1900068914"
     },
     {
-      "conflict_id": "c93e061b805b593f7b3e",
+      "conflict_id": "72c619254e90355de6a3",
       "isin": "LU1900068914",
       "listing_key": "LSE::ASIL",
       "ticker": "ASIL",
@@ -49194,7 +49116,7 @@
       "retained_isin": "LU1900068914"
     },
     {
-      "conflict_id": "c93e061b805b593f7b3e",
+      "conflict_id": "72c619254e90355de6a3",
       "isin": "LU1900068914",
       "listing_key": "LSE::ASIU",
       "ticker": "ASIU",
@@ -49207,20 +49129,7 @@
       "retained_isin": "LU1900068914"
     },
     {
-      "conflict_id": "c93e061b805b593f7b3e",
-      "isin": "LU1900068914",
-      "listing_key": "SIX::LYASI",
-      "ticker": "LYASI",
-      "exchange": "SIX",
-      "name": "Lyxor MSCI China ESG Leaders Extra (DR) UCITS ETF - Acc USD",
-      "asset_type": "ETF",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "LU1900068914"
-    },
-    {
-      "conflict_id": "c93e061b805b593f7b3e",
+      "conflict_id": "72c619254e90355de6a3",
       "isin": "LU1900068914",
       "listing_key": "XETRA::LCHI",
       "ticker": "LCHI",

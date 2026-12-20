@@ -1,6 +1,6 @@
 # ISIN Identity Collision Review Queue
 
-Generated: `2026-12-20T13:49:24Z`
+Generated: `2026-12-20T14:38:06Z`
 
 Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by distinct issuer names (a provable anomaly) and applies no ISIN, country, or name change without official listing-keyed evidence.
 
@@ -8,10 +8,10 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 
 | Metric | Value |
 | --- | ---: |
-| Collision groups | 114 |
-| Listings involved | 338 |
-| Ticker-collision groups | 26 |
-| Open groups | 18 |
+| Collision groups | 113 |
+| Listings involved | 334 |
+| Ticker-collision groups | 25 |
+| Open groups | 17 |
 | Closed same-issuer reviewed | 96 |
 | Direct identifier apply allowed rows | 0 |
 
@@ -20,7 +20,7 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 | Decision candidate | Groups |
 | --- | ---: |
 | isin_shared_by_distinct_issuers | 88 |
-| ticker_collision_isin_misassignment_suspected | 26 |
+| ticker_collision_isin_misassignment_suspected | 25 |
 
 ## Next Review Batches
 
@@ -58,7 +58,6 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 | --- | --- | ---: | --- | --- |
 | GB00BNGDN821 | United Kingdom | 4 | 27M | MELR IN PLC LS-,001 \| Melrose Industries PLC |
 | INE234A01025 | India | 3 | NOVARTIND | Evonile Pharma Limited \| Novartis India Limited |
-| AU000000CRB1 | Australia | 2 | CRB | Carbine Resources Ltd \| Lyxor Commodities Refinitiv/CoreCommodity CRB TR UCITS ETF - Acc-EUR |
 | CA41752L1076 | Canada | 2 | HBIE | Hai Jia International Limited Company \| Harvest Balanced Income & Growth Enhanced ETF Class A |
 | CA5910881096 | Canada | 2 | MERG | Merger Mines Corporation \| Metal Energy Corp |
 | DE000A40ZVU2 | Germany | 5 | - | UMT UTD MOB.TECHN.AG \| WAYDEAR AG |
