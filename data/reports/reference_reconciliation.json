@@ -5,17 +5,17 @@
     "classification_counts": {
       "alternate_listing_line": 3702,
       "ambiguous_same_venue_identifier": 195,
-      "exact_identity_conflict": 12456,
+      "exact_identity_conflict": 12457,
       "exact_match": 101554,
       "missing_from_database": 44095,
-      "normalization_candidate": 1904,
+      "normalization_candidate": 1903,
       "out_of_scope": 8187
     },
     "coverage_credited_keys": 101554,
     "unclassified_rows": 0,
     "in_scope_missing_rows": 44095,
-    "identity_conflict_rows": 12456,
-    "mapping_candidate_rows": 1904
+    "identity_conflict_rows": 12457,
+    "mapping_candidate_rows": 1903
   },
   "rows": [
     {"reconciliation_key":"adx_market_watch::ADX::2POINTZERO","source_key":"adx_market_watch","reference_key":"ADX::2POINTZERO","exchange":"ADX","ticker":"2POINTZERO","asset_types":"Stock","names":"Two Point Zero Group PJSC","isins":"AEM001001019","reference_scopes":"exchange_directory","source_row_count":1,"classification":"exact_match","coverage_credit":"true","matched_listing_keys":"ADX::2POINTZERO","evidence":"Venue, symbol, and instrument identity match exactly."},
@@ -284,7 +284,7 @@
     {"reconciliation_key":"asx_investment_products::ASX::FSCF","source_key":"asx_investment_products","reference_key":"ASX::FSCF","exchange":"ASX","ticker":"FSCF","asset_types":"ETF","names":"First Sentier Active Cash Fund Active ETF","isins":"","reference_scopes":"listed_companies_subset","source_row_count":1,"classification":"exact_match","coverage_credit":"true","matched_listing_keys":"ASX::FSCF","evidence":"Venue, symbol, and instrument identity match exactly."},
     {"reconciliation_key":"asx_investment_products::ASX::FSML","source_key":"asx_investment_products","reference_key":"ASX::FSML","exchange":"ASX","ticker":"FSML","asset_types":"ETF","names":"Firetrail Australian Small Companies Fund – Active ETF","isins":"","reference_scopes":"listed_companies_subset","source_row_count":1,"classification":"missing_from_database","coverage_credit":"false","matched_listing_keys":"","evidence":"No venue-specific identity-compatible listing was found."},
     {"reconciliation_key":"asx_investment_products::ASX::FSUB","source_key":"asx_investment_products","reference_key":"ASX::FSUB","exchange":"ASX","ticker":"FSUB","asset_types":"ETF","names":"Vaneck Australian Fixed Rate Subordinated Debt ETF","isins":"","reference_scopes":"listed_companies_subset","source_row_count":1,"classification":"exact_match","coverage_credit":"true","matched_listing_keys":"ASX::FSUB","evidence":"Venue, symbol, and instrument identity match exactly."},
-    {"reconciliation_key":"asx_investment_products::ASX::FTPG","source_key":"asx_investment_products","reference_key":"ASX::FTPG","exchange":"ASX","ticker":"FTPG","asset_types":"ETF","names":"Franklin Global Growth Fund – Active ETF","isins":"","reference_scopes":"listed_companies_subset","source_row_count":1,"classification":"normalization_candidate","coverage_credit":"false","matched_listing_keys":"ASX::FRGG","evidence":"Discovery-only candidate; requires an explicit reviewed one-to-one mapping before coverage credit."},
+    {"reconciliation_key":"asx_investment_products::ASX::FTPG","source_key":"asx_investment_products","reference_key":"ASX::FTPG","exchange":"ASX","ticker":"FTPG","asset_types":"ETF","names":"Franklin Global Growth Fund – Active ETF","isins":"","reference_scopes":"listed_companies_subset","source_row_count":1,"classification":"exact_identity_conflict","coverage_credit":"false","matched_listing_keys":"ASX::FTPG","evidence":"official and current names do not form one conservative identity family"},
     {"reconciliation_key":"asx_investment_products::ASX::FUEL","source_key":"asx_investment_products","reference_key":"ASX::FUEL","exchange":"ASX","ticker":"FUEL","asset_types":"ETF","names":"Betashares Global Energy Companies Currency Hedged ETF","isins":"","reference_scopes":"listed_companies_subset","source_row_count":1,"classification":"exact_match","coverage_credit":"true","matched_listing_keys":"ASX::FUEL","evidence":"Venue, symbol, and instrument identity match exactly."},
     {"reconciliation_key":"asx_investment_products::ASX::FUTR","source_key":"asx_investment_products","reference_key":"ASX::FUTR","exchange":"ASX","ticker":"FUTR","asset_types":"ETF","names":"Janus Henderson Global Sustainable Active ETF","isins":"","reference_scopes":"listed_companies_subset","source_row_count":1,"classification":"exact_match","coverage_credit":"true","matched_listing_keys":"ASX::FUTR","evidence":"Venue, symbol, and instrument identity match exactly."},
     {"reconciliation_key":"asx_investment_products::ASX::G200","source_key":"asx_investment_products","reference_key":"ASX::G200","exchange":"ASX","ticker":"G200","asset_types":"ETF","names":"Betashares Wealthbuilder Aus200 Geared Complex ETF","isins":"","reference_scopes":"listed_companies_subset","source_row_count":1,"classification":"exact_match","coverage_credit":"true","matched_listing_keys":"ASX::G200","evidence":"Venue, symbol, and instrument identity match exactly."},
