@@ -221,7 +221,7 @@ AMS::I50D,I50D,AMS,iShares S&P 500 Swap UCITS ETF USD (Dis),ETF,,Equity,Ireland,
 AMS::IAEA,IAEA,AMS,iShares AEX UCITS ETF EUR (Acc),ETF,,Equity,Ireland,IE,IE00BMTX2B82,,IE00BMTX2B82,primary_listing
 AMS::ICEH,ICEH,AMS,iShares $ Intermediate Credit Bond UCITS ETF EUR Hedged (Acc),ETF,,Fixed Income,Ireland,IE,IE000JEHORH6,,IE000JEHORH6,primary_listing
 AMS::ICHD,ICHD,AMS,iShares MSCI China UCITS ETF USD Dist,ETF,,Equity,Ireland,IE,IE00BL977C92,,IE00BL977C92,primary_listing
-AMS::ID36,ID36,AMS,iShares iBonds Dec 2036 Term USD Corporate UCITS ETF USD (Acc),ETF,,Fixed Income,Ireland,IE,IE000REC8UF0,ibonds dec 2036 term corporate,IE000REC8UF0,primary_listing
+AMS::ID36,ID36,AMS,iShares iBonds Dec 2036 Term USD Corporate UCITS ETF USD (Acc),ETF,,Fixed Income,Ireland,IE,IE000REC8UF0,,IE000REC8UF0,primary_listing
 AMS::ID37,ID37,AMS,iShares iBonds Dec 2037 Term $ Corp UCITS ETF USD (Acc),ETF,,Fixed Income,Ireland,IE,IE00004OA765,,IE00004OA765,primary_listing
 AMS::IDSE,IDSE,AMS,iShares MSCI Europe SRI UCITS ETF USD (Acc),ETF,,Equity,Ireland,IE,IE00BMDBMG37,,IE00BMDBMG37,primary_listing
 AMS::IDVA,IDVA,AMS,iShares EURO STOXX Select Dividend 30 UCITS ETF (DE) EUR Acc,ETF,,Equity,Germany,DE,DE000A2QP380,,DE000A2QP380,primary_listing
@@ -4398,15 +4398,20 @@ BATS::AAPR,AAPR,BATS,Innovator Equity Defined Protection ETF - 2 Yr To April 202
 BATS::AAPW,AAPW,BATS,Roundhill AAPL WeeklyPay ETF,ETF,,Alternative,United States,US,US77926X7912,roundhill aapl weeklypay,US77926X7912,primary_listing
 BATS::AAPX,AAPX,BATS,T-Rex 2X Long Apple Daily Target ETF,ETF,,Other,United States,US,US26923N6296,t rex 2x long apple target|t-rex 2x long apple target|t-rex 2x long apple daily target,US26923N6296,primary_listing
 BATS::AAPY,AAPY,BATS,Kurv Yield Premium Strategy Apple (AAPL) ETF,ETF,,Alternative,United States,US,US78433H7254,kurv yield premium strategy apple aapl|incomeshares apple aapl optio,US78433H7254,primary_listing
+BATS::AAUA,AAUA,BATS,Alpha Architect US Equity 3 ETF,ETF,,Equity,United States,US,,alpha architect us equity 3,BATS::AAUA,primary_listing_missing_isin
 BATS::AAUM,AAUM,BATS,Tema Alternative Asset Managers ETF,ETF,,Alternative,United States,US,US87975E7922,tema alternative asset managers,US87975E7922,primary_listing
 BATS::ABFL,ABFL,BATS,Abacus FCF Leaders ETF,ETF,,Equity,United States,US,US89628W3025,abacus fcf leaders,US89628W3025,primary_listing
 BATS::ABLD,ABLD,BATS,Abacus FCF Real Assets Leaders ETF,ETF,,Multi-Asset,United States,US,US89628W7083,abacus fcf real assets leaders,US89628W7083,primary_listing
 BATS::ABLG,ABLG,BATS,Abacus FCF International Leaders ETF,ETF,,Equity,United States,US,US89628W4015,abacus fcf international leaders,US89628W4015,primary_listing
 BATS::ABLS,ABLS,BATS,Abacus FCF Small Cap Leaders ETF,ETF,,Equity,United States,US,US89628W8800,abacus fcf small cap leaders,US89628W8800,primary_listing
 BATS::ABOT,ABOT,BATS,Abacus FCF Innovation Leaders ETF,ETF,,Equity,United States,US,US89628W5004,abacus fcf innovation leaders,US89628W5004,primary_listing
+BATS::ABUF,ABUF,BATS,Aptus Laddered Buffer ETF,ETF,,Alternative,United States,US,,aptus laddered buffer,BATS::ABUF,primary_listing_missing_isin
 BATS::ABXB,ABXB,BATS,Abacus Flexible Bond Leaders ETF,ETF,,Fixed Income,United States,US,US89628W6093,abacus flexible bond leaders,US89628W6093,primary_listing
+BATS::ACGO,ACGO,BATS,Hartford Alpha Capture Growth ETF,ETF,,Equity,United States,US,,hartford alpha capture growth,BATS::ACGO,primary_listing_missing_isin
 BATS::ACIG,ACIG,BATS,Hartford Alpha Capture International Growth ETF,ETF,,Equity,United States,US,US41653L7846,hartford alpha capture international growth,US41653L7846,primary_listing
+BATS::ACIN,ACIN,BATS,Hartford Alpha Capture International Equity ETF,ETF,,Equity,United States,US,,hartford alpha capture international equity,BATS::ACIN,primary_listing_missing_isin
 BATS::ACIO,ACIO,BATS,Aptus Collared Investment Opportunity ETF,ETF,,Alternative,United States,US,US26922A2226,aptus collared income opportunity|aptus collared investment opportunity,US26922A2226,primary_listing
+BATS::ACIV,ACIV,BATS,Hartford Alpha Capture International Value ETF,ETF,,Equity,United States,US,,hartford alpha capture international value,BATS::ACIV,primary_listing_missing_isin
 BATS::ACMG,ACMG,BATS,American Century Mid Cap Growth Insights ETF,ETF,,Equity,United States,US,US0250727601,american century mid cap growth insights|american century mid cap growth impact,US0250727601,primary_listing
 BATS::ACSG,ACSG,BATS,American Century Small Cap Growth Insights ETF,ETF,,Equity,United States,US,US02507A7054,american century small cap growth insights,US02507A7054,primary_listing
 BATS::ACSI,ACSI,BATS,American Customer Satisfaction ETF,ETF,,Equity,United States,US,US8863647108,american customer satisfaction,US8863647108,primary_listing
@@ -4481,6 +4486,7 @@ BATS::AVGW,AVGW,BATS,Roundhill AVGO WeeklyPay ETF,ETF,,Alternative,United States
 BATS::AVRY,AVRY,BATS,Avory Foundational ETF,ETF,,Equity,United States,US,US02072Q2185,avory foundational,US02072Q2185,primary_listing
 BATS::AXTC,AXTC,BATS,Corgi AXTI 2x Daily ETF,ETF,,Other,United States,US,US21874K7164,corgi axti 2x,US21874K7164,primary_listing
 BATS::AXTQ,AXTQ,BATS,Tradr 2X Short AXTI Daily ETF,ETF,,Other,United States,US,US46152N7104,tradr 2x short axti,US46152N7104,primary_listing
+BATS::AXTX,AXTX,BATS,Tradr 2X Long AXTI Daily ETF,ETF,,Equity,United States,US,,tradr 2x long axti,BATS::AXTX,primary_listing_missing_isin
 BATS::BABC,BABC,BATS,Corgi BABA 2x Daily ETF,ETF,,Other,United States,US,US21874J4461,corgi baba 2x,US21874J4461,primary_listing
 BATS::BABW,BABW,BATS,Roundhill BABA WeeklyPay ETF,ETF,,Alternative,United States,US,US77926X5106,roundhill baba weeklypay,US77926X5106,primary_listing
 BATS::BAGX,BAGX,BATS,EA Bridgeway Aggressive Investors ETF,ETF,,Equity,United States,US,US26824D8781,ea bridgeway aggressive investors,US26824D8781,primary_listing
@@ -4593,11 +4599,14 @@ BATS::CALF,CALF,BATS,Pacer US Small Cap Cash Cows ETF,ETF,,Equity,United States,
 BATS::CAOS,CAOS,BATS,Alpha Architect Tail Risk ETF,ETF,,Alternative,United States,US,US02072L5167,alpha architect tail risk,US02072L5167,primary_listing
 BATS::CAPA,CAPA,BATS,Defiance AI Capacitors Leaders ETF,ETF,,Equity,United States,US,US88636X1871,defiance ai capacitors leaders,US88636X1871,primary_listing
 BATS::CAV,CAV,BATS,VanEck California 0-5 Year Muni Ladder ETF,ETF,,,United States,US,,vaneck california 0-5 year muni ladder,BATS::CAV,primary_listing_missing_isin
+BATS::CBIL,CBIL,BATS,Corgi 3-12 Month T-Bill ETF,ETF,,Money Market,United States,US,,corgi 3-12 month t-bill,BATS::CBIL,primary_listing_missing_isin
 BATS::CBOA,CBOA,BATS,Calamos Bitcoin Structured Alt Protection ETF - April,ETF,,Alternative,United States,US,US12811T6709,,US12811T6709,primary_listing
 BATS::CBOJ,CBOJ,BATS,Calamos Bitcoin Structured Alt Protection ETF - January,ETF,,Alternative,United States,US,US12811T6881,,US12811T6881,primary_listing
 BATS::CBOL,CBOL,BATS,Calamos Laddered Bitcoin 90 Series Structured Alt Protection ETF,ETF,,Alternative,United States,US,US12811T5636,calamos laddered bitcoin 90 structured alt protection,US12811T5636,primary_listing
 BATS::CBOO,CBOO,BATS,Calamos Bitcoin Structured Alt Protection ETF - October,ETF,,Alternative,United States,US,US12811T6139,,US12811T6139,primary_listing
+BATS::CBOX,CBOX,BATS,Calamos Tax-Aware Collateral ETF,ETF,,Alternative,United States,US,,calamos tax-aware collateral,BATS::CBOX,primary_listing_missing_isin
 BATS::CBOY,CBOY,BATS,Calamos Bitcoin Structured Alt Protection ETF - July,ETF,,Alternative,United States,US,US12811T6477,,US12811T6477,primary_listing
+BATS::CBRG,CBRG,BATS,Leverage Shares 2X Long CBRS Daily ETF,ETF,,Equity,United States,US,,2x long cbrs,BATS::CBRG,primary_listing_missing_isin
 BATS::CBTA,CBTA,BATS,Calamos Bitcoin 80 Series Structured Alt Protection ETF,ETF,,Alternative,United States,US,US12811T6543,calamos bitcoin 80 structured alt protection,US12811T6543,primary_listing
 BATS::CBTJ,CBTJ,BATS,Calamos Bitcoin 80 Series Structured Alt Protection ETF - January,ETF,,Alternative,United States,US,US12811T7202,,US12811T7202,primary_listing
 BATS::CBTL,CBTL,BATS,Calamos Laddered Bitcoin Structured Alt Protection ETF,ETF,,Alternative,United States,US,US12811T5552,calamos laddered bitcoin structured alt protection,US12811T5552,primary_listing
@@ -4624,6 +4633,7 @@ BATS::CMCI,CMCI,BATS,VanEck CMCI Commodity Strategy ETF,ETF,,Commodity,United St
 BATS::CNAV,CNAV,BATS,Mohr Company Nav ETF,ETF,,Equity,United States,US,US19423L4665,mohr nav,US19423L4665,primary_listing
 BATS::CNYA,CNYA,BATS,iShares MSCI China A ETF,ETF,,Equity,,,,,BATS::CNYA,primary_listing_missing_isin
 BATS::COHC,COHC,BATS,Corgi COHR 2x Daily ETF,ETF,,Other,United States,US,US21874K8725,corgi cohr 2x,US21874K8725,primary_listing
+BATS::COHH,COHH,BATS,Leverage Shares 2X Long COHR Daily ETF,ETF,,Equity,United States,US,,2x long cohr,BATS::COHH,primary_listing_missing_isin
 BATS::COHQ,COHQ,BATS,Tradr 2X Short COHR Daily ETF,ETF,,Other,United States,US,US46152N7369,tradr 2x short cohr,US46152N7369,primary_listing
 BATS::COHX,COHX,BATS,Tradr 2X Long COHR Daily ETF,ETF,,Other,United States,US,US46152A5699,tradr 2x long cohr,US46152A5699,primary_listing
 BATS::COII,COII,BATS,REX COIN Growth & Income ETF,ETF,,Alternative,United States,US,,rex coin growth & income,BATS::COII,primary_listing_missing_isin
@@ -4655,6 +4665,7 @@ BATS::DAPR,DAPR,BATS,FT Vest U.S. Equity Deep Buffer ETF - April,ETF,,Alternativ
 BATS::DAUG,DAUG,BATS,FT Vest U.S. Equity Deep Buffer ETF - August,ETF,,Alternative,United States,US,US33740F8547,,US33740F8547,primary_listing
 BATS::DCAP,DCAP,BATS,T-Strive Digital Credit Preferred Income ETF,ETF,,Fixed Income,United States,US,US26923V5223,t-strive digital credit preferred income,US26923V5223,primary_listing
 BATS::DDEC,DDEC,BATS,FT Vest U.S. Equity Deep Buffer ETF - December,ETF,,Alternative,United States,US,US33740U4067,,US33740U4067,primary_listing
+BATS::DDFA,DDFA,BATS,Innovator Equity Dual Directional 15 Buffer ETF - April,ETF,,Alternative,United States,US,,,BATS::DDFA,primary_listing_missing_isin
 BATS::DDFD,DDFD,BATS,Innovator Equity Dual Directional 15 Buffer ETF - December,ETF,,Alternative,United States,US,US45784N4372,,US45784N4372,primary_listing
 BATS::DDFF,DDFF,BATS,Innovator Equity Dual Directional 15 Buffer ETF - February,ETF,,Alternative,United States,US,US45784N3952,,US45784N3952,primary_listing
 BATS::DDFG,DDFG,BATS,Innovator Equity Dual Directional 15 Buffer ETF - August,ETF,,Alternative,United States,US,US45784N1717,,US45784N1717,primary_listing
@@ -4664,6 +4675,8 @@ BATS::DDFM,DDFM,BATS,Innovator Equity Dual Directional 15 Buffer ETF - March,ETF
 BATS::DDFN,DDFN,BATS,Innovator Equity Dual Directional 15 Buffer ETF November,ETF,,Alternative,United States,US,US45784N4521,,US45784N4521,primary_listing
 BATS::DDFO,DDFO,BATS,Innovator Equity Dual Directional 15 Buffer ETF - October,ETF,,Alternative,United States,US,US45784N5288,,US45784N5288,primary_listing
 BATS::DDFS,DDFS,BATS,Innovator Equity Dual Directional 15 Buffer ETF - September,ETF,,Alternative,United States,US,US45784N4869,,US45784N4869,primary_listing
+BATS::DDFY,DDFY,BATS,Innovator Equity Dual Directional 15 Buffer ETF - May,ETF,,Alternative,United States,US,,,BATS::DDFY,primary_listing_missing_isin
+BATS::DDFZ,DDFZ,BATS,Innovator Equity Dual Directional 15 Buffer ETF - June,ETF,,Alternative,United States,US,,,BATS::DDFZ,primary_listing_missing_isin
 BATS::DDLS,DDLS,BATS,WisdomTree Dynamic International SmallCap Equity Fund,ETF,,Equity,United States,US,US97717X2716,dynamic currency international smallcap equity|dynamic international smallcap equity|wisdomtree dynamic international smallcap equity,US97717X2716,primary_listing
 BATS::DDNQ,DDNQ,BATS,Innovator Growth-100 Dual Directional 5 Buffer ETF - Quarterly,ETF,,Alternative,United States,US,US45784N3127,innovator growth-100 dual directional 5 buffer - quarterly,US45784N3127,primary_listing
 BATS::DDRX,DDRX,BATS,Themes Memory ETF,ETF,,,United States,US,,themes memory,BATS::DDRX,primary_listing_missing_isin
@@ -4677,6 +4690,8 @@ BATS::DDTM,DDTM,BATS,Innovator Equity Dual Directional 10 Buffer ETF - March,ETF
 BATS::DDTN,DDTN,BATS,Innovator Equity Dual Directional 10 Buffer ETF November,ETF,,Alternative,United States,US,US45784N4604,,US45784N4604,primary_listing
 BATS::DDTO,DDTO,BATS,Innovator Equity Dual Directional 10 Buffer ETF - October,ETF,,Alternative,United States,US,US45784N4943,,US45784N4943,primary_listing
 BATS::DDTS,DDTS,BATS,Innovator Equity Dual Directional 10 Buffer ETF - September,ETF,,Alternative,United States,US,US45784N4786,,US45784N4786,primary_listing
+BATS::DDTY,DDTY,BATS,Innovator Equity Dual Directional 10 Buffer ETF - MAY,ETF,,Alternative,United States,US,,,BATS::DDTY,primary_listing_missing_isin
+BATS::DDTZ,DDTZ,BATS,Innovator Equity Dual Directional 10 Buffer ETF - June,ETF,,Alternative,United States,US,,,BATS::DDTZ,primary_listing_missing_isin
 BATS::DDV,DDV,BATS,Defined Duration 5 ETF,ETF,,Fixed Income,United States,US,US02072Q3332,defined duration 5,US02072Q3332,primary_listing
 BATS::DDWM,DDWM,BATS,WisdomTree Dynamic International Equity Fund,ETF,,Equity,United States,US,US97717X2633,dynamic currency international equity|dynamic international equity|wisdomtree dynamic international equity,US97717X2633,primary_listing
 BATS::DDX,DDX,BATS,Defined Duration 10 ETF,ETF,,Fixed Income,United States,US,US02072L7486,defined duration 10,US02072L7486,primary_listing
@@ -4688,6 +4703,7 @@ BATS::DECU,DECU,BATS,AllianzIM U.S. Equity Buffer15 Uncapped Dec ETF,ETF,,Equity
 BATS::DECW,DECW,BATS,AllianzIM U.S. Large Cap Buffer20 Dec ETF,ETF,,Equity,United States,US,US00888H7944,allianzim u.s. large cap buffer20 dec,US00888H7944,primary_listing
 BATS::DECZ,DECZ,BATS,TrueShares Structured Outcome (December) ETF,ETF,,Alternative,United States,US,US53656F6723,,US53656F6723,primary_listing
 BATS::DEFR,DEFR,BATS,Aptus Deferred Income ETF,ETF,,Fixed Income,United States,US,US26922B4510,aptus deferred income,US26922B4510,primary_listing
+BATS::DFAL,DFAL,BATS,Dimensional US Large Cap Core Equity Market ETF,ETF,,Equity,United States,US,,dimensional us large cap core equity market,BATS::DFAL,primary_listing_missing_isin
 BATS::DFEB,DFEB,BATS,FT Vest U.S. Equity Deep Buffer ETF - February,ETF,,Alternative,United States,US,US33740F7713,,US33740F7713,primary_listing
 BATS::DFIC,DFIC,BATS,Dimensional International Core Equity 2 ETF,ETF,,Equity,United States,US,US25434V7991,dimensional international core equity 2,US25434V7991,primary_listing
 BATS::DFIS,DFIS,BATS,Dimensional International Small Cap ETF,ETF,,Equity,United States,US,US25434V7736,dimensional international small cap,US25434V7736,primary_listing
@@ -4770,9 +4786,11 @@ BATS::EUAD,EUAD,BATS,Select STOXX Europe Aerospace & Defense ETF,ETF,,Equity,Uni
 BATS::EUDV,EUDV,BATS,ProShares MSCI Europe Dividend Growers ETF,ETF,,Equity,United States,US,US74347B5407,msci europe dividend growers,US74347B5407,primary_listing
 BATS::EUHY,EUHY,BATS,iShares Euro High Yield Corporate Bond USD Hedged ETF,ETF,,Fixed Income,United States,US,US4642862100,euro high yield corporated bond,US4642862100,primary_listing
 BATS::EUIG,EUIG,BATS,iShares Euro Investment Grade Corporate Bond USD Hedged ETF,ETF,,Fixed Income,United States,US,US46438G2654,ishares euro investment grade corporate bond usd hedged,US46438G2654,primary_listing
+BATS::EUV,EUV,BATS,Corgi Lithography & Semiconductor Photonics ETF,ETF,,Equity,United States,US,,corgi lithography & semiconductor photonics,BATS::EUV,primary_listing_missing_isin
 BATS::EVLU,EVLU,BATS,iShares MSCI Emerging Markets Value Factor ETF,ETF,,Equity,United States,US,US46438G2084,msci emerging markets value factor,US46438G2084,primary_listing
 BATS::EVUS,EVUS,BATS,iShares ESG Aware MSCI USA Value ETF,ETF,,Equity,United States,US,US46436E2211,esg aware msci usa value,US46436E2211,primary_listing
 BATS::EWUS,EWUS,BATS,iShares MSCI United Kingdom Small-Cap ETF,ETF,,Equity,United States,US,US46429B4169,msci united kingdom small-cap,US46429B4169,primary_listing
+BATS::EXPN,EXPN,BATS,Horizon Expansion Leaders ETF,ETF,,Multi-Asset,United States,US,,horizon expansion leaders,BATS::EXPN,primary_listing_missing_isin
 BATS::EYLD,EYLD,BATS,Cambria Emerging Shareholder Yield ETF,ETF,,Equity,United States,US,US1320617061,cambria emerging shareholder yield,US1320617061,primary_listing
 BATS::EZBC,EZBC,BATS,Franklin Bitcoin ETF,ETF,,Alternative,United States,US,US3549211080,franklin bitcoin,US3549211080,primary_listing
 BATS::EZET,EZET,BATS,Franklin Ethereum ETF,ETF,,Alternative,United States,US,US35351J1097,franklin ethereum,US35351J1097,primary_listing
@@ -4841,7 +4859,9 @@ BATS::FMAY,FMAY,BATS,FT Vest U.S. Equity Buffer ETF - May,ETF,,Alternative,Unite
 BATS::FNOV,FNOV,BATS,FT Vest U.S. Equity Buffer ETF - November,ETF,,Alternative,United States,US,US33740F8471,,US33740F8471,primary_listing
 BATS::FOCT,FOCT,BATS,FT Vest U.S. Equity Buffer ETF - October,ETF,,Alternative,United States,US,US33740F6640,,US33740F6640,primary_listing
 BATS::FORH,FORH,BATS,Formidable ETF,ETF,,Equity,United States,US,US26923N3061,formidable,US26923N3061,primary_listing
+BATS::FOTO,FOTO,BATS,Tuttle Capital Pure Play Photonics ETF,ETF,,Equity,United States,US,,tuttle capital pure play photonics,BATS::FOTO,primary_listing_missing_isin
 BATS::FOWF,FOWF,BATS,Pacer Solactive Whitney Future of Warfare ETF,ETF,,Equity,United States,US,US69374H2610,pacer solactive whitney future of warfare,US69374H2610,primary_listing
+BATS::FPAA,FPAA,BATS,FPA Global Allocation ETF,ETF,,Multi-Asset,United States,US,,fpa global allocation,BATS::FPAA,primary_listing_missing_isin
 BATS::FPAG,FPAG,BATS,FPA Global Equity ETF,ETF,,Equity,United States,US,US66538R6311,fpa global equity,US66538R6311,primary_listing
 BATS::FPAS,FPAS,BATS,FPA Short Duration Government ETF,ETF,,Other,United States,US,US30254T4783,fpa short duration government,US30254T4783,primary_listing
 BATS::FPFD,FPFD,BATS,Fidelity Preferred Securities & Income ETF,ETF,,Fixed Income,United States,US,US3160922619,fidelity preferred securities|fidelity preferred securities & income,US3160922619,primary_listing
@@ -4849,6 +4869,7 @@ BATS::FRDM,FRDM,BATS,Freedom 100 Emerging Markets ETF,ETF,,Equity,United States,
 BATS::FRNW,FRNW,BATS,Fidelity Clean Energy ETF,ETF,,Equity,United States,US,US3160922536,fidelity clean energy,US3160922536,primary_listing
 BATS::FSEP,FSEP,BATS,FT Vest U.S. Equity Buffer ETF - September,ETF,,Alternative,United States,US,US33740U3077,,US33740U3077,primary_listing
 BATS::FTN,FTN,BATS,Corgi FTSE 5-10 Year IG Corporate Bond ETF,ETF,,Fixed Income,United States,US,,corgi ftse 5-10 year ig corporate bond,BATS::FTN,primary_listing_missing_isin
+BATS::FUSD,FUSD,BATS,Federated Hermes Ultrashort Bond ETF,ETF,,Fixed Income,United States,US,,federated hermes ultrashort bond,BATS::FUSD,primary_listing_missing_isin
 BATS::FYEE,FYEE,BATS,Fidelity Yield Enhanced Equity ETF,ETF,,Equity,United States,US,US31624J7292,fidelity yield enhanced equity,US31624J7292,primary_listing
 BATS::FYEG,FYEG,BATS,Fidelity Yield Enhanced Gold ETF,ETF,,,United States,US,,fidelity yield enhanced gold,BATS::FYEG,primary_listing_missing_isin
 BATS::FYLD,FYLD,BATS,Cambria Foreign Shareholder Yield ETF,ETF,,Equity,United States,US,US1320613003,cambria foreign shareholder yield,US1320613003,primary_listing
@@ -4955,6 +4976,9 @@ BATS::IBMS,IBMS,BATS,iShares iBonds Dec 2030 Term Muni Bond ETF,ETF,,Fixed Incom
 BATS::IBMT,IBMT,BATS,iShares iBonds Dec 2031 Term Muni Bond ETF,ETF,,Fixed Income,United States,US,US46438G3561,ibonds dec 2031 term muni bond,US46438G3561,primary_listing
 BATS::IBMU,IBMU,BATS,iShares iBonds Dec 2032 Term Muni Bond ETF,ETF,,Fixed Income,United States,US,US46438G2167,ibonds dec 2032 term muni bond,US46438G2167,primary_listing
 BATS::IBMV,IBMV,BATS,iShares iBonds Dec 2033 Term Muni Bond ETF,ETF,,Fixed Income,United States,US,US46438G1904,ibonds dec 2033 term muni bond,US46438G1904,primary_listing
+BATS::IBMW,IBMW,BATS,iShares iBonds Dec 2034 Term Muni Bond ETF,ETF,,Fixed Income,United States,US,,ibonds dec 2034 term muni bond,BATS::IBMW,primary_listing_missing_isin
+BATS::IBMX,IBMX,BATS,iShares iBonds Dec 2035 Term Muni Bond ETF,ETF,,Fixed Income,United States,US,,ibonds dec 2035 term muni bond,BATS::IBMX,primary_listing_missing_isin
+BATS::IBX,IBX,BATS,Tradr 2X Long IBM Daily ETF,ETF,,Equity,United States,US,,tradr 2x long ibm,BATS::IBX,primary_listing_missing_isin
 BATS::ICF,ICF,BATS,iShares Select U.S. REIT ETF,ETF,,Real Estate,United States,US,US4642875649,select u.s. reit,US4642875649,primary_listing
 BATS::ICLO,ICLO,BATS,Invesco Aaa Clo Floating Rate Note ETF,ETF,,Fixed Income,United States,US,US46090A7211,invesco aaa clo floating rate note,US46090A7211,primary_listing
 BATS::ICOW,ICOW,BATS,Pacer Developed Markets International Cash Cows 100 ETF,ETF,,Equity,United States,US,US69374H8732,pacer developed markets international cash cows 100,US69374H8732,primary_listing
@@ -5025,6 +5049,8 @@ BATS::JANW,JANW,BATS,AllianzIM U.S. Large Cap Buffer20 Jan ETF,ETF,,Equity,Unite
 BATS::JANZ,JANZ,BATS,TrueShares Structured Outcome (January) ETF,ETF,,Alternative,United States,US,US53656F7630,,US53656F7630,primary_listing
 BATS::JBBB,JBBB,BATS,Janus Henderson B-BBB CLO ETF,ETF,,Fixed Income,United States,US,US47103U7533,janus henderson b-bbb clo,US47103U7533,primary_listing
 BATS::JBLG,JBLG,BATS,Leverage Shares 2X Long JBL Daily ETF,ETF,,Other,United States,US,US88340C2897,2x long jbl,US88340C2897,primary_listing
+BATS::JELH,JELH,BATS,Janus Henderson Equity Linked High Income ETF,ETF,,Alternative,United States,US,,janus henderson equity linked high income,BATS::JELH,primary_listing_missing_isin
+BATS::JELM,JELM,BATS,Janus Henderson Equity Linked Moderate Income ETF,ETF,,Alternative,United States,US,,janus henderson equity linked moderate income,BATS::JELM,primary_listing_missing_isin
 BATS::JNEU,JNEU,BATS,AllianzIM U.S. Equity Buffer15 Uncapped Jun ETF,ETF,,Equity,United States,US,US00888H5880,allianzim u.s. equity buffer15 uncapped jun,US00888H5880,primary_listing
 BATS::JOBC,JOBC,BATS,Corgi JOBY 2x Daily ETF,ETF,,Other,United States,US,US21874J3968,corgi joby 2x,US21874J3968,primary_listing
 BATS::JOBX,JOBX,BATS,Tradr 2X Long JOBY Daily ETF,ETF,,Other,United States,US,US46152A4866,tradr 2x long joby,US46152A4866,primary_listing
@@ -5101,10 +5127,12 @@ BATS::LKOR,LKOR,BATS,Northern Trust Credit-Scored US Long Corporate Bond ETF,ETF
 BATS::LLMA,LLMA,BATS,Global X LLM ETF,ETF,,Equity,United States,US,US37966B7459,global x llm,US37966B7459,primary_listing
 BATS::LO,LO,BATS,Corgi Bloomberg U.S. Low Volatility ETF,ETF,,,United States,US,,corgi bloomberg u.s. low volatility,BATS::LO,primary_listing_missing_isin
 BATS::LOCT,LOCT,BATS,Innovator Premium Income 15 Buffer ETF - October,ETF,,Alternative,United States,US,US45783Y4347,,US45783Y4347,primary_listing
+BATS::LOHA,LOHA,BATS,Roundhill HALO ETF,ETF,,Equity,United States,US,,roundhill halo,BATS::LOHA,primary_listing_missing_isin
 BATS::LQDD,LQDD,BATS,MicroSectors -3x Short Investment Grade Corporate Bond (LQD) ETNs,ETF,,Other,United States,US,US06367V7901,3x short investment grade corporate bond lqd etns,US06367V7901,primary_listing
 BATS::LQDI,LQDI,BATS,iShares Inflation Hedged Corporate Bond ETF,ETF,,Fixed Income,United States,US,US46431W5803,inflation corporate bond,US46431W5803,primary_listing
 BATS::LQDU,LQDU,BATS,MicroSectors 3x Long Investment Grade Corporate Bond (LQD) ETNs,ETF,,Other,United States,US,US06367V8164,3x long investment grade corporate bond lqd etns,US06367V8164,primary_listing
 BATS::LQDW,LQDW,BATS,iShares LQD Premium Income+ ETF,ETF,,Fixed Income,United States,US,US46436E2880,lqd premium income,US46436E2880,primary_listing
+BATS::LQID,LQID,BATS,Kurv ETF TR Enhanced Short Maturity,ETF,,Fixed Income,United States,US,,kurv tr enhanced short maturity,BATS::LQID,primary_listing_missing_isin
 BATS::LRCC,LRCC,BATS,Corgi LRCX 2x Daily ETF,ETF,,Other,United States,US,US21874K6091,corgi lrcx 2x,US21874K6091,primary_listing
 BATS::LRCU,LRCU,BATS,Tradr 2X Long LRCX Daily ETF,ETF,,Other,United States,US,US46092D6812,tradr 2x long lrcx,US46092D6812,primary_listing
 BATS::LRNZ,LRNZ,BATS,"TrueShares Technology, AI & Deep Learning ETF",ETF,,Equity,United States,US,US2103227565,trueshares technology ai & deep learning,US2103227565,primary_listing
@@ -5253,6 +5281,7 @@ BATS::NVTC,NVTC,BATS,Corgi NVTS 2x Daily ETF,ETF,,Other,United States,US,US21874
 BATS::NVTX,NVTX,BATS,Tradr 2X Long NVTS Daily ETF,ETF,,Other,United States,US,US46092D6325,tradr 2x long nvts,US46092D6325,primary_listing
 BATS::NYV,NYV,BATS,VanEck New York 0-5 Year Muni Ladder ETF,ETF,,,United States,US,,vaneck new york 0-5 year muni ladder,BATS::NYV,primary_listing_missing_isin
 BATS::OBND,OBND,BATS,State Street Loomis Sayles Opportunistic Bond ETF,ETF,,Fixed Income,United States,US,US78470P8041,loomis sayles opportunistic bond|spdr loomis sayles opportunistic bond,US78470P8041,primary_listing
+BATS::OCDB,OCDB,BATS,Aptus October Deep Buffer ETF,ETF,,Alternative,United States,US,,aptus deep buffer,BATS::OCDB,primary_listing_missing_isin
 BATS::OCNL,OCNL,BATS,T-REX 2X Long DOCN Daily Target ETF,ETF,,Other,United States,US,US26923V3327,t-rex 2x long docn target,US26923V3327,primary_listing
 BATS::OCTB,OCTB,BATS,Aptus October Buffer ETF,ETF,,Alternative,United States,US,US2689618518,aptus october buffer,US2689618518,primary_listing
 BATS::OCTH,OCTH,BATS,Innovator Premium Income 20 Barrier ETF - October,ETF,,Alternative,United States,US,US45783Y5252,,US45783Y5252,primary_listing
@@ -5295,6 +5324,7 @@ BATS::PAUG,PAUG,BATS,Innovator U.S. Equity Power Buffer ETF - August,ETF,,Equity
 BATS::PAVE,PAVE,BATS,Global X U.S. Infrastructure Development ETF,ETF,,Equity,,,,,BATS::PAVE,primary_listing_missing_isin
 BATS::PAWZ,PAWZ,BATS,ProShares Pet Care ETF,ETF,,Equity,United States,US,US74348A1455,pet care|proshares pet care,US74348A1455,primary_listing
 BATS::PAYH,PAYH,BATS,TrueShares S&P Autocallable High Income ETF,ETF,,Alternative,United States,US,US2103225825,trueshares s&p autocallable high income,US2103225825,primary_listing
+BATS::PAYM,PAYM,BATS,TrueShares S&P Autocallable Defensive Income ETF,ETF,,Alternative,United States,US,,trueshares s&p autocallable defensive income,BATS::PAYM,primary_listing_missing_isin
 BATS::PAYR,PAYR,BATS,Federated Hermes Enhanced Income ETF,ETF,,Alternative,United States,US,US31423L8836,federated hermes enhanced income,US31423L8836,primary_listing
 BATS::PBAP,PBAP,BATS,PGIM S&P 500 Buffer 20 ETF - April,ETF,,Alternative,United States,US,US69420N8092,,US69420N8092,primary_listing
 BATS::PBAU,PBAU,BATS,PGIM S&P 500 Buffer 20 ETF - August,ETF,,Alternative,United States,US,US69420N8175,,US69420N8175,primary_listing
@@ -5317,6 +5347,7 @@ BATS::PCI,PCI,BATS,PGIM Corporate Bond 5-10 Year ETF,ETF,,Equity,United States,U
 BATS::PCL,PCL,BATS,PGIM Corporate Bond 10+ Year ETF,ETF,,Equity,United States,US,US69344A7357,pgim corporate bond 10+ year,US69344A7357,primary_listing
 BATS::PCOV,PCOV,BATS,Principal Equity Premium Income ETF,ETF,,Alternative,United States,US,US74255Y6317,principal equity premium income,US74255Y6317,primary_listing
 BATS::PCPC,PCPC,BATS,Porter & Company Property & Casualty Index ETF,ETF,,Equity,United States,US,US26923V5637,porter & property & casualty,US26923V5637,primary_listing
+BATS::PCPP,PCPP,BATS,Porter & Company Porter Portfolio Index ETF,ETF,,Multi-Asset,United States,US,,porter & porter,BATS::PCPP,primary_listing_missing_isin
 BATS::PCS,PCS,BATS,PGIM Corporate Bond 0-5 Year ETF,ETF,,Fixed Income,United States,US,US69344A7506,pgim corporate bond 0-5 year,US69344A7506,primary_listing
 BATS::PDEC,PDEC,BATS,Innovator U.S. Equity Power Buffer ETF - December,ETF,,Alternative,United States,US,US45782C5408,,US45782C5408,primary_listing
 BATS::PENU,PENU,BATS,T-REX 2X Long PENG Daily Target ETF,ETF,,Other,United States,US,US26923V1917,t-rex 2x long peng target,US26923V1917,primary_listing
@@ -5381,7 +5412,9 @@ BATS::PWRZ,PWRZ,BATS,TrueShares Eagle Global Next Gen Power Infrastructure ETF,E
 BATS::PWS,PWS,BATS,Pacer WealthShield ETF,ETF,,Equity,United States,US,US69374H8401,pacer wealthshield,US69374H8401,primary_listing
 BATS::QBER,QBER,BATS,TrueShares Quarterly Bear Hedge ETF,ETF,,Other,United States,US,US2103225098,trueshares quarterly bear hedge,US2103225098,primary_listing
 BATS::QBF,QBF,BATS,Innovator Uncapped Bitcoin 20 Floor ETF - Quarterly,ETF,,Alternative,United States,US,US45784N6922,innovator uncapped bitcoin 20 floor - quarterly,US45784N6922,primary_listing
+BATS::QBQV,QBQV,BATS,AllianzIM Growth-100 Buffer5 ETF,ETF,,Alternative,United States,US,,allianzim growth-100 buffer5,BATS::QBQV,primary_listing_missing_isin
 BATS::QBSF,QBSF,BATS,AllianzIM U.S. Equity Buffer15 ETF,ETF,,Equity,United States,US,US00888H4305,allianzim u.s. equity buffer15,US00888H4305,primary_listing
+BATS::QBSV,QBSV,BATS,AllianzIM U.S Equity Buffer5 ETF,ETF,,Alternative,United States,US,,allianzim u.s equity buffer5,BATS::QBSV,primary_listing_missing_isin
 BATS::QBTX,QBTX,BATS,Tradr 2X Long QBTS Daily ETF,ETF,,Other,United States,US,US46092D2027,tradr 2x long qbts,US46092D2027,primary_listing
 BATS::QBUL,QBUL,BATS,TrueShares Quarterly Bull Hedge ETF,ETF,,Other,United States,US,US2103224000,trueshares quarterly bull hedge,US2103224000,primary_listing
 BATS::QC,QC,BATS,Roundhill Quantum Computing ETF,ETF,,,United States,US,,roundhill quantum computing,BATS::QC,primary_listing_missing_isin
@@ -5415,12 +5448,15 @@ BATS::QTAP,QTAP,BATS,Innovator Growth-100 Accelerated Plus ETF ? April,ETF,,Equi
 BATS::QTJA,QTJA,BATS,Innovator Growth Accelerated Plus ETF - January,ETF,,Equity,United States,US,US45783Y7985,,US45783Y7985,primary_listing
 BATS::QTJL,QTJL,BATS,Innovator Growth Accelerated Plus ETF - July,ETF,,Equity,United States,US,US45783Y8710,,US45783Y8710,primary_listing
 BATS::QTOC,QTOC,BATS,Innovator Growth Accelerated Plus ETF - October,ETF,,Equity,United States,US,US45782C1282,,US45782C1282,primary_listing
+BATS::QTUP,QTUP,BATS,Defiance Long Pure Quantum ETF,ETF,,Equity,United States,US,,defiance long pure quantum,BATS::QTUP,primary_listing_missing_isin
 BATS::QU,QU,BATS,Corgi Bloomberg U.S. Quality ETF,ETF,,,United States,US,,corgi bloomberg u.s. quality,BATS::QU,primary_listing_missing_isin
 BATS::QUA,QUA,BATS,Corgi QBTS 2x Daily ETF,ETF,,Other,United States,US,US21874J3133,corgi qbts 2x,US21874J3133,primary_listing
 BATS::QUAL,QUAL,BATS,iShares MSCI USA Quality Factor ETF,ETF,,Equity,United States,US,US46432F3394,msci usa quality factor,US46432F3394,primary_listing
 BATS::QUAT,QUAT,BATS,Tradr Triple Threat 2X Long Quantum Daily ETF,ETF,,,United States,US,,tradr triple threat 2x long quantum,BATS::QUAT,primary_listing_missing_isin
 BATS::QUBX,QUBX,BATS,Tradr 2X Long QUBT Daily ETF,ETF,,Other,United States,US,US46152A7349,tradr 2x long qbts tradr 2x long qubt|tradr 2x long qubt|tradr 2x long qubt daily,US46152A7349,primary_listing
 BATS::QVOY,QVOY,BATS,Ultimus Managers Trust - Q3 Active Rotation ETF,ETF,,Equity,United States,US,US90386K6394,q3 active rotation|ultimus managers - q3 active rotation,US90386K6394,primary_listing
+BATS::RACK,RACK,BATS,VanEck Data Center Supply Chain ETF,ETF,,Equity,United States,US,,vaneck data center supply chain,BATS::RACK,primary_listing_missing_isin
+BATS::RAM,RAM,BATS,Roundhill T-REX 2X Long DRAM Daily Target ETF,ETF,,Equity,United States,US,,roundhill t-rex 2x long dram target,BATS::RAM,primary_listing_missing_isin
 BATS::RAML,RAML,BATS,Leverage Shares 2X Long Memory Daily ETF,ETF,,Other,United States,US,US88340F2829,2x long memory,US88340F2829,primary_listing
 BATS::RAMZ,RAMZ,BATS,T-REX 2X Inverse DRAM Daily Target ETF,ETF,,Other,United States,US,US26923V3244,t-rex 2x inverse dram target,US26923V3244,primary_listing
 BATS::RB,RB,BATS,ProShares Russell 2000 Dynamic Buffer ETF,ETF,,Alternative,United States,US,US74349Y5895,russell 2000 dynamic buffer,US74349Y5895,primary_listing
@@ -5444,6 +5480,7 @@ BATS::RSBA,RSBA,BATS,Return Stacked Bonds & Merger Arbitrage ETF,ETF,,Fixed Inco
 BATS::RSBT,RSBT,BATS,Return Stacked Bonds & Managed Futures ETF,ETF,,Fixed Income,United States,US,US88636J1051,return stacked bonds & managed futures,US88636J1051,primary_listing
 BATS::RSBY,RSBY,BATS,Return Stacked Bonds & Futures Yield ETF,ETF,,Fixed Income,United States,US,US88636J3529,return stacked bonds & futures yield,US88636J3529,primary_listing
 BATS::RSEE,RSEE,BATS,Rareview Systematic Equity ETF,ETF,,Equity,United States,US,US19423L5407,rareview systematic equity,US19423L5407,primary_listing
+BATS::RSIT,RSIT,BATS,Return Stacked International Stocks & Managed Futures ETF,ETF,,Alternative,United States,US,,return stacked international stocks & managed futures,BATS::RSIT,primary_listing_missing_isin
 BATS::RSSB,RSSB,BATS,Return Stacked Global Stocks & Bonds ETF,ETF,,Fixed Income,United States,US,US88636J2042,return stacked global stocks & bonds,US88636J2042,primary_listing
 BATS::RSST,RSST,BATS,Return Stacked U.S. Stocks & Managed Futures ETF,ETF,,Equity,United States,US,US88636J8163,return stacked u.s. stocks & managed futures,US88636J8163,primary_listing
 BATS::RSSX,RSSX,BATS,Return Stacked U.S. Stocks & Gold/Bitcoin ETF,ETF,,Commodity,United States,US,US88636V7029,return stacked u.s. stocks & gold/bitcoin,US88636V7029,primary_listing
@@ -5463,8 +5500,10 @@ BATS::SCMC,SCMC,BATS,Sterling Capital Multi-Strategy Income ETF,ETF,,Fixed Incom
 BATS::SCNC,SCNC,BATS,Sterling Capital North Carolina Intermediate Tax-Free ETF,ETF,,,United States,US,,sterling capital north carolina intermediate tax-free,BATS::SCNC,primary_listing_missing_isin
 BATS::SCNM,SCNM,BATS,Sterling Capital National Municipal Bond ETF,ETF,,Fixed Income,United States,US,US85917K4702,sterling capital national municipal bond,US85917K4702,primary_listing
 BATS::SCOW,SCOW,BATS,Pacer S&P SmallCap 600 Quality FCF Aristocrats ETF,ETF,,Equity,United States,US,US69374H2206,pacer s&p smallcap 600 quality fcf aristocrats,US69374H2206,primary_listing
+BATS::SCSB,SCSB,BATS,Sterling Capital Short Duration Bond ETF,ETF,,Fixed Income,United States,US,,sterling capital short duration bond,BATS::SCSB,primary_listing_missing_isin
 BATS::SCSE,SCSE,BATS,Corgi U.S. Small-Cap 15% Structured Buffer ETF - September Series,ETF,,Alternative,United States,US,US21874N6601,,US21874N6601,primary_listing
 BATS::SCSV,SCSV,BATS,Sterling Capital Small Cap Value ETF,ETF,,,United States,US,,sterling capital small cap value,BATS::SCSV,primary_listing_missing_isin
+BATS::SCUB,SCUB,BATS,Sterling Capital Ultra Short Bond ETF,ETF,,Fixed Income,United States,US,,sterling capital ultra short bond,BATS::SCUB,primary_listing_missing_isin
 BATS::SCVA,SCVA,BATS,Sterling Capital Virginia Intermediate Tax-Free ETF,ETF,,,United States,US,,sterling capital virginia intermediate tax-free,BATS::SCVA,primary_listing_missing_isin
 BATS::SDVD,SDVD,BATS,FT Vest SMID Rising Dividend Achievers Target Income ETF,ETF,,Alternative,United States,US,US33738D8204,ft vest smid rising dividend achievers target income,US33738D8204,primary_listing
 BATS::SECA,SECA,BATS,Main Active Rotation ETF,ETF,,Equity,United States,US,US66537J7708,main active rotation,US66537J7708,primary_listing
@@ -5518,6 +5557,8 @@ BATS::SMRX,SMRX,BATS,Corgi SMR 2x Daily ETF,ETF,,Other,United States,US,US21874J
 BATS::SMU,SMU,BATS,Tradr 2X Long SMR Daily ETF,ETF,,Other,United States,US,US46143U4922,tradr 2x long smr,US46143U4922,primary_listing
 BATS::SMUP,SMUP,BATS,T-REX 2X Long SMR Daily Target ETF,ETF,,Other,United States,US,US26923V6213,t-rex 2x long smr target,US26923V6213,primary_listing
 BATS::SNAV,SNAV,BATS,Mohr Sector Nav ETF,ETF,,Fixed Income,,,,mohr sector nav,BATS::SNAV,primary_listing_missing_isin
+BATS::SNDG,SNDG,BATS,Leverage Shares 2X Long SNDK Daily ETF,ETF,,Equity,United States,US,,2x long sndk,BATS::SNDG,primary_listing_missing_isin
+BATS::SNDQ,SNDQ,BATS,Tradr 2X Short SNDK Daily ETF,ETF,,Equity,United States,US,,tradr 2x short sndk,BATS::SNDQ,primary_listing_missing_isin
 BATS::SNDU,SNDU,BATS,T-REX 2X Long SNDK Daily Target ETF,ETF,,Other,United States,US,US26923W2153,t-rex 2x long sndk target,US26923W2153,primary_listing
 BATS::SNOU,SNOU,BATS,T-Rex 2X Long SNOW Daily Target ETF,ETF,,Other,United States,US,US26923Q7135,t-rex 2x long snow target,US26923Q7135,primary_listing
 BATS::SNOV,SNOV,BATS,FT Vest U.S. Small Cap Moderate Buffer ETF - November,ETF,,Alternative,United States,US,US33740F3423,,US33740F3423,primary_listing
@@ -5527,11 +5568,16 @@ BATS::SNTQ,SNTQ,BATS,MRP SynthEquity Nasdaq 100 ETF,ETF,,Other,United States,US,
 BATS::SNXX,SNXX,BATS,Tradr 2X Long SNDK Daily ETF,ETF,,Other,United States,US,US46152A6689,tradr 2x long sndk|tradr 2x long sndk daily,US46152A6689,primary_listing
 BATS::SOFC,SOFC,BATS,Corgi SOFI 2x Daily ETF,ETF,,Other,United States,US,US21874J2978,corgi sofi 2x,US21874J2978,primary_listing
 BATS::SOLM,SOLM,BATS,Amplify Solana 3% Monthly Option Income ETF,ETF,,Alternative,United States,US,US0321083919,amplify solana 3% monthly option income,US0321083919,primary_listing
+BATS::SPAL,SPAL,BATS,GraniteShares 2x Long SpaceX Daily ETF,ETF,,Equity,United States,US,,graniteshares 2x long spacex,BATS::SPAL,primary_listing_missing_isin
 BATS::SPAT,SPAT,BATS,Tradr Triple Threat 2X Long Space Daily ETF,ETF,,,United States,US,,tradr triple threat 2x long space,BATS::SPAT,primary_listing_missing_isin
 BATS::SPBU,SPBU,BATS,AllianzIM Buffer15 Uncapped Allocation ETF,ETF,,Alternative,United States,US,US00888H4552,allianzim buffer15 uncapped allocation,US00888H4552,primary_listing
 BATS::SPBW,SPBW,BATS,AllianzIM Buffer20 Allocation ETF,ETF,,Alternative,United States,US,US00888H4636,allianzim buffer20 allocation,US00888H4636,primary_listing
 BATS::SPBX,SPBX,BATS,AllianzIM 6 Month Buffer10 Allocation ETF,ETF,,Alternative,United States,US,US00888H4719,allianzim 6 month buffer10 allocation,US00888H4719,primary_listing
+BATS::SPCH,SPCH,BATS,Leverage Shares 2X Long SPCX Daily ETF,ETF,,Equity,United States,US,,2x long spcx,BATS::SPCH,primary_listing_missing_isin
 BATS::SPCI,SPCI,BATS,Tuttle Capital Space Industry Income Blast ETF,ETF,,Alternative,United States,US,US26923W2724,tuttle capital space industry income blast,US26923W2724,primary_listing
+BATS::SPCM,SPCM,BATS,Tradr 2X Long SpaceX Daily ETF,ETF,,Equity,United States,US,,tradr 2x long spacex,BATS::SPCM,primary_listing_missing_isin
+BATS::SPCU,SPCU,BATS,Defiance Daily Target 2X Long SPCX ETF,ETF,,Equity,United States,US,,defiance target 2x long spcx,BATS::SPCU,primary_listing_missing_isin
+BATS::SPDF,SPDF,BATS,Defender Risk Adaptive 500 ETF,ETF,,Equity,United States,US,,defender risk adaptive 500,BATS::SPDF,primary_listing_missing_isin
 BATS::SPIN,SPIN,BATS,State Street US Equity Premium Income ETF,ETF,,Alternative,United States,US,US78470P8389,state street us equity premium income,US78470P8389,primary_listing
 BATS::SPLS,SPLS,BATS,PIMCO US Stocks PLUS Active Bond Exchange Traded Fund,ETF,,Fixed Income,United States,US,US72201R5515,pimco us stocks plus active bond,US72201R5515,primary_listing
 BATS::SPYA,SPYA,BATS,Twin Oak Endure ETF,ETF,,Equity,United States,US,US75526L8110,twin oak endure,US75526L8110,primary_listing
@@ -5541,6 +5587,7 @@ BATS::SQBA,SQBA,BATS,FT Vest U.S. Equity Quarterly 15 Buffer ETF,ETF,,Alternativ
 BATS::SQBR,SQBR,BATS,FT Vest U.S. Equity Quarterly 20 Barrier ETF,ETF,,Alternative,United States,US,US33740U2327,ft vest u.s. equity quarterly 20 barrier,US33740U2327,primary_listing
 BATS::SQMX,SQMX,BATS,FT Vest U.S. Equity Quarterly Max Buffer ETF,ETF,,Alternative,United States,US,US33740U4638,ft vest u.s. equity quarterly max buffer,US33740U4638,primary_listing
 BATS::SSK,SSK,BATS,REX-Osprey SOL + Staking ETF,ETF,,Alternative,United States,US,US26923N2493,rex-osprey sol + staking,US26923N2493,primary_listing
+BATS::SSPC,SSPC,BATS,Leverage Shares 2X Short SPCX Daily ETF,ETF,,Equity,United States,US,,2x short spcx,BATS::SSPC,primary_listing_missing_isin
 BATS::STBF,STBF,BATS,Performance Trust Short Term Bond ETF,ETF,,Other,United States,US,US89834G5707,performance short term bond,US89834G5707,primary_listing
 BATS::STEN,STEN,BATS,iShares Large Cap 10% Target Buffer Sep ETF,ETF,,Alternative,United States,US,US46438G3157,large cap 10% target buffer sep,US46438G3157,primary_listing
 BATS::STLL,STLL,BATS,Leverage Shares 2X Long STRL Daily ETF,ETF,,Other,United States,US,US88340G2075,2x long strl,US88340G2075,primary_listing
@@ -5548,6 +5595,7 @@ BATS::STMX,STMX,BATS,Leverage Shares 2X Long STM Daily ETF,ETF,,Other,United Sta
 BATS::STOT,STOT,BATS,State Street DoubleLine Short Duration Total Return Tactical ETF,ETF,,Fixed Income,United States,US,US78470P2002,doubleline short duration total return tactical|spdr doubleline short duration total return tactical,US78470P2002,primary_listing
 BATS::STOX,STOX,BATS,Horizon Core Equity ETF,ETF,,Equity,United States,US,US44053A5561,horizon core equity,US44053A5561,primary_listing
 BATS::STSY,STSY,BATS,iShares Systematic Treasury Active ETF,ETF,,,United States,US,,systematic treasury active,BATS::STSY,primary_listing_missing_isin
+BATS::STXL,STXL,BATS,Defiance Daily Target 2x Long STX ETF,ETF,,Equity,United States,US,,defiance target 2x long stx,BATS::STXL,primary_listing_missing_isin
 BATS::SVAL,SVAL,BATS,iShares US Small Cap Value Factor ETF,ETF,,Equity,United States,US,US46436E5362,us small cap value factor,US46436E5362,primary_listing
 BATS::SVIX,SVIX,BATS,-1x Short VIX Futures ETF,ETF,,Other,United States,US,US92891H1014,,US92891H1014,primary_listing
 BATS::SVXY,SVXY,BATS,ProShares Short VIX Short-Term Futures ETF,ETF,,Equity,United States,US,US74347W1302,short vix short-term futures,US74347W1302,primary_listing
@@ -5591,6 +5639,7 @@ BATS::TMFM,TMFM,BATS,Motley Fool Mid-Cap Growth ETF,ETF,,Equity,United States,US
 BATS::TMFS,TMFS,BATS,Motley Fool Small-Cap Growth ETF,ETF,,Equity,United States,US,US74933W8745,mfam small-cap growth|motley fool small-cap growth,US74933W8745,primary_listing
 BATS::TMFX,TMFX,BATS,Motley Fool Next Index ETF,ETF,,Equity,United States,US,US74933W6509,motley fool next,US74933W6509,primary_listing
 BATS::TMGN,TMGN,BATS,TappAlpha Cboe Magnificent 10 Growth & Daily Income ETF,ETF,,Equity,United States,US,US26923V4564,tappalpha cboe magnificent 10 growth & income,US26923V4564,primary_listing
+BATS::TOAO,TOAO,BATS,Twin Oak Active Opportunities III ETF,ETF,,Multi-Asset,United States,US,,twin oak active opportunities iii,BATS::TOAO,primary_listing_missing_isin
 BATS::TOCT,TOCT,BATS,Innovator Equity Defined Protection ETF - 2 Yr To October 2027,ETF,,Equity,United States,US,US45784N5775,,US45784N5775,primary_listing
 BATS::TOLL,TOLL,BATS,Tema Monopolies and Oligopolies ETF,ETF,,Equity,United States,US,US87975E1073,tema monopolies and oligopolies,US87975E1073,primary_listing
 BATS::TOOO,TOOO,BATS,Corgi Bloomberg 2000 ETF,ETF,,,United States,US,,corgi bloomberg 2000,BATS::TOOO,primary_listing_missing_isin
@@ -5697,12 +5746,14 @@ BATS::VXZ,VXZ,BATS,iPath Series B S&P 500 VIX Mid-Term Futures ETN,ETF,,Equity,U
 BATS::WAGI,WAGI,BATS,WisdomTree AI Infrastructure Fund,ETF,,,United States,US,,,BATS::WAGI,primary_listing_missing_isin
 BATS::WDCC,WDCC,BATS,Corgi WDC 2x Daily ETF,ETF,,Other,United States,US,US21874J3471,corgi wdc 2x,US21874J3471,primary_listing
 BATS::WDCX,WDCX,BATS,Tradr 2X Long WDC Daily ETF,ETF,,Other,United States,US,US46092D1292,tradr 2x long wdc,US46092D1292,primary_listing
+BATS::WDE,WDE,BATS,Principal Securitized Debt ETF,ETF,,Fixed Income,United States,US,,principal securitized debt,BATS::WDE,primary_listing_missing_isin
 BATS::WDNA,WDNA,BATS,WisdomTree BioRevolution Fund,ETF,,Other,United States,US,US97717Y6187,wisdomtree biorevolution,US97717Y6187,primary_listing
 BATS::WEED,WEED,BATS,Roundhill Cannabis ETF,ETF,,Equity,United States,US,US53656F1286,roundhill cannabis|cannabis,US53656F1286,primary_listing
 BATS::WEEK,WEEK,BATS,Roundhill Weekly T-Bill ETF,ETF,,Fixed Income,United States,US,US77926X6765,roundhill weekly t-bill,US77926X6765,primary_listing
 BATS::WLDR,WLDR,BATS,Simplify Affinity World Leaders Equity ETF,ETF,,Equity,United States,US,US90214Q1058,affinity world leaders equity|simplify affinity world leaders equity,US90214Q1058,primary_listing
 BATS::WLDU,WLDU,BATS,Leverage Shares 2x Long World Stock Daily ETF,ETF,,Other,United States,US,US88340C4877,2x long world stock,US88340C4877,primary_listing
 BATS::WMTI,WMTI,BATS,REX WMT Growth & Income ETF,ETF,,Equity,United States,US,US7615628754,rex rex wmt growth|rex wmt growth & income,US7615628754,primary_listing
+BATS::WQTM,WQTM,BATS,WisdomTree Quantum Computing Fund,ETF,,Equity,United States,US,,,BATS::WQTM,primary_listing_missing_isin
 BATS::WTAI,WTAI,BATS,WisdomTree Artificial Intelligence and Innovation Fund,ETF,,Equity,,,,artificial intelligence and innovation,BATS::WTAI,primary_listing_missing_isin
 BATS::WTLS,WTLS,BATS,WisdomTree Efficient Long/Short U.S. Equity Fund,ETF,,Other,United States,US,US97717Y2616,efficient long/short u.s. equity|efficient long/short us equity,US97717Y2616,primary_listing
 BATS::WUGI,WUGI,BATS,AXS Esoterica NextG Economy ETF,ETF,,Equity,United States,US,US2965821091,esoterica nextg economy|axs esoterica nextg economy,US2965821091,primary_listing
@@ -28868,6 +28919,7 @@ Munich::NBH,NBH,Munich,Hoftex Group AG,Stock,Consumer Discretionary,,Germany,DE,
 Munich::PAG,PAG,Munich,PREOS Global Office Real Estate & Technology AG,Stock,,,Germany,DE,DE000A2LQ850,preos global office real estate & technology,DE000A2LQ850,primary_listing
 Munich::VFF,VFF,Munich,Vereinigte Filzfabriken AG,Stock,Consumer Discretionary,,Germany,DE,DE0007617003,vereinigte filzfabriken,DE0007617003,primary_listing
 Munich::XCX,XCX,Munich,coinIX GmbH & Co. KGaA,Stock,Financials,,Germany,DE,DE000A2LQ1G5,coinix gmbh,DE000A2LQ1G5,primary_listing
+NASDAQ::AAAP,AAAP,NASDAQ,Pacer Barings CLO Market Flex ETF,ETF,,Fixed Income,United States,US,,pacer barings clo market flex,NASDAQ::AAAP,primary_listing_missing_isin
 NASDAQ::AACB,AACB,NASDAQ,Artius II Acquisition Inc. Class A Ordinary Shares,Stock,Financials,,Cayman Islands,KY,KYG0509J1159,artius ii acquisition,KYG0509J1159,primary_listing
 NASDAQ::AACG,AACG,NASDAQ,ATA Creativity Global,Stock,Consumer Discretionary,,United States,US,US00211V1061,ata creativity global,US00211V1061,primary_listing
 NASDAQ::AACI,AACI,NASDAQ,Armada Acquisition Corp. III,Stock,Financials,,Cayman Islands,KY,KYG0R38M1018,armada acquisition iii,KYG0R38M1018,primary_listing
@@ -29180,6 +29232,7 @@ NASDAQ::APWC,APWC,NASDAQ,Asia Pacific Wire & Cable Corp Ltd,Stock,Industrials,,B
 NASDAQ::APXT,APXT,NASDAQ,Apex Treasury Corporation,Stock,Financials,,Cayman Islands,KY,KYG041041081,apex treasury,KYG041041081,primary_listing
 NASDAQ::APYX,APYX,NASDAQ,Apyx Medical Inc,Stock,Health Care,,United States,US,US03837C1062,apyx medical,US03837C1062,primary_listing
 NASDAQ::AQB,AQB,NASDAQ,AquaBounty Technologies Inc,Stock,Consumer Staples,,United States,US,US03842K2006,aquabounty technologies|aquabounty,US03842K2006,primary_listing
+NASDAQ::AQLG,AQLG,NASDAQ,HCM Large Cap Growth ETF,ETF,,Equity,United States,US,,hcm large cap growth,NASDAQ::AQLG,primary_listing_missing_isin
 NASDAQ::AQMS,AQMS,NASDAQ,Aqua Metals Inc,Stock,Materials,,United States,US,US03837J1016,,US03837J1016,primary_listing
 NASDAQ::AQST,AQST,NASDAQ,Aquestive Therapeutics Inc,Stock,Health Care,,United States,US,US03843E1047,aquestive therapeutics|aquestive,US03843E1047,primary_listing
 NASDAQ::AQWA,AQWA,NASDAQ,Global X Clean Water ETF,ETF,,Equity,United States,US,US37954Y1863,global x clean water,US37954Y1863,primary_listing
@@ -29396,7 +29449,11 @@ NASDAQ::BFRG,BFRG,NASDAQ,"Bullfrog AI Holdings, Inc. Common Stock",Stock,Health 
 NASDAQ::BFRI,BFRI,NASDAQ,Biofrontera Inc,Stock,Health Care,,United States,US,US09077D2099,,US09077D2099,primary_listing
 NASDAQ::BFST,BFST,NASDAQ,Business First Bancshares Inc,Stock,Financials,,United States,US,US12326C1053,business first bancshares|business first,US12326C1053,primary_listing
 NASDAQ::BGC,BGC,NASDAQ,BGC Group Inc.,Stock,Financials,,United States,US,US05541T1016,bgc group,US05541T1016,primary_listing
+NASDAQ::BGCG,BGCG,NASDAQ,Baillie Gifford International Concentrated Growth ETF,ETF,,Equity,United States,US,,baillie gifford international concentrated growth,NASDAQ::BGCG,primary_listing_missing_isin
 NASDAQ::BGDE,BGDE,NASDAQ,"Big Digital Energy, Inc.",Stock,Financials,,United States,US,US57778N4060,big digital energy,US57778N4060,primary_listing
+NASDAQ::BGEG,BGEG,NASDAQ,Baillie Gifford Emerging Markets ETF,ETF,,Equity,United States,US,,baillie gifford emerging markets,NASDAQ::BGEG,primary_listing_missing_isin
+NASDAQ::BGGG,BGGG,NASDAQ,Baillie Gifford Long Term Global Growth ETF,ETF,,Equity,United States,US,,baillie gifford long term global growth,NASDAQ::BGGG,primary_listing_missing_isin
+NASDAQ::BGIA,BGIA,NASDAQ,Baillie Gifford International Alpha ETF,ETF,,Equity,United States,US,,baillie gifford international alpha,NASDAQ::BGIA,primary_listing_missing_isin
 NASDAQ::BGIN,BGIN,NASDAQ,Bgin Blockchain Limited Class A Ordinary Shares,Stock,Information Technology,,Cayman Islands,KY,KYG174291040,bgin blockchain,KYG174291040,primary_listing
 NASDAQ::BGL,BGL,NASDAQ,Blue Gold Limited Class A Ordinary Shares,Stock,Materials,,Cayman Islands,KY,KYG1331C1042,blue gold,KYG1331C1042,primary_listing
 NASDAQ::BGLC,BGLC,NASDAQ,BioNexus Gene Lab Corp Common stock,Stock,Health Care,,United States,US,US0906283066,bionexus gene lab,US0906283066,primary_listing
@@ -29421,6 +29478,7 @@ NASDAQ::BIOX,BIOX,NASDAQ,Bioceres Crop Solutions Corp,Stock,Materials,,Cayman Is
 NASDAQ::BIOY,BIOY,NASDAQ,GraniteShares YieldBOOST Biotech ETF,ETF,,Alternative,United States,US,US38747T6414,graniteshares yieldboost biotech,US38747T6414,primary_listing
 NASDAQ::BIRD,BIRD,NASDAQ,"Smartbird, Inc.",Stock,Consumer Discretionary,,United States,US,US01675A2087,smartbird,US01675A2087,primary_listing
 NASDAQ::BIS,BIS,NASDAQ,ProShares UltraShort Nasdaq Biotechnology,ETF,,Equity,United States,US,US74347G8380,ultrashort nasdaq biotechnology,US74347G8380,primary_listing
+NASDAQ::BITA,BITA,NASDAQ,iShares Bitcoin Premium Income ETF,ETF,,Alternative,United States,US,,bitcoin premium income,NASDAQ::BITA,primary_listing_missing_isin
 NASDAQ::BITS,BITS,NASDAQ,Global X Blockchain & Bitcoin Strategy ETF,ETF,,Alternative,United States,US,US37960A8751,blockchain & bitcoin strategy,US37960A8751,primary_listing
 NASDAQ::BIVI,BIVI,NASDAQ,Biovie Inc,Stock,Health Care,,United States,US,US09074F5044,biovie,US09074F5044,primary_listing
 NASDAQ::BIXI,BIXI,NASDAQ,Bitcoin Infrastructure Acquisition Corp Ltd. Class A Ordinary Shares,Stock,Financials,,Cayman Islands,KY,KYG1143H1011,bitcoin infrastructure acquisition,KYG1143H1011,primary_listing
@@ -29521,6 +29579,7 @@ NASDAQ::BRVE,BRVE,NASDAQ,"Braveheart Bio, Inc. - Common Stock",Stock,Health Care
 NASDAQ::BRZE,BRZE,NASDAQ,Braze Inc,Stock,Information Technology,,United States,US,US10576N1028,braze,US10576N1028,primary_listing
 NASDAQ::BSAA,BSAA,NASDAQ,BEST SPAC I Acquisition Corp. Class A Ordinary Shares,Stock,Financials,,British Virgin Islands,VG,VGG1069P1036,best spac i acquisition,VGG1069P1036,primary_listing
 NASDAQ::BSBK,BSBK,NASDAQ,Bogota Financial Corp,Stock,Financials,,United States,US,US0972351052,bogota financial,US0972351052,primary_listing
+NASDAQ::BSCA,BSCA,NASDAQ,Invesco BulletShares 2036 Corporate Bond ETF,ETF,,Fixed Income,United States,US,,invesco bulletshares 2036 corporate bond,NASDAQ::BSCA,primary_listing_missing_isin
 NASDAQ::BSCQ,BSCQ,NASDAQ,Invesco BulletShares 2026 Corporate Bond ETF,ETF,,Fixed Income,United States,US,US46138J7919,invesco bulletshares 2026 corporate bond,US46138J7919,primary_listing
 NASDAQ::BSCR,BSCR,NASDAQ,Invesco BulletShares 2027 Corporate Bond ETF,ETF,,Fixed Income,United States,US,US46138J7836,invesco bulletshares 2027 corporate bond,US46138J7836,primary_listing
 NASDAQ::BSCS,BSCS,NASDAQ,Invesco BulletShares 2028 Corporate Bond ETF,ETF,,Fixed Income,United States,US,US46138J6432,invesco bulletshares 2028 corporate bond,US46138J6432,primary_listing
@@ -29912,6 +29971,7 @@ NASDAQ::CSBR,CSBR,NASDAQ,Champions Oncology Inc,Stock,Health Care,,United States
 NASDAQ::CSCL,CSCL,NASDAQ,Direxion Daily CSCO Bull 2X ETF,ETF,,Equity,United States,US,US25461A2886,direxion csco bull 2x,US25461A2886,primary_listing
 NASDAQ::CSCO,CSCO,NASDAQ,Cisco Systems Inc,Stock,Information Technology,,United States,US,US17275R1023,cisco systems|cisco,US17275R1023,primary_listing
 NASDAQ::CSCS,CSCS,NASDAQ,Direxion Daily CSCO Bear 1X ETF,ETF,,Equity,United States,US,US25461A2621,direxion csco bear 1x,US25461A2621,primary_listing
+NASDAQ::CSEN,CSEN,NASDAQ,Cohen & Steers Future of Energy Active ETF,ETF,,Equity,United States,US,,cohen & steers future of energy active,NASDAQ::CSEN,primary_listing_missing_isin
 NASDAQ::CSGP,CSGP,NASDAQ,CoStar Group Inc,Stock,Real Estate,,United States,US,US22160N1090,costar group,US22160N1090,primary_listing
 NASDAQ::CSHR,CSHR,NASDAQ,CoinShares PLC,Stock,Financials,,Jersey,JE,JE00BS6SC522,coinshares,JE00BS6SC522,primary_listing
 NASDAQ::CSIQ,CSIQ,NASDAQ,Canadian Solar Inc,Stock,Information Technology,,Canada,CA,CA1366351098,canadian solar,CA1366351098,primary_listing
@@ -30006,6 +30066,7 @@ NASDAQ::DETX,DETX,NASDAQ,"Liberty Defense Holdings, Ltd.",Stock,Industrials,,Can
 NASDAQ::DEVS,DEVS,NASDAQ,DevvStream Corp. Common Stock,Stock,Industrials,,Canada,CA,CA25189R1001,devvstream,CA25189R1001,primary_listing
 NASDAQ::DFDV,DFDV,NASDAQ,DeFi Development Corp.,Stock,Financials,,United States,US,US47100L3015,defi development,US47100L3015,primary_listing
 NASDAQ::DFGP,DFGP,NASDAQ,Dimensional Global Core Plus Fixed Income ETF,ETF,,Fixed Income,United States,US,US25434V5839,dimensional global core plus fixed income,US25434V5839,primary_listing
+NASDAQ::DFGV,DFGV,NASDAQ,DFA Intermediate Government Fixed Income Portfolio ETF,ETF,,Fixed Income,United States,US,,dfa intermediate government fixed income,NASDAQ::DFGV,primary_listing_missing_isin
 NASDAQ::DFGX,DFGX,NASDAQ,Dimensional International Core Fixed Income ETF,ETF,,Fixed Income,United States,US,US25434V5755,dimensional global ex us core fixed income|dimensional international core fixed income,US25434V5755,primary_listing
 NASDAQ::DFLI,DFLI,NASDAQ,Dragonfly Energy Holdings Corp.,Stock,Industrials,,United States,US,US26145B4032,dragonfly energy holdings,US26145B4032,primary_listing
 NASDAQ::DFNS,DFNS,NASDAQ,T3 Defense Inc,Stock,Industrials,,United States,US,US67054R3021,t3 defense,US67054R3021,primary_listing
@@ -30404,6 +30465,7 @@ NASDAQ::FIGG,FIGG,NASDAQ,Leverage Shares 2x Long FIG Daily ETF,ETF,,Other,United
 NASDAQ::FIGR,FIGR,NASDAQ,"Figure Technology Solutions, Inc. Class A Common Stock",Stock,Financials,,United States,US,US3493811034,figure technology solutions,US3493811034,primary_listing
 NASDAQ::FIGX,FIGX,NASDAQ,FIGX Capital Acquisition Corp. Class A Ordinary Share,Stock,Financials,,Cayman Islands,KY,KYG3473K1004,figx capital acquisition,KYG3473K1004,primary_listing
 NASDAQ::FII,FII,NASDAQ,REX FANG & Innovation Growth & Income ETF,ETF,,,United States,US,,rex fang & innovation growth & income,NASDAQ::FII,primary_listing_missing_isin
+NASDAQ::FIMU,FIMU,NASDAQ,Fidelity Intermediate Municipal Income ETF,ETF,,Fixed Income,United States,US,,fidelity intermediate municipal income,NASDAQ::FIMU,primary_listing_missing_isin
 NASDAQ::FINW,FINW,NASDAQ,Finwise Bancorp,Stock,Financials,,United States,US,US31813A1097,finwise bancorp|finwise ban,US31813A1097,primary_listing
 NASDAQ::FINX,FINX,NASDAQ,Global X FinTech ETF,ETF,,Equity,United States,US,US37954Y8140,global x fintech,US37954Y8140,primary_listing
 NASDAQ::FINY,FINY,NASDAQ,GraniteShares YieldBOOST Financials ETF,ETF,,Alternative,United States,US,US38747T6331,graniteshares yieldboost financials,US38747T6331,primary_listing
@@ -30474,6 +30536,7 @@ NASDAQ::FRAF,FRAF,NASDAQ,Franklin Financial Services Corp,Stock,Financials,,Unit
 NASDAQ::FRBA,FRBA,NASDAQ,First Bank,Stock,Financials,,United States,US,US31931U1025,first bank,US31931U1025,primary_listing
 NASDAQ::FRBT,FRBT,NASDAQ,"Forbright, Inc.",Stock,Financials,,United States,US,US34520K1051,forbright,US34520K1051,primary_listing
 NASDAQ::FRD,FRD,NASDAQ,Friedman Industries Inc. Common Stock,Stock,Materials,,United States,US,US3584351056,friedman industries,US3584351056,primary_listing
+NASDAQ::FREI,FREI,NASDAQ,Fidelity Real Estate Income ETF,ETF,,Real Estate,United States,US,,fidelity real estate income,NASDAQ::FREI,primary_listing_missing_isin
 NASDAQ::FRGT,FRGT,NASDAQ,Freight Technologies Inc,Stock,Industrials,,British Virgin Islands,VG,VGG514131702,freight technologies|freight,VGG514131702,primary_listing
 NASDAQ::FRHC,FRHC,NASDAQ,Freedom Holding Corp,Stock,Financials,,United States,US,US3563901046,freedom holding|freedom,US3563901046,primary_listing
 NASDAQ::FRME,FRME,NASDAQ,First Merchants Corporation,Stock,Financials,,United States,US,US3208171096,first merchants,US3208171096,primary_listing
@@ -30497,6 +30560,7 @@ NASDAQ::FSGS,FSGS,NASDAQ,First Trust SMID Growth Strength ETF,ETF,,Equity,United
 NASDAQ::FSHP,FSHP,NASDAQ,Flag Ship Acquisition Corp. Ordinary Shares,Stock,Financials,,Cayman Islands,KY,KYG3530C1096,flag ship acquisition,KYG3530C1096,primary_listing
 NASDAQ::FSLR,FSLR,NASDAQ,First Solar Inc,Stock,Information Technology,,United States,US,US3364331070,first solar,US3364331070,primary_listing
 NASDAQ::FSLY,FSLY,NASDAQ,"Fastly, Inc.",Stock,Information Technology,,United States,US,US31188V1008,fastly,US31188V1008,primary_listing
+NASDAQ::FSTB,FSTB,NASDAQ,Fidelity Short-Term Bond ETF,ETF,,Fixed Income,United States,US,,fidelity short-term bond,NASDAQ::FSTB,primary_listing_missing_isin
 NASDAQ::FSTR,FSTR,NASDAQ,LB Foster Company,Stock,Industrials,,United States,US,US3500601097,lb foster|l.b. foster,US3500601097,primary_listing
 NASDAQ::FSUN,FSUN,NASDAQ,FirstSun Capital Bancorp,Stock,Financials,,United States,US,US33767U1079,firstsun capital bancorp,US33767U1079,primary_listing
 NASDAQ::FSZ,FSZ,NASDAQ,First Trust Switzerland AlphaDEX Fund,ETF,,Equity,United States,US,US33737J2327,switzerland alphadex|first switzerland alphadex,US33737J2327,primary_listing
@@ -30596,6 +30660,7 @@ NASDAQ::GENB,GENB,NASDAQ,"Generate Biomedicines, Inc. Common Stock",Stock,Health
 NASDAQ::GENK,GENK,NASDAQ,"GEN Restaurant Group, Inc. Class A Common Stock",Stock,Consumer Discretionary,,United States,US,US36870C1045,gen restaurant group|gen restaurant,US36870C1045,primary_listing
 NASDAQ::GENZ,GENZ,NASDAQ,VanEck Digital Native Economy ETF,ETF,,Equity,United States,US,US92189F8822,vaneck digital native economy,US92189F8822,primary_listing
 NASDAQ::GEOS,GEOS,NASDAQ,Geospace Technologies Corporation,Stock,Energy,,United States,US,US37364X1090,geospace technologies|geospace,US37364X1090,primary_listing
+NASDAQ::GEQ,GEQ,NASDAQ,Cambria Global EW 2 ETF,ETF,,Equity,United States,US,,cambria global ew 2,NASDAQ::GEQ,primary_listing_missing_isin
 NASDAQ::GERN,GERN,NASDAQ,Geron Corporation,Stock,Health Care,,United States,US,US3741631036,,US3741631036,primary_listing
 NASDAQ::GEVG,GEVG,NASDAQ,Leverage Shares 2X Long GEV Daily ETF,ETF,,Other,United States,US,US88340F3082,2x long gev,US88340F3082,primary_listing
 NASDAQ::GEVO,GEVO,NASDAQ,Gevo Inc,Stock,Energy,,United States,US,US3743964062,,US3743964062,primary_listing
@@ -30791,6 +30856,7 @@ NASDAQ::HIFS,HIFS,NASDAQ,Hingham Institution for Savings,Stock,Financials,,Unite
 NASDAQ::HIHO,HIHO,NASDAQ,Highway Holdings Limited,Stock,Industrials,,British Virgin Islands,VG,VGG4481U1066,highway holdings|highway,VGG4481U1066,primary_listing
 NASDAQ::HIMX,HIMX,NASDAQ,Himax Technologies Inc,Stock,Information Technology,,United States,US,US43289P1066,himax technologies|himax,US43289P1066,primary_listing
 NASDAQ::HIMZ,HIMZ,NASDAQ,Defiance Daily Target 2X Long HIMS ETF,ETF,,Other,United States,US,US88636Y6077,defiance target 2x long hims,US88636Y6077,primary_listing
+NASDAQ::HINC,HINC,NASDAQ,Hartford High Yield ETF,ETF,,Fixed Income,United States,US,,hartford high yield,NASDAQ::HINC,primary_listing_missing_isin
 NASDAQ::HIND,HIND,NASDAQ,"Vyome Holdings, Inc.",Stock,Health Care,,United States,US,US92943X1046,vyome holdings|vyome,US92943X1046,primary_listing
 NASDAQ::HIS,HIS,NASDAQ,Humilis US Focused Opportunities ETF,ETF,,Equity,United States,US,US26824D8294,humilis us focused opportunities,US26824D8294,primary_listing
 NASDAQ::HISF,HISF,NASDAQ,First Trust High Income Strategic Focus ETF,ETF,,Fixed Income,United States,US,US33739Q3092,high income strategic focus|first high income strategic focus,US33739Q3092,primary_listing
@@ -30803,6 +30869,7 @@ NASDAQ::HLMN,HLMN,NASDAQ,Hillman Solutions Corp,Stock,Industrials,,United States
 NASDAQ::HLNE,HLNE,NASDAQ,Hamilton Lane Inc,Stock,Financials,,United States,US,US4074971064,hamilton lane,US4074971064,primary_listing
 NASDAQ::HLP,HLP,NASDAQ,Hongli Group Inc. Ordinary Shares,Stock,Industrials,,Cayman Islands,KY,KYG4594M1087,hongli group,KYG4594M1087,primary_listing
 NASDAQ::HLT,HLT,NASDAQ,Hilton Worldwide Holdings Inc. - Common Stock,Stock,,,United States,US,US43300A2033,hilton worldwide holdings,US43300A2033,primary_listing
+NASDAQ::HLTH,HLTH,NASDAQ,Tema Healthcare AI ETF,ETF,,Equity,United States,US,,tema healthcare ai,NASDAQ::HLTH,primary_listing_missing_isin
 NASDAQ::HLXC,HLXC,NASDAQ,Helix Acquisition Corp. III Class A Ordinary Shares,Stock,Financials,,Cayman Islands,KY,KYG4444S1075,helix acquisition iii,KYG4444S1075,primary_listing
 NASDAQ::HMH,HMH,NASDAQ,HMH Holding Inc.,Stock,Industrials,,United States,US,US40445M1009,hmh holding,US40445M1009,primary_listing
 NASDAQ::HMR,HMR,NASDAQ,Heidmar Maritime Holdings Corp. Common Stock,Stock,Industrials,,Marshall Islands,MH,MHY3130D1013,heidmar maritime holdings,MHY3130D1013,primary_listing
@@ -30884,6 +30951,7 @@ NASDAQ::HYMC,HYMC,NASDAQ,Hycroft Mining Holding Corporation,Stock,Materials,,Uni
 NASDAQ::HYNE,HYNE,NASDAQ,"Hoyne Bancorp, Inc. Common Stock",Stock,Financials,,United States,US,US44326H1077,hoyne bancorp,US44326H1077,primary_listing
 NASDAQ::HYP,HYP,NASDAQ,Golden Eagle Dynamic Hypergrowth ETF,ETF,,Equity,United States,US,US26923Q5980,golden eagle dynamic hypergrowth,US26923Q5980,primary_listing
 NASDAQ::HYPD,HYPD,NASDAQ,"Hyperion DeFi, Inc.",Stock,Financials,,United States,US,US30234E2037,hyperion defi,US30234E2037,primary_listing
+NASDAQ::HYPG,HYPG,NASDAQ,Grayscale Hyperliquid Staking ETF,ETF,,Currency,United States,US,,grayscale hyperliquid staking,NASDAQ::HYPG,primary_listing_missing_isin
 NASDAQ::HYPR,HYPR,NASDAQ,Hyperfine Inc,Stock,Health Care,,United States,US,US44916K1060,hyperfine,US44916K1060,primary_listing
 NASDAQ::HYXF,HYXF,NASDAQ,iShares ESG Advanced High Yield Corporate Bond ETF,ETF,,Fixed Income,United States,US,US46435G4414,esg advanced high yield corporate bond,US46435G4414,primary_listing
 NASDAQ::HYZD,HYZD,NASDAQ,WisdomTree Interest Rate Hedged High Yield Bond Fund,ETF,,Fixed Income,United States,US,US97717W4309,wisdomtree interest rate hedged high yield bond,US97717W4309,primary_listing
@@ -31288,6 +31356,7 @@ NASDAQ::LEGH,LEGH,NASDAQ,Legacy Housing Corp,Stock,Consumer Discretionary,,Unite
 NASDAQ::LEGN,LEGN,NASDAQ,Legend Biotech Corp,Stock,Health Care,,United States,US,US52490G1022,legend biotech,US52490G1022,primary_listing
 NASDAQ::LEGO,LEGO,NASDAQ,Legato Merger Corp. IV,Stock,Financials,,Cayman Islands,KY,KYG7318R1056,legato merger iv|legato merger,KYG7318R1056,primary_listing
 NASDAQ::LEGR,LEGR,NASDAQ,First Trust Indxx Innovative Transaction & Process ETF,ETF,,Equity,United States,US,US33741X2018,first indxx innovative transaction & process,US33741X2018,primary_listing
+NASDAQ::LEND,LEND,NASDAQ,SEI High Yield Bond & Alternative Credit ETF,ETF,,Fixed Income,United States,US,,sei high yield bond & alternative credit,NASDAQ::LEND,primary_listing_missing_isin
 NASDAQ::LENZ,LENZ,NASDAQ,LENZ Therapeutics Inc,Stock,Health Care,,United States,US,US52635N1037,lenz therapeutics,US52635N1037,primary_listing
 NASDAQ::LESL,LESL,NASDAQ,Leslies Inc,Stock,Consumer Discretionary,,United States,US,US5270642086,leslies,US5270642086,primary_listing
 NASDAQ::LEXI,LEXI,NASDAQ,Alexis Practical Tactical ETF,ETF,,Equity,United States,US,US53656F4256,alexis practical tactical,US53656F4256,primary_listing
@@ -31609,6 +31678,7 @@ NASDAQ::MTCH,MTCH,NASDAQ,Match Group Inc,Stock,Communication Services,,United St
 NASDAQ::MTEK,MTEK,NASDAQ,Maris Tech Ltd,Stock,Information Technology,,Israel,IL,IL0011789042,maris tech|maris-tech,IL0011789042,primary_listing
 NASDAQ::MTEN,MTEN,NASDAQ,Mingteng International Corporation Inc. Ordinary Shares,Stock,Industrials,,Cayman Islands,KY,KYG6S85D1170,mingteng international,KYG6S85D1170,primary_listing
 NASDAQ::MTEX,MTEX,NASDAQ,Mannatech Incorporated,Stock,Consumer Staples,,United States,US,US5637712036,mannatech,US5637712036,primary_listing
+NASDAQ::MTGG,MTGG,NASDAQ,MayTech Global Growth ETF,ETF,,Equity,United States,US,,maytech global growth,NASDAQ::MTGG,primary_listing_missing_isin
 NASDAQ::MTLS,MTLS,NASDAQ,Materialise NV,Stock,Information Technology,,United States,US,US57667T1007,materialise,US57667T1007,primary_listing
 NASDAQ::MTRX,MTRX,NASDAQ,Matrix Service Co,Stock,Industrials,,United States,US,US5768531056,matrix service,US5768531056,primary_listing
 NASDAQ::MTSI,MTSI,NASDAQ,MACOM Technology Solutions Holdings Inc,Stock,Information Technology,,United States,US,US55405Y1001,macom technology solutions holdings|macom technology solutions,US55405Y1001,primary_listing
@@ -31813,6 +31883,7 @@ NASDAQ::NUAI,NUAI,NASDAQ,"New Era Energy & Digital, Inc.",Stock,Energy,,United S
 NASDAQ::NUCL,NUCL,NASDAQ,Eagle Nuclear Energy Corp. - Common stock,Stock,Energy,,United States,US,US2697101093,eagle nuclear energy,US2697101093,primary_listing
 NASDAQ::NUGY,NUGY,NASDAQ,GraniteShares YieldBOOST Gold Miners ETF,ETF,,Commodity,United States,US,US38747R1813,graniteshares yieldboost gold miners,US38747R1813,primary_listing
 NASDAQ::NUIB,NUIB,NASDAQ,Nuveen Impact Bond ETF,ETF,,Fixed Income,United States,US,US67092P6640,nuveen impact bond,US67092P6640,primary_listing
+NASDAQ::NUIF,NUIF,NASDAQ,Nuveen US Infrastructure ETF,ETF,,Equity,United States,US,,nuveen us infrastructure,NASDAQ::NUIF,primary_listing_missing_isin
 NASDAQ::NUSB,NUSB,NASDAQ,Nuveen Ultra Short Income ETF,ETF,,Other,United States,US,US67092P7556,nuveen ultra short income,US67092P7556,primary_listing
 NASDAQ::NUTR,NUTR,NASDAQ,Nusatrip Incorporated Common Stock,Stock,Consumer Discretionary,,United States,US,US67119K1025,nusatrip,US67119K1025,primary_listing
 NASDAQ::NUTX,NUTX,NASDAQ,Nutex Health Inc,Stock,Health Care,,United States,US,US67079U3068,nutex health,US67079U3068,primary_listing
@@ -32023,6 +32094,7 @@ NASDAQ::PBM,PBM,NASDAQ,Psyence Biomedical Ltd. Common Shares,Stock,Health Care,,
 NASDAQ::PBOG,PBOG,NASDAQ,Portfolio Building Block Integrated Oil and Gas and Exploration and Production Index ETF,ETF,,Commodity,United States,US,US88635A3032,building block integrated oil and gas and exploration and production|building block integrated oil gas exploration production,US88635A3032,primary_listing
 NASDAQ::PBPH,PBPH,NASDAQ,Portfolio Building Block World Pharma and Biotech Index ETF,ETF,,Equity,United States,US,US88635A2042,building block world pharma and biotech|building block world pharma biotech,US88635A2042,primary_listing
 NASDAQ::PBQQ,PBQQ,NASDAQ,PGIM Laddered Nasdaq-100 Buffer 12 ETF,ETF,,Alternative,United States,US,US69420N5106,pgim laddered nasdaq-100 buffer 12,US69420N5106,primary_listing
+NASDAQ::PBSC,PBSC,NASDAQ,Pacer Barings Secured Credit Flex ETF,ETF,,Fixed Income,United States,US,,pacer barings secured credit flex,NASDAQ::PBSC,primary_listing_missing_isin
 NASDAQ::PBUB,PBUB,NASDAQ,Portfolio Building Block US Banks ETF,ETF,,Equity,United States,US,US88636N7268,building block us banks,US88636N7268,primary_listing
 NASDAQ::PBWN,PBWN,NASDAQ,Portfolio Building Block World Ex US Industrials ETF,ETF,,Equity,United States,US,US88636N7342,building block world ex us industrials,US88636N7342,primary_listing
 NASDAQ::PBYI,PBYI,NASDAQ,Puma Biotechnology Inc,Stock,Health Care,,United States,US,US74587V1070,puma biotechnology,US74587V1070,primary_listing
@@ -32032,6 +32104,7 @@ NASDAQ::PCB,PCB,NASDAQ,PCB Bancorp,Stock,Financials,,United States,US,US69320M10
 NASDAQ::PCHX,PCHX,NASDAQ,State Street SPDR Nasdaq MyPaycheck ETF,ETF,,Multi-Asset,United States,US,,state street spdr nasdaq mypaycheck,NASDAQ::PCHX,primary_listing_missing_isin
 NASDAQ::PCLA,PCLA,NASDAQ,PicoCELA Inc.,Stock,Information Technology,,United States,US,US71989C2089,picocela,US71989C2089,primary_listing
 NASDAQ::PCMM,PCMM,NASDAQ,BondBloxx Private Credit CLO ETF,ETF,,Fixed Income,United States,US,US09789C6710,bondbloxx private credit clo,US09789C6710,primary_listing
+NASDAQ::PCPI,PCPI,NASDAQ,PIMCO Inflation PLUS Active ETF,ETF,,Fixed Income,United States,US,,pimco inflation plus active,NASDAQ::PCPI,primary_listing_missing_isin
 NASDAQ::PCRX,PCRX,NASDAQ,"Pacira BioSciences, Inc.",Stock,Health Care,,United States,US,US6951271005,pacira biosciences|pacira,US6951271005,primary_listing
 NASDAQ::PCSA,PCSA,NASDAQ,Processa Pharmaceuticals Inc,Stock,Health Care,,United States,US,US74275C4033,processa pharmaceuticals|processa,US74275C4033,primary_listing
 NASDAQ::PCT,PCT,NASDAQ,Purecycle Technologies Holdings Corp,Stock,Materials,,United States,US,US74623V1035,purecycle technologies holdings,US74623V1035,primary_listing
@@ -32286,6 +32359,7 @@ NASDAQ::QMLS,QMLS,NASDAQ,"QumulusAI, Inc. - Common Stock",Stock,Information Tech
 NASDAQ::QMMM,QMMM,NASDAQ,QMMM Holdings Limited Ordinary Shares,Stock,Communication Services,,Cayman Islands,KY,KYG7309R1149,qmmm holdings,KYG7309R1149,primary_listing
 NASDAQ::QMOM,QMOM,NASDAQ,Alpha Architect U.S. Quantitative Momentum ETF,ETF,,Equity,United States,US,US02072L4095,alpha architect u.s. quantitative momentum,US02072L4095,primary_listing
 NASDAQ::QNBC,QNBC,NASDAQ,QNB Corp. - Common Stock,Stock,Financials,,United States,US,US74726N1072,,US74726N1072,primary_listing
+NASDAQ::QNDX,QNDX,NASDAQ,State Street SPDR Portfolio Nasdaq 100 ETF,ETF,,Equity,United States,US,,state street spdr nasdaq 100,NASDAQ::QNDX,primary_listing_missing_isin
 NASDAQ::QNME,QNME,NASDAQ,"Quanome Technologies, Inc. - Common Stock",Stock,Industrials,,United States,US,US51216F1093,quanome technologies|quanome,US51216F1093,primary_listing
 NASDAQ::QNRX,QNRX,NASDAQ,Quoin Pharmaceuticals Ltd DRC,Stock,Health Care,,United States,US,US74907L4095,quoin pharmaceuticals|quoin,US74907L4095,primary_listing
 NASDAQ::QNST,QNST,NASDAQ,QuinStreet Inc,Stock,Communication Services,,United States,US,US74874Q1004,quinstreet,US74874Q1004,primary_listing
@@ -32496,6 +32570,7 @@ NASDAQ::RSVR,RSVR,NASDAQ,Reservoir Media Inc,Stock,Communication Services,,Unite
 NASDAQ::RTAC,RTAC,NASDAQ,Renatus Tactical Acquisition Corp I Class A Ordinary Shares,Stock,Financials,,Cayman Islands,KY,KYG7490F1019,,KYG7490F1019,primary_listing
 NASDAQ::RTB,RTB,NASDAQ,"RTB Digital, Inc.",Stock,Information Technology,,United States,US,US39366L4068,rtb digital,US39366L4068,primary_listing
 NASDAQ::RTH,RTH,NASDAQ,VanEck Retail ETF,ETF,,Equity,United States,US,US92189F6842,vaneck retail,US92189F6842,primary_listing
+NASDAQ::RTHY,RTHY,NASDAQ,F/m Long-Term Treasury Inflation-Protected Security (TIPS) ETF,ETF,,Fixed Income,United States,US,,f/m long-term treasury inflation-protected security tips,NASDAQ::RTHY,primary_listing_missing_isin
 NASDAQ::RTSN,RTSN,NASDAQ,"Retension Pharmaceuticals, Inc. - Common Stock",Stock,,,United States,US,,retension pharmaceuticals|retension,NASDAQ::RTSN,primary_listing_missing_isin
 NASDAQ::RTXG,RTXG,NASDAQ,Leverage Shares 2X Long RTX Daily ETF,ETF,,Other,United States,US,US8829274948,2x long rtx,US8829274948,primary_listing
 NASDAQ::RTYY,RTYY,NASDAQ,GraniteShares YieldBoost RIOT ETF,ETF,,Alternative,United States,US,US38747R1573,graniteshares yieldboost riot,US38747R1573,primary_listing
@@ -32622,6 +32697,7 @@ NASDAQ::SGP,SGP,NASDAQ,"SpyGlass Pharma, Inc.",Stock,Health Care,,United States,
 NASDAQ::SGRP,SGRP,NASDAQ,SPAR Group Inc,Stock,Industrials,,United States,US,US7849331035,spar group,US7849331035,primary_listing
 NASDAQ::SGRX,SGRX,NASDAQ,SANGRIX INC. - Class A Ordinary Shares,Stock,Financials,,Cayman Islands,KY,KYG216211345,sangrix,KYG216211345,primary_listing
 NASDAQ::SGRY,SGRY,NASDAQ,Surgery Partners Inc,Stock,Health Care,,United States,US,US86881A1007,surgery partners,US86881A1007,primary_listing
+NASDAQ::SGVA,SGVA,NASDAQ,RBB Fund Inc F/m Accumulator Ultrashort Treasury Fund,ETF,,Fixed Income,United States,US,,rbb f/m accumulator ultrashort treasury,NASDAQ::SGVA,primary_listing_missing_isin
 NASDAQ::SHAZ,SHAZ,NASDAQ,"SharonAI Holdings, Inc. Class A Common Stock",Stock,Information Technology,,United States,US,US7789203061,sharonai holdings|sharonai,US7789203061,primary_listing
 NASDAQ::SHBI,SHBI,NASDAQ,Shore Bancshares Inc,Stock,Financials,,United States,US,US8251071051,shore bancshares,US8251071051,primary_listing
 NASDAQ::SHC,SHC,NASDAQ,Sotera Health Co,Stock,Health Care,,United States,US,US83601L1026,sotera health,US83601L1026,primary_listing
@@ -32962,16 +33038,20 @@ NASDAQ::THYM,THYM,NASDAQ,T. Rowe Price High Income Municipal ETF,ETF,,Fixed Inco
 NASDAQ::THYP,THYP,NASDAQ,21Shares Hyperliquid ETF,ETF,,Alternative,United States,US,US90137V1089,21shares hyperliquid,US90137V1089,primary_listing
 NASDAQ::TIGO,TIGO,NASDAQ,Millicom International Cellular SA,Stock,Communication Services,,Luxembourg,LU,LU0038705702,millicom international cellular,LU0038705702,primary_listing
 NASDAQ::TIGR,TIGR,NASDAQ,Up Fintech Holding Ltd,Stock,Financials,,Cayman Islands,KY,US91531W1062,up fintech holding|tiger brokers,US91531W1062,primary_listing
+NASDAQ::TIH,TIH,NASDAQ,Investment House ETF,ETF,,Equity,United States,US,,investment house,NASDAQ::TIH,primary_listing_missing_isin
 NASDAQ::TIL,TIL,NASDAQ,Instil Bio Inc.,Stock,Health Care,,United States,US,US45783C2008,instil bio,US45783C2008,primary_listing
+NASDAQ::TILC,TILC,NASDAQ,Thrivent International Large Cap ETF,ETF,,Equity,United States,US,,thrivent international large cap,NASDAQ::TILC,primary_listing_missing_isin
 NASDAQ::TILE,TILE,NASDAQ,Interface Inc,Stock,Consumer Discretionary,,United States,US,US4586653044,interface,US4586653044,primary_listing
 NASDAQ::TIPT,TIPT,NASDAQ,Tiptree Inc,Stock,Financials,,United States,US,US88822Q1031,tiptree,US88822Q1031,primary_listing
 NASDAQ::TIRX,TIRX,NASDAQ,Tian Ruixiang Holdings Ltd,Stock,Financials,,Cayman Islands,KY,KYG8884K1444,tian ruixiang holdings|tian ruixiang,KYG8884K1444,primary_listing
+NASDAQ::TISC,TISC,NASDAQ,Thrivent International Small Cap ETF,ETF,,Equity,United States,US,,thrivent international small cap,NASDAQ::TISC,primary_listing_missing_isin
 NASDAQ::TITN,TITN,NASDAQ,Titan Machinery Inc,Stock,Industrials,,United States,US,US88830R1014,titan machinery,US88830R1014,primary_listing
 NASDAQ::TJGC,TJGC,NASDAQ,TJGC Group Limited,Stock,Communication Services,,United States,US,,tjgc group,NASDAQ::TJGC,primary_listing_missing_isin
 NASDAQ::TKLF,TKLF,NASDAQ,"Tokyo Lifestyle Co., Ltd.",Stock,Consumer Discretionary,,United States,US,US98741L2007,tokyo lifestyle,US98741L2007,primary_listing
 NASDAQ::TKNO,TKNO,NASDAQ,Alpha Teknova Inc,Stock,Health Care,,United States,US,US02080L1026,alpha teknova,US02080L1026,primary_listing
 NASDAQ::TLA,TLA,NASDAQ,GraniteShares Autocallable TSLA ETF,ETF,,Equity,United States,US,US38747T7248,graniteshares autocallable tsla,US38747T7248,primary_listing
 NASDAQ::TLAC,TLAC,NASDAQ,Three Lions Acquisition Corp. - Ordinary Shares,Stock,Financials,,Cayman Islands,KY,KYG887651050,three lions acquisition,KYG887651050,primary_listing
+NASDAQ::TLCE,TLCE,NASDAQ,Thrivent Large Cap Stock ETF,ETF,,Equity,United States,US,,thrivent large cap stock,NASDAQ::TLCE,primary_listing_missing_isin
 NASDAQ::TLF,TLF,NASDAQ,Tandy Leather Factory Inc,Stock,Consumer Discretionary,,United States,US,US87538X1054,tandy leather factory,US87538X1054,primary_listing
 NASDAQ::TLG,TLG,NASDAQ,Touchstone Large Company Growth ETF,ETF,,Equity,United States,US,US89157W8635,touchstone large growth,US89157W8635,primary_listing
 NASDAQ::TLIH,TLIH,NASDAQ,Ten-League International Holdings Limited Ordinary Shares,Stock,Industrials,,Cayman Islands,KY,KYG8763W2014,ten-league international holdings,KYG8763W2014,primary_listing
@@ -33060,6 +33140,7 @@ NASDAQ::TSEE,TSEE,NASDAQ,T. Rowe Price Small Cap ETF,ETF,,Equity,United States,U
 NASDAQ::TSEL,TSEL,NASDAQ,Touchstone Sands Capital US Select Growth ETF,ETF,,Equity,United States,US,US89157W8064,touchstone sands capital us select growth,US89157W8064,primary_listing
 NASDAQ::TSGB,TSGB,NASDAQ,Treasure Global Inc. - Common Stock,Stock,Information Technology,,United States,US,US89458T4031,treasure global,US89458T4031,primary_listing
 NASDAQ::TSHA,TSHA,NASDAQ,Taysha Gene Therapies Inc,Stock,Health Care,,United States,US,US8776191061,taysha gene therapies,US8776191061,primary_listing
+NASDAQ::TSIE,TSIE,NASDAQ,Thrivent Securitized Income ETF,ETF,,Fixed Income,United States,US,,thrivent securitized income,NASDAQ::TSIE,primary_listing_missing_isin
 NASDAQ::TSL,TSL,NASDAQ,GraniteShares 1.25x Long Tsla Daily ETF,ETF,,Equity,United States,US,US38747R7026,graniteshares 1.25x long tsla,US38747R7026,primary_listing
 NASDAQ::TSLA,TSLA,NASDAQ,Tesla Inc,Stock,Consumer Discretionary,,United States,US,US88160R1014,tesla,US88160R1014,primary_listing
 NASDAQ::TSLG,TSLG,NASDAQ,Leverage Shares 2X Long TSLA Daily ETF,ETF,,Other,United States,US,US8829276844,2x long tsla,US8829276844,primary_listing
@@ -33225,6 +33306,7 @@ NASDAQ::VBCI,VBCI,NASDAQ,Vanguard Target Maturity 2035 Corporate Bond ETF,ETF,,F
 NASDAQ::VBCJ,VBCJ,NASDAQ,Vanguard Target Maturity 2036 Corporate Bond ETF,ETF,,Fixed Income,United States,US,US9219388173,vanguard target maturity 2036 corporate bond,US9219388173,primary_listing
 NASDAQ::VBIL,VBIL,NASDAQ,Vanguard 0-3 Month Treasury Bill ETF,ETF,,Fixed Income,United States,US,US9220408457,vanguard 0-3 month treasury bill,US9220408457,primary_listing
 NASDAQ::VBIO,VBIO,NASDAQ,"Valion Bio, Inc. - Common stock",Stock,Health Care,,United States,US,US8887053085,valion bio,US8887053085,primary_listing
+NASDAQ::VBNB,VBNB,NASDAQ,VanEck BNB ETF Common Shares of Beneficial Interest,ETF,,Currency,United States,US,,vaneck bnb common of beneficial interest,NASDAQ::VBNB,primary_listing_missing_isin
 NASDAQ::VC,VC,NASDAQ,Visteon Corp,Stock,Consumer Discretionary,,United States,US,US92839U2069,visteon,US92839U2069,primary_listing
 NASDAQ::VCEL,VCEL,NASDAQ,Vericel Corp Ord,Stock,Health Care,,United States,US,US92346J1088,vericel,US92346J1088,primary_listing
 NASDAQ::VCIG,VCIG,NASDAQ,VCI Global Limited Ordinary Share,Stock,Industrials,,British Virgin Islands,VG,VGG982181379,vci global,VGG982181379,primary_listing
@@ -33758,10 +33840,10 @@ NEO::MTSU,MTSU,NEO,MITSUBISHI CORP CDR (CAD Hedged),Stock,Industrials,,Canada,CA
 NEO::MUY,MUY,NEO,Purpose Micron (MU) Yield Shares ETF,ETF,,Alternative,Canada,CA,,purpose micron mu yield,NEO::MUY,primary_listing_missing_isin
 NEO::MWMN,MWMN,NEO,Mackenzie Global Women's Leadership ETF,ETF,,Equity,Canada,CA,CA55455C2067,mackenzie global womens leadership,CA55455C2067,primary_listing
 NEO::NACO,NACO,NEO,Ninepoint Alt Credit Opportunities ETF,ETF,,Fixed Income,Canada,CA,CA65443Q1000,ninepoint alt credit opportunities,CA65443Q1000,primary_listing
-NEO::NBND,NBND,NEO,Ninepoint Diversified Bond Fund ETF,ETF,,Fixed Income,Canada,CA,CA65443H1001,ninepoint diversified bond,CA65443H1001,primary_listing
+NEO::NBND,NBND,NEO,Ninepoint Diversified Bond Fund ETF,ETF,,Fixed Income,Canada,CA,CA65443H1001,,CA65443H1001,primary_listing
 NEO::NEST,NEST,NEO,NESTLE SA CDR (CAD Hedged),Stock,Consumer Staples,,Canada,CA,CA6410701073,,CA6410701073,primary_listing
 NEO::NETZ,NETZ,NEO,Carbon Streaming Corp,Stock,Materials,,Canada,CA,CA14116K4046,,CA14116K4046,primary_listing
-NEO::NRGI,NRGI,NEO,Ninepoint Energy Income Fund,ETF,,Equity,Canada,CA,CA65444A1049,ninepoint energy income,CA65444A1049,primary_listing
+NEO::NRGI,NRGI,NEO,Ninepoint Energy Income Fund,ETF,,Equity,Canada,CA,CA65444A1049,,CA65444A1049,primary_listing
 NEO::NTDO,NTDO,NEO,NINTENDO CO LTD CDR (CAD Hedged),Stock,Communication Services,,Canada,CA,CA6539521014,,CA6539521014,primary_listing
 NEO::NVIA,NVIA,NEO,BMO Autocallable Income NVIDIA (NVDA) ETF - Series 1,ETF,,Alternative,Canada,CA,,autocallable income nvidia nvda - 1,NEO::NVIA,primary_listing_missing_isin
 NEO::NVON,NVON,NEO,NOVO NORDISK A/S CDR (CAD Hedged),Stock,Health Care,,Canada,CA,CA67010H1091,,CA67010H1091,primary_listing
@@ -33851,7 +33933,7 @@ NEO::STLT,STLT,NEO,BetaPro -3x US Treasury 20+ Year Daily Leveraged Bear Alterna
 NEO::STRT,STRT,NEO,Manulife Strategic Income Fund,ETF,,Fixed Income,Canada,CA,,manulife strategic income,NEO::STRT,primary_listing_missing_isin
 NEO::TDY,TDY,NEO,Purpose Yield Shares TD-Linked ETF,ETF,,Alternative,Canada,CA,,purpose yield td-linked,NEO::TDY,primary_listing_missing_isin
 NEO::TESA,TESA,NEO,BMO Autocallable Income Tesla (TSLA) ETF - Series 1,ETF,,Alternative,Canada,CA,,autocallable income tesla tsla - 1,NEO::TESA,primary_listing_missing_isin
-NEO::TIF,TIF,NEO,NinePoint Target Income Fund ETF,ETF,,Fixed Income,Canada,CA,CA65446C1086,ninepoint target income,CA65446C1086,primary_listing
+NEO::TIF,TIF,NEO,NinePoint Target Income Fund ETF,ETF,,Fixed Income,Canada,CA,CA65446C1086,,CA65446C1086,primary_listing
 NEO::TMO,TMO,NEO,Thermo Fisher CDR (CAD Hedged),Stock,Health Care,,Canada,CA,CA88355G1000,,CA88355G1000,primary_listing
 NEO::TOYM,TOYM,NEO,TOYOTA MOTOR CORP CDR (CAD Hedged),Stock,Consumer Discretionary,,Canada,CA,CA89238H1091,,CA89238H1091,primary_listing
 NEO::TTLT,TTLT,NEO,BetaPro 3x US Treasury 20+ Year Daily Leveraged Bull Alternative ETF,ETF,,Fixed Income,Canada,CA,,betapro 3x us treasury 20+ year leveraged bull alternative,NEO::TTLT,primary_listing_missing_isin
@@ -35073,6 +35155,7 @@ NSE_KE::WTKL,WTKL,NSE_KE,WILLIAMSON TEA KENYA LTD,Stock,Consumer Staples,,Kenya,
 NSE_KE::XPRS,XPRS,NSE_KE,Express Ltd Ord 5.00,Stock,Industrials,,Kenya,KE,KE0000000224,express 5.00,KE0000000224,primary_listing
 NYSE ARCA::AAA,AAA,NYSE ARCA,Alternative Access First Priority CLO Bond ETF,ETF,,Equity,United States,US,US46144X6105,alternative access first priority clo bond,US46144X6105,primary_listing
 NYSE ARCA::AAAC,AAAC,NYSE ARCA,Columbia AAA CLO ETF,ETF,,Fixed Income,United States,US,US19761L7635,columbia aaa clo,US19761L7635,primary_listing
+NYSE ARCA::AAAD,AAAD,NYSE ARCA,PGIM AAA CLO Aggregate Duration ETF,ETF,,Fixed Income,United States,US,,pgim aaa clo aggregate duration,NYSE ARCA::AAAD,primary_listing_missing_isin
 NYSE ARCA::ABEQ,ABEQ,NYSE ARCA,Absolute Select Value ETF,ETF,,Equity,United States,US,US90470L5681,absolute select value|absolute core strategy,US90470L5681,primary_listing
 NYSE ARCA::ABND,ABND,NYSE ARCA,American Century Core Plus Income ETF,ETF,,Fixed Income,United States,US,US0250723980,american century core plus income,US0250723980,primary_listing
 NYSE ARCA::ACEI,ACEI,NYSE ARCA,Innovator Equity Autocallable Income Strategy ETF,ETF,,Equity,United States,US,US45784N5932,innovator equity autocallable income strategy,US45784N5932,primary_listing
@@ -35082,6 +35165,7 @@ NYSE ARCA::ACII,ACII,NYSE ARCA,Innovator Index Autocallable Income Strategy ETF,
 NYSE ARCA::ACJL,ACJL,NYSE ARCA,"Buffered Bulldog ETF by C.J. Lawrence, a division of Apollon",ETF,,Alternative,United States,US,,buffered bulldog by c.j. lawrence a division of apollon,NYSE ARCA::ACJL,primary_listing_missing_isin
 NYSE ARCA::ACKY,ACKY,NYSE ARCA,VistaShares Target 15 ACKtivist Select Income ETF,ETF,,Alternative,United States,US,US45259A3169,vistashares target 15 acktivist select income,US45259A3169,primary_listing
 NYSE ARCA::ACLC,ACLC,NYSE ARCA,American Century Large Cap Equity ETF,ETF,,Equity,United States,US,US0250727528,american century large cap equity,US0250727528,primary_listing
+NYSE ARCA::ACTS,ACTS,NYSE ARCA,FIS Tactical Equity ETF,ETF,,Equity,United States,US,,fis tactical equity,NYSE ARCA::ACTS,primary_listing_missing_isin
 NYSE ARCA::ACVF,ACVF,NYSE ARCA,American Conservative Values ETF,ETF,,Equity,United States,US,US26923N1081,american conservative values,US26923N1081,primary_listing
 NYSE ARCA::ACVT,ACVT,NYSE ARCA,Advent Convertible Bond ETF,ETF,,Fixed Income,United States,US,US75526L8458,advent convertible bond,US75526L8458,primary_listing
 NYSE ARCA::ACYB,ACYB,NYSE ARCA,FT Vest Laddered Autocallable Buffer & Resilient Income ETF,ETF,,Alternative,United States,US,US33733E6178,ft vest laddered autocallable buffer & resilient income,US33733E6178,primary_listing
@@ -35128,6 +35212,7 @@ NYSE ARCA::AIEQ,AIEQ,NYSE ARCA,Amplify AI Powered Equity ETF,ETF,,Equity,United 
 NYSE ARCA::AIHY,AIHY,NYSE ARCA,Defiance AI Hyperscale Leaders ETF,ETF,,Equity,United States,US,US88636N1063,defiance ai hyperscale leaders,US88636N1063,primary_listing
 NYSE ARCA::AINP,AINP,NYSE ARCA,Allspring Income Plus ETF,ETF,,Fixed Income,United States,US,US01989A1007,allspring income plus,US01989A1007,primary_listing
 NYSE ARCA::AINT,AINT,NYSE ARCA,FINQ DOLLAR NEUTRAL U.S. Large Cap AI-Managed Equity ETF,ETF,,Equity,United States,US,US88634W5040,finq dollar neutral u.s. large cap ai-managed equity,US88634W5040,primary_listing
+NYSE ARCA::AIQD,AIQD,NYSE ARCA,MicroSectors - 3x Short Artificial Intelligence (AI) ETNs,ETF,,Equity,United States,US,,3x short artificial intelligence ai etns,NYSE ARCA::AIQD,primary_listing_missing_isin
 NYSE ARCA::AIS,AIS,NYSE ARCA,VistaShares Artificial Intelligence Supercycle ETF,ETF,,Equity,United States,US,US45259A8457,vistashares artificial intelligence supercycle,US45259A8457,primary_listing
 NYSE ARCA::AIUP,AIUP,NYSE ARCA,FINQ FIRST U.S. Large Cap AI-Managed Equity ETF,ETF,,Equity,United States,US,US88634W4050,finq first u.s. large cap ai-managed equity,US88634W4050,primary_listing
 NYSE ARCA::AIVC,AIVC,NYSE ARCA,Amplify Bloomberg AI Equal Weight ETF,ETF,,Equity,United States,US,US0321085732,amplify bloomberg ai value chain|amplify bloomberg ai equal weight,US0321085732,primary_listing
@@ -35208,6 +35293,7 @@ NYSE ARCA::AVSE,AVSE,NYSE ARCA,Avantis Responsible Emerging Markets Equity ETF,E
 NYSE ARCA::AVSF,AVSF,NYSE ARCA,Avantis Short-Term Fixed Income ETF,ETF,,Fixed Income,United States,US,US0250726876,avantis short-term fixed income,US0250726876,primary_listing
 NYSE ARCA::AVSU,AVSU,NYSE ARCA,Avantis Responsible U.S. Equity ETF,ETF,,Equity,United States,US,US0250722818,avantis responsible u.s. equity,US0250722818,primary_listing
 NYSE ARCA::AVTM,AVTM,NYSE ARCA,Avantis Total Equity Markets ETF,ETF,,Equity,United States,US,US02507A6064,avantis total equity markets,US02507A6064,primary_listing
+NYSE ARCA::AVUC,AVUC,NYSE ARCA,Avantis U.S. Core Equity ETF,ETF,,Equity,United States,US,,avantis u.s. core equity,NYSE ARCA::AVUC,primary_listing_missing_isin
 NYSE ARCA::AVUS,AVUS,NYSE ARCA,Avantis U.S. Equity ETF,ETF,,Equity,United States,US,US0250728856,avantis u.s. equity,US0250728856,primary_listing
 NYSE ARCA::AVUV,AVUV,NYSE ARCA,Avantis U.S. Small Cap Value ETF,ETF,,Equity,United States,US,US0250728773,avantis u.s. small cap value,US0250728773,primary_listing
 NYSE ARCA::AWAY,AWAY,NYSE ARCA,Amplify Travel Tech ETF,ETF,,Equity,United States,US,US26924G7714,amplify travel tech|etfmg travel tech,US26924G7714,primary_listing
@@ -35236,6 +35322,7 @@ NYSE ARCA::BCIL,BCIL,NYSE ARCA,Bancreek International Large Cap ETF,ETF,,Equity,
 NYSE ARCA::BCOR,BCOR,NYSE ARCA,Grayscale Bitcoin Adopters ETF,ETF,,Equity,United States,US,US38963H5037,grayscale bitcoin adopters,US38963H5037,primary_listing
 NYSE ARCA::BCPL,BCPL,NYSE ARCA,BNY Mellon Core Plus ETF,ETF,,Fixed Income,Ireland,IE,,bny mellon core plus,NYSE ARCA::BCPL,primary_listing_missing_isin
 NYSE ARCA::BCUS,BCUS,NYSE ARCA,Bancreek U.S. Large Cap ETF,ETF,,Equity,United States,US,US30151E5583,bancreek u.s. large cap,US30151E5583,primary_listing
+NYSE ARCA::BD,BD,NYSE ARCA,Russell Investments Core Plus Bond ETF,ETF,,Fixed Income,United States,US,,russell investments core plus bond,NYSE ARCA::BD,primary_listing_missing_isin
 NYSE ARCA::BDBT,BDBT,NYSE ARCA,Bluemonte Core Bond ETF,ETF,,Fixed Income,United States,US,US3015053685,bluemonte core bond,US3015053685,primary_listing
 NYSE ARCA::BDCX,BDCX,NYSE ARCA,ETRACS Quarterly Pay 1.5X Leveraged Wells Fargo BDC Index ETN,ETF,,Other,United States,US,US90269A2603,etracs quarterly pay 1.5x leveraged wells fargo bdc,US90269A2603,primary_listing
 NYSE ARCA::BDCZ,BDCZ,NYSE ARCA,"ETRACS MarketVector Business Development Companies Liquid Index ETN due April 26, 2041",ETF,,Equity,United States,US,US90274D4161,etracs marketvector business development companies liquid due 26 2041,US90274D4161,primary_listing
@@ -35325,6 +35412,7 @@ NYSE ARCA::BRF,BRF,NYSE ARCA,VanEck Brazil Small-Cap ETF,ETF,,Equity,United Stat
 NYSE ARCA::BRIB,BRIB,NYSE ARCA,FIS Bright Portfolios Core Bond ETF,ETF,,Fixed Income,United States,US,US3379594076,fis bright portfolios core bond,US3379594076,primary_listing
 NYSE ARCA::BRIF,BRIF,NYSE ARCA,FIS Bright Portfolios Focused Equity ETF,ETF,,Equity,United States,US,US78433H2040,fis bright portfolios focused equity,US78433H2040,primary_listing
 NYSE ARCA::BRKC,BRKC,NYSE ARCA,YieldMax BRK.B Option Income Strategy ETF,ETF,,Alternative,United States,US,US88634T8320,yieldmax brk.b option income strategy,US88634T8320,primary_listing
+NYSE ARCA::BRSM,BRSM,NYSE ARCA,MFS Blended Research Small-Mid Cap ETF,ETF,,Equity,United States,US,,mfs blended research small-mid cap,NYSE ARCA::BRSM,primary_listing_missing_isin
 NYSE ARCA::BRZU,BRZU,NYSE ARCA,Direxion Daily MSCI Brazil Bull 2X ETF,ETF,,Equity,United States,US,US25460G7088,direxion msci brazil bull 2x,US25460G7088,primary_listing
 NYSE ARCA::BSOL,BSOL,NYSE ARCA,Bitwise Solana Staking ETF,ETF,,Alternative,,,,,NYSE ARCA::BSOL,primary_listing_missing_isin
 NYSE ARCA::BSR,BSR,NYSE ARCA,Beacon Selective Risk ETF,ETF,,Multi-Asset,United States,US,US66538F1993,beacon selective risk,US66538F1993,primary_listing
@@ -35340,6 +35428,7 @@ NYSE ARCA::BUCK,BUCK,NYSE ARCA,Simplify Treasury Option Income ETF,ETF,,Alternat
 NYSE ARCA::BUL,BUL,NYSE ARCA,Pacer US Cash Cows Growth ETF,ETF,,Equity,United States,US,US69374H6678,pacer us cash cows growth,US69374H6678,primary_listing
 NYSE ARCA::BULZ,BULZ,NYSE ARCA,MicroSectors Solactive FANG Innovation 3X Leveraged ETNs,ETF,,Other,United States,US,US0636796171,solactive fang innovation 3x leveraged etns|fang innovation 3x|fang bull 3x,US0636796171,primary_listing
 NYSE ARCA::BUXX,BUXX,NYSE ARCA,Strive Enhanced Income Short Maturity ETF,ETF,,Other,United States,US,US02072L4418,strive enhanced income short maturity,US02072L4418,primary_listing
+NYSE ARCA::BUYB,BUYB,NYSE ARCA,ProShares S&P 500 Buyback Aristocrats ETF,ETF,,Equity,United States,US,,s&p 500 buyback aristocrats,NYSE ARCA::BUYB,primary_listing_missing_isin
 NYSE ARCA::BUYO,BUYO,NYSE ARCA,KraneShares Man Buyout Beta Index ETF,ETF,,Equity,United States,US,US5007673487,kraneshares man buyout beta,US5007673487,primary_listing
 NYSE ARCA::BUZZ,BUZZ,NYSE ARCA,VanEck Social Sentiment ETF,ETF,,Equity,United States,US,US92189H8390,vaneck social sentiment,US92189H8390,primary_listing
 NYSE ARCA::BVAL,BVAL,NYSE ARCA,Bluemonte Large Cap Value ETF,ETF,,Equity,United States,US,US3015053925,bluemonte large cap value,US3015053925,primary_listing
@@ -35368,6 +35457,7 @@ NYSE ARCA::CBLS,CBLS,NYSE ARCA,Clough Hedged Equity ETF,ETF,,Equity,United State
 NYSE ARCA::CBON,CBON,NYSE ARCA,VanEck China Bond ETF,ETF,,Equity,United States,US,US92189F3799,vaneck china bond,US92189F3799,primary_listing
 NYSE ARCA::CBSE,CBSE,NYSE ARCA,Clough Select Equity ETF,ETF,,Fixed Income,United States,US,US2103228894,clough select equity,US2103228894,primary_listing
 NYSE ARCA::CCEF,CCEF,NYSE ARCA,Calamos CEF Income & Arbitrage ETF,ETF,,Alternative,United States,US,US12811T4076,calamos cef income & arbitrage,US12811T4076,primary_listing
+NYSE ARCA::CCOM,CCOM,NYSE ARCA,Simplify Chinese Commodities Strategy No K-1 ETF,ETF,,Commodity,United States,US,,simplify chinese commodities strategy no k-1,NYSE ARCA::CCOM,primary_listing_missing_isin
 NYSE ARCA::CCOR,CCOR,NYSE ARCA,Core Alternative ETF,ETF,,Fixed Income,United States,US,US53656F8471,core alternative,US53656F8471,primary_listing
 NYSE ARCA::CCRP,CCRP,NYSE ARCA,Columbia Corporate Bond ETF,ETF,,Fixed Income,United States,US,US19761L7890,columbia corporate bond,US19761L7890,primary_listing
 NYSE ARCA::CDPI,CDPI,NYSE ARCA,Columbia High Dividend Premium Income ETF,ETF,,Alternative,United States,US,US19761L7221,columbia high dividend premium income,US19761L7221,primary_listing
@@ -35391,6 +35481,7 @@ NYSE ARCA::CGHY,CGHY,NYSE ARCA,Capital Group High Yield Bond ETF,ETF,,Fixed Inco
 NYSE ARCA::CGIB,CGIB,NYSE ARCA,Capital Group International Bond ETF (USD-Hedged),ETF,,Fixed Income,United States,US,US14020Y7067,capital group international bond,US14020Y7067,primary_listing
 NYSE ARCA::CGIC,CGIC,NYSE ARCA,Capital Group International Core Equity ETF,ETF,,Equity,United States,US,US14021T1025,capital group international core equity,US14021T1025,primary_listing
 NYSE ARCA::CGIE,CGIE,NYSE ARCA,Capital Group International Equity ETF,ETF,,Equity,United States,US,US14021M1071,capital group international equity,US14021M1071,primary_listing
+NYSE ARCA::CGMI,CGMI,NYSE ARCA,Capital Group Multi-Asset Income ETF,ETF,,Multi-Asset,United States,US,,capital group multi-asset income,NYSE ARCA::CGMI,primary_listing_missing_isin
 NYSE ARCA::CGMM,CGMM,NYSE ARCA,Capital Group U.S. Small and Mid Cap ETF,ETF,,Equity,United States,US,US14022A1025,capital group u.s. small and mid cap,US14022A1025,primary_listing
 NYSE ARCA::CGMS,CGMS,NYSE ARCA,Capital Group U.S. Multi-Sector Income ETF,ETF,,Fixed Income,United States,US,US14020Y3009,capital group u.s. multi-sector income,US14020Y3009,primary_listing
 NYSE ARCA::CGMU,CGMU,NYSE ARCA,Capital Group Municipal Income ETF,ETF,,Fixed Income,United States,US,US14020Y2019,capital group municipal income,US14020Y2019,primary_listing
@@ -35414,6 +35505,7 @@ NYSE ARCA::CLNK,CLNK,NYSE ARCA,Bitwise Chainlink ETF,ETF,,Alternative,United Sta
 NYSE ARCA::CLOB,CLOB,NYSE ARCA,VanEck AA-BB CLO ETF,ETF,,Fixed Income,United States,US,US92189H6568,vaneck aa-bb clo,US92189H6568,primary_listing
 NYSE ARCA::CLOC,CLOC,NYSE ARCA,AAM Crescent Clo ETF,ETF,,Fixed Income,United States,US,US2689618443,aam crescent clo,US2689618443,primary_listing
 NYSE ARCA::CLOI,CLOI,NYSE ARCA,VanEck CLO ETF,ETF,,Fixed Income,United States,US,US92189H7483,vaneck clo,US92189H7483,primary_listing
+NYSE ARCA::CLOO,CLOO,NYSE ARCA,NYLIM Investment Grade CLO ETF,ETF,,Fixed Income,United States,US,,nylim investment grade clo,NYSE ARCA::CLOO,primary_listing_missing_isin
 NYSE ARCA::CLOX,CLOX,NYSE ARCA,Eldridge AAA CLO ETF,ETF,,Fixed Income,United States,US,US81752T4866,eldridge aaa clo,US81752T4866,primary_listing
 NYSE ARCA::CLOZ,CLOZ,NYSE ARCA,Eldridge BBB-B CLO ETF,ETF,,Fixed Income,United States,US,US81752T5285,panagram bbb-b clo|eldridge bbb-b clo,US81752T5285,primary_listing
 NYSE ARCA::CMBS,CMBS,NYSE ARCA,iShares CMBS ETF,ETF,,Fixed Income,United States,US,US46429B3666,ishares cmbs,US46429B3666,primary_listing
@@ -35431,6 +35523,7 @@ NYSE ARCA::COM,COM,NYSE ARCA,Direxion Auspice Broad Commodity Strategy ETF,ETF,,
 NYSE ARCA::COMB,COMB,NYSE ARCA,GraniteShares Bloomberg Commodity Broad Strategy No K-1 ETF,ETF,,Equity,United States,US,US38747R1086,graniteshares bloomberg commodity broad strategy no k-1,US38747R1086,primary_listing
 NYSE ARCA::CONY,CONY,NYSE ARCA,YieldMax COIN Option Income Strategy ETF,ETF,,Alternative,United States,US,US88634T8247,yieldmax coin option income strategy,US88634T8247,primary_listing
 NYSE ARCA::COPX,COPX,NYSE ARCA,Global X Copper Miners ETF,ETF,,Equity,United States,US,US37954Y8306,global x copper miners,US37954Y8306,primary_listing
+NYSE ARCA::COPY,COPY,NYSE ARCA,Tweedy Browne Insider + Value ETF,ETF,,Equity,United States,US,,tweedy browne insider + value,NYSE ARCA::COPY,primary_listing_missing_isin
 NYSE ARCA::CORB,CORB,NYSE ARCA,AB Core Bond ETF,ETF,,Fixed Income,United States,US,US00039J7569,ab core bond,US00039J7569,primary_listing
 NYSE ARCA::CORN,CORN,NYSE ARCA,Teucrium Corn Fund,ETF,,Commodity,,,,teucrium corn,NYSE ARCA::CORN,primary_listing_missing_isin
 NYSE ARCA::CORP,CORP,NYSE ARCA,PIMCO Investment Grade Corporate Bond Index Exchange-Traded Fund,ETF,,Fixed Income,United States,US,US72201R8170,pimco investment grade corporate bond exchange-traded,US72201R8170,primary_listing
@@ -35467,6 +35560,7 @@ NYSE ARCA::CRBN,CRBN,NYSE ARCA,iShares Low Carbon Optimized MSCI ACWI ETF,ETF,,E
 NYSE ARCA::CRCA,CRCA,NYSE ARCA,ProShares Ultra CRCL,ETF,,Leveraged/Inverse,United States,US,US74350P5439,ultra crcl,US74350P5439,primary_listing
 NYSE ARCA::CRCO,CRCO,NYSE ARCA,YieldMax CRCL Option Income Strategy ETF,ETF,,Alternative,United States,US,US88636W8661,yieldmax crcl option income strategy,US88636W8661,primary_listing
 NYSE ARCA::CRDT,CRDT,NYSE ARCA,Simplify Opportunistic Income ETF,ETF,,Fixed Income,United States,US,US97717X6931,simplify opportunistic income,US97717X6931,primary_listing
+NYSE ARCA::CRIB,CRIB,NYSE ARCA,Russell Investments Global Real Estate ETF,ETF,,Real Estate,United States,US,,russell investments global real estate,NYSE ARCA::CRIB,primary_listing_missing_isin
 NYSE ARCA::CRPT,CRPT,NYSE ARCA,First Trust SkyBridge Crypto Industry and Digital Economy ETF,ETF,,Alternative,United States,US,US33740F5402,skybridge crypto industry and digital economy|first skybridge crypto industry and digital economy,US33740F5402,primary_listing
 NYSE ARCA::CRSH,CRSH,NYSE ARCA,YieldMax Short TSLA Option Income Strategy ETF,ETF,,Other,United States,US,US88636X6094,yieldmax short tsla option income strategy,US88636X6094,primary_listing
 NYSE ARCA::CRTC,CRTC,NYSE ARCA,Xtrackers US National Critical Technologies ETF,ETF,,Equity,United States,US,US23306X8609,xtrackers us national critical technologies,US23306X8609,primary_listing
@@ -35479,6 +35573,7 @@ NYSE ARCA::CSIO,CSIO,NYSE ARCA,Cohen & Steers Infrastructure Opportunities Activ
 NYSE ARCA::CSMD,CSMD,NYSE ARCA,Congress SMid Growth ETF,ETF,,Equity,United States,US,US74316P6455,congress smid growth,US74316P6455,primary_listing
 NYSE ARCA::CSNR,CSNR,NYSE ARCA,Cohen & Steers Natural Resources Active ETF,ETF,,Equity,United States,US,US19249U3023,cohen & steers natural resources active|cohen and steers natural resources active,US19249U3023,primary_listing
 NYSE ARCA::CSPF,CSPF,NYSE ARCA,Cohen & Steers Preferred and Income Opportunities Active ETF,ETF,,Fixed Income,United States,US,US19249U2033,cohen & steers preferred and income opportunities active,US19249U2033,primary_listing
+NYSE ARCA::CSRA,CSRA,NYSE ARCA,Cohen & Steers Real Assets Active ETF,ETF,,Multi-Asset,United States,US,,cohen & steers real assets active,NYSE ARCA::CSRA,primary_listing_missing_isin
 NYSE ARCA::CSRE,CSRE,NYSE ARCA,Cohen & Steers Real Estate Active ETF,ETF,,Real Estate,United States,US,US19249U1043,cohen & steers real estate active|cohen and steers real estate active,US19249U1043,primary_listing
 NYSE ARCA::CSSD,CSSD,NYSE ARCA,Cohen & Steers Short Duration Preferred and Income Active ETF,ETF,,Fixed Income,United States,US,US19249U4013,cohen & steers short duration preferred and income active|cohen and steers short duration preferred and income active,US19249U4013,primary_listing
 NYSE ARCA::CTA,CTA,NYSE ARCA,Simplify Managed Futures Strategy ETF,ETF,,Equity,United States,US,US82889N6994,simplify managed futures strategy|simplify managed futures,US82889N6994,primary_listing
@@ -35486,6 +35581,7 @@ NYSE ARCA::CTAP,CTAP,NYSE ARCA,Simplify US Equity PLUS Managed Futures Strategy 
 NYSE ARCA::CTWO,CTWO,NYSE ARCA,COtwo Advisors Physical European Carbon Allowance Trust,ETF,,Commodity,United States,US,US2220671000,cotwo advisors physical european carbon allowance,US2220671000,primary_listing
 NYSE ARCA::CURE,CURE,NYSE ARCA,Direxion Daily Healthcare Bull 3X ETF,ETF,,Equity,United States,US,US25459Y8764,direxion healthcare bull 3x,US25459Y8764,primary_listing
 NYSE ARCA::CUT,CUT,NYSE ARCA,Invesco MSCI Global Timber ETF,ETF,,Equity,United States,US,US46138E5454,invesco msci global timber,US46138E5454,primary_listing
+NYSE ARCA::CVGD,CVGD,NYSE ARCA,CresAlta Global Dividend ETF,ETF,,Equity,United States,US,,cresalta global dividend,NYSE ARCA::CVGD,primary_listing_missing_isin
 NYSE ARCA::CVIE,CVIE,NYSE ARCA,Calvert International Responsible Index ETF,ETF,,Equity,United States,US,US61774R1068,calvert international responsible,US61774R1068,primary_listing
 NYSE ARCA::CVLC,CVLC,NYSE ARCA,Calvert US Large-Cap Core Responsible Index ETF,ETF,,Equity,United States,US,US61774R2058,calvert us large-cap core responsible,US61774R2058,primary_listing
 NYSE ARCA::CVMC,CVMC,NYSE ARCA,Calvert US Mid-Cap Core Responsible Index ETF,ETF,,Equity,United States,US,US61774R4039,calvert us mid-cap core responsible,US61774R4039,primary_listing
@@ -35493,6 +35589,7 @@ NYSE ARCA::CVNY,CVNY,NYSE ARCA,YieldMax CVNA Option Income Strategy ETF,ETF,,Alt
 NYSE ARCA::CVRD,CVRD,NYSE ARCA,Madison Covered Call ETF,ETF,,Alternative,United States,US,US5574414091,madison covered call,US5574414091,primary_listing
 NYSE ARCA::CVRT,CVRT,NYSE ARCA,Calamos Convertible Equity Alternative ETF,ETF,,Fixed Income,United States,US,US12811T3086,calamos convertible equity alternative,US12811T3086,primary_listing
 NYSE ARCA::CVSB,CVSB,NYSE ARCA,Calvert Ultra-Short Investment Grade ETF,ETF,,Other,United States,US,US61774R6018,calvert ultra-short investment grade,US61774R6018,primary_listing
+NYSE ARCA::CVSM,CVSM,NYSE ARCA,CresAlta Small and Mid-Cap ETF,ETF,,Equity,United States,US,,cresalta small and mid-cap,NYSE ARCA::CVSM,primary_listing_missing_isin
 NYSE ARCA::CVY,CVY,NYSE ARCA,Invesco Zacks Multi-Asset Income ETF,ETF,,Equity,United States,US,US46137Y5006,invesco zacks multi-asset income,US46137Y5006,primary_listing
 NYSE ARCA::CWB,CWB,NYSE ARCA,State Street SPDR Bloomberg Convertible Securities ETF,ETF,,Fixed Income,United States,US,US78464A3591,bloomberg convertible securities|spdr bloomberg convertible securities,US78464A3591,primary_listing
 NYSE ARCA::CWEB,CWEB,NYSE ARCA,Direxion Daily CSI China Internet Index Bull 2X ETF,ETF,,Equity,United States,US,US25460G1875,direxion csi china internet bull 2x,US25460G1875,primary_listing
@@ -35588,6 +35685,7 @@ NYSE ARCA::DIEM,DIEM,NYSE ARCA,Franklin Emerging Market Core Dividend Tilt Index
 NYSE ARCA::DIG,DIG,NYSE ARCA,ProShares Ultra Energy,ETF,,Equity,United States,US,US74347G7051,ultra energy|ultra oil & gas|proshares ultra energy,US74347G7051,primary_listing
 NYSE ARCA::DIM,DIM,NYSE ARCA,WisdomTree International MidCap Dividend Fund,ETF,,Equity,United States,US,US97717W7781,international midcap dividend,US97717W7781,primary_listing
 NYSE ARCA::DIPS,DIPS,NYSE ARCA,YieldMax Short NVDA Option Income Strategy ETF,ETF,,Other,United States,US,US88636X5005,yieldmax short nvda option income strategy,US88636X5005,primary_listing
+NYSE ARCA::DISK,DISK,NYSE ARCA,Tema Memory ETF,ETF,,Equity,United States,US,,tema memory,NYSE ARCA::DISK,primary_listing_missing_isin
 NYSE ARCA::DIV,DIV,NYSE ARCA,Global X SuperDividend U.S. ETF,ETF,,Equity,United States,US,US37950E2919,global x superdividend u.s.,US37950E2919,primary_listing
 NYSE ARCA::DIVA,DIVA,NYSE ARCA,AB Equity Income ETF,ETF,,,United States,US,,equity income,NYSE ARCA::DIVA,primary_listing_missing_isin
 NYSE ARCA::DIVE,DIVE,NYSE ARCA,Dana Concentrated Dividend ETF,ETF,,Equity,United States,US,US88634W2070,dana concentrated dividend,US88634W2070,primary_listing
@@ -35604,6 +35702,7 @@ NYSE ARCA::DJIA,DJIA,NYSE ARCA,Global X Dow 30 Covered Call ETF,ETF,,Alternative
 NYSE ARCA::DJP,DJP,NYSE ARCA,iPath Bloomberg Commodity Index Total Return ETN,ETF,,Commodity,United States,US,US06738C7781,ipath bloomberg commodity total return,US06738C7781,primary_listing
 NYSE ARCA::DLN,DLN,NYSE ARCA,WisdomTree U.S. LargeCap Dividend Fund,ETF,,Real Estate,United States,US,US97717W3079,u.s. largecap dividend,US97717W3079,primary_listing
 NYSE ARCA::DLS,DLS,NYSE ARCA,WisdomTree International SmallCap Dividend Fund,ETF,,Equity,United States,US,US97717W7609,international smallcap dividend,US97717W7609,primary_listing
+NYSE ARCA::DLUX,DLUX,NYSE ARCA,DoubleLine Ultrashort Income ETF,ETF,,Fixed Income,United States,US,,doubleline ultrashort income,NYSE ARCA::DLUX,primary_listing_missing_isin
 NYSE ARCA::DMBS,DMBS,NYSE ARCA,DoubleLine Mortgage ETF,ETF,,Fixed Income,United States,US,US25861R4020,mortgage|doubleline mortgage,US25861R4020,primary_listing
 NYSE ARCA::DMX,DMX,NYSE ARCA,DoubleLine Multi-Sector Income ETF,ETF,,Equity,United States,US,US25861R7098,doubleline multi-sector income,US25861R7098,primary_listing
 NYSE ARCA::DMXU,DMXU,NYSE ARCA,Xtrackers Bloomberg Developed Markets ex US Equity ETF,ETF,,Equity,United States,US,US2330512185,xtrackers bloomberg developed markets ex us equity|xtrackers msci eafe esg leaders equity,US2330512185,primary_listing
@@ -35883,6 +35982,7 @@ NYSE ARCA::FINA,FINA,NYSE ARCA,Fidelity MSCI North American Subset Index ETF,ETF
 NYSE ARCA::FINT,FINT,NYSE ARCA,Frontier Asset Total International Equity ETF,ETF,,Equity,United States,US,US00764Q5870,frontier asset total international equity,US00764Q5870,primary_listing
 NYSE ARCA::FISR,FISR,NYSE ARCA,State Street Fixed Income Sector Rotation ETF,ETF,,Fixed Income,United States,US,US78470P5070,ssga fixed income sector rotation|spdr ssga fixed income sector rotation,US78470P5070,primary_listing
 NYSE ARCA::FITE,FITE,NYSE ARCA,State Street SPDR S&P Kensho Future Security ETF,ETF,,Equity,United States,US,US78468R6716,s&p kensho future security|spdr s&p kensho future security,US78468R6716,primary_listing
+NYSE ARCA::FITZ,FITZ,NYSE ARCA,Fitz-Gerald Must Have Portfolio ETF,ETF,,Equity,United States,US,,fitz-gerald must have,NYSE ARCA::FITZ,primary_listing_missing_isin
 NYSE ARCA::FIVA,FIVA,NYSE ARCA,Fidelity International Value Factor ETF,ETF,,Equity,United States,US,US3160927170,fidelity international value factor,US3160927170,primary_listing
 NYSE ARCA::FIW,FIW,NYSE ARCA,First Trust Water ETF,ETF,,Equity,United States,US,US33733B1008,water,US33733B1008,primary_listing
 NYSE ARCA::FIXP,FIXP,NYSE ARCA,FolioBeyond Enhanced Fixed Income Premium ETF,ETF,,Fixed Income,United States,US,US8863641655,foliobeyond enhanced fixed income premium,US8863641655,primary_listing
@@ -36039,6 +36139,7 @@ NYSE ARCA::GCC,GCC,NYSE ARCA,WisdomTree Continuous Commodity Index Fund,ETF,,Com
 NYSE ARCA::GCLO,GCLO,NYSE ARCA,Guggenheim Investment Grade CLO ETF,ETF,,,United States,US,US40169J4572,guggenheim investment grade clo,US40169J4572,primary_listing
 NYSE ARCA::GCOR,GCOR,NYSE ARCA,Goldman Sachs Access U.S. Aggregate Bond ETF,ETF,,Equity,United States,US,US38149W1018,goldman sachs access u.s. aggregate bond,US38149W1018,primary_listing
 NYSE ARCA::GCPU,GCPU,NYSE ARCA,Grayscale AI Compute ETF,ETF,,Equity,United States,US,US38963H2067,grayscale ai compute,US38963H2067,primary_listing
+NYSE ARCA::GCSH,GCSH,NYSE ARCA,Guggenheim Ultra Short Income ETF,ETF,,Fixed Income,United States,US,,guggenheim ultra short income,NYSE ARCA::GCSH,primary_listing_missing_isin
 NYSE ARCA::GDLC,GDLC,NYSE ARCA,Grayscale CoinDesk Crypto 5 ETF,ETF,,Alternative,Cayman Islands,KY,KYG407051088,grayscale coindesk crypto 5,KYG407051088,primary_listing
 NYSE ARCA::GDOC,GDOC,NYSE ARCA,Goldman Sachs Future Health Care Equity ETF,ETF,,Equity,United States,US,US38149W7700,goldman sachs future health care equity,US38149W7700,primary_listing
 NYSE ARCA::GDOG,GDOG,NYSE ARCA,Grayscale Dogecoin Trust ETF,ETF,,Alternative,United States,US,US3899231035,grayscale dogecoin,US3899231035,primary_listing
@@ -36064,7 +36165,9 @@ NYSE ARCA::GICP,GICP,NYSE ARCA,Guggenheim Core Plus Bond ETF,ETF,,,United States
 NYSE ARCA::GIGB,GIGB,NYSE ARCA,Goldman Sachs Access Investment Grade Corporate Bond ETF,ETF,,Fixed Income,United States,US,US3814304792,goldman sachs access investment grade corporate bond,US3814304792,primary_listing
 NYSE ARCA::GIGL,GIGL,NYSE ARCA,Goldman Sachs Corporate Bond ETF,ETF,,Equity,United States,US,US38149W4657,goldman sachs corporate bond,US38149W4657,primary_listing
 NYSE ARCA::GII,GII,NYSE ARCA,State Street SPDR S&P Global Infrastructure ETF,ETF,,Equity,United States,US,US78463X8552,s&p global infrastructure|spdr s&p global infrastructure,US78463X8552,primary_listing
+NYSE ARCA::GINC,GINC,NYSE ARCA,Goldman Sachs Income ETF,ETF,,Fixed Income,United States,US,,goldman sachs income,NYSE ARCA::GINC,primary_listing_missing_isin
 NYSE ARCA::GINN,GINN,NYSE ARCA,Goldman Sachs Innovate Equity ETF,ETF,,Equity,United States,US,US38149W8203,goldman sachs innovate equity,US38149W8203,primary_listing
+NYSE ARCA::GISC,GISC,NYSE ARCA,Guggenheim Securitized Income ETF,ETF,,Fixed Income,United States,US,,guggenheim securitized income,NYSE ARCA::GISC,primary_listing_missing_isin
 NYSE ARCA::GK,GK,NYSE ARCA,AdvisorShares Gerber Kawasaki ETF,ETF,,Equity,United States,US,US00768Y3707,advisorshares gerber kawasaki,US00768Y3707,primary_listing
 NYSE ARCA::GLD,GLD,NYSE ARCA,SPDR Gold Shares,ETF,,Commodity,United States,US,US78463V1070,spdr gold shares|spdr gold trust,US78463V1070,primary_listing
 NYSE ARCA::GLDM,GLDM,NYSE ARCA,SPDR Gold Mini Shares,ETF,,Commodity,United States,US,US98149E3036,gold mini,US98149E3036,primary_listing
@@ -36080,6 +36183,7 @@ NYSE ARCA::GLTR,GLTR,NYSE ARCA,abrdn Physical Precious Metals Basket Shares ETF,
 NYSE ARCA::GMAC,GMAC,NYSE ARCA,Simplify Brookwood Global Macro ETF,ETF,,Alternative,United States,US,,simplify brookwood global macro,NYSE ARCA::GMAC,primary_listing_missing_isin
 NYSE ARCA::GMEY,GMEY,NYSE ARCA,Yieldmax Gme Option Income Strategy ETF,ETF,,Alternative,United States,US,US88636V4620,yieldmax gme option income strategy,US88636V4620,primary_listing
 NYSE ARCA::GMF,GMF,NYSE ARCA,State Street SPDR S&P Emerging Asia Pacific ETF,ETF,,Equity,United States,US,US78463X3017,s&p emerging asia pacific|spdr s&p emerging asia pacific,US78463X3017,primary_listing
+NYSE ARCA::GMIE,GMIE,NYSE ARCA,"GMO International Equity Fund, ETF Class",ETF,,Equity,United States,US,,gmo international equity class,NYSE ARCA::GMIE,primary_listing_missing_isin
 NYSE ARCA::GMIX,GMIX,NYSE ARCA,iShares Macro AlphaBeta Active ETF,ETF,,Multi-Asset,United States,US,US09290C5664,macro alphabeta active,US09290C5664,primary_listing
 NYSE ARCA::GMNY,GMNY,NYSE ARCA,Goldman Sachs Dynamic New York Municipal Income ETF,ETF,,Fixed Income,United States,US,US38149W5563,goldman sachs dynamic new york municipal income,US38149W5563,primary_listing
 NYSE ARCA::GMOC,GMOC,NYSE ARCA,GMO Ultra-Short Income ETF,ETF,,Fixed Income,United States,US,,gmo ultra-short income,NYSE ARCA::GMOC,primary_listing_missing_isin
@@ -36122,6 +36226,7 @@ NYSE ARCA::GSVF,GSVF,NYSE ARCA,GuideStone Funds Value Equity Index ETF,ETF,,,Uni
 NYSE ARCA::GSXF,GSXF,NYSE ARCA,GuideStone Funds International Equity Index ETF,ETF,,,United States,US,,guidestone funds international equity,NYSE ARCA::GSXF,primary_listing_missing_isin
 NYSE ARCA::GSY,GSY,NYSE ARCA,Invesco Ultra Short Duration ETF,ETF,,Equity,United States,US,US46090A8870,invesco ultra short duration,US46090A8870,primary_listing
 NYSE ARCA::GTEK,GTEK,NYSE ARCA,Goldman Sachs Future Tech Leaders Equity ETF,ETF,,Equity,United States,US,US38149W8120,goldman sachs future tech leaders equity,US38149W8120,primary_listing
+NYSE ARCA::GTND,GTND,NYSE ARCA,Goaltender ETF,ETF,,Multi-Asset,United States,US,,goaltender,NYSE ARCA::GTND,primary_listing_missing_isin
 NYSE ARCA::GTO,GTO,NYSE ARCA,Invesco Total Return Bond ETF,ETF,,Fixed Income,United States,US,US46090A8045,invesco total return bond,US46090A8045,primary_listing
 NYSE ARCA::GUMI,GUMI,NYSE ARCA,Goldman Sachs Ultra Short Municipal Income ETF,ETF,,Other,United States,US,US38149W5720,goldman sachs ultra short municipal income,US38149W5720,primary_listing
 NYSE ARCA::GUNR,GUNR,NYSE ARCA,Northern Trust Morningstar Global Upstream Natural Resources ETF,ETF,,Equity,United States,US,US33939L4077,morningstar global upstream natural resources|flexshares morningstar global upstream natural resources,US33939L4077,primary_listing
@@ -36185,6 +36290,7 @@ NYSE ARCA::HOLA,HOLA,NYSE ARCA,JPMorgan International Hedged Equity Laddered Ove
 NYSE ARCA::HOLD,HOLD,NYSE ARCA,Harbor Alpha Layering ETF,ETF,,Fixed Income,United States,US,US41151J6203,harbor alpha layering,US41151J6203,primary_listing
 NYSE ARCA::HOMZ,HOMZ,NYSE ARCA,Hoya Capital Housing ETF,ETF,,Real Estate,United States,US,US26922A2309,hoya capital housing|the hoya capital housing,US26922A2309,primary_listing
 NYSE ARCA::HOOY,HOOY,NYSE ARCA,YieldMax HOOD Option Income Strategy ETF,ETF,,Alternative,United States,US,,yieldmax hood option income strategy,NYSE ARCA::HOOY,primary_listing_missing_isin
+NYSE ARCA::HRSK,HRSK,NYSE ARCA,Toews Agility Shares Hedged Risk ETF,ETF,,Multi-Asset,United States,US,,toews agility risk,NYSE ARCA::HRSK,primary_listing_missing_isin
 NYSE ARCA::HSBH,HSBH,NYSE ARCA,HSBC Holdings plc ADRhedged,ETF,,Equity,United States,US,US74016W2052,hsbc holdings adrhedged,US74016W2052,primary_listing
 NYSE ARCA::HSCZ,HSCZ,NYSE ARCA,iShares Currency Hedged MSCI EAFE Small-Cap ETF,ETF,,Equity,United States,US,US46435G8399,currency msci eafe small-cap,US46435G8399,primary_listing
 NYSE ARCA::HSMV,HSMV,NYSE ARCA,First Trust Horizon Managed Volatility Small/Mid ETF,ETF,,Equity,United States,US,US33741Y1001,horizon managed volatility small/mid|first horizon managed volatility small/mid,US33741Y1001,primary_listing
@@ -36224,6 +36330,7 @@ NYSE ARCA::IAU,IAU,NYSE ARCA,iShares Gold Trust,ETF,,Equity,United States,US,US4
 NYSE ARCA::IAUG,IAUG,NYSE ARCA,Innovator International Developed Power Buffer ETF - August,ETF,,Alternative,United States,US,US45783Y1459,,US45783Y1459,primary_listing
 NYSE ARCA::IAUM,IAUM,NYSE ARCA,iShares Gold Trust Micro,ETF,,Commodity,United States,US,US46436F1030,gold micro,US46436F1030,primary_listing
 NYSE ARCA::IBCA,IBCA,NYSE ARCA,iShares iBonds Dec 2035 Term Corporate ETF,ETF,,Fixed Income,United States,US,US46438G3728,ibonds dec 2035 term corporate,US46438G3728,primary_listing
+NYSE ARCA::IBCB,IBCB,NYSE ARCA,iShares iBonds Dec 2036 Term Corporate ETF,ETF,,Fixed Income,United States,US,,,NYSE ARCA::IBCB,primary_listing_missing_isin
 NYSE ARCA::IBD,IBD,NYSE ARCA,Inspire Corporate Bond ETF,ETF,,Fixed Income,United States,US,US1416376036,inspire corporate bond impact|inspire corporate bond,US1416376036,primary_listing
 NYSE ARCA::IBDR,IBDR,NYSE ARCA,iShares iBonds Dec 2026 Term Corporate ETF,ETF,,Fixed Income,United States,US,US46435GAA04,ibonds dec 2026 term corporate,US46435GAA04,primary_listing
 NYSE ARCA::IBDS,IBDS,NYSE ARCA,iShares iBonds Dec 2027 Term Corporate ETF,ETF,,Fixed Income,United States,US,US46435UAA97,ibonds dec 2027 term corporate,US46435UAA97,primary_listing
@@ -36287,6 +36394,7 @@ NYSE ARCA::IHF,IHF,NYSE ARCA,iShares U.S. Healthcare Providers ETF,ETF,,Equity,U
 NYSE ARCA::IHI,IHI,NYSE ARCA,iShares U.S. Medical Devices ETF,ETF,,Equity,United States,US,US4642888105,u.s. medical devices,US4642888105,primary_listing
 NYSE ARCA::IHY,IHY,NYSE ARCA,VanEck International High Yield Bond ETF,ETF,,Fixed Income,United States,US,US92189F4458,vaneck international high yield bond,US92189F4458,primary_listing
 NYSE ARCA::IIGD,IIGD,NYSE ARCA,Invesco Investment Grade Defensive ETF,ETF,,Fixed Income,United States,US,US46139W5022,invesco investment grade defensive,US46139W5022,primary_listing
+NYSE ARCA::IINC,IINC,NYSE ARCA,Alki Consolidated Income ETF,ETF,,Equity,United States,US,,alki consolidated income,NYSE ARCA::IINC,primary_listing_missing_isin
 NYSE ARCA::IJAN,IJAN,NYSE ARCA,Innovator International Developed Power Buffer ETF - January,ETF,,Equity,United States,US,US45782C5242,,US45782C5242,primary_listing
 NYSE ARCA::IJH,IJH,NYSE ARCA,iShares Core S&P Mid-Cap ETF,ETF,,Equity,United States,US,US4642875078,core s&p mid-cap,US4642875078,primary_listing
 NYSE ARCA::IJJ,IJJ,NYSE ARCA,iShares S&P Mid-Cap 400 Value ETF,ETF,,Equity,United States,US,US4642877058,s&p mid-cap 400 value,US4642877058,primary_listing
@@ -36414,9 +36522,11 @@ NYSE ARCA::JA,JA,NYSE ARCA,Janus Henderson AA-A CLO ETF,ETF,,Fixed Income,United
 NYSE ARCA::JAAA,JAAA,NYSE ARCA,Janus Henderson AAA CLO ETF,ETF,,Fixed Income,United States,US,US47103U8457,janus henderson aaa clo,US47103U8457,primary_listing
 NYSE ARCA::JABS,JABS,NYSE ARCA,Janus Henderson Asset-Backed Securities ETF,ETF,,Fixed Income,United States,US,,janus henderson asset-backed securities,NYSE ARCA::JABS,primary_listing_missing_isin
 NYSE ARCA::JADE,JADE,NYSE ARCA,JPMorgan Active Developing Markets Equity ETF,ETF,,Equity,United States,US,US46654Q6908,jpmorgan active developing markets equity,US46654Q6908,primary_listing
+NYSE ARCA::JALL,JALL,NYSE ARCA,JPMorgan All Country Research Enhanced Equity ETF,ETF,,Equity,United States,US,,jpmorgan all country research enhanced equity,NYSE ARCA::JALL,primary_listing_missing_isin
 NYSE ARCA::JAVA,JAVA,NYSE ARCA,JPMorgan Active Value ETF,ETF,,Equity,United States,US,US46641Q1673,jpmorgan active value,US46641Q1673,primary_listing
 NYSE ARCA::JBAI,JBAI,NYSE ARCA,Bitwise Janus Henderson AI Infrastructure Credit ETF,ETF,,,United States,US,,bitwise janus henderson ai infrastructure credit,NYSE ARCA::JBAI,primary_listing_missing_isin
 NYSE ARCA::JBND,JBND,NYSE ARCA,JPMorgan Active Bond ETF,ETF,,Fixed Income,United States,US,US46654Q7161,jpmorgan active bond,US46654Q7161,primary_listing
+NYSE ARCA::JCAL,JCAL,NYSE ARCA,JPMorgan California Tax Free Bond ETF,ETF,,Fixed Income,United States,US,,jpmorgan california tax free bond,NYSE ARCA::JCAL,primary_listing_missing_isin
 NYSE ARCA::JCHI,JCHI,NYSE ARCA,JPMorgan Active China ETF,ETF,,Equity,United States,US,US46654Q8805,jpmorgan active china,US46654Q8805,primary_listing
 NYSE ARCA::JCPB,JCPB,NYSE ARCA,JPMorgan Core Plus Bond ETF,ETF,,Fixed Income,United States,US,US46641Q6706,jpmorgan core plus bond,US46641Q6706,primary_listing
 NYSE ARCA::JCPI,JCPI,NYSE ARCA,JPMorgan Inflation Managed Bond ETF,ETF,,Fixed Income,United States,US,US46654Q1040,jpmorgan inflation managed bond,US46654Q1040,primary_listing
@@ -36439,6 +36549,7 @@ NYSE ARCA::JHAC,JHAC,NYSE ARCA,John Hancock Fundamental All Cap Core ETF,ETF,,Eq
 NYSE ARCA::JHCB,JHCB,NYSE ARCA,John Hancock Corporate Bond ETF,ETF,,Fixed Income,United States,US,US47804J8181,john hancock corporate bond,US47804J8181,primary_listing
 NYSE ARCA::JHCP,JHCP,NYSE ARCA,John Hancock Core Plus Bond ETF,ETF,,Fixed Income,United States,US,US47804J6854,jhancock core plus bond|john hancock core plus bond,US47804J6854,primary_listing
 NYSE ARCA::JHCR,JHCR,NYSE ARCA,John Hancock Core Bond ETF,ETF,,Fixed Income,United States,US,,jhancock core bond|john hancock core bond,NYSE ARCA::JHCR,primary_listing_missing_isin
+NYSE ARCA::JHDG,JHDG,NYSE ARCA,John Hancock Hedged Equity ETF,ETF,,Alternative,United States,US,,john hancock equity,NYSE ARCA::JHDG,primary_listing_missing_isin
 NYSE ARCA::JHDV,JHDV,NYSE ARCA,John Hancock U.S. High Dividend ETF,ETF,,Equity,United States,US,US47804J7688,john hancock u.s. high dividend,US47804J7688,primary_listing
 NYSE ARCA::JHEM,JHEM,NYSE ARCA,John Hancock Multifactor Emerging Markets ETF,ETF,,Equity,United States,US,US47804J8348,john hancock multifactor emerging markets,US47804J8348,primary_listing
 NYSE ARCA::JHHY,JHHY,NYSE ARCA,John Hancock High Yield ETF,ETF,,Fixed Income,United States,US,US47804J7191,john hancock high yield,US47804J7191,primary_listing
@@ -36494,6 +36605,7 @@ NYSE ARCA::JQUA,JQUA,NYSE ARCA,JPMorgan U.S. Quality Factor ETF,ETF,,Equity,Unit
 NYSE ARCA::JSCP,JSCP,NYSE ARCA,JPMorgan Short Duration Core Plus ETF,ETF,,Fixed Income,United States,US,US46641Q2747,jpmorgan short duration core plus,US46641Q2747,primary_listing
 NYSE ARCA::JSI,JSI,NYSE ARCA,Janus Henderson Securitized Income ETF,ETF,,Fixed Income,United States,US,US47103U7467,janus henderson securitized income,US47103U7467,primary_listing
 NYSE ARCA::JSTC,JSTC,NYSE ARCA,Adasina Social Justice All Cap Global ETF,ETF,,Equity,United States,US,US8863648767,adasina social justice all cap global,US8863648767,primary_listing
+NYSE ARCA::JTNY,JTNY,NYSE ARCA,JPMorgan New York Tax Free Bond ETF,ETF,,Fixed Income,United States,US,,jpmorgan new york tax free bond,NYSE ARCA::JTNY,primary_listing_missing_isin
 NYSE ARCA::JULV,JULV,NYSE ARCA,VanEck U.S. Equity Buffer ETF - July,ETF,,,United States,US,US92189H5651,,US92189H5651,primary_listing
 NYSE ARCA::JUSA,JUSA,NYSE ARCA,JPMorgan U.S. Research Enhanced Large Cap ETF,ETF,,Equity,United States,US,US46654Q6171,jpmorgan u.s. research enhanced large cap,US46654Q6171,primary_listing
 NYSE ARCA::JUST,JUST,NYSE ARCA,Goldman Sachs JUST U.S. Large Cap Equity ETF,ETF,,Equity,United States,US,US3814303968,goldman sachs just u.s. large cap equity,US3814303968,primary_listing
@@ -36546,10 +36658,12 @@ NYSE ARCA::KURE,KURE,NYSE ARCA,KraneShares MSCI All China Health Care Index ETF,
 NYSE ARCA::KVLE,KVLE,NYSE ARCA,KraneShares Value Line Dynamic Dividend Equity Index ETF,ETF,,Equity,United States,US,US5007676456,kfa value line dynamic core equity|kraneshares value line dynamic dividend equity|kraneshares value line dynamic dividend equity index,US5007676456,primary_listing
 NYSE ARCA::KWEB,KWEB,NYSE ARCA,KraneShares CSI China Internet ETF,ETF,,Equity,United States,US,US5007673065,kraneshares csi china internet,US5007673065,primary_listing
 NYSE ARCA::KWH,KWH,NYSE ARCA,GMO Power Infrastructure ETF,ETF,,Equity,United States,US,US36275C1053,gmo power infrastructure,US36275C1053,primary_listing
+NYSE ARCA::KWIN,KWIN,NYSE ARCA,KraneShares Wahed Alternative Income Index ETF,ETF,,Equity,United States,US,,kraneshares wahed alternative income,NYSE ARCA::KWIN,primary_listing_missing_isin
 NYSE ARCA::KXI,KXI,NYSE ARCA,iShares Global Consumer Staples ETF,ETF,,Equity,United States,US,US4642887370,global consumer staples,US4642887370,primary_listing
 NYSE ARCA::LABD,LABD,NYSE ARCA,Direxion Daily S&P Biotech Bear 3X ETF,ETF,,Equity,United States,US,US25461H8530,direxion s&p biotech bear 3x,US25461H8530,primary_listing
 NYSE ARCA::LABU,LABU,NYSE ARCA,Direxion Daily S&P Biotech Bull 3X ETF,ETF,,Equity,United States,US,US25460G1206,direxion s&p biotech bull 3x,US25460G1206,primary_listing
 NYSE ARCA::LALT,LALT,NYSE ARCA,First Trust Multi-Strategy Alternative ETF,ETF,,Alternative,United States,US,US33740F4900,multi-strategy alternative|invesco multi-strategy alternative,US33740F4900,primary_listing
+NYSE ARCA::LAZR,LAZR,NYSE ARCA,Tema Photonics & Optical ETF,ETF,,Equity,United States,US,,tema photonics & optical,NYSE ARCA::LAZR,primary_listing_missing_isin
 NYSE ARCA::LBAY,LBAY,NYSE ARCA,Leatherback Long/Short Alternative Yield ETF,ETF,,Other,United States,US,US8863648502,leatherback long/short alternative yield,US8863648502,primary_listing
 NYSE ARCA::LCO,LCO,NYSE ARCA,LOGIQ Contrarian Opportunities ETF,ETF,,Equity,United States,US,US88636N5023,logiq contrarian opportunities,US88636N5023,primary_listing
 NYSE ARCA::LCR,LCR,NYSE ARCA,Leuthold Core ETF,ETF,,Equity,United States,US,US5272897894,leuthold core,US5272897894,primary_listing
@@ -36593,9 +36707,11 @@ NYSE ARCA::LRGF,LRGF,NYSE ARCA,iShares U.S. Equity Factor ETF,ETF,,Equity,United
 NYSE ARCA::LRGG,LRGG,NYSE ARCA,Nomura Focused Large Growth ETF,ETF,,Equity,United States,US,US5559274098,nomura focused large growth,US5559274098,primary_listing
 NYSE ARCA::LSAF,LSAF,NYSE ARCA,LeaderShares AlphaFactor US Core Equity ETF,ETF,,Equity,United States,US,US90214Q7741,leadershares alphafactor us core equity,US90214Q7741,primary_listing
 NYSE ARCA::LSAT,LSAT,NYSE ARCA,LeaderShares AlphaFactor Tactical Focused ETF,ETF,,Alternative,United States,US,US90214Q6917,leadershares alphafactor tactical focused,US90214Q6917,primary_listing
+NYSE ARCA::LSCP,LSCP,NYSE ARCA,Natixis Loomis Sayles Dynamic Core Plus ETF,ETF,,Fixed Income,United States,US,,natixis loomis sayles dynamic core plus,NYSE ARCA::LSCP,primary_listing_missing_isin
 NYSE ARCA::LSEQ,LSEQ,NYSE ARCA,Harbor Long-Short Equity ETF,ETF,,Other,United States,US,US41151J8282,harbor long-short equity,US41151J8282,primary_listing
 NYSE ARCA::LSGR,LSGR,NYSE ARCA,Natixis Loomis Sayles Focused Growth ETF,ETF,,Equity,United States,US,US63875W4069,natixis loomis sayles focused growth,US63875W4069,primary_listing
 NYSE ARCA::LST,LST,NYSE ARCA,Leuthold Select Industries ETF,ETF,,Equity,United States,US,US56167R7052,leuthold select industries,US56167R7052,primary_listing
+NYSE ARCA::LSTB,LSTB,NYSE ARCA,Natixis Loomis Sayles Total Return Bond ETF,ETF,,Fixed Income,United States,US,,natixis loomis sayles total return bond,NYSE ARCA::LSTB,primary_listing_missing_isin
 NYSE ARCA::LSVD,LSVD,NYSE ARCA,LSV Disciplined Value ETF,ETF,,Equity,United States,US,US0075W01555,lsv disciplined value,US0075W01555,primary_listing
 NYSE ARCA::LTAX,LTAX,NYSE ARCA,Nomura Tax-Free USA ETF,ETF,,Fixed Income,United States,US,,nomura tax-free usa,NYSE ARCA::LTAX,primary_listing_missing_isin
 NYSE ARCA::LTL,LTL,NYSE ARCA,ProShares Ultra Communication Services,ETF,,Other,United States,US,US74347R2638,ultra communication services|ultra telecommunications,US74347R2638,primary_listing
@@ -36618,6 +36734,7 @@ NYSE ARCA::MBSD,MBSD,NYSE ARCA,Northern Trust Disciplined Duration MBS ETF,ETF,,
 NYSE ARCA::MBSF,MBSF,NYSE ARCA,Regan Floating Rate MBS ETF,ETF,,Fixed Income,United States,US,US92046L3380,regan floating rate mbs,US92046L3380,primary_listing
 NYSE ARCA::MBSX,MBSX,NYSE ARCA,Regan Fixed Rate MBS ETF,ETF,,Fixed Income,United States,US,US00777X5207,regan fixed rate mbs,US00777X5207,primary_listing
 NYSE ARCA::MCH,MCH,NYSE ARCA,Matthews China Active ETF,ETF,,Equity,United States,US,US5771258341,matthews china active,US5771258341,primary_listing
+NYSE ARCA::MCVT,MCVT,NYSE ARCA,Miller Convertible Total Return ETF,ETF,,Fixed Income,United States,US,,miller convertible total return,NYSE ARCA::MCVT,primary_listing_missing_isin
 NYSE ARCA::MDAA,MDAA,NYSE ARCA,Myriad Dynamic Asset Allocation ETF,ETF,,Alternative,United States,US,US81752T3959,myriad dynamic asset allocation,US81752T3959,primary_listing
 NYSE ARCA::MDY,MDY,NYSE ARCA,State Street SPDR S&P MIDCAP 400 ETF Trust,ETF,,Equity,United States,US,US78467Y1073,s&p midcap 400|spdr s&p midcap 400 etf trust,US78467Y1073,primary_listing
 NYSE ARCA::MDYG,MDYG,NYSE ARCA,State Street SPDR S&P 400 Mid Cap Growth ETF,ETF,,Equity,United States,US,US78464A8210,s&p 400 mid cap growth|spdr s&p 400 mid cap growth,US78464A8210,primary_listing
@@ -36643,11 +36760,13 @@ NYSE ARCA::MGV,MGV,NYSE ARCA,Vanguard Morningstar Mega Cap Value ETF,ETF,,Equity
 NYSE ARCA::MHY,MHY,NYSE ARCA,Man Active High Yield ETF,ETF,,Fixed Income,United States,US,US56164V2043,man active high yield,US56164V2043,primary_listing
 NYSE ARCA::MIDE,MIDE,NYSE ARCA,Xtrackers S&P MidCap 400 Scored & Screened ETF,ETF,,Equity,United States,US,US2330511278,xtrackers s&p midcap 400 esg|xtrackers s&p midcap 400 scored & screened,US2330511278,primary_listing
 NYSE ARCA::MIDU,MIDU,NYSE ARCA,Direxion Daily Mid Cap Bull 3X ETF,ETF,,Equity,United States,US,US25459W7305,direxion mid cap bull 3x,US25459W7305,primary_listing
+NYSE ARCA::MIGO,MIGO,NYSE ARCA,MIG Core ETF,ETF,,Equity,United States,US,,mig core,NYSE ARCA::MIGO,primary_listing_missing_isin
 NYSE ARCA::MINO,MINO,NYSE ARCA,PIMCO Municipal Income Opportunities Active Exchange-Traded Fund,ETF,,Fixed Income,United States,US,US72201R6356,pimco municipal income opportunities active exchange-traded,US72201R6356,primary_listing
 NYSE ARCA::MINT,MINT,NYSE ARCA,PIMCO Enhanced Short Maturity Active Exchange-Traded Fund,ETF,,Equity,United States,US,US72201R8337,pimco enhanced short maturity active exchange-traded,US72201R8337,primary_listing
 NYSE ARCA::MINV,MINV,NYSE ARCA,Matthews Asia Innovators Active ETF,ETF,,Equity,United States,US,US5771258267,matthews asia innovators active,US5771258267,primary_listing
 NYSE ARCA::MINY,MINY,NYSE ARCA,YieldMax Strategic Metals & Mining Portfolio Option Income ETF,ETF,,Alternative,United States,US,US88636X2523,yieldmax strategic metals & mining option income,US88636X2523,primary_listing
 NYSE ARCA::MISL,MISL,NYSE ARCA,First Trust Indxx Aerospace & Defense ETF,ETF,,Equity,United States,US,US33733E8315,indxx aerospace & defense|first indxx aerospace & defense,US33733E8315,primary_listing
+NYSE ARCA::MIVL,MIVL,NYSE ARCA,MFS Active International Value ETF,ETF,,Equity,United States,US,,mfs active international value,NYSE ARCA::MIVL,primary_listing_missing_isin
 NYSE ARCA::MJ,MJ,NYSE ARCA,Amplify Alternative Harvest ETF,ETF,,Equity,United States,US,US0321084743,amplify alternative harvest,US0321084743,primary_listing
 NYSE ARCA::MJSC,MJSC,NYSE ARCA,MUFG Japan Small Cap Active ETF,ETF,,Equity,United States,US,US75526L7799,mufg japan small cap active,US75526L7799,primary_listing
 NYSE ARCA::MKOR,MKOR,NYSE ARCA,Matthews Korea Active ETF,ETF,,Equity,United States,US,US5771257848,matthews korea active,US5771257848,primary_listing
@@ -36681,12 +36800,14 @@ NYSE ARCA::MPIM,MPIM,NYSE ARCA,m+ Income Momentum Autocall ETF,ETF,,Equity,Unite
 NYSE ARCA::MRNX,MRNX,NYSE ARCA,Defiance Daily Target 2X Long MRNA ETF,ETF,,Other,United States,US,US88636X8157,defiance target 2x long mrna,US88636X8157,primary_listing
 NYSE ARCA::MRNY,MRNY,NYSE ARCA,YieldMax MRNA Option Income Strategy ETF,ETF,,Alternative,United States,US,US88634T4691,yieldmax mrna option income strategy,US88634T4691,primary_listing
 NYSE ARCA::MRSK,MRSK,NYSE ARCA,Toews Agility Shares Managed Risk ETF,ETF,,Equity,United States,US,US66538J7202,toews agility managed risk,US66538J7202,primary_listing
+NYSE ARCA::MSBT,MSBT,NYSE ARCA,Morgan Stanley Bitcoin Trust ETF,ETF,,Alternative,United States,US,,morgan stanley bitcoin,NYSE ARCA::MSBT,primary_listing_missing_isin
 NYSE ARCA::MSFO,MSFO,NYSE ARCA,YieldMax MSFT Option Income Strategy ETF,ETF,,Alternative,United States,US,US88634T4287,yieldmax msft option income strategy,US88634T4287,primary_listing
 NYSE ARCA::MSLC,MSLC,NYSE ARCA,Morgan Stanley Pathway Large Cap Equity ETF,ETF,,Equity,United States,US,US61769L8587,morgan stanley pathway large cap equity,US61769L8587,primary_listing
 NYSE ARCA::MSML,MSML,NYSE ARCA,iShares MSCI USA Small-Cap ETF,ETF,,Equity,United States,US,US4642885051,msci usa small-cap,US4642885051,primary_listing
 NYSE ARCA::MSOL,MSOL,NYSE ARCA,Morgan Stanley Solana Trust,ETF,,Alternative,United States,US,US61780V1098,morgan stanley solana,US61780V1098,primary_listing
 NYSE ARCA::MSOS,MSOS,NYSE ARCA,AdvisorShares Pure US Cannabis ETF,ETF,,Equity,United States,US,US00768Y4531,advisorshares pure us cannabis,US00768Y4531,primary_listing
 NYSE ARCA::MSOX,MSOX,NYSE ARCA,AdvisorShares MSOS Daily Leveraged ETF,ETF,,Other,United States,US,US00768Y3137,advisorshares msos 2x|advisorshares msos leveraged|advisorshares msos daily leveraged,US00768Y3137,primary_listing
+NYSE ARCA::MSSE,MSSE,NYSE ARCA,Morgan Stanley Ethereum Trust ETF,ETF,,Alternative,United States,US,,morgan stanley ethereum,NYSE ARCA::MSSE,primary_listing_missing_isin
 NYSE ARCA::MSSM,MSSM,NYSE ARCA,Morgan Stanley Pathway Small-Mid Cap Equity ETF,ETF,,Equity,United States,US,US61769L8413,morgan stanley pathway small-mid cap equity,US61769L8413,primary_listing
 NYSE ARCA::MSTI,MSTI,NYSE ARCA,Madison Short Term Strategic Income ETF,ETF,,Fixed Income,United States,US,US5574412012,madison short term strategic income,US5574412012,primary_listing
 NYSE ARCA::MSTY,MSTY,NYSE ARCA,YieldMax MSTR Option Income Strategy ETF,ETF,,Alternative,United States,US,US88636X7324,yieldmax mstr option income strategy,US88636X7324,primary_listing
@@ -36706,6 +36827,7 @@ NYSE ARCA::MUNI,MUNI,NYSE ARCA,PIMCO Intermediate Municipal Bond Active Exchange
 NYSE ARCA::MUNJ,MUNJ,NYSE ARCA,Northern Trust 2031 Tax-Exempt Distributing Ladder ETF,ETF,,Fixed Income,United States,US,US66516K4004,northern 2031 tax-exempt distributing ladder,US66516K4004,primary_listing
 NYSE ARCA::MUNX,MUNX,NYSE ARCA,AMG GW&K Muni Income ETF,ETF,,Fixed Income,United States,US,,amg gw&k muni income,NYSE ARCA::MUNX,primary_listing_missing_isin
 NYSE ARCA::MUST,MUST,NYSE ARCA,Columbia Multi-Sector Municipal Income ETF,ETF,,Fixed Income,United States,US,US19761L6074,columbia multi-sector municipal income,US19761L6074,primary_listing
+NYSE ARCA::MUZ,MUZ,NYSE ARCA,Defiance Daily Target 2X Short MU ETF,ETF,,Equity,United States,US,,defiance target 2x short mu,NYSE ARCA::MUZ,primary_listing_missing_isin
 NYSE ARCA::MVPL,MVPL,NYSE ARCA,Miller Value Partners Leverage ETF,ETF,,Equity,United States,US,US00777X5538,miller value ptnrs leverage|miller value partners leverage,US00777X5538,primary_listing
 NYSE ARCA::MVRL,MVRL,NYSE ARCA,ETRACS Monthly Pay 1.5X Leveraged Mortgage REIT ETN,ETF,,Other,United States,US,US90269A3445,etracs monthly pay 1.5x leveraged mortgage reit,US90269A3445,primary_listing
 NYSE ARCA::MVV,MVV,NYSE ARCA,ProShares Ultra MidCap400,ETF,,Equity,United States,US,US74347R4048,ultra midcap400,US74347R4048,primary_listing
@@ -36715,6 +36837,7 @@ NYSE ARCA::MZZ,MZZ,NYSE ARCA,ProShares UltraShort MidCap400,ETF,,Equity,United S
 NYSE ARCA::NACP,NACP,NYSE ARCA,Impact Shares NAACP Minority Empowerment ETF,ETF,,Equity,United States,US,US45259A2096,impact naacp minority empowerment,US45259A2096,primary_listing
 NYSE ARCA::NAIL,NAIL,NYSE ARCA,Direxion Daily Homebuilders & Supplies Bull 3X ETF,ETF,,Equity,United States,US,US25490K5965,direxion homebuilders & supplies bull 3x,US25490K5965,primary_listing
 NYSE ARCA::NANR,NANR,NYSE ARCA,State Street SPDR S&P North American Natural Resources ETF,ETF,,Equity,United States,US,US78463X1524,s&p north american natural resources|spdr s&p north american natural resources,US78463X1524,primary_listing
+NYSE ARCA::NASA,NASA,NYSE ARCA,Tema Space Innovators ETF,ETF,,Equity,United States,US,,tema space innovators,NYSE ARCA::NASA,primary_listing_missing_isin
 NYSE ARCA::NBCE,NBCE,NYSE ARCA,Neuberger China Equity ETF,ETF,,Equity,United States,US,US64135A5074,neuberger china equity,US64135A5074,primary_listing
 NYSE ARCA::NBCM,NBCM,NYSE ARCA,Neuberger Commodity Strategy ETF,ETF,,Commodity,United States,US,US64135A4085,neuberger berman commodity strategy|neuberger commodity strategy,US64135A4085,primary_listing
 NYSE ARCA::NBCR,NBCR,NYSE ARCA,Neuberger Core Equity ETF,ETF,,Equity,United States,US,US64135A8615,neuberger core equity,US64135A8615,primary_listing
@@ -36740,6 +36863,7 @@ NYSE ARCA::NFLY,NFLY,NYSE ARCA,YieldMax NFLX Option Income Strategy ETF,ETF,,Alt
 NYSE ARCA::NFRA,NFRA,NYSE ARCA,Northern Trust STOXX Global Broad Infrastructure ETF,ETF,,Equity,United States,US,US33939L7955,stoxx global broad infrastructure|flexshares stoxx global broad infrastructure,US33939L7955,primary_listing
 NYSE ARCA::NHYB,NHYB,NYSE ARCA,Nuveen High Yield Corporate Bond ETF,ETF,,Fixed Income,United States,US,US67092P6806,nuveen high yield corporate bond,US67092P6806,primary_listing
 NYSE ARCA::NHYM,NHYM,NYSE ARCA,Nuveen High Yield Municipal Income ETF,ETF,,Fixed Income,United States,US,US67092P7226,nuveen high yield municipal income,US67092P7226,primary_listing
+NYSE ARCA::NISM,NISM,NYSE ARCA,NYLIM International Small-Mid Cap Equity ETF,ETF,,Equity,United States,US,,nylim international small-mid cap equity,NYSE ARCA::NISM,primary_listing_missing_isin
 NYSE ARCA::NITE,NITE,NYSE ARCA,The Nightview ETF,ETF,,Equity,United States,US,US14064D4850,the nightview|nightview,US14064D4850,primary_listing
 NYSE ARCA::NJNK,NJNK,NYSE ARCA,Columbia U.S. High Yield ETF,ETF,,Fixed Income,United States,US,US19761L8393,columbia u.s. high yield,US19761L8393,primary_listing
 NYSE ARCA::NJPN,NJPN,NYSE ARCA,Nomura Japan Equity ETF,ETF,,Equity,United States,US,,nomura japan equity,NYSE ARCA::NJPN,primary_listing_missing_isin
@@ -36764,6 +36888,7 @@ NYSE ARCA::NTSI,NTSI,NYSE ARCA,WisdomTree International Efficient Core Fund,ETF,
 NYSE ARCA::NTSX,NTSX,NYSE ARCA,WisdomTree U.S. Efficient Core Fund,ETF,,Equity,United States,US,US97717Y7904,u.s. efficient core,US97717Y7904,primary_listing
 NYSE ARCA::NUAG,NUAG,NYSE ARCA,Nuveen Enhanced Yield U.S. Aggregate Bond ETF,ETF,,Equity,United States,US,US67092P1021,nushares enhanced yield us aggregate bond|nuveen enhanced yield u.s. aggregate bond,US67092P1021,primary_listing
 NYSE ARCA::NUBD,NUBD,NYSE ARCA,Nuveen ESG U.S. Aggregate Bond ETF,ETF,,Fixed Income,United States,US,US67092P8703,nuveen esg u.s. aggregate bond,US67092P8703,primary_listing
+NYSE ARCA::NUDG,NUDG,NYSE ARCA,Nuveen Dividend Growth Fund ETF,ETF,,Equity,United States,US,,nuveen dividend growth,NYSE ARCA::NUDG,primary_listing_missing_isin
 NYSE ARCA::NUGO,NUGO,NYSE ARCA,Nuveen Growth Opportunities ETF,ETF,,Equity,United States,US,US67092P7978,nuveen growth opportunities,US67092P7978,primary_listing
 NYSE ARCA::NUGT,NUGT,NYSE ARCA,Direxion Daily Gold Miners Index Bull 2X ETF,ETF,,Equity,United States,US,US25460G7815,direxion gold miners bull 2x,US25460G7815,primary_listing
 NYSE ARCA::NUHY,NUHY,NYSE ARCA,Nuveen ESG High Yield Corporate Bond ETF,ETF,,Fixed Income,United States,US,US67092P8547,nuveen esg high yield corporate bond,US67092P8547,primary_listing
@@ -36780,6 +36905,7 @@ NYSE ARCA::NXTE,NXTE,NYSE ARCA,AXS Green Alpha ETF,ETF,,Equity,United States,US,
 NYSE ARCA::NXUS,NXUS,NYSE ARCA,Nuveen International Aggregate Bond ETF,ETF,,Fixed Income,United States,US,US67092P6723,nuveen international aggregate bond,US67092P6723,primary_listing
 NYSE ARCA::NYF,NYF,NYSE ARCA,iShares New York Muni Bond ETF,ETF,,Fixed Income,United States,US,US4642883239,new york muni bond,US4642883239,primary_listing
 NYSE ARCA::NYM,NYM,NYSE ARCA,AB New York Intermediate Municipal ETF,ETF,,Fixed Income,United States,US,US00039J7643,new york intermediate municipal,US00039J7643,primary_listing
+NYSE ARCA::NYSX,NYSX,NYSE ARCA,Global X NYSE 100 ETF,ETF,,Equity,United States,US,,,NYSE ARCA::NYSX,primary_listing_missing_isin
 NYSE ARCA::OACP,OACP,NYSE ARCA,OneAscent Core Plus Bond ETF,ETF,,Fixed Income,United States,US,US90470L5194,oneascent core plus bond,US90470L5194,primary_listing
 NYSE ARCA::OAEM,OAEM,NYSE ARCA,OneAscent Emerging Markets ETF,ETF,,Equity,United States,US,US90470L4692,oneascent emerging markets,US90470L4692,primary_listing
 NYSE ARCA::OAIM,OAIM,NYSE ARCA,OneAscent International Equity ETF,ETF,,Equity,United States,US,US90470L4445,oneascent international equity,US90470L4445,primary_listing
@@ -36833,6 +36959,7 @@ NYSE ARCA::PBE,PBE,NYSE ARCA,Invesco Biotechnology & Genome ETF,ETF,,Equity,Unit
 NYSE ARCA::PBJ,PBJ,NYSE ARCA,Invesco Food & Beverage ETF,ETF,,Equity,United States,US,US46137V7534,invesco dynamic food & beverage|invesco food & beverage,US46137V7534,primary_listing
 NYSE ARCA::PBOT,PBOT,NYSE ARCA,Pictet AI & Automation ETF,ETF,,Equity,United States,US,US9009347041,pictet ai & automation,US9009347041,primary_listing
 NYSE ARCA::PBW,PBW,NYSE ARCA,Invesco WilderHill Clean Energy ETF,ETF,,Equity,United States,US,US46137V1347,invesco wilderhill clean energy,US46137V1347,primary_listing
+NYSE ARCA::PCEB,PCEB,NYSE ARCA,Polen Euro High Yield Bond ETF,ETF,,Fixed Income,United States,US,,polen euro high yield bond,NYSE ARCA::PCEB,primary_listing_missing_isin
 NYSE ARCA::PCEF,PCEF,NYSE ARCA,Invesco CEF Income Composite ETF,ETF,,Equity,United States,US,US46138E4044,invesco cef income composite,US46138E4044,primary_listing
 NYSE ARCA::PCEM,PCEM,NYSE ARCA,Litman Gregory Funds Trust,ETF,,Equity,United States,US,,litman gregory funds,NYSE ARCA::PCEM,primary_listing_missing_isin
 NYSE ARCA::PCFI,PCFI,NYSE ARCA,Polen Floating Rate Income ETF,ETF,,Fixed Income,United States,US,US36087T4296,polen floating rate income,US36087T4296,primary_listing
@@ -36882,6 +37009,7 @@ NYSE ARCA::PLTM,PLTM,NYSE ARCA,GraniteShares Platinum Trust,ETF,,Commodity,Unite
 NYSE ARCA::PLTY,PLTY,NYSE ARCA,YieldMax PLTR Option Income Strategy ETF,ETF,,Alternative,United States,US,,yieldmax pltr option income strategy,NYSE ARCA::PLTY,primary_listing_missing_isin
 NYSE ARCA::PMIO,PMIO,NYSE ARCA,PGIM Municipal Income Opportunities ETF,ETF,,Fixed Income,United States,US,US69344A7761,pgim municipal income opportunities,US69344A7761,primary_listing
 NYSE ARCA::PMTL,PMTL,NYSE ARCA,First Trust Indxx Quality Precious Metals Miners ETF,ETF,,Equity,United States,US,US33734X6893,indxx quality precious metals miners,US33734X6893,primary_listing
+NYSE ARCA::POMG,POMG,NYSE ARCA,PRIMECAP Odyssey Discovery ETF,ETF,,Equity,United States,US,,primecap odyssey discovery,NYSE ARCA::POMG,primary_listing_missing_isin
 NYSE ARCA::POW,POW,NYSE ARCA,VistaShares Electrification Supercycle ETF,ETF,,Equity,United States,US,US45259A8374,vistashares electrification supercycle,US45259A8374,primary_listing
 NYSE ARCA::POWA,POWA,NYSE ARCA,Invesco Bloomberg Pricing Power ETF,ETF,,Equity,United States,US,US46138J7752,invesco bloomberg pricing power,US46138J7752,primary_listing
 NYSE ARCA::POWR,POWR,NYSE ARCA,iShares U.S. Power Infrastructure ETF,ETF,,Equity,United States,US,US4642863439,u.s. power infrastructure|us power infrastructure,US4642863439,primary_listing
@@ -36899,6 +37027,7 @@ NYSE ARCA::PRFD,PRFD,NYSE ARCA,PIMCO Preferred And Capital Securities Active Exc
 NYSE ARCA::PRIV,PRIV,NYSE ARCA,State Street IG Public & Private Credit ETF,ETF,,Fixed Income,United States,US,US78470P6227,state street ig public & private credit,US78470P6227,primary_listing
 NYSE ARCA::PRSD,PRSD,NYSE ARCA,State Street Short Duration IG Public & Private Credit ETF,ETF,,Other,United States,US,US78470P5807,state street short duration ig public & private credit|state street short duration ig public and private credit,US78470P5807,primary_listing
 NYSE ARCA::PRXG,PRXG,NYSE ARCA,Praxis Impact Large Cap Growth ETF,ETF,,Equity,United States,US,US74006E7360,praxis impact large cap growth,US74006E7360,primary_listing
+NYSE ARCA::PRXI,PRXI,NYSE ARCA,Praxis Impact International ETF,ETF,,Equity,United States,US,,praxis impact international,NYSE ARCA::PRXI,primary_listing_missing_isin
 NYSE ARCA::PRXV,PRXV,NYSE ARCA,Praxis Impact Large Cap Value ETF,ETF,,Equity,United States,US,US74006E7444,praxis impact large cap value,US74006E7444,primary_listing
 NYSE ARCA::PSI,PSI,NYSE ARCA,Invesco Semiconductors ETF,ETF,,Equity,United States,US,US46137V6478,invesco dynamic semiconductors|invesco semiconductors,US46137V6478,primary_listing
 NYSE ARCA::PSIL,PSIL,NYSE ARCA,AdvisorShares Psychedelics ETF,ETF,,Equity,United States,US,US00768Y3624,advisorshares psychedelics,US00768Y3624,primary_listing
@@ -36930,6 +37059,8 @@ NYSE ARCA::PYLD,PYLD,NYSE ARCA,PIMCO Multisector Bond Active Exchange-Traded Fun
 NYSE ARCA::PYPU,PYPU,NYSE ARCA,Direxion Daily PYPL Bull 2X ETF,ETF,,Equity,United States,US,US25461H6146,direxion pypl bull 2x,US25461H6146,primary_listing
 NYSE ARCA::PYPY,PYPY,NYSE ARCA,Yieldmax PYPL Option Income Strategy ETF,ETF,,Alternative,United States,US,US88634T4519,yieldmax pypl option income strategy,US88634T4519,primary_listing
 NYSE ARCA::PZA,PZA,NYSE ARCA,Invesco National AMT-Free Municipal Bond ETF,ETF,,Fixed Income,United States,US,US46138E5371,invesco national amt-free municipal bond,US46138E5371,primary_listing
+NYSE ARCA::PZIV,PZIV,NYSE ARCA,Pzena International Value ETF,ETF,,Equity,United States,US,,pzena international value,NYSE ARCA::PZIV,primary_listing_missing_isin
+NYSE ARCA::PZLV,PZLV,NYSE ARCA,Pzena U.S. Large Cap Value ETF,ETF,,Equity,United States,US,,pzena u.s. large cap value,NYSE ARCA::PZLV,primary_listing_missing_isin
 NYSE ARCA::PZT,PZT,NYSE ARCA,Invesco New York AMT-Free Municipal Bond ETF,ETF,,Fixed Income,United States,US,US46138E5298,invesco new york amt-free municipal bond,US46138E5298,primary_listing
 NYSE ARCA::QAI,QAI,NYSE ARCA,NYLIM Hedge Multi-Strategy Tracker ETF,ETF,,Equity,United States,US,US45409B1070,iq hedge multi-strategy tracker|nylim hedge multi-strategy tracker,US45409B1070,primary_listing
 NYSE ARCA::QARP,QARP,NYSE ARCA,Xtrackers Russell 1000 US Quality at a Reasonable Price ETF,ETF,,Equity,United States,US,US2330512425,xtrackers russell 1000 us quality at a reasonable price,US2330512425,primary_listing
@@ -37024,6 +37155,7 @@ NYSE ARCA::RJMI,RJMI,NYSE ARCA,RJ Eagle Municipal Income ETF,ETF,,Fixed Income,U
 NYSE ARCA::RJVI,RJVI,NYSE ARCA,RJ Eagle Vertical Income ETF,ETF,,Alternative,United States,US,US14214M2787,rj eagle vertical income,US14214M2787,primary_listing
 NYSE ARCA::RLY,RLY,NYSE ARCA,State Street Multi-Asset Real Return ETF,ETF,,Fixed Income,United States,US,US78467V1035,ssga multi-asset real return|spdr ssga multi-asset real return,US78467V1035,primary_listing
 NYSE ARCA::RMCA,RMCA,NYSE ARCA,Rockefeller California Municipal Bond ETF,ETF,,Fixed Income,United States,US,US45259A8606,rockefeller california municipal bond,US45259A8606,primary_listing
+NYSE ARCA::RMHY,RMHY,NYSE ARCA,Global X Adaptive Risk Managed Yield ETF,ETF,,Fixed Income,United States,US,,adaptive risk managed yield,NYSE ARCA::RMHY,primary_listing_missing_isin
 NYSE ARCA::RMNY,RMNY,NYSE ARCA,Rockefeller New York Municipal Bond ETF,ETF,,Fixed Income,United States,US,US45259A8523,rockefeller new york municipal bond,US45259A8523,primary_listing
 NYSE ARCA::RMOP,RMOP,NYSE ARCA,Rockefeller Opportunistic Municipal Bond ETF,ETF,,Fixed Income,United States,US,US45259A8788,rockefeller opportunistic municipal bond,US45259A8788,primary_listing
 NYSE ARCA::RMRC,RMRC,NYSE ARCA,ARMOR Core Risk-Managed ETF,ETF,,Alternative,United States,US,US30151E4677,armor core risk-managed,US30151E4677,primary_listing
@@ -37120,6 +37252,7 @@ NYSE ARCA::SCHV,SCHV,NYSE ARCA,Schwab U.S. Large-Cap Value ETF,ETF,,Equity,Unite
 NYSE ARCA::SCHX,SCHX,NYSE ARCA,Schwab U.S. Large-Cap ETF,ETF,,Equity,United States,US,US8085242019,schwab u.s. large-cap,US8085242019,primary_listing
 NYSE ARCA::SCHY,SCHY,NYSE ARCA,Schwab International Dividend Equity ETF,ETF,,Equity,United States,US,US8085246721,schwab international dividend equity,US8085246721,primary_listing
 NYSE ARCA::SCHZ,SCHZ,NYSE ARCA,Schwab U.S. Aggregate Bond ETF,ETF,,Fixed Income,United States,US,US8085248396,schwab u.s. aggregate bond,US8085248396,primary_listing
+NYSE ARCA::SCIN,SCIN,NYSE ARCA,Schwab International Bond ETF,ETF,,Fixed Income,United States,US,,schwab international bond,NYSE ARCA::SCIN,primary_listing_missing_isin
 NYSE ARCA::SCIO,SCIO,NYSE ARCA,First Trust Structured Credit Income Opportunities ETF,ETF,,Fixed Income,United States,US,US33738D7701,structured credit income opportunities|first structured credit income opportunities,US33738D7701,primary_listing
 NYSE ARCA::SCJ,SCJ,NYSE ARCA,iShares MSCI Japan Small-Cap ETF,ETF,,Equity,United States,US,US4642865822,msci japan small-cap,US4642865822,primary_listing
 NYSE ARCA::SCMB,SCMB,NYSE ARCA,Schwab Municipal Bond ETF,ETF,,Fixed Income,United States,US,US8085246499,schwab municipal bond,US8085246499,primary_listing
@@ -37232,7 +37365,9 @@ NYSE ARCA::SOXS,SOXS,NYSE ARCA,Direxion Daily Semiconductor Bear 3X ETF,ETF,,Equ
 NYSE ARCA::SOXY,SOXY,NYSE ARCA,YieldMax Target 12 Semiconductor Option Income ETF,ETF,,Alternative,United States,US,US88636R8189,yieldmax target 12 semiconductor option income,US88636R8189,primary_listing
 NYSE ARCA::SOYB,SOYB,NYSE ARCA,Teucrium Soybean,ETF,,Equity,United States,US,US88166A6073,teucrium soybean,US88166A6073,primary_listing
 NYSE ARCA::SPAB,SPAB,NYSE ARCA,State Street SPDR Portfolio Aggregate Bond Index ETF,ETF,,Fixed Income,United States,US,US78464A6495,spdr portfolio aggregate bond,US78464A6495,primary_listing
+NYSE ARCA::SPAX,SPAX,NYSE ARCA,T-REX 2X Long SPCX Daily Target ETF,ETF,,Equity,United States,US,,t-rex 2x long spcx target,NYSE ARCA::SPAX,primary_listing_missing_isin
 NYSE ARCA::SPBO,SPBO,NYSE ARCA,State Street SPDR Portfolio Corporate Bond Index ETF,ETF,,Fixed Income,United States,US,US78464A1447,spdr portfolio corporate bond,US78464A1447,primary_listing
+NYSE ARCA::SPCF,SPCF,NYSE ARCA,ProShares Ultra SpaceX ETF,ETF,,Equity,United States,US,,ultra spacex,NYSE ARCA::SPCF,primary_listing_missing_isin
 NYSE ARCA::SPD,SPD,NYSE ARCA,Simplify US Equity PLUS Downside Convexity ETF,ETF,,Equity,United States,US,US82889N2027,simplify us equity plus downside convexity,US82889N2027,primary_listing
 NYSE ARCA::SPDG,SPDG,NYSE ARCA,State Street SPDR Portfolio S&P Sector Neutral Dividend ETF,ETF,,Equity,United States,US,US78468R4653,state street spdr s&p sector neutral dividend,US78468R4653,primary_listing
 NYSE ARCA::SPDN,SPDN,NYSE ARCA,Direxion Daily S&P 500 Bear 1X ETF,ETF,,Equity,United States,US,US25460E8690,direxion s&p 500 bear 1x,US25460E8690,primary_listing
@@ -37367,6 +37502,7 @@ NYSE ARCA::TEQI,TEQI,NYSE ARCA,T. Rowe Price Equity Income ETF,ETF,,Equity,Unite
 NYSE ARCA::TEXU,TEXU,NYSE ARCA,Direxion Daily Energy Top 5 Bull 2X ETF,ETF,,Equity,United States,US,US25461H2004,direxion energy top 5 bull 2x,US25461H2004,primary_listing
 NYSE ARCA::TFFI,TFFI,NYSE ARCA,Chesapeake Trend-Following Fixed Income ETF,ETF,,Fixed Income,United States,US,US88636X4842,chesapeake trend-following fixed income,US88636X4842,primary_listing
 NYSE ARCA::TFI,TFI,NYSE ARCA,State Street SPDR Nuveen ICE Municipal Bond ETF,ETF,,Fixed Income,United States,US,US78468R7219,state street spdr nuveen ice municipal bond|nuveen bloomberg municipal bond,US78468R7219,primary_listing
+NYSE ARCA::TFIX,TFIX,NYSE ARCA,T. Rowe Price Capital Appreciation Fixed Income ETF,ETF,,Fixed Income,United States,US,,t. rowe price capital appreciation fixed income,NYSE ARCA::TFIX,primary_listing_missing_isin
 NYSE ARCA::TFLO,TFLO,NYSE ARCA,iShares Treasury Floating Rate Bond ETF,ETF,,Fixed Income,United States,US,US46434V8607,treasury floating rate bond,US46434V8607,primary_listing
 NYSE ARCA::TFLR,TFLR,NYSE ARCA,T. Rowe Price Floating Rate ETF,ETF,,Fixed Income,United States,US,US87283Q8832,t. rowe price floating rate,US87283Q8832,primary_listing
 NYSE ARCA::TFPN,TFPN,NYSE ARCA,Blueprint Chesapeake Multi-Asset Trend ETF,ETF,,Alternative,United States,US,US88636J8734,blueprint chesapeake multi-asset trend,US88636J8734,primary_listing
@@ -37377,6 +37513,7 @@ NYSE ARCA::TGRW,TGRW,NYSE ARCA,T. Rowe Price Growth Stock ETF,ETF,,Equity,United
 NYSE ARCA::THD,THD,NYSE ARCA,iShares MSCI Thailand ETF,ETF,,Equity,United States,US,US4642866242,msci thailand,US4642866242,primary_listing
 NYSE ARCA::THEQ,THEQ,NYSE ARCA,T. Rowe Price Hedged Equity ETF,ETF,,Equity,United States,US,US87283Q7768,t. rowe price equity,US87283Q7768,primary_listing
 NYSE ARCA::THNQ,THNQ,NYSE ARCA,Robo Global Artificial Intelligence ETF,ETF,,Equity,United States,US,US3015057314,robo global artificial intelligence,US3015057314,primary_listing
+NYSE ARCA::THOR,THOR,NYSE ARCA,Thornburg Premium Income Builder ETF,ETF,,Alternative,United States,US,,thornburg premium income builder,NYSE ARCA::THOR,primary_listing_missing_isin
 NYSE ARCA::THRO,THRO,NYSE ARCA,iShares U.S. Thematic Rotation Active ETF,ETF,,Equity,United States,US,US09290C8064,u.s. thematic rotation active,US09290C8064,primary_listing
 NYSE ARCA::THTA,THTA,NYSE ARCA,SoFi Enhanced Yield ETF,ETF,,Equity,United States,US,US8863642802,sofi enhanced yield,US8863642802,primary_listing
 NYSE ARCA::THY,THY,NYSE ARCA,Toews Agility Shares Dynamic Tactical Income ETF,ETF,,Fixed Income,United States,US,US66538J7384,toews agility dynamic tactical income,US66538J7384,primary_listing
@@ -37422,12 +37559,16 @@ NYSE ARCA::TOTL,TOTL,NYSE ARCA,State Street DoubleLine Total Return Tactical ETF
 NYSE ARCA::TOTR,TOTR,NYSE ARCA,T. Rowe Price Total Return ETF,ETF,,Fixed Income,United States,US,US87283Q8006,t. rowe price total return,US87283Q8006,primary_listing
 NYSE ARCA::TOUS,TOUS,NYSE ARCA,T. Rowe Price International Equity ETF,ETF,,Equity,United States,US,US87283Q8345,t. rowe price international equity,US87283Q8345,primary_listing
 NYSE ARCA::TOV,TOV,NYSE ARCA,JLens 500 Jewish Advocacy U.S. ETF,ETF,,Equity,United States,US,US02072Q8463,jlens 500 jewish advocacy us,US02072Q8463,primary_listing
+NYSE ARCA::TPFC,TPFC,NYSE ARCA,Timothy Plan Free Cash Flow ETF,ETF,,Equity,United States,US,,timothy plan free cash flow,NYSE ARCA::TPFC,primary_listing_missing_isin
+NYSE ARCA::TPFG,TPFG,NYSE ARCA,Timothy Plan Free Cash Flow Growth ETF,ETF,,Equity,United States,US,,timothy plan free cash flow growth,NYSE ARCA::TPFG,primary_listing_missing_isin
+NYSE ARCA::TPFI,TPFI,NYSE ARCA,Timothy Plan Fixed Income ETF,ETF,,Fixed Income,United States,US,,timothy plan fixed income,NYSE ARCA::TPFI,primary_listing_missing_isin
 NYSE ARCA::TPHD,TPHD,NYSE ARCA,Timothy Plan High Dividend Stock ETF,ETF,,Equity,United States,US,US8874323269,timothy plan high dividend stock,US8874323269,primary_listing
 NYSE ARCA::TPIF,TPIF,NYSE ARCA,Timothy Plan International ETF,ETF,,Equity,United States,US,US8874323343,timothy plan international,US8874323343,primary_listing
 NYSE ARCA::TPLC,TPLC,NYSE ARCA,Timothy Plan US Large/Mid Cap Core ETF,ETF,,Equity,United States,US,US8874323590,timothy plan us large/mid cap core,US8874323590,primary_listing
 NYSE ARCA::TPOR,TPOR,NYSE ARCA,Direxion Daily Transportation Bull 3X ETF,ETF,,Equity,United States,US,US25460E6793,direxion transportation bull 3x,US25460E6793,primary_listing
 NYSE ARCA::TPRY,TPRY,NYSE ARCA,VistaShares Target 15 TEPRTantrum Contrarian Distribution ETF,ETF,,Alternative,United States,US,US45259A1759,vistashares target 15 teprtantrum contrarian distribution,US45259A1759,primary_listing
 NYSE ARCA::TPSC,TPSC,NYSE ARCA,Timothy Plan US Small Cap Core ETF,ETF,,Equity,United States,US,US8874323426,timothy plan us small cap core,US8874323426,primary_listing
+NYSE ARCA::TPUT,TPUT,NYSE ARCA,T. Rowe Price Capital Appreciation Market Opportunities ETF,ETF,,Equity,United States,US,,t. rowe price capital appreciation market opportunities,NYSE ARCA::TPUT,primary_listing_missing_isin
 NYSE ARCA::TRFK,TRFK,NYSE ARCA,Pacer Data and Digital Revolution ETF,ETF,,Equity,United States,US,US69374H3865,pacer data and digital revolution,US69374H3865,primary_listing
 NYSE ARCA::TRFM,TRFM,NYSE ARCA,AAM Transformers ETF,ETF,,Equity,United States,US,US26922B6838,aam transformers,US26922B6838,primary_listing
 NYSE ARCA::TRLL,TRLL,NYSE ARCA,Direxion Trillions ETF,ETF,,Equity,United States,US,US25461J8595,direxion trillions,US25461J8595,primary_listing
@@ -37528,6 +37669,7 @@ NYSE ARCA::UYG,UYG,NYSE ARCA,ProShares Ultra Financials,ETF,,Other,United States
 NYSE ARCA::UYM,UYM,NYSE ARCA,ProShares Ultra Materials,ETF,,Other,United States,US,US74347R7769,ultra basic materials|ultra materials|proshares ultra materials,US74347R7769,primary_listing
 NYSE ARCA::VABS,VABS,NYSE ARCA,Virtus Newfleet ABS/MBS ETF,ETF,,Fixed Income,United States,US,US92790A6038,virtus newfleet abs/mbs,US92790A6038,primary_listing
 NYSE ARCA::VAIC,VAIC,NYSE ARCA,VegaShares US Equity Autocallable Conservative Income ETF,ETF,,Alternative,United States,US,US92255C6075,vegashares us equity autocallable conservative income,US92255C6075,primary_listing
+NYSE ARCA::VAIE,VAIE,NYSE ARCA,VegaShares US Equity Autocallable Income ETF,ETF,,Alternative,United States,US,,vegashares us equity autocallable income,NYSE ARCA::VAIE,primary_listing_missing_isin
 NYSE ARCA::VALQ,VALQ,NYSE ARCA,American Century U.S. Quality Value ETF,ETF,,Equity,United States,US,US0250722081,american century stoxx u.s. quality value|american century u.s. quality value,US0250722081,primary_listing
 NYSE ARCA::VAW,VAW,NYSE ARCA,Vanguard Materials ETF,ETF,,Equity,United States,US,US92204A8018,vanguard materials,US92204A8018,primary_listing
 NYSE ARCA::VB,VB,NYSE ARCA,Vanguard Morningstar Small-Cap ETF,ETF,,Equity,United States,US,US9229087518,vanguard small-cap,US9229087518,primary_listing
@@ -37740,6 +37882,7 @@ NYSE ARCA::YANT,YANT,NYSE ARCA,YieldMax ANT Option Income Strategy ETF,ETF,,,Uni
 NYSE ARCA::YASX,YASX,NYSE ARCA,Yorkville America Space Index ETF,ETF,,,United States,US,,yorkville america space,NYSE ARCA::YASX,primary_listing_missing_isin
 NYSE ARCA::YBIT,YBIT,NYSE ARCA,YieldMax Bitcoin Option Income Strategy ETF,ETF,,Alternative,United States,US,US88636X1046,yieldmax bitcoin option income strategy,US88636X1046,primary_listing
 NYSE ARCA::YCL,YCL,NYSE ARCA,ProShares Ultra Yen,ETF,,Other,United States,US,US74347W2706,ultra yen,US74347W2706,primary_listing
+NYSE ARCA::YCLO,YCLO,NYSE ARCA,Franklin BSP CLO ETF,ETF,,Fixed Income,United States,US,,franklin bsp clo,NYSE ARCA::YCLO,primary_listing_missing_isin
 NYSE ARCA::YCS,YCS,NYSE ARCA,ProShares UltraShort Yen,ETF,,Other,United States,US,US74347W5691,ultrashort yen,US74347W5691,primary_listing
 NYSE ARCA::YEAR,YEAR,NYSE ARCA,AB Ultra Short Income ETF,ETF,,Other,United States,US,US00039J1034,ultra short income,US00039J1034,primary_listing
 NYSE ARCA::YFFI,YFFI,NYSE ARCA,Indexperts Yield Focused Fixed Income ETF,ETF,,Fixed Income,United States,US,US84858T7494,indexperts yield focused fixed income,US84858T7494,primary_listing
@@ -38199,6 +38342,7 @@ NYSE::BILL,BILL,NYSE,Bill Com Holdings Inc,Stock,Information Technology,,United 
 NYSE::BIO,BIO,NYSE,Bio-Rad Laboratories Inc,Stock,Health Care,,United States,US,US0905722072,bio-rad,US0905722072,primary_listing
 NYSE::BIO.B,BIO.B,NYSE,"Bio-Rad Laboratories, Inc. Class B  Common Stock",Stock,Health Care,,United States,US,US0905721082,,US0905721082,primary_listing
 NYSE::BIRK,BIRK,NYSE,Birkenstock Holding plc,Stock,Consumer Discretionary,,Jersey,JE,JE00BS44BN30,birkenstock holding|birkenstock,JE00BS44BN30,primary_listing
+NYSE::BITW,BITW,NYSE,Bitwise 10 Crypto Index ETF,ETF,,Alternative,United States,US,,bitwise 10 crypto,NYSE::BITW,primary_listing_missing_isin
 NYSE::BJ,BJ,NYSE,BJs Wholesale Club Holdings Inc,Stock,Consumer Staples,,United States,US,US05550J1016,bjs wholesale club holdings|bjs wholesale club,US05550J1016,primary_listing
 NYSE::BKD,BKD,NYSE,Brookdale Senior Living Inc,Stock,Health Care,,United States,US,US1124631045,brookdale senior living|brookdale senior,US1124631045,primary_listing
 NYSE::BKE,BKE,NYSE,Buckle Inc,Stock,Consumer Discretionary,,United States,US,US1184401065,buckle,US1184401065,primary_listing
@@ -55865,6 +56009,7 @@ TSX::ACO,ACO,TSX,Atco Ltd.,Stock,Utilities,,Canada,CA,CA0467894006,,CA0467894006
 TSX::ACQ,ACQ,TSX,AutoCanada Inc.,Stock,Consumer Discretionary,,Canada,CA,CA05277B2093,autocanada,CA05277B2093,primary_listing
 TSX::ACX,ACX,TSX,ACT Energy Technologies Ltd.,Stock,Energy,,Canada,CA,CA14916J1021,act energy technologies,CA14916J1021,primary_listing
 TSX::ADCO,ADCO,TSX,Adcore Inc.,Stock,Information Technology,,Canada,CA,CA00654B1040,adcore,CA00654B1040,primary_listing
+TSX::ADIV,ADIV,TSX,Arrow EC Equity Advantage Alternative Fund,ETF,,Alternative,Canada,CA,,arrow ec equity advantage alternative,TSX::ADIV,primary_listing_missing_isin
 TSX::ADN,ADN,TSX,Acadian Timber Corp.,Stock,Materials,,Canada,CA,CA0042721005,acadian timber,CA0042721005,primary_listing
 TSX::ADW-A,ADW-A,TSX,Andrew Peller Limited,Stock,Consumer Staples,,Canada,CA,CA03444Q1000,,CA03444Q1000,primary_listing
 TSX::ADW-B,ADW-B,TSX,Andrew Peller Limited,Stock,Consumer Staples,,Canada,CA,CA03444Q2099,,CA03444Q2099,primary_listing
@@ -55876,6 +56021,7 @@ TSX::AFN,AFN,TSX,AG Growth International Inc.,Stock,Industrials,,Canada,CA,CA001
 TSX::AG,AG,TSX,First Majestic Silver Corp,Stock,Materials,,Canada,CA,CA32076V1031,first majestic silver,CA32076V1031,primary_listing
 TSX::AGCC,AGCC,TSX,Global X Silver Covered Call ETF,ETF,,Alternative,Canada,CA,CA3799611056,silver covered call,CA3799611056,primary_listing
 TSX::AGF,AGF,TSX,AGF Management Limited,Stock,Financials,,Canada,CA,CA0010921058,agf management,CA0010921058,primary_listing
+TSX::AGG,AGG,TSX,Evolve Canadian Aggregate Bond Enhanced Yield Fund,ETF,,Fixed Income,Canada,CA,,evolve canadian aggregate bond enhanced yield,TSX::AGG,primary_listing_missing_isin
 TSX::AGGX,AGGX,TSX,Global X Canadian Universe Bond Index ETF,ETF,,Fixed Income,Canada,CA,CA37967D1042,,CA37967D1042,primary_listing
 TSX::AGI,AGI,TSX,Alamos Gold Inc,Stock,Materials,,Canada,CA,CA0115321089,alamos gold,CA0115321089,primary_listing
 TSX::AGSL,AGSL,TSX,AGF Global Select Fund,ETF,,Equity,Canada,CA,CA00792X1096,agf global select,CA00792X1096,primary_listing
@@ -55997,6 +56143,7 @@ TSX::BOND.B,BOND.B,TSX,Evolve Enhanced Yield Bond Fund,ETF,,Fixed Income,Canada,
 TSX::BOND.U,BOND.U,TSX,Evolve Enhanced Yield Bond Fund,ETF,,Fixed Income,Canada,CA,CA30053G3052,,CA30053G3052,primary_listing
 TSX::BOS,BOS,TSX,AirBoss of America Corp.,Stock,Materials,,Canada,CA,CA00927V2003,airboss of america,CA00927V2003,primary_listing
 TSX::BOTZ,BOTZ,TSX,Global X Robotics & Artificial Intelligence Index ETF,ETF,,Equity,Canada,CA,CA37893B1076,,CA37893B1076,primary_listing
+TSX::BOTZ.U,BOTZ.U,TSX,Global X Robotics & Artificial Intelligence Index ETF,ETF,,Equity,Canada,CA,,,TSX::BOTZ.U,primary_listing_missing_isin
 TSX::BPF,BPF,TSX,Boston Pizza Royalties Income Fund,Stock,,,Canada,CA,CA1010841015,boston pizza royalties income fund|boston pizza royalties income,CA1010841015,primary_listing
 TSX::BPO,BPO,TSX,Brookfield Office Properties Inc.,Stock,Real Estate,,Canada,CA,,brookfield office properties,TSX::BPO,primary_listing_missing_isin
 TSX::BPRF,BPRF,TSX,Brompton Flaherty & Crumrine Investment Grade Preferred ETF,ETF,,Fixed Income,Canada,CA,CA11221N1096,brompton flaherty & crumrine investment grade preferred,CA11221N1096,primary_listing
@@ -56075,7 +56222,8 @@ TSX::CBO,CBO,TSX,iShares 1-5 Year Laddered Corporate Bond Index ETF,ETF,,Fixed I
 TSX::CBUG,CBUG,TSX,CI Digital Security Index ETF,ETF,,Equity,Canada,CA,CA12567L1031,ci digital security,CA12567L1031,primary_listing
 TSX::CCA,CCA,TSX,Cogeco Communications Inc.,Stock,Communication Services,,Canada,CA,CA19239C1068,cogeco communications,CA19239C1068,primary_listing
 TSX::CCAD,CCAD,TSX,CIBC Premium Cash Management ETF,ETF,,Money Market,Canada,CA,CA12555S1020,,CA12555S1020,primary_listing
-TSX::CCAF.U,CCAF.U,TSX,CI Forge First Conservative Alternative Fund,ETF,,Alternative,Canada,CA,,ci forge first conservative alternative,TSX::CCAF.U,primary_listing_missing_isin
+TSX::CCAF,CCAF,TSX,CI Forge First Conservative Alternative Fund,ETF,,Alternative,Canada,CA,,,TSX::CCAF,primary_listing_missing_isin
+TSX::CCAF.U,CCAF.U,TSX,CI Forge First Conservative Alternative Fund,ETF,,Alternative,Canada,CA,,,TSX::CCAF.U,primary_listing_missing_isin
 TSX::CCBD,CCBD,TSX,CI U.S. Aggregate Bond Covered Call ETF,ETF,,Fixed Income,Canada,CA,CA17166G1081,ci u.s. aggregate bond covered call,CA17166G1081,primary_listing
 TSX::CCBI,CCBI,TSX,CIBC Canadian Bond Index ETF,ETF,,Fixed Income,Canada,CA,CA12550Q1019,cibc canadian bond,CA12550Q1019,primary_listing
 TSX::CCCB,CCCB,TSX,CIBC Canadian Banks Covered Call ETF,ETF,,Alternative,Canada,CA,CA13609D1096,cibc canadian banks covered call,CA13609D1096,primary_listing
@@ -56117,6 +56265,7 @@ TSX::CEU,CEU,TSX,CES Energy Solutions Corp,Stock,Energy,,Canada,CA,CA15713J1049,
 TSX::CEW,CEW,TSX,iShares Equal Weight Banc & Lifeco Common Class,ETF,,Equity,Canada,CA,CA46433J1084,equal weight banc & lifeco common class|equal weight banc,CA46433J1084,primary_listing
 TSX::CF,CF,TSX,Canaccord Genuity Group Inc,Stock,Financials,,Canada,CA,CA1348011091,canaccord genuity group,CA1348011091,primary_listing
 TSX::CFF,CFF,TSX,Conifex Timber Inc.,Stock,Materials,,Canada,CA,CA2073241044,conifex timber,CA2073241044,primary_listing
+TSX::CFIN,CFIN,TSX,Evolve Canadian Financials Yield Fund,ETF,,Equity,Canada,CA,,evolve canadian financials yield,TSX::CFIN,primary_listing_missing_isin
 TSX::CFLX,CFLX,TSX,CIBC Flexible Yield ETF (CAD-Hedged),ETF,,Fixed Income,Canada,CA,CA12546R1064,cibc flexible yield,CA12546R1064,primary_listing
 TSX::CFOD,CFOD,TSX,BetaPro S&P/TSX Capped Financials -2x Daily Bear ETF,ETF,,Equity,Canada,CA,CA08660X4084,betapro s&p/tsx capped financials -2x bear,CA08660X4084,primary_listing
 TSX::CFOU,CFOU,TSX,BetaPro S&P/TSX Capped Financials 2x Daily Bull ETF,ETF,,Other,Canada,CA,CA08660V1058,betapro s&p/tsx capped financials 2x bull,CA08660V1058,primary_listing
@@ -56130,7 +56279,8 @@ TSX::CGDI,CGDI,TSX,CI Global Dividend Private Pool,ETF,,Equity,Canada,CA,CA12575
 TSX::CGDV,CGDV,TSX,CI Global Minimum Downside Volatility Index ETF (Hedged Common Units),ETF,,Volatility,Canada,CA,CA12569N1078,ci global minimum downside volatility common units,CA12569N1078,primary_listing
 TSX::CGDV.B,CGDV.B,TSX,CI Global Minimum Downside Volatility Index Fund,ETF,,Equity,Canada,CA,CA12569N2068,ci global minimum downside volatility,CA12569N2068,primary_listing
 TSX::CGG,CGG,TSX,China Gold International Resources Corp. Ltd.,Stock,Materials,,Canada,CA,CA16890P1036,china gold international resources,CA16890P1036,primary_listing
-TSX::CGHY.U,CGHY.U,TSX,CI High Yield Bond Private Pool,ETF,,Fixed Income,Canada,CA,CA12568N2077,ci high yield bond private pool,CA12568N2077,primary_listing
+TSX::CGHY,CGHY,TSX,CI High Yield Bond Private Pool,ETF,,Fixed Income,Canada,CA,,,TSX::CGHY,primary_listing_missing_isin
+TSX::CGHY.U,CGHY.U,TSX,CI High Yield Bond Private Pool,ETF,,Fixed Income,Canada,CA,CA12568N2077,,CA12568N2077,primary_listing
 TSX::CGIN,CGIN,TSX,CI Global Investment Grade ETF,ETF,,Fixed Income,Canada,CA,CA12568W1086,ci global investment grade,CA12568W1086,primary_listing
 TSX::CGL,CGL,TSX,iShares Gold Bullion ETF (CAD-Hedged),ETF,,Commodity,Canada,CA,CA46432D2014,,CA46432D2014,primary_listing
 TSX::CGL.C,CGL.C,TSX,iShares Gold Bullion ETF,ETF,,Commodity,Canada,CA,CA46432D1024,,CA46432D1024,primary_listing
@@ -56230,7 +56380,10 @@ TSX::CONY,CONY,TSX,Harvest Coinbase High Income Shares ETF,ETF,,Alternative,Cana
 TSX::COP-U,COP-U,TSX,Sprott Physical Copper Trust,Stock,Materials,,Canada,CA,CA85210C1005,sprott physical copper trust,CA85210C1005,primary_listing
 TSX::COPR,COPR,TSX,Coppernico Metals Inc.,Stock,Materials,,Canada,CA,CA2176611077,coppernico metals,CA2176611077,primary_listing
 TSX::COPX,COPX,TSX,Global X Copper Miners Index ETF,ETF,,Equity,Canada,CA,CA37962M1095,,CA37962M1095,primary_listing
+TSX::COPX.U,COPX.U,TSX,Global X Copper Miners Index ETF,ETF,,Equity,Canada,CA,,,TSX::COPX.U,primary_listing_missing_isin
+TSX::CORB,CORB,TSX,Manulife Corporate Bond Fund,ETF,,Fixed Income,Canada,CA,,manulife corporate bond,TSX::CORB,primary_listing_missing_isin
 TSX::CORE,CORE,TSX,PIMCO Canadian Core Bond Fund,ETF,,Equity,Canada,CA,CA72203Q1063,pimco canadian core bond,CA72203Q1063,primary_listing
+TSX::CORP,CORP,TSX,Mulvihill Corporate Bond Fund,ETF,,Fixed Income,Canada,CA,,mulvihill corporate bond,TSX::CORP,primary_listing_missing_isin
 TSX::COSY,COSY,TSX,Harvest Costco Enhanced High Income Shares ETF,ETF,,Equity,Canada,CA,CA4179141086,harvest costco enhanced high income,CA4179141086,primary_listing
 TSX::COW,COW,TSX,iShares Global Agriculture Index ETF,ETF,,Commodity,Canada,CA,CA46433W1095,global agriculture common class,CA46433W1095,primary_listing
 TSX::CPCC,CPCC,TSX,Global X Copper Producer Equity Covered Call ETF,ETF,,Alternative,Canada,CA,CA37966C1077,copper producer equity covered call,CA37966C1077,primary_listing
@@ -56242,7 +56395,8 @@ TSX::CPX,CPX,TSX,Capital Power Corporation,Stock,Utilities,,Canada,CA,CA14042M10
 TSX::CQHI,CQHI,TSX,Ninepoint Canadian Natural Resources HighShares ETF,ETF,,Alternative,Canada,CA,CA6539444050,ninepoint canadian natural resources highshares,CA6539444050,primary_listing
 TSX::CRCY,CRCY,TSX,Harvest Circle Enhanced High Income Shares ETF,ETF,,Alternative,Canada,CA,CA41757K1049,harvest circle enhanced high income,CA41757K1049,primary_listing
 TSX::CRDL,CRDL,TSX,Cardiol Therapeutics Inc Class A,Stock,Health Care,,Canada,CA,CA14161Y2006,cardiol therapeutics|cardiol,CA14161Y2006,primary_listing
-TSX::CRED.U,CRED.U,TSX,CI Alternative Investment Grade Credit Fund,ETF,,Fixed Income,Canada,CA,CA17164R2054,ci alternative investment grade credit,CA17164R2054,primary_listing
+TSX::CRED,CRED,TSX,CI Alternative Investment Grade Credit Fund,ETF,,Alternative,Canada,CA,,,TSX::CRED,primary_listing_missing_isin
+TSX::CRED.U,CRED.U,TSX,CI Alternative Investment Grade Credit Fund,ETF,,Fixed Income,Canada,CA,CA17164R2054,,CA17164R2054,primary_listing
 TSX::CRHI,CRHI,TSX,Ninepoint CNR HighShares ETF,ETF,,Alternative,Canada,CA,CA6539445040,ninepoint cnr highshares,CA6539445040,primary_listing
 TSX::CROC,CROC,TSX,Purpose Credit Opportunities Class,ETF,,Fixed Income,Canada,CA,CA74643X1050,purpose credit opportunities class,CA74643X1050,primary_listing
 TSX::CRON,CRON,TSX,Cronos Group Inc,Stock,Health Care,,Canada,CA,CA22717L1013,cronos group,CA22717L1013,primary_listing
@@ -56254,6 +56408,7 @@ TSX::CSAV,CSAV,TSX,CI High Interest Savings ETF,ETF,,Money Market,Canada,CA,CA12
 TSX::CSBI,CSBI,TSX,CIBC Canadian Short-Term Bond Index ETF,ETF,,Fixed Income,Canada,CA,CA12569M1095,cibc canadian short-term bond,CA12569M1095,primary_listing
 TSX::CSCI,CSCI,TSX,COSCIENS Biopharma Inc.,Stock,Health Care,,Canada,CA,CA22112H2000,cosciens biopharma,CA22112H2000,primary_listing
 TSX::CSHI,CSHI,TSX,Ninepoint Constellation Software HighShares ETF,ETF,,Alternative,Canada,CA,CA6539448358,ninepoint constellation software highshares,CA6539448358,primary_listing
+TSX::CSMD,CSMD,TSX,CI U.S. Small/Mid Cap Equity Private Pool,ETF,,Equity,Canada,CA,,ci u.s. small/mid cap equity private pool,TSX::CSMD,primary_listing_missing_isin
 TSX::CSU,CSU,TSX,Constellation Software Inc.,Stock,Information Technology,,Canada,CA,CA21037X1006,constellation software,CA21037X1006,primary_listing
 TSX::CSUC,CSUC,TSX,Ninepoint Constellation Software CoreShares ETF,ETF,,Equity,Canada,CA,CA6539448432,ninepoint constellation software coreshares,CA6539448432,primary_listing
 TSX::CSUU,CSUU,TSX,SavvyLong (2X) Constellation Software ETF,ETF,,Other,Canada,CA,CA54315B5734,savvylong 2x constellation software,CA54315B5734,primary_listing
@@ -56348,6 +56503,7 @@ TSX::DND,DND,TSX,Dye & Durham Limited,Stock,Information Technology,,Canada,CA,CA
 TSX::DNG,DNG,TSX,Dynacor Gold Mines Inc.,Stock,Materials,,Canada,CA,CA26779X1015,dynacor gold mines,CA26779X1015,primary_listing
 TSX::DNTL,DNTL,TSX,dentalcorp Holdings Ltd.,Stock,Health Care,,Canada,CA,CA24874B1085,dentalcorp holdings,CA24874B1085,primary_listing
 TSX::DOL,DOL,TSX,Dollarama Inc,Stock,Consumer Discretionary,,Canada,CA,CA25675T1075,dollarama,CA25675T1075,primary_listing
+TSX::DPAY,DPAY,TSX,Dynamic Premium Yield PLUS Fund,ETF,,Alternative,Canada,CA,,,TSX::DPAY,primary_listing_missing_isin
 TSX::DPAY.U,DPAY.U,TSX,Dynamic Premium Yield PLUS Fund,ETF,,Equity,Canada,CA,CA26800A3029,,CA26800A3029,primary_listing
 TSX::DPAY.V,DPAY.V,TSX,Dynamic Premium Yield PLUS Fund,ETF,,Equity,Canada,CA,CA26800A2039,,CA26800A2039,primary_listing
 TSX::DPM,DPM,TSX,DPM Metals Inc.,Stock,Materials,,,,,dpm metals|dundee precious metals,TSX::DPM,primary_listing_missing_isin
@@ -56522,6 +56678,7 @@ TSX::FCR,FCR,TSX,First Capital Real Estate Investment Trust,Stock,Real Estate,,C
 TSX::FCRC,FCRC,TSX,Franklin Canadian Core Equity Fund,ETF,,Equity,Canada,CA,CA35251T2074,franklin canadian core equity,CA35251T2074,primary_listing
 TSX::FCRI,FCRI,TSX,Franklin International Core Equity Fund,ETF,,Equity,Canada,CA,CA35360M2004,franklin international core equity,CA35360M2004,primary_listing
 TSX::FCRR,FCRR,TSX,Fidelity U.S. Dividend for Rising Rates ETF,ETF,,Equity,Canada,CA,CA31644M1086,fidelity u.s. dividend for rising rates,CA31644M1086,primary_listing
+TSX::FCRU,FCRU,TSX,Franklin U.S. Core Equity Fund,ETF,,Equity,Canada,CA,,franklin u.s. core equity,TSX::FCRU,primary_listing_missing_isin
 TSX::FCSI,FCSI,TSX,Franklin ClearBridge International Growth Fund,ETF,,Equity,Canada,CA,CA35253P1045,franklin clearbridge international growth,CA35253P1045,primary_listing
 TSX::FCUB,FCUB,TSX,Fidelity Core U.S. Bond ETF,ETF,,Fixed Income,Canada,CA,CA3159451051,fidelity core u.s. bond,CA3159451051,primary_listing
 TSX::FCUD,FCUD,TSX,Fidelity U.S. High Dividend ETF,ETF,,Equity,Canada,CA,CA31645M1077,fidelity u.s. high dividend,CA31645M1077,primary_listing
@@ -56546,8 +56703,10 @@ TSX::FGEB,FGEB,TSX,Fidelity Global Equity+ Balanced Fund,ETF,,Equity,Canada,CA,C
 TSX::FGEP,FGEP,TSX,Fidelity Global Equity+ Fund,ETF,,Equity,Canada,CA,CA3162151029,fidelity global equity,CA3162151029,primary_listing
 TSX::FGGE,FGGE,TSX,Franklin Global Growth Fund ETF,ETF,,Equity,Canada,CA,CA3535471021,franklin global growth,CA3535471021,primary_listing
 TSX::FGO,FGO,TSX,CI Enhanced Government Bond ETF,ETF,,Fixed Income,Canada,CA,CA12558H1038,ci enhanced government bond,CA12558H1038,primary_listing
+TSX::FGOV,FGOV,TSX,Franklin Canadian Government Bond Fund,ETF,,Fixed Income,Canada,CA,,franklin canadian government bond,TSX::FGOV,primary_listing_missing_isin
 TSX::FGQE,FGQE,TSX,Fidelity Global Quant Equity ETF,ETF,,Equity,Canada,CA,CA31625J1084,fidelity global quant equity,CA31625J1084,primary_listing
 TSX::FGRW,FGRW,TSX,Forstrong Global Growth ETF,ETF,,Equity,Canada,CA,CA34660K1057,forstrong global growth,CA34660K1057,primary_listing
+TSX::FGSM,FGSM,TSX,Fidelity Global Small-Mid Cap Equity Fund,ETF,,Equity,Canada,CA,,fidelity global small-mid cap equity,TSX::FGSM,primary_listing_missing_isin
 TSX::FHG,FHG,TSX,First Trust AlphaDEX U.S. Industrials Sector Index ETF,ETF,,Equity,Canada,CA,CA33732Q1081,alphadex u.s. industrials sector|first alphadex u.s. industrials sector,CA33732Q1081,primary_listing
 TSX::FHH,FHH,TSX,First Trust AlphaDEX U.S. Health Care Sector Index ETF,ETF,,Equity,Canada,CA,CA33718X1015,alphadex u.s. health care sector|first alphadex u.s. health care sector,CA33718X1015,primary_listing
 TSX::FHI,FHI,TSX,CI Health Care Giants Covered Call ETF,ETF,,Alternative,Canada,CA,CA17162H1001,,CA17162H1001,primary_listing
@@ -56599,6 +56758,7 @@ TSX::FSY,FSY,TSX,Forsys Metals Corp.,Stock,Materials,,Canada,CA,CA34660G1046,for
 TSX::FSZ,FSZ,TSX,Fiera Capital Corporation,Stock,Financials,,Canada,CA,CA31660A1030,fiera capital,CA31660A1030,primary_listing
 TSX::FT,FT,TSX,Fortune Minerals Limited,Stock,Materials,,Canada,CA,CA34967D1015,fortune minerals,CA34967D1015,primary_listing
 TSX::FTG,FTG,TSX,Firan Technology Group Corporation,Stock,Industrials,,Canada,CA,CA3180931014,firan technology group|firan technology|firan,CA3180931014,primary_listing
+TSX::FTHI,FTHI,TSX,Fidelity Tactical High Income Fund,ETF,,Multi-Asset,Canada,CA,,fidelity tactical high income,TSX::FTHI,primary_listing_missing_isin
 TSX::FTLS,FTLS,TSX,First Trust Long/Short Equity ETF,ETF,,Alternative,Canada,CA,CA33744B1076,,CA33744B1076,primary_listing
 TSX::FTN,FTN,TSX,Financial 15 Split Corp.,Stock,Financials,,Canada,CA,CA3175043064,financial 15 split,CA3175043064,primary_listing
 TSX::FTS,FTS,TSX,Fortis Inc,Stock,Utilities,,Canada,CA,CA3495531079,fortis,CA3495531079,primary_listing
@@ -56617,6 +56777,7 @@ TSX::GBSL,GBSL,TSX,Ninepoint Global Select Fund,ETF,,Equity,Canada,CA,CA65443F10
 TSX::GBT,GBT,TSX,BMTC Group Inc,Stock,Consumer Discretionary,,Canada,CA,CA05561N2086,bmtc group,CA05561N2086,primary_listing
 TSX::GBUL,GBUL,TSX,Ninepoint Gold Bullion Fund,ETF,,Commodity,Canada,CA,CA65444K1021,ninepoint gold bullion,CA65444K1021,primary_listing
 TSX::GCBD,GCBD,TSX,Guardian Canadian Bond Fund,ETF,,Fixed Income,Canada,CA,CA4013381088,guardian canadian bond,CA4013381088,primary_listing
+TSX::GCEI,GCEI,TSX,Guardian Canadian Equity Income Fund,ETF,,Equity,Canada,CA,,guardian canadian equity income,TSX::GCEI,primary_listing_missing_isin
 TSX::GCFE,GCFE,TSX,Guardian Canadian Focused Equity Fund,ETF,,Equity,Canada,CA,CA40133A1030,guardian canadian focused equity,CA40133A1030,primary_listing
 TSX::GCG,GCG,TSX,Guardian Capital Group Limited,Stock,Financials,,Canada,CA,,guardian capital group,TSX::GCG,primary_listing_missing_isin
 TSX::GCG-A,GCG-A,TSX,Guardian Capital Group Ltd. Cl.A Nv (GCG-A.TO,Stock,Financials,,Canada,CA,CA4013393042,guardian capital group cl.a gcg-a.to,CA4013393042,primary_listing
@@ -56657,6 +56818,7 @@ TSX::GIQU-B,GIQU-B,TSX,Guardian i3 US Quality Growth ETF,ETF,,Equity,Canada,CA,C
 TSX::GLCC,GLCC,TSX,Global X Gold Producer Equity Covered Call ETF,ETF,,Alternative,Canada,CA,CA4405651098,gold producer equity covered call,CA4405651098,primary_listing
 TSX::GLCL,GLCL,TSX,Global X Enhanced Gold Producer Equity Covered Call ETF,ETF,,Alternative,Canada,CA,CA37965R1055,enhanced gold producer equity covered call,CA37965R1055,primary_listing
 TSX::GLDD,GLDD,TSX,BetaPro Gold Bullion -2x Daily Bear ETF,ETF,,Other,Canada,CA,CA08663T1075,betapro gold bullion -2x bear,CA08663T1075,primary_listing
+TSX::GLDE,GLDE,TSX,Ninepoint Gold and Precious Minerals Fund,ETF,,Commodity,Canada,CA,,ninepoint gold and precious minerals,TSX::GLDE,primary_listing_missing_isin
 TSX::GLDU,GLDU,TSX,BetaPro Gold Bullion 2x Daily Bull ETF,ETF,,Other,Canada,CA,CA08660T1003,,CA08660T1003,primary_listing
 TSX::GLDX,GLDX,TSX,Global X Gold Producers Index ETF,ETF,,Equity,Canada,CA,CA37965M1068,,CA37965M1068,primary_listing
 TSX::GLO,GLO,TSX,Global Atomic Corp,Stock,Materials,,Canada,CA,CA37957M1068,global atomic,CA37957M1068,primary_listing
@@ -56708,6 +56870,7 @@ TSX::HBND,HBND,TSX,Hamilton U.S. Bond YIELD MAXIMIZER ETF,ETF,,Fixed Income,Cana
 TSX::HBNK,HBNK,TSX,Global X Equal Weight Canadian Banks Index ETF,ETF,,Equity,Canada,CA,CA4404651024,equal weight canadian banks,CA4404651024,primary_listing
 TSX::HBOP,HBOP,TSX,Humilis Fundamental Opportunities ETF,ETF,,Equity,Canada,CA,CA44540C1086,humilis fundamental opportunities,CA44540C1086,primary_listing
 TSX::HBP,HBP,TSX,Helix BioPharma Corp.,Stock,Health Care,,Canada,CA,CA4229102088,helix biopharma,CA4229102088,primary_listing
+TSX::HBTA,HBTA,TSX,Humilis North American Tactical Equity Fund,ETF,,Equity,Canada,CA,,humilis north american tactical equity,TSX::HBTA,primary_listing_missing_isin
 TSX::HCA,HCA,TSX,Hamilton Canadian Bank Mean Reversion Index ETF,ETF,,Equity,Canada,CA,CA40704K1003,hamilton canadian bank mean reversion|hamilton canadian bank mean,CA40704K1003,primary_listing
 TSX::HCAL,HCAL,TSX,Hamilton Enhanced Canadian Bank ETF,ETF,,Equity,Canada,CA,CA40704L1085,hamilton enhanced canadian bank,CA40704L1085,primary_listing
 TSX::HCLN,HCLN,TSX,Harvest Clean Energy ETF,ETF,,Equity,Canada,CA,CA41754G1063,harvest clean energy,CA41754G1063,primary_listing
@@ -56849,8 +57012,10 @@ TSX::IMG,IMG,TSX,IAMGold Corporation,Stock,Materials,,Canada,CA,CA4509131088,iam
 TSX::IMO,IMO,TSX,Imperial Oil Ltd,Stock,Energy,,Canada,CA,CA4530384086,imperial oil,CA4530384086,primary_listing
 TSX::IMP,IMP,TSX,Intermap Technologies Corp,Stock,Information Technology,,Canada,CA,CA4589774021,intermap technologies|intermap,CA4589774021,primary_listing
 TSX::INAI,INAI,TSX,CI Morningstar Global Next Gen AI Index ETF,ETF,,Equity,Canada,CA,CA4613041074,ci morningstar global next gen ai|invesco morningstar global next gen ai,CA4613041074,primary_listing
+TSX::INCM,INCM,TSX,Accelerate Diversified Credit Income Fund,ETF,,Fixed Income,Canada,CA,,,TSX::INCM,primary_listing_missing_isin
 TSX::INCM.B,INCM.B,TSX,Accelerate Diversified Credit Income Fund,ETF,,Fixed Income,Canada,CA,CA00436Y2087,,CA00436Y2087,primary_listing
 TSX::INCM.U,INCM.U,TSX,Accelerate Diversified Credit Income Fund,ETF,,Fixed Income,Canada,CA,CA00436Y1097,,CA00436Y1097,primary_listing
+TSX::INFR,INFR,TSX,Ninepoint Global Infrastructure Fund,ETF,,Equity,Canada,CA,,,TSX::INFR,primary_listing_missing_isin
 TSX::INGS,INGS,TSX,ING CDR (CAD Hedged),Stock,Financials,,Canada,CA,CA4569421015,,CA4569421015,primary_listing
 TSX::INHI,INHI,TSX,Ninepoint Intel HighShares ETF,ETF,,Alternative,Canada,CA,CA65445J1049,ninepoint intel highshares,CA65445J1049,primary_listing
 TSX::INOC,INOC,TSX,Global X Inovestor Canadian Equity Index ETF,ETF,,Equity,Canada,CA,CA44054E1025,inovestor canadian equity,CA44054E1025,primary_listing
@@ -56983,6 +57148,7 @@ TSX::MCB,MCB,TSX,Mccoy Global Inc,Stock,Energy,,Canada,CA,CA57980Q1063,mccoy glo
 TSX::MCLC,MCLC,TSX,Manulife Multifactor Canadian Large Cap Index ETF,ETF,,Equity,Canada,CA,CA56502H1073,manulife multifactor canadian large cap,CA56502H1073,primary_listing
 TSX::MCLV,MCLV,TSX,Mackenzie GQE Canada Low Volatility ETF,ETF,,Equity,Canada,CA,CA5545551023,mackenzie gqe canada low volatility|mackenzie canada low volatility,CA5545551023,primary_listing
 TSX::MCON,MCON,TSX,Mackenzie Conservative Allocation ETF,ETF,,Alternative,Canada,CA,CA5545671078,mackenzie conservative allocation,CA5545671078,primary_listing
+TSX::MCOR,MCOR,TSX,Manulife Core Plus Bond Fund,ETF,,Fixed Income,Canada,CA,,manulife core plus bond,TSX::MCOR,primary_listing_missing_isin
 TSX::MCSB,MCSB,TSX,Mackenzie Canadian Short Term Fixed Income ETF,ETF,,Fixed Income,Canada,CA,CA55452Q1090,mackenzie canadian short term fixed income,CA55452Q1090,primary_listing
 TSX::MCSM,MCSM,TSX,Manulife Multifactor Canadian SMID Cap Index ETF,ETF,,Equity,Canada,CA,CA56502P2089,manulife multifactor canadian smid cap,CA56502P2089,primary_listing
 TSX::MCYC,MCYC,TSX,Mackenzie Cyclical Tilt ETF,ETF,,Equity,Canada,CA,CA5545491055,mackenzie cyclical tilt,CA5545491055,primary_listing
@@ -57042,8 +57208,9 @@ TSX::MMID,MMID,TSX,Madison US Mid Cap ETF,ETF,,Equity,Canada,CA,CA55843F2008,mad
 TSX::MMSD,MMSD,TSX,Mackenzie Modus Global Small-Mid Cap Equity ETF,ETF,,Equity,Canada,CA,CA55454R1055,mackenzie modus global small-mid cap equity,CA55454R1055,primary_listing
 TSX::MNS,MNS,TSX,Royal Canadian Mint - Canadian Silver Reserves Exchange-Traded Receipts,ETF,,Commodity,Canada,CA,CA7799211130,royal canadian mint - canadian silver reserves exchange-traded receipts|royal canadian mint - canadian silver reserves|royal canadian mint silver,CA7799211130,primary_listing
 TSX::MNT,MNT,TSX,Royal Canadian Mint - Canadian Gold Reserves Exchange-Traded Receipts,ETF,,Commodity,Canada,CA,CA7799211056,royal canadian mint - canadian gold reserves exchange-traded receipts|royal canadian mint - canadian gold reserves,CA7799211056,primary_listing
-TSX::MNU,MNU,TSX,Purpose USD Cash Management Fund,ETF,,Money Market,Canada,CA,CA74642X1069,purpose cash management,CA74642X1069,primary_listing
+TSX::MNU,MNU,TSX,Purpose USD Cash Management Fund,ETF,,Money Market,Canada,CA,CA74642X1069,,CA74642X1069,primary_listing
 TSX::MNXT,MNXT,TSX,Mackenzie Bluewater Next Gen Growth ETF,ETF,,Equity,Canada,CA,CA5545481072,mackenzie bluewater next gen growth,CA5545481072,primary_listing
+TSX::MNY,MNY,TSX,Purpose Cash Management Fund,ETF,,Money Market,Canada,CA,,,TSX::MNY,primary_listing_missing_isin
 TSX::MOAT,MOAT,TSX,Moat Active Premium Yield ETF,ETF,,Alternative,Canada,CA,CA6069531078,moat active premium yield,CA6069531078,primary_listing
 TSX::MOGO,MOGO,TSX,Mogo Inc.,Stock,Financials,,Canada,CA,,,TSX::MOGO,primary_listing_missing_isin
 TSX::MOLY,MOLY,TSX,Greenland Resources Inc.,Stock,Materials,,Canada,CA,CA3953251038,greenland resources,CA3953251038,primary_listing
@@ -57053,6 +57220,7 @@ TSX::MPC,MPC,TSX,Madison Pacific Properties Inc.,Stock,Real Estate,,Canada,CA,CA
 TSX::MPC-C,MPC-C,TSX,Madison Pacific Properties Inc,Stock,Real Estate,,Canada,CA,CA5579032007,,CA5579032007,primary_listing
 TSX::MPCT,MPCT,TSX,Dream Impact Trust,ETF,,Real Estate,Canada,CA,,dream impact,TSX::MPCT,primary_listing_missing_isin
 TSX::MPVD,MPVD,TSX,Mountain Province Diamonds Inc.,Stock,Materials,,Canada,CA,CA62426E4022,mountain province diamonds,CA62426E4022,primary_listing
+TSX::MPY,MPY,TSX,Mulvihill Premium Yield Fund,ETF,,Alternative,Canada,CA,,mulvihill premium yield,TSX::MPY,primary_listing_missing_isin
 TSX::MRC,MRC,TSX,Morguard Corporation,Stock,Real Estate,,Canada,CA,CA6175771014,morguard,CA6175771014,primary_listing
 TSX::MRD,MRD,TSX,Melcor Developments Ltd.,Stock,Real Estate,,Canada,CA,CA5854671032,melcor developments,CA5854671032,primary_listing
 TSX::MRE,MRE,TSX,Martinrea International Inc.,Stock,Consumer Discretionary,,Canada,CA,CA5734591046,martinrea international,CA5734591046,primary_listing
@@ -57087,6 +57255,8 @@ TSX::MWLV,MWLV,TSX,Mackenzie GQE World Low Volatility ETF,ETF,,Equity,Canada,CA,
 TSX::MX,MX,TSX,Methanex Corporation,Stock,Materials,,Canada,CA,CA59151K1084,methanex,CA59151K1084,primary_listing
 TSX::MXG,MXG,TSX,Maxim Power Corp.,Stock,Utilities,,Canada,CA,CA57773Y2096,maxim power,CA57773Y2096,primary_listing
 TSX::NA,NA,TSX,National Bank of Canada,Stock,Financials,,Canada,CA,CA6330671034,national bank of canada,CA6330671034,primary_listing
+TSX::NACO,NACO,TSX,Ninepoint Alternative Credit Opportunities Fund,ETF,,Alternative,Canada,CA,,ninepoint alternative credit opportunities,TSX::NACO,primary_listing_missing_isin
+TSX::NAGF,NAGF,TSX,Ninepoint American Growth Fund,ETF,,Equity,Canada,CA,,ninepoint american growth,TSX::NAGF,primary_listing_missing_isin
 TSX::NALT,NALT,TSX,NBI Liquid Alternatives ETF,ETF,,Alternative,Canada,CA,CA62877T1066,nbi liquid alternatives,CA62877T1066,primary_listing
 TSX::NANO,NANO,TSX,Nano One Materials Corp,Stock,Materials,,Canada,CA,CA63010A1030,nano one materials,CA63010A1030,primary_listing
 TSX::NBAL,NBAL,TSX,Ninepoint Balanced+ Fund,ETF,,Alternative,Canada,CA,CA65443K1030,ninepoint balanced,CA65443K1030,primary_listing
@@ -57097,10 +57267,12 @@ TSX::NBCX,NBCX,TSX,NBI Canadian Equity Index Fund,ETF,,Equity,Canada,CA,CA62882H
 TSX::NBEM,NBEM,TSX,NBI Diversified Emerging Markets Equity Fund,ETF,,Equity,Canada,CA,CA62880Q1072,nbi diversified emerging markets equity,CA62880Q1072,primary_listing
 TSX::NBGE,NBGE,TSX,NBI Global Equity Fund,ETF,,Equity,Canada,CA,CA6389531097,,CA6389531097,primary_listing
 TSX::NBGE.F,NBGE.F,TSX,NBI Global Equity Fund,ETF,,Equity,Canada,CA,CA6389531170,,CA6389531170,primary_listing
-TSX::NBIE.F,NBIE.F,TSX,NBI International Equity Fund,ETF,,Equity,Canada,CA,CA62879U2002,nbi international equity,CA62879U2002,primary_listing
+TSX::NBIE,NBIE,TSX,NBI International Equity Fund,ETF,,Equity,Canada,CA,,,TSX::NBIE,primary_listing_missing_isin
+TSX::NBIE.F,NBIE.F,TSX,NBI International Equity Fund,ETF,,Equity,Canada,CA,CA62879U2002,,CA62879U2002,primary_listing
 TSX::NBIV,NBIV,TSX,NBI International Value Fund,ETF,,Equity,Canada,CA,CA62881X1015,nbi international value,CA62881X1015,primary_listing
 TSX::NBIX,NBIX,TSX,NBI International Equity Index Fund,ETF,,Equity,Canada,CA,CA62881E1034,,CA62881E1034,primary_listing
 TSX::NBLD,NBLD,TSX,NBI Balanced ETF Portfolio,ETF,,Multi-Asset,Canada,CA,CA62880W1041,nbi balanced,CA62880W1041,primary_listing
+TSX::NBND,NBND,TSX,Ninepoint Diversified Bond Fund,ETF,,Fixed Income,Canada,CA,,ninepoint diversified bond,TSX::NBND,primary_listing_missing_isin
 TSX::NBQC,NBQC,TSX,NBI Quebec Growth Fund,ETF,,Equity,Canada,CA,CA6389561029,nbi quebec growth,CA6389561029,primary_listing
 TSX::NBSC,NBSC,TSX,NBI Global Small Cap Fund,ETF,,Equity,Canada,CA,CA6389552036,,CA6389552036,primary_listing
 TSX::NBSC.F,NBSC.F,TSX,NBI Global Small Cap Fund,ETF,,Equity,Canada,CA,CA6389551046,,CA6389551046,primary_listing
@@ -57109,6 +57281,7 @@ TSX::NBUE.F,NBUE.F,TSX,NBI U.S. Equity Fund,ETF,,Equity,Canada,CA,,,TSX::NBUE.F,
 TSX::NBUX,NBUX,TSX,NBI U.S. Equity Index Fund,ETF,,Equity,Canada,CA,CA62881G1081,,CA62881G1081,primary_listing
 TSX::NCF,NCF,TSX,Northcliff Resources Ltd.,Stock,Materials,,Canada,CA,CA66401Q1081,northcliff resources,CA66401Q1081,primary_listing
 TSX::NCNS,NCNS,TSX,NBI Conservative ETF Portfolio,ETF,,Multi-Asset,Canada,CA,CA62880V1067,nbi conservative,CA62880V1067,primary_listing
+TSX::NCPB,NCPB,TSX,NBI Canadian Core Plus Bond Fund,ETF,,Fixed Income,Canada,CA,,nbi canadian core plus bond,TSX::NCPB,primary_listing_missing_isin
 TSX::NDIV,NDIV,TSX,NBI Canadian Dividend Income ETF,ETF,,Equity,Canada,CA,CA63946K1003,nbi canadian dividend income,CA63946K1003,primary_listing
 TSX::NDM,NDM,TSX,Northern Dynasty Minerals Ltd.,Stock,Materials,,Canada,CA,CA66510M2040,northern dynasty minerals,CA66510M2040,primary_listing
 TSX::NEBP,NEBP,TSX,NEI Balanced ETF Portfolio,ETF,,Multi-Asset,Canada,CA,CA6399271023,nei balanced,CA6399271023,primary_listing
@@ -57134,7 +57307,8 @@ TSX::NMEQ,NMEQ,TSX,Meritage Tactical ETF Equity Portfolio,ETF,,Equity,Canada,CA,
 TSX::NMGR,NMGR,TSX,Meritage Tactical ETF Growth Portfolio,ETF,,Alternative,Canada,CA,CA59002P1080,meritage tactical growth,CA59002P1080,primary_listing
 TSX::NMMO,NMMO,TSX,Meritage Tactical ETF Moderate Portfolio,ETF,,Alternative,Canada,CA,CA59002T1003,meritage tactical moderate,CA59002T1003,primary_listing
 TSX::NMNG,NMNG,TSX,Ninepoint Mining Evolution Fund,ETF,,Equity,Canada,CA,CA65444R1073,ninepoint mining evolution,CA65444R1073,primary_listing
-TSX::NNRG.U,NNRG.U,TSX,Ninepoint Energy Fund,ETF,,Equity,Canada,CA,CA65443T2039,ninepoint energy,CA65443T2039,primary_listing
+TSX::NNRG,NNRG,TSX,Ninepoint Energy Fund,ETF,,Equity,Canada,CA,,,TSX::NNRG,primary_listing_missing_isin
+TSX::NNRG.U,NNRG.U,TSX,Ninepoint Energy Fund,ETF,,Equity,Canada,CA,CA65443T2039,,CA65443T2039,primary_listing
 TSX::NOA,NOA,TSX,North American Construction Group Ltd,Stock,Industrials,,Canada,CA,CA6568111067,north american construction group,CA6568111067,primary_listing
 TSX::NOU,NOU,TSX,Nouveau Monde Graphite Inc.,Stock,Materials,,Canada,CA,CA66979W8429,nouveau monde graphite,CA66979W8429,primary_listing
 TSX::NOVB.F,NOVB.F,TSX,First Trust Vest U.S. Equity Buffer ETF - November,ETF,,Equity,Canada,CA,CA33740Q2071,,CA33740Q2071,primary_listing
@@ -57147,8 +57321,10 @@ TSX::NPRF,NPRF,TSX,NBI Active Canadian Preferred Shares ETF,ETF,,Fixed Income,Ca
 TSX::NPS,NPS,TSX,Canadian Large Cap Leaders Split Corp.,Stock,Financials,,Canada,CA,CA13625G2018,canadian large cap leaders split|canadian large cap leaders,CA13625G2018,primary_listing
 TSX::NREA,NREA,TSX,NBI Global Real Assets Income Fund,ETF,,Real Estate,Canada,CA,CA62877G1046,nbi global real assets income,CA62877G1046,primary_listing
 TSX::NRGD,NRGD,TSX,BetaPro S&P/TSX Capped Energy -2x Daily Bear ETF,ETF,,Equity,Canada,CA,CA08661A4072,betapro s&p/tsx capped energy -2x bear,CA08661A4072,primary_listing
+TSX::NRGI,NRGI,TSX,Ninepoint Energy Income Fund,ETF,,Alternative,Canada,CA,,ninepoint energy income,TSX::NRGI,primary_listing_missing_isin
 TSX::NRGU,NRGU,TSX,BetaPro S&P/TSX Capped Energy 2x Daily Bull ETF,ETF,,Leveraged/Inverse,Canada,CA,CA08660Y2087,betapro s&p/tsx capped energy 2x bull,CA08660Y2087,primary_listing
 TSX::NRGY,NRGY,TSX,Global X Equal Weight Canadian Oil & Gas Index ETF,ETF,,Commodity,Canada,CA,CA37965H1073,equal weight canadian oil & gas,CA37965H1073,primary_listing
+TSX::NSAV,NSAV,TSX,Ninepoint Cash Management Fund,ETF,,Money Market,Canada,CA,,ninepoint cash management,TSX::NSAV,primary_listing_missing_isin
 TSX::NSCB,NSCB,TSX,NBI Sustainable Canadian Bond ETF,ETF,,Fixed Income,Canada,CA,CA62878C1023,nbi sustainable canadian bond,CA62878C1023,primary_listing
 TSX::NSCC,NSCC,TSX,NBI Sustainable Canadian Corporate Bond ETF,ETF,,Fixed Income,Canada,CA,CA62879F1045,nbi sustainable canadian corporate bond,CA62879F1045,primary_listing
 TSX::NSCE,NSCE,TSX,NBI Sustainable Canadian Equity ETF,ETF,,Equity,Canada,CA,CA62878E1088,nbi sustainable canadian equity,CA62878E1088,primary_listing
@@ -57189,7 +57365,7 @@ TSX::NWC,NWC,TSX,North West Company Inc. (The),Stock,Consumer Staples,,Canada,CA
 TSX::NXE,NXE,TSX,NexGen Energy Ltd.,Stock,Materials,,Canada,CA,CA65340P1062,,CA65340P1062,primary_listing
 TSX::NXF,NXF,TSX,CI Energy Giants Covered Call ETF,ETF,,Alternative,Canada,CA,CA12555B1094,ci energy giants covered call,CA12555B1094,primary_listing
 TSX::NXTG,NXTG,TSX,First Trust Indxx NextG ETF,ETF,,Equity,Canada,CA,CA33743D1042,,CA33743D1042,primary_listing
-TSX::NYSX,NYSX,TSX,Global X NYSE 100 Index ETF,ETF,,Equity,Canada,CA,CA37966G1081,nyse 100,CA37966G1081,primary_listing
+TSX::NYSX,NYSX,TSX,Global X NYSE 100 Index ETF,ETF,,Equity,Canada,CA,CA37966G1081,,CA37966G1081,primary_listing
 TSX::OBE,OBE,TSX,Obsidian Energy Ltd,Stock,Energy,,Canada,CA,CA6744822033,obsidian energy,CA6744822033,primary_listing
 TSX::OGC,OGC,TSX,OceanaGold Corporation,Stock,Materials,,Canada,CA,CA6752224007,oceanagold,CA6752224007,primary_listing
 TSX::OGD,OGD,TSX,Orbit Garant Drilling Inc.,Stock,Materials,,Canada,CA,CA68556N1042,orbit garant drilling,CA68556N1042,primary_listing
@@ -57247,6 +57423,7 @@ TSX::PFAE,PFAE,TSX,PICTON Long Short Equity (130/30) Alternative Fund,ETF,,Equit
 TSX::PFCB,PFCB,TSX,PICTON Core Bond Fund,ETF,,Fixed Income,Canada,CA,CA72001D1096,picton core bond,CA72001D1096,primary_listing
 TSX::PFCO,PFCO,TSX,PICTON Credit Opportunities Alternative Fund,ETF,,Alternative,Canada,CA,CA72000P1036,picton credit opportunities alternative,CA72000P1036,primary_listing
 TSX::PFIA,PFIA,TSX,PICTON Long Short Income Alternative Fund,ETF,,Fixed Income,Canada,CA,CA71989F1027,picton long short income alternative,CA71989F1027,primary_listing
+TSX::PFIG,PFIG,TSX,PICTON Investment Grade Alternative Fund,ETF,,Alternative,Canada,CA,,picton investment grade alternative,TSX::PFIG,primary_listing_missing_isin
 TSX::PFIN,PFIN,TSX,PICTON Income Fund,ETF,,Equity,Canada,CA,CA7199151001,picton income,CA7199151001,primary_listing
 TSX::PFL,PFL,TSX,CI Canadian Government Floating Rate Index ETF,ETF,,Equity,Canada,CA,CA46140U1075,ci canadian government floating rate|invesco canadian government floating rate,CA46140U1075,primary_listing
 TSX::PFLS,PFLS,TSX,PICTON Long Short Equity Alternative Fund,ETF,,Equity,Canada,CA,CA72001B1031,picton long short equity alternative,CA72001B1031,primary_listing
@@ -57374,6 +57551,7 @@ TSX::QUB,QUB,TSX,Mackenzie U.S. Aggregate Bond Index ETF (CAD-Hedged),ETF,,Fixed
 TSX::QUIG,QUIG,TSX,Mackenzie US Investment Grade Corporate Bond Index ETF (CAD-Hedged),ETF,,Fixed Income,Canada,CA,CA55455H1064,mackenzie us investment grade corporate bond,CA55455H1064,primary_listing
 TSX::QUU,QUU,TSX,Mackenzie US Large Cap Equity Index ETF,ETF,,Equity,Canada,CA,CA55454T1012,,CA55454T1012,primary_listing
 TSX::QXM,QXM,TSX,CI Morningstar National Bank Quebec Index ETF,ETF,,Equity,Canada,CA,CA1255021042,ci morningstar national bank quebec|first asset morningstar national bank quebec common class,CA1255021042,primary_listing
+TSX::RAAA,RAAA,TSX,Corton Enhanced Income Fund,ETF,,Fixed Income,Canada,CA,,,TSX::RAAA,primary_listing_missing_isin
 TSX::RATE,RATE,TSX,Arrow EC Income Advantage Alternative Fund,ETF,,Alternative,Canada,CA,CA04273V1031,arrow ec income advantage alternative,CA04273V1031,primary_listing
 TSX::RAV,RAV,TSX,Ravensource Fund,ETF,,Alternative,Canada,CA,,ravensource,TSX::RAV,primary_listing_missing_isin
 TSX::RAY-A,RAY-A,TSX,Stingray Group Inc,Stock,Communication Services,,Canada,CA,CA86084H2090,stingray group|stingray,CA86084H2090,primary_listing
@@ -57478,6 +57656,7 @@ TSX::SAPS,SAPS,TSX,SAP CDR (CAD Hedged),Stock,Information Technology,,Canada,CA,
 TSX::SAU,SAU,TSX,St. Augustine Gold and Copper Limited,Stock,Materials,,British Virgin Islands,VG,VGG8448A1030,st. augustine gold and copper|st augustine gold and copper,VGG8448A1030,primary_listing
 TSX::SBAL,SBAL,TSX,Sun Life Balanced ETF+ Portfolio,ETF,,,Canada,CA,,sun life balanced,TSX::SBAL,primary_listing_missing_isin
 TSX::SBGE,SBGE,TSX,SLGI MFS Blended Research Global Equity Fund,ETF,,,Canada,CA,,slgi mfs blended research global equity,TSX::SBGE,primary_listing_missing_isin
+TSX::SBIE,SBIE,TSX,SLGI MFS Blended Research International Equity Fund,ETF,,Equity,Canada,CA,,slgi mfs blended research international equity,TSX::SBIE,primary_listing_missing_isin
 TSX::SBLG,SBLG,TSX,SLGI MFS Blended Research Low Vol Global Fund,ETF,,Equity,Canada,CA,CA8313321017,slgi mfs blended research low vol global,CA8313321017,primary_listing
 TSX::SBLI,SBLI,TSX,SLGI MFS Blended Research Low Vol International Fund,ETF,,Equity,Canada,CA,CA8313301050,slgi mfs blended research low vol international,CA8313301050,primary_listing
 TSX::SBT,SBT,TSX,Purpose Silver Bullion Fund,ETF,,Commodity,Canada,CA,CA74641C1032,,CA74641C1032,primary_listing
@@ -57603,6 +57782,7 @@ TSX::TCL-B,TCL-B,TSX,Transcontinental Inc,Stock,Industrials,,Canada,CA,CA8935782
 TSX::TCLB,TCLB,TSX,TD Canadian Long Term Federal Bond ETF,ETF,,Fixed Income,Canada,CA,CA87242V1067,td canadian long term federal bond,CA87242V1067,primary_listing
 TSX::TCLV,TCLV,TSX,TD Q Canadian Low Volatility ETF,ETF,,Equity,Canada,CA,CA87249K1030,td q canadian low volatility,CA87249K1030,primary_listing
 TSX::TCND,TCND,TSX,BetaPro 3x S&P/TSX 60 Daily Leveraged Bull Alternative ETF,ETF,,Other,Canada,CA,CA08663G1054,betapro 3x s&p/tsx 60 leveraged bull alternative,CA08663G1054,primary_listing
+TSX::TCOM,TCOM,TSX,TD Alternative Commodities Pool,ETF,,Commodity,Canada,CA,,td alternative commodities pool,TSX::TCOM,primary_listing_missing_isin
 TSX::TCON,TCON,TSX,TD Conservative ETF,ETF,,Multi-Asset,Canada,CA,CA87251H1055,td conservative,CA87251H1055,primary_listing
 TSX::TCS,TCS,TSX,TECSYS Inc.,Stock,Information Technology,,Canada,CA,CA8789501043,tecsys,CA8789501043,primary_listing
 TSX::TCSB,TCSB,TSX,TD Select Short Term Corporate Bond Ladder ETF,ETF,,Fixed Income,Canada,CA,CA87241D1078,td select short term corporate bond ladder,CA87241D1078,primary_listing
@@ -57647,6 +57827,7 @@ TSX::THE,THE,TSX,TD International Equity CAD Hedged Index ETF,ETF,,Equity,Canada
 TSX::THNC,THNC,TSX,Thinkific Labs Inc.,Stock,Information Technology,,Canada,CA,CA8841213025,thinkific labs,CA8841213025,primary_listing
 TSX::THU,THU,TSX,TD U.S. Equity CAD Hedged Index ETF,ETF,,Equity,Canada,CA,CA87239W1095,,CA87239W1095,primary_listing
 TSX::TI,TI,TSX,Titan Mining Corporation,Stock,Materials,,Canada,CA,CA88831L2021,titan mining,CA88831L2021,primary_listing
+TSX::TIF,TIF,TSX,Ninepoint Target Income Fund,ETF,,Fixed Income,Canada,CA,,ninepoint target income,TSX::TIF,primary_listing_missing_isin
 TSX::TIH,TIH,TSX,Toromont Industries Ltd.,Stock,Industrials,,Canada,CA,CA8911021050,toromont industries,CA8911021050,primary_listing
 TSX::TILV,TILV,TSX,TD Q International Low Volatility ETF,ETF,,Equity,Canada,CA,CA87241K1012,td q international low volatility,CA87241K1012,primary_listing
 TSX::TINF,TINF,TSX,TD Active Global Infrastructure Equity ETF,ETF,,Equity,Canada,CA,CA87242G1090,td active global infrastructure equity,CA87242G1090,primary_listing
@@ -57746,6 +57927,7 @@ TSX::UMVP,UMVP,TSX,HAMILTON CHAMPIONS TM Utilities Index ETF,ETF,,Equity,Canada,
 TSX::UNC,UNC,TSX,United Corporations Limited,Stock,Financials,,Canada,CA,CA9101442031,united corporations,CA9101442031,primary_listing
 TSX::UNI,UNI,TSX,Unisync Corp,Stock,Consumer Discretionary,,Canada,CA,CA90922H2072,unisync,CA90922H2072,primary_listing
 TSX::URA,URA,TSX,Global X Uranium Index ETF,ETF,,Equity,Canada,CA,CA37963R1073,,CA37963R1073,primary_listing
+TSX::URA.U,URA.U,TSX,Global X Uranium Index ETF,ETF,,Equity,Canada,CA,,,TSX::URA.U,primary_listing_missing_isin
 TSX::URB,URB,TSX,Urbana Corporation,Stock,Financials,,Canada,CA,CA91707P1099,,CA91707P1099,primary_listing
 TSX::URB-A,URB-A,TSX,Urbana Corporation,Stock,Financials,,Canada,CA,CA91707P2089,,CA91707P2089,primary_listing
 TSX::URCC,URCC,TSX,Global X Uranium Covered Call ETF,ETF,,Alternative,Canada,CA,CA37966K1093,uranium covered call,CA37966K1093,primary_listing
