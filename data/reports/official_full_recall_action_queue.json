@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T18:48:12Z",
+  "generated_at": "2026-12-20T19:30:17Z",
   "rows": [
     {
       "exchange": "FSX",
@@ -23,10 +23,10 @@
     },
     {
       "exchange": "LSE",
-      "collision_adjusted_recall_pct": 67.91,
-      "true_missing_excluding_collisions": 3341,
-      "collision_hidden_missing": 773,
-      "official_recall_pct": 63.22,
+      "collision_adjusted_recall_pct": 68.56,
+      "true_missing_excluding_collisions": 3284,
+      "collision_hidden_missing": 738,
+      "official_recall_pct": 64.04,
       "supplement_lane": "not_in_supplement_allowlist",
       "next_action": "repair parser/source coverage or add reviewed official evidence for true missing active symbols.",
       "rank": 3
@@ -63,23 +63,13 @@
     },
     {
       "exchange": "Borsa Italiana",
-      "collision_adjusted_recall_pct": 61.7,
-      "true_missing_excluding_collisions": 465,
-      "collision_hidden_missing": 1762,
+      "collision_adjusted_recall_pct": 62.57,
+      "true_missing_excluding_collisions": 448,
+      "collision_hidden_missing": 1779,
       "official_recall_pct": 25.17,
       "supplement_lane": "not_in_supplement_allowlist",
       "next_action": "repair parser/source coverage or add reviewed official evidence for true missing active symbols.",
       "rank": 7
-    },
-    {
-      "exchange": "Euronext",
-      "collision_adjusted_recall_pct": 82.23,
-      "true_missing_excluding_collisions": 293,
-      "collision_hidden_missing": 371,
-      "official_recall_pct": 67.13,
-      "supplement_lane": "not_in_supplement_allowlist",
-      "next_action": "repair parser/source coverage or add reviewed official evidence for true missing active symbols.",
-      "rank": 8
     },
     {
       "exchange": "UPCOM",
@@ -87,6 +77,16 @@
       "true_missing_excluding_collisions": 293,
       "collision_hidden_missing": 523,
       "official_recall_pct": 0.24,
+      "supplement_lane": "not_in_supplement_allowlist",
+      "next_action": "repair parser/source coverage or add reviewed official evidence for true missing active symbols.",
+      "rank": 8
+    },
+    {
+      "exchange": "Euronext",
+      "collision_adjusted_recall_pct": 84.05,
+      "true_missing_excluding_collisions": 275,
+      "collision_hidden_missing": 296,
+      "official_recall_pct": 71.73,
       "supplement_lane": "not_in_supplement_allowlist",
       "next_action": "repair parser/source coverage or add reviewed official evidence for true missing active symbols.",
       "rank": 9
