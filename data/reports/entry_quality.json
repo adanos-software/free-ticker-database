@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "generated_at": "2026-12-20T15:50:41Z",
-    "rows": 99006,
+    "generated_at": "2026-12-20T16:30:50Z",
+    "rows": 98959,
     "csv_out": "data/reports/entry_quality.csv",
     "source_files": {
       "listings_csv": "data/listings.csv",
@@ -15,26 +15,26 @@
   "summary": {
     "status_counts": {
       "notice": 14,
-      "pass": 87680,
-      "source_gap": 11263,
+      "pass": 87660,
+      "source_gap": 11236,
       "warn": 49
     },
     "evidence_level_counts": {
-      "identifier_enriched": 4597,
-      "official_reference": 89024,
-      "scoped_source_gap": 270,
-      "valid_isin": 5115
+      "identifier_enriched": 4587,
+      "official_reference": 89004,
+      "scoped_source_gap": 265,
+      "valid_isin": 5103
     },
     "severity_counts": {
       "high": 26,
       "low": 15,
       "medium": 24,
-      "source_gap": 11693
+      "source_gap": 11661
     },
     "issue_counts": {
-      "official_reference_gap": 6695,
+      "official_reference_gap": 6668,
       "venue_missing_official_source": 3287,
-      "expected_missing_primary_isin": 1029,
+      "expected_missing_primary_isin": 1024,
       "missing_stock_sector": 532,
       "missing_etf_category": 150,
       "official_isin_mismatch": 25,
@@ -102,21 +102,21 @@
       },
       {
         "exchange": "NEO",
-        "source_gap": 191,
+        "source_gap": 184,
         "pass": 183
-      },
-      {
-        "exchange": "TSX",
-        "pass": 2424,
-        "source_gap": 177,
-        "warn": 1
       },
       {
         "exchange": "NYSE ARCA",
         "pass": 2546,
-        "source_gap": 174,
+        "source_gap": 170,
         "warn": 1,
         "notice": 2
+      },
+      {
+        "exchange": "TSX",
+        "pass": 2404,
+        "source_gap": 161,
+        "warn": 1
       },
       {
         "exchange": "ASX",

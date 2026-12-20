@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-20T15:48:28Z",
+  "generated_at": "2026-12-20T16:28:56Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
-  "conflict_count": 2052,
-  "decision_rows": 6749,
+  "conflict_count": 2050,
+  "decision_rows": 6745,
   "action_counts": {
     "kept_listing_keyed_identifier": 1316,
     "proposed_clear_conflicting_identifier": 1070,
-    "quarantined_unresolved_identifier": 4363
+    "quarantined_unresolved_identifier": 4359
   },
   "cleared_rows": 0,
   "proposed_clear_rows": 1070,
-  "quarantined_rows": 4363,
+  "quarantined_rows": 4359,
   "retained_rows": 1316,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
@@ -4838,32 +4838,6 @@
       "retained_isin": "CA09972D1069"
     },
     {
-      "conflict_id": "ae80769b8b53c07e3b89",
-      "isin": "CA11223H1001",
-      "listing_key": "TSX::BGIE",
-      "ticker": "BGIE",
-      "exchange": "TSX",
-      "name": "Brompton Global Infrastructure ETF",
-      "asset_type": "ETF",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "CA11223H1001"
-    },
-    {
-      "conflict_id": "ae80769b8b53c07e3b89",
-      "isin": "CA11223H1001",
-      "listing_key": "TSX::BREA",
-      "ticker": "BREA",
-      "exchange": "TSX",
-      "name": "Brompton Sustainable Real Assets Dividend ETF",
-      "asset_type": "ETF",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "CA11223H1001"
-    },
-    {
       "conflict_id": "ccaae95ae650c1c53577",
       "isin": "CA1254055066",
       "listing_key": "FSX::GXCN",
@@ -5460,32 +5434,6 @@
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
       "evidence_status": "no_decisive_listing_keyed_evidence",
       "retained_isin": "CA41752L1076"
-    },
-    {
-      "conflict_id": "3d27be7aa93b96c3dcf3",
-      "isin": "CA44049N1006",
-      "listing_key": "TSX::HEJ",
-      "ticker": "HEJ",
-      "exchange": "TSX",
-      "name": "Global X Enhanced Income International Equity Common Class",
-      "asset_type": "ETF",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "CA44049N1006"
-    },
-    {
-      "conflict_id": "3d27be7aa93b96c3dcf3",
-      "isin": "CA44049N1006",
-      "listing_key": "TSX::QQCC",
-      "ticker": "QQCC",
-      "exchange": "TSX",
-      "name": "Global X Nasdaq-100 Covered Call ETF",
-      "asset_type": "ETF",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "CA44049N1006"
     },
     {
       "conflict_id": "c7480984985e013ac5e2",
