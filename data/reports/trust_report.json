@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-20T16:18:24Z",
+    "generated_at": "2026-12-20T17:26:37Z",
     "source_files": {
       "listings_csv": "data/listings.csv",
       "instrument_scopes_csv": "data/instrument_scopes.csv",
@@ -27,33 +27,33 @@
   ],
   "universe": {
     "name": "instrument_scope=core",
-    "rows": 64499,
-    "joined_listings": 64499,
-    "scope_rows": 64499
+    "rows": 64506,
+    "joined_listings": 64506,
+    "scope_rows": 64506
   },
   "completeness": {
     "isin": {
-      "n": 64499,
-      "filled": 63470,
+      "n": 64506,
+      "filled": 63477,
       "missing": 1029,
       "pct": 98.4,
-      "fills_needed_for_99": 385,
+      "fills_needed_for_99": 384,
       "pass": false
     },
     "country": {
-      "n": 64499,
-      "filled": 64457,
+      "n": 64506,
+      "filled": 64464,
       "missing": 42,
       "pct": 99.93,
       "fills_needed_for_99": 0,
       "pass": true
     },
     "taxonomy": {
-      "n": 64499,
-      "filled": 63817,
+      "n": 64506,
+      "filled": 63824,
       "missing": 682,
       "pct": 98.94,
-      "fills_needed_for_99": 38,
+      "fills_needed_for_99": 37,
       "pass": false
     },
     "missing_isin_by_exchange": {
@@ -97,13 +97,13 @@
     "official_isin_mismatch": 23,
     "official_name_mismatch": 13,
     "open_collision_groups": 18,
-    "quarantine_unresolved": 1204,
+    "quarantine_unresolved": 1208,
     "quarantine_proposed_clear": 286,
     "quarantine_kept": 539
   },
   "entry_quality_status": {
-    "pass": 60547,
-    "source_gap": 3903,
+    "pass": 60555,
+    "source_gap": 3902,
     "warn": 37,
     "notice": 12
   },
@@ -135,11 +135,11 @@
       "name": "core_isin_coverage_99",
       "status": "fail",
       "details": {
-        "n": 64499,
-        "filled": 63470,
+        "n": 64506,
+        "filled": 63477,
         "missing": 1029,
         "pct": 98.4,
-        "fills_needed_for_99": 385,
+        "fills_needed_for_99": 384,
         "pass": false
       }
     },
@@ -147,11 +147,11 @@
       "name": "core_taxonomy_coverage_99",
       "status": "fail",
       "details": {
-        "n": 64499,
-        "filled": 63817,
+        "n": 64506,
+        "filled": 63824,
         "missing": 682,
         "pct": 98.94,
-        "fills_needed_for_99": 38,
+        "fills_needed_for_99": 37,
         "pass": false
       }
     },
@@ -159,8 +159,8 @@
       "name": "core_country_coverage_99",
       "status": "pass",
       "details": {
-        "n": 64499,
-        "filled": 64457,
+        "n": 64506,
+        "filled": 64464,
         "missing": 42,
         "pct": 99.93,
         "fills_needed_for_99": 0,
@@ -191,7 +191,7 @@
       "status": "fail",
       "details": {
         "status": "blocked_wrong_denominator",
-        "collision_adjusted_recall_pct": 79.8,
+        "collision_adjusted_recall_pct": 79.86,
         "reason": "Official recall still uses all-tradable directories, not common-stock+ETF."
       }
     },

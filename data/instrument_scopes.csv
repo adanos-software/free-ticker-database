@@ -321,7 +321,7 @@ AMS::EPAD,EPAD,AMS,ETF,IE000HH3SU50,IE000HH3SU50,core,primary_listing,AMS::EPAD
 AMS::ERC,ERC,AMS,Stock,NL0010389508,NL0010389508,core,primary_listing,AMS::ERC
 AMS::ERND,ERND,AMS,ETF,IE00BCRY6227,IE00BCRY6227,extended,secondary_cross_listing,LSE::ERND
 AMS::ERNE,ERNE,AMS,ETF,IE00BCRY6557,IE00BCRY6557,extended,secondary_cross_listing,LSE::ERN1
-AMS::ESCE,ESCE,AMS,ETF,IE0000N55FP4,IE0000N55FP4,core,primary_listing,AMS::ESCE
+AMS::ESCE,ESCE,AMS,ETF,IE0000N55FP4,IE0000N55FP4,extended,secondary_cross_listing,LSE::ESCE
 AMS::ESP,ESP,AMS,Stock,NL0009272137,NL0009272137,core,primary_listing,AMS::ESP
 AMS::ESPX,ESPX,AMS,ETF,,AMS::ESPX,core,primary_listing_missing_isin,AMS::ESPX
 AMS::ESXY,ESXY,AMS,ETF,XS3343238971,XS3343238971,extended,secondary_cross_listing,LSE::ESXY
@@ -717,7 +717,7 @@ AMS::UBUV,UBUV,AMS,ETF,IE00BWT3KJ20,IE00BWT3KJ20,extended,secondary_cross_listin
 AMS::UBUW,UBUW,AMS,ETF,IE00BWT3KL42,IE00BWT3KL42,extended,secondary_cross_listing,XETRA::UBUW
 AMS::UBUX,UBUX,AMS,ETF,IE00BWT3KN65,IE00BWT3KN65,extended,secondary_cross_listing,XETRA::UBUX
 AMS::UCTA,UCTA,AMS,ETF,IE000MGAVJV3,IE000MGAVJV3,core,primary_listing,AMS::UCTA
-AMS::UE24,UE24,AMS,ETF,LU1169825954,LU1169825954,core,primary_listing,AMS::UE24
+AMS::UE24,UE24,AMS,ETF,LU1169825954,LU1169825954,extended,secondary_cross_listing,SIX::SGPDU
 AMS::UE25,UE25,AMS,ETF,LU1215461085,LU1215461085,extended,secondary_cross_listing,LSE::UC97
 AMS::UE27,UE27,AMS,ETF,LU1215461325,LU1215461325,extended,secondary_cross_listing,XETRA::UET0
 AMS::UE28,UE28,AMS,ETF,IE00BWT3KS11,IE00BWT3KS11,extended,secondary_cross_listing,SIX::AUHEUA
@@ -772,9 +772,9 @@ AMS::V3EL,V3EL,AMS,ETF,IE000NRGX9M3,IE000NRGX9M3,extended,secondary_cross_listin
 AMS::V3GE,V3GE,AMS,ETF,IE00BNDS1Q47,IE00BNDS1Q47,extended,secondary_cross_listing,XETRA::V3GE
 AMS::V3GF,V3GF,AMS,ETF,IE00BNDS1P30,IE00BNDS1P30,extended,secondary_cross_listing,XETRA::V3GF
 AMS::V3NA,V3NA,AMS,ETF,IE000O58J820,IE000O58J820,extended,secondary_cross_listing,LSE::V3NA
-AMS::V3NL,V3NL,AMS,ETF,IE000L2ZNB07,IE000L2ZNB07,extended,secondary_cross_listing,LSE::V3NM
+AMS::V3NL,V3NL,AMS,ETF,IE000L2ZNB07,IE000L2ZNB07,extended,secondary_cross_listing,LSE::V3NL
 AMS::V3PA,V3PA,AMS,ETF,IE000GOJO2A3,IE000GOJO2A3,extended,secondary_cross_listing,LSE::V3PB
-AMS::V3PL,V3PL,AMS,ETF,IE0008T6IUX0,IE0008T6IUX0,extended,secondary_cross_listing,LSE::V3PM
+AMS::V3PL,V3PL,AMS,ETF,IE0008T6IUX0,IE0008T6IUX0,extended,secondary_cross_listing,LSE::V3PL
 AMS::V3RE,V3RE,AMS,ETF,IE000QADMYA3,IE000QADMYA3,extended,secondary_cross_listing,LSE::V3RE
 AMS::V3RF,V3RF,AMS,ETF,IE000F37PGZ3,IE000F37PGZ3,extended,secondary_cross_listing,LSE::V3RF
 AMS::V40A,V40A,AMS,ETF,IE00BMVB5M21,IE00BMVB5M21,extended,secondary_cross_listing,XETRA::V40A
@@ -16041,6 +16041,7 @@ Euronext::ACCB,ACCB,Euronext,Stock,BE0003696102,BE0003696102,core,primary_listin
 Euronext::ACE29,ACE29,Euronext,ETF,LU2823896811,LU2823896811,extended,secondary_cross_listing,XETRA::BJLW
 Euronext::ACE32,ACE32,Euronext,ETF,LU2823895847,LU2823895847,extended,secondary_cross_listing,XETRA::BJLX
 Euronext::ACKB,ACKB,Euronext,Stock,BE0003764785,BE0003764785,extended,secondary_cross_listing,LSE::0GYM
+Euronext::ACSW,ACSW,Euronext,ETF,IE000CYC2B65,IE000CYC2B65,extended,secondary_cross_listing,AMS::ACSW
 Euronext::ACWE,ACWE,Euronext,ETF,IE00B44Z5B48,IE00B44Z5B48,extended,secondary_cross_listing,LSE::ACWD
 Euronext::ADAW,ADAW,Euronext,ETF,GB00BNGJ9J32,GB00BNGJ9J32,extended,secondary_cross_listing,XETRA::WADA
 Euronext::ADOC,ADOC,Euronext,Stock,FR0011184241,FR0011184241,core,primary_listing,Euronext::ADOC
@@ -16065,8 +16066,11 @@ Euronext::AI,AI,Euronext,Stock,FR0000120073,FR0000120073,core,primary_listing,Eu
 Euronext::AIAA,AIAA,Euronext,ETF,IE000Q9W2IR3,IE000Q9W2IR3,extended,secondary_cross_listing,LSE::AIAA
 Euronext::AIGAP,AIGAP,Euronext,ETF,GB00B15KYH63,GB00B15KYH63,extended,secondary_cross_listing,LSE::AGAP
 Euronext::AIGPP,AIGPP,Euronext,ETF,GB00B15KYF40,GB00B15KYF40,extended,secondary_cross_listing,LSE::AIGP
+Euronext::AINF,AINF,Euronext,ETF,IE000X59ZHE2,IE000X59ZHE2,extended,secondary_cross_listing,LSE::AINF
 Euronext::AINJ,AINJ,Euronext,ETF,CH1360612134,CH1360612134,core,primary_listing,Euronext::AINJ
+Euronext::AIPU,AIPU,Euronext,ETF,IE000N0TTJQ9,IE000N0TTJQ9,extended,secondary_cross_listing,XETRA::AIPT
 Euronext::AIR,AIR,Euronext,Stock,NL0000235190,NL0000235190,extended,secondary_cross_listing,LSE::0KVV
+Euronext::AIRR,AIRR,Euronext,ETF,IE000U6ABUJ7,IE000U6ABUJ7,extended,secondary_cross_listing,XETRA::IRFT
 Euronext::AKE,AKE,Euronext,Stock,FR0010313833,FR0010313833,core,primary_listing,Euronext::AKE
 Euronext::AKW,AKW,Euronext,Stock,FR0000053027,FR0000053027,core,primary_listing,Euronext::AKW
 Euronext::AL2SI,AL2SI,Euronext,Stock,FR0013341781,FR0013341781,core,primary_listing,Euronext::AL2SI
@@ -16350,6 +16354,7 @@ Euronext::ALXIL,ALXIL,Euronext,Stock,FR0004034072,FR0004034072,core,primary_list
 Euronext::AM,AM,Euronext,Stock,FR0014004L86,FR0014004L86,core,primary_listing,Euronext::AM
 Euronext::AM3A,AM3A,Euronext,ETF,LU1681046691,LU1681046691,extended,secondary_cross_listing,XETRA::DE5A
 Euronext::AMUN,AMUN,Euronext,Stock,FR0004125920,FR0004125920,core,primary_listing,Euronext::AMUN
+Euronext::ANAU,ANAU,Euronext,ETF,IE000QDFFK00,IE000QDFFK00,extended,secondary_cross_listing,XETRA::ANAU
 Euronext::ANRJ,ANRJ,Euronext,ETF,FR0010930644,FR0010930644,core,primary_listing,Euronext::ANRJ
 Euronext::ANTIN,ANTIN,Euronext,Stock,FR0014005AL0,FR0014005AL0,core,primary_listing,Euronext::ANTIN
 Euronext::ANX,ANX,Euronext,ETF,LU1681038243,LU1681038243,extended,secondary_cross_listing,XETRA::6AQQ
@@ -16656,6 +16661,7 @@ Euronext::EMHD,EMHD,Euronext,ETF,IE00BYYXBF44,IE00BYYXBF44,extended,secondary_cr
 Euronext::EMIS,EMIS,Euronext,ETF,LU1659681230,LU1659681230,extended,secondary_cross_listing,XETRA::ZSRN
 Euronext::EMLC,EMLC,Euronext,ETF,IE00BDS67326,IE00BDS67326,extended,secondary_cross_listing,LSE::EMGB
 Euronext::EMLD,EMLD,Euronext,ETF,IE00B4613386,IE00B4613386,extended,secondary_cross_listing,LSE::EMDD
+Euronext::EMME,EMME,Euronext,ETF,IE000PHR51Q6,IE000PHR51Q6,core,primary_listing,Euronext::EMME
 Euronext::EMQQ,EMQQ,Euronext,ETF,IE00BFYN8Y92,IE00BFYN8Y92,extended,secondary_cross_listing,LSE::EMQP
 Euronext::EMRG,EMRG,Euronext,ETF,IE00B469F816,IE00B469F816,extended,secondary_cross_listing,LSE::EMRD
 Euronext::EMSR,EMSR,Euronext,ETF,LU1291098314,LU1291098314,extended,secondary_cross_listing,XETRA::ESRI
@@ -16694,6 +16700,7 @@ Euronext::ESGE,ESGE,Euronext,ETF,LU1940199711,LU1940199711,extended,secondary_cr
 Euronext::ESGH,ESGH,Euronext,ETF,LU1940199984,LU1940199984,core,primary_listing,Euronext::ESGH
 Euronext::ESON,ESON,Euronext,Stock,PTESO0AM0000,PTESO0AM0000,core,primary_listing,Euronext::ESON
 Euronext::ESPO,ESPO,Euronext,ETF,IE00BYWQWR46,IE00BYWQWR46,extended,secondary_cross_listing,LSE::ESGB
+Euronext::ESPX,ESPX,Euronext,ETF,IE000R9FA4A0,IE000R9FA4A0,extended,secondary_cross_listing,XETRA::ZA30
 Euronext::ETBB,ETBB,Euronext,ETF,FR0012740983,FR0012740983,core,primary_listing,Euronext::ETBB
 Euronext::ETDD,ETDD,Euronext,ETF,FR0012739431,FR0012739431,core,primary_listing,Euronext::ETDD
 Euronext::ETL,ETL,Euronext,Stock,FR0010221234,FR0010221234,core,primary_listing,Euronext::ETL
@@ -16701,6 +16708,7 @@ Euronext::ETZ,ETZ,Euronext,ETF,FR0011550193,FR0011550193,core,primary_listing,Eu
 Euronext::ETZD,ETZD,Euronext,ETF,FR0011550672,FR0011550672,core,primary_listing,Euronext::ETZD
 Euronext::EUDIV,EUDIV,Euronext,ETF,LU0959210278,LU0959210278,core,primary_listing,Euronext::EUDIV
 Euronext::EUDV,EUDV,Euronext,ETF,IE00B5M1WJ87,IE00B5M1WJ87,extended,secondary_cross_listing,LSE::EUDI
+Euronext::EUEE,EUEE,Euronext,ETF,IE00000EF730,IE00000EF730,extended,secondary_cross_listing,XETRA::EUEE
 Euronext::EUR,EUR,Euronext,Stock,FR0000054678,FR0000054678,core,primary_listing,Euronext::EUR
 Euronext::EUSC,EUSC,Euronext,ETF,LU3086388124,LU3086388124,core,primary_listing,Euronext::EUSC
 Euronext::EUSRI,EUSRI,Euronext,ETF,LU1861137484,LU1861137484,extended,secondary_cross_listing,LSE::ESRG
@@ -16712,7 +16720,8 @@ Euronext::EWLD,EWLD,Euronext,ETF,LU2655993207,LU2655993207,core,primary_listing,
 Euronext::EWRD,EWRD,Euronext,ETF,LU1291108642,LU1291108642,extended,secondary_cross_listing,XETRA::EWRD
 Euronext::EWSP,EWSP,Euronext,ETF,IE000MLMNYS0,IE000MLMNYS0,extended,secondary_cross_listing,LSE::EWSP
 Euronext::EXA,EXA,Euronext,Stock,FR0000062671,FR0000062671,core,primary_listing,Euronext::EXA
-Euronext::EXCN,EXCN,Euronext,ETF,IE0006D3PGW3,IE0006D3PGW3,extended,secondary_cross_listing,LSE::EXCN
+Euronext::EXCH,EXCH,Euronext,ETF,IE00BMG6Z448,IE00BMG6Z448,extended,secondary_cross_listing,LSE::EXCS
+Euronext::EXCN,EXCN,Euronext,ETF,IE0006D3PGW3,IE0006D3PGW3,extended,secondary_cross_listing,LSE::EEXC
 Euronext::EXE,EXE,Euronext,Stock,FR0004527638,FR0004527638,core,primary_listing,Euronext::EXE
 Euronext::EXENS,EXENS,Euronext,Stock,FR001400Q9V2,FR001400Q9V2,core,primary_listing,Euronext::EXENS
 Euronext::EXM,EXM,Euronext,Stock,BE0003808251,BE0003808251,extended,secondary_cross_listing,LSE::0EEV
@@ -16734,7 +16743,7 @@ Euronext::FLEXD,FLEXD,Euronext,Stock,PTFXD0AM0018,PTFXD0AM0018,core,primary_list
 Euronext::FLOB,FLOB,Euronext,Stock,BE0974502347,BE0974502347,core,primary_listing,Euronext::FLOB
 Euronext::FLQA,FLQA,Euronext,ETF,IE00BFWXDV39,IE00BFWXDV39,extended,secondary_cross_listing,LSE::FLQA
 Euronext::FLSP,FLSP,Euronext,Stock,BE0003847648,BE0003847648,core,primary_listing,Euronext::FLSP
-Euronext::FLUSA,FLUSA,Euronext,ETF,IE000E02WFD5,IE000E02WFD5,extended,secondary_cross_listing,XETRA::SHOR
+Euronext::FLUSA,FLUSA,Euronext,ETF,IE000E02WFD5,IE000E02WFD5,extended,secondary_cross_listing,LSE::SHOR
 Euronext::FLUX,FLUX,Euronext,Stock,BE0974265945,BE0974265945,extended,secondary_cross_listing,LSE::0Q7U
 Euronext::FLXT,FLXT,Euronext,ETF,IE000CM02H85,IE000CM02H85,extended,secondary_cross_listing,LSE::FLXT
 Euronext::FLXU,FLXU,Euronext,ETF,IE00BF2B0P08,IE00BF2B0P08,extended,secondary_cross_listing,LSE::FLXU
@@ -16744,7 +16753,7 @@ Euronext::FMI,FMI,Euronext,ETF,LU1681037518,LU1681037518,core,primary_listing,Eu
 Euronext::FMONC,FMONC,Euronext,Stock,FR001400SU99,FR001400SU99,core,primary_listing,Euronext::FMONC
 Euronext::FNAC,FNAC,Euronext,Stock,FR0011476928,FR0011476928,core,primary_listing,Euronext::FNAC
 Euronext::FOFD,FOFD,Euronext,ETF,IE000ZOKLHY7,IE000ZOKLHY7,extended,secondary_cross_listing,LSE::FRFD
-Euronext::FOHW,FOHW,Euronext,ETF,IE0003WEWAX4,IE0003WEWAX4,extended,secondary_cross_listing,LSE::FRHW
+Euronext::FOHW,FOHW,Euronext,ETF,IE0003WEWAX4,IE0003WEWAX4,extended,secondary_cross_listing,LSE::FOHW
 Euronext::FORSE,FORSE,Euronext,Stock,FR0014005SB3,FR0014005SB3,core,primary_listing,Euronext::FORSE
 Euronext::FOU,FOU,Euronext,Stock,BE0003752665,BE0003752665,core,primary_listing,Euronext::FOU
 Euronext::FPG,FPG,Euronext,Stock,FR0000074197,FR0000074197,core,primary_listing,Euronext::FPG
@@ -16786,6 +16795,7 @@ Euronext::GIMB,GIMB,Euronext,Stock,BE0003699130,BE0003699130,extended,secondary_
 Euronext::GISE,GISE,Euronext,ETF,LU1910940268,LU1910940268,extended,secondary_cross_listing,XETRA::B8TQ
 Euronext::GJAJ,GJAJ,Euronext,Stock,FR0004010338,FR0004010338,core,primary_listing,Euronext::GJAJ
 Euronext::GLDM,GLDM,Euronext,ETF,LU0854423687,LU0854423687,core,primary_listing,Euronext::GLDM
+Euronext::GLDU,GLDU,Euronext,ETF,LU2611731824,LU2611731824,extended,secondary_cross_listing,XETRA::CD91
 Euronext::GLE,GLE,Euronext,Stock,FR0000130809,FR0000130809,core,primary_listing,Euronext::GLE
 Euronext::GLFI,GLFI,Euronext,ETF,IE000KYX7IP4,IE000KYX7IP4,extended,secondary_cross_listing,XETRA::WEL7
 Euronext::GLHL,GLHL,Euronext,ETF,IE0006FM6MI8,IE0006FM6MI8,extended,secondary_cross_listing,XETRA::WEL9
@@ -16861,6 +16871,7 @@ Euronext::HWOE,HWOE,Euronext,ETF,IE000QMIHY81,IE000QMIHY81,extended,secondary_cr
 Euronext::HWSS,HWSS,Euronext,ETF,IE000C692SN6,IE000C692SN6,extended,secondary_cross_listing,LSE::HWSC
 Euronext::HYBB,HYBB,Euronext,ETF,LU1215415214,LU1215415214,core,primary_listing,Euronext::HYBB
 Euronext::HYCC,HYCC,Euronext,ETF,LU2346257210,LU2346257210,core,primary_listing,Euronext::HYCC
+Euronext::HYDP,HYDP,Euronext,ETF,IE000W1AURU9,IE000W1AURU9,extended,secondary_cross_listing,AMS::HYDP
 Euronext::HYDRO,HYDRO,Euronext,ETF,LU2365458145,LU2365458145,extended,secondary_cross_listing,XETRA::ASRS
 Euronext::HYDUS,HYDUS,Euronext,ETF,LU2533813023,LU2533813023,extended,secondary_cross_listing,XETRA::ASRZ
 Euronext::HYEM,HYEM,Euronext,ETF,IE00BF541080,IE00BF541080,extended,secondary_cross_listing,LSE::HYEM
@@ -16872,10 +16883,13 @@ Euronext::IAM,IAM,Euronext,Stock,MA0000011488,MA0000011488,extended,secondary_cr
 Euronext::IART,IART,Euronext,ETF,IE000G0E83X3,IE000G0E83X3,extended,secondary_cross_listing,XETRA::IART
 Euronext::IB27,IB27,Euronext,ETF,IE000ZOI8OK5,IE000ZOI8OK5,extended,secondary_cross_listing,XETRA::IB27
 Euronext::IB36,IB36,Euronext,ETF,IE000AD2AYN2,IE000AD2AYN2,extended,secondary_cross_listing,XETRA::IB36
+Euronext::IB37,IB37,Euronext,ETF,IE0007SRI1C7,IE0007SRI1C7,extended,secondary_cross_listing,XETRA::IB37
+Euronext::IB7A,IB7A,Euronext,ETF,IE00BYVQ9G36,IE00BYVQ9G36,core,primary_listing,Euronext::IB7A
 Euronext::IBAB,IBAB,Euronext,Stock,BE0003766806,BE0003766806,extended,secondary_cross_listing,LSE::0GZK
 Euronext::IBE7,IBE7,Euronext,ETF,IE000H5X52W8,IE000H5X52W8,extended,secondary_cross_listing,XETRA::CEBD
 Euronext::IBS,IBS,Euronext,Stock,PTIBS0AM0008,PTIBS0AM0008,extended,secondary_cross_listing,LSE::0KJ7
 Euronext::ICAD,ICAD,Euronext,Stock,FR0000035081,FR0000035081,core,primary_listing,Euronext::ICAD
+Euronext::ICHN,ICHN,Euronext,ETF,IE00BJ5JPG56,IE00BJ5JPG56,extended,secondary_cross_listing,XETRA::ICGA
 Euronext::ID36,ID36,Euronext,ETF,IE000REC8UF0,IE000REC8UF0,extended,secondary_cross_listing,AMS::ID36
 Euronext::ID37,ID37,Euronext,ETF,IE00004OA765,IE00004OA765,extended,secondary_cross_listing,AMS::ID37
 Euronext::IDIP,IDIP,Euronext,Stock,FR0000051393,FR0000051393,core,primary_listing,Euronext::IDIP
@@ -16884,10 +16898,12 @@ Euronext::IEMO,IEMO,Euronext,ETF,IE00BQN1K786,IE00BQN1K786,extended,secondary_cr
 Euronext::IEP,IEP,Euronext,Stock,BE0003748622,BE0003748622,extended,secondary_cross_listing,LSE::0FQN
 Euronext::IESZ,IESZ,Euronext,ETF,IE00BQN1KC32,IE00BQN1KC32,extended,secondary_cross_listing,LSE::IEFS
 Euronext::IG35,IG35,Euronext,ETF,IE000O1FWAW6,IE000O1FWAW6,extended,secondary_cross_listing,XETRA::IG35
+Euronext::IGLU,IGLU,Euronext,ETF,IE000578J297,IE000578J297,core,primary_listing,Euronext::IGLU
 Euronext::IMDA,IMDA,Euronext,Stock,FR0000033243,FR0000033243,core,primary_listing,Euronext::IMDA
 Euronext::IMIE,IMIE,Euronext,ETF,IE00B3YLTY66,IE00B3YLTY66,extended,secondary_cross_listing,LSE::IMID
 Euronext::IMMO,IMMO,Euronext,Stock,BE0003599108,BE0003599108,extended,secondary_cross_listing,LSE::0NC0
 Euronext::IMMOU,IMMOU,Euronext,Stock,BE0003893139,BE0003893139,core,primary_listing,Euronext::IMMOU
+Euronext::INCI,INCI,Euronext,ETF,IE0007FM00T9,IE0007FM00T9,extended,secondary_cross_listing,AMS::INCI
 Euronext::INCLU,INCLU,Euronext,Stock,BE0974374069,BE0974374069,extended,secondary_cross_listing,FSX::9ZS
 Euronext::INDEP,INDEP,Euronext,ETF,LU3180074463,LU3180074463,extended,secondary_cross_listing,XETRA::SOVE
 Euronext::INDO,INDO,Euronext,ETF,LU1900065811,LU1900065811,extended,secondary_cross_listing,XETRA::LYXI
@@ -16914,6 +16930,7 @@ Euronext::IU28-EUR,IU28-EUR,Euronext,ETF,IE0008YWAFL1,IE0008YWAFL1,extended,seco
 Euronext::IU29-EUR,IU29-EUR,Euronext,ETF,IE00094KNQN4,IE00094KNQN4,extended,secondary_cross_listing,AMS::IU29
 Euronext::IVA,IVA,Euronext,Stock,FR0013233012,FR0013233012,core,primary_listing,Euronext::IVA
 Euronext::IWDS,IWDS,Euronext,ETF,IE000F9IDGB5,IE000F9IDGB5,extended,secondary_cross_listing,LSE::IWDS
+Euronext::IX29,IX29,Euronext,ETF,IE000UJSC3C9,IE000UJSC3C9,extended,secondary_cross_listing,XETRA::B29I
 Euronext::JAPAN,JAPAN,Euronext,ETF,IE000D0T0BO1,IE000D0T0BO1,extended,secondary_cross_listing,XETRA::FLXJ
 Euronext::JBEM,JBEM,Euronext,ETF,LU1481202692,LU1481202692,extended,secondary_cross_listing,XETRA::JBEM
 Euronext::JBOG,JBOG,Euronext,Stock,FR0012872141,FR0012872141,core,primary_listing,Euronext::JBOG
@@ -16933,6 +16950,7 @@ Euronext::JPNH,JPNH,Euronext,ETF,FR0011475078,FR0011475078,core,primary_listing,
 Euronext::JPNK,JPNK,Euronext,ETF,LU1681038912,LU1681038912,extended,secondary_cross_listing,XETRA::JP40
 Euronext::JPNY,JPNY,Euronext,ETF,LU1681039050,LU1681039050,core,primary_listing,Euronext::JPNY
 Euronext::JPXH,JPXH,Euronext,ETF,LU2269164310,LU2269164310,extended,secondary_cross_listing,XETRA::JARH
+Euronext::JPXY,JPXY,Euronext,ETF,LU2233156749,LU2233156749,extended,secondary_cross_listing,LSE::JARI
 Euronext::KBC,KBC,Euronext,Stock,BE0003565737,BE0003565737,extended,secondary_cross_listing,LSE::0EYG
 Euronext::KBCA,KBCA,Euronext,Stock,BE0003867844,BE0003867844,extended,secondary_cross_listing,LSE::0MFW
 Euronext::KER,KER,Euronext,Stock,FR0000121485,FR0000121485,core,primary_listing,Euronext::KER
@@ -16954,6 +16972,7 @@ Euronext::LI,LI,Euronext,Stock,FR0000121964,FR0000121964,core,primary_listing,Eu
 Euronext::LIDO,LIDO,Euronext,ETF,CH1275043318,CH1275043318,extended,secondary_cross_listing,AMS::LIDO
 Euronext::LIN,LIN,Euronext,Stock,FR0004156297,FR0004156297,core,primary_listing,Euronext::LIN
 Euronext::LIT,LIT,Euronext,Stock,PTLIT0AE0005,PTLIT0AE0005,core,primary_listing,Euronext::LIT
+Euronext::LJPN,LJPN,Euronext,ETF,LU2090063673,LU2090063673,core,primary_listing,Euronext::LJPN
 Euronext::LNA,LNA,Euronext,Stock,FR0004170017,FR0004170017,core,primary_listing,Euronext::LNA
 Euronext::LOCAL,LOCAL,Euronext,Stock,FR001400SA10,FR001400SA10,core,primary_listing,Euronext::LOCAL
 Euronext::LOTB,LOTB,Euronext,Stock,BE0003604155,BE0003604155,extended,secondary_cross_listing,LSE::0F4O
@@ -16990,6 +17009,7 @@ Euronext::MEH,MEH,Euronext,ETF,LU1812091194,LU1812091194,extended,secondary_cros
 Euronext::MELE,MELE,Euronext,Stock,BE0165385973,BE0165385973,extended,secondary_cross_listing,LSE::0FA0
 Euronext::MERY,MERY,Euronext,Stock,FR0010241638,FR0010241638,core,primary_listing,Euronext::MERY
 Euronext::METE,METE,Euronext,ETF,IE000IM4K4K2,IE000IM4K4K2,extended,secondary_cross_listing,XETRA::FLRA
+Euronext::METL,METL,Euronext,ETF,IE000ROSD5J6,IE000ROSD5J6,extended,secondary_cross_listing,LSE::METG
 Euronext::MEU,MEU,Euronext,ETF,FR0010261198,FR0010261198,core,primary_listing,Euronext::MEU
 Euronext::MEUD,MEUD,Euronext,ETF,LU0908500753,LU0908500753,extended,secondary_cross_listing,LSE::MEUD
 Euronext::MEUR,MEUR,Euronext,ETF,LU3046617984,LU3046617984,extended,secondary_cross_listing,XETRA::MEUR
@@ -17134,6 +17154,7 @@ Euronext::MRN,MRN,Euronext,Stock,FR0000039620,FR0000039620,core,primary_listing,
 Euronext::MSE,MSE,Euronext,ETF,FR0007054358,FR0007054358,core,primary_listing,Euronext::MSE
 Euronext::MSES,MSES,Euronext,ETF,FR001400ZGP1,FR001400ZGP1,core,primary_listing,Euronext::MSES
 Euronext::MSET,MSET,Euronext,ETF,LU3299677271,LU3299677271,extended,secondary_cross_listing,XETRA::MSET
+Euronext::MSUD,MSUD,Euronext,ETF,IE000OPODKS3,IE000OPODKS3,core,primary_listing,Euronext::MSUD
 Euronext::MTA,MTA,Euronext,ETF,LU1650487413,LU1650487413,extended,secondary_cross_listing,LSE::0HGY
 Euronext::MTB,MTB,Euronext,ETF,LU1650488494,LU1650488494,extended,secondary_cross_listing,XETRA::LYQ3
 Euronext::MTD,MTD,Euronext,ETF,LU1287023185,LU1287023185,extended,secondary_cross_listing,XETRA::LYXD
@@ -17146,15 +17167,20 @@ Euronext::MTPI,MTPI,Euronext,ETF,IE00BMG6Z448,IE00BMG6Z448,extended,secondary_cr
 Euronext::MTU,MTU,Euronext,Stock,FR0000038606,FR0000038606,core,primary_listing,Euronext::MTU
 Euronext::MUS,MUS,Euronext,ETF,IE00B5WFQ436,IE00B5WFQ436,extended,secondary_cross_listing,LSE::HMUD
 Euronext::MUSA,MUSA,Euronext,ETF,IE0002W8NB38,IE0002W8NB38,core,primary_listing,Euronext::MUSA
+Euronext::MUSD,MUSD,Euronext,ETF,IE0002W8NB38,IE0002W8NB38,extended,secondary_cross_listing,Euronext::MUSA
 Euronext::MUSRI,MUSRI,Euronext,ETF,LU1953137681,LU1953137681,core,primary_listing,Euronext::MUSRI
+Euronext::MVEA,MVEA,Euronext,ETF,IE00BKVL7331,IE00BKVL7331,extended,secondary_cross_listing,LSE::MVEA
+Euronext::MVEW,MVEW,Euronext,ETF,IE00BKVL7778,IE00BKVL7778,extended,secondary_cross_listing,LSE::MVEW
 Euronext::MWO,MWO,Euronext,ETF,LU1832418773,LU1832418773,extended,secondary_cross_listing,XETRA::LMWE
 Euronext::MWOQ,MWOQ,Euronext,ETF,IE000M86QRT4,IE000M86QRT4,extended,secondary_cross_listing,XETRA::MWOQ
 Euronext::MWOS,MWOS,Euronext,ETF,IE0004CIQ1O4,IE0004CIQ1O4,extended,secondary_cross_listing,XETRA::MWOS
 Euronext::MWRD,MWRD,Euronext,ETF,IE000BI8OT95,IE000BI8OT95,extended,secondary_cross_listing,LSE::MWRL
 Euronext::MXJ,MXJ,Euronext,ETF,IE00B5SG8Z57,IE00B5SG8Z57,extended,secondary_cross_listing,LSE::HMXD
+Euronext::N1UD,N1UD,Euronext,ETF,IE00074JV7J1,IE00074JV7J1,core,primary_listing,Euronext::N1UD
 Euronext::NACON,NACON,Euronext,Stock,FR0013482791,FR0013482791,core,primary_listing,Euronext::NACON
 Euronext::NAE,NAE,Euronext,Stock,FR0000120669,FR0000120669,core,primary_listing,Euronext::NAE
 Euronext::NANO,NANO,Euronext,Stock,FR0011341205,FR0011341205,core,primary_listing,Euronext::NANO
+Euronext::NASQ,NASQ,Euronext,ETF,IE0001ZFMLN7,IE0001ZFMLN7,extended,secondary_cross_listing,AMS::NAQS
 Euronext::NATO,NATO,Euronext,ETF,IE000OJ5TQP4,IE000OJ5TQP4,extended,secondary_cross_listing,LSE::NATO
 Euronext::NBA,NBA,Euronext,Stock,PTNBA0AM0006,PTNBA0AM0006,extended,secondary_cross_listing,LSE::0MTZ
 Euronext::NCLR,NCLR,Euronext,ETF,IE0003BJ2JS4,IE0003BJ2JS4,extended,secondary_cross_listing,LSE::NCLP
@@ -17180,7 +17206,9 @@ Euronext::NXI,NXI,Euronext,Stock,FR0010112524,FR0010112524,core,primary_listing,
 Euronext::NYR,NYR,Euronext,Stock,BE0974294267,BE0974294267,extended,secondary_cross_listing,LSE::0RH8
 Euronext::NYXH,NYXH,Euronext,Stock,BE0974358906,BE0974358906,extended,secondary_cross_listing,NASDAQ::NYXH
 Euronext::OBEL,OBEL,Euronext,Stock,BE0003735496,BE0003735496,extended,secondary_cross_listing,LSE::0FBS
+Euronext::OBGE,OBGE,Euronext,ETF,IE0001O9L5K4,IE0001O9L5K4,extended,secondary_cross_listing,XETRA::OBGE
 Euronext::OBLI,OBLI,Euronext,ETF,FR0013346681,FR0013346681,core,primary_listing,Euronext::OBLI
+Euronext::OBUS,OBUS,Euronext,ETF,IE000YR7N5U8,IE000YR7N5U8,extended,secondary_cross_listing,XETRA::ODUS
 Euronext::ODET,ODET,Euronext,Stock,FR0000062234,FR0000062234,core,primary_listing,Euronext::ODET
 Euronext::OIHV,OIHV,Euronext,ETF,IE000NXF88S1,IE000NXF88S1,extended,secondary_cross_listing,LSE::OIGB
 Euronext::ONTEX,ONTEX,Euronext,Stock,BE0974276082,BE0974276082,extended,secondary_cross_listing,LSE::0QVQ
@@ -17285,6 +17313,7 @@ Euronext::RXL,RXL,Euronext,Stock,FR0010451203,FR0010451203,core,primary_listing,
 Euronext::S30,S30,Euronext,Stock,FR0013379484,FR0013379484,core,primary_listing,Euronext::S30
 Euronext::S500,S500,Euronext,ETF,IE000KXCEXR3,IE000KXCEXR3,extended,secondary_cross_listing,XETRA::F500
 Euronext::S500H,S500H,Euronext,ETF,IE00058MW3M8,IE00058MW3M8,core,primary_listing,Euronext::S500H
+Euronext::SAAI,SAAI,Euronext,ETF,IE000SNWS0L0,IE000SNWS0L0,extended,secondary_cross_listing,XETRA::IG3A
 Euronext::SABE,SABE,Euronext,Stock,FR0000060121,FR0000060121,core,primary_listing,Euronext::SABE
 Euronext::SACI,SACI,Euronext,Stock,FR0000061418,FR0000061418,core,primary_listing,Euronext::SACI
 Euronext::SADU,SADU,Euronext,ETF,IE000PEAJOT0,IE000PEAJOT0,extended,secondary_cross_listing,XETRA::SADU
@@ -17293,6 +17322,7 @@ Euronext::SAMS,SAMS,Euronext,Stock,FR0000060071,FR0000060071,core,primary_listin
 Euronext::SAN,SAN,Euronext,Stock,FR0000120578,FR0000120578,core,primary_listing,Euronext::SAN
 Euronext::SAUDI,SAUDI,Euronext,ETF,IE000C7DDDX4,IE000C7DDDX4,core,primary_listing,Euronext::SAUDI
 Euronext::SAVE,SAVE,Euronext,Stock,FR0000120107,FR0000120107,core,primary_listing,Euronext::SAVE
+Euronext::SAWI,SAWI,Euronext,ETF,IE00013A2XD6,IE00013A2XD6,extended,secondary_cross_listing,XETRA::CBUQ
 Euronext::SBT,SBT,Euronext,Stock,FR0000052680,FR0000052680,core,primary_listing,Euronext::SBT
 Euronext::SCB,SCB,Euronext,Stock,PTSCB0AM0001,PTSCB0AM0001,core,primary_listing,Euronext::SCB
 Euronext::SCHP,SCHP,Euronext,Stock,FR0000039109,FR0000039109,core,primary_listing,Euronext::SCHP
@@ -17310,6 +17340,7 @@ Euronext::SEQUA,SEQUA,Euronext,Stock,BE0974340722,BE0974340722,extended,secondar
 Euronext::SESG,SESG,Euronext,Stock,LU0088087324,LU0088087324,extended,secondary_cross_listing,LSE::0M6P
 Euronext::SFCA,SFCA,Euronext,Stock,FR0010209809,FR0010209809,core,primary_listing,Euronext::SFCA
 Euronext::SFPI,SFPI,Euronext,Stock,FR0004155000,FR0004155000,core,primary_listing,Euronext::SFPI
+Euronext::SGLH,SGLH,Euronext,ETF,IE000VMQ8IH9,IE000VMQ8IH9,core,primary_listing,Euronext::SGLH
 Euronext::SGO,SGO,Euronext,Stock,FR0000125007,FR0000125007,core,primary_listing,Euronext::SGO
 Euronext::SGQI,SGQI,Euronext,ETF,LU0832436512,LU0832436512,extended,secondary_cross_listing,XETRA::LGQI
 Euronext::SHUR,SHUR,Euronext,Stock,GG00BQZCBZ44,GG00BQZCBZ44,extended,secondary_cross_listing,FSX::S8V
@@ -17376,6 +17407,7 @@ Euronext::STU,STU,Euronext,ETF,IE00BKWQ0P07,IE00BKWQ0P07,extended,secondary_cros
 Euronext::STW,STW,Euronext,ETF,IE00BKWQ0H23,IE00BKWQ0H23,extended,secondary_cross_listing,LSE::HEAE
 Euronext::STZ,STZ,Euronext,ETF,IE00BKWQ0G16,IE00BKWQ0G16,extended,secondary_cross_listing,LSE::FNCE
 Euronext::SU,SU,Euronext,Stock,FR0000121972,FR0000121972,core,primary_listing,Euronext::SU
+Euronext::SUOA,SUOA,Euronext,ETF,IE00BKKKWJ26,IE00BKKKWJ26,extended,secondary_cross_listing,XETRA::5UOA
 Euronext::SW,SW,Euronext,Stock,FR0000121220,FR0000121220,core,primary_listing,Euronext::SW
 Euronext::SWP,SWP,Euronext,Stock,FR0004180578,FR0004180578,core,primary_listing,Euronext::SWP
 Euronext::SYENS,SYENS,Euronext,Stock,BE0974464977,BE0974464977,extended,secondary_cross_listing,FSX::2NF
@@ -17383,6 +17415,7 @@ Euronext::SYRUP,SYRUP,Euronext,ETF,CH1495416989,CH1495416989,extended,secondary_
 Euronext::TDBS,TDBS,Euronext,Stock,FR001400RIB4,FR001400RIB4,core,primary_listing,Euronext::TDBS
 Euronext::TDSA,TDSA,Euronext,Stock,PTTD10AM0000,PTTD10AM0000,extended,secondary_cross_listing,LSE::0N1O
 Euronext::TE,TE,Euronext,Stock,NL0014559478,NL0014559478,extended,secondary_cross_listing,LSE::0A8A
+Euronext::TEET,TEET,Euronext,ETF,NL0010731816,NL0010731816,extended,secondary_cross_listing,AMS::TEET
 Euronext::TELE,TELE,Euronext,ETF,LU1834988609,LU1834988609,extended,secondary_cross_listing,XETRA::LTCM
 Euronext::TELW,TELW,Euronext,ETF,IE000EFHIFG3,IE000EFHIFG3,extended,secondary_cross_listing,XETRA::MWOX
 Euronext::TEP,TEP,Euronext,Stock,FR0000051807,FR0000051807,core,primary_listing,Euronext::TEP
@@ -17412,11 +17445,13 @@ Euronext::TUB,TUB,Euronext,Stock,BE0003823409,BE0003823409,extended,secondary_cr
 Euronext::TVRB,TVRB,Euronext,Stock,CH0008175645,CH0008175645,core,primary_listing,Euronext::TVRB
 Euronext::TWN,TWN,Euronext,ETF,FR0010444786,FR0010444786,core,primary_listing,Euronext::TWN
 Euronext::U10HK,U10HK,Euronext,ETF,LU2338178648,LU2338178648,core,primary_listing,Euronext::U10HK
+Euronext::U13C,U13C,Euronext,ETF,LU1407887089,LU1407887089,extended,secondary_cross_listing,AMS::U13C
 Euronext::U13HK,U13HK,Euronext,ETF,LU2338178218,LU2338178218,core,primary_listing,Euronext::U13HK
 Euronext::U710H,U710H,Euronext,ETF,LU2338178481,LU2338178481,core,primary_listing,Euronext::U710H
 Euronext::UBBB,UBBB,Euronext,ETF,LU1525418726,LU1525418726,core,primary_listing,Euronext::UBBB
 Euronext::UBI,UBI,Euronext,Stock,FR0000054470,FR0000054470,core,primary_listing,Euronext::UBI
 Euronext::UCB,UCB,Euronext,Stock,BE0003739530,BE0003739530,extended,secondary_cross_listing,LSE::0NZT
+Euronext::UCEU,UCEU,Euronext,ETF,LU1681042609,LU1681042609,extended,secondary_cross_listing,LSE::CEUR
 Euronext::UCRP,UCRP,Euronext,ETF,LU1806495575,LU1806495575,extended,secondary_cross_listing,LSE::UCRP
 Euronext::UEFA,UEFA,Euronext,ETF,LU3086268573,LU3086268573,extended,secondary_cross_listing,XETRA::EDEX
 Euronext::UFF,UFF,Euronext,Stock,FR0000034548,FR0000034548,core,primary_listing,Euronext::UFF
@@ -17424,6 +17459,7 @@ Euronext::UKX,UKX,Euronext,ETF,IE00B42TW061,IE00B42TW061,extended,secondary_cros
 Euronext::UMI,UMI,Euronext,Stock,BE0974320526,BE0974320526,extended,secondary_cross_listing,LSE::0RUY
 Euronext::UNIC,UNIC,Euronext,ETF,LU2023678282,LU2023678282,extended,secondary_cross_listing,LSE::UNIC
 Euronext::URW,URW,Euronext,Stock,FR0013326246,FR0013326246,core,primary_listing,Euronext::URW
+Euronext::US03,US03,Euronext,ETF,IE000PBKBK34,IE000PBKBK34,core,primary_listing,Euronext::US03
 Euronext::US100,US100,Euronext,ETF,IE0008M1R3N4,IE0008M1R3N4,extended,secondary_cross_listing,LSE::U100
 Euronext::US37C,US37C,Euronext,ETF,LU1407888723,LU1407888723,extended,secondary_cross_listing,SIX::US3
 Euronext::US500,US500,Euronext,ETF,IE0006FAD976,IE0006FAD976,extended,secondary_cross_listing,XETRA::FSPU
@@ -17439,33 +17475,53 @@ Euronext::USRI,USRI,Euronext,ETF,IE000R85HL30,IE000R85HL30,extended,secondary_cr
 Euronext::USSM,USSM,Euronext,ETF,IE00050J4789,IE00050J4789,extended,secondary_cross_listing,XETRA::ESAG
 Euronext::UST,UST,Euronext,ETF,LU1829221024,LU1829221024,extended,secondary_cross_listing,LSE::NASD
 Euronext::USVE,USVE,Euronext,ETF,FR001400KH45,FR001400KH45,core,primary_listing,Euronext::USVE
+Euronext::V3AA,V3AA,Euronext,ETF,IE00BNG8L278,IE00BNG8L278,extended,secondary_cross_listing,LSE::V3AA
+Euronext::V3AL,V3AL,Euronext,ETF,IE00BNG8L385,IE00BNG8L385,extended,secondary_cross_listing,LSE::V3AL
+Euronext::V3EA,V3EA,Euronext,ETF,IE000QUOSE01,IE000QUOSE01,extended,secondary_cross_listing,LSE::V3EA
+Euronext::V3MA,V3MA,Euronext,ETF,IE000KPJJWM6,IE000KPJJWM6,extended,secondary_cross_listing,LSE::V3MB
+Euronext::V3ML,V3ML,Euronext,ETF,IE0001VXZTV7,IE0001VXZTV7,extended,secondary_cross_listing,LSE::V3ML
+Euronext::V3NL,V3NL,Euronext,ETF,IE000L2ZNB07,IE000L2ZNB07,extended,secondary_cross_listing,LSE::V3NL
+Euronext::V3PL,V3PL,Euronext,ETF,IE0008T6IUX0,IE0008T6IUX0,extended,secondary_cross_listing,LSE::V3PL
+Euronext::V3RE,V3RE,Euronext,ETF,IE000QADMYA3,IE000QADMYA3,extended,secondary_cross_listing,LSE::V3RE
 Euronext::VAC,VAC,Euronext,Stock,FR0000073041,FR0000073041,core,primary_listing,Euronext::VAC
 Euronext::VAF,VAF,Euronext,Stock,PTVAA0AM0019,PTVAA0AM0019,extended,secondary_cross_listing,LSE::0ZW8
 Euronext::VALD,VALD,Euronext,ETF,LU1481201702,LU1481201702,extended,secondary_cross_listing,XETRA::VALD
 Euronext::VAN,VAN,Euronext,Stock,BE0003839561,BE0003839561,extended,secondary_cross_listing,LSE::0IWV
 Euronext::VANTI,VANTI,Euronext,Stock,FR0013505062,FR0013505062,core,primary_listing,Euronext::VANTI
+Euronext::VAPX,VAPX,Euronext,ETF,IE00B9F5YL18,IE00B9F5YL18,extended,secondary_cross_listing,LSE::VAPX
 Euronext::VASTB,VASTB,Euronext,Stock,BE0003754687,BE0003754687,extended,secondary_cross_listing,LSE::0ET5
 Euronext::VBTC,VBTC,Euronext,ETF,DE000A28M8D0,DE000A28M8D0,extended,secondary_cross_listing,XETRA::VBTC
 Euronext::VCT,VCT,Euronext,Stock,FR0000031775,FR0000031775,core,primary_listing,Euronext::VCT
+Euronext::VECP,VECP,Euronext,ETF,IE00BZ163G84,IE00BZ163G84,extended,secondary_cross_listing,LSE::VECP
 Euronext::VETH,VETH,Euronext,ETF,DE000A3GPSP7,DE000A3GPSP7,extended,secondary_cross_listing,XETRA::VETH
 Euronext::VETO,VETO,Euronext,Stock,FR0004186856,FR0004186856,core,primary_listing,Euronext::VETO
+Euronext::VETY,VETY,Euronext,ETF,IE00BZ163H91,IE00BZ163H91,extended,secondary_cross_listing,LSE::VETY
+Euronext::VEUR,VEUR,Euronext,ETF,IE00B945VV12,IE00B945VV12,extended,secondary_cross_listing,LSE::VEUD
+Euronext::VEVE,VEVE,Euronext,ETF,IE00BKX55T58,IE00BKX55T58,extended,secondary_cross_listing,LSE::VDEV
+Euronext::VFEM,VFEM,Euronext,ETF,IE00B3VVMM84,IE00B3VVMM84,extended,secondary_cross_listing,LSE::VDEM
 Euronext::VGP,VGP,Euronext,Stock,BE0003878957,BE0003878957,extended,secondary_cross_listing,LSE::0HM0
+Euronext::VHYL,VHYL,Euronext,ETF,IE00B8GKDB10,IE00B8GKDB10,extended,secondary_cross_listing,LSE::VHYD
 Euronext::VIE,VIE,Euronext,Stock,FR0000124141,FR0000124141,core,primary_listing,Euronext::VIE
 Euronext::VIL,VIL,Euronext,Stock,FR0000050049,FR0000050049,core,primary_listing,Euronext::VIL
 Euronext::VIO,VIO,Euronext,Stock,BE0974271034,BE0974271034,extended,secondary_cross_listing,LSE::0QI2
 Euronext::VIRI,VIRI,Euronext,Stock,FR001400PVN6,FR001400PVN6,core,primary_listing,Euronext::VIRI
 Euronext::VIRP,VIRP,Euronext,Stock,FR0000031577,FR0000031577,core,primary_listing,Euronext::VIRP
 Euronext::VIV,VIV,Euronext,Stock,FR0000127771,FR0000127771,core,primary_listing,Euronext::VIV
+Euronext::VJPN,VJPN,Euronext,ETF,IE00B95PGT31,IE00B95PGT31,extended,secondary_cross_listing,LSE::VDJP
 Euronext::VK,VK,Euronext,Stock,FR0013506730,FR0013506730,core,primary_listing,Euronext::VK
 Euronext::VLA,VLA,Euronext,Stock,FR0004056851,FR0004056851,core,primary_listing,Euronext::VLA
 Euronext::VLED,VLED,Euronext,ETF,LU1481201025,LU1481201025,extended,secondary_cross_listing,XETRA::VLED
 Euronext::VLTSA,VLTSA,Euronext,Stock,FR0011995588,FR0011995588,core,primary_listing,Euronext::VLTSA
 Euronext::VMX,VMX,Euronext,Stock,FR0010291245,FR0010291245,core,primary_listing,Euronext::VMX
+Euronext::VNRT,VNRT,Euronext,ETF,IE00BKX55R35,IE00BKX55R35,extended,secondary_cross_listing,LSE::VDNR
 Euronext::VOLT,VOLT,Euronext,ETF,IE00BKLF1R75,IE00BKLF1R75,extended,secondary_cross_listing,LSE::CHRG
 Euronext::VRLA,VRLA,Euronext,Stock,FR0013447729,FR0013447729,core,primary_listing,Euronext::VRLA
 Euronext::VSUI,VSUI,Euronext,ETF,DE000A4A5Z72,DE000A4A5Z72,extended,secondary_cross_listing,XETRA::VESU
 Euronext::VTR,VTR,Euronext,Stock,FR0010309096,FR0010309096,core,primary_listing,Euronext::VTR
 Euronext::VU,VU,Euronext,Stock,FR0010282822,FR0010282822,core,primary_listing,Euronext::VU
+Euronext::VUCP,VUCP,Euronext,ETF,IE00BZ163K21,IE00BZ163K21,extended,secondary_cross_listing,LSE::VDCP
+Euronext::VUSA,VUSA,Euronext,ETF,IE00B3XXRP09,IE00B3XXRP09,extended,secondary_cross_listing,LSE::VUSA
+Euronext::VWRL,VWRL,Euronext,ETF,IE00B3RBWM25,IE00B3RBWM25,extended,secondary_cross_listing,LSE::VWRD
 Euronext::WAGA,WAGA,Euronext,Stock,FR0012532810,FR0012532810,core,primary_listing,Euronext::WAGA
 Euronext::WATC,WATC,Euronext,ETF,FR0014002CH1,FR0014002CH1,core,primary_listing,Euronext::WATC
 Euronext::WAVE,WAVE,Euronext,Stock,FR0013357621,FR0013357621,core,primary_listing,Euronext::WAVE
@@ -17474,6 +17530,7 @@ Euronext::WBLK,WBLK,Euronext,ETF,IE000940RNE6,IE000940RNE6,extended,secondary_cr
 Euronext::WBTC,WBTC,Euronext,ETF,GB00BJYDH287,GB00BJYDH287,extended,secondary_cross_listing,LSE::WXBT
 Euronext::WCBR,WCBR,Euronext,ETF,IE00BLPK3577,IE00BLPK3577,extended,secondary_cross_listing,LSE::CYSE
 Euronext::WCLD,WCLD,Euronext,ETF,IE00BJGWQN72,IE00BJGWQN72,extended,secondary_cross_listing,LSE::KLWD
+Euronext::WCSS,WCSS,Euronext,ETF,IE00BJ5JP329,IE00BJ5JP329,extended,secondary_cross_listing,XETRA::3SUE
 Euronext::WDAF,WDAF,Euronext,ETF,IE000017NMH7,IE000017NMH7,extended,secondary_cross_listing,LSE::WDAF
 Euronext::WDEF,WDEF,Euronext,ETF,IE0002Y8CX98,IE0002Y8CX98,extended,secondary_cross_listing,LSE::EUDF
 Euronext::WDGF,WDGF,Euronext,ETF,IE000KLC2EN9,IE000KLC2EN9,extended,secondary_cross_listing,LSE::WDFG
@@ -17485,12 +17542,16 @@ Euronext::WELL,WELL,Euronext,ETF,IE00BJQTJ848,IE00BJQTJ848,extended,secondary_cr
 Euronext::WEM,WEM,Euronext,ETF,IE000Q1M7HB8,IE000Q1M7HB8,extended,secondary_cross_listing,XETRA::WEMT
 Euronext::WEMT2,WEMT2,Euronext,ETF,IE000W8HP9L8,IE000W8HP9L8,extended,secondary_cross_listing,XETRA::ASRY
 Euronext::WEMTE,WEMTE,Euronext,ETF,IE0008FB2WZ1,IE0008FB2WZ1,extended,secondary_cross_listing,XETRA::ASRW
-Euronext::WENU,WENU,Euronext,ETF,IE0007UE04X9,IE0007UE04X9,extended,secondary_cross_listing,LSE::WENU
+Euronext::WENU,WENU,Euronext,ETF,IE0007UE04X9,IE0007UE04X9,extended,secondary_cross_listing,LSE::NRUC
 Euronext::WESE,WESE,Euronext,ETF,IE000K1P4V37,IE000K1P4V37,extended,secondary_cross_listing,XETRA::MWSH
 Euronext::WETFE,WETFE,Euronext,ETF,IE000A0GH076,IE000A0GH076,extended,secondary_cross_listing,XETRA::ESAN
 Euronext::WEWEU,WEWEU,Euronext,ETF,IE0008D0AIU9,IE0008D0AIU9,extended,secondary_cross_listing,XETRA::ESAE
 Euronext::WEXUS,WEXUS,Euronext,ETF,LU3351069201,LU3351069201,extended,secondary_cross_listing,XETRA::EEAZ
+Euronext::WFNS,WFNS,Euronext,ETF,IE00BJ5JP097,IE00BJ5JP097,extended,secondary_cross_listing,AMS::WFNS
 Euronext::WHATS,WHATS,Euronext,Stock,BE0003573814,BE0003573814,core,primary_listing,Euronext::WHATS
+Euronext::WHCS,WHCS,Euronext,ETF,IE00BJ5JNZ06,IE00BJ5JNZ06,extended,secondary_cross_listing,XETRA::CBUF
+Euronext::WINS,WINS,Euronext,ETF,IE00BJ5JP659,IE00BJ5JP659,extended,secondary_cross_listing,AMS::WINS
+Euronext::WITS,WITS,Euronext,ETF,IE00BJ5JNY98,IE00BJ5JNY98,extended,secondary_cross_listing,LSE::WITS
 Euronext::WLD,WLD,Euronext,ETF,FR0010315770,FR0010315770,core,primary_listing,Euronext::WLD
 Euronext::WLDC,WLDC,Euronext,ETF,FR0014003IY1,FR0014003IY1,core,primary_listing,Euronext::WLDC
 Euronext::WLDH,WLDH,Euronext,ETF,FR0011660927,FR0011660927,core,primary_listing,Euronext::WLDH
@@ -17510,6 +17571,7 @@ Euronext::X1G,X1G,Euronext,ETF,LU1681046774,LU1681046774,extended,secondary_cros
 Euronext::XBTI,XBTI,Euronext,ETF,DE000A3GK2N1,DE000A3GK2N1,extended,secondary_cross_listing,XETRA::XBTI
 Euronext::XFAB,XFAB,Euronext,Stock,BE0974310428,BE0974310428,extended,secondary_cross_listing,LSE::0ROZ
 Euronext::XIOR,XIOR,Euronext,Stock,BE0974288202,BE0974288202,extended,secondary_cross_listing,LSE::0RD8
+Euronext::XUSE,XUSE,Euronext,ETF,IE000R4ZNTN3,IE000R4ZNTN3,extended,secondary_cross_listing,LSE::XUSE
 Euronext::YIEL,YIEL,Euronext,ETF,LU1812090543,LU1812090543,extended,secondary_cross_listing,LSE::YIEL
 Euronext::ZEN,ZEN,Euronext,Stock,BE0003809267,BE0003809267,core,primary_listing,Euronext::ZEN
 Euronext::ZETH,ZETH,Euronext,ETF,DE000A3GMKD7,DE000A3GMKD7,extended,secondary_cross_listing,XETRA::ZETH
@@ -36929,6 +36991,7 @@ LSE::ARKG,ARKG,LSE,ETF,IE000O5M6XO1,IE000O5M6XO1,extended,secondary_cross_listin
 LSE::ARKI,ARKI,LSE,ETF,IE0003A512E4,IE0003A512E4,extended,secondary_cross_listing,LSE::ARCI
 LSE::ARKK,ARKK,LSE,ETF,IE000GA3D489,IE000GA3D489,extended,secondary_cross_listing,LSE::ARCK
 LSE::ARKS,ARKS,LSE,ETF,XS3107205695,XS3107205695,core,primary_listing,LSE::ARKS
+LSE::ARKX,ARKX,LSE,ETF,IE000AON7ET1,IE000AON7ET1,extended,secondary_cross_listing,LSE::ARCX
 LSE::ARMG,ARMG,LSE,ETF,IE000JCW3DZ3,IE000JCW3DZ3,core,primary_listing,LSE::ARMG
 LSE::ARMI,ARMI,LSE,ETF,XS3299467897,XS3299467897,core,primary_listing,LSE::ARMI
 LSE::ARMR,ARMR,LSE,ETF,IE000JCW3DZ3,IE000JCW3DZ3,extended,secondary_cross_listing,LSE::ARMG
@@ -36987,6 +37050,7 @@ LSE::AVGS,AVGS,LSE,ETF,IE0003R87OG3,IE0003R87OG3,core,primary_listing,LSE::AVGS
 LSE::AVGY,AVGY,LSE,ETF,XS3068776312,XS3068776312,extended,secondary_cross_listing,LSE::AVGI
 LSE::AVON,AVON,LSE,Stock,GB0000667013,GB0000667013,core,primary_listing,LSE::AVON
 LSE::AVSG,AVSG,LSE,ETF,IE0003R87OG3,IE0003R87OG3,extended,secondary_cross_listing,LSE::AVGS
+LSE::AWDS,AWDS,LSE,ETF,IE000629MKR4,IE000629MKR4,core,primary_listing,LSE::AWDS
 LSE::AWEG,AWEG,LSE,ETF,IE000YKHGYN2,IE000YKHGYN2,core,primary_listing,LSE::AWEG
 LSE::AWEM,AWEM,LSE,Stock,GB00BMZR7D19,GB00BMZR7D19,core,primary_listing,LSE::AWEM
 LSE::AWEX,AWEX,LSE,ETF,IE000YKHGYN2,IE000YKHGYN2,extended,secondary_cross_listing,LSE::AWEG
@@ -37125,8 +37189,9 @@ LSE::BRFI,BRFI,LSE,Stock,GB00B3SXM832,GB00B3SXM832,core,primary_listing,LSE::BRF
 LSE::BRGE,BRGE,LSE,Stock,GB00B01RDH75,GB00B01RDH75,core,primary_listing,LSE::BRGE
 LSE::BRIC,BRIC,LSE,ETF,IE00B1W57M07,IE00B1W57M07,core,primary_listing,LSE::BRIC
 LSE::BRIG,BRIG,LSE,Stock,GB0030961691,GB0030961691,core,primary_listing,LSE::BRIG
+LSE::BRIJ,BRIJ,LSE,ETF,IE000PS0J481,IE000PS0J481,core,primary_listing,LSE::BRIJ
 LSE::BRIK,BRIK,LSE,ETF,IE000QUCVEN9,IE000QUCVEN9,core,primary_listing,LSE::BRIK
-LSE::BRIP,BRIP,LSE,ETF,IE000PS0J481,IE000PS0J481,core,primary_listing,LSE::BRIP
+LSE::BRIP,BRIP,LSE,ETF,IE000PS0J481,IE000PS0J481,extended,secondary_cross_listing,LSE::BRIJ
 LSE::BRK,BRK,LSE,Stock,GB00B067N833,GB00B067N833,core,primary_listing,LSE::BRK
 LSE::BRKY,BRKY,LSE,ETF,XS3337164027,XS3337164027,core,primary_listing,LSE::BRKY
 LSE::BRLA,BRLA,LSE,Stock,GB0005058408,GB0005058408,core,primary_listing,LSE::BRLA
@@ -37512,6 +37577,7 @@ LSE::DDGC,DDGC,LSE,ETF,IE000EGGFVG6,IE000EGGFVG6,core,primary_listing,LSE::DDGC
 LSE::DEBS,DEBS,LSE,Stock,JE00BG6L7297,JE00BG6L7297,core,primary_listing,LSE::DEBS
 LSE::DEC,DEC,LSE,Stock,US25520W1071,US25520W1071,extended,secondary_cross_listing,NYSE::DEC
 LSE::DEFE,DEFE,LSE,ETF,LU3038520774,LU3038520774,core,primary_listing,LSE::DEFE
+LSE::DEFV,DEFV,LSE,ETF,IE0008GRJRO8,IE0008GRJRO8,core,primary_listing,LSE::DEFV
 LSE::DEL2,DEL2,LSE,ETF,IE00B4QNHH68,IE00B4QNHH68,core,primary_listing,LSE::DEL2
 LSE::DELT,DELT,LSE,Stock,GB00BNTY2N01,GB00BNTY2N01,core,primary_listing,LSE::DELT
 LSE::DEMD,DEMD,LSE,ETF,IE00BQQ3Q067,IE00BQQ3Q067,core,primary_listing,LSE::DEMD
@@ -37567,6 +37633,7 @@ LSE::DLN,DLN,LSE,Stock,GB0002652740,GB0002652740,core,primary_listing,LSE::DLN
 LSE::DLTM,DLTM,LSE,ETF,IE00B27YCK28,IE00B27YCK28,core,primary_listing,LSE::DLTM
 LSE::DMAD,DMAD,LSE,ETF,IE000544AJM3,IE000544AJM3,core,primary_listing,LSE::DMAD
 LSE::DMAG,DMAG,LSE,ETF,IE000FP52WM7,IE000FP52WM7,core,primary_listing,LSE::DMAG
+LSE::DMAT,DMAT,LSE,ETF,IE000FP52WM7,IE000FP52WM7,extended,secondary_cross_listing,LSE::DMAG
 LSE::DNLM,DNLM,LSE,Stock,GB00B1CKQ739,GB00B1CKQ739,core,primary_listing,LSE::DNLM
 LSE::DNM,DNM,LSE,Stock,GB00BLH32M40,GB00BLH32M40,core,primary_listing,LSE::DNM
 LSE::DOCG,DOCG,LSE,ETF,IE00BK5BC677,IE00BK5BC677,core,primary_listing,LSE::DOCG
@@ -37650,6 +37717,7 @@ LSE::EEJG,EEJG,LSE,ETF,IE00BHZPJ346,IE00BHZPJ346,extended,secondary_cross_listin
 LSE::EEUD,EEUD,LSE,ETF,IE00BHZPJ676,IE00BHZPJ676,core,primary_listing,LSE::EEUD
 LSE::EEWD,EEWD,LSE,ETF,IE00BG11HV38,IE00BG11HV38,core,primary_listing,LSE::EEWD
 LSE::EEWG,EEWG,LSE,ETF,IE00BG11HV38,IE00BG11HV38,extended,secondary_cross_listing,LSE::EEWD
+LSE::EEXC,EEXC,LSE,ETF,IE0006D3PGW3,IE0006D3PGW3,core,primary_listing,LSE::EEXC
 LSE::EEXF,EEXF,LSE,ETF,IE00B4L5ZG21,IE00B4L5ZG21,core,primary_listing,LSE::EEXF
 LSE::EGAS,EGAS,LSE,ETF,XS2872233403,XS2872233403,core,primary_listing,LSE::EGAS
 LSE::EGDM,EGDM,LSE,ETF,IE00BHZPJ122,IE00BHZPJ122,extended,secondary_cross_listing,LSE::EEDM
@@ -37713,6 +37781,7 @@ LSE::EMIG,EMIG,LSE,ETF,LU1974695790,LU1974695790,core,primary_listing,LSE::EMIG
 LSE::EMIM,EMIM,LSE,ETF,IE00BKM4GZ66,IE00BKM4GZ66,extended,secondary_cross_listing,LSE::EIMI
 LSE::EML,EML,LSE,Stock,IM00BDHDTX83,IM00BDHDTX83,core,primary_listing,LSE::EML
 LSE::EMLB,EMLB,LSE,ETF,IE00B4P11460,IE00B4P11460,core,primary_listing,LSE::EMLB
+LSE::EMLC,EMLC,LSE,ETF,IE00BDS67326,IE00BDS67326,extended,secondary_cross_listing,LSE::EMGB
 LSE::EMLI,EMLI,LSE,ETF,IE00BH3X8336,IE00BH3X8336,core,primary_listing,LSE::EMLI
 LSE::EMLO,EMLO,LSE,ETF,LU1720938841,LU1720938841,core,primary_listing,LSE::EMLO
 LSE::EMLP,EMLP,LSE,ETF,IE00B4P11460,IE00B4P11460,extended,secondary_cross_listing,LSE::EMLB
@@ -37734,6 +37803,7 @@ LSE::EMVC,EMVC,LSE,Stock,GB00BN4R5Q82,GB00BN4R5Q82,core,primary_listing,LSE::EMV
 LSE::EMVL,EMVL,LSE,ETF,IE00BG0SKF03,IE00BG0SKF03,core,primary_listing,LSE::EMVL
 LSE::EMXC,EMXC,LSE,ETF,LU2009202107,LU2009202107,core,primary_listing,LSE::EMXC
 LSE::EMXG,EMXG,LSE,ETF,LU2345046655,LU2345046655,core,primary_listing,LSE::EMXG
+LSE::EMXN,EMXN,LSE,ETF,LU2009202107,LU2009202107,extended,secondary_cross_listing,LSE::EMXC
 LSE::EMXU,EMXU,LSE,ETF,LU2345046655,LU2345046655,extended,secondary_cross_listing,LSE::EMXG
 LSE::ENCG,ENCG,LSE,ETF,IE00BFXR6159,IE00BFXR6159,core,primary_listing,LSE::ENCG
 LSE::ENCO,ENCO,LSE,ETF,IE00BFXR6159,IE00BFXR6159,extended,secondary_cross_listing,LSE::ENCG
@@ -37749,6 +37819,7 @@ LSE::ENRG,ENRG,LSE,Stock,GB00BNKVP754,GB00BNKVP754,core,primary_listing,LSE::ENR
 LSE::ENRU,ENRU,LSE,ETF,CH0346134338,CH0346134338,core,primary_listing,LSE::ENRU
 LSE::ENSI,ENSI,LSE,Stock,GB00BN7F1618,GB00BN7F1618,core,primary_listing,LSE::ENSI
 LSE::ENT,ENT,LSE,Stock,IM00B5VQMV65,IM00B5VQMV65,core,primary_listing,LSE::ENT
+LSE::ENTR,ENTR,LSE,ETF,IE000BLN64M9,IE000BLN64M9,core,primary_listing,LSE::ENTR
 LSE::ENW,ENW,LSE,Stock,GB0031775819,GB0031775819,core,primary_listing,LSE::ENW
 LSE::EOG,EOG,LSE,Stock,GB00B03CJS30,GB00B03CJS30,core,primary_listing,LSE::EOG
 LSE::EPAB,EPAB,LSE,ETF,LU2195226068,LU2195226068,core,primary_listing,LSE::EPAB
@@ -37774,6 +37845,7 @@ LSE::ERNS,ERNS,LSE,ETF,IE00BCRY6441,IE00BCRY6441,core,primary_listing,LSE::ERNS
 LSE::ERNU,ERNU,LSE,ETF,IE00BCRY6227,IE00BCRY6227,extended,secondary_cross_listing,LSE::ERND
 LSE::ERO,ERO,LSE,ETF,IE00BKWQ0Q14,IE00BKWQ0Q14,core,primary_listing,LSE::ERO
 LSE::ES15,ES15,LSE,ETF,IE00B5L65R35,IE00B5L65R35,core,primary_listing,LSE::ES15
+LSE::ESCE,ESCE,LSE,ETF,IE0000N55FP4,IE0000N55FP4,core,primary_listing,LSE::ESCE
 LSE::ESCT,ESCT,LSE,Stock,GB00BMCF8689,GB00BMCF8689,core,primary_listing,LSE::ESCT
 LSE::ESDG,ESDG,LSE,ETF,LU2059756598,LU2059756598,core,primary_listing,LSE::ESDG
 LSE::ESDU,ESDU,LSE,ETF,LU2059756598,LU2059756598,extended,secondary_cross_listing,LSE::ESDG
@@ -37815,7 +37887,7 @@ LSE::ESYS,ESYS,LSE,Stock,GB00BJL1ZF49,GB00BJL1ZF49,core,primary_listing,LSE::ESY
 LSE::ETHC,ETHC,LSE,ETF,CH1209763130,CH1209763130,extended,secondary_cross_listing,SIX::CETH-USD
 LSE::ETHP,ETHP,LSE,ETF,GB00BLD4ZM24,GB00BLD4ZM24,core,primary_listing,LSE::ETHP
 LSE::ETL,ETL,LSE,Stock,FR0010221234,FR0010221234,extended,secondary_cross_listing,Euronext::ETL
-LSE::ETRA,ETRA,LSE,ETF,IE000BLN64M9,IE000BLN64M9,core,primary_listing,LSE::ETRA
+LSE::ETRA,ETRA,LSE,ETF,IE000BLN64M9,IE000BLN64M9,extended,secondary_cross_listing,LSE::ENTR
 LSE::EU13,EU13,LSE,ETF,IE00B6YX5F63,IE00B6YX5F63,core,primary_listing,LSE::EU13
 LSE::EUA,EUA,LSE,Stock,GB0003230421,GB0003230421,core,primary_listing,LSE::EUA
 LSE::EUCO,EUCO,LSE,ETF,IE00B3T9LM79,IE00B3T9LM79,core,primary_listing,LSE::EUCO
@@ -37844,7 +37916,7 @@ LSE::EWG,EWG,LSE,Stock,GB00BLGXWY71,GB00BLGXWY71,core,primary_listing,LSE::EWG
 LSE::EWQX,EWQX,LSE,ETF,IE000L2SA8K5,IE000L2SA8K5,core,primary_listing,LSE::EWQX
 LSE::EWSP,EWSP,LSE,ETF,IE000MLMNYS0,IE000MLMNYS0,core,primary_listing,LSE::EWSP
 LSE::EWSX,EWSX,LSE,ETF,IE000MLMNYS0,IE000MLMNYS0,extended,secondary_cross_listing,LSE::EWSP
-LSE::EXCN,EXCN,LSE,ETF,IE0006D3PGW3,IE0006D3PGW3,core,primary_listing,LSE::EXCN
+LSE::EXCN,EXCN,LSE,ETF,IE0006D3PGW3,IE0006D3PGW3,extended,secondary_cross_listing,LSE::EEXC
 LSE::EXCS,EXCS,LSE,ETF,IE00BMG6Z448,IE00BMG6Z448,core,primary_listing,LSE::EXCS
 LSE::EXPN,EXPN,LSE,Stock,GB00B19NLV48,GB00B19NLV48,core,primary_listing,LSE::EXPN
 LSE::EXR,EXR,LSE,Stock,IE00BG0HDR01,IE00BG0HDR01,core,primary_listing,LSE::EXR
@@ -37871,6 +37943,7 @@ LSE::FARN,FARN,LSE,Stock,FI4000153309,FI4000153309,extended,secondary_cross_list
 LSE::FASA,FASA,LSE,ETF,IE0003RA2ZR3,IE0003RA2ZR3,core,primary_listing,LSE::FASA
 LSE::FASE,FASE,LSE,ETF,IE00BN7J5Z03,IE00BN7J5Z03,core,primary_listing,LSE::FASE
 LSE::FB3,FB3,LSE,ETF,IE00BK5C1B80,IE00BK5C1B80,extended,secondary_cross_listing,LSE::3FB
+LSE::FBIE,FBIE,LSE,ETF,IE000JEXZJT1,IE000JEXZJT1,core,primary_listing,LSE::FBIE
 LSE::FBRT,FBRT,LSE,ETF,JE00B78CP782,JE00B78CP782,core,primary_listing,LSE::FBRT
 LSE::FBT,FBT,LSE,ETF,IE00BL0L0H60,IE00BL0L0H60,core,primary_listing,LSE::FBT
 LSE::FBTU,FBTU,LSE,ETF,IE00BL0L0H60,IE00BL0L0H60,extended,secondary_cross_listing,LSE::FBT
@@ -37987,6 +38060,7 @@ LSE::FNTL,FNTL,LSE,Stock,GB00BG1THS43,GB00BG1THS43,core,primary_listing,LSE::FNT
 LSE::FNX,FNX,LSE,Stock,GB00BN789668,GB00BN789668,core,primary_listing,LSE::FNX
 LSE::FOG,FOG,LSE,Stock,CA3060711015,CA3060711015,extended,secondary_cross_listing,TSXV::FO
 LSE::FOGB,FOGB,LSE,ETF,IE00BLRPQH31,IE00BLRPQH31,core,primary_listing,LSE::FOGB
+LSE::FOHW,FOHW,LSE,ETF,IE0003WEWAX4,IE0003WEWAX4,core,primary_listing,LSE::FOHW
 LSE::FOOD,FOOD,LSE,ETF,IE00BLRPQH31,IE00BLRPQH31,extended,secondary_cross_listing,LSE::FOGB
 LSE::FORF,FORF,LSE,Stock,GB00BN7K5L93,GB00BN7K5L93,core,primary_listing,LSE::FORF
 LSE::FORG,FORG,LSE,Stock,IE000955MAJ1,IE000955MAJ1,core,primary_listing,LSE::FORG
@@ -38009,7 +38083,7 @@ LSE::FRFD,FRFD,LSE,ETF,IE000ZOKLHY7,IE000ZOKLHY7,core,primary_listing,LSE::FRFD
 LSE::FRG,FRG,LSE,Stock,CY0109692117,CY0109692117,core,primary_listing,LSE::FRG
 LSE::FRGD,FRGD,LSE,ETF,IE00BF2B0M76,IE00BF2B0M76,extended,secondary_cross_listing,LSE::FLXX
 LSE::FRGP,FRGP,LSE,ETF,IE00014E9P24,IE00014E9P24,core,primary_listing,LSE::FRGP
-LSE::FRHW,FRHW,LSE,ETF,IE0003WEWAX4,IE0003WEWAX4,core,primary_listing,LSE::FRHW
+LSE::FRHW,FRHW,LSE,ETF,IE0003WEWAX4,IE0003WEWAX4,extended,secondary_cross_listing,LSE::FOHW
 LSE::FRIN,FRIN,LSE,ETF,IE00BHZRQZ17,IE00BHZRQZ17,extended,secondary_cross_listing,LSE::FLXI
 LSE::FRP,FRP,LSE,Stock,GB00BL9BW044,GB00BL9BW044,core,primary_listing,LSE::FRP
 LSE::FRQX,FRQX,LSE,ETF,IE00BFWXDV39,IE00BFWXDV39,extended,secondary_cross_listing,LSE::FLQA
@@ -38048,8 +38122,9 @@ LSE::FTFX,FTFX,LSE,ETF,IE00BD5HBQ97,IE00BD5HBQ97,core,primary_listing,LSE::FTFX
 LSE::FTSA,FTSA,LSE,ETF,IE000OL3XN92,IE000OL3XN92,core,primary_listing,LSE::FTSA
 LSE::FTWD,FTWD,LSE,ETF,IE0000QLH0G6,IE0000QLH0G6,core,primary_listing,LSE::FTWD
 LSE::FTWG,FTWG,LSE,ETF,IE0000QLH0G6,IE0000QLH0G6,extended,secondary_cross_listing,LSE::FTWD
+LSE::FUIG,FUIG,LSE,ETF,IE000JJQ6248,IE000JJQ6248,core,primary_listing,LSE::FUIG
 LSE::FUIP,FUIP,LSE,ETF,IE000X3MDCC5,IE000X3MDCC5,core,primary_listing,LSE::FUIP
-LSE::FUIS,FUIS,LSE,ETF,IE000JJQ6248,IE000JJQ6248,core,primary_listing,LSE::FUIS
+LSE::FUIS,FUIS,LSE,ETF,IE000JJQ6248,IE000JJQ6248,extended,secondary_cross_listing,LSE::FUIG
 LSE::FUM,FUM,LSE,Stock,GB0033278473,GB0033278473,core,primary_listing,LSE::FUM
 LSE::FUQA,FUQA,LSE,ETF,IE00BYXVGY31,IE00BYXVGY31,core,primary_listing,LSE::FUQA
 LSE::FUS0,FUS0,LSE,ETF,IE000W2FBY21,IE000W2FBY21,core,primary_listing,LSE::FUS0
@@ -38074,6 +38149,7 @@ LSE::FWT,FWT,LSE,Stock,GB00BKF2JH04,GB00BKF2JH04,core,primary_listing,LSE::FWT
 LSE::FXC,FXC,LSE,ETF,IE00B02KXK85,IE00B02KXK85,core,primary_listing,LSE::FXC
 LSE::FXGB,FXGB,LSE,ETF,IE00BD5HBR05,IE00BD5HBR05,core,primary_listing,LSE::FXGB
 LSE::FXPO,FXPO,LSE,Stock,GB00B1XH2C03,GB00B1XH2C03,core,primary_listing,LSE::FXPO
+LSE::FYUI,FYUI,LSE,ETF,IE000ARLR807,IE000ARLR807,core,primary_listing,LSE::FYUI
 LSE::G4M,G4M,LSE,Stock,GB00BW9PJQ87,GB00BW9PJQ87,core,primary_listing,LSE::G4M
 LSE::G500,G500,LSE,ETF,IE00BKX8G916,IE00BKX8G916,core,primary_listing,LSE::G500
 LSE::GAAA,GAAA,LSE,ETF,IE00BZ171348,IE00BZ171348,core,primary_listing,LSE::GAAA
@@ -38212,6 +38288,7 @@ LSE::GNC,GNC,LSE,Stock,IE0003864109,IE0003864109,core,primary_listing,LSE::GNC
 LSE::GNIP,GNIP,LSE,Stock,GB00BLCW2Q02,GB00BLCW2Q02,core,primary_listing,LSE::GNIP
 LSE::GNOG,GNOG,LSE,ETF,IE00BM8R0N95,IE00BM8R0N95,core,primary_listing,LSE::GNOG
 LSE::GNOM,GNOM,LSE,ETF,IE00BM8R0N95,IE00BM8R0N95,extended,secondary_cross_listing,LSE::GNOG
+LSE::GNOV,GNOV,LSE,ETF,IE000OJ31JQ4,IE000OJ31JQ4,core,primary_listing,LSE::GNOV
 LSE::GNS,GNS,LSE,Stock,GB0002074580,GB0002074580,core,primary_listing,LSE::GNS
 LSE::GOAT,GOAT,LSE,ETF,IE00BL0BMZ89,IE00BL0BMZ89,core,primary_listing,LSE::GOAT
 LSE::GOGB,GOGB,LSE,ETF,IE00BL0BMZ89,IE00BL0BMZ89,extended,secondary_cross_listing,LSE::GOAT
@@ -38231,6 +38308,7 @@ LSE::GPM,GPM,LSE,Stock,GG00B1G9T992,GG00B1G9T992,core,primary_listing,LSE::GPM
 LSE::GPSA,GPSA,LSE,ETF,IE00BFNM3G45,IE00BFNM3G45,core,primary_listing,LSE::GPSA
 LSE::GPTS,GPTS,LSE,ETF,XS3408769977,XS3408769977,extended,secondary_cross_listing,LSE::AIS3
 LSE::GR1T,GR1T,LSE,Stock,GG00BMDHST63,GG00BMDHST63,core,primary_listing,LSE::GR1T
+LSE::GR8,GR8,LSE,ETF,IE0007WMHDE3,IE0007WMHDE3,extended,secondary_cross_listing,LSE::EUGD
 LSE::GRDU,GRDU,LSE,ETF,IE000J80JTL1,IE000J80JTL1,extended,secondary_cross_listing,LSE::FGRD
 LSE::GRG,GRG,LSE,Stock,GB00B63QSB39,GB00B63QSB39,core,primary_listing,LSE::GRG
 LSE::GRI,GRI,LSE,Stock,GB00B04V1276,GB00B04V1276,core,primary_listing,LSE::GRI
@@ -38490,7 +38568,8 @@ LSE::HWVS,HWVS,LSE,ETF,IE000LYBU7X5,IE000LYBU7X5,core,primary_listing,LSE::HWVS
 LSE::HWWA,HWWA,LSE,ETF,IE00BKZGB098,IE00BKZGB098,core,primary_listing,LSE::HWWA
 LSE::HWWD,HWWD,LSE,ETF,IE00BKZGB098,IE00BKZGB098,extended,secondary_cross_listing,LSE::HWWA
 LSE::HWWS,HWWS,LSE,ETF,IE0000378O66,IE0000378O66,extended,secondary_cross_listing,LSE::HWDA
-LSE::HYDN,HYDN,LSE,ETF,IE00053WDH64,IE00053WDH64,core,primary_listing,LSE::HYDN
+LSE::HYDE,HYDE,LSE,ETF,IE00053WDH64,IE00053WDH64,core,primary_listing,LSE::HYDE
+LSE::HYDN,HYDN,LSE,ETF,IE00053WDH64,IE00053WDH64,extended,secondary_cross_listing,LSE::HYDE
 LSE::HYDP,HYDP,LSE,Stock,GB0004495403,GB0004495403,core,primary_listing,LSE::HYDP
 LSE::HYEA,HYEA,LSE,ETF,IE00BYWZ0440,IE00BYWZ0440,core,primary_listing,LSE::HYEA
 LSE::HYEM,HYEM,LSE,ETF,IE00BF541080,IE00BF541080,core,primary_listing,LSE::HYEM
@@ -38541,7 +38620,8 @@ LSE::ICDU,ICDU,LSE,ETF,IE00B4MCHD36,IE00B4MCHD36,core,primary_listing,LSE::ICDU
 LSE::ICFG,ICFG,LSE,Stock,GG00BPGZTM87,GG00BPGZTM87,core,primary_listing,LSE::ICFG
 LSE::ICGC,ICGC,LSE,Stock,IE00BLP58571,IE00BLP58571,extended,secondary_cross_listing,ISE::IR5B
 LSE::ICGT,ICGT,LSE,Stock,GB0003292009,GB0003292009,core,primary_listing,LSE::ICGT
-LSE::ICLP,ICLP,LSE,ETF,IE000PKN5N58,IE000PKN5N58,core,primary_listing,LSE::ICLP
+LSE::ICLO,ICLO,LSE,ETF,IE000PKN5N58,IE000PKN5N58,core,primary_listing,LSE::ICLO
+LSE::ICLP,ICLP,LSE,ETF,IE000PKN5N58,IE000PKN5N58,extended,secondary_cross_listing,LSE::ICLO
 LSE::ICLU,ICLU,LSE,ETF,IE0008GO35B5,IE0008GO35B5,core,primary_listing,LSE::ICLU
 LSE::ICLX,ICLX,LSE,ETF,IE0008GO35B5,IE0008GO35B5,extended,secondary_cross_listing,LSE::ICLU
 LSE::ICOM,ICOM,LSE,ETF,IE00BDFL4P12,IE00BDFL4P12,extended,secondary_cross_listing,LSE::COMM
@@ -38850,6 +38930,7 @@ LSE::JANF,JANF,LSE,ETF,IE000MDKBOB3,IE000MDKBOB3,extended,secondary_cross_listin
 LSE::JAR,JAR,LSE,Stock,BMG507361001,BMG507361001,core,primary_listing,LSE::JAR
 LSE::JARA,JARA,LSE,Stock,GG00BWPKR307,GG00BWPKR307,core,primary_listing,LSE::JARA
 LSE::JARI,JARI,LSE,ETF,LU2233156749,LU2233156749,core,primary_listing,LSE::JARI
+LSE::JAVA,JAVA,LSE,ETF,IE000TD3TI26,IE000TD3TI26,extended,secondary_cross_listing,LSE::JAAV
 LSE::JCGI,JCGI,LSE,Stock,GB0003435012,GB0003435012,core,primary_listing,LSE::JCGI
 LSE::JCH,JCH,LSE,Stock,GB0003422184,GB0003422184,core,primary_listing,LSE::JCH
 LSE::JCLU,JCLU,LSE,ETF,LU2941599248,LU2941599248,core,primary_listing,LSE::JCLU
@@ -38859,6 +38940,7 @@ LSE::JD3,JD3,LSE,ETF,XS2675718642,XS2675718642,core,primary_listing,LSE::JD3
 LSE::JDG,JDG,LSE,Stock,GB0032398678,GB0032398678,core,primary_listing,LSE::JDG
 LSE::JDW,JDW,LSE,Stock,GB0001638955,GB0001638955,core,primary_listing,LSE::JDW
 LSE::JEAG,JEAG,LSE,ETF,IE000WX7BVB0,IE000WX7BVB0,core,primary_listing,LSE::JEAG
+LSE::JEAI,JEAI,LSE,ETF,IE0000EAPBT6,IE0000EAPBT6,core,primary_listing,LSE::JEAI
 LSE::JEBP,JEBP,LSE,ETF,IE000IZS2303,IE000IZS2303,core,primary_listing,LSE::JEBP
 LSE::JEDG,JEDG,LSE,ETF,IE000YU9K6K2,IE000YU9K6K2,core,primary_listing,LSE::JEDG
 LSE::JEDI,JEDI,LSE,ETF,IE000YU9K6K2,IE000YU9K6K2,extended,secondary_cross_listing,LSE::JEDG
@@ -38867,7 +38949,7 @@ LSE::JEEP,JEEP,LSE,ETF,IE00064TWYK9,IE00064TWYK9,core,primary_listing,LSE::JEEP
 LSE::JEGA,JEGA,LSE,ETF,IE000WX7BVB0,IE000WX7BVB0,extended,secondary_cross_listing,LSE::JEAG
 LSE::JEGI,JEGI,LSE,Stock,GB00BPR9Y246,GB00BPR9Y246,core,primary_listing,LSE::JEGI
 LSE::JEGP,JEGP,LSE,ETF,IE0003UVYC20,IE0003UVYC20,core,primary_listing,LSE::JEGP
-LSE::JEIA,JEIA,LSE,ETF,IE0000EAPBT6,IE0000EAPBT6,core,primary_listing,LSE::JEIA
+LSE::JEIA,JEIA,LSE,ETF,IE0000EAPBT6,IE0000EAPBT6,extended,secondary_cross_listing,LSE::JEAI
 LSE::JEIP,JEIP,LSE,ETF,IE000U5MJOZ6,IE000U5MJOZ6,core,primary_listing,LSE::JEIP
 LSE::JEL,JEL,LSE,Stock,JE00B43SP147,JE00B43SP147,core,primary_listing,LSE::JEL
 LSE::JEMI,JEMI,LSE,Stock,GB00B5ZZY915,GB00B5ZZY915,core,primary_listing,LSE::JEMI
@@ -38900,6 +38982,7 @@ LSE::JHYU,JHYU,LSE,ETF,IE00BL0BLZ15,IE00BL0BLZ15,core,primary_listing,LSE::JHYU
 LSE::JIBG,JIBG,LSE,ETF,IE00BN4RDY28,IE00BN4RDY28,core,primary_listing,LSE::JIBG
 LSE::JIGI,JIGI,LSE,Stock,GB0003450359,GB0003450359,core,primary_listing,LSE::JIGI
 LSE::JIM,JIM,LSE,Stock,GB00BKS9NN22,GB00BKS9NN22,core,primary_listing,LSE::JIM
+LSE::JLOC,JLOC,LSE,ETF,IE000TGCBXG8,IE000TGCBXG8,core,primary_listing,LSE::JLOC
 LSE::JLP,JLP,LSE,Stock,GB0031852162,GB0031852162,core,primary_listing,LSE::JLP
 LSE::JMAB,JMAB,LSE,ETF,IE00BJ06C937,IE00BJ06C937,core,primary_listing,LSE::JMAB
 LSE::JMAT,JMAT,LSE,Stock,GB00BTQHVY80,GB00BTQHVY80,core,primary_listing,LSE::JMAT
@@ -39038,6 +39121,7 @@ LSE::KZG,KZG,LSE,Stock,GB00B830HW33,GB00B830HW33,core,primary_listing,LSE::KZG
 LSE::L100,L100,LSE,ETF,LU1650492173,LU1650492173,core,primary_listing,LSE::L100
 LSE::L6EW,L6EW,LSE,ETF,LU0599613147,LU0599613147,core,primary_listing,LSE::L6EW
 LSE::LAB2,LAB2,LSE,ETF,IE0007HKA9K1,IE0007HKA9K1,core,primary_listing,LSE::LAB2
+LSE::LABL,LABL,LSE,ETF,IE0007HKA9K1,IE0007HKA9K1,extended,secondary_cross_listing,LSE::LAB2
 LSE::LABS,LABS,LSE,Stock,GB00BP5X4Q29,GB00BP5X4Q29,core,primary_listing,LSE::LABS
 LSE::LAGR,LAGR,LSE,ETF,JE00B2NFT427,JE00B2NFT427,core,primary_listing,LSE::LAGR
 LSE::LALU,LALU,LSE,ETF,JE00B2NFTC05,JE00B2NFTC05,core,primary_listing,LSE::LALU
@@ -39100,6 +39184,7 @@ LSE::LGLD,LGLD,LSE,Stock,US50186Q2021,US50186Q2021,core,primary_listing,LSE::LGL
 LSE::LGUG,LGUG,LSE,ETF,IE00BFXR5Q31,IE00BFXR5Q31,core,primary_listing,LSE::LGUG
 LSE::LGUK,LGUK,LSE,ETF,IE00BFXR5R48,IE00BFXR5R48,core,primary_listing,LSE::LGUK
 LSE::LGUS,LGUS,LSE,ETF,IE00BFXR5Q31,IE00BFXR5Q31,extended,secondary_cross_listing,LSE::LGUG
+LSE::LIFE,LIFE,LSE,ETF,IE00BLRPRR04,IE00BLRPRR04,core,primary_listing,LSE::LIFE
 LSE::LIKE,LIKE,LSE,Stock,GB00BHNWH003,GB00BHNWH003,core,primary_listing,LSE::LIKE
 LSE::LINV,LINV,LSE,Stock,GB00BMC2XX17,GB00BMC2XX17,core,primary_listing,LSE::LINV
 LSE::LIO,LIO,LSE,Stock,GB0007388407,GB0007388407,core,primary_listing,LSE::LIO
@@ -39165,7 +39250,7 @@ LSE::LUTR,LUTR,LSE,ETF,IE00BYSZ5V04,IE00BYSZ5V04,core,primary_listing,LSE::LUTR
 LSE::LUXG,LUXG,LSE,ETF,LU1681048713,LU1681048713,core,primary_listing,LSE::LUXG
 LSE::LUXU,LUXU,LSE,ETF,LU1681048713,LU1681048713,extended,secondary_cross_listing,LSE::LUXG
 LSE::LVLG,LVLG,LSE,ETF,IE000N42HDP2,IE000N42HDP2,core,primary_listing,LSE::LVLG
-LSE::LVNG,LVNG,LSE,ETF,IE00BLRPRR04,IE00BLRPRR04,core,primary_listing,LSE::LVNG
+LSE::LVNG,LVNG,LSE,ETF,IE00BLRPRR04,IE00BLRPRR04,extended,secondary_cross_listing,LSE::LIFE
 LSE::LWDB,LWDB,LSE,Stock,GB0031429219,GB0031429219,core,primary_listing,LSE::LWDB
 LSE::LWEA,LWEA,LSE,ETF,JE00BDD9QC84,JE00BDD9QC84,core,primary_listing,LSE::LWEA
 LSE::LWI,LWI,LSE,Stock,GB00BNXGHS27,GB00BNXGHS27,core,primary_listing,LSE::LWI
@@ -39427,11 +39512,12 @@ LSE::NIO3,NIO3,LSE,ETF,XS2970736489,XS2970736489,extended,secondary_cross_listin
 LSE::NIOX,NIOX,LSE,Stock,GB00BJVD3B28,GB00BJVD3B28,core,primary_listing,LSE::NIOX
 LSE::NLB,NLB,LSE,Stock,US66980N2036,US66980N2036,core,primary_listing,LSE::NLB
 LSE::NOG,NOG,LSE,Stock,GB00BQVVS097,GB00BQVVS097,core,primary_listing,LSE::NOG
-LSE::NOVB,NOVB,LSE,ETF,IE000OJ31JQ4,IE000OJ31JQ4,core,primary_listing,LSE::NOVB
+LSE::NOVB,NOVB,LSE,ETF,IE000OJ31JQ4,IE000OJ31JQ4,extended,secondary_cross_listing,LSE::GNOV
 LSE::NRJC,NRJC,LSE,ETF,FR0014002CG3,FR0014002CG3,extended,secondary_cross_listing,Euronext::NRJC
 LSE::NRJL,NRJL,LSE,ETF,FR0010524777,FR0010524777,extended,secondary_cross_listing,Euronext::NRJ
 LSE::NRJU,NRJU,LSE,ETF,FR0010524777,FR0010524777,extended,secondary_cross_listing,Euronext::NRJ
 LSE::NRR,NRR,LSE,Stock,GB00BD7XPJ64,GB00BD7XPJ64,core,primary_listing,LSE::NRR
+LSE::NRUC,NRUC,LSE,ETF,IE0007UE04X9,IE0007UE04X9,core,primary_listing,LSE::NRUC
 LSE::NTBR,NTBR,LSE,Stock,GB00B19FLM15,GB00B19FLM15,core,primary_listing,LSE::NTBR
 LSE::NTEA,NTEA,LSE,Stock,GB0006546898,GB0006546898,core,primary_listing,LSE::NTEA
 LSE::NTN,NTN,LSE,Stock,GB0031152027,GB0031152027,core,primary_listing,LSE::NTN
@@ -39503,6 +39589,7 @@ LSE::OVCT,OVCT,LSE,Stock,GB00B1SN3863,GB00B1SN3863,core,primary_listing,LSE::OVC
 LSE::OXB,OXB,LSE,Stock,GB00BDFBVT43,GB00BDFBVT43,core,primary_listing,LSE::OXB
 LSE::OXH,OXH,LSE,Stock,GB0003105052,GB0003105052,core,primary_listing,LSE::OXH
 LSE::OXIG,OXIG,LSE,Stock,GB0006650450,GB0006650450,core,primary_listing,LSE::OXIG
+LSE::PABC,PABC,LSE,ETF,IE000EBPC0Z7,IE000EBPC0Z7,extended,secondary_cross_listing,LSE::CHPA
 LSE::PABE,PABE,LSE,ETF,IE000QLV3SY5,IE000QLV3SY5,extended,secondary_cross_listing,LSE::EMPR
 LSE::PABG,PABG,LSE,ETF,LU2195226068,LU2195226068,extended,secondary_cross_listing,LSE::EPAB
 LSE::PACW,PACW,LSE,ETF,IE0009HF1MK9,IE0009HF1MK9,core,primary_listing,LSE::PACW
@@ -39541,6 +39628,7 @@ LSE::PCOM,PCOM,LSE,ETF,IE00BKY4W127,IE00BKY4W127,extended,secondary_cross_listin
 LSE::PCRD,PCRD,LSE,ETF,JE00B6RV6N28,JE00B6RV6N28,core,primary_listing,LSE::PCRD
 LSE::PCTN,PCTN,LSE,Stock,GB00B0LCW208,GB00B0LCW208,core,primary_listing,LSE::PCTN
 LSE::PDL,PDL,LSE,Stock,BMG702782084,BMG702782084,core,primary_listing,LSE::PDL
+LSE::PDWD,PDWD,LSE,ETF,IE00043ZI3D8,IE00043ZI3D8,core,primary_listing,LSE::PDWD
 LSE::PEAM,PEAM,LSE,ETF,IE00BHJYDV33,IE00BHJYDV33,core,primary_listing,LSE::PEAM
 LSE::PEB,PEB,LSE,Stock,GB0001482891,GB0001482891,core,primary_listing,LSE::PEB
 LSE::PEBB,PEBB,LSE,Stock,GB00BK71XP16,GB00BK71XP16,core,primary_listing,LSE::PEBB
@@ -39575,6 +39663,7 @@ LSE::PHSC,PHSC,LSE,Stock,GB0033113456,GB0033113456,core,primary_listing,LSE::PHS
 LSE::PHSP,PHSP,LSE,ETF,JE00B1VS3333,JE00B1VS3333,extended,secondary_cross_listing,LSE::PHAG
 LSE::PIGI,PIGI,LSE,ETF,IE00BL643144,IE00BL643144,core,primary_listing,LSE::PIGI
 LSE::PIKA,PIKA,LSE,ETF,IE000YYVSM16,IE000YYVSM16,core,primary_listing,LSE::PIKA
+LSE::PIKG,PIKG,LSE,ETF,IE000YYVSM16,IE000YYVSM16,extended,secondary_cross_listing,LSE::PIKA
 LSE::PIMT,PIMT,LSE,ETF,JE00B63MJ075,JE00B63MJ075,core,primary_listing,LSE::PIMT
 LSE::PINE,PINE,LSE,Stock,GB00BSB7BS06,GB00BSB7BS06,core,primary_listing,LSE::PINE
 LSE::PINT,PINT,LSE,Stock,GB00BLNNFL88,GB00BLNNFL88,core,primary_listing,LSE::PINT
@@ -39674,6 +39763,7 @@ LSE::QNTM,QNTM,LSE,ETF,IE0007Y8Y157,IE0007Y8Y157,extended,secondary_cross_listin
 LSE::QQ,QQ,LSE,Stock,GB00B0WMWD03,GB00B0WMWD03,core,primary_listing,LSE::QQ
 LSE::QQ3S,QQ3S,LSE,ETF,XS3373449761,XS3373449761,core,primary_listing,LSE::QQ3S
 LSE::QQIA,QQIA,LSE,ETF,IE0007YZZZN7,IE0007YZZZN7,core,primary_listing,LSE::QQIA
+LSE::QQIS,QQIS,LSE,ETF,IE0007YZZZN7,IE0007YZZZN7,extended,secondary_cross_listing,LSE::QQIA
 LSE::QQQ3,QQQ3,LSE,ETF,IE00BLRPRL42,IE00BLRPRL42,extended,secondary_cross_listing,LSE::LQQ3
 LSE::QQQ5,QQQ5,LSE,ETF,XS2399364152,XS2399364152,extended,secondary_cross_listing,LSE::5QQE
 LSE::QQQA,QQQA,LSE,ETF,IE000SB4G4I4,IE000SB4G4I4,extended,secondary_cross_listing,XETRA::BCFP
@@ -39730,6 +39820,7 @@ LSE::RENW,RENW,LSE,ETF,IE00BK5BCH80,IE00BK5BCH80,extended,secondary_cross_listin
 LSE::RENX,RENX,LSE,Stock,GB00BYWL4Y04,GB00BYWL4Y04,core,primary_listing,LSE::RENX
 LSE::RESI,RESI,LSE,Stock,GB00BYSX1508,GB00BYSX1508,core,primary_listing,LSE::RESI
 LSE::REUG,REUG,LSE,ETF,IE0001J5A2T9,IE0001J5A2T9,core,primary_listing,LSE::REUG
+LSE::REUS,REUS,LSE,ETF,IE0001J5A2T9,IE0001J5A2T9,extended,secondary_cross_listing,LSE::REUG
 LSE::REVB,REVB,LSE,Stock,GB00BP7L1T61,GB00BP7L1T61,core,primary_listing,LSE::REVB
 LSE::REXC,REXC,LSE,ETF,IE0009D15VO0,IE0009D15VO0,core,primary_listing,LSE::REXC
 LSE::REXX,REXX,LSE,ETF,IE0009D15VO0,IE0009D15VO0,extended,secondary_cross_listing,LSE::REXC
@@ -39738,6 +39829,7 @@ LSE::RFX,RFX,LSE,Stock,GB00BDR6V192,GB00BDR6V192,core,primary_listing,LSE::RFX
 LSE::RGL,RGL,LSE,Stock,GG00BSY2LD72,GG00BSY2LD72,core,primary_listing,LSE::RGL
 LSE::RHIM,RHIM,LSE,Stock,NL0012650360,NL0012650360,core,primary_listing,LSE::RHIM
 LSE::RHR,RHR,LSE,Stock,GB00BNTBWF32,GB00BNTBWF32,core,primary_listing,LSE::RHR
+LSE::RHYE,RHYE,LSE,ETF,IE0000LTAD82,IE0000LTAD82,core,primary_listing,LSE::RHYE
 LSE::RIAG,RIAG,LSE,ETF,IE000Z9UVQ99,IE000Z9UVQ99,core,primary_listing,LSE::RIAG
 LSE::RICA,RICA,LSE,Stock,GB00B018CS46,GB00B018CS46,core,primary_listing,LSE::RICA
 LSE::RICI,RICI,LSE,ETF,LU0249326488,LU0249326488,core,primary_listing,LSE::RICI
@@ -39813,6 +39905,7 @@ LSE::S3CO,S3CO,LSE,ETF,XS3107206156,XS3107206156,extended,secondary_cross_listin
 LSE::S400,S400,LSE,ETF,IE00BPRCH686,IE00BPRCH686,extended,secondary_cross_listing,LSE::N400
 LSE::S5EE,S5EE,LSE,ETF,IE00BLSN7P11,IE00BLSN7P11,core,primary_listing,LSE::S5EE
 LSE::S5EG,S5EG,LSE,ETF,IE00BLSN7X94,IE00BLSN7X94,core,primary_listing,LSE::S5EG
+LSE::S5EQ,S5EQ,LSE,ETF,IE0008GBXCA4,IE0008GBXCA4,core,primary_listing,LSE::S5EQ
 LSE::S5SD,S5SD,LSE,ETF,IE00BHXMHK04,IE00BHXMHK04,core,primary_listing,LSE::S5SD
 LSE::S5UA,S5UA,LSE,ETF,IE00BD4TXW66,IE00BD4TXW66,core,primary_listing,LSE::S5UA
 LSE::S5UH,S5UH,LSE,ETF,IE00BD4TXW66,IE00BD4TXW66,extended,secondary_cross_listing,LSE::S5UA
@@ -39958,6 +40051,7 @@ LSE::SHI,SHI,LSE,Stock,GB0008025412,GB0008025412,core,primary_listing,LSE::SHI
 LSE::SHLD,SHLD,LSE,ETF,IE00BG0J4841,IE00BG0J4841,core,primary_listing,LSE::SHLD
 LSE::SHLG,SHLG,LSE,ETF,IE00BG0J4841,IE00BG0J4841,extended,secondary_cross_listing,LSE::SHLD
 LSE::SHOE,SHOE,LSE,Stock,GB00BLTVCF91,GB00BLTVCF91,core,primary_listing,LSE::SHOE
+LSE::SHOR,SHOR,LSE,ETF,IE000E02WFD5,IE000E02WFD5,core,primary_listing,LSE::SHOR
 LSE::SHRS,SHRS,LSE,Stock,GB0008052507,GB0008052507,core,primary_listing,LSE::SHRS
 LSE::SHYG,SHYG,LSE,ETF,IE00B66F4759,IE00B66F4759,extended,secondary_cross_listing,LSE::IHYG
 LSE::SHYU,SHYU,LSE,ETF,IE00B4PY7Y77,IE00B4PY7Y77,extended,secondary_cross_listing,LSE::IHYU
@@ -40040,7 +40134,9 @@ LSE::SP5G,SP5G,LSE,ETF,LU1950341179,LU1950341179,core,primary_listing,LSE::SP5G
 LSE::SP5L,SP5L,LSE,ETF,LU1135865084,LU1135865084,extended,secondary_cross_listing,LSE::SP5C
 LSE::SP5Y,SP5Y,LSE,ETF,XS2399364582,XS2399364582,extended,secondary_cross_listing,LSE::5SPY
 LSE::SPA,SPA,LSE,Stock,GB00BFZ45C84,GB00BFZ45C84,core,primary_listing,LSE::SPA
+LSE::SPAB,SPAB,LSE,ETF,IE0009BM62P2,IE0009BM62P2,extended,secondary_cross_listing,LSE::SABP
 LSE::SPAG,SPAG,LSE,ETF,IE00B6R52143,IE00B6R52143,extended,secondary_cross_listing,LSE::ISAG
+LSE::SPAH,SPAH,LSE,ETF,IE000HGH8PV2,IE000HGH8PV2,extended,secondary_cross_listing,LSE::SAHP
 LSE::SPAP,SPAP,LSE,ETF,IE00B4LJS984,IE00B4LJS984,core,primary_listing,LSE::SPAP
 LSE::SPDA,SPDA,LSE,ETF,IE000JQ2IJD3,IE000JQ2IJD3,core,primary_listing,LSE::SPDA
 LSE::SPDI,SPDI,LSE,Stock,CY0102102213,CY0102102213,core,primary_listing,LSE::SPDI
@@ -40055,6 +40151,7 @@ LSE::SPEX,SPEX,LSE,ETF,IE00BNGJJT35,IE00BNGJJT35,extended,secondary_cross_listin
 LSE::SPGP,SPGP,LSE,ETF,IE00B6R52036,IE00B6R52036,extended,secondary_cross_listing,LSE::IAUP
 LSE::SPI,SPI,LSE,Stock,GB00BNLPYF73,GB00BNLPYF73,core,primary_listing,LSE::SPI
 LSE::SPLG,SPLG,LSE,ETF,IE00BKW9SX35,IE00BKW9SX35,core,primary_listing,LSE::SPLG
+LSE::SPLU,SPLU,LSE,ETF,IE000KR2IEH1,IE000KR2IEH1,core,primary_listing,LSE::SPLU
 LSE::SPLW,SPLW,LSE,ETF,IE00BKW9SX35,IE00BKW9SX35,extended,secondary_cross_listing,LSE::SPLG
 LSE::SPMD,SPMD,LSE,ETF,IE00BD93YH54,IE00BD93YH54,core,primary_listing,LSE::SPMD
 LSE::SPMU,SPMU,LSE,Stock,GB00BMHR3L94,GB00BMHR3L94,core,primary_listing,LSE::SPMU
@@ -40067,6 +40164,7 @@ LSE::SPPY,SPPY,LSE,ETF,IE00BH4GPZ28,IE00BH4GPZ28,core,primary_listing,LSE::SPPY
 LSE::SPQA,SPQA,LSE,ETF,IE000E6TPCH9,IE000E6TPCH9,core,primary_listing,LSE::SPQA
 LSE::SPQB,SPQB,LSE,ETF,IE000LSRKCB4,IE000LSRKCB4,core,primary_listing,LSE::SPQB
 LSE::SPQH,SPQH,LSE,ETF,IE000EPX8KB7,IE000EPX8KB7,core,primary_listing,LSE::SPQH
+LSE::SPQP,SPQP,LSE,ETF,IE000E6TPCH9,IE000E6TPCH9,extended,secondary_cross_listing,LSE::SPQA
 LSE::SPR,SPR,LSE,Stock,GB00BF1QPG26,GB00BF1QPG26,core,primary_listing,LSE::SPR
 LSE::SPSY,SPSY,LSE,Stock,US84756T1060,US84756T1060,core,primary_listing,LSE::SPSY
 LSE::SPX,SPX,LSE,Stock,GB00BWFGQN14,GB00BWFGQN14,core,primary_listing,LSE::SPX
@@ -40563,12 +40661,15 @@ LSE::V3GP,V3GP,LSE,ETF,IE00BNDS1V99,IE00BNDS1V99,core,primary_listing,LSE::V3GP
 LSE::V3GS,V3GS,LSE,ETF,IE00BNDS1T77,IE00BNDS1T77,core,primary_listing,LSE::V3GS
 LSE::V3GU,V3GU,LSE,ETF,IE00BNDS1W07,IE00BNDS1W07,core,primary_listing,LSE::V3GU
 LSE::V3MB,V3MB,LSE,ETF,IE000KPJJWM6,IE000KPJJWM6,core,primary_listing,LSE::V3MB
-LSE::V3MM,V3MM,LSE,ETF,IE0001VXZTV7,IE0001VXZTV7,core,primary_listing,LSE::V3MM
+LSE::V3ML,V3ML,LSE,ETF,IE0001VXZTV7,IE0001VXZTV7,core,primary_listing,LSE::V3ML
+LSE::V3MM,V3MM,LSE,ETF,IE0001VXZTV7,IE0001VXZTV7,extended,secondary_cross_listing,LSE::V3ML
 LSE::V3NA,V3NA,LSE,ETF,IE000O58J820,IE000O58J820,core,primary_listing,LSE::V3NA
 LSE::V3NB,V3NB,LSE,ETF,IE000O58J820,IE000O58J820,extended,secondary_cross_listing,LSE::V3NA
-LSE::V3NM,V3NM,LSE,ETF,IE000L2ZNB07,IE000L2ZNB07,core,primary_listing,LSE::V3NM
+LSE::V3NL,V3NL,LSE,ETF,IE000L2ZNB07,IE000L2ZNB07,core,primary_listing,LSE::V3NL
+LSE::V3NM,V3NM,LSE,ETF,IE000L2ZNB07,IE000L2ZNB07,extended,secondary_cross_listing,LSE::V3NL
 LSE::V3PB,V3PB,LSE,ETF,IE000GOJO2A3,IE000GOJO2A3,core,primary_listing,LSE::V3PB
-LSE::V3PM,V3PM,LSE,ETF,IE0008T6IUX0,IE0008T6IUX0,core,primary_listing,LSE::V3PM
+LSE::V3PL,V3PL,LSE,ETF,IE0008T6IUX0,IE0008T6IUX0,core,primary_listing,LSE::V3PL
+LSE::V3PM,V3PM,LSE,ETF,IE0008T6IUX0,IE0008T6IUX0,extended,secondary_cross_listing,LSE::V3PL
 LSE::V3RE,V3RE,LSE,ETF,IE000QADMYA3,IE000QADMYA3,core,primary_listing,LSE::V3RE
 LSE::V3RF,V3RF,LSE,ETF,IE000F37PGZ3,IE000F37PGZ3,core,primary_listing,LSE::V3RF
 LSE::V3RP,V3RP,LSE,ETF,IE000UQLOH05,IE000UQLOH05,core,primary_listing,LSE::V3RP
@@ -40735,7 +40836,7 @@ LSE::WENG,WENG,LSE,ETF,IE0003XI1PW0,IE0003XI1PW0,core,primary_listing,LSE::WENG
 LSE::WENP,WENP,LSE,ETF,IE0000T4S954,IE0000T4S954,core,primary_listing,LSE::WENP
 LSE::WENS,WENS,LSE,ETF,IE00BJ5JP105,IE00BJ5JP105,core,primary_listing,LSE::WENS
 LSE::WENT,WENT,LSE,ETF,XS2425848053,XS2425848053,core,primary_listing,LSE::WENT
-LSE::WENU,WENU,LSE,ETF,IE0007UE04X9,IE0007UE04X9,core,primary_listing,LSE::WENU
+LSE::WENU,WENU,LSE,ETF,IE0007UE04X9,IE0007UE04X9,extended,secondary_cross_listing,LSE::NRUC
 LSE::WETP,WETP,LSE,ETF,GB00BJYDH394,GB00BJYDH394,core,primary_listing,LSE::WETP
 LSE::WEWE,WEWE,LSE,ETF,IE000ALI2E45,IE000ALI2E45,core,primary_listing,LSE::WEWE
 LSE::WEXU,WEXU,LSE,ETF,IE00085PWS28,IE00085PWS28,core,primary_listing,LSE::WEXU
@@ -40757,6 +40858,7 @@ LSE::WIMG,WIMG,LSE,ETF,IE000X1GW0A7,IE000X1GW0A7,core,primary_listing,LSE::WIMG
 LSE::WIMI,WIMI,LSE,ETF,IE000X1GW0A7,IE000X1GW0A7,extended,secondary_cross_listing,LSE::WIMG
 LSE::WINC,WINC,LSE,ETF,IE000KJPDY61,IE000KJPDY61,core,primary_listing,LSE::WINC
 LSE::WINE,WINE,LSE,Stock,GB00B021F836,GB00B021F836,core,primary_listing,LSE::WINE
+LSE::WINF,WINF,LSE,ETF,IE000AFVONT7,IE000AFVONT7,extended,secondary_cross_listing,LSE::WBLD
 LSE::WING,WING,LSE,ETF,IE00BYM31M36,IE00BYM31M36,extended,secondary_cross_listing,LSE::RISE
 LSE::WINK,WINK,LSE,Stock,GB00B4TT7L53,GB00B4TT7L53,core,primary_listing,LSE::WINK
 LSE::WISE,WISE,LSE,Stock,JE00BQKY0816,JE00BQKY0816,core,primary_listing,LSE::WISE
@@ -40774,8 +40876,9 @@ LSE::WMGG,WMGG,LSE,ETF,IE0000902GT6,IE0000902GT6,core,primary_listing,LSE::WMGG
 LSE::WMGT,WMGT,LSE,ETF,IE0000902GT6,IE0000902GT6,extended,secondary_cross_listing,LSE::WMGG
 LSE::WML,WML,LSE,Stock,US97717T1060,US97717T1060,core,primary_listing,LSE::WML
 LSE::WMVG,WMVG,LSE,ETF,IE00BGPP8L80,IE00BGPP8L80,core,primary_listing,LSE::WMVG
+LSE::WNDE,WNDE,LSE,ETF,IE0008RX29L5,IE0008RX29L5,core,primary_listing,LSE::WNDE
 LSE::WNDG,WNDG,LSE,ETF,IE000JNHCBM6,IE000JNHCBM6,core,primary_listing,LSE::WNDG
-LSE::WNDI,WNDI,LSE,ETF,IE0008RX29L5,IE0008RX29L5,core,primary_listing,LSE::WNDI
+LSE::WNDI,WNDI,LSE,ETF,IE0008RX29L5,IE0008RX29L5,extended,secondary_cross_listing,LSE::WNDE
 LSE::WNDU,WNDU,LSE,ETF,IE00BYTRRC02,IE00BYTRRC02,core,primary_listing,LSE::WNDU
 LSE::WNDY,WNDY,LSE,ETF,IE000JNHCBM6,IE000JNHCBM6,extended,secondary_cross_listing,LSE::WNDG
 LSE::WNER,WNER,LSE,ETF,IE000X9TLGN8,IE000X9TLGN8,core,primary_listing,LSE::WNER
@@ -40803,6 +40906,7 @@ LSE::WRDK,WRDK,LSE,ETF,IE00BD4TXV59,IE00BD4TXV59,extended,secondary_cross_listin
 LSE::WREE,WREE,LSE,ETF,IE000KHX9DX6,IE000KHX9DX6,extended,secondary_cross_listing,LSE::RARE
 LSE::WREN,WREN,LSE,ETF,IE000P3D0W60,IE000P3D0W60,core,primary_listing,LSE::WREN
 LSE::WRKS,WRKS,LSE,Stock,GB00BF5HBF20,GB00BF5HBF20,core,primary_listing,LSE::WRKS
+LSE::WRLD,WRLD,LSE,ETF,IE000HPBRE54,IE000HPBRE54,core,primary_listing,LSE::WRLD
 LSE::WRNW,WRNW,LSE,ETF,IE000P3D0W60,IE000P3D0W60,extended,secondary_cross_listing,LSE::WREN
 LSE::WSBN,WSBN,LSE,Stock,GI000A41V1Y7,GI000A41V1Y7,core,primary_listing,LSE::WSBN
 LSE::WSCR,WSCR,LSE,ETF,IE00BKSCBW67,IE00BKSCBW67,core,primary_listing,LSE::WSCR
@@ -40908,6 +41012,7 @@ LSE::XDG7,XDG7,LSE,ETF,IE000JZYIUN0,IE000JZYIUN0,extended,secondary_cross_listin
 LSE::XDG9,XDG9,LSE,ETF,IE0005E47AH7,IE0005E47AH7,extended,secondary_cross_listing,LSE::SDG9
 LSE::XDGB,XDGB,LSE,ETF,IE00BG04LY46,IE00BG04LY46,core,primary_listing,LSE::XDGB
 LSE::XDGI,XDGI,LSE,ETF,IE000PSF3A70,IE000PSF3A70,extended,secondary_cross_listing,LSE::SDGX
+LSE::XDGS,XDGS,LSE,ETF,IE000L2IS494,IE000L2IS494,core,primary_listing,LSE::XDGS
 LSE::XDGU,XDGU,LSE,ETF,IE00BZ036H21,IE00BZ036H21,core,primary_listing,LSE::XDGU
 LSE::XDJP,XDJP,LSE,ETF,LU0839027447,LU0839027447,core,primary_listing,LSE::XDJP
 LSE::XDN0,XDN0,LSE,ETF,IE00B9MRHC27,IE00B9MRHC27,core,primary_listing,LSE::XDN0
@@ -40928,9 +41033,10 @@ LSE::XDWF,XDWF,LSE,ETF,IE00BM67HL84,IE00BM67HL84,core,primary_listing,LSE::XDWF
 LSE::XDWG,XDWG,LSE,ETF,IE00BZ1BS790,IE00BZ1BS790,core,primary_listing,LSE::XDWG
 LSE::XDWH,XDWH,LSE,ETF,IE00BM67HK77,IE00BM67HK77,core,primary_listing,LSE::XDWH
 LSE::XDWI,XDWI,LSE,ETF,IE00BM67HV82,IE00BM67HV82,core,primary_listing,LSE::XDWI
-LSE::XDWL,XDWL,LSE,ETF,IE00BK1PV551,IE00BK1PV551,core,primary_listing,LSE::XDWL
+LSE::XDWK,XDWK,LSE,ETF,IE00BK1PV551,IE00BK1PV551,core,primary_listing,LSE::XDWK
+LSE::XDWL,XDWL,LSE,ETF,IE00BK1PV551,IE00BK1PV551,extended,secondary_cross_listing,LSE::XDWK
 LSE::XDWM,XDWM,LSE,ETF,IE00BM67HS53,IE00BM67HS53,core,primary_listing,LSE::XDWM
-LSE::XDWP,XDWP,LSE,ETF,IE00BK1PV551,IE00BK1PV551,extended,secondary_cross_listing,LSE::XDWL
+LSE::XDWP,XDWP,LSE,ETF,IE00BK1PV551,IE00BK1PV551,extended,secondary_cross_listing,LSE::XDWK
 LSE::XDWS,XDWS,LSE,ETF,IE00BM67HN09,IE00BM67HN09,core,primary_listing,LSE::XDWS
 LSE::XDWT,XDWT,LSE,ETF,IE00BM67HT60,IE00BM67HT60,core,primary_listing,LSE::XDWT
 LSE::XDWU,XDWU,LSE,ETF,IE00BM67HQ30,IE00BM67HQ30,core,primary_listing,LSE::XDWU
@@ -40941,7 +41047,8 @@ LSE::XEMG,XEMG,LSE,ETF,IE000TZT8TI0,IE000TZT8TI0,core,primary_listing,LSE::XEMG
 LSE::XEMN,XEMN,LSE,ETF,IE000TZT8TI0,IE000TZT8TI0,extended,secondary_cross_listing,LSE::XEMG
 LSE::XEMP,XEMP,LSE,ETF,LU2158769930,LU2158769930,core,primary_listing,LSE::XEMP
 LSE::XEOU,XEOU,LSE,ETF,LU1184092051,LU1184092051,core,primary_listing,LSE::XEOU
-LSE::XEPG,XEPG,LSE,ETF,IE0001JH5CB4,IE0001JH5CB4,core,primary_listing,LSE::XEPG
+LSE::XEPA,XEPA,LSE,ETF,IE0001JH5CB4,IE0001JH5CB4,core,primary_listing,LSE::XEPA
+LSE::XEPG,XEPG,LSE,ETF,IE0001JH5CB4,IE0001JH5CB4,extended,secondary_cross_listing,LSE::XEPA
 LSE::XEQL,XEQL,LSE,ETF,IE000FL46JJ1,IE000FL46JJ1,core,primary_listing,LSE::XEQL
 LSE::XESC,XESC,LSE,ETF,LU0380865021,LU0380865021,core,primary_listing,LSE::XESC
 LSE::XESE,XESE,LSE,ETF,IE00BG370F43,IE00BG370F43,core,primary_listing,LSE::XESE
@@ -40981,6 +41088,7 @@ LSE::XGSI,XGSI,LSE,ETF,LU0641006456,LU0641006456,core,primary_listing,LSE::XGSI
 LSE::XHYG,XHYG,LSE,ETF,LU1109942653,LU1109942653,core,primary_listing,LSE::XHYG
 LSE::XIDD,XIDD,LSE,ETF,LU0476289623,LU0476289623,core,primary_listing,LSE::XIDD
 LSE::XIGB,XIGB,LSE,ETF,IE000QVYFUT7,IE000QVYFUT7,core,primary_listing,LSE::XIGB
+LSE::XIUS,XIUS,LSE,ETF,IE000PDUVTF3,IE000PDUVTF3,core,primary_listing,LSE::XIUS
 LSE::XKS2,XKS2,LSE,ETF,LU0292100046,LU0292100046,core,primary_listing,LSE::XKS2
 LSE::XKSD,XKSD,LSE,ETF,LU0292100046,LU0292100046,extended,secondary_cross_listing,LSE::XKS2
 LSE::XL3S,XL3S,LSE,ETF,XS2399369623,XS2399369623,core,primary_listing,LSE::XL3S
@@ -41023,6 +41131,7 @@ LSE::XMEM,XMEM,LSE,ETF,LU0292107645,LU0292107645,core,primary_listing,LSE::XMEM
 LSE::XMES,XMES,LSE,ETF,LU0476289466,LU0476289466,core,primary_listing,LSE::XMES
 LSE::XMEU,XMEU,LSE,ETF,LU0274209237,LU0274209237,extended,secondary_cross_listing,LSE::XMED
 LSE::XMEX,XMEX,LSE,ETF,LU0476289466,LU0476289466,extended,secondary_cross_listing,LSE::XMES
+LSE::XMGA,XMGA,LSE,ETF,IE000XL4IXU1,IE000XL4IXU1,core,primary_listing,LSE::XMGA
 LSE::XMID,XMID,LSE,ETF,LU0476289623,LU0476289623,extended,secondary_cross_listing,LSE::XIDD
 LSE::XMJD,XMJD,LSE,ETF,LU0274209740,LU0274209740,core,primary_listing,LSE::XMJD
 LSE::XMJP,XMJP,LSE,ETF,LU0274209740,LU0274209740,extended,secondary_cross_listing,LSE::XMJD
@@ -41054,6 +41163,7 @@ LSE::XNZE,XNZE,LSE,ETF,IE000Y6L6LE6,IE000Y6L6LE6,core,primary_listing,LSE::XNZE
 LSE::XNZG,XNZG,LSE,ETF,IE0002ZM3JI1,IE0002ZM3JI1,core,primary_listing,LSE::XNZG
 LSE::XNZN,XNZN,LSE,ETF,IE000HT7E0B1,IE000HT7E0B1,core,primary_listing,LSE::XNZN
 LSE::XNZS,XNZS,LSE,ETF,IE000UZCJS58,IE000UZCJS58,core,primary_listing,LSE::XNZS
+LSE::XNZU,XNZU,LSE,ETF,IE0002ZM3JI1,IE0002ZM3JI1,extended,secondary_cross_listing,LSE::XNZG
 LSE::XNZW,XNZW,LSE,ETF,IE000UZCJS58,IE000UZCJS58,extended,secondary_cross_listing,LSE::XNZS
 LSE::XO3S,XO3S,LSE,ETF,XS2595672895,XS2595672895,core,primary_listing,LSE::XO3S
 LSE::XPF,XPF,LSE,Stock,GB00BDB79J29,GB00BDB79J29,core,primary_listing,LSE::XPF
@@ -69853,6 +69963,7 @@ SIX::ADOT,ADOT,SIX,ETF,CH0593331561,CH0593331561,core,primary_listing,SIX::ADOT
 SIX::ADOT-USD,ADOT-USD,SIX,ETF,CH0593331561,CH0593331561,extended,secondary_cross_listing,SIX::ADOT
 SIX::ADVN,ADVN,SIX,Stock,CH0008967926,CH0008967926,core,primary_listing,SIX::ADVN
 SIX::ADXN,ADXN,SIX,Stock,CH0029850754,CH0029850754,core,primary_listing,SIX::ADXN
+SIX::AEME,AEME,SIX,ETF,LU1437017350,LU1437017350,extended,secondary_cross_listing,LSE::AEME
 SIX::AERO,AERO,SIX,Stock,CH1110425654,CH1110425654,core,primary_listing,SIX::AERO
 SIX::AETH,AETH,SIX,ETF,CH0454664027,CH0454664027,core,primary_listing,SIX::AETH
 SIX::AETH-USD,AETH-USD,SIX,ETF,CH0454664027,CH0454664027,extended,secondary_cross_listing,SIX::AETH
@@ -69861,10 +69972,13 @@ SIX::AEVS,AEVS,SIX,Stock,CH0478634105,CH0478634105,core,primary_listing,SIX::AEV
 SIX::AFLT,AFLT,SIX,ETF,LU1681040900,LU1681040900,extended,secondary_cross_listing,XETRA::FRNU
 SIX::AGED,AGED,SIX,ETF,IE00BYZK4669,IE00BYZK4669,extended,secondary_cross_listing,LSE::AGED
 SIX::AGGG,AGGG,SIX,ETF,IE00B3F81409,IE00B3F81409,extended,secondary_cross_listing,LSE::AGGG
+SIX::AGGH,AGGH,SIX,ETF,IE00BDBRDM35,IE00BDBRDM35,extended,secondary_cross_listing,XETRA::EUNA
 SIX::AGGS,AGGS,SIX,ETF,IE00BD1JRY91,IE00BD1JRY91,core,primary_listing,SIX::AGGS
 SIX::AGGU,AGGU,SIX,ETF,IE00BZ043R46,IE00BZ043R46,extended,secondary_cross_listing,LSE::AGGU
 SIX::AIAA,AIAA,SIX,ETF,IE000Q9W2IR3,IE000Q9W2IR3,extended,secondary_cross_listing,LSE::AIAA
 SIX::AIAI,AIAI,SIX,ETF,IE00BK5BCD43,IE00BK5BCD43,extended,secondary_cross_listing,LSE::AIAG
+SIX::AINF,AINF,SIX,ETF,IE000X59ZHE2,IE000X59ZHE2,extended,secondary_cross_listing,LSE::AINF
+SIX::AIPU,AIPU,SIX,ETF,IE000N0TTJQ9,IE000N0TTJQ9,extended,secondary_cross_listing,XETRA::AIPT
 SIX::AJEUAS,AJEUAS,SIX,ETF,IE00B7WK2W23,IE00B7WK2W23,extended,secondary_cross_listing,LSE::UC48
 SIX::ALC,ALC,SIX,Stock,CH0432492467,CH0432492467,core,primary_listing,SIX::ALC
 SIX::ALGO,ALGO,SIX,ETF,CH1146882316,CH1146882316,core,primary_listing,SIX::ALGO
@@ -69882,6 +69996,7 @@ SIX::APTB,APTB,SIX,ETF,DE000A4AJWU3,DE000A4AJWU3,extended,secondary_cross_listin
 SIX::AQWA,AQWA,SIX,ETF,IE000BWKUES1,IE000BWKUES1,extended,secondary_cross_listing,LSE::AQWA
 SIX::ARAW,ARAW,SIX,ETF,IE000J7QYHD8,IE000J7QYHD8,extended,secondary_cross_listing,LSE::ARAW
 SIX::ARBN,ARBN,SIX,Stock,CH0110240600,CH0110240600,core,primary_listing,SIX::ARBN
+SIX::ARKX,ARKX,SIX,ETF,IE000AON7ET1,IE000AON7ET1,extended,secondary_cross_listing,LSE::ARCX
 SIX::ARYN,ARYN,SIX,Stock,CH1425684714,CH1425684714,core,primary_listing,SIX::ARYN
 SIX::ASCN,ASCN,SIX,Stock,CH0011339204,CH0011339204,core,primary_listing,SIX::ASCN
 SIX::ASOL,ASOL,SIX,ETF,CH1114873776,CH1114873776,core,primary_listing,SIX::ASOL
@@ -69906,6 +70021,7 @@ SIX::AUUSI-USD,AUUSI-USD,SIX,ETF,CH0106027193,CH0106027193,extended,secondary_cr
 SIX::AVAX,AVAX,SIX,ETF,CH1135202088,CH1135202088,core,primary_listing,SIX::AVAX
 SIX::AVAX-USD,AVAX-USD,SIX,ETF,CH1135202088,CH1135202088,extended,secondary_cross_listing,SIX::AVAX
 SIX::AVOL,AVOL,SIX,Stock,CH0023405456,CH0023405456,core,primary_listing,SIX::AVOL
+SIX::AWDS,AWDS,SIX,ETF,IE000629MKR4,IE000629MKR4,extended,secondary_cross_listing,LSE::AWDS
 SIX::AWESG,AWESG,SIX,ETF,IE00BDQZMX67,IE00BDQZMX67,core,primary_listing,SIX::AWESG
 SIX::AWESGE,AWESGE,SIX,ETF,IE00BDQZN337,IE00BDQZN337,core,primary_listing,SIX::AWESGE
 SIX::AWESGG,AWESGG,SIX,ETF,IE00BDQZN550,IE00BDQZN550,core,primary_listing,SIX::AWESGG
@@ -69960,6 +70076,7 @@ SIX::BOLD-USD,BOLD-USD,SIX,ETF,CH1146882308,CH1146882308,core,primary_listing,SI
 SIX::BOSN,BOSN,SIX,Stock,CH0238627142,CH0238627142,core,primary_listing,SIX::BOSN
 SIX::BOTZ,BOTZ,SIX,ETF,IE00BLCHJB90,IE00BLCHJB90,extended,secondary_cross_listing,LSE::BOTZ
 SIX::BRIC,BRIC,SIX,ETF,IE00B1W57M07,IE00B1W57M07,extended,secondary_cross_listing,LSE::BRIC
+SIX::BRIJ,BRIJ,SIX,ETF,IE000PS0J481,IE000PS0J481,extended,secondary_cross_listing,LSE::BRIJ
 SIX::BRKN,BRKN,SIX,Stock,CH0212255803,CH0212255803,core,primary_listing,SIX::BRKN
 SIX::BSKP,BSKP,SIX,Stock,CH0009236461,CH0009236461,core,primary_listing,SIX::BSKP
 SIX::BSLN,BSLN,SIX,Stock,CH0011432447,CH0011432447,core,primary_listing,SIX::BSLN
@@ -69986,6 +70103,7 @@ SIX::CANA,CANA,SIX,ETF,LU0950672807,LU0950672807,extended,secondary_cross_listin
 SIX::CANCDA,CANCDA,SIX,ETF,LU0446734872,LU0446734872,extended,secondary_cross_listing,LSE::UB23
 SIX::CANUKD,CANUKD,SIX,ETF,LU1107559962,LU1107559962,core,primary_listing,SIX::CANUKD
 SIX::CAPH,CAPH,SIX,ETF,LU1446552652,LU1446552652,extended,secondary_cross_listing,Euronext::CAPH
+SIX::CAPU,CAPU,SIX,ETF,LU1079841273,LU1079841273,extended,secondary_cross_listing,XETRA::USCP
 SIX::CASHE,CASHE,SIX,ETF,LU3025345516,LU3025345516,extended,secondary_cross_listing,LSE::CSGB
 SIX::CATH,CATH,SIX,ETF,LU2216829809,LU2216829809,core,primary_listing,SIX::CATH
 SIX::CB1MDX,CB1MDX,SIX,ETF,DE000ETF9074,DE000ETF9074,extended,secondary_cross_listing,XETRA::E907
@@ -70013,6 +70131,7 @@ SIX::CBUSAC,CBUSAC,SIX,ETF,LU1048316720,LU1048316720,core,primary_listing,SIX::C
 SIX::CBUSE,CBUSE,SIX,ETF,LU1048317025,LU1048317025,extended,secondary_cross_listing,XETRA::UEF0
 SIX::CBUSH,CBUSH,SIX,ETF,LU1048317298,LU1048317298,extended,secondary_cross_listing,LSE::UC85
 SIX::CBUSS,CBUSS,SIX,ETF,LU1048317538,LU1048317538,core,primary_listing,SIX::CBUSS
+SIX::CBVS,CBVS,SIX,ETF,DE000ETF7011,DE000ETF7011,extended,secondary_cross_listing,XETRA::F701
 SIX::CC1E,CC1E,SIX,ETF,LU1681043912,LU1681043912,extended,secondary_cross_listing,Euronext::CC1
 SIX::CC1USD,CC1USD,SIX,ETF,LU1681044050,LU1681044050,extended,secondary_cross_listing,LSE::CC1U
 SIX::CCCHA,CCCHA,SIX,ETF,IE00B58FQX63,IE00B58FQX63,core,primary_listing,SIX::CCCHA
@@ -70130,6 +70249,7 @@ SIX::DCGBAS,DCGBAS,SIX,ETF,IE00B5993T22,IE00B5993T22,core,primary_listing,SIX::D
 SIX::DCSH,DCSH,SIX,ETF,IE00069Q7MY9,IE00069Q7MY9,extended,secondary_cross_listing,LSE::DCSH
 SIX::DCUSAS,DCUSAS,SIX,ETF,IE00B5B3W843,IE00B5B3W843,core,primary_listing,SIX::DCUSAS
 SIX::DDBB,DDBB,SIX,ETF,IE00BKRWN659,IE00BKRWN659,extended,secondary_cross_listing,XETRA::36BD
+SIX::DEFV,DEFV,SIX,ETF,IE0008GRJRO8,IE0008GRJRO8,extended,secondary_cross_listing,LSE::DEFV
 SIX::DESG,DESG,SIX,ETF,LU2240851688,LU2240851688,extended,secondary_cross_listing,XETRA::DECD
 SIX::DESN,DESN,SIX,Stock,CH0582581713,CH0582581713,core,primary_listing,SIX::DESN
 SIX::DFE,DFE,SIX,ETF,IE00BQZJC527,IE00BQZJC527,extended,secondary_cross_listing,LSE::DFE
@@ -70145,6 +70265,7 @@ SIX::DJMC,DJMC,SIX,ETF,IE00B02KXL92,IE00B02KXL92,extended,secondary_cross_listin
 SIX::DJSC,DJSC,SIX,ETF,IE00B02KXM00,IE00B02KXM00,extended,secondary_cross_listing,LSE::DJSC
 SIX::DJSXE,DJSXE,SIX,ETF,DE0005933956,DE0005933956,extended,secondary_cross_listing,XETRA::EXW1
 SIX::DKSH,DKSH,SIX,Stock,CH0126673539,CH0126673539,core,primary_listing,SIX::DKSH
+SIX::DMAT,DMAT,SIX,ETF,IE000FP52WM7,IE000FP52WM7,extended,secondary_cross_listing,LSE::DMAG
 SIX::DMFC,DMFC,SIX,ETF,IE00BF450720,IE00BF450720,core,primary_listing,SIX::DMFC
 SIX::DOCM,DOCM,SIX,Stock,CH0042615283,CH0042615283,core,primary_listing,SIX::DOCM
 SIX::DOGE,DOGE,SIX,ETF,CH1431521033,CH1431521033,core,primary_listing,SIX::DOGE
@@ -70155,6 +70276,7 @@ SIX::DRVE,DRVE,SIX,ETF,IE00BMH5YR69,IE00BMH5YR69,extended,secondary_cross_listin
 SIX::DTLC,DTLC,SIX,ETF,IE00BD8PH067,IE00BD8PH067,core,primary_listing,SIX::DTLC
 SIX::DXJD,DXJD,SIX,ETF,IE00BYQCZL35,IE00BYQCZL35,core,primary_listing,SIX::DXJD
 SIX::E20Y,E20Y,SIX,ETF,IE00BSKRJX20,IE00BSKRJX20,extended,secondary_cross_listing,LSE::020Y
+SIX::E500,E500,SIX,ETF,IE00BRKWGL70,IE00BRKWGL70,extended,secondary_cross_listing,XETRA::E500
 SIX::E50CC,E50CC,SIX,ETF,IE00BLDGHQ61,IE00BLDGHQ61,core,primary_listing,SIX::E50CC
 SIX::E50EUA,E50EUA,SIX,ETF,LU0136234068,LU0136234068,extended,secondary_cross_listing,LSE::UB00
 SIX::E50PW,E50PW,SIX,ETF,IE00BLDGHT92,IE00BLDGHT92,extended,secondary_cross_listing,XETRA::UIQ4
@@ -70172,6 +70294,7 @@ SIX::EDMJ,EDMJ,SIX,ETF,IE00BHZPJ452,IE00BHZPJ452,extended,secondary_cross_listin
 SIX::EDMU,EDMU,SIX,ETF,IE00BHZPJ908,IE00BHZPJ908,extended,secondary_cross_listing,XETRA::EDMU
 SIX::EDMW,EDMW,SIX,ETF,IE00BHZPJ569,IE00BHZPJ569,extended,secondary_cross_listing,LSE::EGMW
 SIX::EDOC,EDOC,SIX,ETF,IE00BLR6QB00,IE00BLR6QB00,extended,secondary_cross_listing,LSE::EDOC
+SIX::EEEG,EEEG,SIX,ETF,LU0192223062,LU0192223062,extended,secondary_cross_listing,XETRA::IM2A
 SIX::EFGN,EFGN,SIX,Stock,CH0022268228,CH0022268228,core,primary_listing,SIX::EFGN
 SIX::EGUSAS,EGUSAS,SIX,ETF,IE00B3Z3FS74,IE00B3Z3FS74,core,primary_listing,SIX::EGUSAS
 SIX::EHYC,EHYC,SIX,ETF,IE00BMWPV587,IE00BMWPV587,core,primary_listing,SIX::EHYC
@@ -70215,10 +70338,12 @@ SIX::EMUUSD,EMUUSD,SIX,ETF,LU1169819809,LU1169819809,core,primary_listing,SIX::E
 SIX::EMVEUA,EMVEUA,SIX,ETF,LU0446734369,LU0446734369,extended,secondary_cross_listing,LSE::UB17
 SIX::EMXC,EMXC,SIX,ETF,LU2009202107,LU2009202107,extended,secondary_cross_listing,LSE::EMXC
 SIX::ENCO,ENCO,SIX,ETF,IE00BFXR6159,IE00BFXR6159,extended,secondary_cross_listing,LSE::ENCG
-SIX::ENVR,ENVR,SIX,ETF,IE00BLRPRR04,IE00BLRPRR04,extended,secondary_cross_listing,LSE::LVNG
+SIX::ENTR,ENTR,SIX,ETF,IE000BLN64M9,IE000BLN64M9,extended,secondary_cross_listing,LSE::ENTR
+SIX::ENVR,ENVR,SIX,ETF,IE00BLRPRR04,IE00BLRPRR04,extended,secondary_cross_listing,LSE::LIFE
 SIX::EPIC,EPIC,SIX,Stock,CH0516131684,CH0516131684,core,primary_listing,SIX::EPIC
 SIX::EQAC,EQAC,SIX,ETF,IE00BFZXGZ54,IE00BFZXGZ54,extended,secondary_cross_listing,XETRA::EQQB
 SIX::EQCH,EQCH,SIX,ETF,IE00BYVTMT69,IE00BYVTMT69,core,primary_listing,SIX::EQCH
+SIX::EQEU,EQEU,SIX,ETF,IE00BYVTMS52,IE00BYVTMS52,extended,secondary_cross_listing,XETRA::EQEU
 SIX::EQLTS,EQLTS,SIX,ETF,LU1215452092,LU1215452092,core,primary_listing,SIX::EQLTS
 SIX::EQQQ,EQQQ,SIX,ETF,IE0032077012,IE0032077012,extended,secondary_cross_listing,LSE::EQQQ
 SIX::EQQS,EQQS,SIX,ETF,IE00BNRQM384,IE00BNRQM384,extended,secondary_cross_listing,LSE::EQQS
@@ -70227,8 +70352,10 @@ SIX::ERND,ERND,SIX,ETF,IE00BCRY6227,IE00BCRY6227,extended,secondary_cross_listin
 SIX::ERNE,ERNE,SIX,ETF,IE00BCRY6557,IE00BCRY6557,extended,secondary_cross_listing,LSE::ERN1
 SIX::EROX,EROX,SIX,ETF,IE00BKWQ0Q14,IE00BKWQ0Q14,extended,secondary_cross_listing,LSE::ERO
 SIX::ERTH,ERTH,SIX,ETF,LU2356220926,LU2356220926,extended,secondary_cross_listing,LSE::EART
+SIX::ESCE,ESCE,SIX,ETF,IE0000N55FP4,IE0000N55FP4,extended,secondary_cross_listing,LSE::ESCE
 SIX::ESCEUA,ESCEUA,SIX,ETF,LU0671493277,LU0671493277,extended,secondary_cross_listing,LSE::UB69
 SIX::ESDD,ESDD,SIX,ETF,FR0011550680,FR0011550680,extended,secondary_cross_listing,Euronext::ESDD
+SIX::ESE,ESE,SIX,ETF,FR0011550185,FR0011550185,extended,secondary_cross_listing,Euronext::ESE
 SIX::ESEH,ESEH,SIX,ETF,FR0013041530,FR0013041530,extended,secondary_cross_listing,Euronext::ESEH
 SIX::ESGEMC,ESGEMC,SIX,ETF,LU1974696095,LU1974696095,core,primary_listing,SIX::ESGEMC
 SIX::ESGEMD,ESGEMD,SIX,ETF,LU1974695790,LU1974695790,extended,secondary_cross_listing,LSE::EMIG
@@ -70240,14 +70367,19 @@ SIX::ESGL,ESGL,SIX,ETF,LU1940199711,LU1940199711,extended,secondary_cross_listin
 SIX::ESGW,ESGW,SIX,ETF,IE00BJQRDK83,IE00BJQRDK83,extended,secondary_cross_listing,LSE::ESGG
 SIX::ESPJ,ESPJ,SIX,ETF,IE00BMDBMT65,IE00BMDBMT65,extended,secondary_cross_listing,LSE::ESPJ
 SIX::ESPO,ESPO,SIX,ETF,IE00BYWQWR46,IE00BYWQWR46,extended,secondary_cross_listing,LSE::ESGB
+SIX::ESPX,ESPX,SIX,ETF,IE000R9FA4A0,IE000R9FA4A0,extended,secondary_cross_listing,XETRA::ZA30
 SIX::ESREUA,ESREUA,SIX,ETF,LU0629460675,LU0629460675,extended,secondary_cross_listing,LSE::UB39
 SIX::ESSN,ESSN,SIX,ETF,IE00BLRPQH31,IE00BLRPQH31,extended,secondary_cross_listing,LSE::FOGB
 SIX::ESUN,ESUN,SIX,Stock,CH0024736404,CH0024736404,core,primary_listing,SIX::ESUN
+SIX::ETBB,ETBB,SIX,ETF,FR0012740983,FR0012740983,extended,secondary_cross_listing,Euronext::ETBB
+SIX::ETDD,ETDD,SIX,ETF,FR0012739431,FR0012739431,extended,secondary_cross_listing,Euronext::ETDD
 SIX::ETFCRP,ETFCRP,SIX,ETF,LU2089238625,LU2089238625,extended,secondary_cross_listing,XETRA::PRAC
 SIX::ETHC,ETHC,SIX,ETF,CH1209763130,CH1209763130,extended,secondary_cross_listing,SIX::CETH-USD
 SIX::ETHE,ETHE,SIX,ETF,GB00BLD4ZM24,GB00BLD4ZM24,extended,secondary_cross_listing,LSE::ETHP
 SIX::ETHE-EUR,ETHE-EUR,SIX,ETF,GB00BLD4ZM24,GB00BLD4ZM24,extended,secondary_cross_listing,LSE::ETHP
 SIX::ETHE-USD,ETHE-USD,SIX,ETF,GB00BLD4ZM24,GB00BLD4ZM24,extended,secondary_cross_listing,LSE::ETHP
+SIX::ETZ,ETZ,SIX,ETF,FR0011550193,FR0011550193,extended,secondary_cross_listing,Euronext::ETZ
+SIX::ETZD,ETZD,SIX,ETF,FR0011550672,FR0011550672,extended,secondary_cross_listing,Euronext::ETZD
 SIX::EUDV,EUDV,SIX,ETF,IE00B5M1WJ87,IE00B5M1WJ87,extended,secondary_cross_listing,LSE::EUDI
 SIX::EUESG,EUESG,SIX,ETF,IE00BNC0M913,IE00BNC0M913,extended,secondary_cross_listing,XETRA::AW1H
 SIX::EUEUA,EUEUA,SIX,ETF,LU1600334798,LU1600334798,extended,secondary_cross_listing,XETRA::UIMF
@@ -70270,6 +70402,8 @@ SIX::EUSRU,EUSRU,SIX,ETF,LU1280300770,LU1280300770,core,primary_listing,SIX::EUS
 SIX::EVAL,EVAL,SIX,ETF,IE00BSPLC306,IE00BSPLC306,extended,secondary_cross_listing,LSE::EVAL
 SIX::EVE,EVE,SIX,Stock,CH1262055788,CH1262055788,core,primary_listing,SIX::EVE
 SIX::EWSP,EWSP,SIX,ETF,IE000MLMNYS0,IE000MLMNYS0,extended,secondary_cross_listing,LSE::EWSP
+SIX::EXCN,EXCN,SIX,ETF,IE0006D3PGW3,IE0006D3PGW3,extended,secondary_cross_listing,LSE::EEXC
+SIX::EXSB,EXSB,SIX,ETF,DE0002635273,DE0002635273,extended,secondary_cross_listing,XETRA::EXSB
 SIX::EXUS,EXUS,SIX,ETF,IE0006WW1TQ4,IE0006WW1TQ4,extended,secondary_cross_listing,LSE::EXUS
 SIX::EYEG,EYEG,SIX,ETF,LU3322522593,LU3322522593,extended,secondary_cross_listing,LSE::EYEG
 SIX::F1ESG,F1ESG,SIX,ETF,LU0879397742,LU0879397742,extended,secondary_cross_listing,XETRA::UEFY
@@ -70279,6 +70413,7 @@ SIX::F5ESGA,F5ESGA,SIX,ETF,LU0950677863,LU0950677863,core,primary_listing,SIX::F
 SIX::FACH,FACH,SIX,ETF,IE00BYVTMY13,IE00BYVTMY13,core,primary_listing,SIX::FACH
 SIX::FACT,FACT,SIX,ETF,IE0009Y1MQJ2,IE0009Y1MQJ2,extended,secondary_cross_listing,XETRA::FCRN
 SIX::FAPR,FAPR,SIX,ETF,IE000WX2HZQ7,IE000WX2HZQ7,extended,secondary_cross_listing,LSE::APRF
+SIX::FBIE,FBIE,SIX,ETF,IE000JEXZJT1,IE000JEXZJT1,extended,secondary_cross_listing,LSE::FBIE
 SIX::FEMC,FEMC,SIX,ETF,IE00BYSX4739,IE00BYSX4739,extended,secondary_cross_listing,LSE::FEMD
 SIX::FEUR,FEUR,SIX,ETF,IE00BKSBGT50,IE00BKSBGT50,extended,secondary_cross_listing,LSE::FEUR
 SIX::FFLC,FFLC,SIX,ETF,IE000IY9QFN9,IE000IY9QFN9,extended,secondary_cross_listing,LSE::FFLC
@@ -70291,6 +70426,7 @@ SIX::FJAN,FJAN,SIX,ETF,IE000MDKBOB3,IE000MDKBOB3,extended,secondary_cross_listin
 SIX::FLXB,FLXB,SIX,ETF,IE00BHZRQY00,IE00BHZRQY00,extended,secondary_cross_listing,LSE::FLXB
 SIX::FLXC,FLXC,SIX,ETF,IE00BHZRR147,IE00BHZRR147,extended,secondary_cross_listing,LSE::FLXC
 SIX::FLXK,FLXK,SIX,ETF,IE00BHZRR030,IE00BHZRR030,extended,secondary_cross_listing,LSE::FLRK
+SIX::FOHW,FOHW,SIX,ETF,IE0003WEWAX4,IE0003WEWAX4,extended,secondary_cross_listing,LSE::FOHW
 SIX::FORN,FORN,SIX,Stock,CH0003541510,CH0003541510,core,primary_listing,SIX::FORN
 SIX::FREN,FREN,SIX,Stock,CH0045825517,CH0045825517,core,primary_listing,SIX::FREN
 SIX::FTAD,FTAD,SIX,ETF,IE00BD5FCF91,IE00BD5FCF91,extended,secondary_cross_listing,LSE::FTAD
@@ -70298,12 +70434,16 @@ SIX::FTAL,FTAL,SIX,ETF,IE00B7452L46,IE00B7452L46,extended,secondary_cross_listin
 SIX::FTAW,FTAW,SIX,ETF,IE00097WZHZ9,IE00097WZHZ9,extended,secondary_cross_listing,LSE::FTAW
 SIX::FTEK,FTEK,SIX,ETF,IE00BYMS5W68,IE00BYMS5W68,extended,secondary_cross_listing,LSE::FTEK
 SIX::FTON,FTON,SIX,Stock,CH0009320091,CH0009320091,core,primary_listing,SIX::FTON
+SIX::FUIG,FUIG,SIX,ETF,IE000JJQ6248,IE000JJQ6248,extended,secondary_cross_listing,LSE::FUIG
 SIX::FUSB,FUSB,SIX,ETF,IE000W2FBY21,IE000W2FBY21,extended,secondary_cross_listing,LSE::FUS0
 SIX::FUSD,FUSD,SIX,ETF,IE00BYXVGX24,IE00BYXVGX24,extended,secondary_cross_listing,LSE::FUSD
 SIX::FUSR,FUSR,SIX,ETF,IE00BKSBGS44,IE00BKSBGS44,extended,secondary_cross_listing,LSE::FUSR
+SIX::FUST1,FUST1,SIX,ETF,IE000E02WFD5,IE000E02WFD5,extended,secondary_cross_listing,LSE::SHOR
+SIX::FVCH,FVCH,SIX,ETF,IE000EBPC0Z7,IE000EBPC0Z7,extended,secondary_cross_listing,LSE::CHPA
 SIX::FWCA,FWCA,SIX,ETF,IE000SHR0UX9,IE000SHR0UX9,core,primary_listing,SIX::FWCA
 SIX::FWRA,FWRA,SIX,ETF,IE000716YHJ7,IE000716YHJ7,extended,secondary_cross_listing,LSE::FWRA
 SIX::FXC,FXC,SIX,ETF,IE00B02KXK85,IE00B02KXK85,extended,secondary_cross_listing,LSE::FXC
+SIX::FYUI,FYUI,SIX,ETF,IE000ARLR807,IE000ARLR807,extended,secondary_cross_listing,LSE::FYUI
 SIX::GALD,GALD,SIX,Stock,CH1335392721,CH1335392721,core,primary_listing,SIX::GALD
 SIX::GALE,GALE,SIX,Stock,CH0360674466,CH0360674466,core,primary_listing,SIX::GALE
 SIX::GAM,GAM,SIX,Stock,CH0102659627,CH0102659627,core,primary_listing,SIX::GAM
@@ -70338,10 +70478,12 @@ SIX::GLRA,GLRA,SIX,ETF,IE00BH4GR342,IE00BH4GR342,extended,secondary_cross_listin
 SIX::GLUG,GLUG,SIX,ETF,IE00BK5BC891,IE00BK5BC891,extended,secondary_cross_listing,LSE::GLGG
 SIX::GMAY,GMAY,SIX,ETF,IE000P0FL8E3,IE000P0FL8E3,extended,secondary_cross_listing,LSE::GMAY
 SIX::GMI,GMI,SIX,Stock,CH0012949464,CH0012949464,core,primary_listing,SIX::GMI
+SIX::GNOV,GNOV,SIX,ETF,IE000OJ31JQ4,IE000OJ31JQ4,extended,secondary_cross_listing,LSE::GNOV
 SIX::GOG,GOG,SIX,Stock,CH0309145396,CH0309145396,core,primary_listing,SIX::GOG
 SIX::GOVD,GOVD,SIX,ETF,LU2099288503,LU2099288503,extended,secondary_cross_listing,LSE::GOUD
 SIX::GOVY,GOVY,SIX,ETF,IE00B3S5XW04,IE00B3S5XW04,extended,secondary_cross_listing,XETRA::SYBB
 SIX::GRKP,GRKP,SIX,Stock,CH0001340204,CH0001340204,core,primary_listing,SIX::GRKP
+SIX::GRT8,GRT8,SIX,ETF,IE0007WMHDE3,IE0007WMHDE3,extended,secondary_cross_listing,LSE::EUGD
 SIX::GSCU,GSCU,SIX,ETF,LU1291109533,LU1291109533,extended,secondary_cross_listing,Euronext::GSCU
 SIX::GURN,GURN,SIX,Stock,CH1173567111,CH1173567111,core,primary_listing,SIX::GURN
 SIX::GY4,GY4,SIX,Stock,CH1516870115,CH1516870115,core,primary_listing,SIX::GY4
@@ -70393,6 +70535,7 @@ SIX::HTWN,HTWN,SIX,ETF,IE00B3S1J086,IE00B3S1J086,extended,secondary_cross_listin
 SIX::HTWO,HTWO,SIX,ETF,IE00BMYDM794,IE00BMYDM794,extended,secondary_cross_listing,LSE::HTWG
 SIX::HUBN,HUBN,SIX,Stock,CH0030380734,CH0030380734,core,primary_listing,SIX::HUBN
 SIX::HWDC,HWDC,SIX,ETF,IE000WMRNBB0,IE000WMRNBB0,extended,secondary_cross_listing,LSE::HWDC
+SIX::HYDE,HYDE,SIX,ETF,IE00053WDH64,IE00053WDH64,extended,secondary_cross_listing,LSE::HYDE
 SIX::HYDP,HYDP,SIX,ETF,IE000W1AURU9,IE000W1AURU9,extended,secondary_cross_listing,AMS::HYDP
 SIX::HYEM,HYEM,SIX,ETF,IE00BF541080,IE00BF541080,extended,secondary_cross_listing,LSE::HYEM
 SIX::HYFA,HYFA,SIX,ETF,IE00BD0Q9673,IE00BD0Q9673,extended,secondary_cross_listing,LSE::FAHY
@@ -70409,6 +70552,7 @@ SIX::IASP,IASP,SIX,ETF,IE00B1FZS244,IE00B1FZS244,extended,secondary_cross_listin
 SIX::IAT1,IAT1,SIX,ETF,IE00BFZPF322,IE00BFZPF322,extended,secondary_cross_listing,LSE::AT1
 SIX::IAUP,IAUP,SIX,ETF,IE00B6R52036,IE00B6R52036,extended,secondary_cross_listing,LSE::IAUP
 SIX::IB01,IB01,SIX,ETF,IE00BGSF1X88,IE00BGSF1X88,extended,secondary_cross_listing,LSE::IB01
+SIX::IB37,IB37,SIX,ETF,IE0007SRI1C7,IE0007SRI1C7,extended,secondary_cross_listing,XETRA::IB37
 SIX::IBCI,IBCI,SIX,ETF,IE00B0M62X26,IE00B0M62X26,extended,secondary_cross_listing,LSE::IBCI
 SIX::IBCX,IBCX,SIX,ETF,IE0032523478,IE0032523478,extended,secondary_cross_listing,LSE::IBCX
 SIX::IBGS,IBGS,SIX,ETF,IE00B14X4Q57,IE00B14X4Q57,extended,secondary_cross_listing,LSE::IBGS
@@ -70418,6 +70562,7 @@ SIX::IBTS,IBTS,SIX,ETF,IE00B14X4S71,IE00B14X4S71,extended,secondary_cross_listin
 SIX::IBZL,IBZL,SIX,ETF,IE00B0M63516,IE00B0M63516,extended,secondary_cross_listing,LSE::IBZL
 SIX::ICBR,ICBR,SIX,ETF,IE00072RHT03,IE00072RHT03,extended,secondary_cross_listing,LSE::CBRX
 SIX::ICHN,ICHN,SIX,ETF,IE00BJ5JPG56,IE00BJ5JPG56,extended,secondary_cross_listing,XETRA::ICGA
+SIX::ICLO,ICLO,SIX,ETF,IE000PKN5N58,IE000PKN5N58,extended,secondary_cross_listing,LSE::ICLO
 SIX::ICLU,ICLU,SIX,ETF,IE0008GO35B5,IE0008GO35B5,extended,secondary_cross_listing,LSE::ICLU
 SIX::ID26,ID26,SIX,ETF,IE0007UPSEA3,IE0007UPSEA3,extended,secondary_cross_listing,XETRA::CBU8
 SIX::ID36,ID36,SIX,ETF,IE000REC8UF0,IE000REC8UF0,extended,secondary_cross_listing,AMS::ID36
@@ -70464,6 +70609,7 @@ SIX::IMEA,IMEA,SIX,ETF,IE00B4K48X80,IE00B4K48X80,extended,secondary_cross_listin
 SIX::IMEU,IMEU,SIX,ETF,IE00B1YZSC51,IE00B1YZSC51,extended,secondary_cross_listing,LSE::IMEU
 SIX::IMPN,IMPN,SIX,Stock,CH0023868554,CH0023868554,core,primary_listing,SIX::IMPN
 SIX::INAA,INAA,SIX,ETF,IE00B14X4M10,IE00B14X4M10,extended,secondary_cross_listing,LSE::IDNA
+SIX::INCI,INCI,SIX,ETF,IE0007FM00T9,IE0007FM00T9,extended,secondary_cross_listing,AMS::INCI
 SIX::INDA,INDA,SIX,ETF,IE000N70F6V6,IE000N70F6V6,extended,secondary_cross_listing,LSE::INDA
 SIX::INDSI,INDSI,SIX,ETF,IE000MZFIJ99,IE000MZFIJ99,extended,secondary_cross_listing,XETRA::BCFL
 SIX::INFL1A,INFL1A,SIX,ETF,LU1645380442,LU1645380442,extended,secondary_cross_listing,LSE::EII1
@@ -70508,15 +70654,20 @@ SIX::IWQE,IWQE,SIX,ETF,IE000U1MQKJ2,IE000U1MQKJ2,extended,secondary_cross_listin
 SIX::IWQU,IWQU,SIX,ETF,IE00BP3QZ601,IE00BP3QZ601,extended,secondary_cross_listing,LSE::IWFQ
 SIX::IWRD,IWRD,SIX,ETF,IE00B0M62Q58,IE00B0M62Q58,extended,secondary_cross_listing,LSE::IDWR
 SIX::IWVL,IWVL,SIX,ETF,IE00BP3QZB59,IE00BP3QZB59,extended,secondary_cross_listing,LSE::IWFV
+SIX::IX29,IX29,SIX,ETF,IE000UJSC3C9,IE000UJSC3C9,extended,secondary_cross_listing,XETRA::B29I
 SIX::JAEE,JAEE,SIX,ETF,IE000OLIUP21,IE000OLIUP21,extended,secondary_cross_listing,AMS::JAEE
 SIX::JAGU,JAGU,SIX,ETF,IE0003CEOZG5,IE0003CEOZG5,extended,secondary_cross_listing,LSE::JAGU
 SIX::JAPA,JAPA,SIX,ETF,IE00BN4Q0X77,IE00BN4Q0X77,extended,secondary_cross_listing,XETRA::AW15
+SIX::JAVA,JAVA,SIX,ETF,IE000TD3TI26,IE000TD3TI26,extended,secondary_cross_listing,LSE::JAAV
+SIX::JBEM,JBEM,SIX,ETF,LU1481202692,LU1481202692,extended,secondary_cross_listing,XETRA::JBEM
 SIX::JCTA,JCTA,SIX,ETF,IE000MW6GT38,IE000MW6GT38,extended,secondary_cross_listing,AMS::JCTA
+SIX::JEIA,JEIA,SIX,ETF,IE0000EAPBT6,IE0000EAPBT6,extended,secondary_cross_listing,LSE::JEAI
 SIX::JEPG-USD,JEPG-USD,SIX,ETF,IE0003UVYC20,IE0003UVYC20,extended,secondary_cross_listing,LSE::JEGP
 SIX::JFN,JFN,SIX,Stock,CH0017875789,CH0017875789,core,primary_listing,SIX::JFN
 SIX::JGLE,JGLE,SIX,ETF,IE0009OCO2W4,IE0009OCO2W4,extended,secondary_cross_listing,LSE::JGEL
 SIX::JJEC,JJEC,SIX,ETF,IE0003B6RHN4,IE0003B6RHN4,core,primary_listing,SIX::JJEC
 SIX::JJEJ,JJEJ,SIX,ETF,IE0001A541Y3,IE0001A541Y3,extended,secondary_cross_listing,XETRA::JJEJ
+SIX::JLOC,JLOC,SIX,ETF,IE000TGCBXG8,IE000TGCBXG8,extended,secondary_cross_listing,LSE::JLOC
 SIX::JMBA,JMBA,SIX,ETF,IE00BJ06C937,IE00BJ06C937,extended,secondary_cross_listing,LSE::JMAB
 SIX::JMBC,JMBC,SIX,ETF,IE00BL2F2474,IE00BL2F2474,core,primary_listing,SIX::JMBC
 SIX::JNKE,JNKE,SIX,ETF,IE00B6YX5M31,IE00B6YX5M31,extended,secondary_cross_listing,LSE::JNKE
@@ -70557,10 +70708,12 @@ SIX::KOMN,KOMN,SIX,Stock,CH0010702154,CH0010702154,core,primary_listing,SIX::KOM
 SIX::KSBE,KSBE,SIX,Stock,CH0001613295,CH0001613295,core,primary_listing,SIX::KSBE
 SIX::KUD,KUD,SIX,Stock,CH0012268360,CH0012268360,core,primary_listing,SIX::KUD
 SIX::KURN,KURN,SIX,Stock,CH0325814116,CH0325814116,core,primary_listing,SIX::KURN
+SIX::LABL,LABL,SIX,ETF,IE0007HKA9K1,IE0007HKA9K1,extended,secondary_cross_listing,LSE::LAB2
 SIX::LAND,LAND,SIX,Stock,CH0371153492,CH0371153492,core,primary_listing,SIX::LAND
 SIX::LCCN,LCCN,SIX,ETF,LU1841731745,LU1841731745,extended,secondary_cross_listing,LSE::LCCG
 SIX::LCEU,LCEU,SIX,ETF,LU1377382368,LU1377382368,extended,secondary_cross_listing,XETRA::LCEU
 SIX::LDCC,LDCC,SIX,ETF,IE00BWC52F58,IE00BWC52F58,core,primary_listing,SIX::LDCC
+SIX::LDCE,LDCE,SIX,ETF,IE00BP9F2J32,IE00BP9F2J32,extended,secondary_cross_listing,XETRA::LDCE
 SIX::LECN,LECN,SIX,Stock,CH0110303119,CH0110303119,core,primary_listing,SIX::LECN
 SIX::LEHN,LEHN,SIX,Stock,CH0022427626,CH0022427626,core,primary_listing,SIX::LEHN
 SIX::LEMC,LEMC,SIX,ETF,FR0010429068,FR0010429068,extended,secondary_cross_listing,Euronext::LEM
@@ -70569,7 +70722,7 @@ SIX::LION,LION,SIX,ETF,IE000MJ79846,IE000MJ79846,extended,secondary_cross_listin
 SIX::LISN,LISN,SIX,Stock,CH0010570759,CH0010570759,core,primary_listing,SIX::LISN
 SIX::LISP,LISP,SIX,Stock,CH0010570767,CH0010570767,core,primary_listing,SIX::LISP
 SIX::LITU,LITU,SIX,ETF,IE00BLCHJN13,IE00BLCHJN13,extended,secondary_cross_listing,LSE::LITG
-SIX::LJPN,LJPN,SIX,ETF,LU2090063673,LU2090063673,core,primary_listing,SIX::LJPN
+SIX::LJPN,LJPN,SIX,ETF,LU2090063673,LU2090063673,extended,secondary_cross_listing,Euronext::LJPN
 SIX::LLBN,LLBN,SIX,Stock,LI0355147575,LI0355147575,extended,secondary_cross_listing,LSE::0RP8
 SIX::LLY,LLY,SIX,Stock,US5324571083,US5324571083,extended,secondary_cross_listing,NYSE::LLY
 SIX::LMN,LMN,SIX,Stock,NL0010733960,NL0010733960,extended,secondary_cross_listing,LSE::0QT0
@@ -70627,7 +70780,9 @@ SIX::MDBUA,MDBUA,SIX,ETF,LU1852211215,LU1852211215,extended,secondary_cross_list
 SIX::MED,MED,SIX,Stock,CH0386200239,CH0386200239,core,primary_listing,SIX::MED
 SIX::MEDX,MEDX,SIX,Stock,CH1129677105,CH1129677105,core,primary_listing,SIX::MEDX
 SIX::MEEQ,MEEQ,SIX,ETF,IE000LUZJNI7,IE000LUZJNI7,extended,secondary_cross_listing,LSE::MEEQ
+SIX::METL,METL,SIX,ETF,IE000ROSD5J6,IE000ROSD5J6,extended,secondary_cross_listing,LSE::METG
 SIX::METN,METN,SIX,Stock,CH0039821084,CH0039821084,core,primary_listing,SIX::METN
+SIX::MFED,MFED,SIX,ETF,LU0908501058,LU0908501058,extended,secondary_cross_listing,XETRA::LGQG
 SIX::MIDD,MIDD,SIX,ETF,IE00B00FV128,IE00B00FV128,extended,secondary_cross_listing,LSE::MIDD
 SIX::MIDS,MIDS,SIX,ETF,IE000DPO6LM8,IE000DPO6LM8,extended,secondary_cross_listing,LSE::MIDG
 SIX::MIKN,MIKN,SIX,Stock,CH0003390066,CH0003390066,core,primary_listing,SIX::MIKN
@@ -70681,6 +70836,8 @@ SIX::NUCL,NUCL,SIX,ETF,IE000M7V94E1,IE000M7V94E1,extended,secondary_cross_listin
 SIX::NUUR,NUUR,SIX,ETF,IE000BMZP0I6,IE000BMZP0I6,extended,secondary_cross_listing,AMS::NUUR
 SIX::NWRN,NWRN,SIX,Stock,IT0004147952,IT0004147952,extended,secondary_cross_listing,LSE::0QOI
 SIX::NYSX,NYSX,SIX,ETF,IE0003LX7GI0,IE0003LX7GI0,extended,secondary_cross_listing,LSE::NYSG
+SIX::OBGE,OBGE,SIX,ETF,IE0001O9L5K4,IE0001O9L5K4,extended,secondary_cross_listing,XETRA::OBGE
+SIX::OBUS,OBUS,SIX,ETF,IE000YR7N5U8,IE000YR7N5U8,extended,secondary_cross_listing,XETRA::ODUS
 SIX::OERL,OERL,SIX,Stock,CH0000816824,CH0000816824,core,primary_listing,SIX::OERL
 SIX::OFN,OFN,SIX,Stock,CH0003420806,CH0003420806,core,primary_listing,SIX::OFN
 SIX::OIH,OIH,SIX,ETF,IE000NXF88S1,IE000NXF88S1,extended,secondary_cross_listing,LSE::OIGB
@@ -70696,6 +70853,7 @@ SIX::PAUS,PAUS,SIX,ETF,IE000RLUE8E9,IE000RLUE8E9,extended,secondary_cross_listin
 SIX::PAWD,PAWD,SIX,ETF,IE000V93BNU0,IE000V93BNU0,extended,secondary_cross_listing,LSE::PAWD
 SIX::PAXJ,PAXJ,SIX,ETF,LU1220245556,LU1220245556,extended,secondary_cross_listing,LSE::PAXG
 SIX::PCED,PCED,SIX,ETF,IE00BMDBMK72,IE00BMDBMK72,extended,secondary_cross_listing,XETRA::APJX
+SIX::PDWD,PDWD,SIX,ETF,IE00043ZI3D8,IE00043ZI3D8,extended,secondary_cross_listing,LSE::PDWD
 SIX::PEAN,PEAN,SIX,Stock,CH0118530366,CH0118530366,core,primary_listing,SIX::PEAN
 SIX::PEDU,PEDU,SIX,Stock,CH1609605055,CH1609605055,core,primary_listing,SIX::PEDU
 SIX::PEF,PEF,SIX,ETF,IE00B23D8X81,IE00B23D8X81,extended,secondary_cross_listing,LSE::PSRE
@@ -70703,6 +70861,9 @@ SIX::PEHH,PEHH,SIX,ETF,IE00B23D9570,IE00B23D9570,extended,secondary_cross_listin
 SIX::PEHN,PEHN,SIX,Stock,CH0006089921,CH0006089921,core,primary_listing,SIX::PEHN
 SIX::PFT,PFT,SIX,ETF,IE00B23D8S39,IE00B23D8S39,extended,secondary_cross_listing,LSE::PRUS
 SIX::PGHN,PGHN,SIX,Stock,CH0024608827,CH0024608827,core,primary_listing,SIX::PGHN
+SIX::PIKA,PIKA,SIX,ETF,IE000YYVSM16,IE000YYVSM16,extended,secondary_cross_listing,LSE::PIKA
+SIX::PJS1,PJS1,SIX,ETF,IE00B5ZR2157,IE00B5ZR2157,extended,secondary_cross_listing,XETRA::PJS1
+SIX::PJSR,PJSR,SIX,ETF,IE00BVZ6SP04,IE00BVZ6SP04,extended,secondary_cross_listing,XETRA::PJSR
 SIX::PLAN,PLAN,SIX,Stock,CH0284142913,CH0284142913,core,primary_listing,SIX::PLAN
 SIX::PLUSA,PLUSA,SIX,ETF,CH0118929022,CH0118929022,core,primary_listing,SIX::PLUSA
 SIX::POLY,POLY,SIX,ETF,CH1129538448,CH1129538448,core,primary_listing,SIX::POLY
@@ -70720,6 +70881,7 @@ SIX::PTUSA-USD,PTUSA-USD,SIX,ETF,CH0116014934,CH0116014934,extended,secondary_cr
 SIX::PXJSRI,PXJSRI,SIX,ETF,IE000BKMMHF9,IE000BKMMHF9,extended,secondary_cross_listing,LSE::PEX
 SIX::QBIT,QBIT,SIX,ETF,LU2023678282,LU2023678282,extended,secondary_cross_listing,LSE::UNIC
 SIX::QNTM,QNTM,SIX,ETF,IE0007Y8Y157,IE0007Y8Y157,extended,secondary_cross_listing,LSE::QNTG
+SIX::QQIA,QQIA,SIX,ETF,IE0007YZZZN7,IE0007YZZZN7,extended,secondary_cross_listing,LSE::QQIA
 SIX::QQQA,QQQA,SIX,ETF,IE000SB4G4I4,IE000SB4G4I4,extended,secondary_cross_listing,XETRA::BCFP
 SIX::QSEP,QSEP,SIX,ETF,IE000FQ808R5,IE000FQ808R5,extended,secondary_cross_listing,LSE::QSEP
 SIX::QYLD,QYLD,SIX,ETF,IE00BM8R0J59,IE00BM8R0J59,extended,secondary_cross_listing,LSE::QYLD
@@ -70732,6 +70894,7 @@ SIX::REHN,REHN,SIX,Stock,CH1263676327,CH1263676327,core,primary_listing,SIX::REH
 SIX::REMX,REMX,SIX,ETF,IE0002PG6CA6,IE0002PG6CA6,extended,secondary_cross_listing,LSE::REGB
 SIX::RENW,RENW,SIX,ETF,IE00BK5BCH80,IE00BK5BCH80,extended,secondary_cross_listing,LSE::RENG
 SIX::REPI,REPI,SIX,Stock,CH0320096990,CH0320096990,core,primary_listing,SIX::REPI
+SIX::REUS,REUS,SIX,ETF,IE0001J5A2T9,IE0001J5A2T9,extended,secondary_cross_listing,LSE::REUG
 SIX::RGLDO,RGLDO,SIX,ETF,CH0134034849,CH0134034849,core,primary_listing,SIX::RGLDO
 SIX::RGLDOH,RGLDOH,SIX,ETF,CH0134034864,CH0134034864,core,primary_listing,SIX::RGLDOH
 SIX::RGLDOU,RGLDOU,SIX,ETF,CH0221616417,CH0221616417,core,primary_listing,SIX::RGLDOU
@@ -70739,6 +70902,7 @@ SIX::RGLDS,RGLDS,SIX,ETF,CH0134034930,CH0134034930,core,primary_listing,SIX::RGL
 SIX::RGLDSH,RGLDSH,SIX,ETF,CH0134034906,CH0134034906,core,primary_listing,SIX::RGLDSH
 SIX::RGRT,RGRT,SIX,ETF,CH1122756724,CH1122756724,core,primary_listing,SIX::RGRT
 SIX::RGRTH,RGRTH,SIX,ETF,CH1122756732,CH1122756732,core,primary_listing,SIX::RGRTH
+SIX::RHYE,RHYE,SIX,ETF,IE0000LTAD82,IE0000LTAD82,extended,secondary_cross_listing,LSE::RHYE
 SIX::RIEN,RIEN,SIX,Stock,CH0003671440,CH0003671440,core,primary_listing,SIX::RIEN
 SIX::RMCH,RMCH,SIX,ETF,XS2892962718,XS2892962718,core,primary_listing,SIX::RMCH
 SIX::RO,RO,SIX,Stock,CH0012032113,CH0012032113,core,primary_listing,SIX::RO
@@ -70748,12 +70912,14 @@ SIX::RSGN,RSGN,SIX,Stock,CH1107979838,CH1107979838,core,primary_listing,SIX::RSG
 SIX::RU2K,RU2K,SIX,ETF,IE0007O06KL9,IE0007O06KL9,extended,secondary_cross_listing,LSE::RU2K
 SIX::S2HGBA,S2HGBA,SIX,ETF,LU1169830525,LU1169830525,extended,secondary_cross_listing,LSE::UC93
 SIX::S5USAS,S5USAS,SIX,ETF,IE00B4JY5R22,IE00B4JY5R22,core,primary_listing,SIX::S5USAS
+SIX::SAAI,SAAI,SIX,ETF,IE000SNWS0L0,IE000SNWS0L0,extended,secondary_cross_listing,XETRA::IG3A
 SIX::SAEM,SAEM,SIX,ETF,IE00BFNM3P36,IE00BFNM3P36,extended,secondary_cross_listing,LSE::SAEM
 SIX::SAJP,SAJP,SIX,ETF,IE00BFNM3L97,IE00BFNM3L97,extended,secondary_cross_listing,LSE::SAJP
 SIX::SANN,SANN,SIX,Stock,CH1276028821,CH1276028821,core,primary_listing,SIX::SANN
 SIX::SASU,SASU,SIX,ETF,IE00BFNM3G45,IE00BFNM3G45,extended,secondary_cross_listing,LSE::GPSA
 SIX::SAUS,SAUS,SIX,ETF,IE00B5377D42,IE00B5377D42,extended,secondary_cross_listing,LSE::IAUS
 SIX::SAWD,SAWD,SIX,ETF,IE00BFNM3J75,IE00BFNM3J75,extended,secondary_cross_listing,LSE::SAWD
+SIX::SAWI,SAWI,SIX,ETF,IE00013A2XD6,IE00013A2XD6,extended,secondary_cross_listing,XETRA::CBUQ
 SIX::SB1CHA,SB1CHA,SIX,ETF,CH0118923876,CH0118923876,extended,secondary_cross_listing,SIX::CBESG
 SIX::SB3CHA,SB3CHA,SIX,ETF,CH0118923892,CH0118923892,extended,secondary_cross_listing,SIX::CHESG
 SIX::SBEMA,SBEMA,SIX,ETF,LU1324517454,LU1324517454,core,primary_listing,SIX::SBEMA
@@ -70787,6 +70953,7 @@ SIX::SFZN,SFZN,SIX,Stock,CH1429326825,CH1429326825,core,primary_listing,SIX::SFZ
 SIX::SGBE,SGBE,SIX,ETF,LU3121015641,LU3121015641,extended,secondary_cross_listing,Borsa Italiana::SGBE
 SIX::SGHY,SGHY,SIX,ETF,LU3357226557,LU3357226557,core,primary_listing,SIX::SGHY
 SIX::SGKN,SGKN,SIX,Stock,CH0011484067,CH0011484067,core,primary_listing,SIX::SGKN
+SIX::SGPDU,SGPDU,SIX,ETF,LU1169825954,LU1169825954,core,primary_listing,SIX::SGPDU
 SIX::SGSN,SGSN,SIX,Stock,CH1256740924,CH1256740924,core,primary_listing,SIX::SGSN
 SIX::SHEMC,SHEMC,SIX,ETF,LU1645386217,LU1645386217,core,primary_listing,SIX::SHEMC
 SIX::SHEME,SHEME,SIX,ETF,LU1645386480,LU1645386480,extended,secondary_cross_listing,XETRA::SEAB
@@ -70804,6 +70971,7 @@ SIX::SMCX,SMCX,SIX,ETF,IE00BKWQ0M75,IE00BKWQ0M75,extended,secondary_cross_listin
 SIX::SMG,SMG,SIX,Stock,CH1484953687,CH1484953687,core,primary_listing,SIX::SMG
 SIX::SMHV,SMHV,SIX,ETF,IE00BMC38736,IE00BMC38736,extended,secondary_cross_listing,LSE::SMGB
 SIX::SMICHA,SMICHA,SIX,ETF,CH0017142719,CH0017142719,core,primary_listing,SIX::SMICHA
+SIX::SMIEX,SMIEX,SIX,ETF,DE0005933964,DE0005933964,extended,secondary_cross_listing,XETRA::EXI1
 SIX::SMMCHA,SMMCHA,SIX,ETF,CH0111762537,CH0111762537,core,primary_listing,SIX::SMMCHA
 SIX::SNBN,SNBN,SIX,Stock,CH0001319265,CH0001319265,core,primary_listing,SIX::SNBN
 SIX::SOLR,SOLR,SIX,ETF,IE00BM8QRZ79,IE00BM8QRZ79,extended,secondary_cross_listing,LSE::ISUN
@@ -70818,12 +70986,17 @@ SIX::SP500S,SP500S,SIX,ETF,IE00BD34DB16,IE00BD34DB16,core,primary_listing,SIX::S
 SIX::SP5AU,SP5AU,SIX,ETF,IE00BD4TXW66,IE00BD4TXW66,extended,secondary_cross_listing,LSE::S5UA
 SIX::SP5USY,SP5USY,SIX,ETF,IE00B7K93397,IE00B7K93397,extended,secondary_cross_listing,LSE::UC13
 SIX::SP5USY-USD,SP5USY-USD,SIX,ETF,IE00B7K93397,IE00B7K93397,extended,secondary_cross_listing,LSE::UC13
+SIX::SPAB,SPAB,SIX,ETF,IE0009BM62P2,IE0009BM62P2,extended,secondary_cross_listing,LSE::SABP
+SIX::SPAH,SPAH,SIX,ETF,IE000HGH8PV2,IE000HGH8PV2,extended,secondary_cross_listing,LSE::SAHP
+SIX::SPEQW,SPEQW,SIX,ETF,IE0008GBXCA4,IE0008GBXCA4,extended,secondary_cross_listing,LSE::S5EQ
 SIX::SPESG,SPESG,SIX,ETF,IE00BHXMHK04,IE00BHXMHK04,extended,secondary_cross_listing,LSE::S5SD
 SIX::SPESGE,SPESGE,SIX,ETF,IE00BLSN7P11,IE00BLSN7P11,extended,secondary_cross_listing,LSE::S5EE
 SIX::SPICHA,SPICHA,SIX,ETF,CH0131872431,CH0131872431,core,primary_listing,SIX::SPICHA
 SIX::SPISI,SPISI,SIX,ETF,CH0590186661,CH0590186661,core,primary_listing,SIX::SPISI
+SIX::SPLU,SPLU,SIX,ETF,IE000KR2IEH1,IE000KR2IEH1,extended,secondary_cross_listing,LSE::SPLU
 SIX::SPLV,SPLV,SIX,ETF,IE00B6SPMN59,IE00B6SPMN59,extended,secondary_cross_listing,LSE::MVUS
 SIX::SPMCHA,SPMCHA,SIX,ETF,CH0130595124,CH0130595124,core,primary_listing,SIX::SPMCHA
+SIX::SPQA,SPQA,SIX,ETF,IE000E6TPCH9,IE000E6TPCH9,extended,secondary_cross_listing,LSE::SPQA
 SIX::SPSN,SPSN,SIX,Stock,CH0008038389,CH0008038389,core,primary_listing,SIX::SPSN
 SIX::SPXCC,SPXCC,SIX,ETF,IE00BLDGHX39,IE00BLDGHX39,core,primary_listing,SIX::SPXCC
 SIX::SPXE,SPXE,SIX,ETF,IE00BYYW2V44,IE00BYYW2V44,extended,secondary_cross_listing,XETRA::SPPE
@@ -70890,6 +71063,7 @@ SIX::SXLU,SXLU,SIX,ETF,IE00BWBXMB69,IE00BWBXMB69,extended,secondary_cross_listin
 SIX::SXLV,SXLV,SIX,ETF,IE00BWBXM617,IE00BWBXM617,extended,secondary_cross_listing,LSE::GXLV
 SIX::SXLY,SXLY,SIX,ETF,IE00BWBXM278,IE00BWBXM278,extended,secondary_cross_listing,LSE::SXLY
 SIX::SXPIEX,SXPIEX,SIX,ETF,DE0002635307,DE0002635307,extended,secondary_cross_listing,XETRA::EXSA
+SIX::SXR0,SXR0,SIX,ETF,IE00BYXPXL17,IE00BYXPXL17,extended,secondary_cross_listing,XETRA::SXR0
 SIX::SXXEEX,SXXEEX,SIX,ETF,DE000A0D8Q07,DE000A0D8Q07,extended,secondary_cross_listing,XETRA::EXSI
 SIX::SYB3,SYB3,SIX,ETF,IE00B6YX5F63,IE00B6YX5F63,extended,secondary_cross_listing,LSE::EU13
 SIX::TBIL,TBIL,SIX,ETF,IE00BJXRT698,IE00BJXRT698,extended,secondary_cross_listing,XETRA::ZPR1
@@ -70941,6 +71115,7 @@ SIX::UQLTE,UQLTE,SIX,ETF,IE00BWT3KN65,IE00BWT3KN65,extended,secondary_cross_list
 SIX::UQLTS,UQLTS,SIX,ETF,IE000S9T0WR9,IE000S9T0WR9,core,primary_listing,SIX::UQLTS
 SIX::US100,US100,SIX,ETF,IE0008M1R3N4,IE0008M1R3N4,extended,secondary_cross_listing,LSE::U100
 SIX::US3,US3,SIX,ETF,LU1407888723,LU1407888723,core,primary_listing,SIX::US3
+SIX::US7,US7,SIX,ETF,LU1407887915,LU1407887915,extended,secondary_cross_listing,XETRA::USB7
 SIX::USAPA,USAPA,SIX,ETF,IE00BN4Q0602,IE00BN4Q0602,extended,secondary_cross_listing,XETRA::AW16
 SIX::USAUSA,USAUSA,SIX,ETF,LU0136234654,LU0136234654,extended,secondary_cross_listing,LSE::UC67
 SIX::USAUSW,USAUSW,SIX,ETF,IE00BD4TXS21,IE00BD4TXS21,extended,secondary_cross_listing,LSE::4UBB
@@ -70976,6 +71151,7 @@ SIX::UT7USA,UT7USA,SIX,ETF,LU0721552973,LU0721552973,extended,secondary_cross_li
 SIX::UVAL,UVAL,SIX,ETF,IE00BSPLC520,IE00BSPLC520,extended,secondary_cross_listing,LSE::USVL
 SIX::V3AA,V3AA,SIX,ETF,IE00BNG8L278,IE00BNG8L278,extended,secondary_cross_listing,LSE::V3AA
 SIX::V3AL,V3AL,SIX,ETF,IE00BNG8L385,IE00BNG8L385,extended,secondary_cross_listing,LSE::V3AL
+SIX::V3EA,V3EA,SIX,ETF,IE000QUOSE01,IE000QUOSE01,extended,secondary_cross_listing,LSE::V3EA
 SIX::V3GH,V3GH,SIX,ETF,IE00BNDS1S60,IE00BNDS1S60,core,primary_listing,SIX::V3GH
 SIX::V3GX,V3GX,SIX,ETF,IE00BNDS1R53,IE00BNDS1R53,core,primary_listing,SIX::V3GX
 SIX::V3RE,V3RE,SIX,ETF,IE000QADMYA3,IE000QADMYA3,extended,secondary_cross_listing,LSE::V3RE
@@ -71032,6 +71208,7 @@ SIX::VZN,VZN,SIX,Stock,CH0528751586,CH0528751586,core,primary_listing,SIX::VZN
 SIX::VZUG,VZUG,SIX,Stock,CH0542483745,CH0542483745,core,primary_listing,SIX::VZUG
 SIX::WARN,WARN,SIX,Stock,CH0002619481,CH0002619481,core,primary_listing,SIX::WARN
 SIX::WATC,WATC,SIX,ETF,FR0014002CH1,FR0014002CH1,extended,secondary_cross_listing,Euronext::WATC
+SIX::WBLD,WBLD,SIX,ETF,IE000AFVONT7,IE000AFVONT7,extended,secondary_cross_listing,LSE::WBLD
 SIX::WCBR,WCBR,SIX,ETF,IE00BLPK3577,IE00BLPK3577,extended,secondary_cross_listing,LSE::CYSE
 SIX::WCMS,WCMS,SIX,ETF,IE00BJ5JP436,IE00BJ5JP436,extended,secondary_cross_listing,AMS::WCMS
 SIX::WCOD,WCOD,SIX,ETF,IE00BYTRR640,IE00BYTRR640,extended,secondary_cross_listing,LSE::WCOD
@@ -71046,6 +71223,7 @@ SIX::WDGF,WDGF,SIX,ETF,IE000KLC2EN9,IE000KLC2EN9,extended,secondary_cross_listin
 SIX::WDTE,WDTE,SIX,ETF,IE000Q0IU5T1,IE000Q0IU5T1,extended,secondary_cross_listing,LSE::WDTE
 SIX::WENE,WENE,SIX,ETF,IE000MELAE65,IE000MELAE65,core,primary_listing,SIX::WENE
 SIX::WENS,WENS,SIX,ETF,IE00BJ5JP105,IE00BJ5JP105,extended,secondary_cross_listing,LSE::WENS
+SIX::WENU,WENU,SIX,ETF,IE0007UE04X9,IE0007UE04X9,extended,secondary_cross_listing,LSE::NRUC
 SIX::WEQQ,WEQQ,SIX,ETF,IE000Z1PCR88,IE000Z1PCR88,core,primary_listing,SIX::WEQQ
 SIX::WEWE,WEWE,SIX,ETF,IE000ALI2E45,IE000ALI2E45,extended,secondary_cross_listing,LSE::WEWE
 SIX::WFIN,WFIN,SIX,ETF,IE00BYTRR970,IE00BYTRR970,extended,secondary_cross_listing,LSE::FNCW
@@ -71055,9 +71233,11 @@ SIX::WIMI,WIMI,SIX,ETF,IE000X1GW0A7,IE000X1GW0A7,extended,secondary_cross_listin
 SIX::WINA,WINA,SIX,ETF,IE0000P0RPE6,IE0000P0RPE6,core,primary_listing,SIX::WINA
 SIX::WIND,WIND,SIX,ETF,IE00BYTRRC02,IE00BYTRRC02,extended,secondary_cross_listing,LSE::WNDU
 SIX::WKBN,WKBN,SIX,Stock,CH0305951201,CH0305951201,core,primary_listing,SIX::WKBN
+SIX::WLRD,WLRD,SIX,ETF,IE000HPBRE54,IE000HPBRE54,extended,secondary_cross_listing,LSE::WRLD
 SIX::WMAT,WMAT,SIX,ETF,IE00BYTRRF33,IE00BYTRRF33,extended,secondary_cross_listing,LSE::WMAT
 SIX::WMEGA,WMEGA,SIX,ETF,IE000RTQ5X23,IE000RTQ5X23,extended,secondary_cross_listing,LSE::WOMC
 SIX::WMTS,WMTS,SIX,ETF,IE00BJ5JP766,IE00BJ5JP766,core,primary_listing,SIX::WMTS
+SIX::WNDE,WNDE,SIX,ETF,IE0008RX29L5,IE0008RX29L5,extended,secondary_cross_listing,LSE::WNDE
 SIX::WNDY,WNDY,SIX,ETF,IE000JNHCBM6,IE000JNHCBM6,extended,secondary_cross_listing,LSE::WNDG
 SIX::WNRG,WNRG,SIX,ETF,IE00BYTRR863,IE00BYTRR863,extended,secondary_cross_listing,LSE::ENGW
 SIX::WOPA,WOPA,SIX,ETF,IE00BN4Q0370,IE00BN4Q0370,extended,secondary_cross_listing,XETRA::AW10
@@ -71084,6 +71264,7 @@ SIX::XBAC,XBAC,SIX,ETF,LU0942970442,LU0942970442,core,primary_listing,SIX::XBAC
 SIX::XBAG,XBAG,SIX,ETF,LU0942970103,LU0942970103,extended,secondary_cross_listing,LSE::XBAG
 SIX::XBAU,XBAU,SIX,ETF,LU0942970285,LU0942970285,core,primary_listing,SIX::XBAU
 SIX::XBEC,XBEC,SIX,ETF,LU0478205379,LU0478205379,extended,secondary_cross_listing,LSE::XBLC
+SIX::XBTR,XBTR,SIX,ETF,LU0468896575,LU0468896575,extended,secondary_cross_listing,XETRA::D5BB
 SIX::XCHA,XCHA,SIX,ETF,LU0779800910,LU0779800910,extended,secondary_cross_listing,LSE::XCHA
 SIX::XCO2C,XCO2C,SIX,ETF,LU1981860668,LU1981860668,core,primary_listing,SIX::XCO2C
 SIX::XCO2D,XCO2D,SIX,ETF,LU1981860742,LU1981860742,core,primary_listing,SIX::XCO2D
@@ -71096,8 +71277,10 @@ SIX::XDCH,XDCH,SIX,ETF,LU1221102491,LU1221102491,core,primary_listing,SIX::XDCH
 SIX::XDEB,XDEB,SIX,ETF,IE00BL25JN58,IE00BL25JN58,extended,secondary_cross_listing,LSE::XDEB
 SIX::XDEF,XDEF,SIX,ETF,LU3061478973,LU3061478973,extended,secondary_cross_listing,LSE::XDEF
 SIX::XDEM,XDEM,SIX,ETF,IE00BL25JP72,IE00BL25JP72,extended,secondary_cross_listing,LSE::XDEM
+SIX::XDEP,XDEP,SIX,ETF,IE00BYPHT736,IE00BYPHT736,extended,secondary_cross_listing,XETRA::XDEP
 SIX::XDEV,XDEV,SIX,ETF,IE00BL25JM42,IE00BL25JM42,extended,secondary_cross_listing,LSE::XDEV
 SIX::XDEW,XDEW,SIX,ETF,IE00BLNMYC90,IE00BLNMYC90,extended,secondary_cross_listing,LSE::XDEW
+SIX::XDGS,XDGS,SIX,ETF,IE000L2IS494,IE000L2IS494,extended,secondary_cross_listing,LSE::XDGS
 SIX::XDGU,XDGU,SIX,ETF,IE00BZ036H21,IE00BZ036H21,extended,secondary_cross_listing,LSE::XDGU
 SIX::XDN0,XDN0,SIX,ETF,IE00B9MRHC27,IE00B9MRHC27,extended,secondary_cross_listing,LSE::XDN0
 SIX::XDPC,XDPC,SIX,ETF,IE00B8KMSQ34,IE00B8KMSQ34,core,primary_listing,SIX::XDPC
@@ -71109,12 +71292,14 @@ SIX::XDWC,XDWC,SIX,ETF,IE00BM67HP23,IE00BM67HP23,extended,secondary_cross_listin
 SIX::XDWF,XDWF,SIX,ETF,IE00BM67HL84,IE00BM67HL84,extended,secondary_cross_listing,LSE::XDWF
 SIX::XDWH,XDWH,SIX,ETF,IE00BM67HK77,IE00BM67HK77,extended,secondary_cross_listing,LSE::XDWH
 SIX::XDWI,XDWI,SIX,ETF,IE00BM67HV82,IE00BM67HV82,extended,secondary_cross_listing,LSE::XDWI
-SIX::XDWL,XDWL,SIX,ETF,IE00BK1PV551,IE00BK1PV551,extended,secondary_cross_listing,LSE::XDWL
+SIX::XDWL,XDWL,SIX,ETF,IE00BK1PV551,IE00BK1PV551,extended,secondary_cross_listing,LSE::XDWK
 SIX::XDWM,XDWM,SIX,ETF,IE00BM67HS53,IE00BM67HS53,extended,secondary_cross_listing,LSE::XDWM
 SIX::XDWS,XDWS,SIX,ETF,IE00BM67HN09,IE00BM67HN09,extended,secondary_cross_listing,LSE::XDWS
 SIX::XDWT,XDWT,SIX,ETF,IE00BM67HT60,IE00BM67HT60,extended,secondary_cross_listing,LSE::XDWT
 SIX::XDWU,XDWU,SIX,ETF,IE00BM67HQ30,IE00BM67HQ30,extended,secondary_cross_listing,LSE::XDWU
+SIX::XEON,XEON,SIX,ETF,LU0290358497,LU0290358497,extended,secondary_cross_listing,XETRA::XEON
 SIX::XEOU,XEOU,SIX,ETF,LU1184092051,LU1184092051,extended,secondary_cross_listing,LSE::XEOU
+SIX::XEPA,XEPA,SIX,ETF,IE0001JH5CB4,IE0001JH5CB4,extended,secondary_cross_listing,LSE::XEPA
 SIX::XESC,XESC,SIX,ETF,LU0380865021,LU0380865021,extended,secondary_cross_listing,LSE::XESC
 SIX::XESX,XESX,SIX,ETF,LU0274211217,LU0274211217,extended,secondary_cross_listing,LSE::XESX
 SIX::XFVT,XFVT,SIX,ETF,LU0322252924,LU0322252924,extended,secondary_cross_listing,LSE::XFVT
@@ -71123,6 +71308,8 @@ SIX::XGBE,XGBE,SIX,ETF,IE000MCVFK47,IE000MCVFK47,extended,secondary_cross_listin
 SIX::XGBU,XGBU,SIX,ETF,IE0003W9O921,IE0003W9O921,extended,secondary_cross_listing,XETRA::XGBU
 SIX::XGLD,XGLD,SIX,ETF,GB00B5840F36,GB00B5840F36,core,primary_listing,SIX::XGLD
 SIX::XGSD,XGSD,SIX,ETF,LU0292096186,LU0292096186,extended,secondary_cross_listing,LSE::XGDD
+SIX::XIUS,XIUS,SIX,ETF,IE000PDUVTF3,IE000PDUVTF3,extended,secondary_cross_listing,LSE::XIUS
+SIX::XJSE,XJSE,SIX,ETF,LU0952581584,LU0952581584,extended,secondary_cross_listing,XETRA::XJSE
 SIX::XLBS,XLBS,SIX,ETF,IE00B3XM3R14,IE00B3XM3R14,extended,secondary_cross_listing,LSE::XLBP
 SIX::XLCS,XLCS,SIX,ETF,IE00BG7PP820,IE00BG7PP820,extended,secondary_cross_listing,LSE::XLCP
 SIX::XLDX,XLDX,SIX,ETF,LU0411075376,LU0411075376,extended,secondary_cross_listing,LSE::XLDX
@@ -71140,12 +71327,14 @@ SIX::XMAW,XMAW,SIX,ETF,IE00BGHQ0G80,IE00BGHQ0G80,extended,secondary_cross_listin
 SIX::XMCH,XMCH,SIX,ETF,LU0514695690,LU0514695690,extended,secondary_cross_listing,LSE::XCS6
 SIX::XMCJ,XMCJ,SIX,ETF,LU1215827756,LU1215827756,core,primary_listing,SIX::XMCJ
 SIX::XMEX,XMEX,SIX,ETF,LU0476289466,LU0476289466,extended,secondary_cross_listing,LSE::XMES
+SIX::XMGA,XMGA,SIX,ETF,IE000XL4IXU1,IE000XL4IXU1,extended,secondary_cross_listing,LSE::XMGA
 SIX::XMJP,XMJP,SIX,ETF,LU0274209740,LU0274209740,extended,secondary_cross_listing,LSE::XMJD
 SIX::XMME,XMME,SIX,ETF,IE00BTJRMP35,IE00BTJRMP35,extended,secondary_cross_listing,LSE::XMME
 SIX::XMTW,XMTW,SIX,ETF,LU0292109187,LU0292109187,extended,secondary_cross_listing,LSE::XMTD
 SIX::XMWO,XMWO,SIX,ETF,LU0274208692,LU0274208692,extended,secondary_cross_listing,LSE::XMWD
 SIX::XNAS,XNAS,SIX,ETF,IE00BMFKG444,IE00BMFKG444,extended,secondary_cross_listing,LSE::XNAQ
 SIX::XNIF,XNIF,SIX,ETF,LU0292109690,LU0292109690,extended,secondary_cross_listing,LSE::XNID
+SIX::XNUS,XNUS,SIX,ETF,IE0002ZM3JI1,IE0002ZM3JI1,extended,secondary_cross_listing,LSE::XNZG
 SIX::XNZE,XNZE,SIX,ETF,IE000Y6L6LE6,IE000Y6L6LE6,extended,secondary_cross_listing,LSE::XNZE
 SIX::XNZW,XNZW,SIX,ETF,IE000UZCJS58,IE000UZCJS58,extended,secondary_cross_listing,LSE::XNZS
 SIX::XPXD,XPXD,SIX,ETF,LU0322252338,LU0322252338,extended,secondary_cross_listing,LSE::XPXD
@@ -71159,6 +71348,7 @@ SIX::XT01,XT01,SIX,ETF,IE00BM97MR69,IE00BM97MR69,extended,secondary_cross_listin
 SIX::XUEN,XUEN,SIX,ETF,IE00BCHWNS19,IE00BCHWNS19,extended,secondary_cross_listing,LSE::XSEN
 SIX::XUFN,XUFN,SIX,ETF,IE00BCHWNT26,IE00BCHWNT26,extended,secondary_cross_listing,LSE::XSFN
 SIX::XUHY,XUHY,SIX,ETF,IE00BDR5HM97,IE00BDR5HM97,extended,secondary_cross_listing,LSE::XUHY
+SIX::XUSE,XUSE,SIX,ETF,IE000R4ZNTN3,IE000R4ZNTN3,extended,secondary_cross_listing,LSE::XUSE
 SIX::XUTD,XUTD,SIX,ETF,LU0429459356,LU0429459356,extended,secondary_cross_listing,LSE::XUTD
 SIX::XWCH,XWCH,SIX,ETF,IE0009KLWT21,IE0009KLWT21,core,primary_listing,SIX::XWCH
 SIX::XWTS,XWTS,SIX,ETF,IE00BM67HR47,IE00BM67HR47,extended,secondary_cross_listing,LSE::XSSW
@@ -91050,7 +91240,7 @@ XETRA::5MVW,5MVW,XETRA,ETF,IE00BJ5JP105,IE00BJ5JP105,extended,secondary_cross_li
 XETRA::5NR,5NR,XETRA,Stock,FR0011341205,FR0011341205,extended,secondary_cross_listing,Euronext::NANO
 XETRA::5PAB,5PAB,XETRA,ETF,IE0009BM62P2,IE0009BM62P2,extended,secondary_cross_listing,LSE::SABP
 XETRA::5PAH,5PAH,XETRA,ETF,IE000HGH8PV2,IE000HGH8PV2,extended,secondary_cross_listing,LSE::SAHP
-XETRA::5PSU,5PSU,XETRA,ETF,IE000KR2IEH1,IE000KR2IEH1,core,primary_listing,XETRA::5PSU
+XETRA::5PSU,5PSU,XETRA,ETF,IE000KR2IEH1,IE000KR2IEH1,extended,secondary_cross_listing,LSE::SPLU
 XETRA::5PT,5PT,XETRA,Stock,US74275K1088,US74275K1088,extended,secondary_cross_listing,NYSE::PCOR
 XETRA::5Q5,5Q5,XETRA,Stock,US8334451098,US8334451098,extended,secondary_cross_listing,NYSE::SNOW
 XETRA::5QZ0,5QZ0,XETRA,Stock,US74767V1098,US74767V1098,extended,secondary_cross_listing,NASDAQ::QS
@@ -91575,7 +91765,7 @@ XETRA::B1X,B1X,XETRA,Stock,US75524B1044,US75524B1044,extended,secondary_cross_li
 XETRA::B29D,B29D,XETRA,ETF,IE000BUSGFL9,IE000BUSGFL9,core,primary_listing,XETRA::B29D
 XETRA::B29I,B29I,XETRA,ETF,IE000UJSC3C9,IE000UJSC3C9,core,primary_listing,XETRA::B29I
 XETRA::B3K,B3K,XETRA,Stock,BE0003764785,BE0003764785,extended,secondary_cross_listing,LSE::0GYM
-XETRA::B41J,B41J,XETRA,ETF,IE000PS0J481,IE000PS0J481,extended,secondary_cross_listing,LSE::BRIP
+XETRA::B41J,B41J,XETRA,ETF,IE000PS0J481,IE000PS0J481,extended,secondary_cross_listing,LSE::BRIJ
 XETRA::B4N1,B4N1,XETRA,ETF,DE000PB6D1Z6,DE000PB6D1Z6,core,primary_listing,XETRA::B4N1
 XETRA::B4N2,B4N2,XETRA,ETF,DE000PB6BEN9,DE000PB6BEN9,core,primary_listing,XETRA::B4N2
 XETRA::B4N3,B4N3,XETRA,ETF,DE000PB6H1T5,DE000PB6H1T5,core,primary_listing,XETRA::B4N3
@@ -91639,7 +91829,7 @@ XETRA::BCFG,BCFG,XETRA,ETF,IE0009WWNY77,IE0009WWNY77,core,primary_listing,XETRA:
 XETRA::BCFH,BCFH,XETRA,ETF,IE000RW7V8Q4,IE000RW7V8Q4,core,primary_listing,XETRA::BCFH
 XETRA::BCFI,BCFI,XETRA,ETF,IE000TB15RC6,IE000TB15RC6,core,primary_listing,XETRA::BCFI
 XETRA::BCFJ,BCFJ,XETRA,ETF,IE000V6KDJC9,IE000V6KDJC9,core,primary_listing,XETRA::BCFJ
-XETRA::BCFK,BCFK,XETRA,ETF,IE0008GBXCA4,IE0008GBXCA4,core,primary_listing,XETRA::BCFK
+XETRA::BCFK,BCFK,XETRA,ETF,IE0008GBXCA4,IE0008GBXCA4,extended,secondary_cross_listing,LSE::S5EQ
 XETRA::BCFL,BCFL,XETRA,ETF,IE000MZFIJ99,IE000MZFIJ99,core,primary_listing,XETRA::BCFL
 XETRA::BCFM,BCFM,XETRA,ETF,IE000PWGE381,IE000PWGE381,core,primary_listing,XETRA::BCFM
 XETRA::BCFP,BCFP,XETRA,ETF,IE000SB4G4I4,IE000SB4G4I4,core,primary_listing,XETRA::BCFP
@@ -92232,7 +92422,7 @@ XETRA::DFEN,DFEN,XETRA,ETF,IE000YYE6WK5,IE000YYE6WK5,extended,secondary_cross_li
 XETRA::DFNC,DFNC,XETRA,ETF,IE000IAXNM41,IE000IAXNM41,extended,secondary_cross_listing,LSE::DFEU
 XETRA::DFOB,DFOB,XETRA,ETF,LU1686832277,LU1686832277,core,primary_listing,XETRA::DFOB
 XETRA::DFOP,DFOP,XETRA,ETF,LU2082997359,LU2082997359,core,primary_listing,XETRA::DFOP
-XETRA::DFSV,DFSV,XETRA,ETF,IE0008GRJRO8,IE0008GRJRO8,core,primary_listing,XETRA::DFSV
+XETRA::DFSV,DFSV,XETRA,ETF,IE0008GRJRO8,IE0008GRJRO8,extended,secondary_cross_listing,LSE::DEFV
 XETRA::DFTK,DFTK,XETRA,Stock,DE000A2AA204,DE000A2AA204,core,primary_listing,XETRA::DFTK
 XETRA::DG3,DG3,XETRA,Stock,US1508701034,US1508701034,extended,secondary_cross_listing,NYSE::CE
 XETRA::DGR,DGR,XETRA,Stock,DE0005533400,DE0005533400,core,primary_listing,XETRA::DGR
@@ -92601,7 +92791,7 @@ XETRA::ENL,ENL,XETRA,Stock,IT0003128367,IT0003128367,extended,secondary_cross_li
 XETRA::ENOA,ENOA,XETRA,ETF,LU1291104575,LU1291104575,core,primary_listing,XETRA::ENOA
 XETRA::ENQ,ENQ,XETRA,Stock,US29362U1043,US29362U1043,extended,secondary_cross_listing,NASDAQ::ENTG
 XETRA::ENR,ENR,XETRA,Stock,DE000ENER6Y0,DE000ENER6Y0,core,primary_listing,XETRA::ENR
-XETRA::ENTR,ENTR,XETRA,ETF,IE000BLN64M9,IE000BLN64M9,extended,secondary_cross_listing,LSE::ETRA
+XETRA::ENTR,ENTR,XETRA,ETF,IE000BLN64M9,IE000BLN64M9,extended,secondary_cross_listing,LSE::ENTR
 XETRA::ENUR,ENUR,XETRA,Stock,FI0009005961,FI0009005961,extended,secondary_cross_listing,HEL::STERV
 XETRA::ENXB,ENXB,XETRA,Stock,NL0006294274,NL0006294274,extended,secondary_cross_listing,LSE::0QVJ
 XETRA::EO5,EO5,XETRA,Stock,US26875P1012,US26875P1012,extended,secondary_cross_listing,NYSE::EOG
@@ -92764,7 +92954,7 @@ XETRA::EWRD,EWRD,XETRA,ETF,LU1291108642,LU1291108642,core,primary_listing,XETRA:
 XETRA::EWSD,EWSD,XETRA,ETF,IE000DB78H45,IE000DB78H45,core,primary_listing,XETRA::EWSD
 XETRA::EWSX,EWSX,XETRA,ETF,IE00067X7JX0,IE00067X7JX0,extended,secondary_cross_listing,LSE::SXEW
 XETRA::EXAG,EXAG,XETRA,ETF,IE00BDVPNV63,IE00BDVPNV63,core,primary_listing,XETRA::EXAG
-XETRA::EXCN,EXCN,XETRA,ETF,IE0006D3PGW3,IE0006D3PGW3,extended,secondary_cross_listing,LSE::EXCN
+XETRA::EXCN,EXCN,XETRA,ETF,IE0006D3PGW3,IE0006D3PGW3,extended,secondary_cross_listing,LSE::EEXC
 XETRA::EXH1,EXH1,XETRA,ETF,DE000A0H08M3,DE000A0H08M3,core,primary_listing,XETRA::EXH1
 XETRA::EXH2,EXH2,XETRA,ETF,DE000A0H08G5,DE000A0H08G5,core,primary_listing,XETRA::EXH2
 XETRA::EXH3,EXH3,XETRA,ETF,DE000A0H08H3,DE000A0H08H3,core,primary_listing,XETRA::EXH3
@@ -92858,7 +93048,7 @@ XETRA::FAU,FAU,XETRA,Stock,FR0000121147,FR0000121147,extended,secondary_cross_li
 XETRA::FB2A,FB2A,XETRA,Stock,US30303M1027,US30303M1027,extended,secondary_cross_listing,NASDAQ::META
 XETRA::FB3,FB3,XETRA,ETF,IE00BK5C1B80,IE00BK5C1B80,extended,secondary_cross_listing,LSE::3FB
 XETRA::FB3S,FB3S,XETRA,ETF,XS2800709557,XS2800709557,core,primary_listing,XETRA::FB3S
-XETRA::FBIE,FBIE,XETRA,ETF,IE000JEXZJT1,IE000JEXZJT1,core,primary_listing,XETRA::FBIE
+XETRA::FBIE,FBIE,XETRA,ETF,IE000JEXZJT1,IE000JEXZJT1,extended,secondary_cross_listing,LSE::FBIE
 XETRA::FBIH,FBIH,XETRA,ETF,IE000SCAG5Q1,IE000SCAG5Q1,core,primary_listing,XETRA::FBIH
 XETRA::FBIU,FBIU,XETRA,ETF,IE000W24OG76,IE000W24OG76,core,primary_listing,XETRA::FBIU
 XETRA::FC6A,FC6A,XETRA,Stock,US31946M1036,US31946M1036,extended,secondary_cross_listing,NASDAQ::FCNCA
@@ -92952,7 +93142,7 @@ XETRA::FO5,FO5,XETRA,Stock,US35137L1052,US35137L1052,extended,secondary_cross_li
 XETRA::FO5B,FO5B,XETRA,Stock,US35137L2043,US35137L2043,extended,secondary_cross_listing,NASDAQ::FOX
 XETRA::FO8,FO8,XETRA,Stock,US34959E1091,US34959E1091,extended,secondary_cross_listing,NASDAQ::FTNT
 XETRA::FOFD,FOFD,XETRA,ETF,IE000ZOKLHY7,IE000ZOKLHY7,extended,secondary_cross_listing,LSE::FRFD
-XETRA::FOHW,FOHW,XETRA,ETF,IE0003WEWAX4,IE0003WEWAX4,extended,secondary_cross_listing,LSE::FRHW
+XETRA::FOHW,FOHW,XETRA,ETF,IE0003WEWAX4,IE0003WEWAX4,extended,secondary_cross_listing,LSE::FOHW
 XETRA::FOO,FOO,XETRA,Stock,US79466L3024,US79466L3024,extended,secondary_cross_listing,NYSE::CRM
 XETRA::FOT,FOT,XETRA,Stock,FI0009007132,FI0009007132,extended,secondary_cross_listing,HEL::FORTUM
 XETRA::FP3,FP3,XETRA,Stock,US65339F1012,US65339F1012,extended,secondary_cross_listing,NYSE::NEE
@@ -92991,7 +93181,7 @@ XETRA::FTGF,FTGF,XETRA,ETF,IE000TIZ5AP4,IE000TIZ5AP4,core,primary_listing,XETRA:
 XETRA::FTGG,FTGG,XETRA,ETF,IE00BWTNM966,IE00BWTNM966,core,primary_listing,XETRA::FTGG
 XETRA::FTGI,FTGI,XETRA,ETF,IE00BD6GCF16,IE00BD6GCF16,extended,secondary_cross_listing,LSE::UNCU
 XETRA::FTGM,FTGM,XETRA,ETF,IE000CY30YV9,IE000CY30YV9,core,primary_listing,XETRA::FTGM
-XETRA::FTGN,FTGN,XETRA,ETF,IE000OJ31JQ4,IE000OJ31JQ4,extended,secondary_cross_listing,LSE::NOVB
+XETRA::FTGN,FTGN,XETRA,ETF,IE000OJ31JQ4,IE000OJ31JQ4,extended,secondary_cross_listing,LSE::GNOV
 XETRA::FTGQ,FTGQ,XETRA,ETF,IE000GAKWFA7,IE000GAKWFA7,core,primary_listing,XETRA::FTGQ
 XETRA::FTGS,FTGS,XETRA,ETF,IE00BKPSPT20,IE00BKPSPT20,extended,secondary_cross_listing,LSE::CESG
 XETRA::FTGT,FTGT,XETRA,ETF,IE000RN036E0,IE000RN036E0,core,primary_listing,XETRA::FTGT
@@ -93008,7 +93198,7 @@ XETRA::FTUM,FTUM,XETRA,ETF,IE00082967W7,IE00082967W7,core,primary_listing,XETRA:
 XETRA::FTWD,FTWD,XETRA,ETF,IE0000QLH0G6,IE0000QLH0G6,extended,secondary_cross_listing,LSE::FTWD
 XETRA::FU0A,FU0A,XETRA,Stock,LI1358444548,LI1358444548,core,primary_listing,XETRA::FU0A
 XETRA::FUIE,FUIE,XETRA,ETF,IE0001DM7O60,IE0001DM7O60,core,primary_listing,XETRA::FUIE
-XETRA::FUIG,FUIG,XETRA,ETF,IE000JJQ6248,IE000JJQ6248,extended,secondary_cross_listing,LSE::FUIS
+XETRA::FUIG,FUIG,XETRA,ETF,IE000JJQ6248,IE000JJQ6248,extended,secondary_cross_listing,LSE::FUIG
 XETRA::FUSA,FUSA,XETRA,ETF,IE00BYXVGY31,IE00BYXVGY31,extended,secondary_cross_listing,LSE::FUQA
 XETRA::FUSB,FUSB,XETRA,ETF,IE000W2FBY21,IE000W2FBY21,extended,secondary_cross_listing,LSE::FUS0
 XETRA::FUSD,FUSD,XETRA,ETF,IE00BYXVGX24,IE00BYXVGX24,extended,secondary_cross_listing,LSE::FUSD
@@ -93039,7 +93229,7 @@ XETRA::FYEM,FYEM,XETRA,ETF,IE00BYSX4846,IE00BYSX4846,extended,secondary_cross_li
 XETRA::FYEQ,FYEQ,XETRA,ETF,IE00BYSX4739,IE00BYSX4739,extended,secondary_cross_listing,LSE::FEMD
 XETRA::FYER,FYER,XETRA,ETF,IE00BLRPN388,IE00BLRPN388,core,primary_listing,XETRA::FYER
 XETRA::FYUE,FYUE,XETRA,ETF,IE000FK14CA5,IE000FK14CA5,core,primary_listing,XETRA::FYUE
-XETRA::FYUI,FYUI,XETRA,ETF,IE000ARLR807,IE000ARLR807,core,primary_listing,XETRA::FYUI
+XETRA::FYUI,FYUI,XETRA,ETF,IE000ARLR807,IE000ARLR807,extended,secondary_cross_listing,LSE::FYUI
 XETRA::G0BC,G0BC,XETRA,ETF,IE000LRDPD24,IE000LRDPD24,core,primary_listing,XETRA::G0BC
 XETRA::G0VB,G0VB,XETRA,ETF,IE000UDUSCI9,IE000UDUSCI9,core,primary_listing,XETRA::G0VB
 XETRA::G14,G14,XETRA,Stock,NL0011821392,NL0011821392,extended,secondary_cross_listing,AMS::LIGHT
@@ -93055,7 +93245,7 @@ XETRA::G7W,G7W,XETRA,Stock,GB0003718474,GB0003718474,extended,secondary_cross_li
 XETRA::G84,G84,XETRA,Stock,US3687361044,US3687361044,extended,secondary_cross_listing,NYSE::GNRC
 XETRA::GAC5,GAC5,XETRA,ETF,IE0003MKK4H3,IE0003MKK4H3,extended,secondary_cross_listing,LSE::GBPG
 XETRA::GACA,GACA,XETRA,ETF,IE00BJ5CNR11,IE00BJ5CNR11,core,primary_listing,XETRA::GACA
-XETRA::GACL,GACL,XETRA,ETF,IE000HPBRE54,IE000HPBRE54,core,primary_listing,XETRA::GACL
+XETRA::GACL,GACL,XETRA,ETF,IE000HPBRE54,IE000HPBRE54,extended,secondary_cross_listing,LSE::WRLD
 XETRA::GAEB,GAEB,XETRA,ETF,IE000UZO4IC7,IE000UZO4IC7,core,primary_listing,XETRA::GAEB
 XETRA::GAH,GAH,XETRA,Stock,US3635761097,US3635761097,extended,secondary_cross_listing,NYSE::AJG
 XETRA::GAN,GAN,XETRA,Stock,ES0116870314,ES0116870314,extended,secondary_cross_listing,BME::NTGY
@@ -93318,7 +93508,7 @@ XETRA::HXCK,HXCK,XETRA,Stock,DE000A161077,DE000A161077,extended,secondary_cross_
 XETRA::HXG,HXG,XETRA,Stock,SE0015961909,SE0015961909,extended,secondary_cross_listing,STO::HEXA-B
 XETRA::HY3M,HY3M,XETRA,ETF,IE00BF541080,IE00BF541080,extended,secondary_cross_listing,LSE::HYEM
 XETRA::HYCN,HYCN,XETRA,ETF,IE0002RPS3K2,IE0002RPS3K2,extended,secondary_cross_listing,LSE::HYGG
-XETRA::HYDE,HYDE,XETRA,ETF,IE00053WDH64,IE00053WDH64,extended,secondary_cross_listing,LSE::HYDN
+XETRA::HYDE,HYDE,XETRA,ETF,IE00053WDH64,IE00053WDH64,extended,secondary_cross_listing,LSE::HYDE
 XETRA::HYHE,HYHE,XETRA,ETF,IE000EVUY6K9,IE000EVUY6K9,core,primary_listing,XETRA::HYHE
 XETRA::HYLE,HYLE,XETRA,ETF,IE00BJSFR200,IE00BJSFR200,core,primary_listing,XETRA::HYLE
 XETRA::HYPE,HYPE,XETRA,ETF,IE000H92C4B8,IE000H92C4B8,core,primary_listing,XETRA::HYPE
@@ -93603,7 +93793,7 @@ XETRA::JEEM,JEEM,XETRA,ETF,IE0006SEWKA2,IE0006SEWKA2,core,primary_listing,XETRA:
 XETRA::JEEP,JEEP,XETRA,ETF,IE00064TWYK9,IE00064TWYK9,extended,secondary_cross_listing,LSE::JEEP
 XETRA::JEGA,JEGA,XETRA,ETF,IE000WX7BVB0,IE000WX7BVB0,extended,secondary_cross_listing,LSE::JEAG
 XETRA::JEGS,JEGS,XETRA,ETF,IE0003JSNHV9,IE0003JSNHV9,core,primary_listing,XETRA::JEGS
-XETRA::JEIA,JEIA,XETRA,ETF,IE0000EAPBT6,IE0000EAPBT6,extended,secondary_cross_listing,LSE::JEIA
+XETRA::JEIA,JEIA,XETRA,ETF,IE0000EAPBT6,IE0000EAPBT6,extended,secondary_cross_listing,LSE::JEAI
 XETRA::JEIE,JEIE,XETRA,ETF,IE0006YCYW06,IE0006YCYW06,core,primary_listing,XETRA::JEIE
 XETRA::JEIG,JEIG,XETRA,ETF,IE00048C5NZ0,IE00048C5NZ0,core,primary_listing,XETRA::JEIG
 XETRA::JEIP,JEIP,XETRA,ETF,IE000U5MJOZ6,IE000U5MJOZ6,extended,secondary_cross_listing,LSE::JEIP
@@ -93650,7 +93840,7 @@ XETRA::JIGS,JIGS,XETRA,ETF,IE000MWM1LM1,IE000MWM1LM1,core,primary_listing,XETRA:
 XETRA::JIPD,JIPD,XETRA,ETF,IE000RE0SQM6,IE000RE0SQM6,core,primary_listing,XETRA::JIPD
 XETRA::JJEH,JJEH,XETRA,ETF,IE000QGWZZO0,IE000QGWZZO0,core,primary_listing,XETRA::JJEH
 XETRA::JJEJ,JJEJ,XETRA,ETF,IE0001A541Y3,IE0001A541Y3,core,primary_listing,XETRA::JJEJ
-XETRA::JLOC,JLOC,XETRA,ETF,IE000TGCBXG8,IE000TGCBXG8,core,primary_listing,XETRA::JLOC
+XETRA::JLOC,JLOC,XETRA,ETF,IE000TGCBXG8,IE000TGCBXG8,extended,secondary_cross_listing,LSE::JLOC
 XETRA::JLOD,JLOD,XETRA,ETF,IE000BS9KP42,IE000BS9KP42,core,primary_listing,XETRA::JLOD
 XETRA::JLOE,JLOE,XETRA,ETF,IE0008EMOWT3,IE0008EMOWT3,core,primary_listing,XETRA::JLOE
 XETRA::JM2,JM2,XETRA,Stock,US8326964058,US8326964058,extended,secondary_cross_listing,NYSE::SJM
@@ -93863,7 +94053,7 @@ XETRA::LLD,LLD,XETRA,Stock,GB0008706128,GB0008706128,extended,secondary_cross_li
 XETRA::LLY,LLY,XETRA,Stock,US5324571083,US5324571083,extended,secondary_cross_listing,NYSE::LLY
 XETRA::LM0F,LM0F,XETRA,Stock,US5312297550,US5312297550,core,primary_listing,XETRA::LM0F
 XETRA::LM9A,LM9A,XETRA,ETF,IE000130VPV5,IE000130VPV5,core,primary_listing,XETRA::LM9A
-XETRA::LM9B,LM9B,XETRA,ETF,IE000629MKR4,IE000629MKR4,core,primary_listing,XETRA::LM9B
+XETRA::LM9B,LM9B,XETRA,ETF,IE000629MKR4,IE000629MKR4,extended,secondary_cross_listing,LSE::AWDS
 XETRA::LM9C,LM9C,XETRA,ETF,IE0007QB4QS2,IE0007QB4QS2,core,primary_listing,XETRA::LM9C
 XETRA::LM9D,LM9D,XETRA,ETF,IE0000LVTJ08,IE0000LVTJ08,core,primary_listing,XETRA::LM9D
 XETRA::LM9E,LM9E,XETRA,ETF,IE000YARBD10,IE000YARBD10,core,primary_listing,XETRA::LM9E
@@ -94400,7 +94590,7 @@ XETRA::PCX,PCX,XETRA,Stock,US7043261079,US7043261079,extended,secondary_cross_li
 XETRA::PCZ,PCZ,XETRA,Stock,DE0006223407,DE0006223407,core,primary_listing,XETRA::PCZ
 XETRA::PDA0,PDA0,XETRA,Stock,DE000A4096T1,DE000A4096T1,core,primary_listing,XETRA::PDA0
 XETRA::PDSE,PDSE,XETRA,ETF,IE00BDT8V027,IE00BDT8V027,core,primary_listing,XETRA::PDSE
-XETRA::PDWD,PDWD,XETRA,ETF,IE00043ZI3D8,IE00043ZI3D8,core,primary_listing,XETRA::PDWD
+XETRA::PDWD,PDWD,XETRA,ETF,IE00043ZI3D8,IE00043ZI3D8,extended,secondary_cross_listing,LSE::PDWD
 XETRA::PDWX,PDWX,XETRA,ETF,IE000RYWBSX8,IE000RYWBSX8,core,primary_listing,XETRA::PDWX
 XETRA::PEA,PEA,XETRA,Stock,US7055731035,US7055731035,extended,secondary_cross_listing,NASDAQ::PEGA
 XETRA::PEH,PEH,XETRA,Stock,DE0006201403,DE0006201403,core,primary_listing,XETRA::PEH
@@ -94639,7 +94829,7 @@ XETRA::RGSC,RGSC,XETRA,ETF,IE000OHXGWO8,IE000OHXGWO8,core,primary_listing,XETRA:
 XETRA::RHK,RHK,XETRA,Stock,DE0007042301,DE0007042301,core,primary_listing,XETRA::RHK
 XETRA::RHM,RHM,XETRA,Stock,DE0007030009,DE0007030009,core,primary_listing,XETRA::RHM
 XETRA::RHO,RHO,XETRA,Stock,CH0012032113,CH0012032113,extended,secondary_cross_listing,SIX::RO
-XETRA::RHYE,RHYE,XETRA,ETF,IE0000LTAD82,IE0000LTAD82,core,primary_listing,XETRA::RHYE
+XETRA::RHYE,RHYE,XETRA,ETF,IE0000LTAD82,IE0000LTAD82,extended,secondary_cross_listing,LSE::RHYE
 XETRA::RHYG,RHYG,XETRA,ETF,IE000LW5CCQ4,IE000LW5CCQ4,core,primary_listing,XETRA::RHYG
 XETRA::RHYH,RHYH,XETRA,ETF,IE000SI9E3I8,IE000SI9E3I8,core,primary_listing,XETRA::RHYH
 XETRA::RIO1,RIO1,XETRA,Stock,GB0007188757,GB0007188757,extended,secondary_cross_listing,LSE::RIO
@@ -94799,7 +94989,7 @@ XETRA::SHA0,SHA0,XETRA,Stock,DE000SHA0100,DE000SHA0100,core,primary_listing,XETR
 XETRA::SHEQ,SHEQ,XETRA,ETF,XS3337375078,XS3337375078,core,primary_listing,XETRA::SHEQ
 XETRA::SHF,SHF,XETRA,Stock,DE0007203705,DE0007203705,core,primary_listing,XETRA::SHF
 XETRA::SHL,SHL,XETRA,Stock,DE000SHL1006,DE000SHL1006,core,primary_listing,XETRA::SHL
-XETRA::SHOR,SHOR,XETRA,ETF,IE000E02WFD5,IE000E02WFD5,core,primary_listing,XETRA::SHOR
+XETRA::SHOR,SHOR,XETRA,ETF,IE000E02WFD5,IE000E02WFD5,extended,secondary_cross_listing,LSE::SHOR
 XETRA::SHTE,SHTE,XETRA,ETF,LU3046618446,LU3046618446,core,primary_listing,XETRA::SHTE
 XETRA::SHTU,SHTU,XETRA,ETF,LU3046618362,LU3046618362,core,primary_listing,XETRA::SHTU
 XETRA::SHYB,SHYB,XETRA,ETF,LU3277835305,LU3277835305,core,primary_listing,XETRA::SHYB
@@ -95215,7 +95405,7 @@ XETRA::UBUW,UBUW,XETRA,ETF,IE00BWT3KL42,IE00BWT3KL42,core,primary_listing,XETRA:
 XETRA::UBUX,UBUX,XETRA,ETF,IE00BWT3KN65,IE00BWT3KN65,core,primary_listing,XETRA::UBUX
 XETRA::UCE,UCE,XETRA,Stock,US90385V1070,US90385V1070,extended,secondary_cross_listing,NASDAQ::UCTT
 XETRA::UCLA,UCLA,XETRA,ETF,IE0008GO35B5,IE0008GO35B5,extended,secondary_cross_listing,LSE::ICLU
-XETRA::UCLU,UCLU,XETRA,ETF,IE000PKN5N58,IE000PKN5N58,extended,secondary_cross_listing,LSE::ICLP
+XETRA::UCLU,UCLU,XETRA,ETF,IE000PKN5N58,IE000PKN5N58,extended,secondary_cross_listing,LSE::ICLO
 XETRA::UCRH,UCRH,XETRA,ETF,LU2297533809,LU2297533809,core,primary_listing,XETRA::UCRH
 XETRA::UCRP,UCRP,XETRA,ETF,LU1806495575,LU1806495575,extended,secondary_cross_listing,LSE::UCRP
 XETRA::UCT2,UCT2,XETRA,ETF,LU2018762653,LU2018762653,extended,secondary_cross_listing,LSE::STPU
@@ -95376,14 +95566,14 @@ XETRA::V3ET,V3ET,XETRA,ETF,NL0010731816,NL0010731816,extended,secondary_cross_li
 XETRA::V3GE,V3GE,XETRA,ETF,IE00BNDS1Q47,IE00BNDS1Q47,core,primary_listing,XETRA::V3GE
 XETRA::V3GF,V3GF,XETRA,ETF,IE00BNDS1P30,IE00BNDS1P30,core,primary_listing,XETRA::V3GF
 XETRA::V3MA,V3MA,XETRA,ETF,IE000KPJJWM6,IE000KPJJWM6,extended,secondary_cross_listing,LSE::V3MB
-XETRA::V3ML,V3ML,XETRA,ETF,IE0001VXZTV7,IE0001VXZTV7,extended,secondary_cross_listing,LSE::V3MM
+XETRA::V3ML,V3ML,XETRA,ETF,IE0001VXZTV7,IE0001VXZTV7,extended,secondary_cross_listing,LSE::V3ML
 XETRA::V3PA,V3PA,XETRA,ETF,IE000GOJO2A3,IE000GOJO2A3,extended,secondary_cross_listing,LSE::V3PB
-XETRA::V3PL,V3PL,XETRA,ETF,IE0008T6IUX0,IE0008T6IUX0,extended,secondary_cross_listing,LSE::V3PM
+XETRA::V3PL,V3PL,XETRA,ETF,IE0008T6IUX0,IE0008T6IUX0,extended,secondary_cross_listing,LSE::V3PL
 XETRA::V3RE,V3RE,XETRA,ETF,IE000QADMYA3,IE000QADMYA3,extended,secondary_cross_listing,LSE::V3RE
 XETRA::V3RF,V3RF,XETRA,ETF,IE000F37PGZ3,IE000F37PGZ3,extended,secondary_cross_listing,LSE::V3RF
 XETRA::V3V,V3V,XETRA,Stock,DE000A0BL849,DE000A0BL849,core,primary_listing,XETRA::V3V
 XETRA::V3YA,V3YA,XETRA,ETF,IE000O58J820,IE000O58J820,extended,secondary_cross_listing,LSE::V3NA
-XETRA::V3YL,V3YL,XETRA,ETF,IE000L2ZNB07,IE000L2ZNB07,extended,secondary_cross_listing,LSE::V3NM
+XETRA::V3YL,V3YL,XETRA,ETF,IE000L2ZNB07,IE000L2ZNB07,extended,secondary_cross_listing,LSE::V3NL
 XETRA::V40A,V40A,XETRA,ETF,IE00BMVB5M21,IE00BMVB5M21,core,primary_listing,XETRA::V40A
 XETRA::V40D,V40D,XETRA,ETF,IE00BMVB5N38,IE00BMVB5N38,core,primary_listing,XETRA::V40D
 XETRA::V50A,V50A,XETRA,ETF,LU1681047236,LU1681047236,extended,secondary_cross_listing,LSE::MSED
@@ -95597,7 +95787,7 @@ XETRA::WCRP,WCRP,XETRA,ETF,GB00BN474G19,GB00BN474G19,core,primary_listing,XETRA:
 XETRA::WDAF,WDAF,XETRA,ETF,IE000017NMH7,IE000017NMH7,extended,secondary_cross_listing,LSE::WDAF
 XETRA::WDC,WDC,XETRA,Stock,US9581021055,US9581021055,extended,secondary_cross_listing,NASDAQ::WDC
 XETRA::WDEE,WDEE,XETRA,ETF,IE000AIFGRB9,IE000AIFGRB9,extended,secondary_cross_listing,LSE::WDEE
-XETRA::WDEY,WDEY,XETRA,ETF,IE0008RX29L5,IE0008RX29L5,extended,secondary_cross_listing,LSE::WNDI
+XETRA::WDEY,WDEY,XETRA,ETF,IE0008RX29L5,IE0008RX29L5,extended,secondary_cross_listing,LSE::WNDE
 XETRA::WDGE,WDGE,XETRA,ETF,IE000CXVOXQ1,IE000CXVOXQ1,core,primary_listing,XETRA::WDGE
 XETRA::WDGF,WDGF,XETRA,ETF,IE000KLC2EN9,IE000KLC2EN9,extended,secondary_cross_listing,LSE::WDFG
 XETRA::WDH1,WDH1,XETRA,Stock,DK0060738599,DK0060738599,extended,secondary_cross_listing,CPH::DEMANT
@@ -95665,7 +95855,7 @@ XETRA::WELY,WELY,XETRA,ETF,IE000ENYES77,IE000ENYES77,extended,secondary_cross_li
 XETRA::WELZ,WELZ,XETRA,ETF,IE000JKS50V3,IE000JKS50V3,extended,secondary_cross_listing,XETRA::WELG
 XETRA::WEMT,WEMT,XETRA,ETF,IE000Q1M7HB8,IE000Q1M7HB8,core,primary_listing,XETRA::WEMT
 XETRA::WENH,WENH,XETRA,ETF,IE000611IJM3,IE000611IJM3,core,primary_listing,XETRA::WENH
-XETRA::WENU,WENU,XETRA,ETF,IE0007UE04X9,IE0007UE04X9,extended,secondary_cross_listing,LSE::WENU
+XETRA::WENU,WENU,XETRA,ETF,IE0007UE04X9,IE0007UE04X9,extended,secondary_cross_listing,LSE::NRUC
 XETRA::WETH,WETH,XETRA,ETF,GB00BJYDH394,GB00BJYDH394,extended,secondary_cross_listing,LSE::WETP
 XETRA::WEW,WEW,XETRA,Stock,DE000A2N4H07,DE000A2N4H07,core,primary_listing,XETRA::WEW
 XETRA::WEXD,WEXD,XETRA,ETF,IE0009BI8Z04,IE0009BI8Z04,core,primary_listing,XETRA::WEXD
@@ -95722,7 +95912,7 @@ XETRA::WP7,WP7,XETRA,Stock,US95082P1057,US95082P1057,extended,secondary_cross_li
 XETRA::WPAB,WPAB,XETRA,ETF,IE00BMXC7W70,IE00BMXC7W70,core,primary_listing,XETRA::WPAB
 XETRA::WPHB,WPHB,XETRA,Stock,BE0974349814,BE0974349814,extended,secondary_cross_listing,LSE::0MU2
 XETRA::WQTM,WQTM,XETRA,ETF,IE000W8WMSL2,IE000W8WMSL2,extended,secondary_cross_listing,LSE::QWTM
-XETRA::WRLD,WRLD,XETRA,ETF,IE00BLRPRR04,IE00BLRPRR04,extended,secondary_cross_listing,LSE::LVNG
+XETRA::WRLD,WRLD,XETRA,ETF,IE00BLRPRR04,IE00BLRPRR04,extended,secondary_cross_listing,LSE::LIFE
 XETRA::WRNA,WRNA,XETRA,ETF,IE000O8KMPM1,IE000O8KMPM1,extended,secondary_cross_listing,LSE::WBIO
 XETRA::WRNW,WRNW,XETRA,ETF,IE000P3D0W60,IE000P3D0W60,extended,secondary_cross_listing,LSE::WREN
 XETRA::WROE,WROE,XETRA,ETF,IE0001858L90,IE0001858L90,core,primary_listing,XETRA::WROE
@@ -95893,7 +96083,7 @@ XETRA::XDG7,XDG7,XETRA,ETF,IE000JZYIUN0,IE000JZYIUN0,extended,secondary_cross_li
 XETRA::XDGE,XDGE,XETRA,ETF,IE00BZ036J45,IE00BZ036J45,core,primary_listing,XETRA::XDGE
 XETRA::XDGI,XDGI,XETRA,ETF,IE000PSF3A70,IE000PSF3A70,extended,secondary_cross_listing,LSE::SDGX
 XETRA::XDGM,XDGM,XETRA,ETF,IE00B9MRJJ36,IE00B9MRJJ36,core,primary_listing,XETRA::XDGM
-XETRA::XDGS,XDGS,XETRA,ETF,IE000L2IS494,IE000L2IS494,core,primary_listing,XETRA::XDGS
+XETRA::XDGS,XDGS,XETRA,ETF,IE000L2IS494,IE000L2IS494,extended,secondary_cross_listing,LSE::XDGS
 XETRA::XDGU,XDGU,XETRA,ETF,IE00BZ036H21,IE00BZ036H21,extended,secondary_cross_listing,LSE::XDGU
 XETRA::XDJE,XDJE,XETRA,ETF,LU1875395870,LU1875395870,core,primary_listing,XETRA::XDJE
 XETRA::XDJP,XDJP,XETRA,ETF,LU0839027447,LU0839027447,extended,secondary_cross_listing,LSE::XDJP
@@ -95915,7 +96105,7 @@ XETRA::XDWD,XDWD,XETRA,ETF,IE00BJ0KDQ92,IE00BJ0KDQ92,extended,secondary_cross_li
 XETRA::XDWF,XDWF,XETRA,ETF,IE00BM67HL84,IE00BM67HL84,extended,secondary_cross_listing,LSE::XDWF
 XETRA::XDWH,XDWH,XETRA,ETF,IE00BM67HK77,IE00BM67HK77,extended,secondary_cross_listing,LSE::XDWH
 XETRA::XDWI,XDWI,XETRA,ETF,IE00BM67HV82,IE00BM67HV82,extended,secondary_cross_listing,LSE::XDWI
-XETRA::XDWL,XDWL,XETRA,ETF,IE00BK1PV551,IE00BK1PV551,extended,secondary_cross_listing,LSE::XDWL
+XETRA::XDWL,XDWL,XETRA,ETF,IE00BK1PV551,IE00BK1PV551,extended,secondary_cross_listing,LSE::XDWK
 XETRA::XDWM,XDWM,XETRA,ETF,IE00BM67HS53,IE00BM67HS53,extended,secondary_cross_listing,LSE::XDWM
 XETRA::XDWS,XDWS,XETRA,ETF,IE00BM67HN09,IE00BM67HN09,extended,secondary_cross_listing,LSE::XDWS
 XETRA::XDWT,XDWT,XETRA,ETF,IE00BM67HT60,IE00BM67HT60,extended,secondary_cross_listing,LSE::XDWT
@@ -95938,7 +96128,7 @@ XETRA::XEMN,XEMN,XETRA,ETF,IE000TZT8TI0,IE000TZT8TI0,extended,secondary_cross_li
 XETRA::XEMU,XEMU,XETRA,ETF,LU1920015366,LU1920015366,core,primary_listing,XETRA::XEMU
 XETRA::XEOD,XEOD,XETRA,ETF,LU0335044896,LU0335044896,core,primary_listing,XETRA::XEOD
 XETRA::XEON,XEON,XETRA,ETF,LU0290358497,LU0290358497,core,primary_listing,XETRA::XEON
-XETRA::XEPA,XEPA,XETRA,ETF,IE0001JH5CB4,IE0001JH5CB4,extended,secondary_cross_listing,LSE::XEPG
+XETRA::XEPA,XEPA,XETRA,ETF,IE0001JH5CB4,IE0001JH5CB4,extended,secondary_cross_listing,LSE::XEPA
 XETRA::XEQ2,XEQ2,XETRA,ETF,LU3116008346,LU3116008346,core,primary_listing,XETRA::XEQ2
 XETRA::XEQ4,XEQ4,XETRA,ETF,LU3116008429,LU3116008429,core,primary_listing,XETRA::XEQ4
 XETRA::XEQ6,XEQ6,XETRA,ETF,LU3116008692,LU3116008692,core,primary_listing,XETRA::XEQ6
@@ -96004,7 +96194,7 @@ XETRA::XIEE,XIEE,XETRA,ETF,LU1242369327,LU1242369327,core,primary_listing,XETRA:
 XETRA::XIFE,XIFE,XETRA,ETF,IE00BYZNF849,IE00BYZNF849,core,primary_listing,XETRA::XIFE
 XETRA::XIGB,XIGB,XETRA,ETF,IE000QVYFUT7,IE000QVYFUT7,extended,secondary_cross_listing,LSE::XIGB
 XETRA::XISP,XISP,XETRA,ETF,IE000FO05UG4,IE000FO05UG4,extended,secondary_cross_listing,XETRA::X5UD
-XETRA::XIUS,XIUS,XETRA,ETF,IE000PDUVTF3,IE000PDUVTF3,core,primary_listing,XETRA::XIUS
+XETRA::XIUS,XIUS,XETRA,ETF,IE000PDUVTF3,IE000PDUVTF3,extended,secondary_cross_listing,LSE::XIUS
 XETRA::XJ2C,XJ2C,XETRA,ETF,LU3003218446,LU3003218446,core,primary_listing,XETRA::XJ2C
 XETRA::XJSE,XJSE,XETRA,ETF,LU0952581584,LU0952581584,core,primary_listing,XETRA::XJSE
 XETRA::XK4,XK4,XETRA,Stock,DE000A421RZ9,DE000A421RZ9,core,primary_listing,XETRA::XK4
@@ -96028,8 +96218,8 @@ XETRA::XMCX,XMCX,XETRA,ETF,LU0292097317,LU0292097317,extended,secondary_cross_li
 XETRA::XMEA,XMEA,XETRA,ETF,LU0292109005,LU0292109005,extended,secondary_cross_listing,LSE::XMXD
 XETRA::XMEM,XMEM,XETRA,ETF,LU0292107645,LU0292107645,extended,secondary_cross_listing,LSE::XMEM
 XETRA::XMEU,XMEU,XETRA,ETF,LU0274209237,LU0274209237,extended,secondary_cross_listing,LSE::XMED
-XETRA::XMGA,XMGA,XETRA,ETF,IE000XL4IXU1,IE000XL4IXU1,core,primary_listing,XETRA::XMGA
-XETRA::XMGU,XMGU,XETRA,ETF,IE000XL4IXU1,IE000XL4IXU1,extended,secondary_cross_listing,XETRA::XMGA
+XETRA::XMGA,XMGA,XETRA,ETF,IE000XL4IXU1,IE000XL4IXU1,extended,secondary_cross_listing,LSE::XMGA
+XETRA::XMGU,XMGU,XETRA,ETF,IE000XL4IXU1,IE000XL4IXU1,extended,secondary_cross_listing,LSE::XMGA
 XETRA::XMIT,XMIT,XETRA,ETF,IE000T849B39,IE000T849B39,core,primary_listing,XETRA::XMIT
 XETRA::XMIW,XMIW,XETRA,ETF,IE000VCTBRW6,IE000VCTBRW6,core,primary_listing,XETRA::XMIW
 XETRA::XMK9,XMK9,XETRA,ETF,LU0659580079,LU0659580079,core,primary_listing,XETRA::XMK9

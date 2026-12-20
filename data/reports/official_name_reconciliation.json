@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-20T16:17:44Z",
+  "generated_at": "2026-12-20T17:22:18Z",
   "policy": "canonical names are changed only by active official evidence matching listing_key, asset_type and the current valid ISIN",
-  "reconciled_rows": 1956,
+  "reconciled_rows": 1960,
   "applied_rows": 0,
-  "proposed_rows": 1956,
+  "proposed_rows": 1960,
   "csv": "data/reports/official_name_reconciliation.csv",
   "rows": [
     {
@@ -1567,6 +1567,21 @@
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
+      "listing_key": "Euronext::ESPX",
+      "action": "proposed",
+      "ticker": "ESPX",
+      "exchange": "Euronext",
+      "asset_type": "ETF",
+      "isin": "IE000R9FA4A0",
+      "old_name": "iShares S&P 500 Scored and Screened UCITS ETF USD (Acc)",
+      "new_name": "iShares S&P 500 ESG UCITS ETF USD (Acc)",
+      "source_key": "euronext_etfs",
+      "reference_scope": "exchange_directory",
+      "source_url": "https://live.euronext.com/en/product_directory/data/etf-all-markets/download?mics=ALXA,ALXB,ALXL,ALXP,ATFX,BGEM,ENXB,ENXL,ETFP,ETLX,EXGM,MERK,MIVX,MLXB,MOTX,MTAA,MTAH,MTCH,SEDX,TNLA,TNLB,VPXB,WOMF,XACD,XAMC,XAMS,XATL,XBRU,XDUB,XESM,XLDN,XLIS,XMLI,XMOT,XMSM,XOAM,XOAS,XOBD,XOSL,XPAR,XPMC",
+      "observation_id": "92f9b9c26c8f688939cf628b",
+      "evidence_status": "active_official_exact_listing_isin_name"
+    },
+    {
       "listing_key": "Euronext::FGBL",
       "action": "proposed",
       "ticker": "FGBL",
@@ -1879,6 +1894,21 @@
       "reference_scope": "exchange_directory",
       "source_url": "https://live.euronext.com/en/product_directory/data/etf-all-markets/download?mics=ALXA,ALXB,ALXL,ALXP,ATFX,BGEM,ENXB,ENXL,ETFP,ETLX,EXGM,MERK,MIVX,MLXB,MOTX,MTAA,MTAH,MTCH,SEDX,TNLA,TNLB,VPXB,WOMF,XACD,XAMC,XAMS,XATL,XBRU,XDUB,XESM,XLDN,XLIS,XMLI,XMOT,XMSM,XOAM,XOAS,XOBD,XOSL,XPAR,XPMC",
       "observation_id": "507c0299f9def82b82525b88",
+      "evidence_status": "active_official_exact_listing_isin_name"
+    },
+    {
+      "listing_key": "Euronext::VUSA",
+      "action": "proposed",
+      "ticker": "VUSA",
+      "exchange": "Euronext",
+      "asset_type": "ETF",
+      "isin": "IE00B3XXRP09",
+      "old_name": "Vanguard S&P 500 UCITS ETF (USD) Distributing",
+      "new_name": "Vanguard S&P 500 UCITS ETF",
+      "source_key": "euronext_etfs",
+      "reference_scope": "secondary_listing_subset",
+      "source_url": "https://live.euronext.com/en/product_directory/data/etf-all-markets/download?mics=ALXA,ALXB,ALXL,ALXP,ATFX,BGEM,ENXB,ENXL,ETFP,ETLX,EXGM,MERK,MIVX,MLXB,MOTX,MTAA,MTAH,MTCH,SEDX,TNLA,TNLB,VPXB,WOMF,XACD,XAMC,XAMS,XATL,XBRU,XDUB,XESM,XLDN,XLIS,XMLI,XMOT,XMSM,XOAM,XOAS,XOBD,XOSL,XPAR,XPMC",
+      "observation_id": "7168f62537490c2fb9300e30",
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
@@ -19042,6 +19072,21 @@
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
+      "listing_key": "LSE::BRIJ",
+      "action": "proposed",
+      "ticker": "BRIJ",
+      "exchange": "LSE",
+      "asset_type": "ETF",
+      "isin": "IE000PS0J481",
+      "old_name": "Global X European Infrastructure Development UCITS ETF EUR Accumulating",
+      "new_name": "GLOBAL X ETFS ICAV GLOBAL X EUROPEAN INFRA DEV UCITS ETF",
+      "source_key": "lse_price_explorer",
+      "reference_scope": "exchange_directory",
+      "source_url": "https://www.londonstockexchange.com/live-markets/market-data-dashboard/price-explorer",
+      "observation_id": "2fa82810868e1fc9fe9c52ce",
+      "evidence_status": "active_official_exact_listing_isin_name"
+    },
+    {
       "listing_key": "LSE::CAPD",
       "action": "proposed",
       "ticker": "CAPD",
@@ -20479,6 +20524,21 @@
       "reference_scope": "exchange_directory",
       "source_url": "https://www.londonstockexchange.com/live-markets/market-data-dashboard/price-explorer",
       "observation_id": "cda5a7ea1285ab6b3fc0caad",
+      "evidence_status": "active_official_exact_listing_isin_name"
+    },
+    {
+      "listing_key": "LSE::HYDE",
+      "action": "proposed",
+      "ticker": "HYDE",
+      "exchange": "LSE",
+      "asset_type": "ETF",
+      "isin": "IE00053WDH64",
+      "old_name": "Invesco Hydrogen Economy UCITS ETF Acc",
+      "new_name": "INVESCO MARKETS II PLC IVZ HYDRO ECON UCITS ETF ACC",
+      "source_key": "lse_price_explorer",
+      "reference_scope": "exchange_directory",
+      "source_url": "https://www.londonstockexchange.com/live-markets/market-data-dashboard/price-explorer",
+      "observation_id": "515b5092dd6be819a4bf1a26",
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
