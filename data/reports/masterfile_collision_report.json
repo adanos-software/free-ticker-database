@@ -1,9 +1,9 @@
 {
   "global": {
     "official_symbols": 101172,
-    "matched": 71612,
-    "collisions": 11446,
-    "missing": 18114
+    "matched": 71800,
+    "collisions": 11271,
+    "missing": 18101
   },
   "exchanges": [
     {
@@ -1032,9 +1032,9 @@
     {
       "exchange": "Borsa Italiana",
       "official_symbols": 2976,
-      "matched": 653,
-      "collisions": 1772,
-      "missing": 551,
+      "matched": 841,
+      "collisions": 1596,
+      "missing": 539,
       "collision_examples": [
         {
           "ticker": "1PAS",
@@ -1049,24 +1049,6 @@
           "name": "iShares iBonds 26 \u20ac Italy Govt UCITS ETF",
           "target_exchange": "Borsa Italiana",
           "existing_exchanges": [
-            "XETRA"
-          ]
-        },
-        {
-          "ticker": "28IY",
-          "name": "iShares iBonds 28 \u20ac Italy Govt UCITS ETF",
-          "target_exchange": "Borsa Italiana",
-          "existing_exchanges": [
-            "Euronext",
-            "XETRA"
-          ]
-        },
-        {
-          "ticker": "29GI",
-          "name": "iShares iBonds Dec 29 EUR Corp UCITS ETF",
-          "target_exchange": "Borsa Italiana",
-          "existing_exchanges": [
-            "Euronext",
             "XETRA"
           ]
         },
@@ -1112,12 +1094,30 @@
           ]
         },
         {
-          "ticker": "30IG",
-          "name": "iShares iBonds Dec 30 EUR Corp UCITS ETF",
+          "ticker": "3AAP",
+          "name": "LEVERAGE SHARES 3X APPLE ETP",
           "target_exchange": "Borsa Italiana",
           "existing_exchanges": [
-            "Euronext",
-            "XETRA"
+            "AMS",
+            "LSE"
+          ]
+        },
+        {
+          "ticker": "3AMD",
+          "name": "Leverage Shares 3x AMD ETP",
+          "target_exchange": "Borsa Italiana",
+          "existing_exchanges": [
+            "AMS",
+            "LSE"
+          ]
+        },
+        {
+          "ticker": "3AMZ",
+          "name": "LEVERAGE SHARES 3X AMAZON ETP",
+          "target_exchange": "Borsa Italiana",
+          "existing_exchanges": [
+            "AMS",
+            "LSE"
           ]
         }
       ],
@@ -2334,8 +2334,8 @@
       "exchange": "LSE",
       "official_symbols": 11184,
       "matched": 6984,
-      "collisions": 802,
-      "missing": 3398,
+      "collisions": 803,
+      "missing": 3397,
       "collision_examples": [
         {
           "ticker": "0GZJ",

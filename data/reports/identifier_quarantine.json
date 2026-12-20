@@ -2,16 +2,16 @@
   "generated_at": "2026-12-20T16:34:32Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
   "conflict_count": 2055,
-  "decision_rows": 6776,
+  "decision_rows": 6795,
   "action_counts": {
-    "kept_listing_keyed_identifier": 1319,
+    "kept_listing_keyed_identifier": 1324,
     "proposed_clear_conflicting_identifier": 1070,
-    "quarantined_unresolved_identifier": 4387
+    "quarantined_unresolved_identifier": 4401
   },
   "cleared_rows": 0,
   "proposed_clear_rows": 1070,
-  "quarantined_rows": 4387,
-  "retained_rows": 1319,
+  "quarantined_rows": 4401,
+  "retained_rows": 1324,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
     {
@@ -30708,7 +30708,20 @@
       "retained_isin": "IE0005711209"
     },
     {
-      "conflict_id": "7e6e90df574d1635bfb8",
+      "conflict_id": "7a396aa99c6991b69a7b",
+      "isin": "IE000716YHJ7",
+      "listing_key": "Borsa Italiana::FWRA",
+      "ticker": "FWRA",
+      "exchange": "Borsa Italiana",
+      "name": "Invesco FTSE All-World UCITS ETF USD Accumulation",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE000716YHJ7"
+    },
+    {
+      "conflict_id": "7a396aa99c6991b69a7b",
       "isin": "IE000716YHJ7",
       "listing_key": "LSE::FWRA",
       "ticker": "FWRA",
@@ -30721,7 +30734,7 @@
       "retained_isin": "IE000716YHJ7"
     },
     {
-      "conflict_id": "7e6e90df574d1635bfb8",
+      "conflict_id": "7a396aa99c6991b69a7b",
       "isin": "IE000716YHJ7",
       "listing_key": "LSE::FWRG",
       "ticker": "FWRG",
@@ -30734,7 +30747,7 @@
       "retained_isin": "IE000716YHJ7"
     },
     {
-      "conflict_id": "7e6e90df574d1635bfb8",
+      "conflict_id": "7a396aa99c6991b69a7b",
       "isin": "IE000716YHJ7",
       "listing_key": "SIX::FWRA",
       "ticker": "FWRA",
@@ -30747,7 +30760,7 @@
       "retained_isin": "IE000716YHJ7"
     },
     {
-      "conflict_id": "7e6e90df574d1635bfb8",
+      "conflict_id": "7a396aa99c6991b69a7b",
       "isin": "IE000716YHJ7",
       "listing_key": "TASE::IN-FF17",
       "ticker": "IN-FF17",
@@ -30760,7 +30773,7 @@
       "retained_isin": "IE000716YHJ7"
     },
     {
-      "conflict_id": "7e6e90df574d1635bfb8",
+      "conflict_id": "7a396aa99c6991b69a7b",
       "isin": "IE000716YHJ7",
       "listing_key": "XETRA::FWIA",
       "ticker": "FWIA",
@@ -31124,7 +31137,7 @@
       "retained_isin": "IE000ENYES77"
     },
     {
-      "conflict_id": "94fe04bb7644f756222d",
+      "conflict_id": "85908be099cba18b400b",
       "isin": "IE000I8KRLL9",
       "listing_key": "AMS::SEMI",
       "ticker": "SEMI",
@@ -31137,7 +31150,20 @@
       "retained_isin": "IE000I8KRLL9"
     },
     {
-      "conflict_id": "94fe04bb7644f756222d",
+      "conflict_id": "85908be099cba18b400b",
+      "isin": "IE000I8KRLL9",
+      "listing_key": "Borsa Italiana::SEME",
+      "ticker": "SEME",
+      "exchange": "Borsa Italiana",
+      "name": "iShares MSCI Global Semiconductors UCITS ETF USD (Acc)",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE000I8KRLL9"
+    },
+    {
+      "conflict_id": "85908be099cba18b400b",
       "isin": "IE000I8KRLL9",
       "listing_key": "Euronext::SEME",
       "ticker": "SEME",
@@ -31150,7 +31176,7 @@
       "retained_isin": "IE000I8KRLL9"
     },
     {
-      "conflict_id": "94fe04bb7644f756222d",
+      "conflict_id": "85908be099cba18b400b",
       "isin": "IE000I8KRLL9",
       "listing_key": "LSE::SEMI",
       "ticker": "SEMI",
@@ -31163,7 +31189,7 @@
       "retained_isin": "IE000I8KRLL9"
     },
     {
-      "conflict_id": "94fe04bb7644f756222d",
+      "conflict_id": "85908be099cba18b400b",
       "isin": "IE000I8KRLL9",
       "listing_key": "OTC::IGBSF",
       "ticker": "IGBSF",
@@ -31176,7 +31202,7 @@
       "retained_isin": "IE000I8KRLL9"
     },
     {
-      "conflict_id": "94fe04bb7644f756222d",
+      "conflict_id": "85908be099cba18b400b",
       "isin": "IE000I8KRLL9",
       "listing_key": "SIX::SEMI",
       "ticker": "SEMI",
@@ -31189,7 +31215,7 @@
       "retained_isin": "IE000I8KRLL9"
     },
     {
-      "conflict_id": "94fe04bb7644f756222d",
+      "conflict_id": "85908be099cba18b400b",
       "isin": "IE000I8KRLL9",
       "listing_key": "XETRA::SEC0",
       "ticker": "SEC0",
@@ -31917,7 +31943,7 @@
       "retained_isin": "IE000XGNMWE1"
     },
     {
-      "conflict_id": "e3808a962d91672facab",
+      "conflict_id": "6166d909580381a165a4",
       "isin": "IE000XZSV718",
       "listing_key": "AMS::SPYL",
       "ticker": "SPYL",
@@ -31930,7 +31956,7 @@
       "retained_isin": "IE000XZSV718"
     },
     {
-      "conflict_id": "e3808a962d91672facab",
+      "conflict_id": "6166d909580381a165a4",
       "isin": "IE000XZSV718",
       "listing_key": "BMV::SPYLN",
       "ticker": "SPYLN",
@@ -31943,7 +31969,20 @@
       "retained_isin": "IE000XZSV718"
     },
     {
-      "conflict_id": "e3808a962d91672facab",
+      "conflict_id": "6166d909580381a165a4",
+      "isin": "IE000XZSV718",
+      "listing_key": "Borsa Italiana::SP5A",
+      "ticker": "SP5A",
+      "exchange": "Borsa Italiana",
+      "name": "State Street SPDR S&P 500 UCITS ETF USD Unhedged (Acc)",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE000XZSV718"
+    },
+    {
+      "conflict_id": "6166d909580381a165a4",
       "isin": "IE000XZSV718",
       "listing_key": "LSE::SPXL",
       "ticker": "SPXL",
@@ -31956,7 +31995,7 @@
       "retained_isin": "IE000XZSV718"
     },
     {
-      "conflict_id": "e3808a962d91672facab",
+      "conflict_id": "6166d909580381a165a4",
       "isin": "IE000XZSV718",
       "listing_key": "LSE::SPYL",
       "ticker": "SPYL",
@@ -31969,7 +32008,7 @@
       "retained_isin": "IE000XZSV718"
     },
     {
-      "conflict_id": "e3808a962d91672facab",
+      "conflict_id": "6166d909580381a165a4",
       "isin": "IE000XZSV718",
       "listing_key": "SIX::SPYL",
       "ticker": "SPYL",
@@ -31982,7 +32021,7 @@
       "retained_isin": "IE000XZSV718"
     },
     {
-      "conflict_id": "e3808a962d91672facab",
+      "conflict_id": "6166d909580381a165a4",
       "isin": "IE000XZSV718",
       "listing_key": "XETRA::SPYL",
       "ticker": "SPYL",
@@ -32112,7 +32151,7 @@
       "retained_isin": "IE000ZUTO1I5"
     },
     {
-      "conflict_id": "0e3053a733b43758c1e1",
+      "conflict_id": "0a02467a0af0804431a0",
       "isin": "IE0032895942",
       "listing_key": "AMS::LQDA",
       "ticker": "LQDA",
@@ -32125,7 +32164,20 @@
       "retained_isin": "IE0032895942"
     },
     {
-      "conflict_id": "0e3053a733b43758c1e1",
+      "conflict_id": "0a02467a0af0804431a0",
+      "isin": "IE0032895942",
+      "listing_key": "Borsa Italiana::LQDE",
+      "ticker": "LQDE",
+      "exchange": "Borsa Italiana",
+      "name": "iShares $ Corp Bond UCITS ETF USD (Dist) EUR",
+      "asset_type": "ETF",
+      "action": "kept_listing_keyed_identifier",
+      "reason": "One coherent identity family has decisive listing-keyed evidence.",
+      "evidence_status": "official_exact_listing_match",
+      "retained_isin": "IE0032895942"
+    },
+    {
+      "conflict_id": "0a02467a0af0804431a0",
       "isin": "IE0032895942",
       "listing_key": "LSE::LQDE",
       "ticker": "LQDE",
@@ -32138,7 +32190,7 @@
       "retained_isin": "IE0032895942"
     },
     {
-      "conflict_id": "0e3053a733b43758c1e1",
+      "conflict_id": "0a02467a0af0804431a0",
       "isin": "IE0032895942",
       "listing_key": "LSE::LQDS",
       "ticker": "LQDS",
@@ -32151,7 +32203,7 @@
       "retained_isin": "IE0032895942"
     },
     {
-      "conflict_id": "0e3053a733b43758c1e1",
+      "conflict_id": "0a02467a0af0804431a0",
       "isin": "IE0032895942",
       "listing_key": "OTC::ISRPF",
       "ticker": "ISRPF",
@@ -32164,7 +32216,7 @@
       "retained_isin": "IE0032895942"
     },
     {
-      "conflict_id": "0e3053a733b43758c1e1",
+      "conflict_id": "0a02467a0af0804431a0",
       "isin": "IE0032895942",
       "listing_key": "SIX::LQDE",
       "ticker": "LQDE",
@@ -32177,7 +32229,7 @@
       "retained_isin": "IE0032895942"
     },
     {
-      "conflict_id": "0e3053a733b43758c1e1",
+      "conflict_id": "0a02467a0af0804431a0",
       "isin": "IE0032895942",
       "listing_key": "XETRA::IBCD",
       "ticker": "IBCD",
@@ -32190,7 +32242,7 @@
       "retained_isin": "IE0032895942"
     },
     {
-      "conflict_id": "b23397b8dafc68bd6af9",
+      "conflict_id": "68a8449c67a4345162a6",
       "isin": "IE00B1FZSC47",
       "listing_key": "AMS::TPSA",
       "ticker": "TPSA",
@@ -32203,7 +32255,20 @@
       "retained_isin": "IE00B1FZSC47"
     },
     {
-      "conflict_id": "b23397b8dafc68bd6af9",
+      "conflict_id": "68a8449c67a4345162a6",
+      "isin": "IE00B1FZSC47",
+      "listing_key": "Borsa Italiana::ITPS",
+      "ticker": "ITPS",
+      "exchange": "Borsa Italiana",
+      "name": "iShares $ TIPS UCITS ETF USD (Acc)",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE00B1FZSC47"
+    },
+    {
+      "conflict_id": "68a8449c67a4345162a6",
       "isin": "IE00B1FZSC47",
       "listing_key": "FSX::IUST",
       "ticker": "IUST",
@@ -32216,7 +32281,7 @@
       "retained_isin": "IE00B1FZSC47"
     },
     {
-      "conflict_id": "b23397b8dafc68bd6af9",
+      "conflict_id": "68a8449c67a4345162a6",
       "isin": "IE00B1FZSC47",
       "listing_key": "LSE::IDTP",
       "ticker": "IDTP",
@@ -32229,7 +32294,7 @@
       "retained_isin": "IE00B1FZSC47"
     },
     {
-      "conflict_id": "b23397b8dafc68bd6af9",
+      "conflict_id": "68a8449c67a4345162a6",
       "isin": "IE00B1FZSC47",
       "listing_key": "LSE::ITPS",
       "ticker": "ITPS",
@@ -32242,7 +32307,7 @@
       "retained_isin": "IE00B1FZSC47"
     },
     {
-      "conflict_id": "b23397b8dafc68bd6af9",
+      "conflict_id": "68a8449c67a4345162a6",
       "isin": "IE00B1FZSC47",
       "listing_key": "SIX::ITPS",
       "ticker": "ITPS",
@@ -32255,7 +32320,7 @@
       "retained_isin": "IE00B1FZSC47"
     },
     {
-      "conflict_id": "b23397b8dafc68bd6af9",
+      "conflict_id": "68a8449c67a4345162a6",
       "isin": "IE00B1FZSC47",
       "listing_key": "XETRA::IUST",
       "ticker": "IUST",
@@ -32268,7 +32333,20 @@
       "retained_isin": "IE00B1FZSC47"
     },
     {
-      "conflict_id": "8b39bc36a03f95e31b76",
+      "conflict_id": "4ce738b04f979fc5b44f",
+      "isin": "IE00B1TXK627",
+      "listing_key": "Borsa Italiana::IH2O",
+      "ticker": "IH2O",
+      "exchange": "Borsa Italiana",
+      "name": "iShares Global Water UCITS ETF USD (Dist) USD",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE00B1TXK627"
+    },
+    {
+      "conflict_id": "4ce738b04f979fc5b44f",
       "isin": "IE00B1TXK627",
       "listing_key": "FSX::IQQQ",
       "ticker": "IQQQ",
@@ -32281,7 +32359,7 @@
       "retained_isin": "IE00B1TXK627"
     },
     {
-      "conflict_id": "8b39bc36a03f95e31b76",
+      "conflict_id": "4ce738b04f979fc5b44f",
       "isin": "IE00B1TXK627",
       "listing_key": "LSE::DH2O",
       "ticker": "DH2O",
@@ -32294,7 +32372,7 @@
       "retained_isin": "IE00B1TXK627"
     },
     {
-      "conflict_id": "8b39bc36a03f95e31b76",
+      "conflict_id": "4ce738b04f979fc5b44f",
       "isin": "IE00B1TXK627",
       "listing_key": "LSE::IH2O",
       "ticker": "IH2O",
@@ -32307,7 +32385,7 @@
       "retained_isin": "IE00B1TXK627"
     },
     {
-      "conflict_id": "8b39bc36a03f95e31b76",
+      "conflict_id": "4ce738b04f979fc5b44f",
       "isin": "IE00B1TXK627",
       "listing_key": "SIX::IH2O",
       "ticker": "IH2O",
@@ -32320,7 +32398,7 @@
       "retained_isin": "IE00B1TXK627"
     },
     {
-      "conflict_id": "8b39bc36a03f95e31b76",
+      "conflict_id": "4ce738b04f979fc5b44f",
       "isin": "IE00B1TXK627",
       "listing_key": "XETRA::IQQQ",
       "ticker": "IQQQ",
@@ -32333,7 +32411,20 @@
       "retained_isin": "IE00B1TXK627"
     },
     {
-      "conflict_id": "5e7ced98476844b5b12d",
+      "conflict_id": "03cb9952faecadff7f82",
+      "isin": "IE00B1XNHC34",
+      "listing_key": "Borsa Italiana::INRG",
+      "ticker": "INRG",
+      "exchange": "Borsa Italiana",
+      "name": "iShares Global Clean Energy Transition UCITS ETF USD (Dist)",
+      "asset_type": "ETF",
+      "action": "kept_listing_keyed_identifier",
+      "reason": "One coherent identity family has decisive listing-keyed evidence.",
+      "evidence_status": "official_exact_listing_match",
+      "retained_isin": "IE00B1XNHC34"
+    },
+    {
+      "conflict_id": "03cb9952faecadff7f82",
       "isin": "IE00B1XNHC34",
       "listing_key": "LSE::INRG",
       "ticker": "INRG",
@@ -32346,7 +32437,7 @@
       "retained_isin": "IE00B1XNHC34"
     },
     {
-      "conflict_id": "5e7ced98476844b5b12d",
+      "conflict_id": "03cb9952faecadff7f82",
       "isin": "IE00B1XNHC34",
       "listing_key": "OTC::IMSIF",
       "ticker": "IMSIF",
@@ -32359,7 +32450,7 @@
       "retained_isin": "IE00B1XNHC34"
     },
     {
-      "conflict_id": "5e7ced98476844b5b12d",
+      "conflict_id": "03cb9952faecadff7f82",
       "isin": "IE00B1XNHC34",
       "listing_key": "SIX::INRG",
       "ticker": "INRG",
@@ -32372,7 +32463,7 @@
       "retained_isin": "IE00B1XNHC34"
     },
     {
-      "conflict_id": "5e7ced98476844b5b12d",
+      "conflict_id": "03cb9952faecadff7f82",
       "isin": "IE00B1XNHC34",
       "listing_key": "XETRA::IQQH",
       "ticker": "IQQH",
@@ -32476,7 +32567,7 @@
       "retained_isin": "IE00B3F81K65"
     },
     {
-      "conflict_id": "316fb0576a0ecb8008e7",
+      "conflict_id": "4e7a8b20ddf0ba6ec3ab",
       "isin": "IE00B3F81R35",
       "listing_key": "AMS::IEAC",
       "ticker": "IEAC",
@@ -32489,7 +32580,20 @@
       "retained_isin": "IE00B3F81R35"
     },
     {
-      "conflict_id": "316fb0576a0ecb8008e7",
+      "conflict_id": "4e7a8b20ddf0ba6ec3ab",
+      "isin": "IE00B3F81R35",
+      "listing_key": "Borsa Italiana::IEAC",
+      "ticker": "IEAC",
+      "exchange": "Borsa Italiana",
+      "name": "iShares Core € Corp Bond UCITS ETF EUR (Dist)",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE00B3F81R35"
+    },
+    {
+      "conflict_id": "4e7a8b20ddf0ba6ec3ab",
       "isin": "IE00B3F81R35",
       "listing_key": "FSX::EUN5",
       "ticker": "EUN5",
@@ -32502,7 +32606,7 @@
       "retained_isin": "IE00B3F81R35"
     },
     {
-      "conflict_id": "316fb0576a0ecb8008e7",
+      "conflict_id": "4e7a8b20ddf0ba6ec3ab",
       "isin": "IE00B3F81R35",
       "listing_key": "LSE::IEAC",
       "ticker": "IEAC",
@@ -32515,7 +32619,7 @@
       "retained_isin": "IE00B3F81R35"
     },
     {
-      "conflict_id": "316fb0576a0ecb8008e7",
+      "conflict_id": "4e7a8b20ddf0ba6ec3ab",
       "isin": "IE00B3F81R35",
       "listing_key": "LSE::IEBC",
       "ticker": "IEBC",
@@ -32528,7 +32632,7 @@
       "retained_isin": "IE00B3F81R35"
     },
     {
-      "conflict_id": "316fb0576a0ecb8008e7",
+      "conflict_id": "4e7a8b20ddf0ba6ec3ab",
       "isin": "IE00B3F81R35",
       "listing_key": "SIX::IEAC",
       "ticker": "IEAC",
@@ -32541,7 +32645,7 @@
       "retained_isin": "IE00B3F81R35"
     },
     {
-      "conflict_id": "316fb0576a0ecb8008e7",
+      "conflict_id": "4e7a8b20ddf0ba6ec3ab",
       "isin": "IE00B3F81R35",
       "listing_key": "XETRA::EUN5",
       "ticker": "EUN5",
@@ -32632,7 +32736,7 @@
       "retained_isin": "IE00B3WJKG14"
     },
     {
-      "conflict_id": "cc9966f4cf6d931f8c13",
+      "conflict_id": "a853589b7e49dbab4ecc",
       "isin": "IE00B3XXRP09",
       "listing_key": "AMS::VUSA",
       "ticker": "VUSA",
@@ -32645,7 +32749,20 @@
       "retained_isin": "IE00B3XXRP09"
     },
     {
-      "conflict_id": "cc9966f4cf6d931f8c13",
+      "conflict_id": "a853589b7e49dbab4ecc",
+      "isin": "IE00B3XXRP09",
+      "listing_key": "Borsa Italiana::VUSA",
+      "ticker": "VUSA",
+      "exchange": "Borsa Italiana",
+      "name": "Vanguard S&P 500 UCITS ETF (USD) Distributing",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE00B3XXRP09"
+    },
+    {
+      "conflict_id": "a853589b7e49dbab4ecc",
       "isin": "IE00B3XXRP09",
       "listing_key": "LSE::VUSA",
       "ticker": "VUSA",
@@ -32658,7 +32775,7 @@
       "retained_isin": "IE00B3XXRP09"
     },
     {
-      "conflict_id": "cc9966f4cf6d931f8c13",
+      "conflict_id": "a853589b7e49dbab4ecc",
       "isin": "IE00B3XXRP09",
       "listing_key": "LSE::VUSD",
       "ticker": "VUSD",
@@ -32671,7 +32788,7 @@
       "retained_isin": "IE00B3XXRP09"
     },
     {
-      "conflict_id": "cc9966f4cf6d931f8c13",
+      "conflict_id": "a853589b7e49dbab4ecc",
       "isin": "IE00B3XXRP09",
       "listing_key": "SIX::VUSA",
       "ticker": "VUSA",
@@ -32684,7 +32801,7 @@
       "retained_isin": "IE00B3XXRP09"
     },
     {
-      "conflict_id": "cc9966f4cf6d931f8c13",
+      "conflict_id": "a853589b7e49dbab4ecc",
       "isin": "IE00B3XXRP09",
       "listing_key": "XETRA::VUSA",
       "ticker": "VUSA",
@@ -32697,7 +32814,7 @@
       "retained_isin": "IE00B3XXRP09"
     },
     {
-      "conflict_id": "0657d2b60a20c8db9cea",
+      "conflict_id": "6755ff6d6c597d307b39",
       "isin": "IE00B3YCGJ38",
       "listing_key": "AMS::SPXS",
       "ticker": "SPXS",
@@ -32710,7 +32827,20 @@
       "retained_isin": "IE00B3YCGJ38"
     },
     {
-      "conflict_id": "0657d2b60a20c8db9cea",
+      "conflict_id": "6755ff6d6c597d307b39",
+      "isin": "IE00B3YCGJ38",
+      "listing_key": "Borsa Italiana::SPXS",
+      "ticker": "SPXS",
+      "exchange": "Borsa Italiana",
+      "name": "Invesco S&P 500 UCITS ETF",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE00B3YCGJ38"
+    },
+    {
+      "conflict_id": "6755ff6d6c597d307b39",
       "isin": "IE00B3YCGJ38",
       "listing_key": "FSX::P500",
       "ticker": "P500",
@@ -32723,7 +32853,7 @@
       "retained_isin": "IE00B3YCGJ38"
     },
     {
-      "conflict_id": "0657d2b60a20c8db9cea",
+      "conflict_id": "6755ff6d6c597d307b39",
       "isin": "IE00B3YCGJ38",
       "listing_key": "LSE::SPXP",
       "ticker": "SPXP",
@@ -32736,7 +32866,7 @@
       "retained_isin": "IE00B3YCGJ38"
     },
     {
-      "conflict_id": "0657d2b60a20c8db9cea",
+      "conflict_id": "6755ff6d6c597d307b39",
       "isin": "IE00B3YCGJ38",
       "listing_key": "LSE::SPXS",
       "ticker": "SPXS",
@@ -32749,7 +32879,7 @@
       "retained_isin": "IE00B3YCGJ38"
     },
     {
-      "conflict_id": "0657d2b60a20c8db9cea",
+      "conflict_id": "6755ff6d6c597d307b39",
       "isin": "IE00B3YCGJ38",
       "listing_key": "OTC::INVMF",
       "ticker": "INVMF",
@@ -32762,7 +32892,7 @@
       "retained_isin": "IE00B3YCGJ38"
     },
     {
-      "conflict_id": "0657d2b60a20c8db9cea",
+      "conflict_id": "6755ff6d6c597d307b39",
       "isin": "IE00B3YCGJ38",
       "listing_key": "SIX::SPXS",
       "ticker": "SPXS",
@@ -32775,7 +32905,7 @@
       "retained_isin": "IE00B3YCGJ38"
     },
     {
-      "conflict_id": "0657d2b60a20c8db9cea",
+      "conflict_id": "6755ff6d6c597d307b39",
       "isin": "IE00B3YCGJ38",
       "listing_key": "TASE::IN-FF1",
       "ticker": "IN-FF1",
@@ -32788,7 +32918,7 @@
       "retained_isin": "IE00B3YCGJ38"
     },
     {
-      "conflict_id": "0657d2b60a20c8db9cea",
+      "conflict_id": "6755ff6d6c597d307b39",
       "isin": "IE00B3YCGJ38",
       "listing_key": "XETRA::P500",
       "ticker": "P500",
@@ -32853,7 +32983,20 @@
       "retained_isin": "IE00B3YLTY66"
     },
     {
-      "conflict_id": "d2680f27497ca0325db7",
+      "conflict_id": "043124a7a82efda6ec2b",
+      "isin": "IE00B44Z5B48",
+      "listing_key": "Borsa Italiana::ACWE",
+      "ticker": "ACWE",
+      "exchange": "Borsa Italiana",
+      "name": "State Street SPDR MSCI All Country World UCITS ETF (Acc)",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE00B44Z5B48"
+    },
+    {
+      "conflict_id": "043124a7a82efda6ec2b",
       "isin": "IE00B44Z5B48",
       "listing_key": "Euronext::ACWE",
       "ticker": "ACWE",
@@ -32866,7 +33009,7 @@
       "retained_isin": "IE00B44Z5B48"
     },
     {
-      "conflict_id": "d2680f27497ca0325db7",
+      "conflict_id": "043124a7a82efda6ec2b",
       "isin": "IE00B44Z5B48",
       "listing_key": "LSE::ACWD",
       "ticker": "ACWD",
@@ -32879,7 +33022,7 @@
       "retained_isin": "IE00B44Z5B48"
     },
     {
-      "conflict_id": "d2680f27497ca0325db7",
+      "conflict_id": "043124a7a82efda6ec2b",
       "isin": "IE00B44Z5B48",
       "listing_key": "XETRA::SPYY",
       "ticker": "SPYY",
@@ -32983,7 +33126,7 @@
       "retained_isin": "IE00B4Q5ZN47"
     },
     {
-      "conflict_id": "424c6a70114733762a0e",
+      "conflict_id": "76941a71b2781a482e6a",
       "isin": "IE00B4WXJJ64",
       "listing_key": "AMS::IEGA",
       "ticker": "IEGA",
@@ -32996,7 +33139,20 @@
       "retained_isin": "IE00B4WXJJ64"
     },
     {
-      "conflict_id": "424c6a70114733762a0e",
+      "conflict_id": "76941a71b2781a482e6a",
+      "isin": "IE00B4WXJJ64",
+      "listing_key": "Borsa Italiana::SEGA",
+      "ticker": "SEGA",
+      "exchange": "Borsa Italiana",
+      "name": "iShares Core € Govt Bond UCITS ETF EUR (Dist)",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE00B4WXJJ64"
+    },
+    {
+      "conflict_id": "76941a71b2781a482e6a",
       "isin": "IE00B4WXJJ64",
       "listing_key": "FSX::EUNH",
       "ticker": "EUNH",
@@ -33009,7 +33165,7 @@
       "retained_isin": "IE00B4WXJJ64"
     },
     {
-      "conflict_id": "424c6a70114733762a0e",
+      "conflict_id": "76941a71b2781a482e6a",
       "isin": "IE00B4WXJJ64",
       "listing_key": "LSE::SEGA",
       "ticker": "SEGA",
@@ -33022,7 +33178,7 @@
       "retained_isin": "IE00B4WXJJ64"
     },
     {
-      "conflict_id": "424c6a70114733762a0e",
+      "conflict_id": "76941a71b2781a482e6a",
       "isin": "IE00B4WXJJ64",
       "listing_key": "XETRA::EUNH",
       "ticker": "EUNH",
@@ -33243,7 +33399,7 @@
       "retained_isin": "IE00B652H904"
     },
     {
-      "conflict_id": "ce584bcad64efff06f96",
+      "conflict_id": "3cfeb6868f2caca42471",
       "isin": "IE00B6R52143",
       "listing_key": "AMS::ISAE",
       "ticker": "ISAE",
@@ -33256,7 +33412,20 @@
       "retained_isin": "IE00B6R52143"
     },
     {
-      "conflict_id": "ce584bcad64efff06f96",
+      "conflict_id": "3cfeb6868f2caca42471",
+      "isin": "IE00B6R52143",
+      "listing_key": "Borsa Italiana::ISAG",
+      "ticker": "ISAG",
+      "exchange": "Borsa Italiana",
+      "name": "iShares Agribusiness UCITS ETF USD (Acc) EUR",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE00B6R52143"
+    },
+    {
+      "conflict_id": "3cfeb6868f2caca42471",
       "isin": "IE00B6R52143",
       "listing_key": "LSE::ISAG",
       "ticker": "ISAG",
@@ -33269,7 +33438,7 @@
       "retained_isin": "IE00B6R52143"
     },
     {
-      "conflict_id": "ce584bcad64efff06f96",
+      "conflict_id": "3cfeb6868f2caca42471",
       "isin": "IE00B6R52143",
       "listing_key": "LSE::SPAG",
       "ticker": "SPAG",
@@ -33282,7 +33451,20 @@
       "retained_isin": "IE00B6R52143"
     },
     {
-      "conflict_id": "f8835fc3aeec1a53aee5",
+      "conflict_id": "6abd1f3f0b6b2c49d44c",
+      "isin": "IE00B7J7TB45",
+      "listing_key": "Borsa Italiana::CORP",
+      "ticker": "CORP",
+      "exchange": "Borsa Italiana",
+      "name": "iShares Global Corp Bond UCITS ETF USD (Dist)",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE00B7J7TB45"
+    },
+    {
+      "conflict_id": "6abd1f3f0b6b2c49d44c",
       "isin": "IE00B7J7TB45",
       "listing_key": "LSE::CORP",
       "ticker": "CORP",
@@ -33295,7 +33477,7 @@
       "retained_isin": "IE00B7J7TB45"
     },
     {
-      "conflict_id": "f8835fc3aeec1a53aee5",
+      "conflict_id": "6abd1f3f0b6b2c49d44c",
       "isin": "IE00B7J7TB45",
       "listing_key": "LSE::CRPS",
       "ticker": "CRPS",
@@ -33308,7 +33490,7 @@
       "retained_isin": "IE00B7J7TB45"
     },
     {
-      "conflict_id": "f8835fc3aeec1a53aee5",
+      "conflict_id": "6abd1f3f0b6b2c49d44c",
       "isin": "IE00B7J7TB45",
       "listing_key": "SIX::CORP",
       "ticker": "CORP",
@@ -33321,7 +33503,7 @@
       "retained_isin": "IE00B7J7TB45"
     },
     {
-      "conflict_id": "f8835fc3aeec1a53aee5",
+      "conflict_id": "6abd1f3f0b6b2c49d44c",
       "isin": "IE00B7J7TB45",
       "listing_key": "XETRA::IS0X",
       "ticker": "IS0X",
@@ -33789,7 +33971,20 @@
       "retained_isin": "IE00BF4G7076"
     },
     {
-      "conflict_id": "0843f198dec427353998",
+      "conflict_id": "d31620cadf61ed370628",
+      "isin": "IE00BFM6TB42",
+      "listing_key": "Borsa Italiana::CRPA",
+      "ticker": "CRPA",
+      "exchange": "Borsa Italiana",
+      "name": "iShares Global Corp Bond UCITS ETF USD (Acc)",
+      "asset_type": "ETF",
+      "action": "kept_listing_keyed_identifier",
+      "reason": "One coherent identity family has decisive listing-keyed evidence.",
+      "evidence_status": "official_exact_listing_match",
+      "retained_isin": "IE00BFM6TB42"
+    },
+    {
+      "conflict_id": "d31620cadf61ed370628",
       "isin": "IE00BFM6TB42",
       "listing_key": "LSE::CRPA",
       "ticker": "CRPA",
@@ -33802,7 +33997,7 @@
       "retained_isin": "IE00BFM6TB42"
     },
     {
-      "conflict_id": "0843f198dec427353998",
+      "conflict_id": "d31620cadf61ed370628",
       "isin": "IE00BFM6TB42",
       "listing_key": "OTC::ISCRF",
       "ticker": "ISCRF",
@@ -33815,7 +34010,7 @@
       "retained_isin": "IE00BFM6TB42"
     },
     {
-      "conflict_id": "91aa72b9f2018489606e",
+      "conflict_id": "4141472992722162dea3",
       "isin": "IE00BFMXXD54",
       "listing_key": "BMV::VUAAN",
       "ticker": "VUAAN",
@@ -33828,7 +34023,20 @@
       "retained_isin": "IE00BFMXXD54"
     },
     {
-      "conflict_id": "91aa72b9f2018489606e",
+      "conflict_id": "4141472992722162dea3",
+      "isin": "IE00BFMXXD54",
+      "listing_key": "Borsa Italiana::VUAA",
+      "ticker": "VUAA",
+      "exchange": "Borsa Italiana",
+      "name": "Vanguard S&P 500 UCITS ETF (USD) Accumulating",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE00BFMXXD54"
+    },
+    {
+      "conflict_id": "4141472992722162dea3",
       "isin": "IE00BFMXXD54",
       "listing_key": "LSE::VUAA",
       "ticker": "VUAA",
@@ -33841,7 +34049,7 @@
       "retained_isin": "IE00BFMXXD54"
     },
     {
-      "conflict_id": "91aa72b9f2018489606e",
+      "conflict_id": "4141472992722162dea3",
       "isin": "IE00BFMXXD54",
       "listing_key": "LSE::VUAG",
       "ticker": "VUAG",
@@ -33854,7 +34062,7 @@
       "retained_isin": "IE00BFMXXD54"
     },
     {
-      "conflict_id": "91aa72b9f2018489606e",
+      "conflict_id": "4141472992722162dea3",
       "isin": "IE00BFMXXD54",
       "listing_key": "OTC::VGFPF",
       "ticker": "VGFPF",
@@ -33867,7 +34075,7 @@
       "retained_isin": "IE00BFMXXD54"
     },
     {
-      "conflict_id": "91aa72b9f2018489606e",
+      "conflict_id": "4141472992722162dea3",
       "isin": "IE00BFMXXD54",
       "listing_key": "OTC::VNGDF",
       "ticker": "VNGDF",
@@ -33880,7 +34088,7 @@
       "retained_isin": "IE00BFMXXD54"
     },
     {
-      "conflict_id": "91aa72b9f2018489606e",
+      "conflict_id": "4141472992722162dea3",
       "isin": "IE00BFMXXD54",
       "listing_key": "XETRA::VUAA",
       "ticker": "VUAA",
@@ -33919,7 +34127,7 @@
       "retained_isin": "IE00BG482169"
     },
     {
-      "conflict_id": "c2d756674c7bf6921a02",
+      "conflict_id": "6b2086d697350f0076a3",
       "isin": "IE00BGL86Z12",
       "listing_key": "AMS::ECAR",
       "ticker": "ECAR",
@@ -33932,7 +34140,20 @@
       "retained_isin": "IE00BGL86Z12"
     },
     {
-      "conflict_id": "c2d756674c7bf6921a02",
+      "conflict_id": "6b2086d697350f0076a3",
+      "isin": "IE00BGL86Z12",
+      "listing_key": "Borsa Italiana::ECAR",
+      "ticker": "ECAR",
+      "exchange": "Borsa Italiana",
+      "name": "iShares Electric Vehicles and Driving Technology UCITS ETF USD (Acc) EUR",
+      "asset_type": "ETF",
+      "action": "kept_listing_keyed_identifier",
+      "reason": "One coherent identity family has decisive listing-keyed evidence.",
+      "evidence_status": "official_exact_listing_match",
+      "retained_isin": "IE00BGL86Z12"
+    },
+    {
+      "conflict_id": "6b2086d697350f0076a3",
       "isin": "IE00BGL86Z12",
       "listing_key": "LSE::ECAR",
       "ticker": "ECAR",
@@ -33945,7 +34166,7 @@
       "retained_isin": "IE00BGL86Z12"
     },
     {
-      "conflict_id": "c2d756674c7bf6921a02",
+      "conflict_id": "6b2086d697350f0076a3",
       "isin": "IE00BGL86Z12",
       "listing_key": "LSE::GCAR",
       "ticker": "GCAR",
@@ -33958,7 +34179,7 @@
       "retained_isin": "IE00BGL86Z12"
     },
     {
-      "conflict_id": "c2d756674c7bf6921a02",
+      "conflict_id": "6b2086d697350f0076a3",
       "isin": "IE00BGL86Z12",
       "listing_key": "OTC::ISELF",
       "ticker": "ISELF",
@@ -33971,7 +34192,7 @@
       "retained_isin": "IE00BGL86Z12"
     },
     {
-      "conflict_id": "c2d756674c7bf6921a02",
+      "conflict_id": "6b2086d697350f0076a3",
       "isin": "IE00BGL86Z12",
       "listing_key": "SIX::ECAR",
       "ticker": "ECAR",
@@ -33984,7 +34205,7 @@
       "retained_isin": "IE00BGL86Z12"
     },
     {
-      "conflict_id": "c2d756674c7bf6921a02",
+      "conflict_id": "6b2086d697350f0076a3",
       "isin": "IE00BGL86Z12",
       "listing_key": "XETRA::IEVD",
       "ticker": "IEVD",
@@ -34036,7 +34257,20 @@
       "retained_isin": "IE00BHXMHK04"
     },
     {
-      "conflict_id": "efcbe0a52e01e1ca61c2",
+      "conflict_id": "1040b1276edfb6602c0b",
+      "isin": "IE00BJ0KDQ92",
+      "listing_key": "Borsa Italiana::XDWD",
+      "ticker": "XDWD",
+      "exchange": "Borsa Italiana",
+      "name": "Xtrackers MSCI World UCITS ETF 1C",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE00BJ0KDQ92"
+    },
+    {
+      "conflict_id": "1040b1276edfb6602c0b",
       "isin": "IE00BJ0KDQ92",
       "listing_key": "FSX::XDWD",
       "ticker": "XDWD",
@@ -34049,7 +34283,7 @@
       "retained_isin": "IE00BJ0KDQ92"
     },
     {
-      "conflict_id": "efcbe0a52e01e1ca61c2",
+      "conflict_id": "1040b1276edfb6602c0b",
       "isin": "IE00BJ0KDQ92",
       "listing_key": "LSE::XDWD",
       "ticker": "XDWD",
@@ -34062,7 +34296,7 @@
       "retained_isin": "IE00BJ0KDQ92"
     },
     {
-      "conflict_id": "efcbe0a52e01e1ca61c2",
+      "conflict_id": "1040b1276edfb6602c0b",
       "isin": "IE00BJ0KDQ92",
       "listing_key": "LSE::XWLD",
       "ticker": "XWLD",
@@ -34075,7 +34309,7 @@
       "retained_isin": "IE00BJ0KDQ92"
     },
     {
-      "conflict_id": "efcbe0a52e01e1ca61c2",
+      "conflict_id": "1040b1276edfb6602c0b",
       "isin": "IE00BJ0KDQ92",
       "listing_key": "SGX::XWR",
       "ticker": "XWR",
@@ -34088,7 +34322,7 @@
       "retained_isin": "IE00BJ0KDQ92"
     },
     {
-      "conflict_id": "efcbe0a52e01e1ca61c2",
+      "conflict_id": "1040b1276edfb6602c0b",
       "isin": "IE00BJ0KDQ92",
       "listing_key": "XETRA::XDWD",
       "ticker": "XDWD",
@@ -34348,7 +34582,7 @@
       "retained_isin": "IE00BKVD2N49"
     },
     {
-      "conflict_id": "70c161f8f082ffe57aca",
+      "conflict_id": "abdbd976bddaeb01dd9d",
       "isin": "IE00BKX55T58",
       "listing_key": "AMS::VEVE",
       "ticker": "VEVE",
@@ -34361,7 +34595,20 @@
       "retained_isin": "IE00BKX55T58"
     },
     {
-      "conflict_id": "70c161f8f082ffe57aca",
+      "conflict_id": "abdbd976bddaeb01dd9d",
+      "isin": "IE00BKX55T58",
+      "listing_key": "Borsa Italiana::VEVE",
+      "ticker": "VEVE",
+      "exchange": "Borsa Italiana",
+      "name": "Vanguard FTSE Developed World UCITS ETF USD Distributing",
+      "asset_type": "ETF",
+      "action": "kept_listing_keyed_identifier",
+      "reason": "One coherent identity family has decisive listing-keyed evidence.",
+      "evidence_status": "official_exact_listing_match",
+      "retained_isin": "IE00BKX55T58"
+    },
+    {
+      "conflict_id": "abdbd976bddaeb01dd9d",
       "isin": "IE00BKX55T58",
       "listing_key": "LSE::VDEV",
       "ticker": "VDEV",
@@ -34374,7 +34621,7 @@
       "retained_isin": "IE00BKX55T58"
     },
     {
-      "conflict_id": "70c161f8f082ffe57aca",
+      "conflict_id": "abdbd976bddaeb01dd9d",
       "isin": "IE00BKX55T58",
       "listing_key": "LSE::VEVE",
       "ticker": "VEVE",
@@ -34387,7 +34634,7 @@
       "retained_isin": "IE00BKX55T58"
     },
     {
-      "conflict_id": "70c161f8f082ffe57aca",
+      "conflict_id": "abdbd976bddaeb01dd9d",
       "isin": "IE00BKX55T58",
       "listing_key": "OTC::VFUUF",
       "ticker": "VFUUF",
@@ -34400,7 +34647,7 @@
       "retained_isin": "IE00BKX55T58"
     },
     {
-      "conflict_id": "70c161f8f082ffe57aca",
+      "conflict_id": "abdbd976bddaeb01dd9d",
       "isin": "IE00BKX55T58",
       "listing_key": "OTC::VGWEF",
       "ticker": "VGWEF",
@@ -34413,7 +34660,7 @@
       "retained_isin": "IE00BKX55T58"
     },
     {
-      "conflict_id": "70c161f8f082ffe57aca",
+      "conflict_id": "abdbd976bddaeb01dd9d",
       "isin": "IE00BKX55T58",
       "listing_key": "SIX::VEVE",
       "ticker": "VEVE",
@@ -34426,7 +34673,7 @@
       "retained_isin": "IE00BKX55T58"
     },
     {
-      "conflict_id": "70c161f8f082ffe57aca",
+      "conflict_id": "abdbd976bddaeb01dd9d",
       "isin": "IE00BKX55T58",
       "listing_key": "XETRA::VGVE",
       "ticker": "VGVE",
