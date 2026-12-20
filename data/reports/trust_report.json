@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-20T12:39:50Z",
+    "generated_at": "2026-12-20T12:51:16Z",
     "source_files": {
       "listings_csv": "data/listings.csv",
       "instrument_scopes_csv": "data/instrument_scopes.csv",
@@ -27,36 +27,37 @@
   ],
   "universe": {
     "name": "instrument_scope=core",
-    "rows": 64392,
-    "joined_listings": 64392,
-    "scope_rows": 64392
+    "rows": 64518,
+    "joined_listings": 64518,
+    "scope_rows": 64518
   },
   "completeness": {
     "isin": {
-      "n": 64392,
-      "filled": 63676,
-      "missing": 716,
-      "pct": 98.89,
-      "fills_needed_for_99": 73,
+      "n": 64518,
+      "filled": 63678,
+      "missing": 840,
+      "pct": 98.7,
+      "fills_needed_for_99": 195,
       "pass": false
     },
     "country": {
-      "n": 64392,
-      "filled": 64350,
+      "n": 64518,
+      "filled": 64476,
       "missing": 42,
       "pct": 99.93,
       "fills_needed_for_99": 0,
       "pass": true
     },
     "taxonomy": {
-      "n": 64392,
-      "filled": 63641,
+      "n": 64518,
+      "filled": 63767,
       "missing": 751,
-      "pct": 98.83,
-      "fills_needed_for_99": 108,
+      "pct": 98.84,
+      "fills_needed_for_99": 106,
       "pass": false
     },
     "missing_isin_by_exchange": {
+      "NEO": 149,
       "NYSE ARCA": 127,
       "NASDAQ": 105,
       "BATS": 102,
@@ -64,7 +65,6 @@
       "TSX": 76,
       "TSXV": 50,
       "SSE": 27,
-      "NEO": 25,
       "NYSE": 23,
       "SSE_CL": 19,
       "B3": 12,
@@ -104,8 +104,8 @@
     "quarantine_kept": 539
   },
   "entry_quality_status": {
-    "pass": 60613,
-    "source_gap": 3730,
+    "pass": 60616,
+    "source_gap": 3853,
     "warn": 37,
     "notice": 12
   },
@@ -137,11 +137,11 @@
       "name": "core_isin_coverage_99",
       "status": "fail",
       "details": {
-        "n": 64392,
-        "filled": 63676,
-        "missing": 716,
-        "pct": 98.89,
-        "fills_needed_for_99": 73,
+        "n": 64518,
+        "filled": 63678,
+        "missing": 840,
+        "pct": 98.7,
+        "fills_needed_for_99": 195,
         "pass": false
       }
     },
@@ -149,11 +149,11 @@
       "name": "core_taxonomy_coverage_99",
       "status": "fail",
       "details": {
-        "n": 64392,
-        "filled": 63641,
+        "n": 64518,
+        "filled": 63767,
         "missing": 751,
-        "pct": 98.83,
-        "fills_needed_for_99": 108,
+        "pct": 98.84,
+        "fills_needed_for_99": 106,
         "pass": false
       }
     },
@@ -161,8 +161,8 @@
       "name": "core_country_coverage_99",
       "status": "pass",
       "details": {
-        "n": 64392,
-        "filled": 64350,
+        "n": 64518,
+        "filled": 64476,
         "missing": 42,
         "pct": 99.93,
         "fills_needed_for_99": 0,
@@ -193,7 +193,7 @@
       "status": "fail",
       "details": {
         "status": "blocked_wrong_denominator",
-        "collision_adjusted_recall_pct": 79.48,
+        "collision_adjusted_recall_pct": 79.59,
         "reason": "Official recall still uses all-tradable directories, not common-stock+ETF."
       }
     },
