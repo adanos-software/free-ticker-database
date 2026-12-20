@@ -12,7 +12,7 @@
     "removed_rows": 0,
     "evidenced_removed_rows": 0,
     "unevidenced_removed_rows": 0,
-    "critical_field_changes": 0,
+    "critical_field_changes": 20,
     "unevidenced_critical_field_changes": 0,
     "before_duplicate_listing_keys": 0,
     "after_duplicate_listing_keys": 0,
@@ -23,7 +23,128 @@
   "unevidenced_removed_listing_keys": [],
   "evidenced_removed_listing_keys": [],
   "unevidenced_critical_field_changes": [],
-  "critical_field_changes": [],
+  "critical_field_changes": [
+    {
+      "listing_key": "ASX::FME",
+      "field_name": "stock_sector",
+      "old_value": "Energy",
+      "new_value": "Materials"
+    },
+    {
+      "listing_key": "FSX::11V",
+      "field_name": "stock_sector",
+      "old_value": "Information Technology",
+      "new_value": "Communication Services"
+    },
+    {
+      "listing_key": "HKEX::00712",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
+      "new_value": "Information Technology"
+    },
+    {
+      "listing_key": "HKEX::08196",
+      "field_name": "stock_sector",
+      "old_value": "Utilities",
+      "new_value": "Industrials"
+    },
+    {
+      "listing_key": "KOSDAQ::079370",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
+      "new_value": "Information Technology"
+    },
+    {
+      "listing_key": "KOSDAQ::191410",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
+      "new_value": "Information Technology"
+    },
+    {
+      "listing_key": "LSE::TEK",
+      "field_name": "stock_sector",
+      "old_value": "Information Technology",
+      "new_value": "Financials"
+    },
+    {
+      "listing_key": "LSE::TGP",
+      "field_name": "stock_sector",
+      "old_value": "Energy",
+      "new_value": "Industrials"
+    },
+    {
+      "listing_key": "NASDAQ::FLD",
+      "field_name": "isin",
+      "old_value": "",
+      "new_value": "US29103K1007"
+    },
+    {
+      "listing_key": "NASDAQ::SXTP",
+      "field_name": "isin",
+      "old_value": "US83006G5009",
+      "new_value": "US83006G6098"
+    },
+    {
+      "listing_key": "SZSE::000682",
+      "field_name": "stock_sector",
+      "old_value": "Information Technology",
+      "new_value": "Industrials"
+    },
+    {
+      "listing_key": "SZSE::000700",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
+      "new_value": "Consumer Discretionary"
+    },
+    {
+      "listing_key": "TSE::9227",
+      "field_name": "name",
+      "old_value": "Microwave Chemical Co.,Ltd.",
+      "new_value": "MWCC Inc."
+    },
+    {
+      "listing_key": "TSE::9227",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
+      "new_value": "Materials"
+    },
+    {
+      "listing_key": "TSXV::GAR-H",
+      "field_name": "isin",
+      "old_value": "CA39260W2013",
+      "new_value": "CA39260W3003"
+    },
+    {
+      "listing_key": "TSXV::NTLX",
+      "field_name": "isin",
+      "old_value": "CA64136J1012",
+      "new_value": "CA64136J2002"
+    },
+    {
+      "listing_key": "XETRA::CH1A",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Industrials"
+    },
+    {
+      "listing_key": "XETRA::LM0F",
+      "field_name": "stock_sector",
+      "old_value": "Information Technology",
+      "new_value": "Communication Services"
+    },
+    {
+      "listing_key": "XETRA::SAYN",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Information Technology"
+    },
+    {
+      "listing_key": "XSTU::NPS",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Materials"
+    }
+  ],
   "generated_official_change_evidence": [],
   "generated_reviewed_transition_evidence": [],
   "venue_findings": [
