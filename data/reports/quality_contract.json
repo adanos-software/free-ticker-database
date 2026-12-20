@@ -4,9 +4,9 @@
   "merge_status": "pass",
   "stable_status": "fail",
   "complete_status": "fail",
-  "dataset_sha256": "d2eabc1afea9a0f4540bd53230c4cc6c11df1a0336be2dc025ed3316544b2fdd",
+  "dataset_sha256": "a301a0f8dab05b6fc93a6c0e93409572e60f90d43faf38e57c9e8f00f6a6f237",
   "source_manifest_sha256": "b7d6982094a0f74f09e405315f28a78adb24a71e59491cc18ba6ced8d9c81fda",
-  "git_commit": "f099e7b900ca1a7bced4863f25327992164700db",
+  "git_commit": "1c6244308e5b7ce5b6e3a0da2eee5740f0b8ec08",
   "summary": {
     "checks": 20,
     "merge_failures": 0,
@@ -21,9 +21,9 @@
       "status": "pass",
       "details": {
         "summary": {
-          "ticker_rows": 66240,
+          "ticker_rows": 66236,
           "listing_rows": 99574,
-          "adanos_reference_rows": 66240,
+          "adanos_reference_rows": 66236,
           "entry_quality_rows": 99574,
           "error_gates": 88,
           "failed_error_gates": 0,
@@ -48,15 +48,15 @@
         "error": "",
         "counts": {
           "sources": 147,
-          "source_observations": 193977,
+          "source_observations": 193978,
           "venues": 87,
-          "issuers": 76111,
-          "instruments": 76111,
+          "issuers": 76107,
+          "instruments": 76107,
           "listings": 99581,
-          "identifier_assertions": 168520,
-          "field_assertions": 228143,
-          "provenance_gaps": 297448,
-          "listing_events": 99694,
+          "identifier_assertions": 168705,
+          "field_assertions": 228139,
+          "provenance_gaps": 297638,
+          "listing_events": 99695,
           "coverage_contracts": 136
         }
       }
@@ -523,7 +523,7 @@
       "scope": "stable",
       "status": "fail",
       "details": {
-        "gap_rows": 297448
+        "gap_rows": 297638
       }
     },
     {
@@ -540,7 +540,7 @@
       "scope": "complete",
       "status": "fail",
       "details": {
-        "missing_rows": 1722
+        "missing_rows": 1533
       }
     },
     {
@@ -548,7 +548,7 @@
       "scope": "complete",
       "status": "fail",
       "details": {
-        "missing_rows": 72
+        "missing_rows": 71
       }
     },
     {
