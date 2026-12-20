@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-20T14:32:39Z",
+  "generated_at": "2026-12-20T14:44:04Z",
   "policy": "canonical names are changed only by active official evidence matching listing_key, asset_type and the current valid ISIN",
-  "reconciled_rows": 1953,
+  "reconciled_rows": 1955,
   "applied_rows": 0,
-  "proposed_rows": 1953,
+  "proposed_rows": 1955,
   "csv": "data/reports/official_name_reconciliation.csv",
   "rows": [
     {
@@ -20017,6 +20017,21 @@
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
+      "listing_key": "LSE::GEDV",
+      "action": "proposed",
+      "ticker": "GEDV",
+      "exchange": "LSE",
+      "asset_type": "ETF",
+      "isin": "IE00BYTH5S21",
+      "old_name": "SPDR® S&P® Global Dividend Aristocrats ESG UCITS ETF",
+      "new_name": "SSGA SPDR ETFS EUROPE I PLC SS SPDR S&P GLOBAL DIV ARIST SCREEN DIST",
+      "source_key": "lse_price_explorer",
+      "reference_scope": "exchange_directory",
+      "source_url": "https://www.londonstockexchange.com/live-markets/market-data-dashboard/price-explorer",
+      "observation_id": "f27c227fc7bffcb2ee2a80e5",
+      "evidence_status": "active_official_exact_listing_isin_name"
+    },
+    {
       "listing_key": "LSE::GGRA",
       "action": "proposed",
       "ticker": "GGRA",
@@ -22519,6 +22534,21 @@
       "reference_scope": "exchange_directory",
       "source_url": "https://www.londonstockexchange.com/live-markets/market-data-dashboard/price-explorer",
       "observation_id": "ccdf0199067748bfad82030b",
+      "evidence_status": "active_official_exact_listing_isin_name"
+    },
+    {
+      "listing_key": "LSE::UEDV",
+      "action": "proposed",
+      "ticker": "UEDV",
+      "exchange": "LSE",
+      "asset_type": "ETF",
+      "isin": "IE00BYTH5R14",
+      "old_name": "SPDR® S&P® U.S. Dividend Aristocrats ESG UCITS ETF",
+      "new_name": "SSGA SPDR ETFS EUROPE I PLC SS SPDR S&P US DIV ARIST SCREENED DIST",
+      "source_key": "lse_price_explorer",
+      "reference_scope": "exchange_directory",
+      "source_url": "https://www.londonstockexchange.com/live-markets/market-data-dashboard/price-explorer",
+      "observation_id": "3e27fec4f03a064e015449f0",
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
