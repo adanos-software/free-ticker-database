@@ -1,6 +1,6 @@
 # Entry Quality Report
 
-Generated at: `2026-12-20T12:26:11Z`
+Generated at: `2026-12-20T13:19:51Z`
 
 ## Status Counts
 
@@ -8,14 +8,14 @@ Generated at: `2026-12-20T12:26:11Z`
 |---|---:|
 | notice | 14 |
 | pass | 87,617 |
-| source_gap | 11,181 |
+| source_gap | 11,153 |
 | warn | 49 |
 
 ## Issue Counts
 
 | Issue | Rows |
 |---|---:|
-| official_reference_gap | 6,735 |
+| official_reference_gap | 6,707 |
 | venue_missing_official_source | 3,287 |
 | expected_missing_primary_isin | 840 |
 | missing_stock_sector | 533 |
@@ -32,7 +32,7 @@ Generated at: `2026-12-20T12:26:11Z`
 | OTC | 8,496 | 2 | 3,243 | 10 | 0 |
 | XSTU | 0 | 0 | 2,773 | 0 | 0 |
 | FSX | 7,604 | 0 | 539 | 0 | 0 |
-| NASDAQ | 4,476 | 6 | 310 | 2 | 0 |
+| NASDAQ | 4,476 | 6 | 300 | 2 | 0 |
 | XETRA | 5,449 | 0 | 259 | 1 | 0 |
 | BMV | 91 | 0 | 253 | 0 | 0 |
 | AMS | 559 | 0 | 228 | 0 | 0 |
@@ -47,8 +47,8 @@ Generated at: `2026-12-20T12:26:11Z`
 | Euronext | 1,360 | 0 | 148 | 1 | 0 |
 | TSXV | 1,281 | 0 | 137 | 4 | 0 |
 | HKEX | 3,148 | 0 | 129 | 3 | 0 |
-| BATS | 1,276 | 0 | 127 | 0 | 0 |
 | NYSE | 1,909 | 0 | 109 | 0 | 0 |
+| BATS | 1,276 | 0 | 109 | 0 | 0 |
 
 ## Notes
 
