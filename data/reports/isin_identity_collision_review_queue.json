@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-20T14:11:41Z",
+    "generated_at": "2026-12-20T15:15:07Z",
     "policy": "ISIN identity collisions are reported for review only. No ISIN, country, name, or scope change is authorized without official listing-keyed evidence.",
     "source_files": {
       "listings_csv": "data/listings.csv",
@@ -72,6 +72,62 @@
       "review_gate": "Do not change, blank, or reassign any ISIN, country, or name until official listing-keyed identifier evidence (national numbering agency / issuer / exchange security master) confirms which listing holds the ISIN.",
       "review_queue": "manual_isin_identity_review",
       "shared_tickers": "STD"
+    },
+    {
+      "_members": [
+        {
+          "asset_type": "Stock",
+          "country": "Australia",
+          "country_code": "AU",
+          "exchange": "ASX",
+          "listing_key": "ASX::PLS",
+          "name": "PLS GROUP LIMITED",
+          "ticker": "PLS"
+        },
+        {
+          "asset_type": "Stock",
+          "country": "Australia",
+          "country_code": "AU",
+          "exchange": "FSX",
+          "listing_key": "FSX::PLR",
+          "name": "Pilbara Minerals Limited",
+          "ticker": "PLR"
+        },
+        {
+          "asset_type": "Stock",
+          "country": "Australia",
+          "country_code": "AU",
+          "exchange": "OTC",
+          "listing_key": "OTC::PILBF",
+          "name": "PLS Group Limited",
+          "ticker": "PILBF"
+        },
+        {
+          "asset_type": "Stock",
+          "country": "Australia",
+          "country_code": "AU",
+          "exchange": "XSTU",
+          "listing_key": "XSTU::PLR",
+          "name": "PLS Group Limited",
+          "ticker": "PLR"
+        }
+      ],
+      "closure_status": "closed_same_issuer_reviewed",
+      "cluster_count": "2",
+      "collision_signals": "name_clusters_disjoint;ticker_collision;registered_country_known",
+      "decision_candidate": "ticker_collision_isin_misassignment_suspected",
+      "isin": "AU000000PLS0",
+      "isin_valid": "true",
+      "listing_count": "4",
+      "listing_keys": "ASX::PLS|FSX::PLR|OTC::PILBF|XSTU::PLR",
+      "member_exchanges": "ASX | FSX | OTC | XSTU",
+      "member_names": "PLS Group Limited | Pilbara Minerals Limited",
+      "member_tickers": "PILBF | PLR | PLS",
+      "recommended_next_source": "Official national numbering agency (ISIN registry) or issuer/exchange security master keyed to the exact listing_key.",
+      "registered_country": "Australia",
+      "review_gate": "Do not change, blank, or reassign any ISIN, country, or name until official listing-keyed identifier evidence (national numbering agency / issuer / exchange security master) confirms which listing holds the ISIN.",
+      "review_queue": "manual_isin_identity_review",
+      "shared_tickers": "PLR"
     },
     {
       "_members": [
@@ -1753,62 +1809,6 @@
       "member_tickers": "SCL | SLB | SLBN",
       "recommended_next_source": "Official national numbering agency (ISIN registry) or issuer/exchange security master keyed to the exact listing_key.",
       "registered_country": "",
-      "review_gate": "Do not change, blank, or reassign any ISIN, country, or name until official listing-keyed identifier evidence (national numbering agency / issuer / exchange security master) confirms which listing holds the ISIN.",
-      "review_queue": "manual_isin_identity_review",
-      "shared_tickers": ""
-    },
-    {
-      "_members": [
-        {
-          "asset_type": "Stock",
-          "country": "Australia",
-          "country_code": "AU",
-          "exchange": "ASX",
-          "listing_key": "ASX::PLS",
-          "name": "PLS GROUP LIMITED",
-          "ticker": "PLS"
-        },
-        {
-          "asset_type": "Stock",
-          "country": "Australia",
-          "country_code": "AU",
-          "exchange": "FSX",
-          "listing_key": "FSX::PLR",
-          "name": "Pilbara Minerals Limited",
-          "ticker": "PLR"
-        },
-        {
-          "asset_type": "Stock",
-          "country": "Australia",
-          "country_code": "AU",
-          "exchange": "OTC",
-          "listing_key": "OTC::PILBF",
-          "name": "PLS Group Limited",
-          "ticker": "PILBF"
-        },
-        {
-          "asset_type": "Stock",
-          "country": "Australia",
-          "country_code": "AU",
-          "exchange": "XSTU",
-          "listing_key": "XSTU::PLR",
-          "name": "Pilbara Minerals Ltd",
-          "ticker": "PLR"
-        }
-      ],
-      "closure_status": "closed_same_issuer_reviewed",
-      "cluster_count": "2",
-      "collision_signals": "name_clusters_disjoint;registered_country_known",
-      "decision_candidate": "isin_shared_by_distinct_issuers",
-      "isin": "AU000000PLS0",
-      "isin_valid": "true",
-      "listing_count": "4",
-      "listing_keys": "ASX::PLS|FSX::PLR|OTC::PILBF|XSTU::PLR",
-      "member_exchanges": "ASX | FSX | OTC | XSTU",
-      "member_names": "PLS Group Limited | Pilbara Minerals Limited",
-      "member_tickers": "PILBF | PLR | PLS",
-      "recommended_next_source": "Official national numbering agency (ISIN registry) or issuer/exchange security master keyed to the exact listing_key.",
-      "registered_country": "Australia",
       "review_gate": "Do not change, blank, or reassign any ISIN, country, or name until official listing-keyed identifier evidence (national numbering agency / issuer / exchange security master) confirms which listing holds the ISIN.",
       "review_queue": "manual_isin_identity_review",
       "shared_tickers": ""
@@ -5341,11 +5341,11 @@
     "closed_groups": 96,
     "collision_groups": 114,
     "decision_candidate_totals": {
-      "isin_shared_by_distinct_issuers": 88,
-      "ticker_collision_isin_misassignment_suspected": 26
+      "isin_shared_by_distinct_issuers": 87,
+      "ticker_collision_isin_misassignment_suspected": 27
     },
     "direct_identifier_apply_allowed_rows": 0,
-    "generated_at": "2026-12-20T14:11:41Z",
+    "generated_at": "2026-12-20T15:15:07Z",
     "listings_involved": 338,
     "next_review_batches": [
       {
@@ -5401,11 +5401,6 @@
       {
         "collision_groups": 3,
         "decision_candidate": "isin_shared_by_distinct_issuers",
-        "registered_country": "Australia"
-      },
-      {
-        "collision_groups": 3,
-        "decision_candidate": "isin_shared_by_distinct_issuers",
         "registered_country": "Canada"
       },
       {
@@ -5417,6 +5412,11 @@
         "collision_groups": 3,
         "decision_candidate": "isin_shared_by_distinct_issuers",
         "registered_country": "Italy"
+      },
+      {
+        "collision_groups": 2,
+        "decision_candidate": "isin_shared_by_distinct_issuers",
+        "registered_country": "Australia"
       },
       {
         "collision_groups": 2,
@@ -5437,6 +5437,11 @@
         "collision_groups": 2,
         "decision_candidate": "isin_shared_by_distinct_issuers",
         "registered_country": "unknown"
+      },
+      {
+        "collision_groups": 2,
+        "decision_candidate": "ticker_collision_isin_misassignment_suspected",
+        "registered_country": "Australia"
       },
       {
         "collision_groups": 2,
@@ -5486,11 +5491,6 @@
       {
         "collision_groups": 1,
         "decision_candidate": "ticker_collision_isin_misassignment_suspected",
-        "registered_country": "Australia"
-      },
-      {
-        "collision_groups": 1,
-        "decision_candidate": "ticker_collision_isin_misassignment_suspected",
         "registered_country": "Italy"
       }
     ],
@@ -5521,6 +5521,6 @@
       "United States": 37,
       "unknown": 2
     },
-    "ticker_collision_groups": 26
+    "ticker_collision_groups": 27
   }
 }

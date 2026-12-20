@@ -1,6 +1,6 @@
 # ISIN Identity Collision Review Queue
 
-Generated: `2026-12-20T14:11:41Z`
+Generated: `2026-12-20T15:15:07Z`
 
 Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by distinct issuer names (a provable anomaly) and applies no ISIN, country, or name change without official listing-keyed evidence.
 
@@ -10,7 +10,7 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 | --- | ---: |
 | Collision groups | 114 |
 | Listings involved | 338 |
-| Ticker-collision groups | 26 |
+| Ticker-collision groups | 27 |
 | Open groups | 18 |
 | Closed same-issuer reviewed | 96 |
 | Direct identifier apply allowed rows | 0 |
@@ -19,8 +19,8 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 
 | Decision candidate | Groups |
 | --- | ---: |
-| isin_shared_by_distinct_issuers | 88 |
-| ticker_collision_isin_misassignment_suspected | 26 |
+| isin_shared_by_distinct_issuers | 87 |
+| ticker_collision_isin_misassignment_suspected | 27 |
 
 ## Next Review Batches
 
@@ -36,21 +36,21 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 | isin_shared_by_distinct_issuers | France | 4 |
 | isin_shared_by_distinct_issuers | India | 4 |
 | isin_shared_by_distinct_issuers | Switzerland | 4 |
-| isin_shared_by_distinct_issuers | Australia | 3 |
 | isin_shared_by_distinct_issuers | Canada | 3 |
 | isin_shared_by_distinct_issuers | China | 3 |
 | isin_shared_by_distinct_issuers | Italy | 3 |
+| isin_shared_by_distinct_issuers | Australia | 2 |
 | isin_shared_by_distinct_issuers | Bermuda | 2 |
 | isin_shared_by_distinct_issuers | Japan | 2 |
 | isin_shared_by_distinct_issuers | Mexico | 2 |
 | isin_shared_by_distinct_issuers | unknown | 2 |
+| ticker_collision_isin_misassignment_suspected | Australia | 2 |
 | ticker_collision_isin_misassignment_suspected | Canada | 2 |
 | ticker_collision_isin_misassignment_suspected | India | 2 |
 | ticker_collision_isin_misassignment_suspected | United Kingdom | 2 |
 | isin_shared_by_distinct_issuers | Belgium | 1 |
 | isin_shared_by_distinct_issuers | Denmark | 1 |
 | isin_shared_by_distinct_issuers | Greece | 1 |
-| isin_shared_by_distinct_issuers | Ireland | 1 |
 
 ## Highest-Risk Groups
 
