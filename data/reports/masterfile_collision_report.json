@@ -1,9 +1,9 @@
 {
   "global": {
     "official_symbols": 101172,
-    "matched": 71841,
-    "collisions": 11328,
-    "missing": 18003
+    "matched": 72028,
+    "collisions": 11233,
+    "missing": 17911
   },
   "exchanges": [
     {
@@ -108,8 +108,8 @@
     {
       "exchange": "AMS",
       "official_symbols": 614,
-      "matched": 576,
-      "collisions": 34,
+      "matched": 578,
+      "collisions": 32,
       "missing": 4,
       "collision_examples": [
         {
@@ -157,14 +157,6 @@
           ]
         },
         {
-          "ticker": "AWSR",
-          "name": "UBS MSCI ACWI Socially Responsible UCITS ETF hEUR acc",
-          "target_exchange": "AMS",
-          "existing_exchanges": [
-            "LSE"
-          ]
-        },
-        {
           "ticker": "CBSE",
           "name": "UBS BBG MSCI Euro Area Liquid Corp Sustainable UCITS ETF EUR dis",
           "target_exchange": "AMS",
@@ -189,11 +181,20 @@
           ]
         },
         {
-          "ticker": "EUPB",
-          "name": "iShares MSCI Europe Paris-Aligned Climate UCITS ETF EUR (Acc)",
+          "ticker": "FAST",
+          "name": "FASTNED",
           "target_exchange": "AMS",
           "existing_exchanges": [
-            "XETRA"
+            "NASDAQ"
+          ]
+        },
+        {
+          "ticker": "GOOG",
+          "name": "LS 1x Alphabet Tracker ETP",
+          "target_exchange": "AMS",
+          "existing_exchanges": [
+            "NASDAQ",
+            "NEO"
           ]
         }
       ],
@@ -1033,8 +1034,8 @@
       "exchange": "Borsa Italiana",
       "official_symbols": 2976,
       "matched": 651,
-      "collisions": 1779,
-      "missing": 546,
+      "collisions": 1796,
+      "missing": 529,
       "collision_examples": [
         {
           "ticker": "1PAS",
@@ -1401,9 +1402,9 @@
     {
       "exchange": "Euronext",
       "official_symbols": 2020,
-      "matched": 1369,
-      "collisions": 363,
-      "missing": 288,
+      "matched": 1462,
+      "collisions": 288,
+      "missing": 270,
       "collision_examples": [
         {
           "ticker": "26TP",
@@ -1422,68 +1423,68 @@
           ]
         },
         {
-          "ticker": "29ID",
-          "name": "iShares iBonds Dec 2029 Term $ Corp UCITS ETF USD (Dist)",
-          "target_exchange": "Euronext",
-          "existing_exchanges": [
-            "SIX"
-          ]
-        },
-        {
-          "ticker": "29IT",
-          "name": "iShares iBonds Dec 2029 Term $ Treasury UCITS ETF USD (Dist)",
-          "target_exchange": "Euronext",
-          "existing_exchanges": [
-            "SIX"
-          ]
-        },
-        {
-          "ticker": "30ID",
-          "name": "iShares iBonds Dec 2030 Term $ Corp UCITS ETF USD (Dist)",
-          "target_exchange": "Euronext",
-          "existing_exchanges": [
-            "AMS",
-            "SIX"
-          ]
-        },
-        {
-          "ticker": "31ID",
-          "name": "iShares iBonds Dec 2031 Term $ Corp UCITS ETF USD (Dist)",
-          "target_exchange": "Euronext",
-          "existing_exchanges": [
-            "SIX"
-          ]
-        },
-        {
-          "ticker": "32ID",
-          "name": "iShares iBonds Dec 2032 Term $ Corp UCITS ETF USD (Dist)",
-          "target_exchange": "Euronext",
-          "existing_exchanges": [
-            "SIX"
-          ]
-        },
-        {
-          "ticker": "33ID",
-          "name": "iShares iBonds Dec 2033 Term $ Corp UCITS ETF USD (Dist)",
-          "target_exchange": "Euronext",
-          "existing_exchanges": [
-            "SIX"
-          ]
-        },
-        {
-          "ticker": "34ID",
-          "name": "iShares iBonds Dec 2034 Term $ Corp UCITS ETF USD (Dist)",
-          "target_exchange": "Euronext",
-          "existing_exchanges": [
-            "SIX"
-          ]
-        },
-        {
           "ticker": "3EUL",
           "name": "WisdomTree EURO STOXX 50 3x Daily Leveraged",
           "target_exchange": "Euronext",
           "existing_exchanges": [
             "LSE"
+          ]
+        },
+        {
+          "ticker": "3EUS",
+          "name": "WisdomTree EURO STOXX 50 3x Daily Short",
+          "target_exchange": "Euronext",
+          "existing_exchanges": [
+            "LSE"
+          ]
+        },
+        {
+          "ticker": "3USL",
+          "name": "WisdomTree S&P 500 3x Daily Leveraged",
+          "target_exchange": "Euronext",
+          "existing_exchanges": [
+            "LSE"
+          ]
+        },
+        {
+          "ticker": "3USS",
+          "name": "WisdomTree S&P 500 3x Daily Short",
+          "target_exchange": "Euronext",
+          "existing_exchanges": [
+            "LSE"
+          ]
+        },
+        {
+          "ticker": "400X",
+          "name": "State Street SPDR S&P 400 U.S. Mid Cap Leaders UCITS ETF (Acc)",
+          "target_exchange": "Euronext",
+          "existing_exchanges": [
+            "XETRA"
+          ]
+        },
+        {
+          "ticker": "8GW",
+          "name": "GREAT WESTERN MIN.",
+          "target_exchange": "Euronext",
+          "existing_exchanges": [
+            "ISE"
+          ]
+        },
+        {
+          "ticker": "ABEO",
+          "name": "ABEO",
+          "target_exchange": "Euronext",
+          "existing_exchanges": [
+            "NASDAQ"
+          ]
+        },
+        {
+          "ticker": "ACDC",
+          "name": "Amundi Global Electrification Infrastructure UCITS ETF Acc",
+          "target_exchange": "Euronext",
+          "existing_exchanges": [
+            "ASX",
+            "NASDAQ"
           ]
         }
       ],
@@ -2333,9 +2334,9 @@
     {
       "exchange": "LSE",
       "official_symbols": 11184,
-      "matched": 7169,
-      "collisions": 710,
-      "missing": 3305,
+      "matched": 7261,
+      "collisions": 675,
+      "missing": 3248,
       "collision_examples": [
         {
           "ticker": "0GZJ",
