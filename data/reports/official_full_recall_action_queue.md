@@ -9,10 +9,10 @@ Rows: `23`
 |---|---|---:|---:|---:|---|
 | 1 | FSX | 56.29 | 6022 | 4484 | refresh_only |
 | 2 | OTC | 69.47 | 3633 | 26 | not_in_supplement_allowlist |
-| 3 | LSE | 68.32 | 3295 | 783 | not_in_supplement_allowlist |
+| 3 | LSE | 68.33 | 3294 | 784 | not_in_supplement_allowlist |
 | 4 | NYSE | 60.07 | 1284 | 570 | not_in_supplement_allowlist |
 | 5 | NASDAQ | 82.81 | 955 | 55 | not_in_supplement_allowlist |
-| 6 | Borsa Italiana | 44.65 | 574 | 1939 | not_in_supplement_allowlist |
+| 6 | Borsa Italiana | 53.67 | 562 | 1763 | not_in_supplement_allowlist |
 | 7 | B3 | 75.6 | 488 | 0 | collision_free_supplement |
 | 8 | UPCOM | 0.68 | 293 | 523 | not_in_supplement_allowlist |
 | 9 | Euronext | 83.05 | 273 | 409 | not_in_supplement_allowlist |
