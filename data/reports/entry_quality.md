@@ -1,13 +1,13 @@
 # Entry Quality Report
 
-Generated at: `2026-12-20T13:22:49Z`
+Generated at: `2026-12-20T13:31:41Z`
 
 ## Status Counts
 
 | Status | Rows |
 |---|---:|
 | notice | 14 |
-| pass | 87,789 |
+| pass | 87,788 |
 | source_gap | 11,199 |
 | warn | 49 |
 
@@ -32,7 +32,7 @@ Generated at: `2026-12-20T13:22:49Z`
 | OTC | 8,496 | 2 | 3,243 | 10 | 0 |
 | XSTU | 0 | 0 | 2,773 | 0 | 0 |
 | FSX | 7,604 | 0 | 539 | 0 | 0 |
-| NASDAQ | 4,476 | 6 | 310 | 2 | 0 |
+| NASDAQ | 4,475 | 6 | 310 | 2 | 0 |
 | XETRA | 5,465 | 0 | 259 | 1 | 0 |
 | BMV | 91 | 0 | 253 | 0 | 0 |
 | AMS | 559 | 0 | 242 | 0 | 0 |
