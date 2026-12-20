@@ -4,9 +4,9 @@
   "merge_status": "pass",
   "stable_status": "fail",
   "complete_status": "fail",
-  "dataset_sha256": "9a880db0bd7e74f38e7c9d39b9a3f0c1d1aafd8479ee533f9e9271343e49853c",
+  "dataset_sha256": "1ab924a42aaf136a40e11c28eed9b359df8af75955fc7f09cf2dd25fb23e7ee1",
   "source_manifest_sha256": "b7d6982094a0f74f09e405315f28a78adb24a71e59491cc18ba6ced8d9c81fda",
-  "git_commit": "077beb52f829caa05711200d65d99708e0cd6f75",
+  "git_commit": "ee844d31187d15f6e5b3dbd493baa53b9ec6bbcb",
   "summary": {
     "checks": 20,
     "merge_failures": 0,
@@ -21,9 +21,9 @@
       "status": "pass",
       "details": {
         "summary": {
-          "ticker_rows": 66334,
+          "ticker_rows": 66330,
           "listing_rows": 99484,
-          "adanos_reference_rows": 66334,
+          "adanos_reference_rows": 66330,
           "entry_quality_rows": 99484,
           "error_gates": 88,
           "failed_error_gates": 0,
@@ -50,12 +50,12 @@
           "sources": 147,
           "source_observations": 193223,
           "venues": 87,
-          "issuers": 76187,
-          "instruments": 76187,
+          "issuers": 76183,
+          "instruments": 76183,
           "listings": 99491,
-          "identifier_assertions": 168596,
-          "field_assertions": 228127,
-          "provenance_gaps": 297171,
+          "identifier_assertions": 168781,
+          "field_assertions": 228123,
+          "provenance_gaps": 297361,
           "listing_events": 98940,
           "coverage_contracts": 136
         }
@@ -523,7 +523,7 @@
       "scope": "stable",
       "status": "fail",
       "details": {
-        "gap_rows": 297171
+        "gap_rows": 297361
       }
     },
     {
@@ -540,7 +540,7 @@
       "scope": "complete",
       "status": "fail",
       "details": {
-        "missing_rows": 1722
+        "missing_rows": 1533
       }
     },
     {
@@ -548,7 +548,7 @@
       "scope": "complete",
       "status": "fail",
       "details": {
-        "missing_rows": 72
+        "missing_rows": 71
       }
     },
     {
