@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-20T18:06:19Z",
+  "generated_at": "2026-12-20T18:53:13Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
-  "conflict_count": 2054,
-  "decision_rows": 6777,
+  "conflict_count": 2062,
+  "decision_rows": 6801,
   "action_counts": {
-    "kept_listing_keyed_identifier": 1324,
-    "proposed_clear_conflicting_identifier": 1071,
-    "quarantined_unresolved_identifier": 4382
+    "kept_listing_keyed_identifier": 1325,
+    "proposed_clear_conflicting_identifier": 1072,
+    "quarantined_unresolved_identifier": 4404
   },
   "cleared_rows": 0,
-  "proposed_clear_rows": 1071,
-  "quarantined_rows": 4382,
-  "retained_rows": 1324,
+  "proposed_clear_rows": 1072,
+  "quarantined_rows": 4404,
+  "retained_rows": 1325,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
     {
@@ -30227,6 +30227,71 @@
       "retained_isin": "ID1000068703"
     },
     {
+      "conflict_id": "484775d0d7dc9d13ef41",
+      "isin": "IE0000902GT6",
+      "listing_key": "Euronext::WMGT",
+      "ticker": "WMGT",
+      "exchange": "Euronext",
+      "name": "WisdomTree Megatrends UCITS ETF - USD Acc",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE0000902GT6"
+    },
+    {
+      "conflict_id": "484775d0d7dc9d13ef41",
+      "isin": "IE0000902GT6",
+      "listing_key": "LSE::WMGG",
+      "ticker": "WMGG",
+      "exchange": "LSE",
+      "name": "WisdomTree Megatrends UCITS ETF USD Acc",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE0000902GT6"
+    },
+    {
+      "conflict_id": "484775d0d7dc9d13ef41",
+      "isin": "IE0000902GT6",
+      "listing_key": "LSE::WMGT",
+      "ticker": "WMGT",
+      "exchange": "LSE",
+      "name": "WisdomTree Megatrends UCITS ETF USD Acc",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE0000902GT6"
+    },
+    {
+      "conflict_id": "484775d0d7dc9d13ef41",
+      "isin": "IE0000902GT6",
+      "listing_key": "SIX::WMGT",
+      "ticker": "WMGT",
+      "exchange": "SIX",
+      "name": "WisdomTree Megatrends UCITS ETF USD",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE0000902GT6"
+    },
+    {
+      "conflict_id": "484775d0d7dc9d13ef41",
+      "isin": "IE0000902GT6",
+      "listing_key": "XETRA::WMGT",
+      "ticker": "WMGT",
+      "exchange": "XETRA",
+      "name": "WisdomTree Megatrends UCITS ETF - USD Acc",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE0000902GT6"
+    },
+    {
       "conflict_id": "b19751860c4a69f76024",
       "isin": "IE0000TZZ2B2",
       "listing_key": "LSE::RSPB",
@@ -30253,7 +30318,7 @@
       "retained_isin": "IE0000TZZ2B2"
     },
     {
-      "conflict_id": "7809dac111d773fc2804",
+      "conflict_id": "a0441dce7616b90ca61a",
       "isin": "IE0000XTDDA8",
       "listing_key": "LSE::AIQG",
       "ticker": "AIQG",
@@ -30266,7 +30331,7 @@
       "retained_isin": "IE0000XTDDA8"
     },
     {
-      "conflict_id": "7809dac111d773fc2804",
+      "conflict_id": "a0441dce7616b90ca61a",
       "isin": "IE0000XTDDA8",
       "listing_key": "LSE::AIQU",
       "ticker": "AIQU",
@@ -30279,7 +30344,20 @@
       "retained_isin": "IE0000XTDDA8"
     },
     {
-      "conflict_id": "7809dac111d773fc2804",
+      "conflict_id": "a0441dce7616b90ca61a",
+      "isin": "IE0000XTDDA8",
+      "listing_key": "SIX::QAIU",
+      "ticker": "QAIU",
+      "exchange": "SIX",
+      "name": "Global X Artificial Intelligence UCITS ETF USD Accumulating",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE0000XTDDA8"
+    },
+    {
+      "conflict_id": "a0441dce7616b90ca61a",
       "isin": "IE0000XTDDA8",
       "listing_key": "XETRA::QAIU",
       "ticker": "QAIU",
@@ -30290,6 +30368,32 @@
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
       "evidence_status": "conflicting_official_exact_matches",
       "retained_isin": "IE0000XTDDA8"
+    },
+    {
+      "conflict_id": "d729b1dc8b6359778302",
+      "isin": "IE0001Y8Y3Z2",
+      "listing_key": "SIX::AZGV",
+      "ticker": "AZGV",
+      "exchange": "SIX",
+      "name": "Allianz Smart EUR Government Bond 1-10Y Active UCITS ETF Acc (EUR)",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE0001Y8Y3Z2"
+    },
+    {
+      "conflict_id": "d729b1dc8b6359778302",
+      "isin": "IE0001Y8Y3Z2",
+      "listing_key": "XETRA::AZIV",
+      "ticker": "AZIV",
+      "exchange": "XETRA",
+      "name": "AGIE-SEGB1-10A EOA",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE0001Y8Y3Z2"
     },
     {
       "conflict_id": "76416ad4b725e5702efe",
@@ -30461,7 +30565,7 @@
       "retained_isin": "IE0003864109"
     },
     {
-      "conflict_id": "99432df044405da69758",
+      "conflict_id": "c0d15937e51ecc5dc01a",
       "isin": "IE0003BJ2JS4",
       "listing_key": "Euronext::NCLR",
       "ticker": "NCLR",
@@ -30474,7 +30578,7 @@
       "retained_isin": "IE0003BJ2JS4"
     },
     {
-      "conflict_id": "99432df044405da69758",
+      "conflict_id": "c0d15937e51ecc5dc01a",
       "isin": "IE0003BJ2JS4",
       "listing_key": "LSE::NCLP",
       "ticker": "NCLP",
@@ -30487,7 +30591,7 @@
       "retained_isin": "IE0003BJ2JS4"
     },
     {
-      "conflict_id": "99432df044405da69758",
+      "conflict_id": "c0d15937e51ecc5dc01a",
       "isin": "IE0003BJ2JS4",
       "listing_key": "LSE::NCLR",
       "ticker": "NCLR",
@@ -30500,7 +30604,20 @@
       "retained_isin": "IE0003BJ2JS4"
     },
     {
-      "conflict_id": "99432df044405da69758",
+      "conflict_id": "c0d15937e51ecc5dc01a",
+      "isin": "IE0003BJ2JS4",
+      "listing_key": "SIX::NCLR",
+      "ticker": "NCLR",
+      "exchange": "SIX",
+      "name": "WisdomTree Uranium and Nuclear Energy UCITS ETF USD Unhedged Acc",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE0003BJ2JS4"
+    },
+    {
+      "conflict_id": "c0d15937e51ecc5dc01a",
       "isin": "IE0003BJ2JS4",
       "listing_key": "XETRA::WNUC",
       "ticker": "WNUC",
@@ -30565,7 +30682,33 @@
       "retained_isin": "IE0003XW12I8"
     },
     {
-      "conflict_id": "cb010371b3c8d40724b5",
+      "conflict_id": "529fbab91022244b50b7",
+      "isin": "IE0004EOTCG6",
+      "listing_key": "SIX::JOGX",
+      "ticker": "JOGX",
+      "exchange": "SIX",
+      "name": "Jupiter Origin Global ex-US Active Equity UCITS ETF Accumulating",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE0004EOTCG6"
+    },
+    {
+      "conflict_id": "529fbab91022244b50b7",
+      "isin": "IE0004EOTCG6",
+      "listing_key": "XETRA::JOGX",
+      "ticker": "JOGX",
+      "exchange": "XETRA",
+      "name": "HAN-JOGXUAEU DLA",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE0004EOTCG6"
+    },
+    {
+      "conflict_id": "856aad5cd81391984e32",
       "isin": "IE0004U3TX15",
       "listing_key": "LSE::MTVG",
       "ticker": "MTVG",
@@ -30578,7 +30721,7 @@
       "retained_isin": "IE0004U3TX15"
     },
     {
-      "conflict_id": "cb010371b3c8d40724b5",
+      "conflict_id": "856aad5cd81391984e32",
       "isin": "IE0004U3TX15",
       "listing_key": "LSE::MTVR",
       "ticker": "MTVR",
@@ -30591,7 +30734,20 @@
       "retained_isin": "IE0004U3TX15"
     },
     {
-      "conflict_id": "cb010371b3c8d40724b5",
+      "conflict_id": "856aad5cd81391984e32",
+      "isin": "IE0004U3TX15",
+      "listing_key": "SIX::MTVR",
+      "ticker": "MTVR",
+      "exchange": "SIX",
+      "name": "L&G Metaverse UCITS ETF USD Acc",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE0004U3TX15"
+    },
+    {
+      "conflict_id": "856aad5cd81391984e32",
       "isin": "IE0004U3TX15",
       "listing_key": "XETRA::MTVR",
       "ticker": "MTVR",
@@ -30680,6 +30836,32 @@
       "reason": "One coherent identity family has decisive listing-keyed evidence.",
       "evidence_status": "official_exact_listing_match",
       "retained_isin": "IE0005711209"
+    },
+    {
+      "conflict_id": "f7b84bd91f05573766e0",
+      "isin": "IE0006UGU3X3",
+      "listing_key": "Euronext::27IT",
+      "ticker": "27IT",
+      "exchange": "Euronext",
+      "name": "iShares iBonds Dec 2027 Term USD Treasury UCITS ETF USD (Dist)",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE0006UGU3X3"
+    },
+    {
+      "conflict_id": "f7b84bd91f05573766e0",
+      "isin": "IE0006UGU3X3",
+      "listing_key": "SIX::27IT",
+      "ticker": "27IT",
+      "exchange": "SIX",
+      "name": "iSh iBds Dec27 Trm $ Trs Dst",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE0006UGU3X3"
     },
     {
       "conflict_id": "7a396aa99c6991b69a7b",
@@ -30786,7 +30968,7 @@
       "retained_isin": "IE0007HKA9K1"
     },
     {
-      "conflict_id": "7d4ac22c6e91b76818d2",
+      "conflict_id": "083e0aca31908dff7492",
       "isin": "IE0007ULOZS8",
       "listing_key": "LSE::XZSP",
       "ticker": "XZSP",
@@ -30799,7 +30981,7 @@
       "retained_isin": "IE0007ULOZS8"
     },
     {
-      "conflict_id": "7d4ac22c6e91b76818d2",
+      "conflict_id": "083e0aca31908dff7492",
       "isin": "IE0007ULOZS8",
       "listing_key": "LSE::XZSS",
       "ticker": "XZSS",
@@ -30812,7 +30994,20 @@
       "retained_isin": "IE0007ULOZS8"
     },
     {
-      "conflict_id": "7d4ac22c6e91b76818d2",
+      "conflict_id": "083e0aca31908dff7492",
+      "isin": "IE0007ULOZS8",
+      "listing_key": "SIX::XZSP",
+      "ticker": "XZSP",
+      "exchange": "SIX",
+      "name": "Xtrackers S&P 500 Scored & Screened UCITS ETF 1C",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE0007ULOZS8"
+    },
+    {
+      "conflict_id": "083e0aca31908dff7492",
       "isin": "IE0007ULOZS8",
       "listing_key": "XETRA::XZSP",
       "ticker": "XZSP",
@@ -30992,6 +31187,45 @@
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
       "evidence_status": "conflicting_official_exact_matches",
       "retained_isin": "IE00082MOBL9"
+    },
+    {
+      "conflict_id": "8fdee2759dbf6b9c7f5c",
+      "isin": "IE0008IQ0DI1",
+      "listing_key": "LSE::QQQI",
+      "ticker": "QQQI",
+      "exchange": "LSE",
+      "name": "HANetf Nasdaq 100 Daily Covered Call UCITS ETF Dist",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE0008IQ0DI1"
+    },
+    {
+      "conflict_id": "8fdee2759dbf6b9c7f5c",
+      "isin": "IE0008IQ0DI1",
+      "listing_key": "LSE::QQQP",
+      "ticker": "QQQP",
+      "exchange": "LSE",
+      "name": "HANetf Nasdaq 100 Daily Covered Call UCITS ETF Dist",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE0008IQ0DI1"
+    },
+    {
+      "conflict_id": "8fdee2759dbf6b9c7f5c",
+      "isin": "IE0008IQ0DI1",
+      "listing_key": "XETRA::NQQQ",
+      "ticker": "NQQQ",
+      "exchange": "XETRA",
+      "name": "HANETF-HAN ND100 DAI.CO.C",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE0008IQ0DI1"
     },
     {
       "conflict_id": "fbafdccd00686e8e0e40",
@@ -31527,6 +31761,32 @@
       "retained_isin": "IE000KXCEXR3"
     },
     {
+      "conflict_id": "c2bf079c78ea13a9eaae",
+      "isin": "IE000M5KXSP3",
+      "listing_key": "Euronext::TCQU",
+      "ticker": "TCQU",
+      "exchange": "Euronext",
+      "name": "HANetf Trading Central Quant U.S. 50 Equity UCITS ETF Accumulating",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE000M5KXSP3"
+    },
+    {
+      "conflict_id": "c2bf079c78ea13a9eaae",
+      "isin": "IE000M5KXSP3",
+      "listing_key": "XETRA::TCQU",
+      "ticker": "TCQU",
+      "exchange": "XETRA",
+      "name": "TRCTQ US50EQE DLA",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE000M5KXSP3"
+    },
+    {
       "conflict_id": "422b545d412d6e283393",
       "isin": "IE000N42HDP2",
       "listing_key": "LSE::LVLG",
@@ -31993,6 +32253,32 @@
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
       "evidence_status": "conflicting_official_exact_matches",
       "retained_isin": "IE000YDZG487"
+    },
+    {
+      "conflict_id": "f6b2ae689bfb3f0ae1e7",
+      "isin": "IE000YM4FP49",
+      "listing_key": "Euronext::TCQW",
+      "ticker": "TCQW",
+      "exchange": "Euronext",
+      "name": "HANetf Trading Central Quant Global 50 Equity UCITS ETF Accumulating",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE000YM4FP49"
+    },
+    {
+      "conflict_id": "f6b2ae689bfb3f0ae1e7",
+      "isin": "IE000YM4FP49",
+      "listing_key": "XETRA::TCQW",
+      "ticker": "TCQW",
+      "exchange": "XETRA",
+      "name": "TRCTQ GL50EQE DLA",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "IE000YM4FP49"
     },
     {
       "conflict_id": "813bfc9f7f0f39e45577",
@@ -49361,6 +49647,32 @@
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
       "evidence_status": "conflicting_official_exact_matches",
       "retained_isin": "LU1681049018"
+    },
+    {
+      "conflict_id": "416d96db74b968de3f25",
+      "isin": "LU1686830909",
+      "listing_key": "LSE::LEMB",
+      "ticker": "LEMB",
+      "exchange": "LSE",
+      "name": "Amundi USD Emerging Markets Government Bond UCITS ETF Dist",
+      "asset_type": "ETF",
+      "action": "kept_listing_keyed_identifier",
+      "reason": "One coherent identity family has decisive listing-keyed evidence.",
+      "evidence_status": "official_exact_listing_match",
+      "retained_isin": "LU1686830909"
+    },
+    {
+      "conflict_id": "416d96db74b968de3f25",
+      "isin": "LU1686830909",
+      "listing_key": "XETRA::LYQS",
+      "ticker": "LYQS",
+      "exchange": "XETRA",
+      "name": "Amundi IS Global EmBdMrkt IBOXX D EUR",
+      "asset_type": "ETF",
+      "action": "proposed_clear_conflicting_identifier",
+      "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
+      "evidence_status": "official_exact_listing_match",
+      "retained_isin": "LU1686830909"
     },
     {
       "conflict_id": "e53d0d24a9ee42b500fd",

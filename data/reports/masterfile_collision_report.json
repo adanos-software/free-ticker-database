@@ -1,9 +1,9 @@
 {
   "global": {
     "official_symbols": 101172,
-    "matched": 71729,
-    "collisions": 11376,
-    "missing": 18067
+    "matched": 71858,
+    "collisions": 11298,
+    "missing": 18016
   },
   "exchanges": [
     {
@@ -1033,8 +1033,8 @@
       "exchange": "Borsa Italiana",
       "official_symbols": 2976,
       "matched": 651,
-      "collisions": 1767,
-      "missing": 558,
+      "collisions": 1772,
+      "missing": 553,
       "collision_examples": [
         {
           "ticker": "1PAS",
@@ -1049,6 +1049,7 @@
           "name": "iShares iBonds 26 \u20ac Italy Govt UCITS ETF",
           "target_exchange": "Borsa Italiana",
           "existing_exchanges": [
+            "Euronext",
             "XETRA"
           ]
         },
@@ -1401,26 +1402,10 @@
     {
       "exchange": "Euronext",
       "official_symbols": 2020,
-      "matched": 1356,
-      "collisions": 371,
-      "missing": 293,
+      "matched": 1385,
+      "collisions": 350,
+      "missing": 285,
       "collision_examples": [
-        {
-          "ticker": "26TP",
-          "name": "iShares iBonds Dec 2026 Term EUR Italy Govt Bond UCITS ETF EUR (Dist)",
-          "target_exchange": "Euronext",
-          "existing_exchanges": [
-            "XETRA"
-          ]
-        },
-        {
-          "ticker": "27IT",
-          "name": "iShares iBonds Dec 2027 Term $ Treasury UCITS ETF USD (Dist)",
-          "target_exchange": "Euronext",
-          "existing_exchanges": [
-            "SIX"
-          ]
-        },
         {
           "ticker": "29ID",
           "name": "iShares iBonds Dec 2029 Term $ Corp UCITS ETF USD (Dist)",
@@ -1485,6 +1470,22 @@
           "existing_exchanges": [
             "LSE"
           ]
+        },
+        {
+          "ticker": "3EUS",
+          "name": "WisdomTree EURO STOXX 50 3x Daily Short",
+          "target_exchange": "Euronext",
+          "existing_exchanges": [
+            "LSE"
+          ]
+        },
+        {
+          "ticker": "3USL",
+          "name": "WisdomTree S&P 500 3x Daily Leveraged",
+          "target_exchange": "Euronext",
+          "existing_exchanges": [
+            "LSE"
+          ]
         }
       ],
       "missing_examples": [
@@ -1514,11 +1515,6 @@
           "exchange": "Euronext"
         },
         {
-          "ticker": "36ID",
-          "name": "iSh iBonds Dec 2036 Term $ Corp USD Dist",
-          "exchange": "Euronext"
-        },
-        {
           "ticker": "37ID",
           "name": "iSh iBonds Dec 2037 Term $ Corp USD Dist",
           "exchange": "Euronext"
@@ -1536,6 +1532,11 @@
         {
           "ticker": "ABBS",
           "name": "AB SCIENCE BSA",
+          "exchange": "Euronext"
+        },
+        {
+          "ticker": "ABBSA",
+          "name": "AB SCIENCE BSAAU25",
           "exchange": "Euronext"
         }
       ]
@@ -2333,9 +2334,9 @@
     {
       "exchange": "LSE",
       "official_symbols": 11184,
-      "matched": 7070,
-      "collisions": 762,
-      "missing": 3352,
+      "matched": 7170,
+      "collisions": 700,
+      "missing": 3314,
       "collision_examples": [
         {
           "ticker": "0GZJ",
