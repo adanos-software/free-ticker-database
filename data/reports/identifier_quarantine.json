@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-18T21:12:56Z",
+  "generated_at": "2026-12-20T12:39:09Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
   "conflict_count": 2052,
-  "decision_rows": 6749,
+  "decision_rows": 6750,
   "action_counts": {
     "kept_listing_keyed_identifier": 1316,
     "proposed_clear_conflicting_identifier": 1070,
-    "quarantined_unresolved_identifier": 4363
+    "quarantined_unresolved_identifier": 4364
   },
   "cleared_rows": 0,
   "proposed_clear_rows": 1070,
-  "quarantined_rows": 4363,
+  "quarantined_rows": 4364,
   "retained_rows": 1316,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
@@ -81512,7 +81512,7 @@
       "retained_isin": "US78462F1030"
     },
     {
-      "conflict_id": "c1bf2c838420174047c6",
+      "conflict_id": "86fc775400272cd13d31",
       "isin": "US78463V1070",
       "listing_key": "HKEX::02840",
       "ticker": "02840",
@@ -81525,7 +81525,7 @@
       "retained_isin": "US78463V1070"
     },
     {
-      "conflict_id": "c1bf2c838420174047c6",
+      "conflict_id": "86fc775400272cd13d31",
       "isin": "US78463V1070",
       "listing_key": "HKEX::09840",
       "ticker": "09840",
@@ -81538,7 +81538,7 @@
       "retained_isin": "US78463V1070"
     },
     {
-      "conflict_id": "c1bf2c838420174047c6",
+      "conflict_id": "86fc775400272cd13d31",
       "isin": "US78463V1070",
       "listing_key": "HKEX::82840",
       "ticker": "82840",
@@ -81551,7 +81551,7 @@
       "retained_isin": "US78463V1070"
     },
     {
-      "conflict_id": "c1bf2c838420174047c6",
+      "conflict_id": "86fc775400272cd13d31",
       "isin": "US78463V1070",
       "listing_key": "NYSE ARCA::GLD",
       "ticker": "GLD",
@@ -81564,12 +81564,25 @@
       "retained_isin": "US78463V1070"
     },
     {
-      "conflict_id": "c1bf2c838420174047c6",
+      "conflict_id": "86fc775400272cd13d31",
       "isin": "US78463V1070",
       "listing_key": "SGX::O87",
       "ticker": "O87",
       "exchange": "SGX",
       "name": "GLD US$",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "US78463V1070"
+    },
+    {
+      "conflict_id": "86fc775400272cd13d31",
+      "isin": "US78463V1070",
+      "listing_key": "TSE::1326",
+      "ticker": "1326",
+      "exchange": "TSE",
+      "name": "SPDR Gold Shares",
       "asset_type": "ETF",
       "action": "quarantined_unresolved_identifier",
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",

@@ -1,8 +1,8 @@
 {
   "global": {
     "official_symbols": 101172,
-    "matched": 71105,
-    "collisions": 11686,
+    "matched": 71184,
+    "collisions": 11607,
     "missing": 18381
   },
   "exchanges": [
@@ -2587,6 +2587,7 @@
           "target_exchange": "NASDAQ",
           "existing_exchanges": [
             "AMS",
+            "ASX",
             "LSE"
           ]
         },
@@ -4559,66 +4560,10 @@
     {
       "exchange": "TSE",
       "official_symbols": 4444,
-      "matched": 4103,
-      "collisions": 340,
+      "matched": 4182,
+      "collisions": 261,
       "missing": 1,
       "collision_examples": [
-        {
-          "ticker": "1305",
-          "name": "iFreeETF TOPIX (Yearly Dividend Type)",
-          "target_exchange": "TSE",
-          "existing_exchanges": [
-            "TWSE"
-          ]
-        },
-        {
-          "ticker": "1308",
-          "name": "Listed Index Fund TOPIX",
-          "target_exchange": "TSE",
-          "existing_exchanges": [
-            "TWSE"
-          ]
-        },
-        {
-          "ticker": "1309",
-          "name": "NEXT FUNDS ChinaAMC SSE50 Index Exchange Traded Fund",
-          "target_exchange": "TSE",
-          "existing_exchanges": [
-            "TWSE"
-          ]
-        },
-        {
-          "ticker": "1319",
-          "name": "NEXT FUNDS Nikkei 300 Index Exchange Traded Fund",
-          "target_exchange": "TSE",
-          "existing_exchanges": [
-            "TWSE"
-          ]
-        },
-        {
-          "ticker": "1325",
-          "name": "NEXT FUNDS Ibovespa Linked Exchange Traded Fund",
-          "target_exchange": "TSE",
-          "existing_exchanges": [
-            "TWSE"
-          ]
-        },
-        {
-          "ticker": "1326",
-          "name": "SPDR Gold Shares",
-          "target_exchange": "TSE",
-          "existing_exchanges": [
-            "TWSE"
-          ]
-        },
-        {
-          "ticker": "1343",
-          "name": "NEXT FUNDS REIT INDEX ETF",
-          "target_exchange": "TSE",
-          "existing_exchanges": [
-            "TPEX"
-          ]
-        },
         {
           "ticker": "1368",
           "name": "iFreeETF TOPIX Double Inverse (-2x) Index",
@@ -4638,6 +4583,62 @@
         {
           "ticker": "1417",
           "name": "MIRAIT ONE Corporation",
+          "target_exchange": "TSE",
+          "existing_exchanges": [
+            "TWSE"
+          ]
+        },
+        {
+          "ticker": "1432",
+          "name": "DORYOKU Co.,Ltd.",
+          "target_exchange": "TSE",
+          "existing_exchanges": [
+            "TWSE"
+          ]
+        },
+        {
+          "ticker": "1443",
+          "name": "Giken Holdings Co.,Ltd.",
+          "target_exchange": "TSE",
+          "existing_exchanges": [
+            "TWSE"
+          ]
+        },
+        {
+          "ticker": "1452",
+          "name": "YOKOHAMA WRIGHT Industries Co.,LTD",
+          "target_exchange": "TSE",
+          "existing_exchanges": [
+            "TWSE"
+          ]
+        },
+        {
+          "ticker": "1456",
+          "name": "iFreeETF Nikkei225 Inverse Index",
+          "target_exchange": "TSE",
+          "existing_exchanges": [
+            "TWSE"
+          ]
+        },
+        {
+          "ticker": "1457",
+          "name": "iFreeETF TOPIX Inverse (-1x) Index",
+          "target_exchange": "TSE",
+          "existing_exchanges": [
+            "TWSE"
+          ]
+        },
+        {
+          "ticker": "1459",
+          "name": "Rakuten ETF - Nikkei 225 Double Inverse Index",
+          "target_exchange": "TSE",
+          "existing_exchanges": [
+            "TWSE"
+          ]
+        },
+        {
+          "ticker": "1466",
+          "name": "iFreeETF JPX-Nikkei400 Double Inverse (-2x) Index",
           "target_exchange": "TSE",
           "existing_exchanges": [
             "TWSE"
@@ -4911,7 +4912,8 @@
           "name": "\u7b2c\u4e00\u5316\u6210\u63a7\u80a1(\u958b\u66fc)\u80a1\u4efd\u6709\u9650\u516c\u53f8",
           "target_exchange": "TWSE",
           "existing_exchanges": [
-            "TADAWUL"
+            "TADAWUL",
+            "TSE"
           ]
         },
         {
