@@ -6,13 +6,13 @@
     "large_evidenced_removal_override": false
   },
   "summary": {
-    "before_rows": 98861,
-    "after_rows": 98861,
+    "before_rows": 98860,
+    "after_rows": 98860,
     "overall_shrink_pct": 0.0,
     "removed_rows": 1,
     "evidenced_removed_rows": 1,
     "unevidenced_removed_rows": 0,
-    "critical_field_changes": 79,
+    "critical_field_changes": 81,
     "unevidenced_critical_field_changes": 0,
     "before_duplicate_listing_keys": 0,
     "after_duplicate_listing_keys": 0,
@@ -253,6 +253,18 @@
       "field_name": "etf_category",
       "old_value": "",
       "new_value": "Multi-Asset"
+    },
+    {
+      "listing_key": "TSX::ZINC",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Multi-Asset"
+    },
+    {
+      "listing_key": "WSE::ETFPZUGOLD",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Commodity"
     },
     {
       "listing_key": "XETRA::ACIE",
@@ -513,7 +525,7 @@
       "new_value": "FTPG",
       "before_row_sha256": "25a27278b3f8e6a5061e0e9653a6b4ef916d0fd488ccac4da1e6c873d0ea4afe",
       "effective_at": "",
-      "observed_at": "2026-12-20T13:16:55Z",
+      "observed_at": "2026-12-20T13:29:11Z",
       "source_key": "franklin_templeton_au",
       "source_url": "https://etf.franklintempleton.com/ftpg/",
       "source_report": "data/review_overrides/listing_transitions.csv",
@@ -920,8 +932,8 @@
     },
     {
       "exchange": "NASDAQ",
-      "before_rows": 4794,
-      "after_rows": 4794,
+      "before_rows": 4793,
+      "after_rows": 4793,
       "shrink_pct": 0.0,
       "removed_rows": 0,
       "unevidenced_removed_rows": 0,
