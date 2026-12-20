@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-20T17:11:11Z",
+  "generated_at": "2026-12-20T17:52:37Z",
   "policy": "canonical names are changed only by active official evidence matching listing_key, asset_type and the current valid ISIN",
-  "reconciled_rows": 1956,
+  "reconciled_rows": 1962,
   "applied_rows": 0,
-  "proposed_rows": 1956,
+  "proposed_rows": 1962,
   "csv": "data/reports/official_name_reconciliation.csv",
   "rows": [
     {
@@ -1879,6 +1879,36 @@
       "reference_scope": "exchange_directory",
       "source_url": "https://live.euronext.com/en/product_directory/data/etf-all-markets/download?mics=ALXA,ALXB,ALXL,ALXP,ATFX,BGEM,ENXB,ENXL,ETFP,ETLX,EXGM,MERK,MIVX,MLXB,MOTX,MTAA,MTAH,MTCH,SEDX,TNLA,TNLB,VPXB,WOMF,XACD,XAMC,XAMS,XATL,XBRU,XDUB,XESM,XLDN,XLIS,XMLI,XMOT,XMSM,XOAM,XOAS,XOBD,XOSL,XPAR,XPMC",
       "observation_id": "507c0299f9def82b82525b88",
+      "evidence_status": "active_official_exact_listing_isin_name"
+    },
+    {
+      "listing_key": "Euronext::UNIC",
+      "action": "proposed",
+      "ticker": "UNIC",
+      "exchange": "Euronext",
+      "asset_type": "ETF",
+      "isin": "LU2023678282",
+      "old_name": "Amundi MSCI Disruptive Technology UCITS ETF Acc EUR",
+      "new_name": "Amundi Global Memory Chips UCITS ETF Acc",
+      "source_key": "euronext_etfs",
+      "reference_scope": "exchange_directory",
+      "source_url": "https://live.euronext.com/en/product_directory/data/etf-all-markets/download?mics=ALXA,ALXB,ALXL,ALXP,ATFX,BGEM,ENXB,ENXL,ETFP,ETLX,EXGM,MERK,MIVX,MLXB,MOTX,MTAA,MTAH,MTCH,SEDX,TNLA,TNLB,VPXB,WOMF,XACD,XAMC,XAMS,XATL,XBRU,XDUB,XESM,XLDN,XLIS,XMLI,XMOT,XMSM,XOAM,XOAS,XOBD,XOSL,XPAR,XPMC",
+      "observation_id": "9a5dc4b4055d35111ec37574",
+      "evidence_status": "active_official_exact_listing_isin_name"
+    },
+    {
+      "listing_key": "Euronext::WUTS",
+      "action": "proposed",
+      "ticker": "WUTS",
+      "exchange": "Euronext",
+      "asset_type": "ETF",
+      "isin": "IE000A89Y2G7",
+      "old_name": "iShares MSCI World Utilities Sector Advanced UCITS ETF USD (Acc)",
+      "new_name": "iSh MSCI Wrld Util Sctr Advncd UCTS ETF",
+      "source_key": "euronext_etfs",
+      "reference_scope": "exchange_directory",
+      "source_url": "https://live.euronext.com/en/product_directory/data/etf-all-markets/download?mics=ALXA,ALXB,ALXL,ALXP,ATFX,BGEM,ENXB,ENXL,ETFP,ETLX,EXGM,MERK,MIVX,MLXB,MOTX,MTAA,MTAH,MTCH,SEDX,TNLA,TNLB,VPXB,WOMF,XACD,XAMC,XAMS,XATL,XBRU,XDUB,XESM,XLDN,XLIS,XMLI,XMOT,XMSM,XOAM,XOAS,XOBD,XOSL,XPAR,XPMC",
+      "observation_id": "9614b1a738e149cfa9c7d777",
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
@@ -20047,6 +20077,21 @@
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
+      "listing_key": "LSE::GFEB",
+      "action": "proposed",
+      "ticker": "GFEB",
+      "exchange": "LSE",
+      "asset_type": "ETF",
+      "isin": "IE000X8M8M80",
+      "old_name": "First Trust Vest U.S. Equity Moderate Buffer UCITS ETF - February Class A USD ACC",
+      "new_name": "FIRST TRUST GLOBAL FUNDS ICAV FT US EQT MOD BUF - FEB",
+      "source_key": "lse_price_explorer",
+      "reference_scope": "exchange_directory",
+      "source_url": "https://www.londonstockexchange.com/live-markets/market-data-dashboard/price-explorer",
+      "observation_id": "bbea6a36407beff57ae785a2",
+      "evidence_status": "active_official_exact_listing_isin_name"
+    },
+    {
       "listing_key": "LSE::GGRA",
       "action": "proposed",
       "ticker": "GGRA",
@@ -22597,6 +22642,21 @@
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
+      "listing_key": "LSE::UNIC",
+      "action": "proposed",
+      "ticker": "UNIC",
+      "exchange": "LSE",
+      "asset_type": "ETF",
+      "isin": "LU2023678282",
+      "old_name": "Amundi MSCI Disruptive Technology ESG Screened ETF Accumulation",
+      "new_name": "MULTI UNITS LUXEMBOURG AMUNDI GLOBAL MEMORY CHIPS UCITS ETF ACC",
+      "source_key": "lse_price_explorer",
+      "reference_scope": "exchange_directory",
+      "source_url": "https://www.londonstockexchange.com/live-markets/market-data-dashboard/price-explorer",
+      "observation_id": "20557962b3d5bf39a6cde3f3",
+      "evidence_status": "active_official_exact_listing_isin_name"
+    },
+    {
       "listing_key": "LSE::URND",
       "action": "proposed",
       "ticker": "URND",
@@ -24004,6 +24064,21 @@
       "reference_scope": "listed_companies_subset",
       "source_url": "https://www.six-group.com/fqs/ref.csv?select=FundLongName,ValorSymbol,FundReutersTicker,FundBloombergTicker,ValorNumber,ISIN,IssuerLongNameDesc,IssuerNameFull,TradingBaseCurrency,FundCurrency,ManagementFee,ReplicationMethodDesc,ManagementStyleDesc,MarketMakers,ClosingPrice,ClosingPerformance,ClosingDelta,FundUnderlyingDescription,BidVolume,BidPrice,AskVolume,AskPrice,MidSpread,PreviousClosingPrice,MarketDate,MarketTime,OpeningPrice,DailyLowPrice,OnMarketVolume,OffBookVolume,TotalTurnover,TotalTurnoverCHF,ProductLineDesc,AssetClassDesc,UnderlyingGeographicalDesc,LegalStructureCountryDesc,UnderlyingProviderDesc&where=ProductLine=ET*PortalSegment=FU&orderby=FundLongName&page=1&pagesize=99999",
       "observation_id": "30bd23717ea2e016d943bebf",
+      "evidence_status": "active_official_exact_listing_isin_name"
+    },
+    {
+      "listing_key": "SIX::QBIT",
+      "action": "proposed",
+      "ticker": "QBIT",
+      "exchange": "SIX",
+      "asset_type": "ETF",
+      "isin": "LU2023678282",
+      "old_name": "Amundi MSCI Disruptive Technology ESG Screened ETF Accumulation CHF",
+      "new_name": "Amundi Global Memory Chips UCITS ETF Acc",
+      "source_key": "six_etf_products",
+      "reference_scope": "listed_companies_subset",
+      "source_url": "https://www.six-group.com/fqs/ref.csv?select=FundLongName,ValorSymbol,FundReutersTicker,FundBloombergTicker,ValorNumber,ISIN,IssuerLongNameDesc,IssuerNameFull,TradingBaseCurrency,FundCurrency,ManagementFee,ReplicationMethodDesc,ManagementStyleDesc,MarketMakers,ClosingPrice,ClosingPerformance,ClosingDelta,FundUnderlyingDescription,BidVolume,BidPrice,AskVolume,AskPrice,MidSpread,PreviousClosingPrice,MarketDate,MarketTime,OpeningPrice,DailyLowPrice,OnMarketVolume,OffBookVolume,TotalTurnover,TotalTurnoverCHF,ProductLineDesc,AssetClassDesc,UnderlyingGeographicalDesc,LegalStructureCountryDesc,UnderlyingProviderDesc&where=ProductLine=ET*PortalSegment=FU&orderby=FundLongName&page=1&pagesize=99999",
+      "observation_id": "1d5b7551a9737cf92cd4a39d",
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
@@ -26929,6 +27004,21 @@
       "reference_scope": "listed_companies_subset",
       "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/1553442/2936716b8f6c2d7a0bb85337485bdcdb/data/Master_DataSheet_Download.xls",
       "observation_id": "06f5c4a7120a47d588af57ce",
+      "evidence_status": "active_official_exact_listing_isin_name"
+    },
+    {
+      "listing_key": "XETRA::DRUP",
+      "action": "proposed",
+      "ticker": "DRUP",
+      "exchange": "XETRA",
+      "asset_type": "ETF",
+      "isin": "LU2023678282",
+      "old_name": "Amundi MSCI Disruptive Technology ESG Screened ETF Accumulation EUR",
+      "new_name": "Amundi Global Memory Chips UCITS ETF Acc",
+      "source_key": "deutsche_boerse_etfs_etps",
+      "reference_scope": "listed_companies_subset",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/1553442/2936716b8f6c2d7a0bb85337485bdcdb/data/Master_DataSheet_Download.xls",
+      "observation_id": "0fdbdff2e77955846226994c",
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {

@@ -1,9 +1,9 @@
 {
   "global": {
     "official_symbols": 101172,
-    "matched": 71729,
-    "collisions": 11376,
-    "missing": 18067
+    "matched": 71891,
+    "collisions": 11293,
+    "missing": 17988
   },
   "exchanges": [
     {
@@ -1033,8 +1033,8 @@
       "exchange": "Borsa Italiana",
       "official_symbols": 2976,
       "matched": 651,
-      "collisions": 1767,
-      "missing": 558,
+      "collisions": 1771,
+      "missing": 554,
       "collision_examples": [
         {
           "ticker": "1PAS",
@@ -1401,9 +1401,9 @@
     {
       "exchange": "Euronext",
       "official_symbols": 2020,
-      "matched": 1356,
-      "collisions": 371,
-      "missing": 293,
+      "matched": 1454,
+      "collisions": 315,
+      "missing": 251,
       "collision_examples": [
         {
           "ticker": "26TP",
@@ -1499,21 +1499,6 @@
           "exchange": "Euronext"
         },
         {
-          "ticker": "28IU",
-          "name": "iShares iBonds Dec 2028 Term $ High Yield Corp UCITS ETF USD (Dist)",
-          "exchange": "Euronext"
-        },
-        {
-          "ticker": "29IU",
-          "name": "iShares iBonds Dec 2029 Term $ High Yield Corp UCITS ETF USD (Dist)",
-          "exchange": "Euronext"
-        },
-        {
-          "ticker": "35ID",
-          "name": "iShares iBonds Dec 2035 Term $ Corp UCITS ETF USD (Dist)",
-          "exchange": "Euronext"
-        },
-        {
           "ticker": "36ID",
           "name": "iSh iBonds Dec 2036 Term $ Corp USD Dist",
           "exchange": "Euronext"
@@ -1536,6 +1521,21 @@
         {
           "ticker": "ABBS",
           "name": "AB SCIENCE BSA",
+          "exchange": "Euronext"
+        },
+        {
+          "ticker": "ABBSA",
+          "name": "AB SCIENCE BSAAU25",
+          "exchange": "Euronext"
+        },
+        {
+          "ticker": "ABSBS",
+          "name": "AB SCIENCE BSA 25",
+          "exchange": "Euronext"
+        },
+        {
+          "ticker": "ACESD",
+          "name": "BNP Paribas Easy ESG Enhanced EUR Corp Bond UCITS ETF",
           "exchange": "Euronext"
         }
       ]
@@ -2333,9 +2333,9 @@
     {
       "exchange": "LSE",
       "official_symbols": 11184,
-      "matched": 7070,
-      "collisions": 762,
-      "missing": 3352,
+      "matched": 7134,
+      "collisions": 730,
+      "missing": 3320,
       "collision_examples": [
         {
           "ticker": "0GZJ",
@@ -3729,8 +3729,8 @@
       "exchange": "OTC",
       "official_symbols": 11925,
       "matched": 8266,
-      "collisions": 26,
-      "missing": 3633,
+      "collisions": 27,
+      "missing": 3632,
       "collision_examples": [
         {
           "ticker": "BCOW",
@@ -3773,6 +3773,15 @@
           ]
         },
         {
+          "ticker": "CYCL",
+          "name": "CYCCLONE INC",
+          "target_exchange": "OTC",
+          "existing_exchanges": [
+            "LSE",
+            "SIX"
+          ]
+        },
+        {
           "ticker": "DELX",
           "name": "DELEX HEALTHCARE GRP INC",
           "target_exchange": "OTC",
@@ -3803,14 +3812,6 @@
           "target_exchange": "OTC",
           "existing_exchanges": [
             "NASDAQ"
-          ]
-        },
-        {
-          "ticker": "INRE",
-          "name": "INLAND REAL EST INC TR",
-          "target_exchange": "OTC",
-          "existing_exchanges": [
-            "Euronext"
           ]
         }
       ],
