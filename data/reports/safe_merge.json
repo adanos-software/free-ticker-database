@@ -6,46 +6,26 @@
     "large_evidenced_removal_override": false
   },
   "summary": {
-    "before_rows": 98861,
-    "after_rows": 98860,
-    "overall_shrink_pct": 0.001012,
-    "removed_rows": 1,
-    "evidenced_removed_rows": 1,
+    "before_rows": 98860,
+    "after_rows": 99050,
+    "overall_shrink_pct": 0.0,
+    "removed_rows": 0,
+    "evidenced_removed_rows": 0,
     "unevidenced_removed_rows": 0,
     "critical_field_changes": 0,
     "unevidenced_critical_field_changes": 0,
     "before_duplicate_listing_keys": 0,
     "after_duplicate_listing_keys": 0,
     "generated_official_change_evidence_rows": 0,
-    "generated_reviewed_transition_evidence_rows": 1
+    "generated_reviewed_transition_evidence_rows": 0
   },
   "failures": [],
   "unevidenced_removed_listing_keys": [],
-  "evidenced_removed_listing_keys": [
-    "NASDAQ::ALIS"
-  ],
+  "evidenced_removed_listing_keys": [],
   "unevidenced_critical_field_changes": [],
   "critical_field_changes": [],
   "generated_official_change_evidence": [],
-  "generated_reviewed_transition_evidence": [
-    {
-      "listing_key": "NASDAQ::ALIS",
-      "ticker": "ALIS",
-      "exchange": "NASDAQ",
-      "event_type": "symbol_changed",
-      "field_name": "ticker",
-      "old_value": "ALIS",
-      "new_value": "GVAI",
-      "before_row_sha256": "6dd7af31f1c25179a3705ba6d2cab3538ca1f8a4ac72448f0a788db406cfac18",
-      "effective_at": "",
-      "observed_at": "2026-12-20T12:51:35Z",
-      "source_key": "sec_8k_name_symbol_change",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/2026767/000149315226057073/form8-k.htm",
-      "source_report": "data/review_overrides/listing_transitions.csv",
-      "observation_id": "9c382e4a3c20e2ca8d6e9feb",
-      "evidence_status": "reviewed"
-    }
-  ],
+  "generated_reviewed_transition_evidence": [],
   "venue_findings": [
     {
       "exchange": "ADX",
@@ -59,7 +39,7 @@
     {
       "exchange": "AMS",
       "before_rows": 787,
-      "after_rows": 787,
+      "after_rows": 801,
       "shrink_pct": 0.0,
       "removed_rows": 0,
       "unevidenced_removed_rows": 0,
@@ -284,7 +264,7 @@
     {
       "exchange": "Euronext",
       "before_rows": 1509,
-      "after_rows": 1509,
+      "after_rows": 1511,
       "shrink_pct": 0.0,
       "removed_rows": 0,
       "unevidenced_removed_rows": 0,
@@ -401,7 +381,7 @@
     {
       "exchange": "LSE",
       "before_rows": 7206,
-      "after_rows": 7206,
+      "after_rows": 7305,
       "shrink_pct": 0.0,
       "removed_rows": 0,
       "unevidenced_removed_rows": 0,
@@ -445,10 +425,10 @@
     },
     {
       "exchange": "NASDAQ",
-      "before_rows": 4794,
+      "before_rows": 4793,
       "after_rows": 4793,
-      "shrink_pct": 0.020859,
-      "removed_rows": 1,
+      "shrink_pct": 0.0,
+      "removed_rows": 0,
       "unevidenced_removed_rows": 0,
       "status": "pass"
     },
@@ -626,7 +606,7 @@
     {
       "exchange": "SIX",
       "before_rows": 1388,
-      "after_rows": 1388,
+      "after_rows": 1447,
       "shrink_pct": 0.0,
       "removed_rows": 0,
       "unevidenced_removed_rows": 0,
@@ -779,7 +759,7 @@
     {
       "exchange": "XETRA",
       "before_rows": 5709,
-      "after_rows": 5709,
+      "after_rows": 5725,
       "shrink_pct": 0.0,
       "removed_rows": 0,
       "unevidenced_removed_rows": 0,
