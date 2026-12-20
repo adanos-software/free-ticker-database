@@ -1,11 +1,11 @@
 {
   "summary": {
-    "generated_at": "2026-12-20T12:25:01Z",
-    "rows": 8338,
+    "generated_at": "2026-12-20T12:57:12Z",
+    "rows": 8340,
     "outcome_totals": {
-      "accepted_source_gap": 5213,
+      "accepted_source_gap": 5214,
       "core_exclusion_candidate": 741,
-      "official_fill_required": 2384
+      "official_fill_required": 2385
     },
     "class_totals": {
       "adr_cdr_or_depositary_identifier_gap": 10,
@@ -26,8 +26,8 @@
       "official_identifier_source_gap": 1,
       "official_industry_taxonomy_unavailable_gap": 404,
       "official_product_taxonomy_unavailable_gap": 128,
-      "official_reference_symbol_collision_gap": 1293,
-      "official_reference_unmatched_source_gap": 5442,
+      "official_reference_symbol_collision_gap": 1294,
+      "official_reference_unmatched_source_gap": 5443,
       "otc_sector_source_gap": 84,
       "shell_or_cpc_sector_gap": 7
     },
@@ -39,8 +39,8 @@
       "missing_sector_stock:accepted_source_gap": 488,
       "missing_sector_stock:core_exclusion_candidate": 44,
       "missing_sector_stock:official_fill_required": 31,
-      "official_reference_gap:accepted_source_gap": 4383,
-      "official_reference_gap:official_fill_required": 2352
+      "official_reference_gap:accepted_source_gap": 4384,
+      "official_reference_gap:official_fill_required": 2353
     },
     "policy": {
       "source_of_truth_program": "Every residual gap must have exactly one outcome: official_fill_required, accepted_source_gap, or core_exclusion_candidate.",
@@ -22446,6 +22446,23 @@
       "exchange": "Borsa Italiana",
       "asset_type": "Stock",
       "name": "eVISO S.p.A.",
+      "gap_class": "official_reference_symbol_collision_gap",
+      "source_of_truth_outcome": "accepted_source_gap",
+      "core_action": "keep_in_current_scope",
+      "fill_action": "leave_blank_until_source_available",
+      "review_needed": "true",
+      "decision_policy": "Keep the row as an explicit, review-gated source gap until the named source becomes available.",
+      "next_action": "Leave metadata blank, preserve the classification, and revisit only when a stronger source is found.",
+      "source_gate": "Do not close the gap from a same-symbol match on another exchange; require exact exchange/symbol/name/identifier evidence."
+    },
+    {
+      "field": "official_reference_gap",
+      "target_field": "official_reference",
+      "listing_key": "Borsa Italiana::FEUS",
+      "ticker": "FEUS",
+      "exchange": "Borsa Italiana",
+      "asset_type": "ETF",
+      "name": "Fidelity Euro Ultra Short Duration Bond UCITS ETF - Acc",
       "gap_class": "official_reference_symbol_collision_gap",
       "source_of_truth_outcome": "accepted_source_gap",
       "core_action": "keep_in_current_scope",
@@ -110642,6 +110659,23 @@
       "exchange": "Borsa Italiana",
       "asset_type": "ETF",
       "name": "Leverage Shares 3x Long Anthropic ETP",
+      "gap_class": "official_reference_unmatched_source_gap",
+      "source_of_truth_outcome": "official_fill_required",
+      "core_action": "keep_in_current_scope",
+      "fill_action": "fill_from_source",
+      "review_needed": "true",
+      "decision_policy": "Keep the row in scope and fill only from an official or reviewed source that satisfies the source gate.",
+      "next_action": "Prioritize source acquisition or parser work for this class before any manual override.",
+      "source_gate": "Require an active official reference match for the listing key, or a documented blocker/out-of-scope decision."
+    },
+    {
+      "field": "official_reference_gap",
+      "target_field": "official_reference",
+      "listing_key": "Borsa Italiana::AUTOC",
+      "ticker": "AUTOC",
+      "exchange": "Borsa Italiana",
+      "asset_type": "ETF",
+      "name": "Otala European Autocall Monthly Income (Dist)",
       "gap_class": "official_reference_unmatched_source_gap",
       "source_of_truth_outcome": "official_fill_required",
       "core_action": "keep_in_current_scope",

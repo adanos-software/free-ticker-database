@@ -1,12 +1,12 @@
 {
   "summary": {
-    "generated_at": "2026-12-20T12:25:00Z",
-    "rows": 8338,
+    "generated_at": "2026-12-20T12:57:12Z",
+    "rows": 8340,
     "field_totals": {
       "missing_etf_category": 200,
       "missing_isin_primary": 840,
       "missing_sector_stock": 563,
-      "official_reference_gap": 6735
+      "official_reference_gap": 6737
     },
     "class_totals": {
       "adr_cdr_or_depositary_identifier_gap": 10,
@@ -27,8 +27,8 @@
       "official_identifier_source_gap": 1,
       "official_industry_taxonomy_unavailable_gap": 404,
       "official_product_taxonomy_unavailable_gap": 128,
-      "official_reference_symbol_collision_gap": 1293,
-      "official_reference_unmatched_source_gap": 5442,
+      "official_reference_symbol_collision_gap": 1294,
+      "official_reference_unmatched_source_gap": 5443,
       "otc_sector_source_gap": 84,
       "shell_or_cpc_sector_gap": 7
     },
@@ -53,8 +53,8 @@
       "missing_sector_stock:official_industry_taxonomy_unavailable_gap": 404,
       "missing_sector_stock:otc_sector_source_gap": 84,
       "missing_sector_stock:shell_or_cpc_sector_gap": 7,
-      "official_reference_gap:official_reference_symbol_collision_gap": 1293,
-      "official_reference_gap:official_reference_unmatched_source_gap": 5442
+      "official_reference_gap:official_reference_symbol_collision_gap": 1294,
+      "official_reference_gap:official_reference_unmatched_source_gap": 5443
     },
     "top_exchanges_by_field": {
       "missing_etf_category": [
@@ -44682,6 +44682,23 @@
     {
       "field": "official_reference_gap",
       "target_field": "official_reference",
+      "listing_key": "Borsa Italiana::AUTOC",
+      "ticker": "AUTOC",
+      "exchange": "Borsa Italiana",
+      "asset_type": "ETF",
+      "name": "Otala European Autocall Monthly Income (Dist)",
+      "gap_class": "official_reference_unmatched_source_gap",
+      "review_needed": "true",
+      "confidence_policy": "An official venue source exists, but the row has no active exact official reference match; require refreshed official directory evidence, a scoped alias mapping, or a documented out-of-scope decision before changing the row.",
+      "recommended_next_source": "Fresh official exchange directory, scoped alias review, or source-of-truth decision.",
+      "source_gate": "Require an active official reference match for the listing key, or a documented blocker/out-of-scope decision.",
+      "source_gap_context": "listing_key=Borsa Italiana::AUTOC;exchange=Borsa Italiana;ticker=AUTOC;asset_type=ETF;field=official_reference_gap;target_field=official_reference",
+      "classification_context": "gap_class=official_reference_unmatched_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
+      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=official_reference;gap_class=official_reference_unmatched_source_gap"
+    },
+    {
+      "field": "official_reference_gap",
+      "target_field": "official_reference",
       "listing_key": "Borsa Italiana::CLAS",
       "ticker": "CLAS",
       "exchange": "Borsa Italiana",
@@ -44712,6 +44729,23 @@
       "source_gap_context": "listing_key=Borsa Italiana::ECLD;exchange=Borsa Italiana;ticker=ECLD;asset_type=ETF;field=official_reference_gap;target_field=official_reference",
       "classification_context": "gap_class=official_reference_unmatched_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=official_reference;gap_class=official_reference_unmatched_source_gap"
+    },
+    {
+      "field": "official_reference_gap",
+      "target_field": "official_reference",
+      "listing_key": "Borsa Italiana::FEUS",
+      "ticker": "FEUS",
+      "exchange": "Borsa Italiana",
+      "asset_type": "ETF",
+      "name": "Fidelity Euro Ultra Short Duration Bond UCITS ETF - Acc",
+      "gap_class": "official_reference_symbol_collision_gap",
+      "review_needed": "true",
+      "confidence_policy": "The ticker exists in official evidence for a different exchange or security; do not resolve by symbol alone. Require listing-keyed official evidence or keep the row as a documented collision-hidden gap.",
+      "recommended_next_source": "Official exchange directory plus listing-key review for the row's exchange/security.",
+      "source_gate": "Do not close the gap from a same-symbol match on another exchange; require exact exchange/symbol/name/identifier evidence.",
+      "source_gap_context": "listing_key=Borsa Italiana::FEUS;exchange=Borsa Italiana;ticker=FEUS;asset_type=ETF;field=official_reference_gap;target_field=official_reference",
+      "classification_context": "gap_class=official_reference_symbol_collision_gap;review_needed=true;confidence_policy_present=true;name_present=true",
+      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=official_reference;gap_class=official_reference_symbol_collision_gap"
     },
     {
       "field": "official_reference_gap",

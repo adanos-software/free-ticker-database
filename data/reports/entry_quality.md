@@ -1,21 +1,21 @@
 # Entry Quality Report
 
-Generated at: `2026-12-20T12:26:11Z`
+Generated at: `2026-12-20T12:58:27Z`
 
 ## Status Counts
 
 | Status | Rows |
 |---|---:|
 | notice | 14 |
-| pass | 87,617 |
-| source_gap | 11,181 |
+| pass | 87,715 |
+| source_gap | 11,183 |
 | warn | 49 |
 
 ## Issue Counts
 
 | Issue | Rows |
 |---|---:|
-| official_reference_gap | 6,735 |
+| official_reference_gap | 6,737 |
 | venue_missing_official_source | 3,287 |
 | expected_missing_primary_isin | 840 |
 | missing_stock_sector | 533 |

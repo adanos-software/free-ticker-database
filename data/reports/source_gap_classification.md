@@ -1,12 +1,12 @@
 # Source Gap Classification
 
-Generated at: `2026-12-20T12:25:00Z`
+Generated at: `2026-12-20T12:57:12Z`
 
 This report classifies residual metadata gaps after official and reviewed free-source backfills. It is a guardrail report: values remain empty unless a future source satisfies the listed source gate.
 
 ## Summary
 
-- Official reference-gap rows classified: `6735`
+- Official reference-gap rows classified: `6737`
 - Missing primary ISIN rows classified: `840`
 - Missing stock-sector rows classified: `563`
 - Missing ETF-category rows classified: `200`
@@ -15,8 +15,8 @@ This report classifies residual metadata gaps after official and reviewed free-s
 
 | Class | Rows |
 |---|---:|
-| official_reference_unmatched_source_gap | 5442 |
-| official_reference_symbol_collision_gap | 1293 |
+| official_reference_unmatched_source_gap | 5443 |
+| official_reference_symbol_collision_gap | 1294 |
 | fund_or_trust_identifier_gap | 522 |
 | official_industry_taxonomy_unavailable_gap | 404 |
 | official_product_taxonomy_unavailable_gap | 128 |

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T12:24:41Z",
+  "generated_at": "2026-12-20T12:56:50Z",
   "rows": [
     {
       "exchange": "FSX",
@@ -23,9 +23,9 @@
     },
     {
       "exchange": "LSE",
-      "collision_adjusted_recall_pct": 67.27,
-      "true_missing_excluding_collisions": 3398,
-      "collision_hidden_missing": 802,
+      "collision_adjusted_recall_pct": 67.34,
+      "true_missing_excluding_collisions": 3387,
+      "collision_hidden_missing": 813,
       "official_recall_pct": 62.45,
       "supplement_lane": "not_in_supplement_allowlist",
       "next_action": "repair parser/source coverage or add reviewed official evidence for true missing active symbols.",
@@ -52,22 +52,22 @@
       "rank": 5
     },
     {
-      "exchange": "Borsa Italiana",
-      "collision_adjusted_recall_pct": 44.61,
-      "true_missing_excluding_collisions": 575,
-      "collision_hidden_missing": 1938,
-      "official_recall_pct": 15.56,
-      "supplement_lane": "not_in_supplement_allowlist",
-      "next_action": "repair parser/source coverage or add reviewed official evidence for true missing active symbols.",
-      "rank": 6
-    },
-    {
       "exchange": "B3",
       "collision_adjusted_recall_pct": 75.6,
       "true_missing_excluding_collisions": 488,
       "collision_hidden_missing": 0,
       "official_recall_pct": 75.6,
       "supplement_lane": "collision_free_supplement",
+      "next_action": "repair parser/source coverage or add reviewed official evidence for true missing active symbols.",
+      "rank": 6
+    },
+    {
+      "exchange": "Borsa Italiana",
+      "collision_adjusted_recall_pct": 53.79,
+      "true_missing_excluding_collisions": 482,
+      "collision_hidden_missing": 1933,
+      "official_recall_pct": 18.85,
+      "supplement_lane": "not_in_supplement_allowlist",
       "next_action": "repair parser/source coverage or add reviewed official evidence for true missing active symbols.",
       "rank": 7
     },
