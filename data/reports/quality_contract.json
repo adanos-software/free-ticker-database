@@ -4,7 +4,7 @@
   "merge_status": "pass",
   "stable_status": "fail",
   "complete_status": "fail",
-  "dataset_sha256": "4c229d1594e254580decc5f5fdc927690bdaef613dcc0bfb0dc3d19a307f20f6",
+  "dataset_sha256": "2b7bff592b68e5edfe9a3374df445ccd36b582deb33caeb4ea4255ba91044ed6",
   "source_manifest_sha256": "b7d6982094a0f74f09e405315f28a78adb24a71e59491cc18ba6ced8d9c81fda",
   "git_commit": "779f26df8a107bff8aac723f5d40019237cabdfd",
   "summary": {
@@ -21,9 +21,9 @@
       "status": "pass",
       "details": {
         "summary": {
-          "ticker_rows": 66228,
+          "ticker_rows": 66224,
           "listing_rows": 99574,
-          "adanos_reference_rows": 66228,
+          "adanos_reference_rows": 66224,
           "entry_quality_rows": 99574,
           "error_gates": 88,
           "failed_error_gates": 0,
@@ -48,15 +48,15 @@
         "error": "",
         "counts": {
           "sources": 147,
-          "source_observations": 194167,
+          "source_observations": 193978,
           "venues": 87,
-          "issuers": 76122,
-          "instruments": 76122,
+          "issuers": 76118,
+          "instruments": 76118,
           "listings": 99581,
-          "identifier_assertions": 168531,
-          "field_assertions": 228219,
-          "provenance_gaps": 297463,
-          "listing_events": 99884,
+          "identifier_assertions": 168716,
+          "field_assertions": 228215,
+          "provenance_gaps": 297653,
+          "listing_events": 99695,
           "coverage_contracts": 136
         }
       }
@@ -523,7 +523,7 @@
       "scope": "stable",
       "status": "fail",
       "details": {
-        "gap_rows": 297463
+        "gap_rows": 297653
       }
     },
     {
@@ -540,7 +540,7 @@
       "scope": "complete",
       "status": "fail",
       "details": {
-        "missing_rows": 1722
+        "missing_rows": 1533
       }
     },
     {
@@ -548,7 +548,7 @@
       "scope": "complete",
       "status": "fail",
       "details": {
-        "missing_rows": 72
+        "missing_rows": 71
       }
     },
     {
