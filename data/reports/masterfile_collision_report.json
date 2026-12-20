@@ -1,9 +1,9 @@
 {
   "global": {
     "official_symbols": 101172,
-    "matched": 71422,
-    "collisions": 11608,
-    "missing": 18142
+    "matched": 71729,
+    "collisions": 11376,
+    "missing": 18067
   },
   "exchanges": [
     {
@@ -1032,9 +1032,9 @@
     {
       "exchange": "Borsa Italiana",
       "official_symbols": 2976,
-      "matched": 463,
-      "collisions": 1938,
-      "missing": 575,
+      "matched": 651,
+      "collisions": 1767,
+      "missing": 558,
       "collision_examples": [
         {
           "ticker": "1PAS",
@@ -1053,29 +1053,11 @@
           ]
         },
         {
-          "ticker": "28IY",
-          "name": "iShares iBonds 28 \u20ac Italy Govt UCITS ETF",
-          "target_exchange": "Borsa Italiana",
-          "existing_exchanges": [
-            "Euronext",
-            "XETRA"
-          ]
-        },
-        {
           "ticker": "29GA",
           "name": "iShares iBonds Dec 29 \u20ac Corp UCITS ETF A",
           "target_exchange": "Borsa Italiana",
           "existing_exchanges": [
             "SIX"
-          ]
-        },
-        {
-          "ticker": "29GI",
-          "name": "iShares iBonds Dec 29 EUR Corp UCITS ETF",
-          "target_exchange": "Borsa Italiana",
-          "existing_exchanges": [
-            "Euronext",
-            "XETRA"
           ]
         },
         {
@@ -1116,6 +1098,23 @@
           "name": "WISDOMTREE STOXX EUROPE TRAVEL & LEIS 2X",
           "target_exchange": "Borsa Italiana",
           "existing_exchanges": [
+            "LSE"
+          ]
+        },
+        {
+          "ticker": "30IA",
+          "name": "iShares iBonds Dec 30 \u20ac Corp UCITS ETF A",
+          "target_exchange": "Borsa Italiana",
+          "existing_exchanges": [
+            "SIX"
+          ]
+        },
+        {
+          "ticker": "3AAP",
+          "name": "LEVERAGE SHARES 3X APPLE ETP",
+          "target_exchange": "Borsa Italiana",
+          "existing_exchanges": [
+            "AMS",
             "LSE"
           ]
         }
@@ -1402,9 +1401,9 @@
     {
       "exchange": "Euronext",
       "official_symbols": 2020,
-      "matched": 1337,
-      "collisions": 380,
-      "missing": 303,
+      "matched": 1356,
+      "collisions": 371,
+      "missing": 293,
       "collision_examples": [
         {
           "ticker": "26TP",
@@ -1909,7 +1908,9 @@
           "name": "PT Aspirasi Hidup Indonesia Tbk",
           "target_exchange": "IDX",
           "existing_exchanges": [
-            "NYSE ARCA"
+            "Euronext",
+            "NYSE ARCA",
+            "SIX"
           ]
         },
         {
@@ -2332,9 +2333,9 @@
     {
       "exchange": "LSE",
       "official_symbols": 11184,
-      "matched": 6984,
-      "collisions": 801,
-      "missing": 3399,
+      "matched": 7070,
+      "collisions": 762,
+      "missing": 3352,
       "collision_examples": [
         {
           "ticker": "0GZJ",
@@ -2575,8 +2576,8 @@
       "exchange": "NASDAQ",
       "official_symbols": 5611,
       "matched": 4601,
-      "collisions": 55,
-      "missing": 955,
+      "collisions": 56,
+      "missing": 954,
       "collision_examples": [
         {
           "ticker": "AMEI",
@@ -3784,7 +3785,8 @@
           "name": "ELECTRIC METALS USA LTD",
           "target_exchange": "OTC",
           "existing_exchanges": [
-            "LSE"
+            "LSE",
+            "XETRA"
           ]
         },
         {
@@ -5297,8 +5299,8 @@
     {
       "exchange": "XETRA",
       "official_symbols": 5589,
-      "matched": 5406,
-      "collisions": 180,
+      "matched": 5420,
+      "collisions": 166,
       "missing": 3,
       "collision_examples": [
         {
