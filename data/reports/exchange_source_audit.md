@@ -1,6 +1,6 @@
 # Exchange Source Audit
 
-Generated at: `2026-12-20T12:38:22Z`
+Generated at: `2026-12-20T12:25:59Z`
 
 - Venues: `88`
 - Venue status: `{"missing": 5, "official_full": 50, "official_partial": 33}`
@@ -53,7 +53,7 @@ Generated at: `2026-12-20T12:38:22Z`
 | MSX | official_full | muscat_securities_companies |  | 108 | 86.11 | muscat_securities_companies | refresh_required | not_applicable |
 | Munich | missing |  | ETF|Stock | 0 |  |  | official_source_required | not_applicable |
 | NASDAQ | official_full | nasdaq_listed|nasdaq_trading_system_adds_deletes|sec_company_tickers_exchange |  | 5611 | 81.82 | nasdaq_trading_system_adds_deletes | refresh_required | not_applicable |
-| NEO | official_full | cboe_canada_listing_directory |  | 442 | 46.15 | cboe_canada_listing_directory | refresh_required | not_applicable |
+| NEO | official_full | cboe_canada_listing_directory |  | 442 | 74.89 | cboe_canada_listing_directory | refresh_required | not_applicable |
 | NGX | official_full | ngx_company_profile_directory|ngx_equities_price_list | ETF | 130 | 100.0 | ngx_company_profile_directory|ngx_equities_price_list | refresh_unavailable | not_applicable |
 | NMFQS | official_partial | nasdaq_mutual_fund_quotes |  | 0 |  | nasdaq_mutual_fund_quotes | denominator_missing | blocked_nonfresh_source |
 | NSE_IN | official_full | nse_india_securities_available |  | 3593 | 98.0 | nse_india_securities_available | refresh_required | not_applicable |
