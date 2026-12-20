@@ -4,9 +4,9 @@
   "merge_status": "pass",
   "stable_status": "fail",
   "complete_status": "fail",
-  "dataset_sha256": "cc31d6d61286eb55c27a94ed116eb94809165f5a76097e2fc27018c557c58acd",
+  "dataset_sha256": "f277de9a12fdf362e483f66630a4a050e02cb8f3971c62396c90aa2142459169",
   "source_manifest_sha256": "b7d6982094a0f74f09e405315f28a78adb24a71e59491cc18ba6ced8d9c81fda",
-  "git_commit": "584e71081bee904b5624620d0567edc356481aaf",
+  "git_commit": "e418b872215efd4f0f8230a669cd007f8eb0e0d0",
   "summary": {
     "checks": 20,
     "merge_failures": 0,
@@ -22,9 +22,9 @@
       "details": {
         "summary": {
           "ticker_rows": 66240,
-          "listing_rows": 99196,
+          "listing_rows": 99384,
           "adanos_reference_rows": 66240,
-          "entry_quality_rows": 99196,
+          "entry_quality_rows": 99384,
           "error_gates": 88,
           "failed_error_gates": 0,
           "info_gates": 5
@@ -48,15 +48,15 @@
         "error": "",
         "counts": {
           "sources": 147,
-          "source_observations": 193599,
+          "source_observations": 193787,
           "venues": 87,
-          "issuers": 76068,
-          "instruments": 76068,
-          "listings": 99203,
-          "identifier_assertions": 168477,
-          "field_assertions": 227672,
-          "provenance_gaps": 296374,
-          "listing_events": 99316,
+          "issuers": 76087,
+          "instruments": 76087,
+          "listings": 99391,
+          "identifier_assertions": 168496,
+          "field_assertions": 227855,
+          "provenance_gaps": 296943,
+          "listing_events": 99504,
           "coverage_contracts": 136
         }
       }
@@ -68,8 +68,8 @@
       "details": {
         "status": "pass",
         "summary": {
-          "before_rows": 99006,
-          "after_rows": 99196,
+          "before_rows": 99194,
+          "after_rows": 99384,
           "overall_shrink_pct": 0.0,
           "removed_rows": 0,
           "evidenced_removed_rows": 0,
@@ -88,8 +88,8 @@
       "scope": "merge",
       "status": "pass",
       "details": {
-        "listings": 99196,
-        "snapshot": 99196,
+        "listings": 99384,
+        "snapshot": 99384,
         "missing": 0,
         "extra": 0,
         "duplicate_listing_keys": 0,
@@ -101,7 +101,7 @@
       "scope": "merge",
       "status": "pass",
       "details": {
-        "decisions": 6758,
+        "decisions": 6777,
         "current_conflict_groups": 2054,
         "failure_count": 0,
         "sample": []
@@ -191,7 +191,7 @@
       "scope": "stable",
       "status": "fail",
       "details": {
-        "proposed_rows": 1951,
+        "proposed_rows": 1956,
         "sample": [
           "ADX::GRMNY",
           "ADX::JPANI",
@@ -220,12 +220,19 @@
           "Borsa Italiana::BTP10",
           "Borsa Italiana::CLMD",
           "Borsa Italiana::DBA",
+          "Borsa Italiana::EMBE",
           "Borsa Italiana::GHYEH",
           "Borsa Italiana::ICOP",
+          "Borsa Italiana::IEBB",
           "Borsa Italiana::INFH",
+          "Borsa Italiana::INFR",
+          "Borsa Italiana::ISAG",
           "Borsa Italiana::ITPD",
           "Borsa Italiana::KME",
           "Borsa Italiana::SCAR",
+          "Borsa Italiana::SEME",
+          "Borsa Italiana::VUAA",
+          "Borsa Italiana::VUSA",
           "Bursa::0148",
           "Bursa::0154",
           "Bursa::0155",
@@ -235,14 +242,7 @@
           "Bursa::0198",
           "Bursa::0212",
           "Bursa::0218",
-          "Bursa::0221",
-          "Bursa::0228",
-          "Bursa::0297",
-          "Bursa::0303",
-          "Bursa::0306",
-          "Bursa::0373",
-          "Bursa::0385",
-          "Bursa::1198"
+          "Bursa::0221"
         ]
       }
     },
@@ -523,7 +523,7 @@
       "scope": "stable",
       "status": "fail",
       "details": {
-        "gap_rows": 296374
+        "gap_rows": 296943
       }
     },
     {
@@ -572,7 +572,7 @@
       "scope": "complete",
       "status": "fail",
       "details": {
-        "missing_rows": 43529
+        "missing_rows": 43369
       }
     },
     {
