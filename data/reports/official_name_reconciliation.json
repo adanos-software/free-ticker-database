@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-20T15:03:50Z",
+  "generated_at": "2026-12-20T15:56:04Z",
   "policy": "canonical names are changed only by active official evidence matching listing_key, asset_type and the current valid ISIN",
-  "reconciled_rows": 1952,
+  "reconciled_rows": 1955,
   "applied_rows": 0,
-  "proposed_rows": 1952,
+  "proposed_rows": 1955,
   "csv": "data/reports/official_name_reconciliation.csv",
   "rows": [
     {
@@ -21892,6 +21892,36 @@
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
+      "listing_key": "LSE::SP1",
+      "action": "proposed",
+      "ticker": "SP1",
+      "exchange": "LSE",
+      "asset_type": "ETF",
+      "isin": "IE000MU0FDZ8",
+      "old_name": "L&G S&P 100 UCITS ETF USD Acc",
+      "new_name": "LEGAL & GENERAL UCITS ETF PLC L&G S&P 100 USD ACC",
+      "source_key": "lse_price_explorer",
+      "reference_scope": "exchange_directory",
+      "source_url": "https://www.londonstockexchange.com/live-markets/market-data-dashboard/price-explorer",
+      "observation_id": "9578cd711fe4e1f5c0c9e5ef",
+      "evidence_status": "active_official_exact_listing_isin_name"
+    },
+    {
+      "listing_key": "LSE::SP1G",
+      "action": "proposed",
+      "ticker": "SP1G",
+      "exchange": "LSE",
+      "asset_type": "ETF",
+      "isin": "IE000MU0FDZ8",
+      "old_name": "L&G S&P 100 UCITS ETF USD Acc",
+      "new_name": "LEGAL & GENERAL UCITS ETF PLC L&G S&P 100 USD ACC",
+      "source_key": "lse_price_explorer",
+      "reference_scope": "exchange_directory",
+      "source_url": "https://www.londonstockexchange.com/live-markets/market-data-dashboard/price-explorer",
+      "observation_id": "250f2ca87947b598c1d6d34c",
+      "evidence_status": "active_official_exact_listing_isin_name"
+    },
+    {
       "listing_key": "LSE::SP5G",
       "action": "proposed",
       "ticker": "SP5G",
@@ -22189,6 +22219,21 @@
       "reference_scope": "exchange_directory",
       "source_url": "https://www.londonstockexchange.com/live-markets/market-data-dashboard/price-explorer",
       "observation_id": "11391fa6bece0701d1304705",
+      "evidence_status": "active_official_exact_listing_isin_name"
+    },
+    {
+      "listing_key": "LSE::TIPS",
+      "action": "proposed",
+      "ticker": "TIPS",
+      "exchange": "LSE",
+      "asset_type": "ETF",
+      "isin": "IE00BZ0G8977",
+      "old_name": "State Street SPDR Bloomberg U.S. TIPS UCITS ETF USD Unhedged (Dist)",
+      "new_name": "SSGA SPDR ETFS EUROPE I PLC SS SPDR BLOOM US TIPS UCITS ETF",
+      "source_key": "lse_price_explorer",
+      "reference_scope": "exchange_directory",
+      "source_url": "https://www.londonstockexchange.com/live-markets/market-data-dashboard/price-explorer",
+      "observation_id": "f6fd89b29da9455508466250",
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {

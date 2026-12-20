@@ -1,9 +1,9 @@
 {
   "global": {
     "official_symbols": 101172,
-    "matched": 71231,
-    "collisions": 11637,
-    "missing": 18304
+    "matched": 71336,
+    "collisions": 11585,
+    "missing": 18251
   },
   "exchanges": [
     {
@@ -1036,8 +1036,8 @@
       "exchange": "Borsa Italiana",
       "official_symbols": 2976,
       "matched": 463,
-      "collisions": 1938,
-      "missing": 575,
+      "collisions": 1950,
+      "missing": 563,
       "collision_examples": [
         {
           "ticker": "1PAS",
@@ -1405,9 +1405,9 @@
     {
       "exchange": "Euronext",
       "official_symbols": 2020,
-      "matched": 1337,
-      "collisions": 380,
-      "missing": 303,
+      "matched": 1349,
+      "collisions": 372,
+      "missing": 299,
       "collision_examples": [
         {
           "ticker": "26TP",
@@ -2335,9 +2335,9 @@
     {
       "exchange": "LSE",
       "official_symbols": 11184,
-      "matched": 6984,
-      "collisions": 801,
-      "missing": 3399,
+      "matched": 7068,
+      "collisions": 754,
+      "missing": 3362,
       "collision_examples": [
         {
           "ticker": "0GZJ",
@@ -4813,7 +4813,10 @@
           "target_exchange": "TSXV",
           "existing_exchanges": [
             "ASX",
-            "NASDAQ"
+            "Euronext",
+            "LSE",
+            "NASDAQ",
+            "SIX"
           ]
         },
         {
@@ -5298,8 +5301,8 @@
     {
       "exchange": "XETRA",
       "official_symbols": 5589,
-      "matched": 5406,
-      "collisions": 180,
+      "matched": 5415,
+      "collisions": 171,
       "missing": 3,
       "collision_examples": [
         {
