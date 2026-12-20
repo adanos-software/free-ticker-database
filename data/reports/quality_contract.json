@@ -4,9 +4,9 @@
   "merge_status": "pass",
   "stable_status": "fail",
   "complete_status": "fail",
-  "dataset_sha256": "729b203d9a5ea0c46a836fe6f3f9caf78fb8ac63f2c455dcae9cf73b01db6d2f",
+  "dataset_sha256": "48403de98ea3e0c23073296e7aaafc402b61f0306879c2b63699661ba90d42ff",
   "source_manifest_sha256": "b7d6982094a0f74f09e405315f28a78adb24a71e59491cc18ba6ced8d9c81fda",
-  "git_commit": "3e0e00bf2d165c2244afd373768d9cbb32723ea5",
+  "git_commit": "58600d93d8bb134ba56e6ec85eb05208103c1e69",
   "summary": {
     "checks": 20,
     "merge_failures": 0,
@@ -21,10 +21,10 @@
       "status": "pass",
       "details": {
         "summary": {
-          "ticker_rows": 66186,
-          "listing_rows": 98915,
-          "adanos_reference_rows": 66186,
-          "entry_quality_rows": 98915,
+          "ticker_rows": 66349,
+          "listing_rows": 99106,
+          "adanos_reference_rows": 66349,
+          "entry_quality_rows": 99106,
           "error_gates": 88,
           "failed_error_gates": 0,
           "info_gates": 5
@@ -50,12 +50,12 @@
           "sources": 147,
           "source_observations": 193223,
           "venues": 87,
-          "issuers": 75970,
-          "instruments": 75970,
-          "listings": 98922,
+          "issuers": 76161,
+          "instruments": 76161,
+          "listings": 99113,
           "identifier_assertions": 168570,
-          "field_assertions": 227171,
-          "provenance_gaps": 295693,
+          "field_assertions": 227553,
+          "provenance_gaps": 296075,
           "listing_events": 98940,
           "coverage_contracts": 136
         }
@@ -68,8 +68,8 @@
       "details": {
         "status": "pass",
         "summary": {
-          "before_rows": 98815,
-          "after_rows": 98915,
+          "before_rows": 99006,
+          "after_rows": 99106,
           "overall_shrink_pct": 0.0,
           "removed_rows": 0,
           "evidenced_removed_rows": 0,
@@ -88,8 +88,8 @@
       "scope": "merge",
       "status": "pass",
       "details": {
-        "listings": 98915,
-        "snapshot": 98915,
+        "listings": 99106,
+        "snapshot": 99106,
         "missing": 0,
         "extra": 0,
         "duplicate_listing_keys": 0,
@@ -523,7 +523,7 @@
       "scope": "stable",
       "status": "fail",
       "details": {
-        "gap_rows": 295693
+        "gap_rows": 296075
       }
     },
     {
@@ -540,7 +540,7 @@
       "scope": "complete",
       "status": "fail",
       "details": {
-        "missing_rows": 1531
+        "missing_rows": 1722
       }
     },
     {
@@ -572,7 +572,7 @@
       "scope": "complete",
       "status": "fail",
       "details": {
-        "missing_rows": 44030
+        "missing_rows": 43878
       }
     },
     {
