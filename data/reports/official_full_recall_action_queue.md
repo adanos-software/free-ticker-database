@@ -7,16 +7,16 @@ Rows: `23`
 
 | Rank | Exchange | Collision-adjusted recall | True missing | Collision-hidden | Supplement lane |
 |---|---|---:|---:|---:|---|
-| 1 | FSX | 56.32 | 6013 | 4493 | refresh_only |
+| 1 | FSX | 56.33 | 6012 | 4494 | refresh_only |
 | 2 | OTC | 69.47 | 3633 | 26 | not_in_supplement_allowlist |
-| 3 | LSE | 67.27 | 3398 | 802 | not_in_supplement_allowlist |
+| 3 | LSE | 68.1 | 3316 | 789 | not_in_supplement_allowlist |
 | 4 | NYSE | 60.06 | 1285 | 569 | not_in_supplement_allowlist |
 | 5 | NASDAQ | 82.72 | 959 | 61 | not_in_supplement_allowlist |
-| 6 | Borsa Italiana | 44.61 | 575 | 1938 | not_in_supplement_allowlist |
+| 6 | Borsa Italiana | 44.65 | 574 | 1939 | not_in_supplement_allowlist |
 | 7 | B3 | 75.6 | 488 | 0 | collision_free_supplement |
-| 8 | Euronext | 81.57 | 302 | 381 | not_in_supplement_allowlist |
-| 9 | UPCOM | 0.68 | 293 | 523 | not_in_supplement_allowlist |
-| 10 | BATS | 83.5 | 272 | 61 | not_in_supplement_allowlist |
+| 8 | UPCOM | 0.68 | 293 | 523 | not_in_supplement_allowlist |
+| 9 | Euronext | 82.15 | 291 | 390 | not_in_supplement_allowlist |
+| 10 | BATS | 83.55 | 271 | 62 | not_in_supplement_allowlist |
 | 11 | KOSDAQ | 87.34 | 230 | 3 | not_in_supplement_allowlist |
 | 12 | PSX | 67.13 | 191 | 143 | not_in_supplement_allowlist |
 | 13 | KRX | 91.47 | 181 | 14 | not_in_supplement_allowlist |
