@@ -1,9 +1,9 @@
 {
   "global": {
     "official_symbols": 101172,
-    "matched": 71104,
-    "collisions": 11686,
-    "missing": 18382
+    "matched": 71231,
+    "collisions": 11649,
+    "missing": 18292
   },
   "exchanges": [
     {
@@ -2336,8 +2336,8 @@
       "exchange": "LSE",
       "official_symbols": 11184,
       "matched": 6984,
-      "collisions": 801,
-      "missing": 3399,
+      "collisions": 802,
+      "missing": 3398,
       "collision_examples": [
         {
           "ticker": "0GZJ",
@@ -2578,8 +2578,8 @@
       "exchange": "NASDAQ",
       "official_symbols": 5611,
       "matched": 4590,
-      "collisions": 60,
-      "missing": 961,
+      "collisions": 61,
+      "missing": 960,
       "collision_examples": [
         {
           "ticker": "AINF",
@@ -2720,9 +2720,9 @@
     {
       "exchange": "NEO",
       "official_symbols": 442,
-      "matched": 204,
-      "collisions": 71,
-      "missing": 167,
+      "matched": 331,
+      "collisions": 31,
+      "missing": 80,
       "collision_examples": [
         {
           "ticker": "ABB",
@@ -2757,35 +2757,11 @@
           ]
         },
         {
-          "ticker": "ANTY",
-          "name": "PURPOSE ANTHROPIC (ANT) YIELD SHARES ETF",
-          "target_exchange": "NEO",
-          "existing_exchanges": [
-            "NASDAQ"
-          ]
-        },
-        {
-          "ticker": "APLY",
-          "name": "APPLE (AAPL) YIELD SHARES PURPOSE ETF",
-          "target_exchange": "NEO",
-          "existing_exchanges": [
-            "NYSE ARCA"
-          ]
-        },
-        {
           "ticker": "ASMH",
           "name": "ASML CDR (CAD HEDGED)",
           "target_exchange": "NEO",
           "existing_exchanges": [
             "NYSE ARCA"
-          ]
-        },
-        {
-          "ticker": "ATAP",
-          "name": "AGF ENERGY TRANSITION AND ADAPTATION ETF",
-          "target_exchange": "NEO",
-          "existing_exchanges": [
-            "IDX"
           ]
         },
         {
@@ -2810,11 +2786,36 @@
           ]
         },
         {
-          "ticker": "BCCC",
-          "name": "GLOBAL X BITCOIN COVERED CALL ETF",
+          "ticker": "CHCL.B",
+          "name": "CI GLOBAL HEALTHCARE LEADERS INDEX ETF",
           "target_exchange": "NEO",
           "existing_exchanges": [
-            "BATS"
+            "TSX"
+          ]
+        },
+        {
+          "ticker": "DGX",
+          "name": "DIGI POWER X INC.",
+          "target_exchange": "NEO",
+          "existing_exchanges": [
+            "NYSE"
+          ]
+        },
+        {
+          "ticker": "DHL",
+          "name": "DHL CDR (CAD HEDGED)",
+          "target_exchange": "NEO",
+          "existing_exchanges": [
+            "XETRA",
+            "XHAN"
+          ]
+        },
+        {
+          "ticker": "DTEL",
+          "name": "DEUTSCHE TELEKOM CDR (CAD HEDGED)",
+          "target_exchange": "NEO",
+          "existing_exchanges": [
+            "PSE"
           ]
         }
       ],
@@ -2830,33 +2831,13 @@
           "exchange": "NEO"
         },
         {
-          "ticker": "ASMD",
-          "name": "AGF U.S. SMALL-MID CAP FUND",
-          "exchange": "NEO"
-        },
-        {
-          "ticker": "ATRB",
-          "name": "AGF TOTAL RETURN BOND FUND",
-          "exchange": "NEO"
-        },
-        {
           "ticker": "BCCC.U",
           "name": "GLOBAL X BITCOIN COVERED CALL ETF",
           "exchange": "NEO"
         },
         {
-          "ticker": "BCCL-U",
-          "name": "GLOBAL X ENHANCED BITCOIN COVERED CALL ETF",
-          "exchange": "NEO"
-        },
-        {
           "ticker": "BCCL.U",
           "name": "GLOBAL X ENHANCED BITCOIN COVERED CALL ETF",
-          "exchange": "NEO"
-        },
-        {
-          "ticker": "BDAY",
-          "name": "HAMILTON ENHANCED BITCOIN DAYMAX ETF",
           "exchange": "NEO"
         },
         {
@@ -2867,6 +2848,26 @@
         {
           "ticker": "BSAN",
           "name": "SANTANDER CDR (CAD HEDGED)",
+          "exchange": "NEO"
+        },
+        {
+          "ticker": "BYLD.B",
+          "name": "MANULIFE SMART ENHANCED YIELD BOND ETF - UNHEDGED UNITS",
+          "exchange": "NEO"
+        },
+        {
+          "ticker": "CANO",
+          "name": "CANON CDR (CAD HEDGED)",
+          "exchange": "NEO"
+        },
+        {
+          "ticker": "CESG.B",
+          "name": "CI MCSI WORLD ESG IMPACT INDEX ETF",
+          "exchange": "NEO"
+        },
+        {
+          "ticker": "CLU.C",
+          "name": "iSHARES US FUNDAMENTAL INDEX ETF",
           "exchange": "NEO"
         }
       ]
@@ -3079,8 +3080,8 @@
       "exchange": "NYSE",
       "official_symbols": 3786,
       "matched": 1932,
-      "collisions": 568,
-      "missing": 1286,
+      "collisions": 569,
+      "missing": 1285,
       "collision_examples": [
         {
           "ticker": "AB",
