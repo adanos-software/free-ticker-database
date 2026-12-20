@@ -9,13 +9,13 @@ Rows: `23`
 |---|---|---:|---:|---:|---|
 | 1 | FSX | 56.29 | 6021 | 4485 | refresh_only |
 | 2 | OTC | 69.47 | 3633 | 26 | not_in_supplement_allowlist |
-| 3 | LSE | 67.55 | 3378 | 774 | not_in_supplement_allowlist |
+| 3 | LSE | 68.11 | 3332 | 734 | not_in_supplement_allowlist |
 | 4 | NYSE | 60.09 | 1283 | 571 | not_in_supplement_allowlist |
-| 5 | NASDAQ | 82.81 | 955 | 55 | not_in_supplement_allowlist |
-| 6 | Borsa Italiana | 53.98 | 555 | 1770 | not_in_supplement_allowlist |
+| 5 | NASDAQ | 82.83 | 954 | 56 | not_in_supplement_allowlist |
+| 6 | Borsa Italiana | 54.2 | 550 | 1775 | not_in_supplement_allowlist |
 | 7 | B3 | 75.6 | 488 | 0 | collision_free_supplement |
 | 8 | UPCOM | 0.68 | 293 | 523 | not_in_supplement_allowlist |
-| 9 | Euronext | 82.56 | 291 | 351 | not_in_supplement_allowlist |
+| 9 | Euronext | 83.2 | 282 | 341 | not_in_supplement_allowlist |
 | 10 | KOSDAQ | 87.34 | 230 | 3 | not_in_supplement_allowlist |
 | 11 | PSX | 67.13 | 191 | 143 | not_in_supplement_allowlist |
 | 12 | KRX | 91.47 | 181 | 14 | not_in_supplement_allowlist |
