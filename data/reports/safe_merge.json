@@ -1,51 +1,1793 @@
 {
-  "status": "pass",
+  "status": "fail",
   "thresholds": {
     "total_shrink_pct": 0.25,
     "venue_shrink_pct": 2.0,
     "large_evidenced_removal_override": false
   },
   "summary": {
-    "before_rows": 98861,
+    "before_rows": 99384,
     "after_rows": 98860,
-    "overall_shrink_pct": 0.001012,
-    "removed_rows": 1,
-    "evidenced_removed_rows": 1,
-    "unevidenced_removed_rows": 0,
-    "critical_field_changes": 0,
-    "unevidenced_critical_field_changes": 0,
+    "overall_shrink_pct": 0.527248,
+    "removed_rows": 570,
+    "evidenced_removed_rows": 0,
+    "unevidenced_removed_rows": 570,
+    "critical_field_changes": 103,
+    "unevidenced_critical_field_changes": 94,
     "before_duplicate_listing_keys": 0,
     "after_duplicate_listing_keys": 0,
     "generated_official_change_evidence_rows": 0,
-    "generated_reviewed_transition_evidence_rows": 1
+    "generated_reviewed_transition_evidence_rows": 0
   },
-  "failures": [],
-  "unevidenced_removed_listing_keys": [],
-  "evidenced_removed_listing_keys": [
-    "NASDAQ::ALIS"
+  "failures": [
+    "570 listing removals lack exact, current-row evidence",
+    "94 critical field changes lack exact evidence",
+    "overall row shrink 0.527% exceeds review threshold 0.250%",
+    "BATS row shrink 10.580% exceeds review threshold 2.000%",
+    "Borsa Italiana row shrink 26.705% exceeds review threshold 2.000%",
+    "SIX row shrink 3.812% exceeds review threshold 2.000%"
   ],
-  "unevidenced_critical_field_changes": [],
-  "critical_field_changes": [],
-  "generated_official_change_evidence": [],
-  "generated_reviewed_transition_evidence": [
+  "unevidenced_removed_listing_keys": [
+    "AMS::AIRR",
+    "AMS::IART",
+    "AMS::LJPN",
+    "AMS::MAXD",
+    "AMS::MAXM",
+    "AMS::NASQ",
+    "AMS::STAR",
+    "AMS::TEND",
+    "AMS::TENJ",
+    "AMS::TENM",
+    "AMS::USDB",
+    "AMS::USEB",
+    "AMS::V3MA",
+    "ASX::FTPG",
+    "BATS::AAAB",
+    "BATS::ACHX",
+    "BATS::ACLZ",
+    "BATS::ACMM",
+    "BATS::ADIU",
+    "BATS::ALA",
+    "BATS::AMAA",
+    "BATS::APHG",
+    "BATS::APMI",
+    "BATS::APPC",
+    "BATS::ARKI",
+    "BATS::ARMA",
+    "BATS::ASMZ",
+    "BATS::ASTG",
+    "BATS::ASTT",
+    "BATS::AUGC",
+    "BATS::AV",
+    "BATS::AVAZ",
+    "BATS::AVGC",
+    "BATS::BEC",
+    "BATS::BLCK",
+    "BATS::BREW",
+    "BATS::BRZX",
+    "BATS::CAMC",
+    "BATS::CARX",
+    "BATS::CAUG",
+    "BATS::CBOT",
+    "BATS::CCPX",
+    "BATS::CDNG",
+    "BATS::CHNL",
+    "BATS::CHNU",
+    "BATS::CIFC",
+    "BATS::CIR",
+    "BATS::CJUL",
+    "BATS::CJUN",
+    "BATS::CMAY",
+    "BATS::COIX",
+    "BATS::CRD",
+    "BATS::CRDD",
+    "BATS::CRDX",
+    "BATS::CRUC",
+    "BATS::CTJL",
+    "BATS::CTJN",
+    "BATS::CTMA",
+    "BATS::DOCK",
+    "BATS::EHCC",
+    "BATS::EMAU",
+    "BATS::EMJL",
+    "BATS::EMJN",
+    "BATS::EMMY",
+    "BATS::EMXX",
+    "BATS::ENTL",
+    "BATS::EO",
+    "BATS::ETNG",
+    "BATS::FBX",
+    "BATS::FOMG",
+    "BATS::GANZ",
+    "BATS::GLAM",
+    "BATS::GLX",
+    "BATS::GMEC",
+    "BATS::GNMX",
+    "BATS::HJLY",
+    "BATS::HMAY",
+    "BATS::HOID",
+    "BATS::HULL",
+    "BATS::HYGM",
+    "BATS::IDJL",
+    "BATS::IDJN",
+    "BATS::IDMY",
+    "BATS::IONC",
+    "BATS::IOSX",
+    "BATS::JULC",
+    "BATS::JUNC",
+    "BATS::KEYG",
+    "BATS::KEYX",
+    "BATS::KRWX",
+    "BATS::KYC",
+    "BATS::LASC",
+    "BATS::LATR",
+    "BATS::LIGB",
+    "BATS::LRNX",
+    "BATS::LTB",
+    "BATS::MAYC",
+    "BATS::MCHG",
+    "BATS::MIC",
+    "BATS::MNSX",
+    "BATS::MSIX",
+    "BATS::MSTC",
+    "BATS::MTSG",
+    "BATS::NFX",
+    "BATS::NVC",
+    "BATS::NXPG",
+    "BATS::NYNY",
+    "BATS::ODDZ",
+    "BATS::ONG",
+    "BATS::ONTX",
+    "BATS::ONX",
+    "BATS::OPTO",
+    "BATS::ORAC",
+    "BATS::OSSL",
+    "BATS::PLTL",
+    "BATS::PTNT",
+    "BATS::QAU",
+    "BATS::QJL",
+    "BATS::QJN",
+    "BATS::QMY",
+    "BATS::QQJL",
+    "BATS::QQJN",
+    "BATS::RKX",
+    "BATS::RMBC",
+    "BATS::RMBX",
+    "BATS::SCJL",
+    "BATS::SCJN",
+    "BATS::SCMY",
+    "BATS::SIMX",
+    "BATS::SMCC",
+    "BATS::SMTG",
+    "BATS::SPCQ",
+    "BATS::STLU",
+    "BATS::STYL",
+    "BATS::SVTN",
+    "BATS::TAJX",
+    "BATS::TELG",
+    "BATS::TESC",
+    "BATS::TNTW",
+    "BATS::TPLX",
+    "BATS::TSEG",
+    "BATS::TTTT",
+    "BATS::TWSC",
+    "BATS::UB",
+    "BATS::UCTX",
+    "BATS::UMAL",
+    "BATS::UMCX",
+    "BATS::USSX",
+    "BATS::USX",
+    "BATS::VELL",
+    "BATS::VRC",
+    "BATS::WATS",
+    "BATS::WDAI",
+    "BATS::WEBX",
+    "BATS::WNDR",
+    "BATS::WR",
+    "BATS::WX",
+    "BATS::WYFL",
+    "BATS::XAGI",
+    "BATS::XBIX",
+    "BATS::XCOM",
+    "BATS::XEUR",
+    "BATS::XHOA",
+    "BATS::XIGV",
+    "BATS::XIWC",
+    "BATS::XKRE",
+    "BATS::XLBX",
+    "BATS::XLEX",
+    "BATS::XLFX",
+    "BATS::XLIX",
+    "BATS::XLKX",
+    "BATS::XLPX",
+    "BATS::XLUX",
+    "BATS::XLVX",
+    "BATS::XLYX",
+    "BATS::XPAV",
+    "BATS::XQTM",
+    "BATS::XSEM",
+    "BATS::XTAI",
+    "BATS::XW",
+    "BATS::XXQQ",
+    "Borsa Italiana::28IY",
+    "Borsa Italiana::29GI",
+    "Borsa Italiana::30IG",
+    "Borsa Italiana::4BRZ",
+    "Borsa Italiana::ACWE",
+    "Borsa Italiana::AGED",
+    "Borsa Italiana::AGGH",
+    "Borsa Italiana::AIAA",
+    "Borsa Italiana::AINF",
+    "Borsa Italiana::AXEE",
+    "Borsa Italiana::BLTH",
+    "Borsa Italiana::CEBE",
+    "Borsa Italiana::CEUD",
+    "Borsa Italiana::CITY",
+    "Borsa Italiana::CNYB",
+    "Borsa Italiana::COPM",
+    "Borsa Italiana::CORP",
+    "Borsa Italiana::CRPA",
+    "Borsa Italiana::CSBGE3",
+    "Borsa Italiana::CSBGE7",
+    "Borsa Italiana::CSBGU3",
+    "Borsa Italiana::CSBGU7",
+    "Borsa Italiana::CSCA",
+    "Borsa Italiana::CSEMAS",
+    "Borsa Italiana::CSEMU",
+    "Borsa Italiana::CSEMUS",
+    "Borsa Italiana::CSJP",
+    "Borsa Italiana::CSKR",
+    "Borsa Italiana::CSMIB",
+    "Borsa Italiana::CSNDX",
+    "Borsa Italiana::CSNKY",
+    "Borsa Italiana::CSPXJ",
+    "Borsa Italiana::CSSPX",
+    "Borsa Italiana::CSSX5E",
+    "Borsa Italiana::CSUS",
+    "Borsa Italiana::CSUSS",
+    "Borsa Italiana::DFND",
+    "Borsa Italiana::DFNS",
+    "Borsa Italiana::DGTL",
+    "Borsa Italiana::DJSC",
+    "Borsa Italiana::ECAR",
+    "Borsa Italiana::EDME",
+    "Borsa Italiana::EHYA",
+    "Borsa Italiana::EIMI",
+    "Borsa Italiana::EJPY",
+    "Borsa Italiana::EMBE",
+    "Borsa Italiana::EMCR",
+    "Borsa Italiana::EMEE",
+    "Borsa Italiana::EMEG",
+    "Borsa Italiana::EMSA",
+    "Borsa Italiana::EMUL",
+    "Borsa Italiana::EMV",
+    "Borsa Italiana::ENMU",
+    "Borsa Italiana::ENWD",
+    "Borsa Italiana::EQQQ",
+    "Borsa Italiana::ERNE",
+    "Borsa Italiana::EUE",
+    "Borsa Italiana::EUN",
+    "Borsa Italiana::EWSP",
+    "Borsa Italiana::EXCH",
+    "Borsa Italiana::FLTR",
+    "Borsa Italiana::FTEW",
+    "Borsa Italiana::FWRA",
+    "Borsa Italiana::FXC",
+    "Borsa Italiana::GRON",
+    "Borsa Italiana::HEAL",
+    "Borsa Italiana::HMWD",
+    "Borsa Italiana::HYLD",
+    "Borsa Italiana::I500",
+    "Borsa Italiana::IAPD",
+    "Borsa Italiana::IART",
+    "Borsa Italiana::IB27",
+    "Borsa Italiana::IB36",
+    "Borsa Italiana::IBCI",
+    "Borsa Italiana::IBCX",
+    "Borsa Italiana::IBE7",
+    "Borsa Italiana::IBGL",
+    "Borsa Italiana::IBGM",
+    "Borsa Italiana::IBGS",
+    "Borsa Italiana::IBGX",
+    "Borsa Italiana::IBGY",
+    "Borsa Italiana::IBGZ",
+    "Borsa Italiana::IBTM",
+    "Borsa Italiana::IBTS",
+    "Borsa Italiana::IBZL",
+    "Borsa Italiana::ICOV",
+    "Borsa Italiana::IDVY",
+    "Borsa Italiana::IEAC",
+    "Borsa Italiana::IEAG",
+    "Borsa Italiana::IEBB",
+    "Borsa Italiana::IEEM",
+    "Borsa Italiana::IEGE",
+    "Borsa Italiana::IEMB",
+    "Borsa Italiana::IEMO",
+    "Borsa Italiana::IEQU",
+    "Borsa Italiana::IESE",
+    "Borsa Italiana::IESZ",
+    "Borsa Italiana::IEUX",
+    "Borsa Italiana::IEVL",
+    "Borsa Italiana::IEXF",
+    "Borsa Italiana::IFLX",
+    "Borsa Italiana::IFSE",
+    "Borsa Italiana::IFSW",
+    "Borsa Italiana::IG31",
+    "Borsa Italiana::IG32",
+    "Borsa Italiana::IG33",
+    "Borsa Italiana::IG34",
+    "Borsa Italiana::IH2O",
+    "Borsa Italiana::IHYG",
+    "Borsa Italiana::IHYU",
+    "Borsa Italiana::IITB",
+    "Borsa Italiana::IJPE",
+    "Borsa Italiana::IJPN",
+    "Borsa Italiana::IMEU",
+    "Borsa Italiana::INAA",
+    "Borsa Italiana::INFR",
+    "Borsa Italiana::INRG",
+    "Borsa Italiana::ISAC",
+    "Borsa Italiana::ISAG",
+    "Borsa Italiana::ISF",
+    "Borsa Italiana::ISJP",
+    "Borsa Italiana::ITPS",
+    "Borsa Italiana::ITWN",
+    "Borsa Italiana::IUKD",
+    "Borsa Italiana::IUSA",
+    "Borsa Italiana::IUSE",
+    "Borsa Italiana::IUSP",
+    "Borsa Italiana::IWDE",
+    "Borsa Italiana::IWDP",
+    "Borsa Italiana::IWDS",
+    "Borsa Italiana::IWMO",
+    "Borsa Italiana::IWQU",
+    "Borsa Italiana::IWRD",
+    "Borsa Italiana::IWSZ",
+    "Borsa Italiana::IWVL",
+    "Borsa Italiana::LOCK",
+    "Borsa Italiana::LQDE",
+    "Borsa Italiana::LTAM",
+    "Borsa Italiana::MAXJ",
+    "Borsa Italiana::MAXS",
+    "Borsa Italiana::METL",
+    "Borsa Italiana::MVEU",
+    "Borsa Italiana::MVOL",
+    "Borsa Italiana::MVUS",
+    "Borsa Italiana::NDIA",
+    "Borsa Italiana::PHAU",
+    "Borsa Italiana::RBOT",
+    "Borsa Italiana::SAUS",
+    "Borsa Italiana::SAWD",
+    "Borsa Italiana::SDHY",
+    "Borsa Italiana::SE15",
+    "Borsa Italiana::SEGA",
+    "Borsa Italiana::SEMA",
+    "Borsa Italiana::SEME",
+    "Borsa Italiana::SEML",
+    "Borsa Italiana::SGLN",
+    "Borsa Italiana::SJPA",
+    "Borsa Italiana::SMEA",
+    "Borsa Italiana::SP20",
+    "Borsa Italiana::SP5A",
+    "Borsa Italiana::SPXJ",
+    "Borsa Italiana::SPXS",
+    "Borsa Italiana::SPY5",
+    "Borsa Italiana::STEN",
+    "Borsa Italiana::SUAS",
+    "Borsa Italiana::SUJP",
+    "Borsa Italiana::SUSE",
+    "Borsa Italiana::SUSM",
+    "Borsa Italiana::SUSW",
+    "Borsa Italiana::SWDA",
+    "Borsa Italiana::SWRD",
+    "Borsa Italiana::TDIV",
+    "Borsa Italiana::THEW",
+    "Borsa Italiana::VEUR",
+    "Borsa Italiana::VEVE",
+    "Borsa Italiana::VFEM",
+    "Borsa Italiana::VHVE",
+    "Borsa Italiana::VHYL",
+    "Borsa Italiana::VUAA",
+    "Borsa Italiana::VUKE",
+    "Borsa Italiana::VUSA",
+    "Borsa Italiana::VWCE",
+    "Borsa Italiana::VWRL",
+    "Borsa Italiana::WHCS",
+    "Borsa Italiana::WING",
+    "Borsa Italiana::WITS",
+    "Borsa Italiana::WOEE",
+    "Borsa Italiana::XDWD",
+    "Euronext::ACES",
+    "Euronext::AGES",
+    "Euronext::AJASE",
+    "Euronext::AUSSD",
+    "Euronext::CLIM",
+    "Euronext::DAPP",
+    "Euronext::DRAM",
+    "Euronext::GOV10",
+    "Euronext::GQEM",
+    "Euronext::GQUS",
+    "Euronext::GQWD",
+    "Euronext::INFL",
+    "Euronext::PAACU",
+    "Euronext::QEUR",
+    "Euronext::SRIC7",
+    "Euronext::TRYP",
+    "Euronext::WPAI",
+    "Euronext::WSPC",
+    "Euronext::XUSA",
+    "LSE::3DCB",
+    "LSE::3DCG",
+    "LSE::3DUG",
+    "LSE::3DUS",
+    "LSE::ACED",
+    "LSE::AEGB",
+    "LSE::AEUR",
+    "LSE::AIRR",
+    "LSE::AJAS",
+    "LSE::ALGB",
+    "LSE::ALLC",
+    "LSE::AUSS",
+    "LSE::AZUQ",
+    "LSE::AZUS",
+    "LSE::BGUG",
+    "LSE::BGUS",
+    "LSE::BRGB",
+    "LSE::BRIU",
+    "LSE::C7GB",
+    "LSE::CPRI",
+    "LSE::CURE",
+    "LSE::DAPP",
+    "LSE::DGXU",
+    "LSE::DRAM",
+    "LSE::EGBD",
+    "LSE::EMDV",
+    "LSE::EPEJ",
+    "LSE::EPGB",
+    "LSE::EUZG",
+    "LSE::EUZU",
+    "LSE::EXCG",
+    "LSE::EXCU",
+    "LSE::FEIG",
+    "LSE::G10G",
+    "LSE::GOV1",
+    "LSE::GQEM",
+    "LSE::GQME",
+    "LSE::GQUS",
+    "LSE::GQWD",
+    "LSE::GSQU",
+    "LSE::GSWD",
+    "LSE::GUAR",
+    "LSE::GUAU",
+    "LSE::GUGB",
+    "LSE::IART",
+    "LSE::INFL",
+    "LSE::MAXD",
+    "LSE::MAXM",
+    "LSE::N100",
+    "LSE::PAAC",
+    "LSE::PAGB",
+    "LSE::PAIG",
+    "LSE::QANT",
+    "LSE::QGRW",
+    "LSE::QREG",
+    "LSE::QREM",
+    "LSE::QREU",
+    "LSE::QRGE",
+    "LSE::QRME",
+    "LSE::QRSU",
+    "LSE::QRUE",
+    "LSE::QRUS",
+    "LSE::RDTG",
+    "LSE::RDYN",
+    "LSE::ROE",
+    "LSE::ROES",
+    "LSE::S5GB",
+    "LSE::SPUS",
+    "LSE::SRC7",
+    "LSE::STRR",
+    "LSE::TEND",
+    "LSE::TENJ",
+    "LSE::TENM",
+    "LSE::TRIP",
+    "LSE::USAX",
+    "LSE::USDB",
+    "LSE::USEB",
+    "LSE::V3MA",
+    "LSE::WETF",
+    "LSE::WETG",
+    "LSE::WMGB",
+    "LSE::WMTE",
+    "LSE::WSPC",
+    "LSE::WSPG",
+    "LSE::XEES",
+    "LSE::XEEU",
+    "NASDAQ::AHIC",
+    "NASDAQ::AHYM",
+    "NASDAQ::AINF",
+    "NASDAQ::AIX",
+    "NASDAQ::ASD",
+    "NASDAQ::ATC",
+    "NASDAQ::EEE",
+    "NASDAQ::HWO",
+    "NASDAQ::MGOL",
+    "NASDAQ::TRUI",
+    "NASDAQ::TRUO",
+    "NYSE ARCA::BTCK",
+    "NYSE ARCA::CLIM",
+    "NYSE ARCA::MHIG",
+    "NYSE ARCA::MWHS",
+    "NYSE ARCA::UCOP",
+    "NYSE ARCA::UPAL",
+    "NYSE ARCA::UPLT",
+    "NYSE ARCA::USMD",
+    "NYSE ARCA::VGTX",
+    "NYSE ARCA::XLEM",
+    "NYSE ARCA::XLKM",
+    "NYSE ARCA::XLPM",
+    "NYSE ARCA::XLYM",
+    "SIX::3DCG",
+    "SIX::3DUS",
+    "SIX::ACES",
+    "SIX::AGES",
+    "SIX::AIRR",
+    "SIX::AJASE",
+    "SIX::ALLC",
+    "SIX::ASCC",
+    "SIX::AUSSD",
+    "SIX::AZUQ",
+    "SIX::BGUS",
+    "SIX::BRIXU",
+    "SIX::CURE",
+    "SIX::DAPP",
+    "SIX::DRAM",
+    "SIX::EMDV",
+    "SIX::EMGXC",
+    "SIX::EPEJ",
+    "SIX::EUZON",
+    "SIX::FEIG",
+    "SIX::FLCV",
+    "SIX::GOV10",
+    "SIX::GQEM",
+    "SIX::GQUS",
+    "SIX::GQWD",
+    "SIX::GUARD",
+    "SIX::IART",
+    "SIX::INFL",
+    "SIX::MAXD",
+    "SIX::MAXM",
+    "SIX::MUSRI",
+    "SIX::N100",
+    "SIX::PAACU",
+    "SIX::QANT",
+    "SIX::QEURO",
+    "SIX::QGRW",
+    "SIX::QQQE",
+    "SIX::QREM",
+    "SIX::QREU",
+    "SIX::QRGE",
+    "SIX::QRUS",
+    "SIX::RDYN",
+    "SIX::SPEUS",
+    "SIX::SRIC7",
+    "SIX::STRR",
+    "SIX::TEND",
+    "SIX::TENJ",
+    "SIX::TENM",
+    "SIX::TRYP",
+    "SIX::USDB",
+    "SIX::USEB",
+    "SIX::V3MA",
+    "SIX::WEMTE",
+    "SIX::WETF",
+    "SIX::WPAI",
+    "SIX::WSPC",
+    "SIX::XEEU",
+    "SIX::XUSA",
+    "XETRA::ASCI",
+    "XETRA::BCFN",
+    "XETRA::CURE",
+    "XETRA::EMUS",
+    "XETRA::ESAB",
+    "XETRA::FEIG",
+    "XETRA::FLCV",
+    "XETRA::KLMT",
+    "XETRA::NADA",
+    "XETRA::QGRW",
+    "XETRA::ROE",
+    "XETRA::SPYV",
+    "XETRA::WELL",
+    "XETRA::XCBE"
+  ],
+  "evidenced_removed_listing_keys": [],
+  "unevidenced_critical_field_changes": [
     {
-      "listing_key": "NASDAQ::ALIS",
-      "ticker": "ALIS",
-      "exchange": "NASDAQ",
-      "event_type": "symbol_changed",
-      "field_name": "ticker",
-      "old_value": "ALIS",
-      "new_value": "GVAI",
-      "before_row_sha256": "6dd7af31f1c25179a3705ba6d2cab3538ca1f8a4ac72448f0a788db406cfac18",
-      "effective_at": "",
-      "observed_at": "2026-12-20T12:51:35Z",
-      "source_key": "sec_8k_name_symbol_change",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/2026767/000149315226057073/form8-k.htm",
-      "source_report": "data/review_overrides/listing_transitions.csv",
-      "observation_id": "9c382e4a3c20e2ca8d6e9feb",
-      "evidence_status": "reviewed"
+      "listing_key": "AMS::2TSL",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "AMS::2VIS",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "AMS::3GDX",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "AMS::3KWE",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "AMS::3NFL",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "AMS::3SMH",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "AMS::5SPY",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "AMS::BLC3",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "AMS::GLDY",
+      "field_name": "etf_category",
+      "old_value": "Alternative",
+      "new_value": ""
+    },
+    {
+      "listing_key": "AMS::JOB3",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "AMS::LUM3",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "AMS::MAR3",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "AMS::MAV3",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "AMS::MIC3",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "AMS::OKL3",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "AMS::ORC3",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "AMS::QBT3",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "AMS::RGT3",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "AMS::RKL3",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "AMS::SAMD",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "AMS::SAN2",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "AMS::SANS",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "AMS::SLM3",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "AMS::SLMS",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "AMS::SMR3",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "AMS::STSL",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "AMS::STSM",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "AMS::VTV3",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "BATS::TBIT",
+      "field_name": "isin",
+      "old_value": "US0409191022",
+      "new_value": ""
+    },
+    {
+      "listing_key": "BATS::TBIT",
+      "field_name": "etf_category",
+      "old_value": "Alternative",
+      "new_value": ""
+    },
+    {
+      "listing_key": "FSX::DI60",
+      "field_name": "stock_sector",
+      "old_value": "Consumer Staples",
+      "new_value": ""
+    },
+    {
+      "listing_key": "KOSDAQ::006050",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
+      "new_value": "Materials"
+    },
+    {
+      "listing_key": "KOSDAQ::052900",
+      "field_name": "name",
+      "old_value": "KX Hitech Co. Ltd",
+      "new_value": "KMH Hitech Co. Ltd"
+    },
+    {
+      "listing_key": "LSE::HANA",
+      "field_name": "stock_sector",
+      "old_value": "Financials",
+      "new_value": "Information Technology"
+    },
+    {
+      "listing_key": "NSE_IN::EXCELSOFT",
+      "field_name": "stock_sector",
+      "old_value": "Information Technology",
+      "new_value": ""
+    },
+    {
+      "listing_key": "NSE_KE::WSAB.E0000",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "NYSE ARCA::GMIX",
+      "field_name": "etf_category",
+      "old_value": "Multi-Asset",
+      "new_value": ""
+    },
+    {
+      "listing_key": "NYSE::MTB",
+      "field_name": "isin",
+      "old_value": "US55261F1049",
+      "new_value": ""
+    },
+    {
+      "listing_key": "OTC::ELEAF",
+      "field_name": "isin",
+      "old_value": "IT0005453250",
+      "new_value": "IT0005188336"
+    },
+    {
+      "listing_key": "SSE::603789",
+      "field_name": "name",
+      "old_value": "Thinker Agricultural Machinery Co., Ltd.",
+      "new_value": "Xingguang Agricultural Mach"
+    },
+    {
+      "listing_key": "TSE::564A",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "TSE::579A",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "TSE::580A",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "TSE::606A",
+      "field_name": "etf_category",
+      "old_value": "Commodity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "TSE::608A",
+      "field_name": "etf_category",
+      "old_value": "Real Estate",
+      "new_value": ""
+    },
+    {
+      "listing_key": "TSE::609A",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "TSE::612A",
+      "field_name": "etf_category",
+      "old_value": "Fixed Income",
+      "new_value": ""
+    },
+    {
+      "listing_key": "TSX::EBAL",
+      "field_name": "etf_category",
+      "old_value": "Multi-Asset",
+      "new_value": ""
+    },
+    {
+      "listing_key": "TSX::ZINC",
+      "field_name": "etf_category",
+      "old_value": "Multi-Asset",
+      "new_value": ""
+    },
+    {
+      "listing_key": "WSE::ETFPZUGOLD",
+      "field_name": "etf_category",
+      "old_value": "Commodity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::ACIE",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::ACIM",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::ASWH",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::AZBW",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::BKJ",
+      "field_name": "stock_sector",
+      "old_value": "Consumer Discretionary",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::BPPE",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::BRGN",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::CTCH",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::D1ST",
+      "field_name": "etf_category",
+      "old_value": "Multi-Asset",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::DDEF",
+      "field_name": "etf_category",
+      "old_value": "Multi-Asset",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::DDYN",
+      "field_name": "etf_category",
+      "old_value": "Multi-Asset",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::DNGB",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::DNGE",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::ESA7",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::ETF1",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::FGZU",
+      "field_name": "etf_category",
+      "old_value": "Alternative",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::FGZV",
+      "field_name": "etf_category",
+      "old_value": "Alternative",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::FGZW",
+      "field_name": "etf_category",
+      "old_value": "Alternative",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::FGZX",
+      "field_name": "etf_category",
+      "old_value": "Alternative",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::GDRT",
+      "field_name": "etf_category",
+      "old_value": "Alternative",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::IWLL",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::JOGM",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::JOGX",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::LK5A",
+      "field_name": "etf_category",
+      "old_value": "Commodity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::LOVL",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::MAAF",
+      "field_name": "etf_category",
+      "old_value": "Alternative",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::MWAC",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::QLYE",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::QLYT",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::QSME",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::QSMG",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::TQK",
+      "field_name": "stock_sector",
+      "old_value": "Consumer Discretionary",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::TRNE",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::UADV",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::UQV1",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::W56A",
+      "field_name": "etf_category",
+      "old_value": "Alternative",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::W56B",
+      "field_name": "etf_category",
+      "old_value": "Alternative",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::WDRG",
+      "field_name": "etf_category",
+      "old_value": "Alternative",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::WNUE",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::WTPM",
+      "field_name": "etf_category",
+      "old_value": "Commodity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::WXTC",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::WXTE",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::WXTS",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XSTU::MF6",
+      "field_name": "stock_sector",
+      "old_value": "Health Care",
+      "new_value": ""
     }
   ],
+  "critical_field_changes": [
+    {
+      "listing_key": "AMS::2TSL",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "AMS::2VIS",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "AMS::3GDX",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "AMS::3KWE",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "AMS::3NFL",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "AMS::3SMH",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "AMS::5SPY",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "AMS::BLC3",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "AMS::GLDY",
+      "field_name": "etf_category",
+      "old_value": "Alternative",
+      "new_value": ""
+    },
+    {
+      "listing_key": "AMS::JOB3",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "AMS::LUM3",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "AMS::MAR3",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "AMS::MAV3",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "AMS::MIC3",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "AMS::OKL3",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "AMS::ORC3",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "AMS::QBT3",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "AMS::RGT3",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "AMS::RKL3",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "AMS::SAMD",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "AMS::SAN2",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "AMS::SANS",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "AMS::SLM3",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "AMS::SLMS",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "AMS::SMR3",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "AMS::STSL",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "AMS::STSM",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "AMS::VTV3",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "BATS::TBIT",
+      "field_name": "isin",
+      "old_value": "US0409191022",
+      "new_value": ""
+    },
+    {
+      "listing_key": "BATS::TBIT",
+      "field_name": "etf_category",
+      "old_value": "Alternative",
+      "new_value": ""
+    },
+    {
+      "listing_key": "FSX::DI60",
+      "field_name": "stock_sector",
+      "old_value": "Consumer Staples",
+      "new_value": ""
+    },
+    {
+      "listing_key": "KOSDAQ::006050",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
+      "new_value": "Materials"
+    },
+    {
+      "listing_key": "KOSDAQ::052900",
+      "field_name": "name",
+      "old_value": "KX Hitech Co. Ltd",
+      "new_value": "KMH Hitech Co. Ltd"
+    },
+    {
+      "listing_key": "LSE::HANA",
+      "field_name": "stock_sector",
+      "old_value": "Financials",
+      "new_value": "Information Technology"
+    },
+    {
+      "listing_key": "NSE_IN::EXCELSOFT",
+      "field_name": "stock_sector",
+      "old_value": "Information Technology",
+      "new_value": ""
+    },
+    {
+      "listing_key": "NSE_KE::WSAB.E0000",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "NYSE ARCA::GMIX",
+      "field_name": "etf_category",
+      "old_value": "Multi-Asset",
+      "new_value": ""
+    },
+    {
+      "listing_key": "NYSE::KBR",
+      "field_name": "stock_sector",
+      "old_value": "Information Technology",
+      "new_value": "Industrials"
+    },
+    {
+      "listing_key": "NYSE::MTB",
+      "field_name": "isin",
+      "old_value": "US55261F1049",
+      "new_value": ""
+    },
+    {
+      "listing_key": "OTC::ELEAF",
+      "field_name": "isin",
+      "old_value": "IT0005453250",
+      "new_value": "IT0005188336"
+    },
+    {
+      "listing_key": "SSE::603789",
+      "field_name": "name",
+      "old_value": "Thinker Agricultural Machinery Co., Ltd.",
+      "new_value": "Xingguang Agricultural Mach"
+    },
+    {
+      "listing_key": "SZSE::002163",
+      "field_name": "stock_sector",
+      "old_value": "Materials",
+      "new_value": "Industrials"
+    },
+    {
+      "listing_key": "SZSE::002735",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
+      "new_value": "Consumer Discretionary"
+    },
+    {
+      "listing_key": "TSE::152A",
+      "field_name": "stock_sector",
+      "old_value": "Materials",
+      "new_value": "Industrials"
+    },
+    {
+      "listing_key": "TSE::564A",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "TSE::579A",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "TSE::580A",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "TSE::606A",
+      "field_name": "etf_category",
+      "old_value": "Commodity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "TSE::608A",
+      "field_name": "etf_category",
+      "old_value": "Real Estate",
+      "new_value": ""
+    },
+    {
+      "listing_key": "TSE::609A",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "TSE::612A",
+      "field_name": "etf_category",
+      "old_value": "Fixed Income",
+      "new_value": ""
+    },
+    {
+      "listing_key": "TSE::6912",
+      "field_name": "stock_sector",
+      "old_value": "Information Technology",
+      "new_value": "Industrials"
+    },
+    {
+      "listing_key": "TSX::EBAL",
+      "field_name": "etf_category",
+      "old_value": "Multi-Asset",
+      "new_value": ""
+    },
+    {
+      "listing_key": "TSX::ZINC",
+      "field_name": "etf_category",
+      "old_value": "Multi-Asset",
+      "new_value": ""
+    },
+    {
+      "listing_key": "TSXV::NSU",
+      "field_name": "stock_sector",
+      "old_value": "Energy",
+      "new_value": "Materials"
+    },
+    {
+      "listing_key": "WSE::ETFPZUGOLD",
+      "field_name": "etf_category",
+      "old_value": "Commodity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::ACIE",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::ACIM",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::ASWH",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::AZBW",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::BKJ",
+      "field_name": "stock_sector",
+      "old_value": "Consumer Discretionary",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::BPPE",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::BRGN",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::CTCH",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::D1ST",
+      "field_name": "etf_category",
+      "old_value": "Multi-Asset",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::DDEF",
+      "field_name": "etf_category",
+      "old_value": "Multi-Asset",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::DDYN",
+      "field_name": "etf_category",
+      "old_value": "Multi-Asset",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::DNGB",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::DNGE",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::ESA7",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::ETF1",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::FGZU",
+      "field_name": "etf_category",
+      "old_value": "Alternative",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::FGZV",
+      "field_name": "etf_category",
+      "old_value": "Alternative",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::FGZW",
+      "field_name": "etf_category",
+      "old_value": "Alternative",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::FGZX",
+      "field_name": "etf_category",
+      "old_value": "Alternative",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::GDRT",
+      "field_name": "etf_category",
+      "old_value": "Alternative",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::IWLL",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::JOGM",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::JOGX",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::LK5A",
+      "field_name": "etf_category",
+      "old_value": "Commodity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::LOVL",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::MAAF",
+      "field_name": "etf_category",
+      "old_value": "Alternative",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::MWAC",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::QLYE",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::QLYT",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::QSME",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::QSMG",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::TGR",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Consumer Discretionary"
+    },
+    {
+      "listing_key": "XETRA::TQK",
+      "field_name": "stock_sector",
+      "old_value": "Consumer Discretionary",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::TRNE",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::UADV",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::UQV1",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::W56A",
+      "field_name": "etf_category",
+      "old_value": "Alternative",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::W56B",
+      "field_name": "etf_category",
+      "old_value": "Alternative",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::WDRG",
+      "field_name": "etf_category",
+      "old_value": "Alternative",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::WNUE",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::WTPM",
+      "field_name": "etf_category",
+      "old_value": "Commodity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::WXTC",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::WXTE",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XETRA::WXTS",
+      "field_name": "etf_category",
+      "old_value": "Equity",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XSTU::BPS",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Energy"
+    },
+    {
+      "listing_key": "XSTU::MF6",
+      "field_name": "stock_sector",
+      "old_value": "Health Care",
+      "new_value": ""
+    },
+    {
+      "listing_key": "XSTU::MMO",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Consumer Discretionary"
+    }
+  ],
+  "generated_official_change_evidence": [],
+  "generated_reviewed_transition_evidence": [],
   "venue_findings": [
     {
       "exchange": "ADX",
@@ -58,11 +1800,11 @@
     },
     {
       "exchange": "AMS",
-      "before_rows": 787,
+      "before_rows": 798,
       "after_rows": 787,
-      "shrink_pct": 0.0,
-      "removed_rows": 0,
-      "unevidenced_removed_rows": 0,
+      "shrink_pct": 1.378446,
+      "removed_rows": 13,
+      "unevidenced_removed_rows": 13,
       "status": "pass"
     },
     {
@@ -70,8 +1812,8 @@
       "before_rows": 2259,
       "after_rows": 2259,
       "shrink_pct": 0.0,
-      "removed_rows": 0,
-      "unevidenced_removed_rows": 0,
+      "removed_rows": 1,
+      "unevidenced_removed_rows": 1,
       "status": "pass"
     },
     {
@@ -94,12 +1836,12 @@
     },
     {
       "exchange": "BATS",
-      "before_rows": 1403,
+      "before_rows": 1569,
       "after_rows": 1403,
-      "shrink_pct": 0.0,
-      "removed_rows": 0,
-      "unevidenced_removed_rows": 0,
-      "status": "pass"
+      "shrink_pct": 10.579987,
+      "removed_rows": 167,
+      "unevidenced_removed_rows": 167,
+      "status": "fail"
     },
     {
       "exchange": "BCBA",
@@ -211,12 +1953,12 @@
     },
     {
       "exchange": "Borsa Italiana",
-      "before_rows": 516,
+      "before_rows": 704,
       "after_rows": 516,
-      "shrink_pct": 0.0,
-      "removed_rows": 0,
-      "unevidenced_removed_rows": 0,
-      "status": "pass"
+      "shrink_pct": 26.704545,
+      "removed_rows": 188,
+      "unevidenced_removed_rows": 188,
+      "status": "fail"
     },
     {
       "exchange": "Bursa",
@@ -283,11 +2025,11 @@
     },
     {
       "exchange": "Euronext",
-      "before_rows": 1509,
+      "before_rows": 1528,
       "after_rows": 1509,
-      "shrink_pct": 0.0,
-      "removed_rows": 0,
-      "unevidenced_removed_rows": 0,
+      "shrink_pct": 1.243455,
+      "removed_rows": 19,
+      "unevidenced_removed_rows": 19,
       "status": "pass"
     },
     {
@@ -319,7 +2061,7 @@
     },
     {
       "exchange": "HKEX",
-      "before_rows": 3280,
+      "before_rows": 3274,
       "after_rows": 3280,
       "shrink_pct": 0.0,
       "removed_rows": 0,
@@ -400,11 +2142,11 @@
     },
     {
       "exchange": "LSE",
-      "before_rows": 7206,
+      "before_rows": 7282,
       "after_rows": 7206,
-      "shrink_pct": 0.0,
-      "removed_rows": 0,
-      "unevidenced_removed_rows": 0,
+      "shrink_pct": 1.043669,
+      "removed_rows": 86,
+      "unevidenced_removed_rows": 86,
       "status": "pass"
     },
     {
@@ -445,11 +2187,11 @@
     },
     {
       "exchange": "NASDAQ",
-      "before_rows": 4794,
+      "before_rows": 4804,
       "after_rows": 4793,
-      "shrink_pct": 0.020859,
-      "removed_rows": 1,
-      "unevidenced_removed_rows": 0,
+      "shrink_pct": 0.228976,
+      "removed_rows": 11,
+      "unevidenced_removed_rows": 11,
       "status": "pass"
     },
     {
@@ -508,11 +2250,11 @@
     },
     {
       "exchange": "NYSE ARCA",
-      "before_rows": 2710,
+      "before_rows": 2723,
       "after_rows": 2710,
-      "shrink_pct": 0.0,
-      "removed_rows": 0,
-      "unevidenced_removed_rows": 0,
+      "shrink_pct": 0.477415,
+      "removed_rows": 13,
+      "unevidenced_removed_rows": 13,
       "status": "pass"
     },
     {
@@ -625,12 +2367,12 @@
     },
     {
       "exchange": "SIX",
-      "before_rows": 1388,
+      "before_rows": 1443,
       "after_rows": 1388,
-      "shrink_pct": 0.0,
-      "removed_rows": 0,
-      "unevidenced_removed_rows": 0,
-      "status": "pass"
+      "shrink_pct": 3.811504,
+      "removed_rows": 58,
+      "unevidenced_removed_rows": 58,
+      "status": "fail"
     },
     {
       "exchange": "SSE",
@@ -778,11 +2520,11 @@
     },
     {
       "exchange": "XETRA",
-      "before_rows": 5709,
+      "before_rows": 5700,
       "after_rows": 5709,
       "shrink_pct": 0.0,
-      "removed_rows": 0,
-      "unevidenced_removed_rows": 0,
+      "removed_rows": 14,
+      "unevidenced_removed_rows": 14,
       "status": "pass"
     },
     {
