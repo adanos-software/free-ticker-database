@@ -19,11 +19,11 @@ Rows: `23`
 | 10 | BATS | 83.5 | 272 | 61 | not_in_supplement_allowlist |
 | 11 | KOSDAQ | 87.34 | 230 | 3 | not_in_supplement_allowlist |
 | 12 | PSX | 67.13 | 191 | 143 | not_in_supplement_allowlist |
-| 13 | KRX | 91.47 | 181 | 14 | not_in_supplement_allowlist |
-| 14 | NYSE ARCA | 96.54 | 96 | 26 | not_in_supplement_allowlist |
-| 15 | PSE | 64.26 | 94 | 121 | collision_free_supplement |
-| 16 | NEO | 80.54 | 80 | 31 | not_in_supplement_allowlist |
-| 17 | NYSE MKT | 81.68 | 50 | 34 | not_in_supplement_allowlist |
+| 13 | NYSE ARCA | 96.54 | 96 | 26 | not_in_supplement_allowlist |
+| 14 | PSE | 64.26 | 94 | 121 | collision_free_supplement |
+| 15 | NEO | 80.54 | 80 | 31 | not_in_supplement_allowlist |
+| 16 | NYSE MKT | 81.68 | 50 | 34 | not_in_supplement_allowlist |
+| 17 | KRX | 97.93 | 44 | 13 | not_in_supplement_allowlist |
 | 18 | SET | 95.17 | 39 | 134 | not_in_supplement_allowlist |
 | 19 | BSE_IN | 99.35 | 33 | 120 | collision_free_supplement |
 | 20 | BME | 90.64 | 25 | 0 | not_in_supplement_allowlist |
