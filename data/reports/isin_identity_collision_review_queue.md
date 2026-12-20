@@ -1,6 +1,6 @@
 # ISIN Identity Collision Review Queue
 
-Generated: `2026-12-20T18:53:51Z`
+Generated: `2026-12-20T19:33:45Z`
 
 Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by distinct issuer names (a provable anomaly) and applies no ISIN, country, or name change without official listing-keyed evidence.
 
@@ -8,10 +8,10 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 
 | Metric | Value |
 | --- | ---: |
-| Collision groups | 115 |
-| Listings involved | 340 |
-| Ticker-collision groups | 27 |
-| Open groups | 19 |
+| Collision groups | 117 |
+| Listings involved | 344 |
+| Ticker-collision groups | 28 |
+| Open groups | 21 |
 | Closed same-issuer reviewed | 96 |
 | Direct identifier apply allowed rows | 0 |
 
@@ -19,8 +19,8 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 
 | Decision candidate | Groups |
 | --- | ---: |
-| isin_shared_by_distinct_issuers | 88 |
-| ticker_collision_isin_misassignment_suspected | 27 |
+| isin_shared_by_distinct_issuers | 89 |
+| ticker_collision_isin_misassignment_suspected | 28 |
 
 ## Next Review Batches
 
@@ -41,16 +41,16 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 | isin_shared_by_distinct_issuers | China | 3 |
 | isin_shared_by_distinct_issuers | Italy | 3 |
 | isin_shared_by_distinct_issuers | Bermuda | 2 |
+| isin_shared_by_distinct_issuers | Ireland | 2 |
 | isin_shared_by_distinct_issuers | Japan | 2 |
 | isin_shared_by_distinct_issuers | Mexico | 2 |
 | isin_shared_by_distinct_issuers | unknown | 2 |
 | ticker_collision_isin_misassignment_suspected | Canada | 2 |
 | ticker_collision_isin_misassignment_suspected | India | 2 |
+| ticker_collision_isin_misassignment_suspected | Ireland | 2 |
 | ticker_collision_isin_misassignment_suspected | United Kingdom | 2 |
 | isin_shared_by_distinct_issuers | Belgium | 1 |
 | isin_shared_by_distinct_issuers | Denmark | 1 |
-| isin_shared_by_distinct_issuers | Greece | 1 |
-| isin_shared_by_distinct_issuers | Ireland | 1 |
 
 ## Highest-Risk Groups
 
@@ -62,6 +62,7 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 | CA41752L1076 | Canada | 2 | HBIE | Hai Jia International Limited Company \| Harvest Balanced Income & Growth Enhanced ETF Class A |
 | CA5910881096 | Canada | 2 | MERG | Merger Mines Corporation \| Metal Energy Corp |
 | IE0006UGU3X3 | Ireland | 2 | 27IT | iSh iBds Dec27 Trm $ Trs Dst \| iShares iBonds Dec 2027 Term USD Treasury UCITS ETF USD (Dist) |
+| IE00076HZIP3 | Ireland | 2 | 29IT | iSh iBds Dec29 Trm $ Trs Dst \| iShares iBonds Dec 2029 Term USD Treasury UCITS ETF USD (Dist) |
 | DE000A40ZVU2 | Germany | 5 | - | UMT UTD MOB.TECHN.AG \| WAYDEAR AG |
 | US5049221055 | United States | 5 | - | Labcorp Holdings Inc. \| Laboratory Corp. of America Holdings |
 | AN8068571086 | unknown | 4 | - | SLB Limited Common Shares \| Schlumberger Limited |
@@ -73,6 +74,7 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 | US1307881029 | United States | 3 | - | California Water Service Group \| Watermark Utilities |
 | CA83179X1087 | Canada | 2 | - | Smart REIT \| SmartCentres Real Estate Investment Trust |
 | DE000A12UPJ7 | Germany | 2 | - | SCP Standard Capital Partners AG \| VANEA AG INH O.N. |
+| IE000VXXM2N0 | Ireland | 2 | - | ISH-GL.DEF.SE.A DLA \| iShares Global Defence & Security Active UCITS ETF USD (Acc) |
 | INE534A01028 | India | 2 | - | Grand Foundry Ltd \| Tikona Communication Limited |
 | KW0EQ0501357 | unknown | 2 | - | Equipment Holding \| ZEMAM CAPITAL HOLDING Co. (K.S.C.P) |
 
