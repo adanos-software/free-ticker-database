@@ -1,9 +1,9 @@
 {
   "global": {
     "official_symbols": 101172,
-    "matched": 71232,
-    "collisions": 11649,
-    "missing": 18291
+    "matched": 71362,
+    "collisions": 11654,
+    "missing": 18156
   },
   "exchanges": [
     {
@@ -1036,8 +1036,8 @@
       "exchange": "Borsa Italiana",
       "official_symbols": 2976,
       "matched": 463,
-      "collisions": 1938,
-      "missing": 575,
+      "collisions": 1939,
+      "missing": 574,
       "collision_examples": [
         {
           "ticker": "1PAS",
@@ -1405,9 +1405,9 @@
     {
       "exchange": "Euronext",
       "official_symbols": 2020,
-      "matched": 1337,
-      "collisions": 381,
-      "missing": 302,
+      "matched": 1338,
+      "collisions": 410,
+      "missing": 272,
       "collision_examples": [
         {
           "ticker": "26TP",
@@ -1426,6 +1426,14 @@
           ]
         },
         {
+          "ticker": "28IU",
+          "name": "iShares iBonds Dec 2028 Term $ High Yield Corp UCITS ETF USD (Dist)",
+          "target_exchange": "Euronext",
+          "existing_exchanges": [
+            "AMS"
+          ]
+        },
+        {
           "ticker": "29ID",
           "name": "iShares iBonds Dec 2029 Term $ Corp UCITS ETF USD (Dist)",
           "target_exchange": "Euronext",
@@ -1439,6 +1447,14 @@
           "target_exchange": "Euronext",
           "existing_exchanges": [
             "SIX"
+          ]
+        },
+        {
+          "ticker": "29IU",
+          "name": "iShares iBonds Dec 2029 Term $ High Yield Corp UCITS ETF USD (Dist)",
+          "target_exchange": "Euronext",
+          "existing_exchanges": [
+            "AMS"
           ]
         },
         {
@@ -1473,22 +1489,6 @@
           "existing_exchanges": [
             "SIX"
           ]
-        },
-        {
-          "ticker": "34ID",
-          "name": "iShares iBonds Dec 2034 Term $ Corp UCITS ETF USD (Dist)",
-          "target_exchange": "Euronext",
-          "existing_exchanges": [
-            "SIX"
-          ]
-        },
-        {
-          "ticker": "3EUL",
-          "name": "WisdomTree EURO STOXX 50 3x Daily Leveraged",
-          "target_exchange": "Euronext",
-          "existing_exchanges": [
-            "LSE"
-          ]
         }
       ],
       "missing_examples": [
@@ -1500,21 +1500,6 @@
         {
           "ticker": "0CAC",
           "name": "OSSIAM CAC 40 NR - UCITS ETF 1C (EUR)",
-          "exchange": "Euronext"
-        },
-        {
-          "ticker": "28IU",
-          "name": "iShares iBonds Dec 2028 Term $ High Yield Corp UCITS ETF USD (Dist)",
-          "exchange": "Euronext"
-        },
-        {
-          "ticker": "29IU",
-          "name": "iShares iBonds Dec 2029 Term $ High Yield Corp UCITS ETF USD (Dist)",
-          "exchange": "Euronext"
-        },
-        {
-          "ticker": "35ID",
-          "name": "iShares iBonds Dec 2035 Term $ Corp UCITS ETF USD (Dist)",
           "exchange": "Euronext"
         },
         {
@@ -1540,6 +1525,21 @@
         {
           "ticker": "ABBS",
           "name": "AB SCIENCE BSA",
+          "exchange": "Euronext"
+        },
+        {
+          "ticker": "ABBSA",
+          "name": "AB SCIENCE BSAAU25",
+          "exchange": "Euronext"
+        },
+        {
+          "ticker": "ABSBS",
+          "name": "AB SCIENCE BSA 25",
+          "exchange": "Euronext"
+        },
+        {
+          "ticker": "ACESD",
+          "name": "BNP Paribas Easy ESG Enhanced EUR Corp Bond UCITS ETF",
           "exchange": "Euronext"
         }
       ]
@@ -2335,9 +2335,9 @@
     {
       "exchange": "LSE",
       "official_symbols": 11184,
-      "matched": 6984,
-      "collisions": 802,
-      "missing": 3398,
+      "matched": 7106,
+      "collisions": 784,
+      "missing": 3294,
       "collision_examples": [
         {
           "ticker": "0GZJ",
@@ -5298,8 +5298,8 @@
     {
       "exchange": "XETRA",
       "official_symbols": 5589,
-      "matched": 5406,
-      "collisions": 180,
+      "matched": 5413,
+      "collisions": 173,
       "missing": 3,
       "collision_examples": [
         {

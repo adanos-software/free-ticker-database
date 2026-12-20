@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "generated_at": "2026-12-20T12:26:11Z",
-    "rows": 98861,
+    "generated_at": "2026-12-20T13:00:17Z",
+    "rows": 99035,
     "csv_out": "data/reports/entry_quality.csv",
     "source_files": {
       "listings_csv": "data/listings.csv",
@@ -15,24 +15,24 @@
   "summary": {
     "status_counts": {
       "notice": 14,
-      "pass": 87617,
-      "source_gap": 11181,
+      "pass": 87760,
+      "source_gap": 11212,
       "warn": 49
     },
     "evidence_level_counts": {
       "identifier_enriched": 4636,
-      "official_reference": 88839,
+      "official_reference": 88982,
       "scoped_source_gap": 270,
-      "valid_isin": 5116
+      "valid_isin": 5147
     },
     "severity_counts": {
       "high": 26,
       "low": 15,
       "medium": 24,
-      "source_gap": 11613
+      "source_gap": 11644
     },
     "issue_counts": {
-      "official_reference_gap": 6735,
+      "official_reference_gap": 6766,
       "venue_missing_official_source": 3287,
       "expected_missing_primary_isin": 840,
       "missing_stock_sector": 533,
@@ -68,19 +68,19 @@
       },
       {
         "exchange": "XETRA",
-        "pass": 5449,
+        "pass": 5456,
         "source_gap": 259,
         "warn": 1
+      },
+      {
+        "exchange": "AMS",
+        "pass": 559,
+        "source_gap": 258
       },
       {
         "exchange": "BMV",
         "pass": 91,
         "source_gap": 253
-      },
-      {
-        "exchange": "AMS",
-        "pass": 559,
-        "source_gap": 228
       },
       {
         "exchange": "Munich",
@@ -122,13 +122,13 @@
       },
       {
         "exchange": "LSE",
-        "pass": 7052,
-        "source_gap": 152,
+        "pass": 7174,
+        "source_gap": 153,
         "warn": 2
       },
       {
         "exchange": "Euronext",
-        "pass": 1360,
+        "pass": 1361,
         "source_gap": 148,
         "warn": 1
       },
@@ -9387,6 +9387,24 @@
       ]
     },
     {
+      "listing_key": "AMS::28IU",
+      "ticker": "28IU",
+      "exchange": "AMS",
+      "asset_type": "ETF",
+      "quality_status": "source_gap",
+      "quality_score": 90,
+      "recommended_action": "find_source_or_keep_scoped_gap",
+      "issues": [
+        {
+          "issue_type": "official_reference_gap",
+          "severity": "source_gap",
+          "field": "exchange",
+          "value": "AMS",
+          "message": "Venue has official source coverage, but this row lacks an active official reference match."
+        }
+      ]
+    },
+    {
       "listing_key": "FSX::28L",
       "ticker": "28L",
       "exchange": "FSX",
@@ -9455,6 +9473,24 @@
           "field": "exchange",
           "value": "XSTU",
           "message": "Venue has no official source coverage in the current masterfile layer."
+        }
+      ]
+    },
+    {
+      "listing_key": "AMS::29IU",
+      "ticker": "29IU",
+      "exchange": "AMS",
+      "asset_type": "ETF",
+      "quality_status": "source_gap",
+      "quality_score": 90,
+      "recommended_action": "find_source_or_keep_scoped_gap",
+      "issues": [
+        {
+          "issue_type": "official_reference_gap",
+          "severity": "source_gap",
+          "field": "exchange",
+          "value": "AMS",
+          "message": "Venue has official source coverage, but this row lacks an active official reference match."
         }
       ]
     },
@@ -11708,6 +11744,24 @@
           "field": "exchange",
           "value": "XSTU",
           "message": "Venue has no official source coverage in the current masterfile layer."
+        }
+      ]
+    },
+    {
+      "listing_key": "AMS::35ID",
+      "ticker": "35ID",
+      "exchange": "AMS",
+      "asset_type": "ETF",
+      "quality_status": "source_gap",
+      "quality_score": 90,
+      "recommended_action": "find_source_or_keep_scoped_gap",
+      "issues": [
+        {
+          "issue_type": "official_reference_gap",
+          "severity": "source_gap",
+          "field": "exchange",
+          "value": "AMS",
+          "message": "Venue has official source coverage, but this row lacks an active official reference match."
         }
       ]
     },
@@ -18491,60 +18545,6 @@
           "severity": "source_gap",
           "field": "exchange",
           "value": "XDUS",
-          "message": "Venue has no official source coverage in the current masterfile layer."
-        }
-      ]
-    },
-    {
-      "listing_key": "XSTU::6F1",
-      "ticker": "6F1",
-      "exchange": "XSTU",
-      "asset_type": "Stock",
-      "quality_status": "source_gap",
-      "quality_score": 90,
-      "recommended_action": "find_source_or_keep_scoped_gap",
-      "issues": [
-        {
-          "issue_type": "venue_missing_official_source",
-          "severity": "source_gap",
-          "field": "exchange",
-          "value": "XSTU",
-          "message": "Venue has no official source coverage in the current masterfile layer."
-        }
-      ]
-    },
-    {
-      "listing_key": "XSTU::6F6",
-      "ticker": "6F6",
-      "exchange": "XSTU",
-      "asset_type": "Stock",
-      "quality_status": "source_gap",
-      "quality_score": 90,
-      "recommended_action": "find_source_or_keep_scoped_gap",
-      "issues": [
-        {
-          "issue_type": "venue_missing_official_source",
-          "severity": "source_gap",
-          "field": "exchange",
-          "value": "XSTU",
-          "message": "Venue has no official source coverage in the current masterfile layer."
-        }
-      ]
-    },
-    {
-      "listing_key": "XSTU::6FJ",
-      "ticker": "6FJ",
-      "exchange": "XSTU",
-      "asset_type": "Stock",
-      "quality_status": "source_gap",
-      "quality_score": 90,
-      "recommended_action": "find_source_or_keep_scoped_gap",
-      "issues": [
-        {
-          "issue_type": "venue_missing_official_source",
-          "severity": "source_gap",
-          "field": "exchange",
-          "value": "XSTU",
           "message": "Venue has no official source coverage in the current masterfile layer."
         }
       ]
