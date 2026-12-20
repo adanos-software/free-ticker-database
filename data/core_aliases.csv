@@ -646,7 +646,6 @@ AMS::UCTA,UCTA,AMS,IE000MGAVJV3,isin
 AMS::UCTA,UCTA,AMS,msci usa climate transition aware,name
 AMS::UE24,UE24,AMS,LU1169825954,isin
 AMS::UE31,UE31,AMS,IE00BD4TYF66,isin
-AMS::UEDD,UEDD,AMS,IE00BJP26C72,isin
 AMS::UHEB,UHEB,AMS,IE000T9NSP89,isin
 AMS::UHEB,UHEB,AMS,high yield corporate bond enhanced active,name
 AMS::UHED,UHED,AMS,IE000IC983K4,isin
@@ -8196,8 +8195,6 @@ BATS::ARCM,ARCM,BATS,US0427657194,isin
 BATS::ARCM,ARCM,BATS,arrow reserve capital management,name
 BATS::ARCX,ARCX,BATS,US46152A7596,isin
 BATS::ARCX,ARCX,BATS,tradr 2x long achr,name
-BATS::ARKB,ARKB,BATS,US0409191022,isin
-BATS::ARKB,ARKB,BATS,ark 21shares bitcoin,name
 BATS::ARKD,ARKD,BATS,US00214Q8649,isin
 BATS::ARKD,ARKD,BATS,ark diet q1 buffer,name
 BATS::ARKF,ARKF,BATS,US00214Q7088,isin
@@ -8686,6 +8683,7 @@ BATS::DRSK,DRSK,BATS,US26922A3885,isin
 BATS::DRSK,DRSK,BATS,aptus defined risk,name
 BATS::DSEP,DSEP,BATS,US33740F6806,isin
 BATS::DSPC,DSPC,BATS,US88340F1599,isin
+BATS::DSPC,DSPC,BATS,leverage shares 1x short spcx daily,name
 BATS::DUBS,DUBS,BATS,US26922B5350,isin
 BATS::DUBS,DUBS,BATS,aptus large cap enhanced yield,name
 BATS::DURA,DURA,BATS,US92189H1023,isin
@@ -8982,6 +8980,7 @@ BATS::GOLY,GOLY,BATS,strategy shares gold enhanced yield,name
 BATS::GOOL,GOOL,BATS,US88340W2281,isin
 BATS::GOOL,GOOL,BATS,2x long googl,name
 BATS::GOOP,GOOP,BATS,US5009486094,isin
+BATS::GOOP,GOOP,BATS,kurv yield premium strategy google,name
 BATS::GOOW,GOOW,BATS,roundhill google weeklypay,name
 BATS::GOOW,GOOW,BATS,roundhill googl weeklypay,name
 BATS::GOOX,GOOX,BATS,US26923N5959,isin
@@ -10123,6 +10122,7 @@ BATS::SKHQ,SKHQ,BATS,2x short sk hynix,name
 BATS::SKHX,SKHX,BATS,US88340C2632,isin
 BATS::SKHX,SKHX,BATS,2x long sk hynix,name
 BATS::SKHZ,SKHZ,BATS,US88340C2558,isin
+BATS::SKHZ,SKHZ,BATS,leverage shares 1x short sk hynix daily,name
 BATS::SLVI,SLVI,BATS,neos silver high income,name
 BATS::SLVK,SLVK,BATS,3x silver,name
 BATS::SLVP,SLVP,BATS,US4642863272,isin
@@ -10210,6 +10210,7 @@ BATS::STEN,STEN,BATS,large cap 10% target buffer sep,name
 BATS::STLL,STLL,BATS,US88340G2075,isin
 BATS::STLL,STLL,BATS,2x long strl,name
 BATS::STMX,STMX,BATS,US88340G8502,isin
+BATS::STMX,STMX,BATS,leverage shares 2x long stm daily,name
 BATS::STOT,STOT,BATS,US78470P2002,isin
 BATS::STOT,STOT,BATS,doubleline short duration total return tactical,name
 BATS::STOT,STOT,BATS,spdr doubleline short duration total return tactical,name
@@ -10219,6 +10220,7 @@ BATS::STSY,STSY,BATS,systematic treasury active,name
 BATS::SVAL,SVAL,BATS,US46436E5362,isin
 BATS::SVAL,SVAL,BATS,us small cap value factor,name
 BATS::SVIX,SVIX,BATS,US92891H1014,isin
+BATS::SVIX,SVIX,BATS,-1x short vix futures,name
 BATS::SVXY,SVXY,BATS,US74347W1302,isin
 BATS::SVXY,SVXY,BATS,short vix short-term futures,name
 BATS::SYLD,SYLD,BATS,US1320612013,isin
@@ -10230,6 +10232,9 @@ BATS::TAIL,TAIL,BATS,cambria tail risk,name
 BATS::TAPR,TAPR,BATS,US45784N7342,isin
 BATS::TAWN,TAWN,BATS,US06367V7828,isin
 BATS::TAWN,TAWN,BATS,3x long taiwan etns,name
+BATS::TBIT,TBIT,BATS,US0409191022,isin
+BATS::TBIT,TBIT,BATS,ark 21shares bitcoin,name
+BATS::TBIT,TBIT,BATS,arkb,exchange_ticker
 BATS::TBJL,TBJL,BATS,US45782C2355,isin
 BATS::TBJL,TBJL,BATS,innovator 20+ year treasury bond buffer ?,name
 BATS::TDAQ,TDAQ,BATS,US26923N5462,isin
@@ -10374,6 +10379,7 @@ BATS::UNHW,UNHW,BATS,US77926X5445,isin
 BATS::UNHW,UNHW,BATS,roundhill unh weeklypay,name
 BATS::UNOV,UNOV,BATS,US45782C5655,isin
 BATS::UNX,UNX,BATS,US46152A4379,isin
+BATS::UNX,UNX,BATS,tradr 2x long u daily,name
 BATS::UOCT,UOCT,BATS,US45782C8212,isin
 BATS::UPSC,UPSC,BATS,US21874J3547,isin
 BATS::UPSC,UPSC,BATS,corgi upst 2x,name
@@ -28937,6 +28943,7 @@ Euronext::CLARI,CLARI,Euronext,clariane,name
 Euronext::CLEX,CLEX,Euronext,BE0003463685,isin
 Euronext::CLEX,CLEX,Euronext,cumulex,name
 Euronext::CLOR,CLOR,Euronext,IE000GW790Q8,isin
+Euronext::CLOR,CLOR,Euronext,ishares usd aaa clo active,name
 Euronext::CM5E,CM5E,Euronext,FR001400XS96,isin
 Euronext::CM5E,CM5E,Euronext,cm-am euro stoxx 50,name
 Euronext::CM9,CM9,Euronext,FR0010756114,isin
@@ -29006,6 +29013,7 @@ Euronext::DEME,DEME,Euronext,BE0974413453,isin
 Euronext::DEME,DEME,Euronext,deme group,name
 Euronext::DG,DG,Euronext,FR0000125486,isin
 Euronext::DI35,DI35,Euronext,IE000Y9XFN19,isin
+Euronext::DI35,DI35,Euronext,ishares ibonds dec 2035 term usd corporate,name
 Euronext::DIEG,DIEG,Euronext,BE0003698124,isin
 Euronext::DIEG,DIEG,Euronext,immolease trust,name
 Euronext::DIM,DIM,Euronext,FR0013154002,isin
@@ -35886,8 +35894,6 @@ HKEX::03012,03012,HKEX,HK0000286804,isin
 HKEX::03012,03012,HKEX,amundi hk35,name
 HKEX::03014,03014,HKEX,HK0001342069,isin
 HKEX::03014,03014,HKEX,gxcopperminer,name
-HKEX::03021,03021,HKEX,HK0000817111,isin
-HKEX::03021,03021,HKEX,fb ftse taiwan,name
 HKEX::03024,03024,HKEX,HK0000052297,isin
 HKEX::03024,03024,HKEX,wise sse50etf,name
 HKEX::03029,03029,HKEX,HK0000838240,isin
@@ -35904,8 +35910,6 @@ HKEX::03034,03034,HKEX,HK0000825338,isin
 HKEX::03034,03034,HKEX,csop nasdaq100,name
 HKEX::03037,03037,HKEX,HK0000720745,isin
 HKEX::03037,03037,HKEX,csop hsi,name
-HKEX::03038,03038,HKEX,HK0000921244,isin
-HKEX::03038,03038,HKEX,hs alowcarbon,name
 HKEX::03039,03039,HKEX,HK0000862711,isin
 HKEX::03039,03039,HKEX,efundhsiesg,name
 HKEX::03040,03040,HKEX,HK0000151925,isin
@@ -36046,8 +36050,6 @@ HKEX::03170,03170,HKEX,HK0001232583,isin
 HKEX::03170,03170,HKEX,hs gold,name
 HKEX::03171,03171,HKEX,HK0000859063,isin
 HKEX::03171,03171,HKEX,a ss blockchain,name
-HKEX::03172,03172,HKEX,HK0000860996,isin
-HKEX::03172,03172,HKEX,a ss asia meta,name
 HKEX::03173,03173,HKEX,HK0000366184,isin
 HKEX::03173,03173,HKEX,pp cn newecon,name
 HKEX::03174,03174,HKEX,HK0000756202,isin
@@ -36243,8 +36245,6 @@ HKEX::03425,03425,HKEX,HK0001175493,isin
 HKEX::03425,03425,HKEX,mbc eth,name
 HKEX::03426,03426,HKEX,HK0001033825,isin
 HKEX::03426,03426,HKEX,a doo web3,name
-HKEX::03427,03427,HKEX,HK0001090296,isin
-HKEX::03427,03427,HKEX,fb multiasset,name
 HKEX::03428,03428,HKEX,HK0001279691,isin
 HKEX::03428,03428,HKEX,gx cl hk-us,name
 HKEX::03430,03430,HKEX,HK0001175501,isin
@@ -37827,8 +37827,6 @@ HKEX::09999,09999,HKEX,KYG6427A1022,isin
 HKEX::09999,09999,HKEX,ntes-s,name
 HKEX::80737,80737,HKEX,KYG8088A1168,isin
 HKEX::80941,80941,HKEX,HK0941009539,isin
-HKEX::83168,83168,HKEX,HK0000099405,isin
-HKEX::83168,83168,HKEX,hs rmb gold,name
 HKEX::87001,87001,HKEX,HK0000078516,isin
 HKEX::87001,87001,HKEX,hui xian reit,name
 HNX::AMV,AMV,HNX,VN000000AMV5,isin
@@ -41531,7 +41529,7 @@ KOSDAQ::052790,052790,KOSDAQ,actoz soft,name
 KOSDAQ::052860,052860,KOSDAQ,KR7052860004,isin
 KOSDAQ::052860,052860,KOSDAQ,i&c technology,name
 KOSDAQ::052900,052900,KOSDAQ,KR7052900008,isin
-KOSDAQ::052900,052900,KOSDAQ,kmh hitech,name
+KOSDAQ::052900,052900,KOSDAQ,kx hitech,name
 KOSDAQ::053030,053030,KOSDAQ,KR7053030003,isin
 KOSDAQ::053030,053030,KOSDAQ,binex,name
 KOSDAQ::053050,053050,KOSDAQ,KR7053050001,isin
@@ -48454,7 +48452,6 @@ LSE::0JSU,0JSU,LSE,sipef,name
 LSE::0JVB,0JVB,LSE,US5368041076,isin
 LSE::0JVB,0JVB,LSE,536804,wkn
 LSE::0JVB,0JVB,LSE,lithium,name
-LSE::0JW2,0JW2,LSE,US55261F1049,isin
 LSE::0JXZ,0JXZ,LSE,BE0003818359,isin
 LSE::0JZ2,0JZ2,LSE,US5747951003,isin
 LSE::0JZ2,0JZ2,LSE,masimo,name
@@ -49172,7 +49169,6 @@ LSE::54GW,54GW,LSE,fuller smith & turner 8% 2nd cum prf 1,name
 LSE::59OT,59OT,LSE,US63253R1023,isin
 LSE::59OT,59OT,LSE,jsc national atomic kazatomprom each 1,name
 LSE::5ESG,5ESG,LSE,IE00BHXMHR72,isin
-LSE::5HED,5HED,LSE,IE00BF92LR56,isin
 LSE::5LUS,5LUS,LSE,XS2771643025,isin
 LSE::5LUS,5LUS,LSE,s&p 500 5x leveraged,name
 LSE::5QQE,5QQE,LSE,XS2399364152,isin
@@ -49333,6 +49329,7 @@ LSE::AIGP,AIGP,LSE,GB00B15KYF40,isin
 LSE::AIGS,AIGS,LSE,GB00B15KYJ87,isin
 LSE::AIGS,AIGS,LSE,softs,name
 LSE::AINF,AINF,LSE,IE000X59ZHE2,isin
+LSE::AINF,AINF,LSE,ishares ai infrastructure,name
 LSE::AIQ,AIQ,LSE,KYG0180A1022,isin
 LSE::AIQG,AIQG,LSE,IE0000XTDDA8,isin
 LSE::AIQG,AIQG,LSE,etfs icav global x ai,name
@@ -49940,6 +49937,7 @@ LSE::CBA,CBA,LSE,ceiba investments,name
 LSE::CBDG,CBDG,LSE,LU2977997209,isin
 LSE::CBDU,CBDU,LSE,LU2977997118,isin
 LSE::CBE3,CBE3,LSE,IE00B3VTMJ91,isin
+LSE::CBE3,CBE3,LSE,ishares eur govt bond 1-3yr,name
 LSE::CBG,CBG,LSE,GB0007668071,isin
 LSE::CBG,CBG,LSE,close brothers group,name
 LSE::CBG,CBG,LSE,close brothers,name
@@ -50124,6 +50122,7 @@ LSE::CLMA,CLMA,LSE,IE00BNC1F287,isin
 LSE::CLMA,CLMA,LSE,guinness sustainable energy accumulating,name
 LSE::CLO,CLO,LSE,IE00BMH5YF48,isin
 LSE::CLOD,CLOD,LSE,IE000U7LIXH5,isin
+LSE::CLOD,CLOD,LSE,invesco eur aaa clo,name
 LSE::CLON,CLON,LSE,GB00B09WLX62,isin
 LSE::CLON,CLON,LSE,clontarf energy,name
 LSE::CLOX,CLOX,LSE,IE000JBJ1NZ4,isin
@@ -50218,6 +50217,7 @@ LSE::COMG,COMG,LSE,LU1829218749,isin
 LSE::COMG,COMG,LSE,amundi solutions amundi bbg ew commodity exagri,name
 LSE::COMM,COMM,LSE,IE00BDFL4P12,isin
 LSE::COMM,COMM,LSE,A2DK6R,wkn
+LSE::COMM,COMM,LSE,ishares diversified commodity swap,name
 LSE::COMX,COMX,LSE,IE00BKY4W127,isin
 LSE::COPB,COPB,LSE,GB00B15KXQ89,isin
 LSE::COPC,COPC,LSE,GB00BM9BZK23,isin
@@ -50538,6 +50538,7 @@ LSE::DVNO,DVNO,LSE,develop north,name
 LSE::DXJ,DXJ,LSE,IE00BVXC4854,isin
 LSE::DXJA,DXJA,LSE,IE00BYQCZD50,isin
 LSE::DXJG,DXJG,LSE,IE00BYQCZN58,isin
+LSE::DXJG,DXJG,LSE,wisdomtree japan equity,name
 LSE::DXJP,DXJP,LSE,IE00BYQCZF74,isin
 LSE::DXRX,DXRX,LSE,GB00BJQTGV64,isin
 LSE::DXRX,DXRX,LSE,diaceutics,name
@@ -50597,12 +50598,14 @@ LSE::EDVD,EDVD,LSE,IE00B6YX5B26,isin
 LSE::EDVD,EDVD,LSE,s&p emerging markets dividend aristocrats,name
 LSE::EEDG,EEDG,LSE,IE00BHZPJ890,isin
 LSE::EEDM,EEDM,LSE,IE00BHZPJ122,isin
+LSE::EEDM,EEDM,LSE,ishares msci em esg enhanced,name
 LSE::EEE,EEE,LSE,VGG3036T1012,isin
 LSE::EEE,EEE,LSE,empire metals,name
 LSE::EEI,EEI,LSE,IE00BQZJBX31,isin
 LSE::EEI,EEI,LSE,issuer icav - wisdomtree europe equity income,name
 LSE::EEIA,EEIA,LSE,IE00BDF16007,isin
 LSE::EEJD,EEJD,LSE,IE00BHZPJ346,isin
+LSE::EEJD,EEJD,LSE,ishares msci japan esg enhanced,name
 LSE::EEUD,EEUD,LSE,IE00BHZPJ676,isin
 LSE::EEWD,EEWD,LSE,IE00BG11HV38,isin
 LSE::EEXF,EEXF,LSE,IE00B4L5ZG21,isin
@@ -50658,6 +50661,7 @@ LSE::EMAN,EMAN,LSE,everyman media,name
 LSE::EMBE,EMBE,LSE,IE00B9M6RS56,isin
 LSE::EMCA,EMCA,LSE,IE00BFM6TD65,isin
 LSE::EMCP,EMCP,LSE,IE00B6TLBW47,isin
+LSE::EMCP,EMCP,LSE,ishares j.p. morgan usd em corp bond,name
 LSE::EMCV,EMCV,LSE,IE000YZIVX22,isin
 LSE::EMCV,EMCV,LSE,franklin catholic principles emerging markets sovereign debt,name
 LSE::EMD5,EMD5,LSE,IE00BLRPQP15,isin
@@ -50770,6 +50774,7 @@ LSE::ERND,ERND,LSE,IE00BCRY6227,isin
 LSE::ERNS,ERNS,LSE,IE00BCRY6441,isin
 LSE::ERO,ERO,LSE,IE00BKWQ0Q14,isin
 LSE::ES15,ES15,LSE,IE00B5L65R35,isin
+LSE::ES15,ES15,LSE,ishares gbp corp bond 0-5yr,name
 LSE::ESCT,ESCT,LSE,GB00BMCF8689,isin
 LSE::ESCT,ESCT,LSE,the european smaller companies trust,name
 LSE::ESCT,ESCT,LSE,european smaller companies trust,name
@@ -50996,6 +51001,7 @@ LSE::FGOV,FGOV,LSE,first low duration global government bond distributing,name
 LSE::FGP,FGP,LSE,GB0003452173,isin
 LSE::FGP,FGP,LSE,firstgroup,name
 LSE::FGPT,FGPT,LSE,IE000YIQZ0H6,isin
+LSE::FGPT,FGPT,LSE,first trust bloomberg artificial intelligence ucits,name
 LSE::FGQD,FGQD,LSE,IE00BYXVGZ48,isin
 LSE::FGQP,FGQP,LSE,IE00BYV1YF22,isin
 LSE::FGRD,FGRD,LSE,IE000J80JTL1,isin
@@ -51107,6 +51113,7 @@ LSE::FRP,FRP,LSE,frp advisory,name
 LSE::FSCR,FSCR,LSE,IE000BW2B3J3,isin
 LSE::FSCR,FSCR,LSE,bloomberg scarce resources,name
 LSE::FSED,FSED,LSE,IE00BM9GRP64,isin
+LSE::FSED,FSED,LSE,fidelity sustainable usd em bond,name
 LSE::FSEU,FSEU,LSE,IE00BZ0PKV06,isin
 LSE::FSFL,FSFL,LSE,JE00BD3QJR55,isin
 LSE::FSFL,FSFL,LSE,foresight solar fund,name
@@ -51255,7 +51262,9 @@ LSE::GDR,GDR,LSE,genedrive,name
 LSE::GDWN,GDWN,LSE,GB0003781050,isin
 LSE::GDWN,GDWN,LSE,goodwin,name
 LSE::GDXJ,GDXJ,LSE,IE00BQQP9G91,isin
+LSE::GDXJ,GDXJ,LSE,vaneck junior gold miners ucits,name
 LSE::GEDM,GEDM,LSE,IE00BFNM3N12,isin
+LSE::GEDM,GEDM,LSE,ishares msci em imi esg screened,name
 LSE::GEDV,GEDV,LSE,IE00BYTH5S21,isin
 LSE::GEDV,GEDV,LSE,s&p global dividend aristocrats esg,name
 LSE::GELN,GELN,LSE,GB00BNBQZD59,isin
@@ -51448,7 +51457,6 @@ LSE::GSCT,GSCT,LSE,the global smaller companies trust,name
 LSE::GSCT,GSCT,LSE,global smaller companies trust,name
 LSE::GSCU,GSCU,LSE,GB00BLB5BF24,isin
 LSE::GSCU,GSCU,LSE,great southern copper,name
-LSE::GSEM,GSEM,LSE,IE00BJ5CMD00,isin
 LSE::GSF,GSF,LSE,GB00BG0P0V73,isin
 LSE::GSF,GSF,LSE,gore street energy storage fund,name
 LSE::GSHY,GSHY,LSE,IE0006B9CPY7,isin
@@ -51804,6 +51812,7 @@ LSE::IAPD,IAPD,LSE,IE00B14X4T88,isin
 LSE::IAPD,IAPD,LSE,asia pacific dividend,name
 LSE::IASP,IASP,LSE,IE00B1FZS244,isin
 LSE::IAUP,IAUP,LSE,IE00B6R52036,isin
+LSE::IAUP,IAUP,LSE,ishares gold producers,name
 LSE::IAUS,IAUS,LSE,IE00B5377D42,isin
 LSE::IB01,IB01,LSE,IE00BGSF1X88,isin
 LSE::IB1T,IB1T,LSE,XS2940466316,isin
@@ -51833,8 +51842,10 @@ LSE::IBTG,IBTG,LSE,IE00BDFK1N50,isin
 LSE::IBTL,IBTL,LSE,IE00BSKRJZ44,isin
 LSE::IBTL,IBTL,LSE,treasury bond 20,name
 LSE::IBTM,IBTM,LSE,IE00B1FZS798,isin
+LSE::IBTM,IBTM,LSE,ishares usd treasury bond 7-10yr,name
 LSE::IBTS,IBTS,LSE,IE00B14X4S71,isin
 LSE::IBTU,IBTU,LSE,IE00BGR7L912,isin
+LSE::IBTU,IBTU,LSE,ishares usd treasury bond 0-1yr,name
 LSE::IBZL,IBZL,LSE,IE00B0M63516,isin
 LSE::ICBM,ICBM,LSE,IE000NVDQXE1,isin
 LSE::ICBM,ICBM,LSE,global funds ft indxx global aerospace & def,name
@@ -51857,6 +51868,7 @@ LSE::ICOW,ICOW,LSE,pacer developed markets international cash cows 100 a accumul
 LSE::ICSU,ICSU,LSE,IE00B40B8R38,isin
 LSE::ICSU,ICSU,LSE,s&p 500 consumer staples sector,name
 LSE::ID27,ID27,LSE,IE000I1D7D10,isin
+LSE::ID27,ID27,LSE,ishares ibonds dec 2027 term usd corp,name
 LSE::ID28,ID28,LSE,IE0000VITHT2,isin
 LSE::ID29,ID29,LSE,IE000QJMYB29,isin
 LSE::ID30,ID30,LSE,IE0008TDJ461,isin
@@ -51866,6 +51878,7 @@ LSE::ID33,ID33,LSE,IE000K44CW70,isin
 LSE::ID34,ID34,LSE,IE000RC18FG8,isin
 LSE::IDEM,IDEM,LSE,IE00B0M63177,isin
 LSE::IDFF,IDFF,LSE,IE00B0M63730,isin
+LSE::IDFF,IDFF,LSE,ishares msci ac far east ex-japan,name
 LSE::IDGA,IDGA,LSE,IE0006NB6WZ4,isin
 LSE::IDHC,IDHC,LSE,JE00BLKGSR75,isin
 LSE::IDHC,IDHC,LSE,integrated diagnostics holdings,name
@@ -51882,8 +51895,10 @@ LSE::IDOX,IDOX,LSE,GB0002998192,isin
 LSE::IDP6,IDP6,LSE,IE00B2QWCY14,isin
 LSE::IDP6,IDP6,LSE,s&p smallcap 600,name
 LSE::IDPE,IDPE,LSE,IE00B1TXHL60,isin
+LSE::IDPE,IDPE,LSE,ishares listed private equity,name
 LSE::IDTG,IDTG,LSE,IE00BK5MT033,isin
 LSE::IDTK,IDTK,LSE,IE00B1FZS574,isin
+LSE::IDTK,IDTK,LSE,ishares msci turkey ucits,name
 LSE::IDTP,IDTP,LSE,IE00B1FZSC47,isin
 LSE::IDTW,IDTW,LSE,IE00B0M63623,isin
 LSE::IDUP,IDUP,LSE,IE00B1FZSF77,isin
@@ -51905,6 +51920,7 @@ LSE::IEDY,IEDY,LSE,em dividend,name
 LSE::IEF5,IEF5,LSE,XS2595671814,isin
 LSE::IEF5,IEF5,LSE,5x long 7-10 year treasury bond etp securities,name
 LSE::IEFM,IEFM,LSE,IE00BQN1K786,isin
+LSE::IEFM,IEFM,LSE,ishares edge msci europe momentum factor,name
 LSE::IEFQ,IEFQ,LSE,IE00BQN1K562,isin
 LSE::IEFQ,IEFQ,LSE,edge msciope quality factor,name
 LSE::IEFS,IEFS,LSE,IE00BQN1KC32,isin
@@ -51925,6 +51941,7 @@ LSE::IES,IES,LSE,GB00BS9F9D74,isin
 LSE::IES,IES,LSE,850605,wkn
 LSE::IES,IES,LSE,invinity energy systems,name
 LSE::IESG,IESG,LSE,IE00B52VJ196,isin
+LSE::IESG,IESG,LSE,ishares msci europe sri,name
 LSE::IESU,IESU,LSE,IE00B42NKQ00,isin
 LSE::IESU,IESU,LSE,s&p 500 energy sector,name
 LSE::IEUX,IEUX,LSE,IE00B14X4N27,isin
@@ -52011,6 +52028,7 @@ LSE::IKIV,IKIV,LSE,GG00BPG8J619,isin
 LSE::IKIV,IKIV,LSE,dotlines global,name
 LSE::IKSA,IKSA,LSE,IE00BYYR0489,isin
 LSE::IKSD,IKSD,LSE,IE00BJ5JPJ87,isin
+LSE::IKSD,IKSD,LSE,ishares msci saudi arabia capped,name
 LSE::IMB,IMB,LSE,GB0004544929,isin
 LSE::IMB,IMB,LSE,903000,wkn
 LSE::IMBA,IMBA,LSE,IE00BYXYYN70,isin
@@ -52080,6 +52098,7 @@ LSE::IPF,IPF,LSE,international personal finance,name
 LSE::IPO,IPO,LSE,GB00B128J450,isin
 LSE::IPO,IPO,LSE,ip group,name
 LSE::IPOL,IPOL,LSE,IE00B4M7GH52,isin
+LSE::IPOL,IPOL,LSE,ishares msci poland ucits,name
 LSE::IPRH,IPRH,LSE,IE000GXN71U1,isin
 LSE::IPRP,IPRP,LSE,IE00B0M63284,isin
 LSE::IPX,IPX,LSE,GB0004905260,isin
@@ -52153,6 +52172,7 @@ LSE::ITX,ITX,LSE,itaconix,name
 LSE::IUAA,IUAA,LSE,IE00BYXYYM63,isin
 LSE::IUAE,IUAE,LSE,IE00BDFJYM28,isin
 LSE::IUAG,IUAG,LSE,IE00B44CGS96,isin
+LSE::IUAG,IUAG,LSE,ishares us aggregate bond,name
 LSE::IUCB,IUCB,LSE,IE00BYV12Y75,isin
 LSE::IUCB,IUCB,LSE,barclays 3-10 u.s. corporate bond,name
 LSE::IUCM,IUCM,LSE,IE00BDDRF478,isin
@@ -52165,6 +52185,7 @@ LSE::IUKD,IUKD,LSE,uk dividend,name
 LSE::IUKP,IUKP,LSE,IE00B1TXLS18,isin
 LSE::IUMD,IUMD,LSE,IE00BFF5RZ82,isin
 LSE::IUMF,IUMF,LSE,IE00BD1F4N50,isin
+LSE::IUMF,IUMF,LSE,ishares edge msci usa momentum factor,name
 LSE::IUQA,IUQA,LSE,IE00BD1F4L37,isin
 LSE::IUQD,IUQD,LSE,IE00BF2QSQ20,isin
 LSE::IUSE,IUSE,LSE,IE00B3ZW0K18,isin
@@ -52250,6 +52271,7 @@ LSE::JEEP,JEEP,LSE,jpmorgan europe equity premium income active,name
 LSE::JEGI,JEGI,LSE,GB00BPR9Y246,isin
 LSE::JEGI,JEGI,LSE,jpmorgan european growth & income,name
 LSE::JEGP,JEGP,LSE,IE0003UVYC20,isin
+LSE::JEGP,JEGP,LSE,jpmorgan global equity premium income active,name
 LSE::JEIA,JEIA,LSE,IE0000EAPBT6,isin
 LSE::JEIP,JEIP,LSE,IE000U5MJOZ6,isin
 LSE::JEL,JEL,LSE,JE00B43SP147,isin
@@ -52280,8 +52302,6 @@ LSE::JGHD,JGHD,LSE,IE000SB9GY21,isin
 LSE::JGHD,JGHD,LSE,jpmorgan global high yield corporate bond multi-factor active,name
 LSE::JGHY,JGHY,LSE,IE00BKKCKJ46,isin
 LSE::JGIG,JGIG,LSE,IE00098S8RU7,isin
-LSE::JGNR,JGNR,LSE,IE0005FKEK99,isin
-LSE::JGNR,JGNR,LSE,jpmorgan etfs ireland icav - green social sustainable bond,name
 LSE::JGOR,JGOR,LSE,IE0005CH3U28,isin
 LSE::JGRE,JGRE,LSE,IE00BF4G6Y48,isin
 LSE::JGRE,JGRE,LSE,jpmorgan etfs ireland icav - global research enhanced equity active,name
@@ -52364,6 +52384,8 @@ LSE::JRDZ,JRDZ,LSE,IE000783LRG9,isin
 LSE::JREI,JREI,LSE,IE00005YSIA4,isin
 LSE::JREJ,JREJ,LSE,IE00BP2NF958,isin
 LSE::JREU,JREU,LSE,IE00BF4G7076,isin
+LSE::JREU,JREU,LSE,jpmorgan us research enhanced equity,name
+LSE::JREU,JREU,LSE,jpmorgan us research enhanced index equity,name
 LSE::JREX,JREX,LSE,IE000P334X90,isin
 LSE::JREX,JREX,LSE,jpm ac asia pacific ex japan research enhanced equity esg distribution,name
 LSE::JREZ,JREZ,LSE,IE00004PGEY9,isin
@@ -52831,6 +52853,7 @@ LSE::MINR,MINR,LSE,first global funds ft indxx fut econ metals,name
 LSE::MINT,MINT,LSE,IE00B67B7N93,isin
 LSE::MINT,MINT,LSE,pimco us dollar short maturity,name
 LSE::MINV,MINV,LSE,IE00B8FHGS14,isin
+LSE::MINV,MINV,LSE,ishares edge msci world minimum volatility,name
 LSE::MIRI,MIRI,LSE,GB00BF52QY14,isin
 LSE::MIRI,MIRI,LSE,mirriad advertising,name
 LSE::MIVO,MIVO,LSE,LU1681041627,isin
@@ -53216,7 +53239,6 @@ LSE::OTPD,OTPD,LSE,USX607461166,isin
 LSE::OTPD,OTPD,LSE,otp bank,name
 LSE::OTV2,OTV2,LSE,GB00B28V9347,isin
 LSE::OTV2,OTV2,LSE,octopus titan vct,name
-LSE::OUFU,OUFU,LSE,IE00BJBLDJ48,isin
 LSE::OVCT,OVCT,LSE,GB00B1SN3863,isin
 LSE::OVCT,OVCT,LSE,new century aim vct 2,name
 LSE::OXB,OXB,LSE,GB00BDFBVT43,isin
@@ -53473,6 +53495,7 @@ LSE::PU13,PU13,LSE,puma vct 13,name
 LSE::PUAL,PUAL,LSE,GB00BGMG7F10,isin
 LSE::PUAL,PUAL,LSE,puma alpha vct,name
 LSE::PUIG,PUIG,LSE,IE00BF51K025,isin
+LSE::PUIG,PUIG,LSE,invesco usd corporate bond esg,name
 LSE::PUIP,PUIP,LSE,IE00BJ06C481,isin
 LSE::PULS,PULS,LSE,GB00BGQVB052,isin
 LSE::PULS,PULS,LSE,pulsar group,name
@@ -53538,6 +53561,7 @@ LSE::QWTM,QWTM,LSE,IE000W8WMSL2,isin
 LSE::QYLD,QYLD,LSE,IE00BM8R0J59,isin
 LSE::QYLU,QYLU,LSE,IE00BM8R0H36,isin
 LSE::R1GB,R1GB,LSE,IE000NITTFF2,isin
+LSE::R1GB,R1GB,LSE,ishares russell 1000 growth ucits,name
 LSE::R1VL,R1VL,LSE,IE0002EKOXU6,isin
 LSE::R2SC,R2SC,LSE,IE00BJ38QD84,isin
 LSE::R2SC,R2SC,LSE,russell 2000 us small cap,name
@@ -53670,6 +53694,7 @@ LSE::RNWH,RNWH,LSE,renew,name
 LSE::ROAD,ROAD,LSE,GB00BL6TZZ70,isin
 LSE::ROAD,ROAD,LSE,roadside real estate,name
 LSE::ROBE,ROBE,LSE,IE00BMW3QX54,isin
+LSE::ROBE,ROBE,LSE,l&g robo global robotics and automation,name
 LSE::ROC,ROC,LSE,GB00BF2MWC40,isin
 LSE::ROC,ROC,LSE,rockpool acquisitions,name
 LSE::ROCK,ROCK,LSE,GB00B42TN250,isin
@@ -53726,7 +53751,6 @@ LSE::S250,S250,LSE,IE00B60SWV01,isin
 LSE::S250,S250,LSE,invesco ftse 250,name
 LSE::S2P0,S2P0,LSE,IE000HIHKYJ1,isin
 LSE::S5ED,S5ED,LSE,IE00BLSN7N96,isin
-LSE::S5ED,S5ED,LSE,ubs s&p 500 esg elite,name
 LSE::S5EE,S5EE,LSE,IE00BLSN7P11,isin
 LSE::S5EG,S5EG,LSE,IE00BLSN7X94,isin
 LSE::S5SD,S5SD,LSE,IE00BHXMHK04,isin
@@ -53858,6 +53882,7 @@ LSE::SDUS,SDUS,LSE,IE00BFNM3H51,isin
 LSE::SDV,SDV,LSE,GB0006615826,isin
 LSE::SDV,SDV,LSE,chelverton uk dividend trust,name
 LSE::SDWD,SDWD,LSE,IE00BFNM3K80,isin
+LSE::SDWD,SDWD,LSE,ishares msci world esg screened,name
 LSE::SDY,SDY,LSE,GB0000163088,isin
 LSE::SDY,SDY,LSE,speedy hire,name
 LSE::SEA,SEA,LSE,GB00BKFW2482,isin
@@ -54060,6 +54085,7 @@ LSE::SPI,SPI,LSE,GB00BNLPYF73,isin
 LSE::SPI,SPI,LSE,spire healthcare group,name
 LSE::SPI,SPI,LSE,spire healthcare,name
 LSE::SPLG,SPLG,LSE,IE00BKW9SX35,isin
+LSE::SPLG,SPLG,LSE,invesco s&p 500 low volatility index,name
 LSE::SPMD,SPMD,LSE,IE00BD93YH54,isin
 LSE::SPMU,SPMU,LSE,GB00BMHR3L94,isin
 LSE::SPMU,SPMU,LSE,spiritus mundi,name
@@ -54070,6 +54096,7 @@ LSE::SPPG,SPPG,LSE,IE00BYYW2S15,isin
 LSE::SPPY,SPPY,LSE,IE00BH4GPZ28,isin
 LSE::SPPY,SPPY,LSE,s&p 500 esg leaders,name
 LSE::SPQA,SPQA,LSE,IE000E6TPCH9,isin
+LSE::SPQA,SPQA,LSE,invesco s&p 500 quality ucits,name
 LSE::SPQB,SPQB,LSE,IE000LSRKCB4,isin
 LSE::SPQH,SPQH,LSE,IE000EPX8KB7,isin
 LSE::SPR,SPR,LSE,GB00BF1QPG26,isin
@@ -54241,6 +54268,7 @@ LSE::SWSC,SWSC,LSE,state street world small cap enhanced active equity,name
 LSE::SWT,SWT,LSE,GB00BNRR5980,isin
 LSE::SWT,SWT,LSE,switch metals,name
 LSE::SWWD,SWWD,LSE,IE000P60WPS6,isin
+LSE::SWWD,SWWD,LSE,spdr state street spdr msci world,name
 LSE::SX5S,SX5S,LSE,IE00B60SWX25,isin
 LSE::SXEW,SXEW,LSE,IE00067X7JX0,isin
 LSE::SXLB,SXLB,LSE,IE00BWBXM831,isin
@@ -54334,8 +54362,6 @@ LSE::TFW,TFW,LSE,GB00BC9ZLX92,isin
 LSE::TFW,TFW,LSE,fw thorpe,name
 LSE::TGA,TGA,LSE,ZAE000296554,isin
 LSE::TGA,TGA,LSE,thungela resources,name
-LSE::TGCC,TGCC,LSE,IE000L1I4R94,isin
-LSE::TGGD,TGGD,LSE,IE000LJG9WK1,isin
 LSE::TGP,TGP,LSE,GB00BDFGGK53,isin
 LSE::TGP,TGP,LSE,tekmar group,name
 LSE::TGP,TGP,LSE,tekmar,name
@@ -54369,7 +54395,6 @@ LSE::TIME,TIME,LSE,GB00BCDBXK43,isin
 LSE::TIME,TIME,LSE,time finance 10p,name
 LSE::TIN,TIN,LSE,GB00BSLNG492,isin
 LSE::TIN,TIN,LSE,cornish metals,name
-LSE::TING,TING,LSE,IE00BN0T9H70,isin
 LSE::TINM,TINM,LSE,JE00B2QY0H68,isin
 LSE::TIP5,TIP5,LSE,IE00BDQYWQ65,isin
 LSE::TIP5,TIP5,LSE,tips 0-5 class,name
@@ -54748,6 +54773,7 @@ LSE::UU,UU,LSE,united utilities group,name
 LSE::UU,UU,LSE,united utilities,name
 LSE::UYLA,UYLA,LSE,IE0005KNCL90,isin
 LSE::UYLD,UYLD,LSE,IE0009IAUUI1,isin
+LSE::UYLD,UYLD,LSE,invesco usd ig corporate bond yield plus,name
 LSE::V3AA,V3AA,LSE,IE00BNG8L278,isin
 LSE::V3AA,V3AA,LSE,vanguard esg global all cap accumulating,name
 LSE::V3AL,V3AL,LSE,IE00BNG8L385,isin
@@ -54799,6 +54825,7 @@ LSE::VAST,VAST,LSE,vast resources,name
 LSE::VCP,VCP,LSE,GB00BZC0LC10,isin
 LSE::VCP,VCP,LSE,victoria,name
 LSE::VCPA,VCPA,LSE,IE00BGYWFK87,isin
+LSE::VCPA,VCPA,LSE,vanguard usd corporate bond,name
 LSE::VCT,VCT,LSE,GB0009292243,isin
 LSE::VCT,VCT,LSE,victrex,name
 LSE::VDCA,VDCA,LSE,IE00BGYWSV06,isin
@@ -54807,6 +54834,7 @@ LSE::VDCP,VDCP,LSE,IE00BZ163K21,isin
 LSE::VDEA,VDEA,LSE,IE00BGYWCB81,isin
 LSE::VDEM,VDEM,LSE,IE00B3VVMM84,isin
 LSE::VDET,VDET,LSE,IE00BZ163L38,isin
+LSE::VDET,VDET,LSE,vanguard usd emerging markets government bond,name
 LSE::VDEV,VDEV,LSE,IE00BKX55T58,isin
 LSE::VDEV,VDEV,LSE,vanguard ftse developed world distributing,name
 LSE::VDJP,VDJP,LSE,IE00B95PGT31,isin
@@ -55051,6 +55079,7 @@ LSE::WNDU,WNDU,LSE,IE00BYTRRC02,isin
 LSE::WNDU,WNDU,LSE,msci world industrials,name
 LSE::WNER,WNER,LSE,IE000X9TLGN8,isin
 LSE::WOEE,WOEE,LSE,IE000D8XC064,isin
+LSE::WOEE,WOEE,LSE,ishares world equity enhanced active,name
 LSE::WOGH,WOGH,LSE,IE000ZYE17Z0,isin
 LSE::WOMC,WOMC,LSE,IE000RTQ5X23,isin
 LSE::WOMC,WOMC,LSE,ubs msci world mega cap,name
@@ -70459,6 +70488,7 @@ NYSE ARCA::AMAX,AMAX,NYSE ARCA,adaptive multi-asset income,name
 NYSE ARCA::AMDY,AMDY,NYSE ARCA,US88634T4774,isin
 NYSE ARCA::AMDY,AMDY,NYSE ARCA,yieldmax amd option income strategy,name
 NYSE ARCA::AMJB,AMJB,NYSE ARCA,US48133Q3092,isin
+NYSE ARCA::AMJB,AMJB,NYSE ARCA,alerian mlp index,name
 NYSE ARCA::AMLP,AMLP,NYSE ARCA,US00162Q4525,isin
 NYSE ARCA::AMMO,AMMO,NYSE ARCA,US45259A1676,isin
 NYSE ARCA::AMMO,AMMO,NYSE ARCA,vistashares defense supercycle,name
@@ -70619,6 +70649,7 @@ NYSE ARCA::BAVA,BAVA,NYSE ARCA,bitwise avalanche,name
 NYSE ARCA::BBBI,BBBI,NYSE ARCA,US09789C7478,isin
 NYSE ARCA::BBBI,BBBI,NYSE ARCA,bondbloxx bbb rated 5-10 year corporate bond,name
 NYSE ARCA::BBBL,BBBL,NYSE ARCA,US09789C7627,isin
+NYSE ARCA::BBBL,BBBL,NYSE ARCA,bondbloxx bbb rated 10+ year corporate bond,name
 NYSE ARCA::BBBS,BBBS,NYSE ARCA,US09789C7544,isin
 NYSE ARCA::BBBS,BBBS,NYSE ARCA,bondbloxx bbb rated 1-5 year corporate bond,name
 NYSE ARCA::BBC,BBC,NYSE ARCA,US26923G3011,isin
@@ -72148,6 +72179,7 @@ NYSE ARCA::FNGG,FNGG,NYSE ARCA,direxion select large caps & fangs bull 2x,name
 NYSE ARCA::FNGO,FNGO,NYSE ARCA,US0636798565,isin
 NYSE ARCA::FNGO,FNGO,NYSE ARCA,fang+ 2x leveraged,name
 NYSE ARCA::FNGS,FNGS,NYSE ARCA,US06368B5049,isin
+NYSE ARCA::FNGS,FNGS,NYSE ARCA,microsectors fang+,name
 NYSE ARCA::FNGU,FNGU,NYSE ARCA,US0636798722,isin
 NYSE ARCA::FNGU,FNGU,NYSE ARCA,fang+ 3x leveraged,name
 NYSE ARCA::FOPC,FOPC,NYSE ARCA,US00764Q6118,isin
@@ -74460,6 +74492,7 @@ NYSE ARCA::RNTY,RNTY,NYSE ARCA,yieldmax target 12 real estate option income,name
 NYSE ARCA::ROAM,ROAM,NYSE ARCA,US5184162015,isin
 NYSE ARCA::ROAM,ROAM,NYSE ARCA,hartford multifactor emerging markets,name
 NYSE ARCA::ROBO,ROBO,NYSE ARCA,US3015057074,isin
+NYSE ARCA::ROBO,ROBO,NYSE ARCA,robo global robotics and automation index,name
 NYSE ARCA::ROBX,ROBX,NYSE ARCA,US0321082358,isin
 NYSE ARCA::ROBX,ROBX,NYSE ARCA,amplify top 10 robotics,name
 NYSE ARCA::RODM,RODM,NYSE ARCA,US5184161025,isin
@@ -75767,7 +75800,9 @@ NYSE ARCA::XAR,XAR,NYSE ARCA,US78464A6313,isin
 NYSE ARCA::XAR,XAR,NYSE ARCA,s&p aerospace & defense,name
 NYSE ARCA::XAR,XAR,NYSE ARCA,spdr s&p aerospace & defense,name
 NYSE ARCA::XB,XB,NYSE ARCA,US09789C8047,isin
+NYSE ARCA::XB,XB,NYSE ARCA,bondbloxx b rated usd high yield corporate bond,name
 NYSE ARCA::XBB,XBB,NYSE ARCA,US09789C7056,isin
+NYSE ARCA::XBB,XBB,NYSE ARCA,bondbloxx bb rated usd high yield corporate bond,name
 NYSE ARCA::XBFR,XBFR,NYSE ARCA,US45784N2962,isin
 NYSE ARCA::XBFR,XBFR,NYSE ARCA,innovator equity managed 10 buffer,name
 NYSE ARCA::XBI,XBI,NYSE ARCA,US78464A8707,isin
@@ -75776,6 +75811,7 @@ NYSE ARCA::XBI,XBI,NYSE ARCA,spdr s&p biotech,name
 NYSE ARCA::XC,XC,NYSE ARCA,US97717Y5353,isin
 NYSE ARCA::XC,XC,NYSE ARCA,wisdomtree true emerging markets,name
 NYSE ARCA::XCCC,XCCC,NYSE ARCA,US09789C8872,isin
+NYSE ARCA::XCCC,XCCC,NYSE ARCA,bondbloxx ccc rated usd high yield corporate bond,name
 NYSE ARCA::XCEM,XCEM,NYSE ARCA,US19762B2025,isin
 NYSE ARCA::XCEM,XCEM,NYSE ARCA,columbia em core ex-china,name
 NYSE ARCA::XCHG,XCHG,NYSE ARCA,US00039J7312,isin
@@ -75983,6 +76019,7 @@ NYSE ARCA::YEAR,YEAR,NYSE ARCA,ultra short income,name
 NYSE ARCA::YFFI,YFFI,NYSE ARCA,US84858T7494,isin
 NYSE ARCA::YFFI,YFFI,NYSE ARCA,indexperts yield focused fixed income,name
 NYSE ARCA::YFYA,YFYA,NYSE ARCA,US53656G3570,isin
+NYSE ARCA::YFYA,YFYA,NYSE ARCA,yields for you income strategy a,name
 NYSE ARCA::YGLD,YGLD,NYSE ARCA,US82889N4262,isin
 NYSE ARCA::YGLD,YGLD,NYSE ARCA,simplify gold strategy plus income,name
 NYSE ARCA::YGLD,YGLD,NYSE ARCA,simplify gold strategy,name
@@ -79622,7 +79659,9 @@ NYSE::MSM,MSM,NYSE,msc industrial direct,name
 NYSE::MT,MT,NYSE,US03938L2034,isin
 NYSE::MTAL,MTAL,NYSE,KYG604201098,isin
 NYSE::MTAL,MTAL,NYSE,metals acquisition ii,name
+NYSE::MTB,MTB,NYSE,US55261F1049,isin
 NYSE::MTB,MTB,NYSE,55261F,wkn
+NYSE::MTB,MTB,NYSE,m&t bank,name
 NYSE::MTD,MTD,NYSE,US5926881054,isin
 NYSE::MTD,MTD,NYSE,mettler-toledo international,name
 NYSE::MTD,MTD,NYSE,mettler-toledo,name
@@ -86679,7 +86718,6 @@ SIX::ESGEMC,ESGEMC,SIX,LU1974696095,isin
 SIX::ESGEMC,ESGEMC,SIX,ubs lux solutions j.p. morgan em ig esg diversified bond,name
 SIX::ESGEMC,ESGEMC,SIX,j.p. morgan em ig esg diversified bond,name
 SIX::ESGEMC,ESGEMC,SIX,ubs lux solutions a j.p. morgan em ig esg diversified bond,name
-SIX::ESGEMU,ESGEMU,SIX,LU2194286006,isin
 SIX::ESGGBD,ESGGBD,SIX,LU1974694041,isin
 SIX::ESGGBS,ESGGBS,SIX,LU1974694397,isin
 SIX::ESUN,ESUN,SIX,CH0024736404,isin
@@ -87085,7 +87123,6 @@ SIX::UBSG,UBSG,SIX,A12DFH,wkn
 SIX::UBSG,UBSG,SIX,ubs group,name
 SIX::UBXN,UBXN,SIX,CH0033361673,isin
 SIX::UBXN,UBXN,SIX,u blox holding,name
-SIX::UEDA,UEDA,SIX,IE0005QL4147,isin
 SIX::UHR,UHR,SIX,CH0012255151,isin
 SIX::UHR,UHR,SIX,the swatch group,name
 SIX::UHRN,UHRN,SIX,CH0012255144,isin
@@ -91220,7 +91257,7 @@ SSE::603788,603788,SSE,CNE100001V37,isin
 SSE::603788,603788,SSE,ningbo gaofa automotive control system,name
 SSE::603788,603788,SSE,ningbo gaofa automotive ctrl,name
 SSE::603789,603789,SSE,CNE1000022X6,isin
-SSE::603789,603789,SSE,xingguang agricultural mach,name
+SSE::603789,603789,SSE,thinker agricultural machinery,name
 SSE::603790,603790,SSE,CNE100003F84,isin
 SSE::603790,603790,SSE,argus shanghai textile chemicals,name
 SSE::603797,603797,SSE,CNE100002XY3,isin
@@ -113271,6 +113308,7 @@ TSX::AGCC,AGCC,TSX,silver covered call,name
 TSX::AGF,AGF,TSX,CA0010921058,isin
 TSX::AGF,AGF,TSX,agf management,name
 TSX::AGGX,AGGX,TSX,CA37967D1042,isin
+TSX::AGGX,AGGX,TSX,global x canadian universe bond index,name
 TSX::AGI,AGI,TSX,CA0115321089,isin
 TSX::AGI,AGI,TSX,alamos gold,name
 TSX::AGSL,AGSL,TSX,CA00792X1096,isin
@@ -113285,6 +113323,7 @@ TSX::AIF,AIF,TSX,altus group,name
 TSX::AIM,AIM,TSX,CA00900Q1037,isin
 TSX::AIM,AIM,TSX,aimia,name
 TSX::AIQ,AIQ,TSX,CA37949S1048,isin
+TSX::AIQ,AIQ,TSX,global x artificial intelligence & technology index,name
 TSX::AKT,AKT,TSX,CA0099052098,isin
 TSX::AKT-A,AKT-A,TSX,CA0099051009,isin
 TSX::ALA,ALA,TSX,CA0213611001,isin
@@ -113476,6 +113515,7 @@ TSX::BN,BN,TSX,CA11271J1075,isin
 TSX::BNC,BNC,TSX,CA74641F1062,isin
 TSX::BNC,BNC,TSX,purpose canadian financial income,name
 TSX::BND,BND,TSX,CA74641B1058,isin
+TSX::BND,BND,TSX,purpose global bond fund,name
 TSX::BND.U,BND.U,TSX,CA74641B3039,isin
 TSX::BNE,BNE,TSX,CA0985461049,isin
 TSX::BNE,BNE,TSX,bonterra energy,name
@@ -113489,11 +113529,13 @@ TSX::BNS,BNS,TSX,CA0641491075,isin
 TSX::BNS,BNS,TSX,bank of nova scotia,name
 TSX::BOFA,BOFA,TSX,CA06048X1087,isin
 TSX::BOND,BOND,TSX,CA30053G2062,isin
+TSX::BOND,BOND,TSX,evolve enhanced yield bond fund,name
 TSX::BOND.B,BOND.B,TSX,CA30053G1072,isin
 TSX::BOND.U,BOND.U,TSX,CA30053G3052,isin
 TSX::BOS,BOS,TSX,CA00927V2003,isin
 TSX::BOS,BOS,TSX,airboss of america,name
 TSX::BOTZ,BOTZ,TSX,CA37893B1076,isin
+TSX::BOTZ,BOTZ,TSX,global x robotics & artificial intelligence index,name
 TSX::BPF,BPF,TSX,CA1010841015,isin
 TSX::BPF,BPF,TSX,boston pizza royalties income fund,name
 TSX::BPF,BPF,TSX,boston pizza royalties income,name
@@ -113574,6 +113616,7 @@ TSX::CALL,CALL,TSX,evolve us banks enhanced yield,name
 TSX::CALV,CALV,TSX,CA05353R1029,isin
 TSX::CALV,CALV,TSX,avantis cibc u.s. large cap value,name
 TSX::CAMO,CAMO,TSX,CA30055D1024,isin
+TSX::CAMO,CAMO,TSX,evolve global defense & aerospace index,name
 TSX::CAMO.B,CAMO.B,TSX,CA30055D3004,isin
 TSX::CANL,CANL,TSX,CA44057M1014,isin
 TSX::CANL,CANL,TSX,enhanced s&p/tsx 60,name
@@ -113594,6 +113637,7 @@ TSX::CAPU,CAPU,TSX,capital group u.s. equity select canada,name
 TSX::CAPW,CAPW,TSX,CA14021X1033,isin
 TSX::CAPW,CAPW,TSX,capital group world bond select canada,name
 TSX::CARS,CARS,TSX,CA30052J1021,isin
+TSX::CARS,CARS,TSX,evolve automobile innovation index fund - hedged units,name
 TSX::CARS.B,CARS.B,TSX,CA30052J2011,isin
 TSX::CARS.U,CARS.U,TSX,CA30052J3001,isin
 TSX::CAS,CAS,TSX,CA1469001053,isin
@@ -113747,6 +113791,7 @@ TSX::CGHY.U,CGHY.U,TSX,ci high yield bond private pool,name
 TSX::CGIN,CGIN,TSX,CA12568W1086,isin
 TSX::CGIN,CGIN,TSX,ci global investment grade,name
 TSX::CGL,CGL,TSX,CA46432D2014,isin
+TSX::CGL,CGL,TSX,ishares gold bullion (cad-hedged),name
 TSX::CGL.C,CGL.C,TSX,CA46432D1024,isin
 TSX::CGLO,CGLO,TSX,CA12547N1042,isin
 TSX::CGLO,CGLO,TSX,cibc global growth,name
@@ -113765,6 +113810,7 @@ TSX::CGR,CGR,TSX,global real estate,name
 TSX::CGRA,CGRA,TSX,CA12559R1001,isin
 TSX::CGRA,CGRA,TSX,ci global real asset private pool,name
 TSX::CGRB,CGRB,TSX,CA12568M1005,isin
+TSX::CGRB,CGRB,TSX,ci global green bond fund,name
 TSX::CGRB.U,CGRB.U,TSX,CA12568M2094,isin
 TSX::CGRE,CGRE,TSX,CA17164X1033,isin
 TSX::CGRE,CGRE,TSX,ci global reit private pool,name
@@ -113787,6 +113833,7 @@ TSX::CHCL.B,CHCL.B,TSX,ci global healthcare leaders,name
 TSX::CHNA,CHNA,TSX,CA17164T1021,isin
 TSX::CHNA,CHNA,TSX,ci icbcubs s&p china 500,name
 TSX::CHPS,CHPS,TSX,CA3799331044,isin
+TSX::CHPS,CHPS,TSX,global x artificial intelligence semiconductor index,name
 TSX::CHPS.U,CHPS.U,TSX,CA37963G1019,isin
 TSX::CHPS.U,CHPS.U,TSX,artificial intelligence semiconductor,name
 TSX::CHQQ,CHQQ,TSX,CA3799641095,isin
@@ -113796,14 +113843,18 @@ TSX::CHR,CHR,TSX,chorus aviation,name
 TSX::CIAI,CIAI,TSX,CA12571A1012,isin
 TSX::CIAI,CIAI,TSX,ci global artificial intelligence,name
 TSX::CIBR,CIBR,TSX,CA33742B1094,isin
+TSX::CIBR,CIBR,TSX,first trust nasdaq cybersecurity,name
 TSX::CIC,CIC,TSX,CA17163X4012,isin
 TSX::CIC,CIC,TSX,ci canadian banks covered call income,name
 TSX::CIC,CIC,TSX,ci canadian banks covered call,name
 TSX::CIEH,CIEH,TSX,CA12569K1030,isin
+TSX::CIEH,CIEH,TSX,cibc msci eafe equity index (cad-hedged),name
 TSX::CIEI,CIEI,TSX,CA12564B1085,isin
+TSX::CIEI,CIEI,TSX,cibc msci eafe equity index,name
 TSX::CIEM,CIEM,TSX,CA12547P1099,isin
 TSX::CIEM,CIEM,TSX,ci emerging markets alpha,name
 TSX::CIF,CIF,TSX,CA46433R1001,isin
+TSX::CIF,CIF,TSX,ishares global infrastructure index,name
 TSX::CIGI,CIGI,TSX,CA1946931070,isin
 TSX::CIGI,CIGI,TSX,colliers international group bats,name
 TSX::CIGI,CIGI,TSX,colliers international group,name
@@ -113842,8 +113893,10 @@ TSX::CLSF,CLSF,TSX,CA12576W1086,isin
 TSX::CM,CM,TSX,CA1360691010,isin
 TSX::CM,CM,TSX,canadian imperial bank of commerce,name
 TSX::CMAG,CMAG,TSX,CA1255311039,isin
+TSX::CMAG,CMAG,TSX,ci munro alternative global growth fund,name
 TSX::CMAG.U,CMAG.U,TSX,CA1255312029,isin
 TSX::CMAR,CMAR,TSX,CA12560B1022,isin
+TSX::CMAR,CMAR,TSX,ci marret alternative absolute return bond fund,name
 TSX::CMAR.U,CMAR.U,TSX,CA12560B2012,isin
 TSX::CMAX,CMAX,TSX,CA40704T1012,isin
 TSX::CMAX,CMAX,TSX,hamilton canadian equity yield maximizer tm,name
@@ -113862,9 +113915,11 @@ TSX::CMEY,CMEY,TSX,ci marret alternative enhanced yield,name
 TSX::CMG,CMG,TSX,CA2052491057,isin
 TSX::CMG,CMG,TSX,computer modelling group,name
 TSX::CMGG,CMGG,TSX,CA12561Q1081,isin
+TSX::CMGG,CMGG,TSX,ci munro global growth equity fund,name
 TSX::CMGG.U,CMGG.U,TSX,CA12561Q2071,isin
 TSX::CMGS,CMGS,TSX,CA16965M1005,isin
 TSX::CMIG,CMIG,TSX,CA12578V1085,isin
+TSX::CMIG,CMIG,TSX,ci munro international growth equity fund,name
 TSX::CMIG.U,CMIG.U,TSX,CA12578V2075,isin
 TSX::CMNY,CMNY,TSX,CA12570J1030,isin
 TSX::CMNY,CMNY,TSX,ci money market,name
@@ -113881,6 +113936,7 @@ TSX::CNCC,CNCC,TSX,s&p/tsx 60 covered call,name
 TSX::CNCL,CNCL,TSX,CA4409311038,isin
 TSX::CNCL,CNCL,TSX,enhanced s&p/tsx 60 covered call,name
 TSX::CNDC,CNDC,TSX,CA37967F1099,isin
+TSX::CNDC,CNDC,TSX,global x s&p/tsx capped composite index,name
 TSX::CNDD,CNDD,TSX,CA08660R3027,isin
 TSX::CNDD,CNDD,TSX,betapro s&p/tsx 60 -2x bear,name
 TSX::CNDI,CNDI,TSX,CA08663E3086,isin
@@ -113888,6 +113944,7 @@ TSX::CNDI,CNDI,TSX,betapro s&p/tsx 60 inverse,name
 TSX::CNDU,CNDU,TSX,CA08662W2004,isin
 TSX::CNDU,CNDU,TSX,betapro s&p/tsx 60 2x bull,name
 TSX::CNDX,CNDX,TSX,CA37961W1086,isin
+TSX::CNDX,CNDX,TSX,global x s&p/tsx 60 index,name
 TSX::CNL,CNL,TSX,CA19425C1005,isin
 TSX::CNL,CNL,TSX,collective mining,name
 TSX::CNQ,CNQ,TSX,CA1363851017,isin
@@ -113924,6 +113981,7 @@ TSX::COP-U,COP-U,TSX,sprott physical copper trust,name
 TSX::COPR,COPR,TSX,CA2176611077,isin
 TSX::COPR,COPR,TSX,coppernico metals,name
 TSX::COPX,COPX,TSX,CA37962M1095,isin
+TSX::COPX,COPX,TSX,global x copper miners index,name
 TSX::CORE,CORE,TSX,CA72203Q1063,isin
 TSX::CORE,CORE,TSX,pimco canadian core bond,name
 TSX::COSY,COSY,TSX,CA4179141086,isin
@@ -114001,7 +114059,9 @@ TSX::CUDC.F,CUDC.F,TSX,CA17165F1018,isin
 TSX::CUDV,CUDV,TSX,CA12569L1013,isin
 TSX::CUDV,CUDV,TSX,ci u.s. minimum downside volatility,name
 TSX::CUEH,CUEH,TSX,CA12569F1045,isin
+TSX::CUEH,CUEH,TSX,cibc msci usa equity index (cad hedged),name
 TSX::CUEI,CUEI,TSX,CA12546X1033,isin
+TSX::CUEI,CUEI,TSX,cibc msci usa equity index,name
 TSX::CUIG,CUIG,TSX,CA17166H1064,isin
 TSX::CUIG.U,CUIG.U,TSX,CA17166H2054,isin
 TSX::CUP-U,CUP-U,TSX,KYG1899E1465,isin
@@ -114035,6 +114095,7 @@ TSX::CWL,CWL,TSX,CA12913L2030,isin
 TSX::CWL,CWL,TSX,caldwell partners international the,name
 TSX::CWL,CWL,TSX,caldwell partners international,name
 TSX::CWW,CWW,TSX,CA46430V1040,isin
+TSX::CWW,CWW,TSX,ishares global water index,name
 TSX::CXF,CXF,TSX,CA12554K1003,isin
 TSX::CXF,CXF,TSX,ci canadian convertible bond,name
 TSX::CXI,CXI,TSX,US23131B3078,isin
@@ -114042,6 +114103,7 @@ TSX::CXI,CXI,TSX,currency exchange international,name
 TSX::CYB,CYB,TSX,CA23257X1096,isin
 TSX::CYB,CYB,TSX,cymbria,name
 TSX::CYBR,CYBR,TSX,CA30051R1055,isin
+TSX::CYBR,CYBR,TSX,evolve cyber security index fund - hedged units,name
 TSX::CYBR.B,CYBR.B,TSX,CA30051R3036,isin
 TSX::CYBR.B,CYBR.B,TSX,evolve cyber security,name
 TSX::CYH,CYH,TSX,CA46433E1097,isin
@@ -114058,6 +114120,7 @@ TSX::DAMG,DAMG,TSX,desjardins absolute return global equity markets,name
 TSX::DANC,DANC,TSX,CA25058P1027,isin
 TSX::DANC,DANC,TSX,desjardins market neutral,name
 TSX::DATA,DATA,TSX,CA3005321086,isin
+TSX::DATA,DATA,TSX,evolve cloud computing index fund etf hedged,name
 TSX::DATA.B,DATA.B,TSX,CA3005322076,isin
 TSX::DAY,DAY,TSX,dayforce,name
 TSX::DBM,DBM,TSX,CA25703L1004,isin
@@ -114093,6 +114156,7 @@ TSX::DGGB,DGGB,TSX,desjardins global government bond,name
 TSX::DGLM,DGLM,TSX,CA25059C1005,isin
 TSX::DGLM,DGLM,TSX,desjardins global macro,name
 TSX::DGR,DGR,TSX,CA12559L2021,isin
+TSX::DGR,DGR,TSX,ci u.s. quality dividend growth index,name
 TSX::DGR.B,DGR.B,TSX,CA12559L1031,isin
 TSX::DGR.B,DGR.B,TSX,ci u.s. quality dividend growth,name
 TSX::DGRC,DGRC,TSX,CA17165G1090,isin
@@ -114295,6 +114359,7 @@ TSX::ECHI,ECHI,TSX,ninepoint enhanced canadian highshares,name
 TSX::ECO,ECO,TSX,CA27923D1087,isin
 TSX::ECO,ECO,TSX,ecosynthetix,name
 TSX::EDGE,EDGE,TSX,CA30052W1032,isin
+TSX::EDGE,EDGE,TSX,evolve innovation index fund,name
 TSX::EDGE.U,EDGE.U,TSX,CA30052W1115,isin
 TSX::EDGF,EDGF,TSX,CA11222M1005,isin
 TSX::EDGF,EDGF,TSX,brompton european dividend growth,name
@@ -114389,10 +114454,12 @@ TSX::ERD,ERD,TSX,erdene resource development,name
 TSX::ERO,ERO,TSX,CA2960061091,isin
 TSX::ERO,ERO,TSX,ero copper,name
 TSX::ESG,ESG,TSX,CA46143V2012,isin
+TSX::ESG,ESG,TSX,ci s&p 500 esg index,name
 TSX::ESG.F,ESG.F,TSX,CA05589Y1034,isin
 TSX::ESGA,ESGA,TSX,CA05587Y1051,isin
 TSX::ESGA,ESGA,TSX,msci canada selection equity,name
 TSX::ESGB,ESGB,TSX,CA05600D1042,isin
+TSX::ESGB,ESGB,TSX,bmo esg corporate bond index,name
 TSX::ESGC,ESGC,TSX,CA46143X1087,isin
 TSX::ESGC,ESGC,TSX,ci s&p/tsx composite esg,name
 TSX::ESGC,ESGC,TSX,invesco s&p/tsx composite esg,name
@@ -114588,7 +114655,9 @@ TSX::FLSD,FLSD,TSX,franklin canadian short term bond,name
 TSX::FLSE,FLSE,TSX,CA3162091050,isin
 TSX::FLSE,FLSE,TSX,fidelity global opportunities long/short,name
 TSX::FLUS,FLUS,TSX,CA35376P1062,isin
+TSX::FLUS,FLUS,TSX,franklin u.s. large cap multifactor index,name
 TSX::FLX,FLX,TSX,CA74643C1014,isin
+TSX::FLX,FLX,TSX,purpose global flexible credit fund -,name
 TSX::FLX.B,FLX.B,TSX,CA74643C2004,isin
 TSX::FLX.U,FLX.U,TSX,CA74643C3093,isin
 TSX::FM,FM,TSX,CA3359341052,isin
@@ -114629,6 +114698,7 @@ TSX::FSB,FSB,TSX,ci enhanced short duration bond,name
 TSX::FSF,FSF,TSX,CA12556H1055,isin
 TSX::FSF,FSF,TSX,ci global financial sector,name
 TSX::FSL,FSL,TSX,CA33739J1075,isin
+TSX::FSL,FSL,TSX,first trust senior loan (cad-hedged),name
 TSX::FST,FST,TSX,CA3373311024,isin
 TSX::FST,FST,TSX,canadian capital strength,name
 TSX::FST,FST,TSX,first canadian capital strength,name
@@ -114645,6 +114715,7 @@ TSX::FTG,FTG,TSX,firan technology group,name
 TSX::FTG,FTG,TSX,firan technology,name
 TSX::FTG,FTG,TSX,firan,name
 TSX::FTLS,FTLS,TSX,CA33744B1076,isin
+TSX::FTLS,FTLS,TSX,first trust long/short equity,name
 TSX::FTN,FTN,TSX,CA3175043064,isin
 TSX::FTN,FTN,TSX,financial 15 split,name
 TSX::FTS,FTS,TSX,CA3495531079,isin
@@ -114756,7 +114827,9 @@ TSX::GLCL,GLCL,TSX,enhanced gold producer equity covered call,name
 TSX::GLDD,GLDD,TSX,CA08663T1075,isin
 TSX::GLDD,GLDD,TSX,betapro gold bullion -2x bear,name
 TSX::GLDU,GLDU,TSX,CA08660T1003,isin
+TSX::GLDU,GLDU,TSX,betapro gold bullion 2x daily bull,name
 TSX::GLDX,GLDX,TSX,CA37965M1068,isin
+TSX::GLDX,GLDX,TSX,global x gold producers index,name
 TSX::GLO,GLO,TSX,CA37957M1068,isin
 TSX::GLO,GLO,TSX,global atomic,name
 TSX::GMIN,GMIN,TSX,CA36261G1028,isin
@@ -115162,6 +115235,7 @@ TSX::IPCO,IPCO,TSX,international petroleum,name
 TSX::IPO,IPO,TSX,CA45780T2065,isin
 TSX::IPO,IPO,TSX,inplay oil,name
 TSX::IQD,IQD,TSX,CA17165X1024,isin
+TSX::IQD,IQD,TSX,ci international quality dividend growth index,name
 TSX::IQD.B,IQD.B,TSX,CA17165X2014,isin
 TSX::ISC,ISC,TSX,CA45676A1057,isin
 TSX::ISC,ISC,TSX,information services,name
@@ -115183,6 +115257,7 @@ TSX::IUAE.F,IUAE.F,TSX,ci s&p us dividend aristocrats esg,name
 TSX::IUFR,IUFR,TSX,CA46149D1069,isin
 TSX::IUFR,IUFR,TSX,invesco us treasury floating rate note,name
 TSX::IUMF,IUMF,TSX,CA46147A1049,isin
+TSX::IUMF,IUMF,TSX,ci invesco russell 1000 multifactor index,name
 TSX::IUMF.F,IUMF.F,TSX,CA46147A2039,isin
 TSX::IUMF.F,IUMF.F,TSX,ci invesco russell 1000 multifactor,name
 TSX::IUMF.F,IUMF.F,TSX,invesco russell 1000 dynamic-multifactor,name
@@ -115208,6 +115283,7 @@ TSX::JBND,JBND,TSX,jpmorgan us bond active,name
 TSX::JCOR,JCOR,TSX,CA48090A1075,isin
 TSX::JCOR,JCOR,TSX,jpmorgan us core active,name
 TSX::JEPH,JEPH,TSX,CA46660K1093,isin
+TSX::JEPH,JEPH,TSX,jpmorgan us equity premium income active etf - cad hedged,name
 TSX::JEPI,JEPI,TSX,CA4809151075,isin
 TSX::JEPI,JEPI,TSX,jpmorgan us equity premium income active,name
 TSX::JEPI,JEPI,TSX,jpmorgan u.s. equity premium income,name
@@ -115228,6 +115304,7 @@ TSX::JPHE,JPHE,TSX,harvest jphe enhanced high income,name
 TSX::JPIE,JPIE,TSX,CA46660V1058,isin
 TSX::JPIE,JPIE,TSX,jpmorgan income active,name
 TSX::JPQH,JPQH,TSX,CA48134U1012,isin
+TSX::JPQH,JPQH,TSX,jpmorgan nasdaq equity premium income active etf - cad hedged,name
 TSX::JPST,JPST,TSX,CA4812CE1002,isin
 TSX::JPST,JPST,TSX,jpmorgan us ultra-short income active,name
 TSX::JWEL,JWEL,TSX,CA4707481046,isin
@@ -115290,6 +115367,7 @@ TSX::LCFS,LCFS,TSX,tidewater renewables,name
 TSX::LCS,LCS,TSX,CA1122161062,isin
 TSX::LCS,LCS,TSX,brompton lifeco split,name
 TSX::LEAD,LEAD,TSX,CA3005431059,isin
+TSX::LEAD,LEAD,TSX,evolve future leadership hedged,name
 TSX::LEAD.B,LEAD.B,TSX,CA3005432040,isin
 TSX::LETH,LETH,TSX,CA30054E2006,isin
 TSX::LETH.U,LETH.U,TSX,CA30054E1016,isin
@@ -115306,6 +115384,7 @@ TSX::LIFE.B,LIFE.B,TSX,CA30051T3091,isin
 TSX::LIFE.B,LIFE.B,TSX,evolve global healthcare enhanced yield,name
 TSX::LIRC,LIRC,TSX,lithium royalty,name
 TSX::LITX,LITX,TSX,CA3799471048,isin
+TSX::LITX,LITX,TSX,global x lithium & battery tech index,name
 TSX::LLHE,LLHE,TSX,CA41753X1006,isin
 TSX::LLHE,LLHE,TSX,harvest eli lilly enhanced high income,name
 TSX::LLY,LLY,TSX,CA28655A1066,isin
@@ -115470,12 +115549,14 @@ TSX::MHDU,MHDU,TSX,mackenzie us high dividend yield,name
 TSX::MIC,MIC,TSX,sagen mi canada,name
 TSX::MID,MID,TSX,mint income,name
 TSX::MIDB,MIDB,TSX,CA30054T3064,isin
+TSX::MIDB,MIDB,TSX,evolve enhanced yield mid term bond fund,name
 TSX::MIDB.B,MIDB.B,TSX,CA30054T1084,isin
 TSX::MIDB.U,MIDB.U,TSX,CA30054T2074,isin
 TSX::MINF,MINF,TSX,CA59637E1060,isin
 TSX::MINF,MINF,TSX,middlefield global infrastructure dividend,name
 TSX::MINF,MINF,TSX,middlefield sustainable infrastructure dividend,name
 TSX::MINT,MINT,TSX,CA56502M1068,isin
+TSX::MINT,MINT,TSX,manulife multifactor developed international index,name
 TSX::MINT.B,MINT.B,TSX,CA56502M2058,isin
 TSX::MINT.B,MINT.B,TSX,manulife multifactor developed international,name
 TSX::MIPC,MIPC,TSX,CA5959431019,isin
@@ -115617,6 +115698,7 @@ TSX::NBCX,NBCX,TSX,nbi canadian equity,name
 TSX::NBEM,NBEM,TSX,CA62880Q1072,isin
 TSX::NBEM,NBEM,TSX,nbi diversified emerging markets equity,name
 TSX::NBGE,NBGE,TSX,CA6389531097,isin
+TSX::NBGE,NBGE,TSX,nbi global equity fund,name
 TSX::NBGE.F,NBGE.F,TSX,CA6389531170,isin
 TSX::NBIE.F,NBIE.F,TSX,CA62879U2002,isin
 TSX::NBIE.F,NBIE.F,TSX,nbi international equity,name
@@ -115724,8 +115806,10 @@ TSX::NSDC,NSDC,TSX,nbi smartdata canadian equity,name
 TSX::NSDG,NSDG,TSX,CA62880X1024,isin
 TSX::NSDG,NSDG,TSX,nbi smartdata global equity,name
 TSX::NSDI,NSDI,TSX,CA6389581084,isin
+TSX::NSDI,NSDI,TSX,nbi smartdata international equity fund,name
 TSX::NSDI.F,NSDI.F,TSX,CA6389582074,isin
 TSX::NSDU,NSDU,TSX,CA6389591067,isin
+TSX::NSDU,NSDU,TSX,nbi smartdata u.s. equity fund,name
 TSX::NSDU.F,NSDU.F,TSX,CA6389592057,isin
 TSX::NSGE,NSGE,TSX,CA62877W1095,isin
 TSX::NSGE,NSGE,TSX,nbi sustainable global equity,name
@@ -115819,6 +115903,7 @@ TSX::ORAC,ORAC,TSX,CA68390F1018,isin
 TSX::ORBU,ORBU,TSX,CA54315B3671,isin
 TSX::ORBU,ORBU,TSX,savvylong 2x spacex,name
 TSX::ORBX,ORBX,TSX,CA37966L1076,isin
+TSX::ORBX,ORBX,TSX,global x space tech index,name
 TSX::ORCY,ORCY,TSX,CA4179311028,isin
 TSX::ORCY,ORCY,TSX,harvest oracle enhanced high income,name
 TSX::ORE,ORE,TSX,CA68616T1093,isin
@@ -115840,6 +115925,7 @@ TSX::PAEF,PAEF,TSX,purpose active equity,name
 TSX::PAGF,PAGF,TSX,CA74639C1077,isin
 TSX::PAGF,PAGF,TSX,purpose active growth,name
 TSX::PAVE,PAVE,TSX,CA37966P1080,isin
+TSX::PAVE,PAVE,TSX,global x u.s. infrastructure development index,name
 TSX::PAYB,PAYB,TSX,CA11223K1030,isin
 TSX::PAYB,PAYB,TSX,brompton financials highpay,name
 TSX::PAYF,PAYF,TSX,CA74642M1005,isin
@@ -116029,6 +116115,7 @@ TSX::PXC,PXC,TSX,ci rafi canadian,name
 TSX::PXC,PXC,TSX,invesco rafi canadian,name
 TSX::PXC,PXC,TSX,invesco ftse rafi canadian,name
 TSX::PXS,PXS,TSX,CA46141V1040,isin
+TSX::PXS,PXS,TSX,ci invesco rafi u.s. index etf ii,name
 TSX::PXS.U,PXS.U,TSX,CA46141V2030,isin
 TSX::PXS.U,PXS.U,TSX,ci invesco rafi u.s. ii,name
 TSX::PXS.U,PXS.U,TSX,invesco rafi u.s. ii,name
@@ -116044,6 +116131,7 @@ TSX::PZW,PZW,TSX,invesco rafi global small-mid,name
 TSX::PZW.F,PZW.F,TSX,CA46140D3031,isin
 TSX::PZW.U,PZW.U,TSX,CA46140D2041,isin
 TSX::QAH,QAH,TSX,CA55455M1059,isin
+TSX::QAH,QAH,TSX,mackenzie us large cap equity index (cad-hedged),name
 TSX::QASH,QASH,TSX,CA5545641048,isin
 TSX::QASH,QASH,TSX,mackenzie canadian ultra short bond,name
 TSX::QBB,QBB,TSX,CA55452S1056,isin
@@ -116061,9 +116149,11 @@ TSX::QCLN,QCLN,TSX,CA33732J1049,isin
 TSX::QCN,QCN,TSX,CA55453U1093,isin
 TSX::QCN,QCN,TSX,mackenzie canadian equity,name
 TSX::QDX,QDX,TSX,CA55455T1003,isin
+TSX::QDX,QDX,TSX,mackenzie international equity index,name
 TSX::QDXB,QDXB,TSX,CA55454P1099,isin
 TSX::QDXB,QDXB,TSX,mackenzie developed ex-north america aggregate bond,name
 TSX::QDXH,QDXH,TSX,CA55455Y1097,isin
+TSX::QDXH,QDXH,TSX,mackenzie international equity index (cad-hedged),name
 TSX::QEBH,QEBH,TSX,CA55454J1030,isin
 TSX::QEBH,QEBH,TSX,mackenzie emerging markets bond,name
 TSX::QEBL,QEBL,TSX,CA55455J1021,isin
@@ -116110,11 +116200,13 @@ TSX::QQQL,QQQL,TSX,enhanced nasdaq-100,name
 TSX::QQQQ,QQQQ,TSX,CA5545351044,isin
 TSX::QQQQ,QQQQ,TSX,mackenzie nasdaq 100,name
 TSX::QQQT,QQQT,TSX,CA30054M2022,isin
+TSX::QQQT,QQQT,TSX,evolve nasdaq technology index fund,name
 TSX::QQQT.B,QQQT.B,TSX,CA30054M3012,isin
 TSX::QQQT.U,QQQT.U,TSX,CA30054M1032,isin
 TSX::QQQU,QQQU,TSX,CA54315B2012,isin
 TSX::QQQU,QQQU,TSX,megalong 3x nasdaq-100 leveraged alternative,name
 TSX::QQQX,QQQX,TSX,CA37962C1014,isin
+TSX::QQQX,QQQX,TSX,global x nasdaq-100 index,name
 TSX::QQQY,QQQY,TSX,CA30053Y3068,isin
 TSX::QQQY,QQQY,TSX,evolve nti enhanced yield,name
 TSX::QQQY.U,QQQY.U,TSX,CA30053Y1088,isin
@@ -116140,6 +116232,7 @@ TSX::QUB,QUB,TSX,mackenzie us aggregate bond,name
 TSX::QUIG,QUIG,TSX,CA55455H1064,isin
 TSX::QUIG,QUIG,TSX,mackenzie us investment grade corporate bond,name
 TSX::QUU,QUU,TSX,CA55454T1012,isin
+TSX::QUU,QUU,TSX,mackenzie us large cap equity index,name
 TSX::QXM,QXM,TSX,CA1255021042,isin
 TSX::QXM,QXM,TSX,ci morningstar national bank quebec,name
 TSX::QXM,QXM,TSX,first asset morningstar national bank quebec common class,name
@@ -116179,11 +116272,13 @@ TSX::RCI-B,RCI-B,TSX,CA7751092007,isin
 TSX::RCI-B,RCI-B,TSX,867590,wkn
 TSX::RCTR,RCTR,TSX,CA3369301021,isin
 TSX::RDBH,RDBH,TSX,CA74938B1076,isin
+TSX::RDBH,RDBH,TSX,rbc u.s. discount bond (cad hedged),name
 TSX::RDDY,RDDY,TSX,CA41757H1010,isin
 TSX::RDDY,RDDY,TSX,harvest reddit enhanced high income,name
 TSX::REAL,REAL,TSX,CA75601Y1007,isin
 TSX::REAL,REAL,TSX,real matters,name
 TSX::REIT,REIT,TSX,CA3799521040,isin
+TSX::REIT,REIT,TSX,global x equal weight canadian reits index,name
 TSX::RFA,RFA,TSX,CA7619271025,isin
 TSX::RFA,RFA,TSX,rfa financial,name
 TSX::RGBM,RGBM,TSX,CA54315B7979,isin
@@ -116209,6 +116304,7 @@ TSX::RIC,RIC,TSX,richards group,name
 TSX::RIC,RIC,TSX,richards,name
 TSX::RID,RID,TSX,CA74931R1091,isin
 TSX::RIDH,RIDH,TSX,CA74932R1082,isin
+TSX::RIDH,RIDH,TSX,rbc quant eafe dividend leaders (cad hedged),name
 TSX::RIFI,RIFI,TSX,CA78249T1030,isin
 TSX::RIFI,RIFI,TSX,russell investments fixed income pool,name
 TSX::RIFI,RIFI,TSX,russell investments fixed income,name
@@ -116239,9 +116335,11 @@ TSX::RNCL,RNCL,TSX,enhanced equal weight canadian telecommunications covered cal
 TSX::ROOT,ROOT,TSX,CA7766521099,isin
 TSX::ROOT,ROOT,TSX,roots,name
 TSX::ROSY,ROSY,TSX,CA2207981028,isin
+TSX::ROSY,ROSY,TSX,corton rosenberg global macro fund,name
 TSX::RPD,RPD,TSX,CA74932V2084,isin
 TSX::RPD.U,RPD.U,TSX,CA74932V1094,isin
 TSX::RPDH,RPDH,TSX,CA74933B1022,isin
+TSX::RPDH,RPDH,TSX,rbc quant european dividend leaders (cad hedged),name
 TSX::RPF,RPF,TSX,CA74934A1030,isin
 TSX::RPF,RPF,TSX,rbc canadian preferred,name
 TSX::RPR,RPR,TSX,CA8310211005,isin
@@ -116276,6 +116374,7 @@ TSX::RUDB,RUDB,TSX,CA75528Q1072,isin
 TSX::RUDC,RUDC,TSX,CA74938C1059,isin
 TSX::RUDC,RUDC,TSX,rbc u.s. dividend covered call,name
 TSX::RUDH,RUDH,TSX,CA74933A1049,isin
+TSX::RUDH,RUDH,TSX,rbc quant u.s. dividend leaders (cad hedged),name
 TSX::RUP,RUP,TSX,CA78165J1057,isin
 TSX::RUP,RUP,TSX,rupert resources,name
 TSX::RUQO,RUQO,TSX,CA7493311046,isin
@@ -116387,6 +116486,7 @@ TSX::SJ,SJ,TSX,stella-jones,name
 TSX::SKE,SKE,TSX,CA83056P7157,isin
 TSX::SKE,SKE,TSX,skeena resources,name
 TSX::SKYY,SKYY,TSX,CA33745D1024,isin
+TSX::SKYY,SKYY,TSX,first trust cloud computing,name
 TSX::SLCA,SLCA,TSX,CA86679B1040,isin
 TSX::SLCA,SLCA,TSX,sun life core advantage credit private pool,name
 TSX::SLF,SLF,TSX,CA8667961053,isin
@@ -116404,6 +116504,7 @@ TSX::SLVD,SLVD,TSX,betapro silver 2x bear,name
 TSX::SLVU,SLVU,TSX,CA08662T1084,isin
 TSX::SLVU,SLVU,TSX,betapro silver 2x bull,name
 TSX::SLVX,SLVX,TSX,CA3799601073,isin
+TSX::SLVX,SLVX,TSX,global x silver miners index,name
 TSX::SMAX,SMAX,TSX,CA4079161051,isin
 TSX::SMAX,SMAX,TSX,hamilton u.s. equity yield maximizer,name
 TSX::SMAX.U,SMAX.U,TSX,CA4079162042,isin
@@ -116544,6 +116645,7 @@ TSX::TBUF,TBUF,TSX,td target 2026 u.s. investment grade bond,name
 TSX::TBUG,TBUG,TSX,CA87252A1093,isin
 TSX::TBUG,TBUG,TSX,td target 2027 u.s. investment grade bond,name
 TSX::TCB,TCB,TSX,CA87818U1021,isin
+TSX::TCB,TCB,TSX,td canadian corporate bond index,name
 TSX::TCCA,TCCA,TSX,CA89270G1000,isin
 TSX::TCCA,TCCA,TSX,trading central quant canada 50 equity,name
 TSX::TCCB,TCCB,TSX,CA87818T1057,isin
@@ -116590,14 +116692,17 @@ TSX::TDOC.U,TDOC.U,TSX,CA87809Y2042,isin
 TSX::TDU,TDU,TSX,CA54315B5320,isin
 TSX::TDU,TDU,TSX,savvylong 2x tdb td equity-linked,name
 TSX::TEC,TEC,TSX,CA87241G1000,isin
+TSX::TEC,TEC,TSX,td global technology leaders index,name
 TSX::TEC.U,TEC.U,TSX,CA87241G2099,isin
 TSX::TECH,TECH,TSX,CA3005353097,isin
+TSX::TECH,TECH,TSX,evolve fangma index etf hedged cad,name
 TSX::TECH.B,TECH.B,TSX,CA3005352008,isin
 TSX::TECH.U,TECH.U,TSX,CA3005351018,isin
 TSX::TECI,TECI,TSX,CA87251B1085,isin
 TSX::TECI,TECI,TSX,td global technology innovators,name
 TSX::TECK-A,TECK-A,TSX,CA8787422044,isin
 TSX::TECX,TECX,TSX,CA87809A1075,isin
+TSX::TECX,TECX,TSX,td global technology leaders cad hedged index,name
 TSX::TECY,TECY,TSX,CA3009251040,isin
 TSX::TECY,TECY,TSX,evolve nasdaq technology ultrayield,name
 TSX::TEHE,TEHE,TSX,CA4179168634,isin
@@ -116629,9 +116734,11 @@ TSX::TGRE,TGRE,TSX,td active global real estate equity,name
 TSX::TGRO,TGRO,TSX,CA87251D1042,isin
 TSX::TGRO,TGRO,TSX,td growth,name
 TSX::THE,THE,TSX,CA87809T1066,isin
+TSX::THE,THE,TSX,td international equity cad hedged index,name
 TSX::THNC,THNC,TSX,CA8841213025,isin
 TSX::THNC,THNC,TSX,thinkific labs,name
 TSX::THU,THU,TSX,CA87239W1095,isin
+TSX::THU,THU,TSX,td u.s. equity cad hedged index,name
 TSX::TI,TI,TSX,CA88831L2021,isin
 TSX::TI,TI,TSX,titan mining,name
 TSX::TIH,TIH,TSX,CA8911021050,isin
@@ -116647,6 +116754,7 @@ TSX::TLO,TLO,TSX,VGG866592014,isin
 TSX::TLO,TLO,TSX,talon metals,name
 TSX::TLTU,TLTU,TSX,megalong 3x 20+ year us treasury leveraged alternative,name
 TSX::TLTX,TLTX,TSX,CA37966J1021,isin
+TSX::TLTX,TLTX,TSX,global x 20+ year u.s. treasury bond index,name
 TSX::TLTX.F,TLTX.F,TSX,CA37966J2011,isin
 TSX::TLTX.U,TLTX.U,TSX,CA37966J3001,isin
 TSX::TLV,TLV,TSX,CA46139Y1025,isin
@@ -116668,9 +116776,11 @@ TSX::TOU,TOU,TSX,tourmaline oil,name
 TSX::TOY,TOY,TSX,CA8485101031,isin
 TSX::TOY,TOY,TSX,spin master,name
 TSX::TPE,TPE,TSX,CA87809R1001,isin
+TSX::TPE,TPE,TSX,td international equity index,name
 TSX::TPRF,TPRF,TSX,CA87808Q1037,isin
 TSX::TPRF,TPRF,TSX,td active preferred,name
 TSX::TPU,TPU,TSX,CA87239X1078,isin
+TSX::TPU,TPU,TSX,td u.s. equity index,name
 TSX::TPUT,TPUT,TSX,CA22079P1045,isin
 TSX::TPUT,TPUT,TSX,corton theta tm alpha,name
 TSX::TPX-A,TPX-A,TSX,CA6087112067,isin
@@ -116723,6 +116833,7 @@ TSX::TSPX,TSPX,TSX,betapro 3x s&p 500 leveraged bull alternative,name
 TSX::TSTB,TSTB,TSX,CA87810B1022,isin
 TSX::TSTB,TSTB,TSX,td short term bond,name
 TSX::TSTX,TSTX,TSX,CA37893H1120,isin
+TSX::TSTX,TSTX,TSX,global x 1-3 year u.s. treasury bond index,name
 TSX::TSTX.F,TSTX.F,TSX,CA37893H2037,isin
 TSX::TSTX.U,TSTX.U,TSX,CA37893H1047,isin
 TSX::TSU,TSU,TSX,CA89679A2092,isin
@@ -116734,8 +116845,10 @@ TSX::TTNM,TTNM,TSX,titanium transportation,name
 TSX::TTP,TTP,TSX,CA87240Y1025,isin
 TSX::TTP,TTP,TSX,td canadian equity,name
 TSX::TTTX,TTTX,TSX,CA37964W1059,isin
+TSX::TTTX,TTTX,TSX,global x innovative bluechip top 10 index,name
 TSX::TUED,TUED,TSX,CA87250Q1063,isin
 TSX::TUEX,TUEX,TSX,CA87252B1076,isin
+TSX::TUEX,TUEX,TSX,td active u.s. enhanced dividend cad hedged,name
 TSX::TUHY,TUHY,TSX,CA87241U1093,isin
 TSX::TUHY,TUHY,TSX,td active u.s. high yield bond,name
 TSX::TULB,TULB,TSX,CA87242E2033,isin
@@ -116778,6 +116891,7 @@ TSX::UDA,UDA,TSX,caldwell u.s. dividend advantage,name
 TSX::UDEF,UDEF,TSX,CA56503J1021,isin
 TSX::UDEF,UDEF,TSX,manulife smart u.s. defensive equity,name
 TSX::UDIV,UDIV,TSX,CA56503P1163,isin
+TSX::UDIV,UDIV,TSX,manulife smart u.s. dividend etf hedged,name
 TSX::UDIV.B,UDIV.B,TSX,CA56503P1080,isin
 TSX::UGOV.U,UGOV.U,TSX,CA4078701048,isin
 TSX::UGOV.U,UGOV.U,TSX,hamilton u.s. t-bill,name
@@ -116787,6 +116901,7 @@ TSX::ULV.U,ULV.U,TSX,CA46139X1125,isin
 TSX::UMAX,UMAX,TSX,CA4081251023,isin
 TSX::UMAX,UMAX,TSX,hamilton utilities yield maximizer,name
 TSX::UMI,UMI,TSX,CA12559H1029,isin
+TSX::UMI,UMI,TSX,ci u.s. midcap dividend index,name
 TSX::UMI.B,UMI.B,TSX,CA12559H2019,isin
 TSX::UMNY,UMNY,TSX,CA12570M1068,isin
 TSX::UMNY,UMNY,TSX,ci u.s. money market,name
@@ -116799,6 +116914,7 @@ TSX::UNC,UNC,TSX,united corporations,name
 TSX::UNI,UNI,TSX,CA90922H2072,isin
 TSX::UNI,UNI,TSX,unisync,name
 TSX::URA,URA,TSX,CA37963R1073,isin
+TSX::URA,URA,TSX,global x uranium index,name
 TSX::URB,URB,TSX,CA91707P1099,isin
 TSX::URB-A,URB-A,TSX,CA91707P2089,isin
 TSX::URCC,URCC,TSX,CA37966K1093,isin
@@ -116817,6 +116933,7 @@ TSX::USHI,USHI,TSX,ninepoint enhanced u.s. equity highshares,name
 TSX::USSL,USSL,TSX,CA3799361074,isin
 TSX::USSL,USSL,TSX,enhanced s&p 500,name
 TSX::USSX,USSX,TSX,CA37962A1057,isin
+TSX::USSX,USSX,TSX,global x s&p 500 index,name
 TSX::UTES,UTES,TSX,CA30054A1093,isin
 TSX::UTES,UTES,TSX,evolve canadian utilities enhanced yield,name
 TSX::UTIL,UTIL,TSX,CA44057B1058,isin
@@ -116826,6 +116943,7 @@ TSX::VA,VA,TSX,vanguard ftse developed asia pacific all cap,name
 TSX::VAB,VAB,TSX,CA92203E1016,isin
 TSX::VAB,VAB,TSX,vanguard canadian aggregate bond,name
 TSX::VALT,VALT,TSX,CA12562B1004,isin
+TSX::VALT,VALT,TSX,ci gold bullion fund hedged,name
 TSX::VALT.B,VALT.B,TSX,CA12562B2093,isin
 TSX::VBAL,VBAL,TSX,CA92207E1079,isin
 TSX::VBAL,VBAL,TSX,vanguard balanced,name
@@ -116846,6 +116964,7 @@ TSX::VCNS,VCNS,TSX,vanguard conservative,name
 TSX::VCOR,VCOR,TSX,CA92214K1049,isin
 TSX::VCOR,VCOR,TSX,vanguard global core-plus bond,name
 TSX::VDU,VDU,TSX,CA92206W1086,isin
+TSX::VDU,VDU,TSX,vanguard ftse developed all cap ex u.s. index,name
 TSX::VDY,VDY,TSX,CA92203Q1046,isin
 TSX::VDY,VDY,TSX,vanguard ftse canadian high dividend yield,name
 TSX::VE,VE,TSX,CA92206M1005,isin
@@ -116853,6 +116972,7 @@ TSX::VE,VE,TSX,vanguard ftse developed europe all cap,name
 TSX::VEE,VEE,TSX,CA92205X1078,isin
 TSX::VEE,VEE,TSX,vanguard ftse emerging markets all cap,name
 TSX::VEF,VEF,TSX,CA92207G1028,isin
+TSX::VEF,VEF,TSX,vanguard ftse developed all cap ex u.s. index (cad-hedged),name
 TSX::VEM,VEM,TSX,CA92214B1040,isin
 TSX::VEM,VEM,TSX,vanguard ftse emerging markets all cap direct,name
 TSX::VEQT,VEQT,TSX,CA92201C1077,isin
@@ -116864,7 +116984,9 @@ TSX::VFV,VFV,TSX,vanguard s&p 500 index etf,name
 TSX::VGC,VGC,TSX,CA9199211066,isin
 TSX::VGC,VGC,TSX,valor gold,name
 TSX::VGG,VGG,TSX,CA92206F1053,isin
+TSX::VGG,VGG,TSX,vanguard u.s. dividend appreciation index,name
 TSX::VGH,VGH,TSX,CA92206E1088,isin
+TSX::VGH,VGH,TSX,vanguard u.s. dividend appreciation index (cad-hedged),name
 TSX::VGRO,VGRO,TSX,CA92207X1050,isin
 TSX::VGRO,VGRO,TSX,vanguard growth etf portfolio,name
 TSX::VGV,VGV,TSX,CA92210N1024,isin
@@ -116874,6 +116996,7 @@ TSX::VGZ,VGZ,TSX,vista gold,name
 TSX::VHI,VHI,TSX,CA92847V5018,isin
 TSX::VHI,VHI,TSX,vitalhub,name
 TSX::VI,VI,TSX,CA92206P1036,isin
+TSX::VI,VI,TSX,vanguard ftse developed all cap ex north america index (cad-hedged),name
 TSX::VIDY,VIDY,TSX,CA92202A1003,isin
 TSX::VIDY,VIDY,TSX,vanguard ftse developed ex north america high dividend yield,name
 TSX::VIGG,VIGG,TSX,CA92214A1066,isin
@@ -116909,7 +117032,9 @@ TSX::VSC,VSC,TSX,vanguard canadian short-term corporate bond,name
 TSX::VSP,VSP,TSX,CA92206A1066,isin
 TSX::VSP,VSP,TSX,vanguard s&p 500 index cad-hedged,name
 TSX::VUDH,VUDH,TSX,CA92213Y1051,isin
+TSX::VUDH,VUDH,TSX,vanguard u.s. high dividend yield index (cad-hedged),name
 TSX::VUDV,VUDV,TSX,CA92213X1078,isin
+TSX::VUDV,VUDV,TSX,vanguard u.s. high dividend yield index,name
 TSX::VUN,VUN,TSX,CA92206D1006,isin
 TSX::VUN,VUN,TSX,vanguard u.s. total market,name
 TSX::VUS,VUS,TSX,CA92206B1040,isin
@@ -116947,6 +117072,7 @@ TSX::WFCS,WFCS,TSX,CA9499321078,isin
 TSX::WFG,WFG,TSX,CA9528451052,isin
 TSX::WFG,WFG,TSX,west fraser timber,name
 TSX::WHYP,WHYP,TSX,CA95752A1075,isin
+TSX::WHYP,WHYP,TSX,westcourt hamilton yield portfolio,name
 TSX::WHYP.U,WHYP.U,TSX,CA95752A2065,isin
 TSX::WILD,WILD,TSX,CA96810C2004,isin
 TSX::WILD,WILD,TSX,wildbrain,name
@@ -116986,9 +117112,12 @@ TSX::X,X,TSX,CA87262K1057,isin
 TSX::X,X,TSX,A1J4GR,wkn
 TSX::X,X,TSX,tmx group,name
 TSX::XAD,XAD,TSX,CA46390A1084,isin
+TSX::XAD,XAD,TSX,ishares u.s. aerospace & defense index,name
 TSX::XAGG,XAGG,TSX,CA46437M1077,isin
+TSX::XAGG,XAGG,TSX,ishares u.s. aggregate bond index,name
 TSX::XAGG.U,XAGG.U,TSX,CA46437M2067,isin
 TSX::XAGH,XAGH,TSX,CA46437J1049,isin
+TSX::XAGH,XAGH,TSX,ishares u.s. aggregate bond index (cad-hedged),name
 TSX::XAU,XAU,TSX,VGG4001R1047,isin
 TSX::XAU,XAU,TSX,goldmoney,name
 TSX::XAW,XAW,TSX,CA46435D1096,isin
@@ -117006,13 +117135,17 @@ TSX::XCB,XCB,TSX,core canadian corporate bond,name
 TSX::XCBG,XCBG,TSX,CA46436Y1025,isin
 TSX::XCBG,XCBG,TSX,esg advanced canadian corporate bond,name
 TSX::XCBU,XCBU,TSX,CA46437A1030,isin
+TSX::XCBU,XCBU,TSX,ishares u.s. ig corporate bond index,name
 TSX::XCD,XCD,TSX,CA46434P1036,isin
 TSX::XCD,XCD,TSX,s&p global consumer discretionary,name
 TSX::XCG,XCG,TSX,CA46430X1006,isin
 TSX::XCG,XCG,TSX,canadian growth,name
 TSX::XCH,XCH,TSX,CA46429X1033,isin
+TSX::XCH,XCH,TSX,ishares china index,name
 TSX::XCHP,XCHP,TSX,CA46438Q1072,isin
+TSX::XCHP,XCHP,TSX,ishares semiconductor index,name
 TSX::XCLN,XCLN,TSX,CA46437Y1016,isin
+TSX::XCLN,XCLN,TSX,ishares global clean energy index,name
 TSX::XCNS,XCNS,TSX,CA46436G1019,isin
 TSX::XCNS,XCNS,TSX,core conservative balanced,name
 TSX::XCS,XCS,TSX,CA46428G2009,isin
@@ -117022,28 +117155,39 @@ TSX::XCSR,XCSR,TSX,esg advanced msci canada,name
 TSX::XCV,XCV,TSX,CA46430U1066,isin
 TSX::XCV,XCV,TSX,canadian value,name
 TSX::XDG,XDG,TSX,CA46436K1021,isin
+TSX::XDG,XDG,TSX,ishares core msci global quality dividend index,name
 TSX::XDGH,XDGH,TSX,CA46437B1013,isin
+TSX::XDGH,XDGH,TSX,ishares core msci global quality dividend index (cad-hedged),name
 TSX::XDIV,XDIV,TSX,CA46435V1094,isin
 TSX::XDIV,XDIV,TSX,core msci canadian quality dividend,name
 TSX::XDNA,XDNA,TSX,CA46437W1059,isin
+TSX::XDNA,XDNA,TSX,ishares genomics immunology and healthcare index,name
 TSX::XDRV,XDRV,TSX,CA46437G1000,isin
 TSX::XDRV,XDRV,TSX,global electric and autonomous vehicles,name
 TSX::XDSR,XDSR,TSX,CA46438D1069,isin
+TSX::XDSR,XDSR,TSX,ishares esg advanced msci eafe index,name
 TSX::XDU,XDU,TSX,CA46435Q1000,isin
+TSX::XDU,XDU,TSX,ishares core msci us quality dividend index,name
 TSX::XDUH,XDUH,TSX,CA46435T1049,isin
+TSX::XDUH,XDUH,TSX,ishares core msci us quality dividend index (cad-hedged),name
 TSX::XDV,XDV,TSX,CA46430W1023,isin
 TSX::XDV,XDV,TSX,canadian select dividend,name
 TSX::XEB,XEB,TSX,CA46432A1084,isin
+TSX::XEB,XEB,TSX,ishares j.p. morgan usd emerging markets bond index (cad-hedged),name
 TSX::XEC,XEC,TSX,CA46434U1021,isin
+TSX::XEC,XEC,TSX,ishares core msci emerging markets imi index,name
 TSX::XEF,XEF,TSX,CA46434T1057,isin
 TSX::XEF,XEF,TSX,core msci eafe imi,name
 TSX::XEG,XEG,TSX,CA46428C1005,isin
 TSX::XEG,XEG,TSX,s&p/tsx capped energy,name
 TSX::XEH,XEH,TSX,CA46434X1069,isin
+TSX::XEH,XEH,TSX,ishares msci europe imi index (cad-hedged),name
 TSX::XEI,XEI,TSX,CA46431L1132,isin
 TSX::XEI,XEI,TSX,s&p/tsx composite high dividend,name
 TSX::XEM,XEM,TSX,CA46430E1025,isin
+TSX::XEM,XEM,TSX,ishares msci emerging markets index,name
 TSX::XEMC,XEMC,TSX,CA45033P1009,isin
+TSX::XEMC,XEMC,TSX,ishares msci emerging markets ex china index,name
 TSX::XEN,XEN,TSX,CA46430F1099,isin
 TSX::XEN,XEN,TSX,jantzi social,name
 TSX::XEQT,XEQT,TSX,CA46436D1087,isin
@@ -117053,14 +117197,18 @@ TSX::XESG,XESG,TSX,esg aware msci canada,name
 TSX::XETM,XETM,TSX,CA46438C1086,isin
 TSX::XETM,XETM,TSX,s&p/tsx energy transition materials,name
 TSX::XEU,XEU,TSX,CA46434W1086,isin
+TSX::XEU,XEU,TSX,ishares msci europe imi index,name
 TSX::XEXP,XEXP,TSX,CA46438P1099,isin
 TSX::XEXP,XEXP,TSX,exponential technologies,name
 TSX::XFH,XFH,TSX,CA46435E1079,isin
+TSX::XFH,XFH,TSX,ishares core msci eafe imi index (cad-hedged),name
 TSX::XFLB,XFLB,TSX,CA46438A1021,isin
 TSX::XFLB,XFLB,TSX,core canadian 15+ year federal bond,name
 TSX::XFLI,XFLI,TSX,CA46439P1080,isin
+TSX::XFLI,XFLI,TSX,ishares flexible monthly income,name
 TSX::XFLI.U,XFLI.U,TSX,CA46439P2070,isin
 TSX::XFLX,XFLX,TSX,CA46438Y1007,isin
+TSX::XFLX,XFLX,TSX,ishares flexible monthly income (cad-hedged),name
 TSX::XFN,XFN,TSX,CA46431B1076,isin
 TSX::XFN,XFN,TSX,s&p/tsx capped financials,name
 TSX::XFR,XFR,TSX,CA46432B1067,isin
@@ -117075,12 +117223,15 @@ TSX::XGI,XGI,TSX,s&p global industrials,name
 TSX::XGRO,XGRO,TSX,CA46429U1093,isin
 TSX::XGRO,XGRO,TSX,core growth,name
 TSX::XHAK,XHAK,TSX,CA46437U1093,isin
+TSX::XHAK,XHAK,TSX,ishares cybersecurity and tech index,name
 TSX::XHB,XHB,TSX,CA46431N1015,isin
 TSX::XHB,XHB,TSX,canadian hybrid corporate bond,name
 TSX::XHC,XHC,TSX,CA46431R1029,isin
+TSX::XHC,XHC,TSX,ishares global healthcare index (cad-hedged),name
 TSX::XHD,XHD,TSX,CA46434B1040,isin
 TSX::XHD,XHD,TSX,us high dividend equity,name
 TSX::XHU,XHU,TSX,CA46434Y1043,isin
+TSX::XHU,XHU,TSX,ishares u.s. high dividend equity index,name
 TSX::XHY,XHY,TSX,CA46430D1042,isin
 TSX::XHY,XHY,TSX,u.s. high yield bond,name
 TSX::XIC,XIC,TSX,CA46430J1012,isin
@@ -117088,8 +117239,11 @@ TSX::XIC,XIC,TSX,core s&p/tsx capped composite,name
 TSX::XID,XID,TSX,CA46429R1064,isin
 TSX::XID,XID,TSX,india,name
 TSX::XIG,XIG,TSX,CA46429Q1081,isin
+TSX::XIG,XIG,TSX,ishares u.s. ig corporate bond index (cad-hedged),name
 TSX::XIGS,XIGS,TSX,CA46437D1078,isin
+TSX::XIGS,XIGS,TSX,ishares 1-5 year u.s. ig corporate bond index (cad-hedged),name
 TSX::XIN,XIN,TSX,CA46428L1004,isin
+TSX::XIN,XIN,TSX,ishares msci eafe index (cad-hedged),name
 TSX::XINC,XINC,TSX,CA46435Y1034,isin
 TSX::XINC,XINC,TSX,core income balanced,name
 TSX::XINT,XINT,TSX,CA46390B1067,isin
@@ -117111,23 +117265,32 @@ TSX::XMD,XMD,TSX,s&p/tsx completion,name
 TSX::XMF,XMF,TSX,CA55376A8757,isin
 TSX::XMF,XMF,TSX,m split,name
 TSX::XMH,XMH,TSX,CA46435K1030,isin
+TSX::XMH,XMH,TSX,ishares s&p u.s. mid-cap index (cad-hedged),name
 TSX::XMI,XMI,TSX,CA46433U1030,isin
+TSX::XMI,XMI,TSX,ishares msci min vol eafe index,name
 TSX::XML,XML,TSX,CA46436B1022,isin
+TSX::XML,XML,TSX,ishares msci min vol eafe index (cad-hedged),name
 TSX::XMM,XMM,TSX,CA46433Y1051,isin
 TSX::XMM,XMM,TSX,msci min vol emerging markets,name
 TSX::XMS,XMS,TSX,CA46436R1073,isin
+TSX::XMS,XMS,TSX,ishares msci min vol usa index (cad-hedged),name
 TSX::XMTM,XMTM,TSX,CA46436L1004,isin
+TSX::XMTM,XMTM,TSX,ishares msci usa momentum factor index,name
 TSX::XMU,XMU,TSX,CA46433S1083,isin
+TSX::XMU,XMU,TSX,ishares msci min vol usa index,name
 TSX::XMV,XMV,TSX,CA46433N1096,isin
 TSX::XMV,XMV,TSX,msci min vol canada,name
 TSX::XMV,XMV,TSX,msci canada minimum volatility,name
 TSX::XMW,XMW,TSX,CA46434A1066,isin
+TSX::XMW,XMW,TSX,ishares msci min vol global index,name
 TSX::XMY,XMY,TSX,CA46436T1030,isin
+TSX::XMY,XMY,TSX,ishares msci min vol global index (cad-hedged),name
 TSX::XPF,XPF,TSX,CA46431J1003,isin
 TSX::XPF,XPF,TSX,s&p/tsx north american preferred stock,name
 TSX::XQB,XQB,TSX,CA46432H1038,isin
 TSX::XQB,XQB,TSX,high quality canadian bond,name
 TSX::XQLT,XQLT,TSX,CA46436J1057,isin
+TSX::XQLT,XQLT,TSX,ishares msci usa quality factor index,name
 TSX::XQQ,XQQ,TSX,CA46431V1031,isin
 TSX::XQQ,XQQ,TSX,ishares nasdaq 100 index cad-hedged,name
 TSX::XQQU,XQQU,TSX,CA46438E2033,isin
@@ -117154,6 +117317,7 @@ TSX::XSC,XSC,TSX,conservative short term strategic fixed income,name
 TSX::XSE,XSE,TSX,CA4642911032,isin
 TSX::XSE,XSE,TSX,conservative strategic fixed income,name
 TSX::XSEA,XSEA,TSX,CA46436M1086,isin
+TSX::XSEA,XSEA,TSX,ishares esg aware msci eafe index,name
 TSX::XSEM,XSEM,TSX,CA46437F1027,isin
 TSX::XSEM,XSEM,TSX,esg aware msci emerging markets,name
 TSX::XSH,XSH,TSX,CA46431X1096,isin
@@ -117161,6 +117325,7 @@ TSX::XSH,XSH,TSX,core canadian short term corporate bond,name
 TSX::XSHG,XSHG,TSX,CA45033L1094,isin
 TSX::XSHG,XSHG,TSX,esg advanced 1-5 year canadian corporate bond,name
 TSX::XSHU,XSHU,TSX,CA45033M1077,isin
+TSX::XSHU,XSHU,TSX,ishares 1-5 year u.s. ig corporate bond index,name
 TSX::XSI,XSI,TSX,CA46435B1031,isin
 TSX::XSI,XSI,TSX,short term strategic fixed income,name
 TSX::XSMB,XSMB,TSX,CA4639211065,isin
@@ -117169,15 +117334,19 @@ TSX::XSMB,XSMB,TSX,core canadian short-mid term universe bond,name
 TSX::XSMC,XSMC,TSX,CA46437K1012,isin
 TSX::XSMC,XSMC,TSX,s&p u.s. small cap,name
 TSX::XSMH,XSMH,TSX,CA46436H1091,isin
+TSX::XSMH,XSMH,TSX,ishares s&p u.s. small-cap index (cad-hedged),name
 TSX::XSP,XSP,TSX,CA46428J1057,isin
 TSX::XSP,XSP,TSX,ishares core s&p 500 index cad-hedged,name
 TSX::XSPC,XSPC,TSX,CA46438H1073,isin
+TSX::XSPC,XSPC,TSX,ishares s&p 500 3% capped index (cad-hedged),name
 TSX::XST,XST,TSX,CA46431P1062,isin
 TSX::XST,XST,TSX,s&p/tsx capped consumer staples,name
 TSX::XSTB,XSTB,TSX,CA46436N1069,isin
 TSX::XSTB,XSTB,TSX,esg aware canadian short term bond,name
 TSX::XSTH,XSTH,TSX,CA46437N1050,isin
+TSX::XSTH,XSTH,TSX,ishares 0-5 year tips bond index (cad-hedged),name
 TSX::XSTP,XSTP,TSX,CA46438L1085,isin
+TSX::XSTP,XSTP,TSX,ishares 0-5 year tips bond index,name
 TSX::XSU,XSU,TSX,CA46430R2028,isin
 TSX::XSU,XSU,TSX,u.s. small cap,name
 TSX::XSU,XSU,TSX,us small cap,name
@@ -117191,29 +117360,37 @@ TSX::XTG,XTG,TSX,VGG9829R1038,isin
 TSX::XTG,XTG,TSX,xtra-gold resources,name
 TSX::XTG,XTG,TSX,xtra gold resources,name
 TSX::XTLH,XTLH,TSX,CA45031C1014,isin
+TSX::XTLH,XTLH,TSX,ishares 20+ year u.s. treasury bond index (cad-hedged),name
 TSX::XTLT,XTLT,TSX,CA45031A1057,isin
+TSX::XTLT,XTLT,TSX,ishares 20+ year u.s. treasury bond index,name
 TSX::XTOH,XTOH,TSX,CA45031G1028,isin
 TSX::XTOT,XTOT,TSX,CA45031H1001,isin
+TSX::XTOT,XTOT,TSX,ishares core s&p total u.s. stock market index,name
 TSX::XTOT.U,XTOT.U,TSX,CA45031H2090,isin
 TSX::XTR,XTR,TSX,CA46431F1080,isin
 TSX::XTR,XTR,TSX,diversified monthly income,name
 TSX::XTRA,XTRA,TSX,CA98422Q1063,isin
 TSX::XTRA,XTRA,TSX,xtract one technologies,name
 TSX::XUH,XUH,TSX,CA46435F1045,isin
+TSX::XUH,XUH,TSX,ishares core s&p u.s. total market index (cad-hedged),name
 TSX::XUS,XUS,TSX,CA46434R1091,isin
 TSX::XUS,XUS,TSX,ishares core s&p 500 index etf,name
 TSX::XUSC,XUSC,TSX,CA46438J1030,isin
+TSX::XUSC,XUSC,TSX,ishares s&p 500 3% capped index,name
 TSX::XUSC.U,XUSC.U,TSX,CA46438J2020,isin
 TSX::XUSF,XUSF,TSX,CA46438B1004,isin
 TSX::XUSF,XUSF,TSX,s&p u.s. financials,name
 TSX::XUSR,XUSR,TSX,CA46437Q1081,isin
+TSX::XUSR,XUSR,TSX,ishares esg advanced msci usa index,name
 TSX::XUT,XUT,TSX,CA46431M1032,isin
 TSX::XUT,XUT,TSX,s&p/tsx capped utilities,name
 TSX::XUU,XUU,TSX,CA46435C1014,isin
 TSX::XUU,XUU,TSX,core s&p us total market,name
 TSX::XUU,XUU,TSX,core s&p u.s. total market,name
 TSX::XVLU,XVLU,TSX,CA46437L1094,isin
+TSX::XVLU,XVLU,TSX,ishares msci usa value factor index,name
 TSX::XWD,XWD,TSX,CA46430Y1088,isin
+TSX::XWD,XWD,TSX,ishares msci world index,name
 TSX::Y,Y,TSX,CA9855721069,isin
 TSX::Y,Y,TSX,A12HPD,wkn
 TSX::Y,Y,TSX,yellow pages,name
@@ -117228,10 +117405,12 @@ TSX::ZABS.F,ZABS.F,TSX,CA05595L2021,isin
 TSX::ZACE,ZACE,TSX,CA09662N1096,isin
 TSX::ZACE,ZACE,TSX,u.s. all cap equity,name
 TSX::ZACU,ZACU,TSX,CA0969491020,isin
+TSX::ZACU,ZACU,TSX,bmo strategic autocallable income us large cap,name
 TSX::ZACU.F,ZACU.F,TSX,CA0969493000,isin
 TSX::ZAG,ZAG,TSX,CA05590C1086,isin
 TSX::ZAG,ZAG,TSX,bmo aggregate bond,name
 TSX::ZALL,ZALL,TSX,CA0969531049,isin
+TSX::ZALL,ZALL,TSX,bmo msci all country world index,name
 TSX::ZBAL,ZBAL,TSX,CA05591E1034,isin
 TSX::ZBAL,ZBAL,TSX,balanced,name
 TSX::ZBBB,ZBBB,TSX,CA05601B1076,isin
@@ -117241,18 +117420,22 @@ TSX::ZBI,ZBI,TSX,canadian bank income,name
 TSX::ZBK,ZBK,TSX,CA05590V1067,isin
 TSX::ZBK,ZBK,TSX,equal weight us banks,name
 TSX::ZCB,ZCB,TSX,CA05585M1032,isin
+TSX::ZCB,ZCB,TSX,bmo corporate bond index,name
 TSX::ZCDB,ZCDB,TSX,CA05601Y1079,isin
 TSX::ZCDB,ZCDB,TSX,corporate discount bond,name
 TSX::ZCDX,ZCDX,TSX,CA05595J1167,isin
+TSX::ZCDX,ZCDX,TSX,bmo credit stress opportunities,name
 TSX::ZCDX.U,ZCDX.U,TSX,CA05595J1084,isin
 TSX::ZCH,ZCH,TSX,CA05575H1064,isin
 TSX::ZCH,ZCH,TSX,msci china selection equity,name
 TSX::ZCLN,ZCLN,TSX,CA05600V1040,isin
+TSX::ZCLN,ZCLN,TSX,bmo clean energy index,name
 TSX::ZCM,ZCM,TSX,CA05571K1030,isin
 TSX::ZCM,ZCM,TSX,mid corporate bond,name
 TSX::ZCN,ZCN,TSX,CA05574G1090,isin
 TSX::ZCN,ZCN,TSX,bmo s&p/tsx capped composite,name
 TSX::ZCON,ZCON,TSX,CA05587M1014,isin
+TSX::ZCON,ZCON,TSX,bmo conservative,name
 TSX::ZCS,ZCS,TSX,CA0559761048,isin
 TSX::ZCS,ZCS,TSX,short corporate bond,name
 TSX::ZDB,ZDB,TSX,CA05590X1024,isin
@@ -117281,12 +117464,14 @@ TSX::ZEB,ZEB,TSX,s&p/tsx equal weight banks,name
 TSX::ZEF,ZEF,TSX,CA05560F1071,isin
 TSX::ZEF,ZEF,TSX,emerging markets bond to,name
 TSX::ZEM,ZEM,TSX,CA05576Y1088,isin
+TSX::ZEM,ZEM,TSX,bmo msci emerging markets index,name
 TSX::ZEMB,ZEMB,TSX,CA05595T1066,isin
 TSX::ZEO,ZEO,TSX,CA05585A2083,isin
 TSX::ZEO,ZEO,TSX,equal weight oil & gas,name
 TSX::ZEQ,ZEQ,TSX,CA05579B1058,isin
 TSX::ZEQ,ZEQ,TSX,msci europe high quality to,name
 TSX::ZEQL,ZEQL,TSX,CA09664F1045,isin
+TSX::ZEQL,ZEQL,TSX,bmo msci usa equal weight index,name
 TSX::ZEQL.F,ZEQL.F,TSX,CA09664F2035,isin
 TSX::ZEQL.U,ZEQL.U,TSX,CA09664F3025,isin
 TSX::ZEQT,ZEQT,TSX,CA05592F1099,isin
@@ -117312,12 +117497,15 @@ TSX::ZFN,ZFN,TSX,sia focused north american equity,name
 TSX::ZFS,ZFS,TSX,CA0969111024,isin
 TSX::ZFS,ZFS,TSX,short federal bond,name
 TSX::ZGB,ZGB,TSX,CA09660R1029,isin
+TSX::ZGB,ZGB,TSX,bmo government bond index,name
 TSX::ZGD,ZGD,TSX,CA0556952095,isin
 TSX::ZGD,ZGD,TSX,equal weight global gold,name
 TSX::ZGDB,ZGDB,TSX,CA0969551096,isin
 TSX::ZGDB,ZGDB,TSX,global short-term discount bond to,name
 TSX::ZGI,ZGI,TSX,CA05590G1090,isin
+TSX::ZGI,ZGI,TSX,bmo global infrastructure index,name
 TSX::ZGLD,ZGLD,TSX,CA05611P2035,isin
+TSX::ZGLD,ZGLD,TSX,bmo gold bullion,name
 TSX::ZGLD.U,ZGLD.U,TSX,CA05611P1045,isin
 TSX::ZGLH,ZGLH,TSX,CA05611N1096,isin
 TSX::ZGLH,ZGLH,TSX,gold bullion to,name
@@ -117326,6 +117514,7 @@ TSX::ZGQ,ZGQ,TSX,msci all country world high quality,name
 TSX::ZGRN,ZGRN,TSX,CA05602E1007,isin
 TSX::ZGRN,ZGRN,TSX,msci acwi paris aligned climate equity,name
 TSX::ZGRO,ZGRO,TSX,CA05587J1084,isin
+TSX::ZGRO,ZGRO,TSX,bmo growth,name
 TSX::ZGSC,ZGSC,TSX,global securitized credit to,name
 TSX::ZHP,ZHP,TSX,CA09661J1093,isin
 TSX::ZHP,ZHP,TSX,us preferred to,name
@@ -117343,11 +117532,14 @@ TSX::ZINC,ZINC,TSX,CA09656D1096,isin
 TSX::ZIQ,ZIQ,TSX,CA05613P1027,isin
 TSX::ZIQ,ZIQ,TSX,msci eafe high quality,name
 TSX::ZIU,ZIU,TSX,CA05593C1059,isin
+TSX::ZIU,ZIU,TSX,bmo s&p/tsx 60 index,name
 TSX::ZJG,ZJG,TSX,CA05571L3092,isin
 TSX::ZJG,ZJG,TSX,junior gold,name
 TSX::ZJK,ZJK,TSX,CA05584J1012,isin
+TSX::ZJK,ZJK,TSX,bmo high yield us corporate bond index,name
 TSX::ZJK.U,ZJK.U,TSX,CA05584J2002,isin
 TSX::ZJPN,ZJPN,TSX,CA05592E1025,isin
+TSX::ZJPN,ZJPN,TSX,bmo japan index,name
 TSX::ZJPN.F,ZJPN.F,TSX,CA05592E2015,isin
 TSX::ZLAT,ZLAT,TSX,CA0969511082,isin
 TSX::ZLAT,ZLAT,TSX,msci latin america gdp weighted,name
@@ -117372,10 +117564,13 @@ TSX::ZLU,ZLU,TSX,low volatility us equity,name
 TSX::ZMBS,ZMBS,TSX,CA05591H1064,isin
 TSX::ZMBS,ZMBS,TSX,canadian mbs,name
 TSX::ZMI,ZMI,TSX,CA05572P1018,isin
+TSX::ZMI,ZMI,TSX,bmo monthly income,name
 TSX::ZMID,ZMID,TSX,CA05589X1050,isin
+TSX::ZMID,ZMID,TSX,bmo s&p us mid cap index,name
 TSX::ZMID.F,ZMID.F,TSX,CA05589X3031,isin
 TSX::ZMID.U,ZMID.U,TSX,CA05589X2041,isin
 TSX::ZMMK,ZMMK,TSX,CA05602J1093,isin
+TSX::ZMMK,ZMMK,TSX,bmo money market fund,name
 TSX::ZMP,ZMP,TSX,CA05576Q1054,isin
 TSX::ZMP,ZMP,TSX,mid provincial bond,name
 TSX::ZMT,ZMT,TSX,CA05584E2015,isin
@@ -117414,13 +117609,16 @@ TSX::ZSML,ZSML,TSX,s&p us small cap,name
 TSX::ZSP,ZSP,TSX,CA05575T1003,isin
 TSX::ZSP,ZSP,TSX,bmo s&p 500,name
 TSX::ZST,ZST,TSX,CA05579A1075,isin
+TSX::ZST,ZST,TSX,bmo ultra short-term bond,name
 TSX::ZSU,ZSU,TSX,CA05579D1015,isin
 TSX::ZSU,ZSU,TSX,short-term us ig corporate bond to,name
 TSX::ZTIP,ZTIP,TSX,CA05600Q1054,isin
+TSX::ZTIP,ZTIP,TSX,bmo short-term us tips index,name
 TSX::ZTIP.F,ZTIP.F,TSX,CA05600Q3035,isin
 TSX::ZTIP.U,ZTIP.U,TSX,CA05600Q2045,isin
 TSX::ZTL.F,ZTL.F,TSX,long-term us treasury bond units,name
 TSX::ZUAG,ZUAG,TSX,CA05592U1066,isin
+TSX::ZUAG,ZUAG,TSX,bmo us aggregate bond index,name
 TSX::ZUAG.F,ZUAG.F,TSX,CA05592U1140,isin
 TSX::ZUAG.U,ZUAG.U,TSX,CA05592U1223,isin
 TSX::ZUB,ZUB,TSX,CA05560J1093,isin
@@ -117430,6 +117628,7 @@ TSX::ZUCM,ZUCM,TSX,cash management,name
 TSX::ZUD,ZUD,TSX,CA05576C1068,isin
 TSX::ZUD,ZUD,TSX,us dividend to,name
 TSX::ZUE,ZUE,TSX,CA05574C1086,isin
+TSX::ZUE,ZUE,TSX,bmo s&p 500 hedged to cad index,name
 TSX::ZUH,ZUH,TSX,CA05560R1010,isin
 TSX::ZUH,ZUH,TSX,equal weight us health care to,name
 TSX::ZUP,ZUP,TSX,CA05591C1077,isin
@@ -117443,6 +117642,7 @@ TSX::ZUT,ZUT,TSX,equal weight utilities,name
 TSX::ZVC,ZVC,TSX,CA05584R1038,isin
 TSX::ZVC,ZVC,TSX,msci canada value,name
 TSX::ZVU,ZVU,TSX,CA05584G1072,isin
+TSX::ZVU,ZVU,TSX,bmo msci usa value index,name
 TSX::ZWA,ZWA,TSX,CA05573X1033,isin
 TSX::ZWA,ZWA,TSX,covered call dow jones industrial average to,name
 TSX::ZWB,ZWB,TSX,CA05560U1049,isin
@@ -117456,6 +117656,7 @@ TSX::ZWEN,ZWEN,TSX,covered call energy,name
 TSX::ZWG,ZWG,TSX,CA05600B1085,isin
 TSX::ZWG,ZWG,TSX,global high dividend covered call,name
 TSX::ZWGD,ZWGD,TSX,CA05614X1042,isin
+TSX::ZWGD,ZWGD,TSX,bmo covered call spread gold bullion,name
 TSX::ZWGD.T,ZWGD.T,TSX,CA05614X2032,isin
 TSX::ZWH,ZWH,TSX,CA05579F1062,isin
 TSX::ZWH,ZWH,TSX,us high dividend covered call,name
@@ -117468,6 +117669,7 @@ TSX::ZWP,ZWP,TSX,europe high dividend covered call,name
 TSX::ZWQT,ZWQT,TSX,CA0969281066,isin
 TSX::ZWQT,ZWQT,TSX,global enhanced income,name
 TSX::ZWS,ZWS,TSX,CA09661N1006,isin
+TSX::ZWS,ZWS,TSX,bmo us high dividend covered call hedged to cad,name
 TSX::ZWS.T,ZWS.T,TSX,CA09661N2095,isin
 TSX::ZWT,ZWT,TSX,CA05590J1030,isin
 TSX::ZWT,ZWT,TSX,covered call technology,name
@@ -123360,9 +123562,6 @@ XETRA::5CH6,5CH6,XETRA,JE00BMM1XD84,isin
 XETRA::5CH6,5CH6,XETRA,short long 5x,name
 XETRA::5ESE,5ESE,XETRA,IE000QF66PE6,isin
 XETRA::5ESE,5ESE,XETRA,invesco s&p 500 esg hdg,name
-XETRA::5HEE,5HEE,XETRA,IE00BF92LV92,isin
-XETRA::5HEU,5HEU,XETRA,IE00080CTQA4,isin
-XETRA::5HEU,5HEU,XETRA,ossiam esg shiller barclays cape europe sector 1d,name
 XETRA::5LEL,5LEL,XETRA,XS2771503104,isin
 XETRA::5LEL,5LEL,XETRA,euro stoxx 50 5x leveraged,name
 XETRA::5LES,5LES,XETRA,XS2771502718,isin
@@ -123374,8 +123573,6 @@ XETRA::5SIE,5SIE,XETRA,5x short 7-10 year treasury bond etp securities,name
 XETRA::5STI,5STI,XETRA,XS2595671657,isin
 XETRA::5STI,5STI,XETRA,5x short tips inflation protected us bond etp securities,name
 XETRA::5UOA,5UOA,XETRA,IE00BKKKWJ26,isin
-XETRA::619A,619A,XETRA,IE000ST59DS4,isin
-XETRA::619A,619A,XETRA,enova active core ultra short term,name
 XETRA::690D,690D,XETRA,CNE1000031C1,isin
 XETRA::690D,690D,XETRA,haier smart home d yc1,name
 XETRA::6AQQ,6AQQ,XETRA,LU1681038243,isin
@@ -123442,8 +123639,8 @@ XETRA::AAVD,AAVD,XETRA,acatis altersvorsorgedepot,name
 XETRA::AB9,AB9,XETRA,DE0005760029,isin
 XETRA::AB9,AB9,XETRA,abo wind,name
 XETRA::ABA,ABA,XETRA,DE0006209901,isin
-XETRA::ABIE,ABIE,XETRA,IE0003IT72N9,isin
 XETRA::ABIU,ABIU,XETRA,IE000SBHVL31,isin
+XETRA::ABIU,ABIU,XETRA,axa im act biodiversity equity,name
 XETRA::ABO,ABO,XETRA,DE000A1EWXA4,isin
 XETRA::ABO,ABO,XETRA,clearvise,name
 XETRA::ABX,ABX,XETRA,DE000A0M93V6,isin
@@ -123452,8 +123649,6 @@ XETRA::ACIE,ACIE,XETRA,IE000PGO3MB3,isin
 XETRA::ACIE,ACIE,XETRA,fti-f.ms.ac imi eoa,name
 XETRA::ACIM,ACIM,XETRA,IE000DV7C2N9,isin
 XETRA::ACIM,ACIM,XETRA,fti-f.ms.ac imi dla,name
-XETRA::ACLE,ACLE,XETRA,IE000E66LX20,isin
-XETRA::ACLT,ACLT,XETRA,IE000Z8BHG02,isin
 XETRA::ACPE,ACPE,XETRA,IE000GWD7R65,isin
 XETRA::ACPE,ACPE,XETRA,axa im global inflation - linked bond opportunities - accumulation,name
 XETRA::ACPH,ACPH,XETRA,IE000J4FE268,isin
@@ -123520,8 +123715,6 @@ XETRA::AHYF,AHYF,XETRA,LU2470620761,isin
 XETRA::AHYH,AHYH,XETRA,LU2470620845,isin
 XETRA::AHYI,AHYI,XETRA,LU2572256662,isin
 XETRA::AHYI,AHYI,XETRA,amundi pea dow jones industrial average,name
-XETRA::AHYK,AHYK,XETRA,LU2572257041,isin
-XETRA::AHYK,AHYK,XETRA,amundi shortdax -1x inverse,name
 XETRA::AHYS,AHYS,XETRA,LU1617164998,isin
 XETRA::AHYT,AHYT,XETRA,IE000IAPH329,isin
 XETRA::AHYW,AHYW,XETRA,LU3206582846,isin
@@ -123539,8 +123732,6 @@ XETRA::AIPE,AIPE,XETRA,IE000JBB8CR7,isin
 XETRA::AIPE,AIPE,XETRA,axa im euro credit pab,name
 XETRA::AIPT,AIPT,XETRA,IE000N0TTJQ9,isin
 XETRA::AIPT,AIPT,XETRA,axa im credit pab,name
-XETRA::AIQT,AIQT,XETRA,IE000GLIXPP3,isin
-XETRA::AIQT,AIQT,XETRA,axa im msci emerging markets equity pab,name
 XETRA::AIUT,AIUT,XETRA,IE000AXIKJM8,isin
 XETRA::AIUT,AIUT,XETRA,axa im msci usa equity pab,name
 XETRA::AIXA,AIXA,XETRA,DE000A0WMPJ6,isin
@@ -123570,9 +123761,11 @@ XETRA::AMA0,AMA0,XETRA,DE000A41YD99,isin
 XETRA::AMA0,AMA0,XETRA,altech advanced materials,name
 XETRA::AME6,AME6,XETRA,LU1681040223,isin
 XETRA::AMEA,AMEA,XETRA,LU1681044480,isin
+XETRA::AMEA,AMEA,XETRA,amundi msci em asia,name
 XETRA::AMED,AMED,XETRA,LU1602144575,isin
 XETRA::AMED,AMED,XETRA,amundi solutions - amundi msci emu esg leaders select,name
 XETRA::AMEL,AMEL,XETRA,LU1681045024,isin
+XETRA::AMEL,AMEL,XETRA,amundi msci em latin america,name
 XETRA::AMEM,AMEM,XETRA,LU1681045370,isin
 XETRA::AMEM,AMEM,XETRA,amundi msci emerging markets,name
 XETRA::AMEQ,AMEQ,XETRA,LU1681041890,isin
@@ -123705,8 +123898,7 @@ XETRA::AWOR,AWOR,XETRA,am. cmsci 2dla,name
 XETRA::AWST,AWST,XETRA,IE000WZU35H0,isin
 XETRA::AWST,AWST,XETRA,axa im msci world equity pab distribution,name
 XETRA::AXQE,AXQE,XETRA,IE000Y65F5C2,isin
-XETRA::AXQT,AXQT,XETRA,IE000M4Z0RA5,isin
-XETRA::AXXT,AXXT,XETRA,IE000G5IRVY3,isin
+XETRA::AXQE,AXQE,XETRA,axa im msci emerging markets ex-china equity pab,name
 XETRA::AYE2,AYE2,XETRA,IE00BJK55C48,isin
 XETRA::AYEE,AYEE,XETRA,IE000G2LIHG9,isin
 XETRA::AYEE,AYEE,XETRA,msci usa screened,name
@@ -123810,8 +124002,6 @@ XETRA::BC8,BC8,XETRA,bechtle,name
 XETRA::BCFD,BCFD,XETRA,IE0004YRJHW4,isin
 XETRA::BCFD,BCFD,XETRA,ubs msci canada universal,name
 XETRA::BCFE,BCFE,XETRA,IE00BYYLVJ24,isin
-XETRA::BCFF,BCFF,XETRA,IE000S4A5WE2,isin
-XETRA::BCFF,BCFF,XETRA,ubs s&p 500 climate transition esg,name
 XETRA::BCFG,BCFG,XETRA,IE0009WWNY77,isin
 XETRA::BCFG,BCFG,XETRA,ubs s&p 500 climate transition esg heur,name
 XETRA::BCFH,BCFH,XETRA,IE000RW7V8Q4,isin
@@ -123837,8 +124027,6 @@ XETRA::BCFW,BCFW,XETRA,IE0009TPHUV6,isin
 XETRA::BCFW,BCFW,XETRA,ubs nuclear economies,name
 XETRA::BCGA,BCGA,XETRA,IE000HQXNLP9,isin
 XETRA::BCGA,BCGA,XETRA,bei-g.c.b.a.e. dla,name
-XETRA::BCIX,BCIX,XETRA,GB00BPDX1969,isin
-XETRA::BCIX,BCIX,XETRA,1valour stoxx bitcoin suisse digital asset blue chip etp,name
 XETRA::BCKY,BCKY,XETRA,XS3337192408,isin
 XETRA::BCKY,BCKY,XETRA,incomeshares blockchain leaders etp,name
 XETRA::BCRB,BCRB,XETRA,IE000UIPBPY3,isin
@@ -124215,9 +124403,6 @@ XETRA::CFC,CFC,XETRA,aconnic,name
 XETRA::CGX,CGX,XETRA,DE000A0N3EU3,isin
 XETRA::CHG,CHG,XETRA,DE0006618309,isin
 XETRA::CHG,CHG,XETRA,chapters group,name
-XETRA::CHSA,CHSA,XETRA,LU2484583138,isin
-XETRA::CHSA,CHSA,XETRA,ubs global green bond esg 1-10,name
-XETRA::CHSA,CHSA,XETRA,ubs global green bond esg 1a10,name
 XETRA::CHSC,CHSC,XETRA,LU1169821029,isin
 XETRA::CHSC,CHSC,XETRA,ubs msci united kingdom heur,name
 XETRA::CHSE,CHSE,XETRA,LU1971906984,isin
@@ -125091,8 +125276,6 @@ XETRA::EYLA,EYLA,XETRA,invesco ig corporate bond yield plus,name
 XETRA::EYLD,EYLD,XETRA,IE0001KPAXU3,isin
 XETRA::F3C,F3C,XETRA,DE0007568578,isin
 XETRA::F3C,F3C,XETRA,sfc energy,name
-XETRA::F4DU,F4DU,XETRA,IE00BN0YSJ74,isin
-XETRA::F4DU,F4DU,XETRA,ossiam food for biodiversity,name
 XETRA::F500,F500,XETRA,IE000KXCEXR3,isin
 XETRA::F500,F500,XETRA,amundi s&p 500 esg,name
 XETRA::F50A,F50A,XETRA,IE0009DRDY20,isin
@@ -125709,7 +125892,6 @@ XETRA::JGIE,JGIE,XETRA,IE0005MWBFR7,isin
 XETRA::JGLP,JGLP,XETRA,IE000A9QKUV7,isin
 XETRA::JGLV,JGLV,XETRA,IE000G0WIW87,isin
 XETRA::JGLV,JGLV,XETRA,jpm-glb val eq ac ue dla,name
-XETRA::JGNE,JGNE,XETRA,IE000FBG59J1,isin
 XETRA::JGOV,JGOV,XETRA,IE000JS4ANL9,isin
 XETRA::JGPD,JGPD,XETRA,IE000AP27VA7,isin
 XETRA::JGSD,JGSD,XETRA,IE000FYTRRJ6,isin
@@ -125839,6 +126021,7 @@ XETRA::KWS,KWS,XETRA,DE0007074007,isin
 XETRA::KWS,KWS,XETRA,kws saat inh,name
 XETRA::KWS,KWS,XETRA,kws saat,name
 XETRA::KX1G,KX1G,XETRA,LU1681046774,isin
+XETRA::KX1G,KX1G,XETRA,amundi govt bond lowest rated euro investment grade,name
 XETRA::LAAA,LAAA,XETRA,LU2785470191,isin
 XETRA::LBRE,LBRE,XETRA,LU1834983550,isin
 XETRA::LC30,LC30,XETRA,LU2872291948,isin
@@ -126309,7 +126492,6 @@ XETRA::OT8,OT8,XETRA,LU2818110020,isin
 XETRA::OT8,OT8,XETRA,eleving group,name
 XETRA::OTUS,OTUS,XETRA,IE000QVCOG22,isin
 XETRA::OTUS,OTUS,XETRA,lloyd international equity,name
-XETRA::OUFE,OUFE,XETRA,IE00BJBLDK52,isin
 XETRA::P4O,P4O,XETRA,DE000A0HGQS8,isin
 XETRA::P4O,P4O,XETRA,planoptik,name
 XETRA::P7V,P7V,XETRA,NL0010391108,isin
@@ -126874,7 +127056,6 @@ XETRA::T9G,T9G,XETRA,vidac pharma hldg ls1,name
 XETRA::TAAA,TAAA,XETRA,LU2895488661,isin
 XETRA::TABC,TABC,XETRA,IE00BN4GXL63,isin
 XETRA::TABC,TABC,XETRA,tabula ig bond paris-aligned climate,name
-XETRA::TABI,TABI,XETRA,IE00BKX90X67,isin
 XETRA::TAEH,TAEH,XETRA,IE000DOZYQJ7,isin
 XETRA::TAI3,TAI3,XETRA,XS2472196687,isin
 XETRA::TAI3,TAI3,XETRA,3x long taiwan etp securities,name
@@ -127003,8 +127184,6 @@ XETRA::UF1A,UF1A,XETRA,DE000A42MF17,isin
 XETRA::UF1A,UF1A,XETRA,acatis euro short durat,name
 XETRA::UFMA,UFMA,XETRA,LU1169822266,isin
 XETRA::UFMB,UFMB,XETRA,LU1169821292,isin
-XETRA::UGHG,UGHG,XETRA,XS2651539681,isin
-XETRA::UGHG,UGHG,XETRA,ubs european physical carbon etc,name
 XETRA::UGOV,UGOV,XETRA,IE000WOBV8X1,isin
 XETRA::UIC1,UIC1,XETRA,LU2265794946,isin
 XETRA::UIMC,UIMC,XETRA,LU1484799769,isin
@@ -127373,6 +127552,7 @@ XETRA::WTEB,WTEB,XETRA,IE00BFNNN236,isin
 XETRA::WTEB,WTEB,XETRA,issuer icav - wisdomtree at1 coco bond,name
 XETRA::WTEH,WTEH,XETRA,IE00BG88WG77,isin
 XETRA::WTI2,WTI2,XETRA,IE00BDVPNG13,isin
+XETRA::WTI2,WTI2,XETRA,wisdomtree artificial intelligence,name
 XETRA::WTIF,WTIF,XETRA,IE00BYQCZJ13,isin
 XETRA::WTMT,WTMT,XETRA,IE0007Z28IJ7,isin
 XETRA::WTMT,WTMT,XETRA,tech megatrends,name

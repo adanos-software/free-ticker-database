@@ -535,8 +535,9 @@ TRUSTED_NON_LEXICAL_ALIASES: dict[str, set[str]] = {
     "alis": {"goodvision ai holding"},
     "banque cantonale du valais": {"walliser kantonalbank"},
     "clup": {"savvylong geared crude oil"},
+    "arkb": {"21shares bitcoin"},
 }
-REVIEWED_HISTORICAL_SYMBOL_ALIASES = {"alba", "alis", "clup", "nxtc", "splg", "tir"}
+REVIEWED_HISTORICAL_SYMBOL_ALIASES = {"alba", "alis", "arkb", "clup", "nxtc", "splg", "tir"}
 ISIN_PREFIX_COUNTRIES = {
     "AI": "Anguilla",
     "AT": "Austria",
