@@ -132,3 +132,19 @@ def test_oilu_keeps_reviewed_clup_historical_ticker_alias() -> None:
     assert transition[0]["new_listing_key"] == "TSX::OILU"
     assert transition[0]["event_type"] == "symbol_changed"
     assert transition[0]["identity_type"] == "same_isin"
+
+
+def test_tbit_keeps_reviewed_arkb_historical_ticker_alias() -> None:
+    # 21Shares renamed BATS ARKB -> TBIT in Dec 2026 (CUSIP unchanged, ISIN US0409191022).
+    listings = _listings()
+    assert "BATS::ARKB" not in listings
+    assert listings["BATS::TBIT"]["isin"] == "US0409191022"
+    assert listings["BATS::TBIT"]["etf_category"] == "Alternative"
+    assert "arkb" in _aliases(listings["BATS::TBIT"])
+    transition = [
+        row for row in load_csv(TRANSITIONS) if row.get("old_listing_key") == "BATS::ARKB"
+    ]
+    assert len(transition) == 1
+    assert transition[0]["new_listing_key"] == "BATS::TBIT"
+    assert transition[0]["event_type"] == "symbol_changed"
+    assert transition[0]["identity_type"] == "same_isin"
