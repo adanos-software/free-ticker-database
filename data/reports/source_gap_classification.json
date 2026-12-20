@@ -1,10 +1,10 @@
 {
   "summary": {
-    "generated_at": "2026-12-20T15:25:41Z",
-    "rows": 8202,
+    "generated_at": "2026-12-20T15:49:50Z",
+    "rows": 8201,
     "field_totals": {
       "missing_etf_category": 133,
-      "missing_isin_primary": 839,
+      "missing_isin_primary": 838,
       "missing_sector_stock": 563,
       "official_reference_gap": 6667
     },
@@ -22,7 +22,7 @@
       "fundlike_stock_sector_gap": 31,
       "inactive_or_legacy_identifier_gap": 17,
       "official_current_directory_absent_identifier_gap": 2,
-      "official_identifier_not_exposed_source_gap": 127,
+      "official_identifier_not_exposed_source_gap": 126,
       "official_identifier_reference_unmatched_gap": 13,
       "official_identifier_source_gap": 1,
       "official_industry_taxonomy_unavailable_gap": 404,
@@ -44,7 +44,7 @@
       "missing_isin_primary:fund_or_trust_identifier_gap": 521,
       "missing_isin_primary:inactive_or_legacy_identifier_gap": 17,
       "missing_isin_primary:official_current_directory_absent_identifier_gap": 2,
-      "missing_isin_primary:official_identifier_not_exposed_source_gap": 127,
+      "missing_isin_primary:official_identifier_not_exposed_source_gap": 126,
       "missing_isin_primary:official_identifier_reference_unmatched_gap": 13,
       "missing_isin_primary:official_identifier_source_gap": 1,
       "missing_sector_stock:adr_cdr_or_depositary_sector_gap": 6,
@@ -118,7 +118,7 @@
         },
         {
           "exchange": "NYSE",
-          "rows": 23
+          "rows": 22
         },
         {
           "exchange": "SSE_CL",
@@ -11136,23 +11136,6 @@
       "recommended_next_source": "Separate official CSD/security registry or exchange detail feed with ISIN.",
       "source_gate": "Exact symbol/name and direct ISIN evidence; do not infer from issuer name or exchange membership.",
       "source_gap_context": "listing_key=NYSE::MSGR;exchange=NYSE;ticker=MSGR;asset_type=Stock;field=missing_isin_primary;target_field=isin",
-      "classification_context": "gap_class=official_identifier_not_exposed_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=official_identifier_not_exposed_source_gap"
-    },
-    {
-      "field": "missing_isin_primary",
-      "target_field": "isin",
-      "listing_key": "NYSE::MTB",
-      "ticker": "MTB",
-      "exchange": "NYSE",
-      "asset_type": "Stock",
-      "name": "M&T Bank Corporation",
-      "gap_class": "official_identifier_not_exposed_source_gap",
-      "review_needed": "true",
-      "confidence_policy": "An implemented official venue source covers the listing universe but does not expose ISIN for this residual identifier class; require a separate CSD/security registry before filling.",
-      "recommended_next_source": "Separate official CSD/security registry or exchange detail feed with ISIN.",
-      "source_gate": "Exact symbol/name and direct ISIN evidence; do not infer from issuer name or exchange membership.",
-      "source_gap_context": "listing_key=NYSE::MTB;exchange=NYSE;ticker=MTB;asset_type=Stock;field=missing_isin_primary;target_field=isin",
       "classification_context": "gap_class=official_identifier_not_exposed_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=official_identifier_not_exposed_source_gap"
     },
