@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-20T17:37:31Z",
+    "generated_at": "2026-12-20T18:06:33Z",
     "rows": 99356,
     "csv_out": "data/reports/entry_quality.csv",
     "source_files": {
@@ -15,26 +15,26 @@
   "summary": {
     "status_counts": {
       "notice": 14,
-      "pass": 88045,
-      "source_gap": 11248,
+      "pass": 88230,
+      "source_gap": 11063,
       "warn": 49
     },
     "evidence_level_counts": {
       "identifier_enriched": 4573,
       "official_reference": 89389,
-      "scoped_source_gap": 270,
-      "valid_isin": 5124
+      "scoped_source_gap": 266,
+      "valid_isin": 5128
     },
     "severity_counts": {
       "high": 26,
       "low": 15,
       "medium": 24,
-      "source_gap": 11678
+      "source_gap": 11489
     },
     "issue_counts": {
       "official_reference_gap": 6680,
       "venue_missing_official_source": 3287,
-      "expected_missing_primary_isin": 1029,
+      "expected_missing_primary_isin": 840,
       "missing_stock_sector": 532,
       "missing_etf_category": 150,
       "official_isin_mismatch": 25,
@@ -61,20 +61,20 @@
       },
       {
         "exchange": "NASDAQ",
-        "source_gap": 311,
-        "pass": 4475,
+        "source_gap": 294,
+        "pass": 4492,
         "warn": 2,
         "notice": 6
-      },
-      {
-        "exchange": "BATS",
-        "pass": 1277,
-        "source_gap": 274
       },
       {
         "exchange": "BMV",
         "pass": 91,
         "source_gap": 253
+      },
+      {
+        "exchange": "BATS",
+        "pass": 1299,
+        "source_gap": 252
       },
       {
         "exchange": "Munich",
@@ -101,22 +101,10 @@
         "pass": 55
       },
       {
-        "exchange": "NEO",
-        "source_gap": 191,
-        "pass": 183
-      },
-      {
         "exchange": "TSX",
-        "pass": 2424,
-        "source_gap": 177,
+        "pass": 2437,
+        "source_gap": 164,
         "warn": 1
-      },
-      {
-        "exchange": "NYSE ARCA",
-        "pass": 2546,
-        "source_gap": 174,
-        "warn": 1,
-        "notice": 2
       },
       {
         "exchange": "ASX",
@@ -130,6 +118,13 @@
         "pass": 7132,
         "source_gap": 148,
         "warn": 2
+      },
+      {
+        "exchange": "NYSE ARCA",
+        "pass": 2571,
+        "source_gap": 149,
+        "warn": 1,
+        "notice": 2
       },
       {
         "exchange": "Euronext",
@@ -151,8 +146,13 @@
       },
       {
         "exchange": "NYSE",
-        "pass": 1910,
-        "source_gap": 108
+        "pass": 1912,
+        "source_gap": 106
+      },
+      {
+        "exchange": "NSE_IN",
+        "pass": 3473,
+        "source_gap": 93
       }
     ]
   },
