@@ -1,11 +1,11 @@
 # Official name reconciliation
 
-Generated: `2026-12-20T14:28:26Z`
+Generated: `2026-12-20T14:48:25Z`
 
 Names are changed only when active official evidence matches the exact listing key, asset type and current valid ISIN, and all official names form one coherent identity.
 
-- Official name decisions: **1,952**
+- Official name decisions: **1,954**
 - Applied: **0**
-- Proposed only: **1,952**
+- Proposed only: **1,954**
 
 The complete evidence ledger is `data/reports/official_name_reconciliation.csv`.
