@@ -4,9 +4,9 @@
   "merge_status": "pass",
   "stable_status": "fail",
   "complete_status": "fail",
-  "dataset_sha256": "2b756745b0b3a578ccf90b9544c27b86ca730542cf743d51a1ab05e12f9a9d63",
+  "dataset_sha256": "dd7a9d8bc2544ef5dcd3f6ec5c78ff537ef78ec7f7d920998d8a5315e67030c7",
   "source_manifest_sha256": "b7d6982094a0f74f09e405315f28a78adb24a71e59491cc18ba6ced8d9c81fda",
-  "git_commit": "363bd17f34df58b0d7b12893609fac4726e5f3b7",
+  "git_commit": "4e6a1ab520e9d11c49093d4567ff7c2ff618dff9",
   "summary": {
     "checks": 20,
     "merge_failures": 0,
@@ -48,15 +48,15 @@
         "error": "",
         "counts": {
           "sources": 147,
-          "source_observations": 194131,
+          "source_observations": 194139,
           "venues": 87,
           "issuers": 76074,
           "instruments": 76074,
           "listings": 99538,
           "identifier_assertions": 168675,
-          "field_assertions": 228136,
-          "provenance_gaps": 297537,
-          "listing_events": 99867,
+          "field_assertions": 228134,
+          "provenance_gaps": 297541,
+          "listing_events": 99875,
           "coverage_contracts": 136
         }
       }
@@ -523,7 +523,7 @@
       "scope": "stable",
       "status": "fail",
       "details": {
-        "gap_rows": 297537
+        "gap_rows": 297541
       }
     },
     {
@@ -556,7 +556,7 @@
       "scope": "complete",
       "status": "fail",
       "details": {
-        "missing_rows": 1252
+        "missing_rows": 1249
       }
     },
     {
