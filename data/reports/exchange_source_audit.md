@@ -1,6 +1,6 @@
 # Exchange Source Audit
 
-Generated at: `2026-12-21T07:45:23Z`
+Generated at: `2026-12-21T08:39:31Z`
 
 - Venues: `88`
 - Venue status: `{"missing": 5, "official_full": 50, "official_partial": 33}`
