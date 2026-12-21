@@ -6,13 +6,13 @@
     "large_evidenced_removal_override": false
   },
   "summary": {
-    "before_rows": 99531,
+    "before_rows": 99721,
     "after_rows": 99721,
     "overall_shrink_pct": 0.0,
     "removed_rows": 0,
     "evidenced_removed_rows": 0,
     "unevidenced_removed_rows": 0,
-    "critical_field_changes": 0,
+    "critical_field_changes": 10,
     "unevidenced_critical_field_changes": 0,
     "before_duplicate_listing_keys": 0,
     "after_duplicate_listing_keys": 0,
@@ -23,7 +23,68 @@
   "unevidenced_removed_listing_keys": [],
   "evidenced_removed_listing_keys": [],
   "unevidenced_critical_field_changes": [],
-  "critical_field_changes": [],
+  "critical_field_changes": [
+    {
+      "listing_key": "BSE_IN::BRIGHTBR",
+      "field_name": "stock_sector",
+      "old_value": "Consumer Discretionary",
+      "new_value": "Materials"
+    },
+    {
+      "listing_key": "BSE_IN::POOJA",
+      "field_name": "stock_sector",
+      "old_value": "Materials",
+      "new_value": "Industrials"
+    },
+    {
+      "listing_key": "KOSDAQ::119500",
+      "field_name": "stock_sector",
+      "old_value": "Materials",
+      "new_value": "Industrials"
+    },
+    {
+      "listing_key": "NASDAQ::CASS",
+      "field_name": "stock_sector",
+      "old_value": "Financials",
+      "new_value": "Industrials"
+    },
+    {
+      "listing_key": "NASDAQ::CHRN",
+      "field_name": "stock_sector",
+      "old_value": "Health Care",
+      "new_value": "Information Technology"
+    },
+    {
+      "listing_key": "NASDAQ::DIBS",
+      "field_name": "stock_sector",
+      "old_value": "Consumer Discretionary",
+      "new_value": "Communication Services"
+    },
+    {
+      "listing_key": "NSE_IN::SPCENET",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
+      "new_value": "Financials"
+    },
+    {
+      "listing_key": "SZSE::002236",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
+      "new_value": "Information Technology"
+    },
+    {
+      "listing_key": "TSE::9305",
+      "field_name": "stock_sector",
+      "old_value": "Consumer Staples",
+      "new_value": "Industrials"
+    },
+    {
+      "listing_key": "XETRA::04X",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Health Care"
+    }
+  ],
   "generated_official_change_evidence": [],
   "generated_reviewed_transition_evidence": [],
   "venue_findings": [
@@ -191,7 +252,7 @@
     },
     {
       "exchange": "Borsa Italiana",
-      "before_rows": 704,
+      "before_rows": 894,
       "after_rows": 894,
       "shrink_pct": 0.0,
       "removed_rows": 0,
