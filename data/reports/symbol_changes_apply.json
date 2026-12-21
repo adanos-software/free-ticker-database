@@ -1,22 +1,22 @@
 {
   "summary": {
-    "generated_at": "2026-12-17T12:57:15Z",
+    "generated_at": "2026-12-21T15:05:10Z",
     "dry_run": false,
     "changes_csv": "data/corporate_actions/symbol_changes.csv",
     "reference_csv": "data/masterfiles/reference.csv",
     "accepted_rows": 0,
     "dropped_predecessor_rows": 0,
-    "blocked_rows": 431,
+    "blocked_rows": 434,
     "blocked_by_status": {
       "blocked_new_symbol_collision": 5,
       "blocked_new_symbol_not_active_in_official_master": 4,
-      "blocked_old_symbol_not_unique_in_us_scope": 329,
-      "manual_cross_venue_ticker_reuse": 6,
+      "blocked_old_symbol_not_unique_in_us_scope": 332,
+      "manual_cross_venue_ticker_reuse": 7,
       "manual_missing_identity_evidence": 2,
       "manual_non_us_or_unscoped_source": 58,
       "manual_official_successor_name_mismatch": 1,
       "manual_successor_isin_mismatch": 8,
-      "manual_ticker_reuse_name_mismatch": 5,
+      "manual_ticker_reuse_name_mismatch": 4,
       "manual_transition_or_shell_name": 13
     },
     "review_override_files_rekeyed": []
@@ -54,7 +54,7 @@
       "old_symbol": "NXTC",
       "new_symbol": "AVRX",
       "new_company_name": "Avere Therapeutics Inc",
-      "status": "manual_ticker_reuse_name_mismatch"
+      "status": "blocked_old_symbol_not_unique_in_us_scope"
     },
     {
       "change_id": "eb4f204d4f00cd22",
@@ -69,7 +69,7 @@
       "effective_date": "2026-12-09",
       "old_symbol": "OMEX",
       "new_symbol": "AOMC",
-      "new_company_name": "Odyssey Marine Exploration Inc",
+      "new_company_name": "American Ocean Minerals Corp",
       "status": "manual_ticker_reuse_name_mismatch"
     },
     {
@@ -126,6 +126,14 @@
       "old_symbol": "SLE",
       "new_symbol": "SUPA",
       "new_company_name": "Superplanet Inc",
+      "status": "blocked_old_symbol_not_unique_in_us_scope"
+    },
+    {
+      "change_id": "551f7ec1da20ed5a",
+      "effective_date": "2026-12-03",
+      "old_symbol": "IPXG",
+      "new_symbol": "ELRY",
+      "new_company_name": "Elroy Air Inc",
       "status": "blocked_old_symbol_not_unique_in_us_scope"
     },
     {
@@ -673,6 +681,14 @@
       "old_symbol": "BBCQ",
       "new_symbol": "PSQL",
       "new_company_name": "Pasqal Holding SA",
+      "status": "blocked_old_symbol_not_unique_in_us_scope"
+    },
+    {
+      "change_id": "a040e96325375c8d",
+      "effective_date": "2026-08-27",
+      "old_symbol": "CMII",
+      "new_symbol": "ELRY",
+      "new_company_name": "Elroy Air Inc",
       "status": "blocked_old_symbol_not_unique_in_us_scope"
     },
     {
@@ -1738,6 +1754,14 @@
       "status": "blocked_old_symbol_not_unique_in_us_scope"
     },
     {
+      "change_id": "0f9c07baf3001362",
+      "effective_date": "2026-02-27",
+      "old_symbol": "CMIIU",
+      "new_symbol": "ELRY",
+      "new_company_name": "Elroy Air Inc",
+      "status": "blocked_old_symbol_not_unique_in_us_scope"
+    },
+    {
       "change_id": "7b7083551b3aa67f",
       "effective_date": "2026-02-26",
       "old_symbol": "NITO",
@@ -2359,7 +2383,14 @@
       "old_symbol": "PTNT",
       "new_symbol": "PTN",
       "new_company_name": "Palatin Technologies Inc",
-      "status": "blocked_old_symbol_not_unique_in_us_scope"
+      "status": "manual_cross_venue_ticker_reuse",
+      "exchange": "BATS",
+      "old_listing_key": "BATS::PTNT",
+      "new_listing_key": "NASDAQ::PTN",
+      "isin": "",
+      "source_key": "stockanalysis_symbol_changes",
+      "source_url": "https://stockanalysis.com/actions/changes/",
+      "evidence": "new_symbol_already_listed_on_another_us_venue"
     },
     {
       "change_id": "e1a625884f35cbec",
