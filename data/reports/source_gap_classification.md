@@ -1,15 +1,15 @@
 # Source Gap Classification
 
-Generated at: `2026-12-21T15:30:20Z`
+Generated at: `2026-12-21T18:01:54Z`
 
 This report classifies residual metadata gaps after official and reviewed free-source backfills. It is a guardrail report: values remain empty unless a future source satisfies the listed source gate.
 
 ## Summary
 
 - Official reference-gap rows classified: `6688`
-- Missing primary ISIN rows classified: `818`
-- Missing stock-sector rows classified: `563`
-- Missing ETF-category rows classified: `132`
+- Missing primary ISIN rows classified: `814`
+- Missing stock-sector rows classified: `548`
+- Missing ETF-category rows classified: `130`
 
 ## Top Classes
 
@@ -17,16 +17,16 @@ This report classifies residual metadata gaps after official and reviewed free-s
 |---|---:|
 | official_reference_unmatched_source_gap | 5399 |
 | official_reference_symbol_collision_gap | 1289 |
-| fund_or_trust_identifier_gap | 537 |
-| official_industry_taxonomy_unavailable_gap | 404 |
+| fund_or_trust_identifier_gap | 534 |
+| official_industry_taxonomy_unavailable_gap | 390 |
 | official_identifier_not_exposed_source_gap | 126 |
 | debt_or_securitized_identifier_gap | 86 |
-| otc_sector_source_gap | 84 |
+| otc_sector_source_gap | 83 |
 | official_product_taxonomy_unavailable_gap | 79 |
-| equity_etf_category_gap | 34 |
+| equity_etf_category_gap | 32 |
 | exchange_industry_source_gap | 31 |
 | fundlike_stock_sector_gap | 31 |
-| capital_pool_or_halted_identifier_gap | 28 |
+| capital_pool_or_halted_identifier_gap | 27 |
 | inactive_or_legacy_identifier_gap | 17 |
 | official_identifier_reference_unmatched_gap | 13 |
 | fixed_income_etf_category_gap | 9 |
@@ -56,7 +56,7 @@ This report classifies residual metadata gaps after official and reviewed free-s
 | official_reference_gap | official_reference_unmatched_source_gap | Euronext | 93 | Fresh official exchange directory, scoped alias review, or source-of-truth decision. | Require an active official reference match for the listing key, or a documented blocker/out-of-scope decision. |
 | official_reference_gap | official_reference_unmatched_source_gap | TSXV | 86 | Fresh official exchange directory, scoped alias review, or source-of-truth decision. | Require an active official reference match for the listing key, or a documented blocker/out-of-scope decision. |
 | official_reference_gap | official_reference_unmatched_source_gap | BMV | 85 | Fresh official exchange directory, scoped alias review, or source-of-truth decision. | Require an active official reference match for the listing key, or a documented blocker/out-of-scope decision. |
-| missing_sector_stock | otc_sector_source_gap | OTC | 84 | SEC SIC, issuer filings, OTCMarkets profile, or reviewed secondary company profile. | Canonical stock sector only after exchange/name gate; no ticker/name-only inference. |
+| missing_sector_stock | otc_sector_source_gap | OTC | 83 | SEC SIC, issuer filings, OTCMarkets profile, or reviewed secondary company profile. | Canonical stock sector only after exchange/name gate; no ticker/name-only inference. |
 | official_reference_gap | official_reference_unmatched_source_gap | LSE | 79 | Fresh official exchange directory, scoped alias review, or source-of-truth decision. | Require an active official reference match for the listing key, or a documented blocker/out-of-scope decision. |
 | official_reference_gap | official_reference_unmatched_source_gap | TASE | 79 | Fresh official exchange directory, scoped alias review, or source-of-truth decision. | Require an active official reference match for the listing key, or a documented blocker/out-of-scope decision. |
 | official_reference_gap | official_reference_unmatched_source_gap | B3 | 74 | Fresh official exchange directory, scoped alias review, or source-of-truth decision. | Require an active official reference match for the listing key, or a documented blocker/out-of-scope decision. |
