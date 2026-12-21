@@ -12,7 +12,7 @@
     "removed_rows": 0,
     "evidenced_removed_rows": 0,
     "unevidenced_removed_rows": 0,
-    "critical_field_changes": 0,
+    "critical_field_changes": 8,
     "unevidenced_critical_field_changes": 0,
     "before_duplicate_listing_keys": 0,
     "after_duplicate_listing_keys": 0,
@@ -23,7 +23,56 @@
   "unevidenced_removed_listing_keys": [],
   "evidenced_removed_listing_keys": [],
   "unevidenced_critical_field_changes": [],
-  "critical_field_changes": [],
+  "critical_field_changes": [
+    {
+      "listing_key": "HKEX::03389",
+      "field_name": "stock_sector",
+      "old_value": "Consumer Discretionary",
+      "new_value": "Industrials"
+    },
+    {
+      "listing_key": "HKEX::08042",
+      "field_name": "stock_sector",
+      "old_value": "Consumer Discretionary",
+      "new_value": "Industrials"
+    },
+    {
+      "listing_key": "LSE::FDR",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
+      "new_value": "Materials"
+    },
+    {
+      "listing_key": "NSE_IN::RHETAN",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Materials"
+    },
+    {
+      "listing_key": "NSE_IN::UNIPARTS",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Industrials"
+    },
+    {
+      "listing_key": "SSE::603028",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
+      "new_value": "Materials"
+    },
+    {
+      "listing_key": "TSE::3023",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
+      "new_value": "Materials"
+    },
+    {
+      "listing_key": "XSTU::HS0",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Industrials"
+    }
+  ],
   "generated_official_change_evidence": [],
   "generated_reviewed_transition_evidence": [],
   "venue_findings": [
