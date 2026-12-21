@@ -1,15 +1,13 @@
 # Pending Renames Manual Review
 
-Generated: 2026-12-15T03:52:59Z
+Generated: 2026-12-21T16:59:57Z
 
 Rows here are explicitly blocked or manual-review only; no ticker change is authorized by this report.
 
 | Old | New | Effective | Queue | Apply status | Blocker |
 |---|---|---|---|---|---|
-| AASP | AASE | 2026-12-14 | blocked_out_of_scope_symbol_collision | blocked_old_symbol_not_unique_in_us_scope | blocked: old symbol is not unique in the scoped US listing universe: OTC::AASP |
-| LAB | TRLN | 2026-12-08 | review_verified_rename_or_delisting | manual_official_successor_name_mismatch | Do not rename until official listing-keyed evidence proves old inactive and new active for the same issuer. |
 | SST | SSTO | 2026-12-04 | blocked_out_of_scope_symbol_collision | manual_non_us_or_unscoped_source | blocked: secondary feed scope is OTC, but old symbol matches dataset listing(s) outside that scope: ASX::SST|FSX::SST|NYSE::SST|SET::SST|XSTU::SST |
-| ACH | ACCH | 2026-11-17 | blocked_out_of_scope_symbol_collision | manual_non_us_or_unscoped_source | blocked: secondary feed scope is OTC, but old symbol matches dataset listing(s) outside that scope: NYSE::ACH |
+| ACH | ACCH | 2026-11-17 | blocked_missing_source_scope_mapping | manual_non_us_or_unscoped_source | manual: source exchange scope is not mapped to a safe listing-keyed apply path |
 | TCBI | TXCP | 2026-11-09 | review_verified_rename_or_delisting | blocked_new_symbol_not_active_in_official_master | Do not rename until official listing-keyed evidence proves old inactive and new active for the same issuer. |
 | INM | MTRI | 2026-11-09 | review_verified_rename_or_delisting | manual_official_successor_name_mismatch | Do not rename until official listing-keyed evidence proves old inactive and new active for the same issuer. |
 | PAPL | PTIV | 2026-10-26 | review_verified_rename_or_delisting | blocked_new_symbol_not_active_in_official_master | Do not rename until official listing-keyed evidence proves old inactive and new active for the same issuer. |
@@ -24,7 +22,7 @@ Rows here are explicitly blocked or manual-review only; no ticker change is auth
 | QH | QHUOY | 2026-04-02 | blocked_out_of_scope_symbol_collision | manual_non_us_or_unscoped_source | blocked: secondary feed scope is OTC, but old symbol matches dataset listing(s) outside that scope: NASDAQ::QH|SET::QH |
 | KBFR | LVROF | 2026-02-23 | blocked_out_of_scope_symbol_collision | manual_non_us_or_unscoped_source | blocked: secondary feed scope is OTC, but old symbol matches dataset listing(s) outside that scope: NYSE ARCA::KBFR |
 | ABP | ABPO | 2026-02-20 | blocked_out_of_scope_symbol_collision | manual_non_us_or_unscoped_source | blocked: secondary feed scope is OTC, but old symbol matches dataset listing(s) outside that scope: Borsa Italiana::ABP |
-| OMI | ACCH | 2026-01-02 | blocked_out_of_scope_symbol_collision | manual_non_us_or_unscoped_source | blocked: secondary feed scope is OTC, but old symbol matches dataset listing(s) outside that scope: TSXV::OMI |
+| OMI | ACCH | 2026-01-02 | blocked_missing_source_scope_mapping | manual_non_us_or_unscoped_source | manual: source exchange scope is not mapped to a safe listing-keyed apply path |
 | OPT | OPTEY | 2025-11-20 | blocked_missing_source_scope_mapping | manual_non_us_or_unscoped_source | manual: source exchange scope is not mapped to a safe listing-keyed apply path |
 | EBR | AXIAY | 2025-11-10 | blocked_out_of_scope_symbol_collision | manual_non_us_or_unscoped_source | blocked: secondary feed scope is OTC, but old symbol matches dataset listing(s) outside that scope: ASX::EBR |
 | PET | PETXQ | 2025-07-29 | blocked_out_of_scope_symbol_collision | manual_non_us_or_unscoped_source | blocked: secondary feed scope is OTC, but old symbol matches dataset listing(s) outside that scope: ASX::PET|LSE::PET|TSX::PET |
