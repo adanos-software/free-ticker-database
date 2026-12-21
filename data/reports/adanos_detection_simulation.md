@@ -1,6 +1,6 @@
 # Adanos Detection Simulation
 
-Generated at: `2026-12-21T12:29:15Z`
+Generated at: `2026-12-21T13:05:50Z`
 
 This report smoke-tests natural-language aliases from `data/adanos/ticker_reference.csv` against positive and negative text probes.
 
@@ -8,9 +8,9 @@ This report smoke-tests natural-language aliases from `data/adanos/ticker_refere
 
 | Metric | Value |
 |---|---:|
-| reference_rows | 66,206 |
-| alias_entries | 61,965 |
-| tickers_with_aliases | 55,265 |
+| reference_rows | 66,205 |
+| alias_entries | 61,964 |
+| tickers_with_aliases | 55,264 |
 | positive_probes | 5 |
 | positive_misses | 0 |
 | negative_probes | 5 |
