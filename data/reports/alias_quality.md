@@ -1,6 +1,6 @@
 # Alias Quality Report
 
-Generated at: `2026-12-21T08:39:38Z`
+Generated at: `2026-12-21T09:41:47Z`
 
 This report classifies `data/aliases.csv` for Natural-Language detection safety.
 Identifier aliases remain useful for lookup, but are rejected for mention detection.
