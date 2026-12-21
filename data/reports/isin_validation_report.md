@@ -1,28 +1,28 @@
 # ISIN identity validation (OpenFIGI)
 
-Generated: 2026-12-07T18:24:20Z
+Generated: 2026-12-21T17:26:26Z
 
 **isin_issues_detected: True**
 
-ISINs validated: 64404 | match=62708 mismatch=130 no_data=1566
+ISINs validated: 64773 | match=63095 mismatch=130 no_data=1548
 
 Detection only. `mismatch` = OpenFIGI resolves the ISIN to a security whose ticker AND name differ from ours (likely wrong/stale ISIN) — verify before correcting via the override pipeline. `no_data` = OpenFIGI has no record (coverage gap, not an error).
 
 ## Residual triage
 
 - Mismatch residuals: `130` (review_required_openfigi_resolves_different_security)
-- OpenFIGI no-data residuals: `1566` (provider coverage gap)
+- OpenFIGI no-data residuals: `1548` (provider coverage gap)
 - Remaining unclassified residuals: `0`
 
 ### Mismatch residuals by exchange
 
 | Exchange | Rows |
 |---|---:|
-| NSE_IN | 37 |
+| NSE_IN | 38 |
 | OTC | 26 |
-| BSE_IN | 15 |
-| NASDAQ | 7 |
+| BSE_IN | 17 |
 | Bursa | 6 |
+| NASDAQ | 6 |
 | LSE | 4 |
 | SGX | 4 |
 | CSE_LK | 3 |
@@ -31,7 +31,6 @@ Detection only. `mismatch` = OpenFIGI resolves the ISIN to a security whose tick
 | B3 | 2 |
 | NSE_KE | 2 |
 | TADAWUL | 2 |
-| TSX | 2 |
 | TSXV | 2 |
 | WSE | 2 |
 | AMS | 1 |
@@ -49,14 +48,14 @@ Detection only. `mismatch` = OpenFIGI resolves the ISIN to a security whose tick
 
 | Exchange | Rows |
 |---|---:|
-| OTC | 589 |
+| OTC | 583 |
 | B3 | 233 |
-| TPEX | 179 |
+| TPEX | 177 |
 | TSX | 84 |
 | NASDAQ | 74 |
 | NYSE ARCA | 63 |
-| TSXV | 48 |
 | ASX | 37 |
+| TSXV | 36 |
 | BATS | 35 |
 | EGX | 28 |
 | BSE_IN | 26 |
@@ -64,21 +63,21 @@ Detection only. `mismatch` = OpenFIGI resolves the ISIN to a security whose tick
 | NYSE | 14 |
 | JSE | 12 |
 | CSE_LK | 11 |
-| HKEX | 9 |
 | NGX | 9 |
 | SET | 9 |
-| LSE | 6 |
-| SZSE | 6 |
+| HKEX | 8 |
+| LSE | 7 |
+| SZSE | 7 |
+| NSE_KE | 4 |
 | SGX | 4 |
 | SSE_CL | 4 |
 | ATHEX | 3 |
 | BCBA | 3 |
 | CSE_MA | 3 |
 | KRX | 3 |
-| NEO | 3 |
-| NSE_KE | 3 |
 | OSL | 3 |
 | PSX | 3 |
+| SSE | 3 |
 
 ## Mismatch review queue
 
@@ -89,9 +88,7 @@ Detection only. `mismatch` = OpenFIGI resolves the ISIN to a security whose tick
 | BRPMSPCPA000 | PMSP11B | PREFEITURA MUNICIPAL DE SAO PA | PMSP11BL | CEPAC - AGUA ESPRAIADA | review_required_openfigi_resolves_different_security |
 | BRPMSPCPA018 | PMSP12B | PREFEITURA MUNICIPAL DE SAO PA | PMSP12BL | CEPAC - FARIA LIMA | review_required_openfigi_resolves_different_security |
 | CA04364G1063 | AOTVF | Cambria Gold Mines Inc. | AOT1EUR | ASCOT RESOURCES LTD | review_required_openfigi_resolves_different_security |
-| CA17165J2020 | CGQD | CI Global Quality Dividend Gro | CGQD/B | CI GL QUTY DIV GRWTH ETF | review_required_openfigi_resolves_different_security |
 | CA30219M1059 | NFLDF | Epic Gold Corp. | NFLDGBP,NFLDUSD | EXPLOITS DISCOVERY CORP | review_required_openfigi_resolves_different_security |
-| CA33732U1093 | AUGB | First Trust Vest U.S. Equity B | AUGB/F | FT VT US EQ BF ETF-AUG | review_required_openfigi_resolves_different_security |
 | CA45168X1006 | ID | Secure Blockchain Development  | IDCAD,IDEUR,IDGBX | IDENTILLECT TECHNOLOGIES COR | review_required_openfigi_resolves_different_security |
 | CA5545151063 | DVX.P | Drummond Ventures Corp. | MACK,MKGSF | MACKAY GOLD & SILVER CORP | review_required_openfigi_resolves_different_security |
 | CA69002L1067 | OZBKF | Valkea Resources Corp. | OZCAD | OUTBACK GOLDFIELDS CORP | review_required_openfigi_resolves_different_security |
@@ -111,12 +108,15 @@ Detection only. `mismatch` = OpenFIGI resolves the ISIN to a security whose tick
 | INE030P01017 | ALSL | Alacrity Securities Ltd | ALSE | RNIT AI SOLUTIONS LTD | review_required_openfigi_resolves_different_security |
 | INE058F01019 | ALUFLUOR | Alufluoride Ltd | ALFD | ALUFLOURIDE LTD | review_required_openfigi_resolves_different_security |
 | INE110Q01023 | STCORP | S & T Corporation Ltd | STCL | S&T CORP LTD | review_required_openfigi_resolves_different_security |
+| INE119R01014 | BALGOPAL | Dreamax Enterprises Ltd | BCOL | BALGOPAL COMMERCIAL LTD | review_required_openfigi_resolves_different_security |
 | INE130N01010 | UNIJOLL | Unijolly Investments Company L | UJI | UNI JOLLY INVESTMENT CO LTD | review_required_openfigi_resolves_different_security |
 | INE188A01015 | FACT | Fertilizers and Chemicals Trav | FCT | FERTILISERS & CHEM TRAVANCR | review_required_openfigi_resolves_different_security |
 | INE312B01027 | SJCORP | S J Corporation Ltd | SJCL | SJ CORP LTD | review_required_openfigi_resolves_different_security |
+| INE360C01024 | DPSCLTD | India Power Corporation Limite | DPSC | DPSC LTD | review_required_openfigi_resolves_different_security |
 | INE524N01014 | JUPITERIN | Arix Energix Limited | JUIL | JUPITER INFOMEDIA LTD | review_required_openfigi_resolves_different_security |
 | INE626H01019 | ZBINTXPP | Binayak Tex Processors Ltd | BYT | BINAYAKA TEXTILE PROC LTD | review_required_openfigi_resolves_different_security |
 | INE644K01016 | BMBMUMG | BMB Music & Magnetics Ltd | BOKA | BOKADIA FILMS LTD | review_required_openfigi_resolves_different_security |
+| INE695C01015 | SOURCEIND | Arka Defence & Locomotives Ltd | SOUL | SOURCE INDUSTRIES INDIA LTD | review_required_openfigi_resolves_different_security |
 | INE902G01016 | KGPETRO | KG Petrochem Ltd | KGP | KG PETROLEUM CHEM LTD | review_required_openfigi_resolves_different_security |
 | INF0R8F01257 | NXT100CASE | ZERODHAAMC - NXT100CASE | ZERDNDG | ZERODHA NIFTY NXT 100 ETF DG | review_required_openfigi_resolves_different_security |
 | INF0R8F01265 | BANKCASE | ZERODHAAMC - BANKCASE | ZBTBEDG | ZERODHA BSE TOP 10 BANKS ETF | review_required_openfigi_resolves_different_security |
@@ -209,7 +209,6 @@ Detection only. `mismatch` = OpenFIGI resolves the ISIN to a security whose tick
 | US6261881063 | MURGF | Münchener Rückversicherungs-Ge | MURGY,MURGYEUR,MURGYUSD | MUENCHENER RUECK-UNSPON ADR | review_required_openfigi_resolves_different_security |
 | US6494451031 | QC1 | New York Community Bancorp Inc | FLG1,FLG1EUR | FLAGSTAR BANK NA | review_required_openfigi_resolves_different_security |
 | US67073S3076 | CIMG | CIMG Inc | NUZEEUR,NUZEGBP | NUZEE INC | review_required_openfigi_resolves_different_security |
-| US69290X1019 | PDLB | Ponce Financial Group Inc | PDLBUSD | PDL COMMUNITY BANCORP | review_required_openfigi_resolves_different_security |
 | US74933X6094 | VTAK | Catheter Precision Inc. | VJETGBP | FLYTE AVIATION INC | review_required_openfigi_resolves_different_security |
 | US83548F2002 | SONM | DNA X, Inc. | SONMEUR,SONMGBP,SONMUSD | SONIM TECHNOLOGIES INC | review_required_openfigi_resolves_different_security |
 | US91822T2006 | VGLS | SB Technology Holdings Inc. | BIOM | BIOMOLECULAR LIFE HOLDINGS I | review_required_openfigi_resolves_different_security |
