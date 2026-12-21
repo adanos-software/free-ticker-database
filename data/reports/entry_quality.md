@@ -1,13 +1,13 @@
 # Entry Quality Report
 
-Generated at: `2026-12-21T14:31:51Z`
+Generated at: `2026-12-21T14:46:21Z`
 
 ## Status Counts
 
 | Status | Rows |
 |---|---:|
 | notice | 14 |
-| pass | 88,402 |
+| pass | 88,592 |
 | source_gap | 11,066 |
 | warn | 49 |
 
