@@ -12,7 +12,7 @@
     "removed_rows": 0,
     "evidenced_removed_rows": 0,
     "unevidenced_removed_rows": 0,
-    "critical_field_changes": 10,
+    "critical_field_changes": 69,
     "unevidenced_critical_field_changes": 0,
     "before_duplicate_listing_keys": 0,
     "after_duplicate_listing_keys": 0,
@@ -25,64 +25,418 @@
   "unevidenced_critical_field_changes": [],
   "critical_field_changes": [
     {
-      "listing_key": "BSE_IN::BRIGHTBR",
+      "listing_key": "BIST::EKIM",
       "field_name": "stock_sector",
-      "old_value": "Consumer Discretionary",
-      "new_value": "Materials"
-    },
-    {
-      "listing_key": "BSE_IN::POOJA",
-      "field_name": "stock_sector",
-      "old_value": "Materials",
+      "old_value": "",
       "new_value": "Industrials"
     },
     {
-      "listing_key": "KOSDAQ::119500",
+      "listing_key": "BIST::GOLDA",
       "field_name": "stock_sector",
-      "old_value": "Materials",
-      "new_value": "Industrials"
+      "old_value": "",
+      "new_value": "Consumer Staples"
     },
     {
-      "listing_key": "NASDAQ::CASS",
+      "listing_key": "BSE_IN::HEG",
       "field_name": "stock_sector",
-      "old_value": "Financials",
-      "new_value": "Industrials"
-    },
-    {
-      "listing_key": "NASDAQ::CHRN",
-      "field_name": "stock_sector",
-      "old_value": "Health Care",
+      "old_value": "",
       "new_value": "Information Technology"
     },
     {
-      "listing_key": "NASDAQ::DIBS",
+      "listing_key": "NSE_IN::BRIGHTOUTD",
       "field_name": "stock_sector",
-      "old_value": "Consumer Discretionary",
+      "old_value": "",
       "new_value": "Communication Services"
     },
     {
-      "listing_key": "NSE_IN::SPCENET",
+      "listing_key": "NSE_IN::CEIGALL",
       "field_name": "stock_sector",
-      "old_value": "Industrials",
-      "new_value": "Financials"
-    },
-    {
-      "listing_key": "SZSE::002236",
-      "field_name": "stock_sector",
-      "old_value": "Industrials",
-      "new_value": "Information Technology"
-    },
-    {
-      "listing_key": "TSE::9305",
-      "field_name": "stock_sector",
-      "old_value": "Consumer Staples",
+      "old_value": "",
       "new_value": "Industrials"
     },
     {
-      "listing_key": "XETRA::04X",
+      "listing_key": "NSE_IN::CHEMBONDCH",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Materials"
+    },
+    {
+      "listing_key": "NSE_IN::CLEANMAX",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Utilities"
+    },
+    {
+      "listing_key": "NSE_IN::CMRGREEN",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Materials"
+    },
+    {
+      "listing_key": "NSE_IN::CORDELIA",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Industrials"
+    },
+    {
+      "listing_key": "NSE_IN::CORONA",
       "field_name": "stock_sector",
       "old_value": "",
       "new_value": "Health Care"
+    },
+    {
+      "listing_key": "NSE_IN::CPEDU",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Consumer Staples"
+    },
+    {
+      "listing_key": "NSE_IN::CRYSTALCP",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Materials"
+    },
+    {
+      "listing_key": "NSE_IN::DAVANGERE",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Consumer Staples"
+    },
+    {
+      "listing_key": "NSE_IN::DCMSRIND",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Consumer Staples"
+    },
+    {
+      "listing_key": "NSE_IN::DEEDEV",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Industrials"
+    },
+    {
+      "listing_key": "NSE_IN::DEEPA",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Consumer Discretionary"
+    },
+    {
+      "listing_key": "NSE_IN::DEEPINDS",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Energy"
+    },
+    {
+      "listing_key": "NSE_IN::DENTA",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Industrials"
+    },
+    {
+      "listing_key": "NSE_IN::DHOOTTRANS",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Consumer Discretionary"
+    },
+    {
+      "listing_key": "NSE_IN::DIFFNKG",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Industrials"
+    },
+    {
+      "listing_key": "NSE_IN::DIGITIDE",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Industrials"
+    },
+    {
+      "listing_key": "NSE_IN::DIGJAMLMTD",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Consumer Discretionary"
+    },
+    {
+      "listing_key": "NSE_IN::DOLPHIN",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Energy"
+    },
+    {
+      "listing_key": "NSE_IN::EBGNG",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Information Technology"
+    },
+    {
+      "listing_key": "NSE_IN::EDELALTS",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Financials"
+    },
+    {
+      "listing_key": "NSE_IN::ELEVATE",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Consumer Discretionary"
+    },
+    {
+      "listing_key": "NSE_IN::ENNATURE",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Health Care"
+    },
+    {
+      "listing_key": "NSE_IN::EPACKPEB",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Industrials"
+    },
+    {
+      "listing_key": "NSE_IN::ESDS",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Information Technology"
+    },
+    {
+      "listing_key": "NSE_IN::EUROPRATIK",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Materials"
+    },
+    {
+      "listing_key": "NSE_IN::EVONILE",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Health Care"
+    },
+    {
+      "listing_key": "NSE_IN::EXICOM",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Industrials"
+    },
+    {
+      "listing_key": "NSE_IN::FABTECH",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Health Care"
+    },
+    {
+      "listing_key": "NSE_IN::FEDFINA",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Financials"
+    },
+    {
+      "listing_key": "NSE_IN::FOODLINK",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Consumer Discretionary"
+    },
+    {
+      "listing_key": "NSE_IN::FUSIONCX",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Industrials"
+    },
+    {
+      "listing_key": "NSE_IN::GANESHCP",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Consumer Staples"
+    },
+    {
+      "listing_key": "NSE_IN::GCSL",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Financials"
+    },
+    {
+      "listing_key": "NSE_IN::GERMAN",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Materials"
+    },
+    {
+      "listing_key": "NSE_IN::GKENERGY",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Utilities"
+    },
+    {
+      "listing_key": "NSE_IN::GKSL",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Health Care"
+    },
+    {
+      "listing_key": "NSE_IN::GLOBALE",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Consumer Discretionary"
+    },
+    {
+      "listing_key": "NSE_IN::GLOBECIVIL",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Industrials"
+    },
+    {
+      "listing_key": "NSE_IN::GLOSTERLTD",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Consumer Discretionary"
+    },
+    {
+      "listing_key": "NSE_IN::GOYALALUM",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Materials"
+    },
+    {
+      "listing_key": "NSE_IN::GSLSU",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Materials"
+    },
+    {
+      "listing_key": "NSE_IN::GSPCROP",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Materials"
+    },
+    {
+      "listing_key": "NSE_IN::GUJENERGY",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Utilities"
+    },
+    {
+      "listing_key": "NSE_IN::HDFIRE",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Industrials"
+    },
+    {
+      "listing_key": "NSE_IN::HEGAM",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Information Technology"
+    },
+    {
+      "listing_key": "NSE_IN::HEXAGON",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Consumer Staples"
+    },
+    {
+      "listing_key": "NSE_IN::HILINFRA",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Industrials"
+    },
+    {
+      "listing_key": "NSE_IN::HIMALAYAN",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Industrials"
+    },
+    {
+      "listing_key": "NSE_IN::HMAAGRO",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Consumer Staples"
+    },
+    {
+      "listing_key": "OTC::CNGL",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Financials"
+    },
+    {
+      "listing_key": "OTC::CROTF",
+      "field_name": "isin",
+      "old_value": "",
+      "new_value": "AU0000207540"
+    },
+    {
+      "listing_key": "OTC::CRTDD",
+      "field_name": "isin",
+      "old_value": "",
+      "new_value": "US2252654049"
+    },
+    {
+      "listing_key": "OTC::CYAND",
+      "field_name": "isin",
+      "old_value": "",
+      "new_value": "US2324374006"
+    },
+    {
+      "listing_key": "OTC::DPLSD",
+      "field_name": "isin",
+      "old_value": "",
+      "new_value": "US2372452043"
+    },
+    {
+      "listing_key": "OTC::ENZND",
+      "field_name": "isin",
+      "old_value": "",
+      "new_value": "US2939048011"
+    },
+    {
+      "listing_key": "OTC::EUBGD",
+      "field_name": "isin",
+      "old_value": "",
+      "new_value": "US29385N2027"
+    },
+    {
+      "listing_key": "OTC::GCHT",
+      "field_name": "isin",
+      "old_value": "",
+      "new_value": "US36156J1043"
+    },
+    {
+      "listing_key": "OTC::GMPRD",
+      "field_name": "isin",
+      "old_value": "",
+      "new_value": "US38356C2026"
+    },
+    {
+      "listing_key": "TSX::SBAL",
+      "field_name": "isin",
+      "old_value": "",
+      "new_value": "CA8669761030"
+    },
+    {
+      "listing_key": "TSX::SBGE",
+      "field_name": "isin",
+      "old_value": "",
+      "new_value": "CA8313311034"
+    },
+    {
+      "listing_key": "TSX::SBGE",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Equity"
+    },
+    {
+      "listing_key": "TSX::SEQT",
+      "field_name": "isin",
+      "old_value": "",
+      "new_value": "CA8669671023"
+    },
+    {
+      "listing_key": "TSX::SEQT",
+      "field_name": "etf_category",
+      "old_value": "",
+      "new_value": "Equity"
+    },
+    {
+      "listing_key": "TSXV::GOWC.P",
+      "field_name": "isin",
+      "old_value": "",
+      "new_value": "CA13472T1084"
     }
   ],
   "generated_official_change_evidence": [],
