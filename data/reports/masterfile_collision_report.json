@@ -1,9 +1,9 @@
 {
   "global": {
     "official_symbols": 101172,
-    "matched": 72186,
-    "collisions": 11121,
-    "missing": 17865
+    "matched": 75107,
+    "collisions": 9379,
+    "missing": 16686
   },
   "exchanges": [
     {
@@ -68,6 +68,7 @@
           "target_exchange": "ADX",
           "existing_exchanges": [
             "BSE_IN",
+            "Borsa Italiana",
             "LSE",
             "NSE_IN"
           ]
@@ -108,8 +109,8 @@
     {
       "exchange": "AMS",
       "official_symbols": 614,
-      "matched": 578,
-      "collisions": 32,
+      "matched": 579,
+      "collisions": 31,
       "missing": 4,
       "collision_examples": [
         {
@@ -157,14 +158,6 @@
           ]
         },
         {
-          "ticker": "CBSE",
-          "name": "UBS BBG MSCI Euro Area Liquid Corp Sustainable UCITS ETF EUR dis",
-          "target_exchange": "AMS",
-          "existing_exchanges": [
-            "NYSE ARCA"
-          ]
-        },
-        {
           "ticker": "CRWY",
           "name": "IncomeShares CoreWeave (CRWV) Options ETP",
           "target_exchange": "AMS",
@@ -195,6 +188,14 @@
           "existing_exchanges": [
             "NASDAQ",
             "NEO"
+          ]
+        },
+        {
+          "ticker": "GOOY",
+          "name": "IncomeShares Alphabet (GOOG) Options ETP",
+          "target_exchange": "AMS",
+          "existing_exchanges": [
+            "NYSE ARCA"
           ]
         }
       ],
@@ -284,147 +285,44 @@
     {
       "exchange": "BATS",
       "official_symbols": 1709,
-      "matched": 1543,
-      "collisions": 38,
-      "missing": 128,
+      "matched": 1705,
+      "collisions": 3,
+      "missing": 1,
       "collision_examples": [
         {
-          "ticker": "BAY",
-          "name": "Corgi Bay Area Based ETF",
+          "ticker": "FLXI",
+          "name": "Invesco Flexible Income ETF",
           "target_exchange": "BATS",
           "existing_exchanges": [
+            "AMS",
+            "Borsa Italiana",
             "LSE",
-            "SET",
-            "TSXV"
+            "OTC",
+            "XETRA"
           ]
         },
         {
-          "ticker": "BEZ",
-          "name": "Tradr 2X Short BE Daily ETF",
+          "ticker": "PINC",
+          "name": "PGIM Securitized Income ETF",
           "target_exchange": "BATS",
           "existing_exchanges": [
-            "ASX",
-            "FSX",
-            "LSE",
-            "SGX",
-            "XETRA",
-            "XSTU"
-          ]
-        },
-        {
-          "ticker": "BZZ",
-          "name": "Corgi Drones & Urban Air Mobility ETF",
-          "target_exchange": "BATS",
-          "existing_exchanges": [
-            "FSX"
-          ]
-        },
-        {
-          "ticker": "CBIL",
-          "name": "Corgi 3-12 Month T-Bill ETF",
-          "target_exchange": "BATS",
-          "existing_exchanges": [
+            "NASDAQ",
             "TSX"
           ]
         },
         {
-          "ticker": "CBOX",
-          "name": "Calamos Tax-Aware Collateral ETF",
-          "target_exchange": "BATS",
-          "existing_exchanges": [
-            "LSE"
-          ]
-        },
-        {
-          "ticker": "CBRX",
-          "name": "Tradr 2X Long CBRS Daily ETF",
-          "target_exchange": "BATS",
-          "existing_exchanges": [
-            "LSE"
-          ]
-        },
-        {
-          "ticker": "CGOV",
-          "name": "Corgi 0-3 Month T-Bill ETF",
+          "ticker": "STLR",
+          "name": "Stellar ETF",
           "target_exchange": "BATS",
           "existing_exchanges": [
             "TSX"
-          ]
-        },
-        {
-          "ticker": "CIEI",
-          "name": "Corgi 3-7 Year Treasury Bond ETF",
-          "target_exchange": "BATS",
-          "existing_exchanges": [
-            "TSX"
-          ]
-        },
-        {
-          "ticker": "CMAG",
-          "name": "Corgi Mag 7 ETF",
-          "target_exchange": "BATS",
-          "existing_exchanges": [
-            "TSX"
-          ]
-        },
-        {
-          "ticker": "DRAL",
-          "name": "Defiance Daily Target 2X Long DRAM ETF",
-          "target_exchange": "BATS",
-          "existing_exchanges": [
-            "TASE"
           ]
         }
       ],
       "missing_examples": [
         {
-          "ticker": "AAOG",
-          "name": "Leverage Shares 2X Long AAOI Daily ETF",
-          "exchange": "BATS"
-        },
-        {
-          "ticker": "AAUA",
-          "name": "Alpha Architect US Equity 3 ETF",
-          "exchange": "BATS"
-        },
-        {
-          "ticker": "ABUF",
-          "name": "Aptus Laddered Buffer ETF",
-          "exchange": "BATS"
-        },
-        {
-          "ticker": "ACGO",
-          "name": "Hartford Alpha Capture Growth ETF",
-          "exchange": "BATS"
-        },
-        {
-          "ticker": "ACIN",
-          "name": "Hartford Alpha Capture International Equity ETF",
-          "exchange": "BATS"
-        },
-        {
-          "ticker": "ACIV",
-          "name": "Hartford Alpha Capture International Value ETF",
-          "exchange": "BATS"
-        },
-        {
-          "ticker": "AEHG",
-          "name": "Leverage Shares 2X Long AEHR Daily ETF",
-          "exchange": "BATS"
-        },
-        {
-          "ticker": "ALDB",
-          "name": "Aptus Laddered Deep Buffer ETF",
-          "exchange": "BATS"
-        },
-        {
-          "ticker": "AMAU",
-          "name": "Leverage Shares 2X Long AMAT Daily ETF",
-          "exchange": "BATS"
-        },
-        {
-          "ticker": "AMDC",
-          "name": "Corgi AMD 2x Daily ETF",
+          "ticker": "MSFC",
+          "name": "Corgi MSFT 2x Daily ETF",
           "exchange": "BATS"
         }
       ]
@@ -1039,9 +937,9 @@
     {
       "exchange": "Borsa Italiana",
       "official_symbols": 2976,
-      "matched": 899,
-      "collisions": 1604,
-      "missing": 473,
+      "matched": 2137,
+      "collisions": 638,
+      "missing": 201,
       "collision_examples": [
         {
           "ticker": "1PAS",
@@ -1056,15 +954,8 @@
           "name": "iShares iBonds 26 \u20ac Italy Govt UCITS ETF",
           "target_exchange": "Borsa Italiana",
           "existing_exchanges": [
+            "Euronext",
             "XETRA"
-          ]
-        },
-        {
-          "ticker": "29GA",
-          "name": "iShares iBonds Dec 29 \u20ac Corp UCITS ETF A",
-          "target_exchange": "Borsa Italiana",
-          "existing_exchanges": [
-            "SIX"
           ]
         },
         {
@@ -1109,16 +1000,26 @@
           ]
         },
         {
-          "ticker": "30IA",
-          "name": "iShares iBonds Dec 30 \u20ac Corp UCITS ETF A",
+          "ticker": "3AAP",
+          "name": "LEVERAGE SHARES 3X APPLE ETP",
           "target_exchange": "Borsa Italiana",
           "existing_exchanges": [
-            "SIX"
+            "AMS",
+            "LSE"
           ]
         },
         {
-          "ticker": "3AAP",
-          "name": "LEVERAGE SHARES 3X APPLE ETP",
+          "ticker": "3AMD",
+          "name": "Leverage Shares 3x AMD ETP",
+          "target_exchange": "Borsa Italiana",
+          "existing_exchanges": [
+            "AMS",
+            "LSE"
+          ]
+        },
+        {
+          "ticker": "3AMZ",
+          "name": "LEVERAGE SHARES 3X AMAZON ETP",
           "target_exchange": "Borsa Italiana",
           "existing_exchanges": [
             "AMS",
@@ -1127,11 +1028,6 @@
         }
       ],
       "missing_examples": [
-        {
-          "ticker": "100EUA",
-          "name": "UBS FTSE 100 UCITS ETF GBP dis",
-          "exchange": "Borsa Italiana"
-        },
         {
           "ticker": "1PUT",
           "name": "WisdomTree 1-Day Equity Put Premium",
@@ -1153,28 +1049,33 @@
           "exchange": "Borsa Italiana"
         },
         {
-          "ticker": "3ITS",
-          "name": "WISDOMTREE FTSE MIB 3X DAILY SHORT",
-          "exchange": "Borsa Italiana"
-        },
-        {
-          "ticker": "3LAA",
-          "name": "GRANITESHARES 3X LONG ALIBABA DAILY ETP",
-          "exchange": "Borsa Italiana"
-        },
-        {
           "ticker": "3LAL",
           "name": "GRANITESHARES 3X LONG ALPHABET DAILY ETP",
           "exchange": "Borsa Italiana"
         },
         {
-          "ticker": "3LAM",
-          "name": "GRANITESHARES 3X LONG AMD DAILY ETP",
+          "ticker": "3LAP",
+          "name": "GRANITESHARES 3X LONG APPLE ETP",
           "exchange": "Borsa Italiana"
         },
         {
-          "ticker": "3LAP",
-          "name": "GRANITESHARES 3X LONG APPLE ETP",
+          "ticker": "3LCO",
+          "name": "GRANITESHARES 3X LONG COINBASE DAILY ETP",
+          "exchange": "Borsa Italiana"
+        },
+        {
+          "ticker": "3LMI",
+          "name": "GRANITESHARES 3X LONG MICROSTRATEGY ETP",
+          "exchange": "Borsa Italiana"
+        },
+        {
+          "ticker": "3LMS",
+          "name": "GRANITESHARES 3X LONG MICROSOFT DAIL ETP",
+          "exchange": "Borsa Italiana"
+        },
+        {
+          "ticker": "3LNF",
+          "name": "GRANITESHARES 3X LONG NETFLIX DAILY ETP",
           "exchange": "Borsa Italiana"
         }
       ]
@@ -1408,26 +1309,10 @@
     {
       "exchange": "Euronext",
       "official_symbols": 2020,
-      "matched": 1458,
-      "collisions": 297,
-      "missing": 265,
+      "matched": 1722,
+      "collisions": 141,
+      "missing": 157,
       "collision_examples": [
-        {
-          "ticker": "26TP",
-          "name": "iShares iBonds Dec 2026 Term EUR Italy Govt Bond UCITS ETF EUR (Dist)",
-          "target_exchange": "Euronext",
-          "existing_exchanges": [
-            "XETRA"
-          ]
-        },
-        {
-          "ticker": "27IT",
-          "name": "iShares iBonds Dec 2027 Term $ Treasury UCITS ETF USD (Dist)",
-          "target_exchange": "Euronext",
-          "existing_exchanges": [
-            "SIX"
-          ]
-        },
         {
           "ticker": "3EUL",
           "name": "WisdomTree EURO STOXX 50 3x Daily Leveraged",
@@ -1461,14 +1346,6 @@
           ]
         },
         {
-          "ticker": "400X",
-          "name": "State Street SPDR S&P 400 U.S. Mid Cap Leaders UCITS ETF (Acc)",
-          "target_exchange": "Euronext",
-          "existing_exchanges": [
-            "XETRA"
-          ]
-        },
-        {
           "ticker": "8GW",
           "name": "GREAT WESTERN MIN.",
           "target_exchange": "Euronext",
@@ -1485,12 +1362,39 @@
           ]
         },
         {
-          "ticker": "ACDC",
-          "name": "Amundi Global Electrification Infrastructure UCITS ETF Acc",
+          "ticker": "ADAVE",
+          "name": "VALOUR CARDANO",
           "target_exchange": "Euronext",
           "existing_exchanges": [
-            "ASX",
-            "NASDAQ"
+            "AMS"
+          ]
+        },
+        {
+          "ticker": "ADOT",
+          "name": "21Shares Polkadot ETP",
+          "target_exchange": "Euronext",
+          "existing_exchanges": [
+            "SIX",
+            "XETRA"
+          ]
+        },
+        {
+          "ticker": "ADP",
+          "name": "ADP",
+          "target_exchange": "Euronext",
+          "existing_exchanges": [
+            "FSX",
+            "NASDAQ",
+            "XETRA",
+            "XSTU"
+          ]
+        },
+        {
+          "ticker": "AIGI",
+          "name": "WisdomTree Industrial Metals",
+          "target_exchange": "Euronext",
+          "existing_exchanges": [
+            "LSE"
           ]
         }
       ],
@@ -1498,31 +1402,6 @@
         {
           "ticker": "-",
           "name": "VOORUITZICHT",
-          "exchange": "Euronext"
-        },
-        {
-          "ticker": "0CAC",
-          "name": "OSSIAM CAC 40 NR - UCITS ETF 1C (EUR)",
-          "exchange": "Euronext"
-        },
-        {
-          "ticker": "28IU",
-          "name": "iShares iBonds Dec 2028 Term $ High Yield Corp UCITS ETF USD (Dist)",
-          "exchange": "Euronext"
-        },
-        {
-          "ticker": "29IU",
-          "name": "iShares iBonds Dec 2029 Term $ High Yield Corp UCITS ETF USD (Dist)",
-          "exchange": "Euronext"
-        },
-        {
-          "ticker": "35ID",
-          "name": "iShares iBonds Dec 2035 Term $ Corp UCITS ETF USD (Dist)",
-          "exchange": "Euronext"
-        },
-        {
-          "ticker": "36ID",
-          "name": "iSh iBonds Dec 2036 Term $ Corp USD Dist",
           "exchange": "Euronext"
         },
         {
@@ -1544,6 +1423,31 @@
           "ticker": "ABBSA",
           "name": "AB SCIENCE BSAAU25",
           "exchange": "Euronext"
+        },
+        {
+          "ticker": "ABSBS",
+          "name": "AB SCIENCE BSA 25",
+          "exchange": "Euronext"
+        },
+        {
+          "ticker": "ADOBS",
+          "name": "ADOCIA BSA",
+          "exchange": "Euronext"
+        },
+        {
+          "ticker": "ADOM",
+          "name": "iShares Asia Pacific AC ex-Japan Domestic Focus UCITS ETF USD (Acc)",
+          "exchange": "Euronext"
+        },
+        {
+          "ticker": "AIGCP",
+          "name": "WT All Commodities",
+          "exchange": "Euronext"
+        },
+        {
+          "ticker": "ALAON",
+          "name": "APOLLO MINERALS",
+          "exchange": "Euronext"
         }
       ]
     },
@@ -1551,8 +1455,8 @@
       "exchange": "FSX",
       "official_symbols": 18260,
       "matched": 7754,
-      "collisions": 4484,
-      "missing": 6022,
+      "collisions": 4480,
+      "missing": 6026,
       "collision_examples": [
         {
           "ticker": "0080",
@@ -1691,8 +1595,8 @@
     {
       "exchange": "HKEX",
       "official_symbols": 3244,
-      "matched": 3175,
-      "collisions": 68,
+      "matched": 3176,
+      "collisions": 67,
       "missing": 1,
       "collision_examples": [
         {
@@ -1975,6 +1879,7 @@
           "target_exchange": "IDX",
           "existing_exchanges": [
             "BSE_IN",
+            "Borsa Italiana",
             "LSE",
             "NSE_IN"
           ]
@@ -2199,9 +2104,9 @@
     {
       "exchange": "KRX",
       "official_symbols": 2135,
-      "matched": 1940,
-      "collisions": 14,
-      "missing": 181,
+      "matched": 2085,
+      "collisions": 13,
+      "missing": 37,
       "collision_examples": [
         {
           "ticker": "000850",
@@ -2321,18 +2226,18 @@
           "exchange": "KRX"
         },
         {
-          "ticker": "0057H0",
-          "name": "PLUS \ubbf8\uad6dS&P500\ubbf8\uad6d\ucc44\ud63c\ud56950\uc561\ud2f0\ube0c",
+          "ticker": "0070X0",
+          "name": "STM",
           "exchange": "KRX"
         },
         {
-          "ticker": "0060H0",
-          "name": "TIGER \ud1a0\ud0c8\uc6d4\ub4dc\uc2a4\ud0c1\uc561\ud2f0\ube0c",
+          "ticker": "009440",
+          "name": "KC Green Holdings",
           "exchange": "KRX"
         },
         {
-          "ticker": "0065G0",
-          "name": "KODEX \ucc28\uc774\ub098\ud14c\ud06cTOP10",
+          "ticker": "010580",
+          "name": "SM BEXEL",
           "exchange": "KRX"
         }
       ]
@@ -2340,9 +2245,9 @@
     {
       "exchange": "LSE",
       "official_symbols": 11184,
-      "matched": 7175,
-      "collisions": 746,
-      "missing": 3263,
+      "matched": 7920,
+      "collisions": 415,
+      "missing": 2849,
       "collision_examples": [
         {
           "ticker": "0GZJ",
@@ -2582,50 +2487,10 @@
     {
       "exchange": "NASDAQ",
       "official_symbols": 5611,
-      "matched": 4601,
-      "collisions": 56,
-      "missing": 954,
+      "matched": 4661,
+      "collisions": 40,
+      "missing": 910,
       "collision_examples": [
-        {
-          "ticker": "AMEI",
-          "name": "Amana Equity Income ETF",
-          "target_exchange": "NASDAQ",
-          "existing_exchanges": [
-            "XETRA"
-          ]
-        },
-        {
-          "ticker": "AMEM",
-          "name": "Amana Developing World ETF",
-          "target_exchange": "NASDAQ",
-          "existing_exchanges": [
-            "XETRA"
-          ]
-        },
-        {
-          "ticker": "AMGR",
-          "name": "Amana Growth ETF",
-          "target_exchange": "NASDAQ",
-          "existing_exchanges": [
-            "TSX"
-          ]
-        },
-        {
-          "ticker": "ANV",
-          "name": "GraniteShares Autocallable NVDA ETF",
-          "target_exchange": "NASDAQ",
-          "existing_exchanges": [
-            "HOSE"
-          ]
-        },
-        {
-          "ticker": "BGCG",
-          "name": "Baillie Gifford International Concentrated Growth ETF",
-          "target_exchange": "NASDAQ",
-          "existing_exchanges": [
-            "LSE"
-          ]
-        },
         {
           "ticker": "BID",
           "name": "Tribeca Strategic Acquisition Corp. - Class A Ordinary Shares",
@@ -2641,6 +2506,7 @@
           "existing_exchanges": [
             "AMS",
             "ATHEX",
+            "Borsa Italiana",
             "LSE",
             "SIX"
           ]
@@ -2670,14 +2536,54 @@
           "existing_exchanges": [
             "TSXV"
           ]
+        },
+        {
+          "ticker": "CCLO",
+          "name": "Carbon Collective Long Horizon Core Equity ETF",
+          "target_exchange": "NASDAQ",
+          "existing_exchanges": [
+            "NEO",
+            "SIX"
+          ]
+        },
+        {
+          "ticker": "CGO",
+          "name": "Calamos Global Total Return Fund - Closed End Fund",
+          "target_exchange": "NASDAQ",
+          "existing_exchanges": [
+            "ASX",
+            "LSE",
+            "TSX"
+          ]
+        },
+        {
+          "ticker": "CHI",
+          "name": "Calamos Convertible Opportunities and Income Fund - Closed End Fund",
+          "target_exchange": "NASDAQ",
+          "existing_exchanges": [
+            "ASX",
+            "LSE",
+            "NZX"
+          ]
+        },
+        {
+          "ticker": "CHW",
+          "name": "Calamos Global Dynamic Income Fund - Closed End Fund",
+          "target_exchange": "NASDAQ",
+          "existing_exchanges": [
+            "ASX"
+          ]
+        },
+        {
+          "ticker": "CHY",
+          "name": "Calamos Convertible and High Income Fund - Closed End Fund",
+          "target_exchange": "NASDAQ",
+          "existing_exchanges": [
+            "FSX"
+          ]
         }
       ],
       "missing_examples": [
-        {
-          "ticker": "AAAP",
-          "name": "Pacer Barings CLO Market Flex ETF",
-          "exchange": "NASDAQ"
-        },
         {
           "ticker": "AACIU",
           "name": "Armada Acquisition Corp. III - Units",
@@ -2721,6 +2627,11 @@
         {
           "ticker": "ACAAU",
           "name": "Averin Capital Acquisition Corp. - Units",
+          "exchange": "NASDAQ"
+        },
+        {
+          "ticker": "ACAAW",
+          "name": "Averin Capital Acquisition Corp. - Warrants",
           "exchange": "NASDAQ"
         }
       ]
@@ -3087,9 +2998,9 @@
     {
       "exchange": "NYSE",
       "official_symbols": 3786,
-      "matched": 1932,
-      "collisions": 570,
-      "missing": 1284,
+      "matched": 1933,
+      "collisions": 563,
+      "missing": 1290,
       "collision_examples": [
         {
           "ticker": "AB",
@@ -3236,143 +3147,34 @@
     {
       "exchange": "NYSE ARCA",
       "official_symbols": 2800,
-      "matched": 2691,
-      "collisions": 25,
-      "missing": 84,
+      "matched": 2796,
+      "collisions": 1,
+      "missing": 3,
       "collision_examples": [
         {
-          "ticker": "AIQU",
-          "name": "MicroSectors 3? Long Artificial Intelligence (AI) ETNs",
-          "target_exchange": "NYSE ARCA",
-          "existing_exchanges": [
-            "LSE"
-          ]
-        },
-        {
-          "ticker": "BUYB",
-          "name": "ProShares S&P 500 Buyback Aristocrats ETF",
+          "ticker": "SCOP",
+          "name": "Sprott Physical Copper Trust Units",
           "target_exchange": "NYSE ARCA",
           "existing_exchanges": [
             "LSE",
-            "SIX"
-          ]
-        },
-        {
-          "ticker": "CCOM",
-          "name": "Simplify Chinese Commodities Strategy No K-1 ETF",
-          "target_exchange": "NYSE ARCA",
-          "existing_exchanges": [
-            "BVB",
-            "TSX"
-          ]
-        },
-        {
-          "ticker": "CLUB",
-          "name": "Billionaires Club ETF",
-          "target_exchange": "NYSE ARCA",
-          "existing_exchanges": [
-            "BVB"
-          ]
-        },
-        {
-          "ticker": "CSRA",
-          "name": "Cohen & Steers Real Assets Active ETF",
-          "target_exchange": "NYSE ARCA",
-          "existing_exchanges": [
-            "IDX"
-          ]
-        },
-        {
-          "ticker": "FECM",
-          "name": "First Eagle Core Municipal ETF",
-          "target_exchange": "NYSE ARCA",
-          "existing_exchanges": [
-            "PSX"
-          ]
-        },
-        {
-          "ticker": "GGM",
-          "name": "GGM Macro Alignment ETF",
-          "target_exchange": "NYSE ARCA",
-          "existing_exchanges": [
-            "TSXV"
-          ]
-        },
-        {
-          "ticker": "GINC",
-          "name": "Goldman Sachs Income ETF",
-          "target_exchange": "NYSE ARCA",
-          "existing_exchanges": [
-            "AMS",
-            "LSE"
-          ]
-        },
-        {
-          "ticker": "HBIL",
-          "name": "Harbor Short Term Treasury ETF",
-          "target_exchange": "NYSE ARCA",
-          "existing_exchanges": [
-            "TSX"
-          ]
-        },
-        {
-          "ticker": "IVEP",
-          "name": "Dan IVES Wedbush AI Power & Infrastructure ETF",
-          "target_exchange": "NYSE ARCA",
-          "existing_exchanges": [
-            "LSE"
+            "TASE"
           ]
         }
       ],
       "missing_examples": [
         {
-          "ticker": "AAAD",
-          "name": "PGIM AAA CLO Aggregate Duration ETF",
+          "ticker": "ESBA",
+          "name": "Empire State Realty OP, L.P. Series ES Operating Partnership Units Representing Limited Partnership Interests",
           "exchange": "NYSE ARCA"
         },
         {
-          "ticker": "ACOM",
-          "name": "Harbor Active Commodity ETF",
+          "ticker": "FISK",
+          "name": "Empire State Realty OP, L.P. Series 250 Operating Partnership Units Representing Limited Partnership Interests",
           "exchange": "NYSE ARCA"
         },
         {
-          "ticker": "ACTS",
-          "name": "FIS Tactical Equity ETF",
-          "exchange": "NYSE ARCA"
-        },
-        {
-          "ticker": "AIBN",
-          "name": "Defiance AI Infrastructure Bond ETF",
-          "exchange": "NYSE ARCA"
-        },
-        {
-          "ticker": "AIQD",
-          "name": "MicroSectors -3? Short Artificial Intelligence (AI) ETNs",
-          "exchange": "NYSE ARCA"
-        },
-        {
-          "ticker": "AMHI",
-          "name": "American Beacon Aberdeen Municipal High Income ETF",
-          "exchange": "NYSE ARCA"
-        },
-        {
-          "ticker": "AVUC",
-          "name": "Avantis U.S. Core Equity ETF",
-          "exchange": "NYSE ARCA"
-        },
-        {
-          "ticker": "BD",
-          "name": "Russell Investments Core Plus Bond ETF",
-          "exchange": "NYSE ARCA"
-        },
-        {
-          "ticker": "BITW",
-          "name": "Common Shares of Beneficial Interest",
-          "exchange": "NYSE ARCA"
-        },
-        {
-          "ticker": "BKLG",
-          "name": "BNY Mellon US Large Cap Equity Growth ETF",
+          "ticker": "OGCP",
+          "name": "Empire State Realty OP, L.P. Series 60 Operating Partnership Units Representing Limited Partnership Interests",
           "exchange": "NYSE ARCA"
         }
       ]
@@ -3559,7 +3361,8 @@
           "target_exchange": "NZX",
           "existing_exchanges": [
             "BMV",
-            "NYSE ARCA"
+            "NYSE ARCA",
+            "TSX"
           ]
         },
         {
@@ -3737,8 +3540,8 @@
       "exchange": "OTC",
       "official_symbols": 11925,
       "matched": 8266,
-      "collisions": 26,
-      "missing": 3633,
+      "collisions": 27,
+      "missing": 3632,
       "collision_examples": [
         {
           "ticker": "BCOW",
@@ -3782,6 +3585,15 @@
           ]
         },
         {
+          "ticker": "CYCL",
+          "name": "CYCCLONE INC",
+          "target_exchange": "OTC",
+          "existing_exchanges": [
+            "LSE",
+            "SIX"
+          ]
+        },
+        {
           "ticker": "DELX",
           "name": "DELEX HEALTHCARE GRP INC",
           "target_exchange": "OTC",
@@ -3794,6 +3606,7 @@
           "name": "ELECTRIC METALS USA LTD",
           "target_exchange": "OTC",
           "existing_exchanges": [
+            "Borsa Italiana",
             "LSE",
             "XETRA"
           ]
@@ -3812,14 +3625,6 @@
           "target_exchange": "OTC",
           "existing_exchanges": [
             "NASDAQ"
-          ]
-        },
-        {
-          "ticker": "INRE",
-          "name": "INLAND REAL EST INC TR",
-          "target_exchange": "OTC",
-          "existing_exchanges": [
-            "Euronext"
           ]
         }
       ],
@@ -3920,6 +3725,7 @@
           "name": "Ayala Corporation Preferred Class ``A`` Shares",
           "target_exchange": "PSE",
           "existing_exchanges": [
+            "Borsa Italiana",
             "SIX"
           ]
         },
@@ -4195,6 +4001,7 @@
           "name": "Barwa",
           "target_exchange": "QSE",
           "existing_exchanges": [
+            "Borsa Italiana",
             "Euronext",
             "LSE",
             "NASDAQ"
@@ -4370,8 +4177,8 @@
     {
       "exchange": "SGX",
       "official_symbols": 769,
-      "matched": 638,
-      "collisions": 131,
+      "matched": 689,
+      "collisions": 80,
       "missing": 0,
       "collision_examples": [
         {
@@ -4570,74 +4377,10 @@
     {
       "exchange": "TSE",
       "official_symbols": 4444,
-      "matched": 4103,
-      "collisions": 340,
+      "matched": 4207,
+      "collisions": 236,
       "missing": 1,
       "collision_examples": [
-        {
-          "ticker": "1305",
-          "name": "iFreeETF TOPIX (Yearly Dividend Type)",
-          "target_exchange": "TSE",
-          "existing_exchanges": [
-            "TWSE"
-          ]
-        },
-        {
-          "ticker": "1308",
-          "name": "Listed Index Fund TOPIX",
-          "target_exchange": "TSE",
-          "existing_exchanges": [
-            "TWSE"
-          ]
-        },
-        {
-          "ticker": "1309",
-          "name": "NEXT FUNDS ChinaAMC SSE50 Index Exchange Traded Fund",
-          "target_exchange": "TSE",
-          "existing_exchanges": [
-            "TWSE"
-          ]
-        },
-        {
-          "ticker": "1319",
-          "name": "NEXT FUNDS Nikkei 300 Index Exchange Traded Fund",
-          "target_exchange": "TSE",
-          "existing_exchanges": [
-            "TWSE"
-          ]
-        },
-        {
-          "ticker": "1325",
-          "name": "NEXT FUNDS Ibovespa Linked Exchange Traded Fund",
-          "target_exchange": "TSE",
-          "existing_exchanges": [
-            "TWSE"
-          ]
-        },
-        {
-          "ticker": "1326",
-          "name": "SPDR Gold Shares",
-          "target_exchange": "TSE",
-          "existing_exchanges": [
-            "TWSE"
-          ]
-        },
-        {
-          "ticker": "1343",
-          "name": "NEXT FUNDS REIT INDEX ETF",
-          "target_exchange": "TSE",
-          "existing_exchanges": [
-            "TPEX"
-          ]
-        },
-        {
-          "ticker": "1368",
-          "name": "iFreeETF TOPIX Double Inverse (-2x) Index",
-          "target_exchange": "TSE",
-          "existing_exchanges": [
-            "Bursa"
-          ]
-        },
         {
           "ticker": "1414",
           "name": "SHO-BOND Holdings Co.,Ltd.",
@@ -4649,6 +4392,70 @@
         {
           "ticker": "1417",
           "name": "MIRAIT ONE Corporation",
+          "target_exchange": "TSE",
+          "existing_exchanges": [
+            "TWSE"
+          ]
+        },
+        {
+          "ticker": "1432",
+          "name": "DORYOKU Co.,Ltd.",
+          "target_exchange": "TSE",
+          "existing_exchanges": [
+            "TWSE"
+          ]
+        },
+        {
+          "ticker": "1443",
+          "name": "Giken Holdings Co.,Ltd.",
+          "target_exchange": "TSE",
+          "existing_exchanges": [
+            "TWSE"
+          ]
+        },
+        {
+          "ticker": "1452",
+          "name": "YOKOHAMA WRIGHT Industries Co.,LTD",
+          "target_exchange": "TSE",
+          "existing_exchanges": [
+            "TWSE"
+          ]
+        },
+        {
+          "ticker": "1605",
+          "name": "INPEX CORPORATION",
+          "target_exchange": "TSE",
+          "existing_exchanges": [
+            "TWSE"
+          ]
+        },
+        {
+          "ticker": "1711",
+          "name": "SDS HOLDINGS Co.,Ltd.",
+          "target_exchange": "TSE",
+          "existing_exchanges": [
+            "TWSE"
+          ]
+        },
+        {
+          "ticker": "1762",
+          "name": "TAKAMATSU CONSTRUCTION GROUP CO.,LTD.",
+          "target_exchange": "TSE",
+          "existing_exchanges": [
+            "TWSE"
+          ]
+        },
+        {
+          "ticker": "1773",
+          "name": "YTL Corporation Berhad",
+          "target_exchange": "TSE",
+          "existing_exchanges": [
+            "TWSE"
+          ]
+        },
+        {
+          "ticker": "1802",
+          "name": "OBAYASHI CORPORATION",
           "target_exchange": "TSE",
           "existing_exchanges": [
             "TWSE"
@@ -4823,7 +4630,10 @@
           "target_exchange": "TSXV",
           "existing_exchanges": [
             "ASX",
-            "NASDAQ"
+            "Euronext",
+            "LSE",
+            "NASDAQ",
+            "SIX"
           ]
         },
         {
@@ -4922,7 +4732,8 @@
           "name": "\u7b2c\u4e00\u5316\u6210\u63a7\u80a1(\u958b\u66fc)\u80a1\u4efd\u6709\u9650\u516c\u53f8",
           "target_exchange": "TWSE",
           "existing_exchanges": [
-            "TADAWUL"
+            "TADAWUL",
+            "TSE"
           ]
         },
         {
@@ -5150,8 +4961,8 @@
       "exchange": "UPCOM",
       "official_symbols": 818,
       "matched": 2,
-      "collisions": 523,
-      "missing": 293,
+      "collisions": 521,
+      "missing": 295,
       "collision_examples": [
         {
           "ticker": "AAH",
@@ -5308,8 +5119,8 @@
     {
       "exchange": "XETRA",
       "official_symbols": 5589,
-      "matched": 5420,
-      "collisions": 166,
+      "matched": 5464,
+      "collisions": 122,
       "missing": 3,
       "collision_examples": [
         {
@@ -5373,14 +5184,6 @@
           ]
         },
         {
-          "ticker": "5ESG",
-          "name": "IN.MK.-I.S+P",
-          "target_exchange": "XETRA",
-          "existing_exchanges": [
-            "LSE"
-          ]
-        },
-        {
           "ticker": "5GD",
           "name": "INGERSOLL-RAND    DL -,01",
           "target_exchange": "XETRA",
@@ -5395,6 +5198,15 @@
           "target_exchange": "XETRA",
           "existing_exchanges": [
             "SGX"
+          ]
+        },
+        {
+          "ticker": "88E",
+          "name": "PENGUIN SOLUTIONS INC.DEL",
+          "target_exchange": "XETRA",
+          "existing_exchanges": [
+            "ASX",
+            "LSE"
           ]
         }
       ],

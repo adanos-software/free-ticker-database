@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-22T15:53:44Z",
+    "generated_at": "2026-12-22T17:22:08Z",
     "policy": "ISIN identity collisions are reported for review only. No ISIN, country, name, or scope change is authorized without official listing-keyed evidence.",
     "source_files": {
       "listings_csv": "data/listings.csv",
@@ -1190,44 +1190,6 @@
       "_members": [
         {
           "asset_type": "Stock",
-          "country": "Australia",
-          "country_code": "AU",
-          "exchange": "ASX",
-          "listing_key": "ASX::CRB",
-          "name": "Carbine Resources Ltd",
-          "ticker": "CRB"
-        },
-        {
-          "asset_type": "ETF",
-          "country": "Australia",
-          "country_code": "AU",
-          "exchange": "Euronext",
-          "listing_key": "Euronext::CRB",
-          "name": "Lyxor Commodities Refinitiv/CoreCommodity CRB TR UCITS ETF - Acc-EUR",
-          "ticker": "CRB"
-        }
-      ],
-      "closure_status": "open_needs_official_identifier_evidence",
-      "cluster_count": "2",
-      "collision_signals": "name_clusters_disjoint;ticker_collision;registered_country_known",
-      "decision_candidate": "ticker_collision_isin_misassignment_suspected",
-      "isin": "AU000000CRB1",
-      "isin_valid": "true",
-      "listing_count": "2",
-      "listing_keys": "ASX::CRB|Euronext::CRB",
-      "member_exchanges": "ASX | Euronext",
-      "member_names": "Carbine Resources Ltd | Lyxor Commodities Refinitiv/CoreCommodity CRB TR UCITS ETF - Acc-EUR",
-      "member_tickers": "CRB",
-      "recommended_next_source": "Official national numbering agency (ISIN registry) or issuer/exchange security master keyed to the exact listing_key.",
-      "registered_country": "Australia",
-      "review_gate": "Do not change, blank, or reassign any ISIN, country, or name until official listing-keyed identifier evidence (national numbering agency / issuer / exchange security master) confirms which listing holds the ISIN.",
-      "review_queue": "manual_isin_identity_review",
-      "shared_tickers": "CRB"
-    },
-    {
-      "_members": [
-        {
-          "asset_type": "Stock",
           "country": "Canada",
           "country_code": "CA",
           "exchange": "OTC",
@@ -1383,6 +1345,44 @@
           "country": "Ireland",
           "country_code": "IE",
           "exchange": "Euronext",
+          "listing_key": "Euronext::27IT",
+          "name": "iShares iBonds Dec 2027 Term USD Treasury UCITS ETF USD (Dist)",
+          "ticker": "27IT"
+        },
+        {
+          "asset_type": "ETF",
+          "country": "Ireland",
+          "country_code": "IE",
+          "exchange": "SIX",
+          "listing_key": "SIX::27IT",
+          "name": "iSh iBds Dec27 Trm $ Trs Dst",
+          "ticker": "27IT"
+        }
+      ],
+      "closure_status": "open_needs_official_identifier_evidence",
+      "cluster_count": "2",
+      "collision_signals": "name_clusters_disjoint;ticker_collision;registered_country_known",
+      "decision_candidate": "ticker_collision_isin_misassignment_suspected",
+      "isin": "IE0006UGU3X3",
+      "isin_valid": "true",
+      "listing_count": "2",
+      "listing_keys": "Euronext::27IT|SIX::27IT",
+      "member_exchanges": "Euronext | SIX",
+      "member_names": "iSh iBds Dec27 Trm $ Trs Dst | iShares iBonds Dec 2027 Term USD Treasury UCITS ETF USD (Dist)",
+      "member_tickers": "27IT",
+      "recommended_next_source": "Official national numbering agency (ISIN registry) or issuer/exchange security master keyed to the exact listing_key.",
+      "registered_country": "Ireland",
+      "review_gate": "Do not change, blank, or reassign any ISIN, country, or name until official listing-keyed identifier evidence (national numbering agency / issuer / exchange security master) confirms which listing holds the ISIN.",
+      "review_queue": "manual_isin_identity_review",
+      "shared_tickers": "27IT"
+    },
+    {
+      "_members": [
+        {
+          "asset_type": "ETF",
+          "country": "Ireland",
+          "country_code": "IE",
+          "exchange": "Euronext",
           "listing_key": "Euronext::29IT",
           "name": "iShares iBonds Dec 2029 Term USD Treasury UCITS ETF USD (Dist)",
           "ticker": "29IT"
@@ -1451,6 +1451,80 @@
       "review_gate": "Do not change, blank, or reassign any ISIN, country, or name until official listing-keyed identifier evidence (national numbering agency / issuer / exchange security master) confirms which listing holds the ISIN.",
       "review_queue": "manual_isin_identity_review",
       "shared_tickers": "OBCL"
+    },
+    {
+      "_members": [
+        {
+          "asset_type": "ETF",
+          "country": "Ireland",
+          "country_code": "IE",
+          "exchange": "AMS",
+          "listing_key": "AMS::UBUT",
+          "name": "UBS Factor MSCI USA Quality Screened UCITS ETF USD dis",
+          "ticker": "UBUT"
+        },
+        {
+          "asset_type": "ETF",
+          "country": "Ireland",
+          "country_code": "IE",
+          "exchange": "Borsa Italiana",
+          "listing_key": "Borsa Italiana::UQLTD",
+          "name": "UBS Factor MSCI USA Quality Screened UCITS ETF USD dis",
+          "ticker": "UQLTD"
+        },
+        {
+          "asset_type": "ETF",
+          "country": "Ireland",
+          "country_code": "IE",
+          "exchange": "FSX",
+          "listing_key": "FSX::UBUT",
+          "name": "UBS (Irl) ETF plc - Factor MSCI USA Quality UCITS ETF (USD) A-dis",
+          "ticker": "UBUT"
+        },
+        {
+          "asset_type": "ETF",
+          "country": "Ireland",
+          "country_code": "IE",
+          "exchange": "LSE",
+          "listing_key": "LSE::UC99",
+          "name": "UBS (Irl) ETF plc - Factor MSCI USA Quality UCITS ETF (USD) A-dis",
+          "ticker": "UC99"
+        },
+        {
+          "asset_type": "ETF",
+          "country": "Ireland",
+          "country_code": "IE",
+          "exchange": "SIX",
+          "listing_key": "SIX::UQLTD-USD",
+          "name": "UBSETF MS US QLUSDd",
+          "ticker": "UQLTD-USD"
+        },
+        {
+          "asset_type": "ETF",
+          "country": "Ireland",
+          "country_code": "IE",
+          "exchange": "XETRA",
+          "listing_key": "XETRA::UBUT",
+          "name": "UBS (Irl) ETF plc - Factor MSCI USA Quality UCITS ETF (USD) A-dis",
+          "ticker": "UBUT"
+        }
+      ],
+      "closure_status": "open_needs_official_identifier_evidence",
+      "cluster_count": "2",
+      "collision_signals": "name_clusters_disjoint;registered_country_known",
+      "decision_candidate": "isin_shared_by_distinct_issuers",
+      "isin": "IE00BX7RRJ27",
+      "isin_valid": "true",
+      "listing_count": "6",
+      "listing_keys": "AMS::UBUT|Borsa Italiana::UQLTD|FSX::UBUT|LSE::UC99|SIX::UQLTD-USD|XETRA::UBUT",
+      "member_exchanges": "AMS | Borsa Italiana | FSX | LSE | SIX | XETRA",
+      "member_names": "UBS (Irl) ETF plc - Factor MSCI USA Quality UCITS ETF (USD) A-dis | UBSETF MS US QLUSDd",
+      "member_tickers": "UBUT | UC99 | UQLTD | UQLTD-USD",
+      "recommended_next_source": "Official national numbering agency (ISIN registry) or issuer/exchange security master keyed to the exact listing_key.",
+      "registered_country": "Ireland",
+      "review_gate": "Do not change, blank, or reassign any ISIN, country, or name until official listing-keyed identifier evidence (national numbering agency / issuer / exchange security master) confirms which listing holds the ISIN.",
+      "review_queue": "manual_isin_identity_review",
+      "shared_tickers": ""
     },
     {
       "_members": [
@@ -1643,71 +1717,6 @@
       "member_tickers": "UMD | WAI",
       "recommended_next_source": "Official national numbering agency (ISIN registry) or issuer/exchange security master keyed to the exact listing_key.",
       "registered_country": "Germany",
-      "review_gate": "Do not change, blank, or reassign any ISIN, country, or name until official listing-keyed identifier evidence (national numbering agency / issuer / exchange security master) confirms which listing holds the ISIN.",
-      "review_queue": "manual_isin_identity_review",
-      "shared_tickers": ""
-    },
-    {
-      "_members": [
-        {
-          "asset_type": "ETF",
-          "country": "Ireland",
-          "country_code": "IE",
-          "exchange": "AMS",
-          "listing_key": "AMS::UBUT",
-          "name": "UBS Factor MSCI USA Quality Screened UCITS ETF USD dis",
-          "ticker": "UBUT"
-        },
-        {
-          "asset_type": "ETF",
-          "country": "Ireland",
-          "country_code": "IE",
-          "exchange": "FSX",
-          "listing_key": "FSX::UBUT",
-          "name": "UBS (Irl) ETF plc - Factor MSCI USA Quality UCITS ETF (USD) A-dis",
-          "ticker": "UBUT"
-        },
-        {
-          "asset_type": "ETF",
-          "country": "Ireland",
-          "country_code": "IE",
-          "exchange": "LSE",
-          "listing_key": "LSE::UC99",
-          "name": "UBS (Irl) ETF plc - Factor MSCI USA Quality UCITS ETF (USD) A-dis",
-          "ticker": "UC99"
-        },
-        {
-          "asset_type": "ETF",
-          "country": "Ireland",
-          "country_code": "IE",
-          "exchange": "SIX",
-          "listing_key": "SIX::UQLTD-USD",
-          "name": "UBSETF MS US QLUSDd",
-          "ticker": "UQLTD-USD"
-        },
-        {
-          "asset_type": "ETF",
-          "country": "Ireland",
-          "country_code": "IE",
-          "exchange": "XETRA",
-          "listing_key": "XETRA::UBUT",
-          "name": "UBS (Irl) ETF plc - Factor MSCI USA Quality UCITS ETF (USD) A-dis",
-          "ticker": "UBUT"
-        }
-      ],
-      "closure_status": "closed_same_issuer_reviewed",
-      "cluster_count": "2",
-      "collision_signals": "name_clusters_disjoint;registered_country_known",
-      "decision_candidate": "isin_shared_by_distinct_issuers",
-      "isin": "IE00BX7RRJ27",
-      "isin_valid": "true",
-      "listing_count": "5",
-      "listing_keys": "AMS::UBUT|FSX::UBUT|LSE::UC99|SIX::UQLTD-USD|XETRA::UBUT",
-      "member_exchanges": "AMS | FSX | LSE | SIX | XETRA",
-      "member_names": "UBS (Irl) ETF plc - Factor MSCI USA Quality UCITS ETF (USD) A-dis | UBSETF MS US QLUSDd",
-      "member_tickers": "UBUT | UC99 | UQLTD-USD",
-      "recommended_next_source": "Official national numbering agency (ISIN registry) or issuer/exchange security master keyed to the exact listing_key.",
-      "registered_country": "Ireland",
       "review_gate": "Do not change, blank, or reassign any ISIN, country, or name until official listing-keyed identifier evidence (national numbering agency / issuer / exchange security master) confirms which listing holds the ISIN.",
       "review_queue": "manual_isin_identity_review",
       "shared_tickers": ""
@@ -1950,118 +1959,6 @@
       "member_tickers": "02238 | 02G | GNZUF | GNZUY",
       "recommended_next_source": "Official national numbering agency (ISIN registry) or issuer/exchange security master keyed to the exact listing_key.",
       "registered_country": "China",
-      "review_gate": "Do not change, blank, or reassign any ISIN, country, or name until official listing-keyed identifier evidence (national numbering agency / issuer / exchange security master) confirms which listing holds the ISIN.",
-      "review_queue": "manual_isin_identity_review",
-      "shared_tickers": ""
-    },
-    {
-      "_members": [
-        {
-          "asset_type": "ETF",
-          "country": "France",
-          "country_code": "FR",
-          "exchange": "LSE",
-          "listing_key": "LSE::INRL",
-          "name": "Multi Units France - Lyxor MSCI India UCITS ETF",
-          "ticker": "INRL"
-        },
-        {
-          "asset_type": "ETF",
-          "country": "France",
-          "country_code": "FR",
-          "exchange": "LSE",
-          "listing_key": "LSE::INRU",
-          "name": "Amundi MSCI India II UCITS ETF USD Acc USD",
-          "ticker": "INRU"
-        },
-        {
-          "asset_type": "ETF",
-          "country": "France",
-          "country_code": "FR",
-          "exchange": "SGX",
-          "listing_key": "SGX::G1N",
-          "name": "Amundi MSIndia Sw US$",
-          "ticker": "G1N"
-        },
-        {
-          "asset_type": "ETF",
-          "country": "France",
-          "country_code": "FR",
-          "exchange": "SIX",
-          "listing_key": "SIX::LYINR",
-          "name": "Lyxor MSCI India UCITS ETF Acc USD",
-          "ticker": "LYINR"
-        }
-      ],
-      "closure_status": "closed_same_issuer_reviewed",
-      "cluster_count": "2",
-      "collision_signals": "name_clusters_disjoint;registered_country_known",
-      "decision_candidate": "isin_shared_by_distinct_issuers",
-      "isin": "FR0010375766",
-      "isin_valid": "true",
-      "listing_count": "4",
-      "listing_keys": "LSE::INRL|LSE::INRU|SGX::G1N|SIX::LYINR",
-      "member_exchanges": "LSE | SGX | SIX",
-      "member_names": "Amundi MSIndia Sw US$ | Multi Units France - Lyxor MSCI India UCITS ETF",
-      "member_tickers": "G1N | INRL | INRU | LYINR",
-      "recommended_next_source": "Official national numbering agency (ISIN registry) or issuer/exchange security master keyed to the exact listing_key.",
-      "registered_country": "France",
-      "review_gate": "Do not change, blank, or reassign any ISIN, country, or name until official listing-keyed identifier evidence (national numbering agency / issuer / exchange security master) confirms which listing holds the ISIN.",
-      "review_queue": "manual_isin_identity_review",
-      "shared_tickers": ""
-    },
-    {
-      "_members": [
-        {
-          "asset_type": "ETF",
-          "country": "France",
-          "country_code": "FR",
-          "exchange": "LSE",
-          "listing_key": "LSE::LEMD",
-          "name": "Lyxor MSCI Emerging Markets UCITS",
-          "ticker": "LEMD"
-        },
-        {
-          "asset_type": "ETF",
-          "country": "France",
-          "country_code": "FR",
-          "exchange": "LSE",
-          "listing_key": "LSE::LEML",
-          "name": "Multi Units France - Lyxor MSCI Emerging Markets UCITS ETF",
-          "ticker": "LEML"
-        },
-        {
-          "asset_type": "ETF",
-          "country": "France",
-          "country_code": "FR",
-          "exchange": "SGX",
-          "listing_key": "SGX::H1N",
-          "name": "Amundi EM Mkt Sw US$",
-          "ticker": "H1N"
-        },
-        {
-          "asset_type": "ETF",
-          "country": "France",
-          "country_code": "FR",
-          "exchange": "SIX",
-          "listing_key": "SIX::LYLEM",
-          "name": "Lyxor MSCI Emerging Markets UCITS ETF Acc USD",
-          "ticker": "LYLEM"
-        }
-      ],
-      "closure_status": "closed_same_issuer_reviewed",
-      "cluster_count": "2",
-      "collision_signals": "name_clusters_disjoint;registered_country_known",
-      "decision_candidate": "isin_shared_by_distinct_issuers",
-      "isin": "FR0010435297",
-      "isin_valid": "true",
-      "listing_count": "4",
-      "listing_keys": "LSE::LEMD|LSE::LEML|SGX::H1N|SIX::LYLEM",
-      "member_exchanges": "LSE | SGX | SIX",
-      "member_names": "Amundi EM Mkt Sw US$ | Lyxor MSCI Emerging Markets UCITS",
-      "member_tickers": "H1N | LEMD | LEML | LYLEM",
-      "recommended_next_source": "Official national numbering agency (ISIN registry) or issuer/exchange security master keyed to the exact listing_key.",
-      "registered_country": "France",
       "review_gate": "Do not change, blank, or reassign any ISIN, country, or name until official listing-keyed identifier evidence (national numbering agency / issuer / exchange security master) confirms which listing holds the ISIN.",
       "review_queue": "manual_isin_identity_review",
       "shared_tickers": ""
@@ -3155,6 +3052,100 @@
       "member_exchanges": "Euronext | LSE | OTC",
       "member_names": "Compagnie Plastic Omnium SE | OPmobility SE",
       "member_tickers": "0NW1 | OPM | PASTF",
+      "recommended_next_source": "Official national numbering agency (ISIN registry) or issuer/exchange security master keyed to the exact listing_key.",
+      "registered_country": "France",
+      "review_gate": "Do not change, blank, or reassign any ISIN, country, or name until official listing-keyed identifier evidence (national numbering agency / issuer / exchange security master) confirms which listing holds the ISIN.",
+      "review_queue": "manual_isin_identity_review",
+      "shared_tickers": ""
+    },
+    {
+      "_members": [
+        {
+          "asset_type": "ETF",
+          "country": "France",
+          "country_code": "FR",
+          "exchange": "LSE",
+          "listing_key": "LSE::INRL",
+          "name": "Multi Units France - Lyxor MSCI India UCITS ETF",
+          "ticker": "INRL"
+        },
+        {
+          "asset_type": "ETF",
+          "country": "France",
+          "country_code": "FR",
+          "exchange": "LSE",
+          "listing_key": "LSE::INRU",
+          "name": "Amundi MSCI India II UCITS ETF USD Acc USD",
+          "ticker": "INRU"
+        },
+        {
+          "asset_type": "ETF",
+          "country": "France",
+          "country_code": "FR",
+          "exchange": "SGX",
+          "listing_key": "SGX::G1N",
+          "name": "Amundi MSIndia Sw US$",
+          "ticker": "G1N"
+        }
+      ],
+      "closure_status": "closed_same_issuer_reviewed",
+      "cluster_count": "2",
+      "collision_signals": "name_clusters_disjoint;registered_country_known",
+      "decision_candidate": "isin_shared_by_distinct_issuers",
+      "isin": "FR0010375766",
+      "isin_valid": "true",
+      "listing_count": "3",
+      "listing_keys": "LSE::INRL|LSE::INRU|SGX::G1N",
+      "member_exchanges": "LSE | SGX",
+      "member_names": "Amundi MSIndia Sw US$ | Multi Units France - Lyxor MSCI India UCITS ETF",
+      "member_tickers": "G1N | INRL | INRU",
+      "recommended_next_source": "Official national numbering agency (ISIN registry) or issuer/exchange security master keyed to the exact listing_key.",
+      "registered_country": "France",
+      "review_gate": "Do not change, blank, or reassign any ISIN, country, or name until official listing-keyed identifier evidence (national numbering agency / issuer / exchange security master) confirms which listing holds the ISIN.",
+      "review_queue": "manual_isin_identity_review",
+      "shared_tickers": ""
+    },
+    {
+      "_members": [
+        {
+          "asset_type": "ETF",
+          "country": "France",
+          "country_code": "FR",
+          "exchange": "LSE",
+          "listing_key": "LSE::LEMD",
+          "name": "Lyxor MSCI Emerging Markets UCITS",
+          "ticker": "LEMD"
+        },
+        {
+          "asset_type": "ETF",
+          "country": "France",
+          "country_code": "FR",
+          "exchange": "LSE",
+          "listing_key": "LSE::LEML",
+          "name": "Multi Units France - Lyxor MSCI Emerging Markets UCITS ETF",
+          "ticker": "LEML"
+        },
+        {
+          "asset_type": "ETF",
+          "country": "France",
+          "country_code": "FR",
+          "exchange": "SGX",
+          "listing_key": "SGX::H1N",
+          "name": "Amundi EM Mkt Sw US$",
+          "ticker": "H1N"
+        }
+      ],
+      "closure_status": "closed_same_issuer_reviewed",
+      "cluster_count": "2",
+      "collision_signals": "name_clusters_disjoint;registered_country_known",
+      "decision_candidate": "isin_shared_by_distinct_issuers",
+      "isin": "FR0010435297",
+      "isin_valid": "true",
+      "listing_count": "3",
+      "listing_keys": "LSE::LEMD|LSE::LEML|SGX::H1N",
+      "member_exchanges": "LSE | SGX",
+      "member_names": "Amundi EM Mkt Sw US$ | Lyxor MSCI Emerging Markets UCITS",
+      "member_tickers": "H1N | LEMD | LEML",
       "recommended_next_source": "Official national numbering agency (ISIN registry) or issuer/exchange security master keyed to the exact listing_key.",
       "registered_country": "France",
       "review_gate": "Do not change, blank, or reassign any ISIN, country, or name until official listing-keyed identifier evidence (national numbering agency / issuer / exchange security master) confirms which listing holds the ISIN.",
@@ -4497,44 +4488,6 @@
     {
       "_members": [
         {
-          "asset_type": "ETF",
-          "country": "Luxembourg",
-          "country_code": "LU",
-          "exchange": "Euronext",
-          "listing_key": "Euronext::COMO",
-          "name": "Amundi Bl Equal-weight Comm ex-A UE A",
-          "ticker": "COMO"
-        },
-        {
-          "asset_type": "ETF",
-          "country": "Luxembourg",
-          "country_code": "LU",
-          "exchange": "XETRA",
-          "listing_key": "XETRA::LYTR",
-          "name": "Lyxor Commodities Refinitiv/CoreCommodity CRB TR UCITS ETF - Acc-EUR",
-          "ticker": "LYTR"
-        }
-      ],
-      "closure_status": "closed_same_issuer_reviewed",
-      "cluster_count": "2",
-      "collision_signals": "name_clusters_disjoint;registered_country_known",
-      "decision_candidate": "isin_shared_by_distinct_issuers",
-      "isin": "LU1829218749",
-      "isin_valid": "true",
-      "listing_count": "2",
-      "listing_keys": "Euronext::COMO|XETRA::LYTR",
-      "member_exchanges": "Euronext | XETRA",
-      "member_names": "Amundi Bl Equal-weight Comm ex-A UE A | Lyxor Commodities Refinitiv/CoreCommodity CRB TR UCITS ETF - Acc-EUR",
-      "member_tickers": "COMO | LYTR",
-      "recommended_next_source": "Official national numbering agency (ISIN registry) or issuer/exchange security master keyed to the exact listing_key.",
-      "registered_country": "Luxembourg",
-      "review_gate": "Do not change, blank, or reassign any ISIN, country, or name until official listing-keyed identifier evidence (national numbering agency / issuer / exchange security master) confirms which listing holds the ISIN.",
-      "review_queue": "manual_isin_identity_review",
-      "shared_tickers": ""
-    },
-    {
-      "_members": [
-        {
           "asset_type": "Stock",
           "country": "Norway",
           "country_code": "NO",
@@ -5411,18 +5364,18 @@
     "advisory_policy": {
       "direct_identifier_apply_allowed_rows": 0,
       "identity_change_authorized": false,
-      "review_required_groups": 116,
+      "review_required_groups": 115,
       "source_gate": "ISIN identity collision rows are advisory only; apply no ISIN, country, name, scope, merge, or dedupe change without listing-keyed official identifier evidence and reviewer approval."
     },
-    "closed_groups": 95,
-    "collision_groups": 116,
+    "closed_groups": 93,
+    "collision_groups": 115,
     "decision_candidate_totals": {
-      "isin_shared_by_distinct_issuers": 87,
+      "isin_shared_by_distinct_issuers": 86,
       "ticker_collision_isin_misassignment_suspected": 29
     },
     "direct_identifier_apply_allowed_rows": 0,
-    "generated_at": "2026-12-22T15:53:44Z",
-    "listings_involved": 342,
+    "generated_at": "2026-12-22T17:22:08Z",
+    "listings_involved": 339,
     "next_review_batches": [
       {
         "collision_groups": 26,
@@ -5527,12 +5480,12 @@
       {
         "collision_groups": 2,
         "decision_candidate": "ticker_collision_isin_misassignment_suspected",
-        "registered_country": "Australia"
+        "registered_country": "Canada"
       },
       {
         "collision_groups": 2,
         "decision_candidate": "ticker_collision_isin_misassignment_suspected",
-        "registered_country": "Canada"
+        "registered_country": "Ireland"
       },
       {
         "collision_groups": 2,
@@ -5557,17 +5510,12 @@
       {
         "collision_groups": 1,
         "decision_candidate": "isin_shared_by_distinct_issuers",
-        "registered_country": "Luxembourg"
-      },
-      {
-        "collision_groups": 1,
-        "decision_candidate": "isin_shared_by_distinct_issuers",
         "registered_country": "Norway"
       },
       {
         "collision_groups": 1,
         "decision_candidate": "ticker_collision_isin_misassignment_suspected",
-        "registered_country": "Ireland"
+        "registered_country": "Australia"
       },
       {
         "collision_groups": 1,
@@ -5575,10 +5523,10 @@
         "registered_country": "Italy"
       }
     ],
-    "open_groups": 21,
+    "open_groups": 22,
     "policy": "An ISIN identifies exactly one issuer; an ISIN shared by distinct issuer names is a provable anomaly. This queue reports and gates the collisions and applies no ISIN, country, or name change without official listing-keyed evidence.",
     "registered_country_totals": {
-      "Australia": 4,
+      "Australia": 3,
       "Belgium": 1,
       "Bermuda": 2,
       "Canada": 5,
@@ -5589,10 +5537,9 @@
       "Germany": 12,
       "Greece": 1,
       "India": 6,
-      "Ireland": 3,
+      "Ireland": 4,
       "Italy": 3,
       "Japan": 2,
-      "Luxembourg": 1,
       "Mexico": 2,
       "Norway": 1,
       "Singapore": 8,
