@@ -1,14 +1,14 @@
 # Source Gap Classification
 
-Generated at: `2026-12-22T13:30:07Z`
+Generated at: `2026-12-22T15:05:02Z`
 
 This report classifies residual metadata gaps after official and reviewed free-source backfills. It is a guardrail report: values remain empty unless a future source satisfies the listed source gate.
 
 ## Summary
 
 - Official reference-gap rows classified: `6688`
-- Missing primary ISIN rows classified: `814`
-- Missing stock-sector rows classified: `546`
+- Missing primary ISIN rows classified: `807`
+- Missing stock-sector rows classified: `528`
 - Missing ETF-category rows classified: `130`
 
 ## Top Classes
@@ -17,20 +17,20 @@ This report classifies residual metadata gaps after official and reviewed free-s
 |---|---:|
 | official_reference_unmatched_source_gap | 5399 |
 | official_reference_symbol_collision_gap | 1289 |
-| fund_or_trust_identifier_gap | 534 |
-| official_industry_taxonomy_unavailable_gap | 389 |
-| official_identifier_not_exposed_source_gap | 126 |
+| fund_or_trust_identifier_gap | 532 |
+| official_industry_taxonomy_unavailable_gap | 373 |
+| official_identifier_not_exposed_source_gap | 122 |
 | debt_or_securitized_identifier_gap | 86 |
 | otc_sector_source_gap | 83 |
 | official_product_taxonomy_unavailable_gap | 79 |
 | equity_etf_category_gap | 32 |
-| exchange_industry_source_gap | 31 |
 | fundlike_stock_sector_gap | 30 |
+| exchange_industry_source_gap | 29 |
 | capital_pool_or_halted_identifier_gap | 27 |
 | inactive_or_legacy_identifier_gap | 17 |
 | official_identifier_reference_unmatched_gap | 13 |
 | fixed_income_etf_category_gap | 9 |
-| adr_cdr_or_depositary_identifier_gap | 8 |
+| adr_cdr_or_depositary_identifier_gap | 7 |
 | commodity_etf_category_gap | 7 |
 | shell_or_cpc_sector_gap | 7 |
 | adr_cdr_or_depositary_sector_gap | 6 |
@@ -44,7 +44,7 @@ This report classifies residual metadata gaps after official and reviewed free-s
 | official_reference_gap | official_reference_unmatched_source_gap | FSX | 340 | Fresh official exchange directory, scoped alias review, or source-of-truth decision. | Require an active official reference match for the listing key, or a documented blocker/out-of-scope decision. |
 | missing_isin_primary | fund_or_trust_identifier_gap | BATS | 232 | Official fund/trust masterfile, prospectus, or reviewed identifier feed. | Exact fund/trust symbol and product name with checksum. |
 | official_reference_gap | official_reference_symbol_collision_gap | AMS | 215 | Official exchange directory plus listing-key review for the row's exchange/security. | Do not close the gap from a same-symbol match on another exchange; require exact exchange/symbol/name/identifier evidence. |
-| missing_sector_stock | official_industry_taxonomy_unavailable_gap | FSX | 185 | Implemented official venue source layer; residual row needs a stronger official taxonomy/detail source. | Keep stock_sector blank until an official taxonomy source exposes a canonical mappable industry value. |
+| missing_sector_stock | official_industry_taxonomy_unavailable_gap | FSX | 182 | Implemented official venue source layer; residual row needs a stronger official taxonomy/detail source. | Keep stock_sector blank until an official taxonomy source exposes a canonical mappable industry value. |
 | official_reference_gap | official_reference_symbol_collision_gap | BMV | 165 | Official exchange directory plus listing-key review for the row's exchange/security. | Do not close the gap from a same-symbol match on another exchange; require exact exchange/symbol/name/identifier evidence. |
 | official_reference_gap | official_reference_unmatched_source_gap | BVB | 165 | Fresh official exchange directory, scoped alias review, or source-of-truth decision. | Require an active official reference match for the listing key, or a documented blocker/out-of-scope decision. |
 | official_reference_gap | official_reference_symbol_collision_gap | OTC | 153 | Official exchange directory plus listing-key review for the row's exchange/security. | Do not close the gap from a same-symbol match on another exchange; require exact exchange/symbol/name/identifier evidence. |
