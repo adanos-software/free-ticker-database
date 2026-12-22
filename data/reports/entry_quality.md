@@ -1,14 +1,14 @@
 # Entry Quality Report
 
-Generated at: `2026-12-22T07:26:48Z`
+Generated at: `2026-12-22T08:30:46Z`
 
 ## Status Counts
 
 | Status | Rows |
 |---|---:|
 | notice | 14 |
-| pass | 88,609 |
-| source_gap | 11,049 |
+| pass | 88,610 |
+| source_gap | 11,048 |
 | warn | 49 |
 
 ## Issue Counts
@@ -18,7 +18,7 @@ Generated at: `2026-12-22T07:26:48Z`
 | official_reference_gap | 6,688 |
 | venue_missing_official_source | 3,287 |
 | expected_missing_primary_isin | 814 |
-| missing_stock_sector | 518 |
+| missing_stock_sector | 517 |
 | missing_etf_category | 147 |
 | official_isin_mismatch | 25 |
 | official_name_mismatch | 24 |
@@ -42,7 +42,7 @@ Generated at: `2026-12-22T07:26:48Z`
 | BVB | 55 | 0 | 192 | 0 | 0 |
 | ASX | 2,098 | 2 | 155 | 4 | 0 |
 | TSX | 2,421 | 0 | 157 | 1 | 0 |
-| LSE | 7,224 | 0 | 148 | 2 | 0 |
+| LSE | 7,225 | 0 | 147 | 2 | 0 |
 | Euronext | 1,474 | 0 | 148 | 1 | 0 |
 | NYSE ARCA | 2,571 | 2 | 140 | 1 | 0 |
 | TSXV | 1,282 | 0 | 136 | 4 | 0 |
