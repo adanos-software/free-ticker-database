@@ -1,10 +1,10 @@
 {
   "summary": {
-    "generated_at": "2026-12-22T16:56:33Z",
-    "rows": 8288,
+    "generated_at": "2026-12-22T17:22:14Z",
+    "rows": 8289,
     "field_totals": {
       "missing_etf_category": 131,
-      "missing_isin_primary": 958,
+      "missing_isin_primary": 959,
       "missing_sector_stock": 527,
       "official_reference_gap": 6672
     },
@@ -18,7 +18,7 @@
       "equity_etf_category_gap": 32,
       "exchange_industry_source_gap": 29,
       "fixed_income_etf_category_gap": 9,
-      "fund_or_trust_identifier_gap": 655,
+      "fund_or_trust_identifier_gap": 656,
       "fundlike_stock_sector_gap": 30,
       "inactive_or_legacy_identifier_gap": 17,
       "official_current_directory_absent_identifier_gap": 2,
@@ -41,7 +41,7 @@
       "missing_isin_primary:adr_cdr_or_depositary_identifier_gap": 7,
       "missing_isin_primary:capital_pool_or_halted_identifier_gap": 27,
       "missing_isin_primary:debt_or_securitized_identifier_gap": 114,
-      "missing_isin_primary:fund_or_trust_identifier_gap": 655,
+      "missing_isin_primary:fund_or_trust_identifier_gap": 656,
       "missing_isin_primary:inactive_or_legacy_identifier_gap": 17,
       "missing_isin_primary:official_current_directory_absent_identifier_gap": 2,
       "missing_isin_primary:official_identifier_not_exposed_source_gap": 122,
@@ -90,7 +90,7 @@
         },
         {
           "exchange": "NYSE ARCA",
-          "rows": 134
+          "rows": 135
         },
         {
           "exchange": "NASDAQ",
@@ -279,7 +279,7 @@
         "field": "missing_isin_primary",
         "gap_class": "fund_or_trust_identifier_gap",
         "exchange": "NYSE ARCA",
-        "rows": 124,
+        "rows": 125,
         "recommended_next_source": "Official fund/trust masterfile, prospectus, or reviewed identifier feed.",
         "source_gate": "Exact fund/trust symbol and product name with checksum."
       },
@@ -13552,6 +13552,23 @@
       "source_gap_context": "listing_key=NYSE ARCA::BD;exchange=NYSE ARCA;ticker=BD;asset_type=ETF;field=missing_isin_primary;target_field=isin",
       "classification_context": "gap_class=debt_or_securitized_identifier_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=debt_or_securitized_identifier_gap"
+    },
+    {
+      "field": "missing_isin_primary",
+      "target_field": "isin",
+      "listing_key": "NYSE ARCA::BITW",
+      "ticker": "BITW",
+      "exchange": "NYSE ARCA",
+      "asset_type": "ETF",
+      "name": "Bitwise 10 Crypto Index ETF",
+      "gap_class": "fund_or_trust_identifier_gap",
+      "review_needed": "true",
+      "confidence_policy": "Require fund/trust prospectus, exchange fund masterfile, or reviewed identifier feed; do not propagate from manager or parent-company ISINs.",
+      "recommended_next_source": "Official fund/trust masterfile, prospectus, or reviewed identifier feed.",
+      "source_gate": "Exact fund/trust symbol and product name with checksum.",
+      "source_gap_context": "listing_key=NYSE ARCA::BITW;exchange=NYSE ARCA;ticker=BITW;asset_type=ETF;field=missing_isin_primary;target_field=isin",
+      "classification_context": "gap_class=fund_or_trust_identifier_gap;review_needed=true;confidence_policy_present=true;name_present=true",
+      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=fund_or_trust_identifier_gap"
     },
     {
       "field": "missing_isin_primary",

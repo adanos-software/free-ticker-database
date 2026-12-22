@@ -1,6 +1,6 @@
 # Exchange Source Audit
 
-Generated at: `2026-12-22T16:57:43Z`
+Generated at: `2026-12-22T17:24:02Z`
 
 - Venues: `88`
 - Venue status: `{"missing": 5, "official_full": 50, "official_partial": 33}`
@@ -59,7 +59,7 @@ Generated at: `2026-12-22T16:57:43Z`
 | NSE_IN | official_full | nse_india_securities_available |  | 3593 | 98.0 | nse_india_securities_available | refresh_required | not_applicable |
 | NSE_KE | official_full | nse_ke_listed_companies |  | 71 | 66.2 | nse_ke_listed_companies | refresh_required | not_applicable |
 | NYSE | official_full | nasdaq_other_listed|nasdaq_trading_system_adds_deletes|sec_company_tickers_exchange |  | 3786 | 51.06 | nasdaq_other_listed|nasdaq_trading_system_adds_deletes|sec_company_tickers_exchange | refresh_required | not_applicable |
-| NYSE ARCA | official_full | nasdaq_other_listed |  | 2800 | 99.82 | nasdaq_other_listed | refresh_required | not_applicable |
+| NYSE ARCA | official_full | nasdaq_other_listed |  | 2800 | 99.86 | nasdaq_other_listed | refresh_required | not_applicable |
 | NYSE MKT | official_full | nasdaq_other_listed | ETF | 307 | 72.64 | nasdaq_other_listed | refresh_required | not_applicable |
 | NZX | official_full | nzx_instruments |  | 172 | 49.42 | nzx_instruments | refresh_required | not_applicable |
 | OSL | official_full | euronext_equities|euronext_etfs |  | 294 | 96.94 | euronext_equities|euronext_etfs | refresh_required | not_applicable |

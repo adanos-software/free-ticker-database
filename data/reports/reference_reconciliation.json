@@ -5,16 +5,16 @@
     "classification_counts": {
       "alternate_listing_line": 5123,
       "ambiguous_same_venue_identifier": 200,
-      "exact_identity_conflict": 12607,
+      "exact_identity_conflict": 12608,
       "exact_match": 105849,
-      "missing_from_database": 38289,
+      "missing_from_database": 38288,
       "normalization_candidate": 1838,
       "out_of_scope": 8187
     },
     "coverage_credited_keys": 105849,
     "unclassified_rows": 0,
-    "in_scope_missing_rows": 38289,
-    "identity_conflict_rows": 12607,
+    "in_scope_missing_rows": 38288,
+    "identity_conflict_rows": 12608,
     "mapping_candidate_rows": 1838
   },
   "rows": [
@@ -103486,7 +103486,7 @@
     {"reconciliation_key":"nasdaq_other_listed::NYSE ARCA::BITO","source_key":"nasdaq_other_listed","reference_key":"NYSE ARCA::BITO","exchange":"NYSE ARCA","ticker":"BITO","asset_types":"ETF","names":"ProShares Bitcoin ETF","isins":"","reference_scopes":"exchange_directory","source_row_count":1,"classification":"exact_match","coverage_credit":"true","matched_listing_keys":"NYSE ARCA::BITO","evidence":"Venue, symbol, and instrument identity match exactly."},
     {"reconciliation_key":"nasdaq_other_listed::NYSE ARCA::BITQ","source_key":"nasdaq_other_listed","reference_key":"NYSE ARCA::BITQ","exchange":"NYSE ARCA","ticker":"BITQ","asset_types":"ETF","names":"Bitwise Crypto Industry Innovators ETF","isins":"","reference_scopes":"exchange_directory","source_row_count":1,"classification":"exact_match","coverage_credit":"true","matched_listing_keys":"NYSE ARCA::BITQ","evidence":"Venue, symbol, and instrument identity match exactly."},
     {"reconciliation_key":"nasdaq_other_listed::NYSE ARCA::BITU","source_key":"nasdaq_other_listed","reference_key":"NYSE ARCA::BITU","exchange":"NYSE ARCA","ticker":"BITU","asset_types":"ETF","names":"ProShares Ultra Bitcoin ETF","isins":"","reference_scopes":"exchange_directory","source_row_count":1,"classification":"exact_match","coverage_credit":"true","matched_listing_keys":"NYSE ARCA::BITU","evidence":"Venue, symbol, and instrument identity match exactly."},
-    {"reconciliation_key":"nasdaq_other_listed::NYSE ARCA::BITW","source_key":"nasdaq_other_listed","reference_key":"NYSE ARCA::BITW","exchange":"NYSE ARCA","ticker":"BITW","asset_types":"ETF","names":"Common Shares of Beneficial Interest","isins":"","reference_scopes":"exchange_directory","source_row_count":1,"classification":"missing_from_database","coverage_credit":"false","matched_listing_keys":"","evidence":"No venue-specific identity-compatible listing was found."},
+    {"reconciliation_key":"nasdaq_other_listed::NYSE ARCA::BITW","source_key":"nasdaq_other_listed","reference_key":"NYSE ARCA::BITW","exchange":"NYSE ARCA","ticker":"BITW","asset_types":"ETF","names":"Common Shares of Beneficial Interest","isins":"","reference_scopes":"exchange_directory","source_row_count":1,"classification":"exact_identity_conflict","coverage_credit":"false","matched_listing_keys":"NYSE ARCA::BITW","evidence":"official and current names do not form one conservative identity family"},
     {"reconciliation_key":"nasdaq_other_listed::NYSE ARCA::BIV","source_key":"nasdaq_other_listed","reference_key":"NYSE ARCA::BIV","exchange":"NYSE ARCA","ticker":"BIV","asset_types":"ETF","names":"Vanguard Intermediate-Term Bond ETF","isins":"","reference_scopes":"exchange_directory","source_row_count":1,"classification":"out_of_scope","coverage_credit":"false","matched_listing_keys":"","evidence":"name indicates non-target instrument: bond"},
     {"reconciliation_key":"nasdaq_other_listed::NYSE ARCA::BIZD","source_key":"nasdaq_other_listed","reference_key":"NYSE ARCA::BIZD","exchange":"NYSE ARCA","ticker":"BIZD","asset_types":"ETF","names":"VanEck BDC Income ETF","isins":"","reference_scopes":"exchange_directory","source_row_count":1,"classification":"exact_match","coverage_credit":"true","matched_listing_keys":"NYSE ARCA::BIZD","evidence":"Venue, symbol, and instrument identity match exactly."},
     {"reconciliation_key":"nasdaq_other_listed::NYSE ARCA::BKAG","source_key":"nasdaq_other_listed","reference_key":"NYSE ARCA::BKAG","exchange":"NYSE ARCA","ticker":"BKAG","asset_types":"ETF","names":"BNY Mellon Core Bond ETF","isins":"","reference_scopes":"exchange_directory","source_row_count":1,"classification":"out_of_scope","coverage_credit":"false","matched_listing_keys":"","evidence":"name indicates non-target instrument: bond"},

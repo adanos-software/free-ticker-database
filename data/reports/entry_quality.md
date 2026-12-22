@@ -1,6 +1,6 @@
 # Entry Quality Report
 
-Generated at: `2026-12-22T16:56:25Z`
+Generated at: `2026-12-22T17:22:07Z`
 
 ## Status Counts
 
@@ -8,7 +8,7 @@ Generated at: `2026-12-22T16:56:25Z`
 |---|---:|
 | notice | 87 |
 | pass | 91,889 |
-| source_gap | 11,301 |
+| source_gap | 11,302 |
 | warn | 49 |
 
 ## Issue Counts
@@ -17,7 +17,7 @@ Generated at: `2026-12-22T16:56:25Z`
 |---|---:|
 | official_reference_gap | 6,672 |
 | venue_missing_official_source | 3,287 |
-| expected_missing_primary_isin | 958 |
+| expected_missing_primary_isin | 959 |
 | missing_stock_sector | 496 |
 | missing_etf_category | 147 |
 | low_company_name_overlap | 88 |
@@ -38,7 +38,7 @@ Generated at: `2026-12-22T16:56:25Z`
 | BMV | 91 | 0 | 253 | 0 | 0 |
 | Munich | 0 | 0 | 223 | 0 | 0 |
 | XDUS | 0 | 0 | 199 | 0 | 0 |
-| NYSE ARCA | 2,607 | 2 | 192 | 1 | 0 |
+| NYSE ARCA | 2,607 | 2 | 193 | 1 | 0 |
 | BVB | 55 | 0 | 192 | 0 | 0 |
 | TSX | 2,402 | 0 | 178 | 1 | 0 |
 | ASX | 2,155 | 2 | 168 | 4 | 0 |
