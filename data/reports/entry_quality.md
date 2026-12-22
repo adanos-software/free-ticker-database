@@ -1,13 +1,13 @@
 # Entry Quality Report
 
-Generated at: `2026-12-22T13:30:00Z`
+Generated at: `2026-12-22T14:45:49Z`
 
 ## Status Counts
 
 | Status | Rows |
 |---|---:|
 | notice | 14 |
-| pass | 88,612 |
+| pass | 88,700 |
 | source_gap | 11,046 |
 | warn | 49 |
 
@@ -42,8 +42,8 @@ Generated at: `2026-12-22T13:30:00Z`
 | BVB | 55 | 0 | 192 | 0 | 0 |
 | ASX | 2,098 | 2 | 155 | 4 | 0 |
 | TSX | 2,421 | 0 | 157 | 1 | 0 |
-| LSE | 7,225 | 0 | 147 | 2 | 0 |
-| Euronext | 1,474 | 0 | 148 | 1 | 0 |
+| LSE | 7,238 | 0 | 147 | 2 | 0 |
+| Euronext | 1,483 | 0 | 148 | 1 | 0 |
 | NYSE ARCA | 2,571 | 2 | 140 | 1 | 0 |
 | TSXV | 1,282 | 0 | 136 | 4 | 0 |
 | HKEX | 3,148 | 0 | 123 | 3 | 0 |
