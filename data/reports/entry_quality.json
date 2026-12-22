@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "generated_at": "2026-12-22T14:35:56Z",
-    "rows": 99721,
+    "generated_at": "2026-12-22T15:18:47Z",
+    "rows": 99809,
     "csv_out": "data/reports/entry_quality.csv",
     "source_files": {
       "listings_csv": "data/listings.csv",
@@ -15,15 +15,15 @@
   "summary": {
     "status_counts": {
       "notice": 14,
-      "pass": 88612,
+      "pass": 88700,
       "source_gap": 11046,
       "warn": 49
     },
     "evidence_level_counts": {
-      "identifier_enriched": 4594,
-      "official_reference": 89746,
+      "identifier_enriched": 4595,
+      "official_reference": 89834,
       "scoped_source_gap": 244,
-      "valid_isin": 5137
+      "valid_isin": 5136
     },
     "severity_counts": {
       "high": 26,
@@ -115,13 +115,13 @@
       },
       {
         "exchange": "LSE",
-        "pass": 7225,
+        "pass": 7238,
         "source_gap": 147,
         "warn": 2
       },
       {
         "exchange": "Euronext",
-        "pass": 1474,
+        "pass": 1483,
         "source_gap": 148,
         "warn": 1
       },
