@@ -140,6 +140,8 @@ def test_apply_new_listings_accepts_new_common_stock(tmp_path):
         listings_csv=listings,
         supplement_csv=supplements,
         coverage_expansion_csv=coverage,
+        listing_transitions_csv=tmp_path / "listing_transitions.csv",
+        drop_entries_csv=tmp_path / "drop_entries.csv",
         report_json=report_json,
         report_md=report_md,
     )
@@ -204,6 +206,8 @@ def test_apply_new_listings_skips_backlog_and_non_common_rows(tmp_path):
         listings_csv=listings,
         supplement_csv=supplements,
         coverage_expansion_csv=coverage,
+        listing_transitions_csv=tmp_path / "listing_transitions.csv",
+        drop_entries_csv=tmp_path / "drop_entries.csv",
         report_json=tmp_path / "report.json",
         report_md=tmp_path / "report.md",
     )
@@ -235,6 +239,8 @@ def test_apply_new_listings_routes_distinct_ticker_collisions_to_coverage(tmp_pa
         listings_csv=listings,
         supplement_csv=supplements,
         coverage_expansion_csv=coverage,
+        listing_transitions_csv=tmp_path / "listing_transitions.csv",
+        drop_entries_csv=tmp_path / "drop_entries.csv",
         report_json=tmp_path / "report.json",
         report_md=tmp_path / "report.md",
     )
@@ -278,6 +284,8 @@ def test_apply_new_listings_accepts_new_us_etf_by_default(tmp_path):
         listings_csv=listings,
         supplement_csv=supplements,
         coverage_expansion_csv=coverage,
+        listing_transitions_csv=tmp_path / "listing_transitions.csv",
+        drop_entries_csv=tmp_path / "drop_entries.csv",
         report_json=tmp_path / "report.json",
         report_md=tmp_path / "report.md",
     )
@@ -323,6 +331,8 @@ def test_apply_new_listings_routes_same_security_new_venue_to_supplement(tmp_pat
         listings_csv=listings,
         supplement_csv=supplements,
         coverage_expansion_csv=coverage,
+        listing_transitions_csv=tmp_path / "listing_transitions.csv",
+        drop_entries_csv=tmp_path / "drop_entries.csv",
         report_json=tmp_path / "report.json",
         report_md=tmp_path / "report.md",
     )
@@ -371,6 +381,7 @@ def test_apply_new_listings_carries_metadata_across_exact_name_ticker_rename(tmp
         supplement_csv=supplements,
         coverage_expansion_csv=coverage,
         listing_transitions_csv=tmp_path / "missing-transitions.csv",
+        drop_entries_csv=tmp_path / "drop_entries.csv",
         report_json=tmp_path / "report.json",
         report_md=tmp_path / "report.md",
     )
@@ -433,6 +444,7 @@ def test_apply_new_listings_preserves_metadata_for_reviewed_same_isin_symbol_cha
         supplement_csv=supplements,
         coverage_expansion_csv=coverage,
         listing_transitions_csv=transitions,
+        drop_entries_csv=tmp_path / "drop_entries.csv",
         report_json=tmp_path / "report.json",
         report_md=tmp_path / "report.md",
     )
@@ -497,6 +509,7 @@ def test_apply_new_listings_preserves_metadata_for_btog_to_sgrx_rename(tmp_path)
         supplement_csv=supplements,
         coverage_expansion_csv=coverage,
         listing_transitions_csv=transitions,
+        drop_entries_csv=tmp_path / "drop_entries.csv",
         report_json=tmp_path / "report.json",
         report_md=tmp_path / "report.md",
     )
@@ -726,6 +739,7 @@ def test_apply_new_listings_preserves_identity_for_reviewed_venue_change(tmp_pat
         supplement_csv=supplements,
         coverage_expansion_csv=coverage,
         listing_transitions_csv=transitions,
+        drop_entries_csv=tmp_path / "drop_entries.csv",
         report_json=tmp_path / "report.json",
         report_md=tmp_path / "report.md",
     )
@@ -798,6 +812,7 @@ def test_apply_new_listings_does_not_trust_issuer_only_transition_for_isin(tmp_p
         supplement_csv=supplements,
         coverage_expansion_csv=coverage,
         listing_transitions_csv=transitions,
+        drop_entries_csv=tmp_path / "drop_entries.csv",
         report_json=tmp_path / "report.json",
         report_md=tmp_path / "report.md",
     )
@@ -830,6 +845,8 @@ def test_apply_new_listings_does_not_assume_us_domicile_for_foreign_share_wordin
         listings_csv=listings,
         supplement_csv=supplements,
         coverage_expansion_csv=coverage,
+        listing_transitions_csv=tmp_path / "listing_transitions.csv",
+        drop_entries_csv=tmp_path / "drop_entries.csv",
         report_json=tmp_path / "report.json",
         report_md=tmp_path / "report.md",
     )
@@ -863,6 +880,8 @@ def test_apply_new_listings_does_not_let_old_ticker_identity_bypass_current_tick
         listings_csv=listings,
         supplement_csv=supplements,
         coverage_expansion_csv=coverage,
+        listing_transitions_csv=tmp_path / "listing_transitions.csv",
+        drop_entries_csv=tmp_path / "drop_entries.csv",
         report_json=tmp_path / "report.json",
         report_md=tmp_path / "report.md",
     )
@@ -909,6 +928,8 @@ def test_apply_new_listings_requires_security_evidence_for_same_ticker_name_matc
         listings_csv=listings,
         supplement_csv=supplements,
         coverage_expansion_csv=coverage,
+        listing_transitions_csv=tmp_path / "listing_transitions.csv",
+        drop_entries_csv=tmp_path / "drop_entries.csv",
         report_json=tmp_path / "report.json",
         report_md=tmp_path / "report.md",
     )
@@ -937,6 +958,8 @@ def test_apply_new_listings_skips_keys_already_in_coverage(tmp_path):
         listings_csv=listings,
         supplement_csv=supplements,
         coverage_expansion_csv=coverage,
+        listing_transitions_csv=tmp_path / "listing_transitions.csv",
+        drop_entries_csv=tmp_path / "drop_entries.csv",
         report_json=tmp_path / "report.json",
         report_md=tmp_path / "report.md",
     )
@@ -977,6 +1000,7 @@ def test_apply_new_listings_skips_canonical_drop_for_nyse_mkt_source_row(tmp_pat
         supplement_csv=supplements,
         coverage_expansion_csv=coverage,
         drop_entries_csv=drops,
+        listing_transitions_csv=tmp_path / "listing_transitions.csv",
         report_json=tmp_path / "report.json",
         report_md=tmp_path / "report.md",
     )
@@ -1177,6 +1201,7 @@ def test_apply_new_listings_does_not_inherit_vanished_ticker_when_name_differs(t
         supplement_csv=supplements,
         coverage_expansion_csv=coverage,
         listing_transitions_csv=transitions,
+        drop_entries_csv=tmp_path / "drop_entries.csv",
         report_json=tmp_path / "report.json",
         report_md=tmp_path / "report.md",
     )
