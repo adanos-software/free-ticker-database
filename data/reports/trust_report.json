@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-22T15:19:24Z",
+    "generated_at": "2026-12-22T15:53:46Z",
     "source_files": {
       "listings_csv": "data/listings.csv",
       "instrument_scopes_csv": "data/instrument_scopes.csv",
@@ -26,30 +26,30 @@
   ],
   "universe": {
     "name": "instrument_scope=core",
-    "rows": 64455,
-    "joined_listings": 64455,
-    "scope_rows": 64455
+    "rows": 64461,
+    "joined_listings": 64461,
+    "scope_rows": 64461
   },
   "completeness": {
     "isin": {
-      "n": 64455,
-      "filled": 63648,
+      "n": 64461,
+      "filled": 63654,
       "missing": 807,
       "pct": 98.75,
       "fills_needed_for_99": 163,
       "pass": false
     },
     "country": {
-      "n": 64455,
-      "filled": 64414,
+      "n": 64461,
+      "filled": 64420,
       "missing": 41,
       "pct": 99.94,
       "fills_needed_for_99": 0,
       "pass": true
     },
     "taxonomy": {
-      "n": 64455,
-      "filled": 63812,
+      "n": 64461,
+      "filled": 63818,
       "missing": 643,
       "pct": 99.0,
       "fills_needed_for_99": 0,
@@ -96,12 +96,12 @@
     "official_isin_mismatch": 22,
     "official_name_mismatch": 13,
     "open_collision_groups": 21,
-    "quarantine_unresolved": 1229,
+    "quarantine_unresolved": 1238,
     "quarantine_proposed_clear": 290,
     "quarantine_kept": 534
   },
   "entry_quality_status": {
-    "pass": 60753,
+    "pass": 60759,
     "source_gap": 3654,
     "warn": 36,
     "notice": 12
@@ -134,8 +134,8 @@
       "name": "core_isin_coverage_99",
       "status": "fail",
       "details": {
-        "n": 64455,
-        "filled": 63648,
+        "n": 64461,
+        "filled": 63654,
         "missing": 807,
         "pct": 98.75,
         "fills_needed_for_99": 163,
@@ -146,8 +146,8 @@
       "name": "core_taxonomy_coverage_99",
       "status": "pass",
       "details": {
-        "n": 64455,
-        "filled": 63812,
+        "n": 64461,
+        "filled": 63818,
         "missing": 643,
         "pct": 99.0,
         "fills_needed_for_99": 0,
@@ -158,8 +158,8 @@
       "name": "core_country_coverage_99",
       "status": "pass",
       "details": {
-        "n": 64455,
-        "filled": 64414,
+        "n": 64461,
+        "filled": 64420,
         "missing": 41,
         "pct": 99.94,
         "fills_needed_for_99": 0,
@@ -190,7 +190,7 @@
       "status": "fail",
       "details": {
         "status": "blocked_wrong_denominator",
-        "collision_adjusted_recall_pct": 80.11,
+        "collision_adjusted_recall_pct": 80.16,
         "reason": "Official recall still uses all-tradable directories, not common-stock+ETF."
       }
     },

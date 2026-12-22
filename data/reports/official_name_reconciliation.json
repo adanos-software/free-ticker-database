@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-22T15:12:45Z",
+  "generated_at": "2026-12-22T15:53:01Z",
   "policy": "canonical names are changed only by active official evidence matching listing_key, asset_type and the current valid ISIN",
-  "reconciled_rows": 1944,
+  "reconciled_rows": 1945,
   "applied_rows": 0,
-  "proposed_rows": 1944,
+  "proposed_rows": 1945,
   "csv": "data/reports/official_name_reconciliation.csv",
   "rows": [
     {
@@ -22924,6 +22924,21 @@
       "reference_scope": "exchange_directory",
       "source_url": "https://www.londonstockexchange.com/live-markets/market-data-dashboard/price-explorer",
       "observation_id": "2ebd1f45232fbd222b04f303",
+      "evidence_status": "active_official_exact_listing_isin_name"
+    },
+    {
+      "listing_key": "LSE::X5SP",
+      "action": "proposed",
+      "ticker": "X5SP",
+      "exchange": "LSE",
+      "asset_type": "ETF",
+      "isin": "IE000UP2BIZ9",
+      "old_name": "Xtrackers S&P 500 UCITS ETF 4D",
+      "new_name": "XTRACKERS (IE) PLC X S&P 500 4D",
+      "source_key": "lse_price_explorer",
+      "reference_scope": "exchange_directory",
+      "source_url": "https://www.londonstockexchange.com/live-markets/market-data-dashboard/price-explorer",
+      "observation_id": "896f7c34b1e3d1de8eba740f",
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
