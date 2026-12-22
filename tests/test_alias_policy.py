@@ -320,3 +320,31 @@ def test_etf_public_company_shell_prefix_alias_is_dropped():
     assert clean_aliases(
         spyd, ["ssga spdr etfs europe i public limited company - spdr s&p us dividend aristocrats ucits etf"], set()
     )[1] == []
+
+def test_place_names_and_common_words_issue_1136_are_blocked():
+    blocked = [
+        ("china", "CPHI"),
+        ("india", "XID"),
+        ("taiwan", "TWN"),
+        ("israel", "ILCO"),
+        ("pacific", "PACB"),
+        ("nordic", "MR7"),
+        ("montana", "AIRJ"),
+        ("wisconsin", "WELPM"),
+        ("emerging", "EMRH"),
+        ("square", "ZTAX"),
+    ]
+    for alias, ticker in blocked:
+        decision = classify_alias_for_natural_language(alias=alias, alias_type="name", ticker=ticker)
+        assert decision.status == "reject", f"Expected {alias} to be rejected"
+        assert decision.reason == "common_word_alias"
+        assert should_drop_from_ticker_alias_column(alias=alias)
+
+    for full_name, ticker in [
+        ("China Pharma Holdings", "CPHI"),
+        ("Pacific Biosciences", "PACB"),
+        ("Montana Technologies", "AIRJ"),
+    ]:
+        decision = classify_alias_for_natural_language(alias=full_name, alias_type="name", ticker=ticker)
+        assert decision.status == "accept", f"Expected {full_name} to remain accepted"
+        assert decision.detection_policy == "safe_natural_language"
