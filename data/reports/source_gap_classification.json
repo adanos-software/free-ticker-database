@@ -1,11 +1,11 @@
 {
   "summary": {
-    "generated_at": "2026-12-22T10:37:41Z",
-    "rows": 8179,
+    "generated_at": "2026-12-22T11:29:10Z",
+    "rows": 8178,
     "field_totals": {
       "missing_etf_category": 130,
       "missing_isin_primary": 814,
-      "missing_sector_stock": 547,
+      "missing_sector_stock": 546,
       "official_reference_gap": 6688
     },
     "class_totals": {
@@ -25,7 +25,7 @@
       "official_identifier_not_exposed_source_gap": 126,
       "official_identifier_reference_unmatched_gap": 13,
       "official_identifier_source_gap": 1,
-      "official_industry_taxonomy_unavailable_gap": 390,
+      "official_industry_taxonomy_unavailable_gap": 389,
       "official_product_taxonomy_unavailable_gap": 79,
       "official_reference_symbol_collision_gap": 1289,
       "official_reference_unmatched_source_gap": 5399,
@@ -50,7 +50,7 @@
       "missing_sector_stock:adr_cdr_or_depositary_sector_gap": 6,
       "missing_sector_stock:exchange_industry_source_gap": 31,
       "missing_sector_stock:fundlike_stock_sector_gap": 30,
-      "missing_sector_stock:official_industry_taxonomy_unavailable_gap": 390,
+      "missing_sector_stock:official_industry_taxonomy_unavailable_gap": 389,
       "missing_sector_stock:otc_sector_source_gap": 83,
       "missing_sector_stock:shell_or_cpc_sector_gap": 7,
       "official_reference_gap:official_reference_symbol_collision_gap": 1289,
@@ -140,7 +140,7 @@
         },
         {
           "exchange": "NSE_IN",
-          "rows": 37
+          "rows": 36
         },
         {
           "exchange": "XSTU",
@@ -23070,23 +23070,6 @@
       "recommended_next_source": "Implemented official venue source layer; residual row needs a stronger official taxonomy/detail source.",
       "source_gate": "Keep stock_sector blank until an official taxonomy source exposes a canonical mappable industry value.",
       "source_gap_context": "listing_key=NSE_IN::SHREESIDHI;exchange=NSE_IN;ticker=SHREESIDHI;asset_type=Stock;field=missing_sector_stock;target_field=stock_sector",
-      "classification_context": "gap_class=official_industry_taxonomy_unavailable_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=stock_sector;gap_class=official_industry_taxonomy_unavailable_gap"
-    },
-    {
-      "field": "missing_sector_stock",
-      "target_field": "stock_sector",
-      "listing_key": "NSE_IN::SHUKRAMED",
-      "ticker": "SHUKRAMED",
-      "exchange": "NSE_IN",
-      "asset_type": "Stock",
-      "name": "Shukra Medtech Limited",
-      "gap_class": "official_industry_taxonomy_unavailable_gap",
-      "review_needed": "true",
-      "confidence_policy": "An implemented official venue source already covers the listing, but the residual row has no canonical stock-sector value exposed or safely mappable; keep blank until a stronger official taxonomy source appears.",
-      "recommended_next_source": "Implemented official venue source layer; residual row needs a stronger official taxonomy/detail source.",
-      "source_gate": "Keep stock_sector blank until an official taxonomy source exposes a canonical mappable industry value.",
-      "source_gap_context": "listing_key=NSE_IN::SHUKRAMED;exchange=NSE_IN;ticker=SHUKRAMED;asset_type=Stock;field=missing_sector_stock;target_field=stock_sector",
       "classification_context": "gap_class=official_industry_taxonomy_unavailable_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=stock_sector;gap_class=official_industry_taxonomy_unavailable_gap"
     },
