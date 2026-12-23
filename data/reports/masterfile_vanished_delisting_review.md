@@ -1,24 +1,24 @@
 # Masterfile Vanished Delisting Review
-- Generated at: `2026-12-09T21:15:05Z`
+- Generated at: `2026-12-23T13:37:42Z`
 - Policy: `feed_delisting_classifier_not_direct_deletion`
-- Vanished reference rows: `1321`
-- Rotation vanished rows: `25`
-- Backlog rows: `1296`
-- Still in database: `1311`
+- Vanished reference rows: `1361`
+- Rotation vanished rows: `53`
+- Backlog rows: `1308`
+- Still in database: `1207`
 - Applied drops: `0`
 
 ## Classifier counts
 
 | Action | Rows |
 |---|---:|
-| manual_nasdaq_delete_review_required | 2 |
-| manual_rename_vs_delisting_required | 1309 |
-| not_in_database | 10 |
+| manual_rename_vs_delisting_required | 1207 |
+| not_in_database | 154 |
 
 ## Rows still in the database
 
 | Exchange | Ticker | Source | Action | Origin |
 |---|---|---|---|---|
+| ADX | ADPORTS | adx_market_watch | manual_rename_vs_delisting_required | rotation |
 | ADX | BILDCO | adx_market_watch | manual_rename_vs_delisting_required | backlog |
 | ADX | EAND | adx_market_watch | manual_rename_vs_delisting_required | backlog |
 | AMS | AVTRI | euronext_equities | manual_rename_vs_delisting_required | backlog |
@@ -26,7 +26,6 @@
 | AMS | INPST | euronext_equities | manual_rename_vs_delisting_required | backlog |
 | AMS | LVO | euronext_etfs | manual_rename_vs_delisting_required | backlog |
 | AMS | ONSW | euronext_etfs | manual_rename_vs_delisting_required | backlog |
-| ASX | FRGG | asx_investment_products | manual_rename_vs_delisting_required | backlog |
 | B3 | APXM11 | b3_instruments_equities | manual_rename_vs_delisting_required | backlog |
 | B3 | ARND3 | b3_instruments_equities | manual_rename_vs_delisting_required | backlog |
 | B3 | AXIA15 | b3_instruments_equities | manual_rename_vs_delisting_required | backlog |
@@ -65,10 +64,13 @@
 | BATS | XVAP | nasdaq_trading_system_adds_deletes | manual_rename_vs_delisting_required | backlog |
 | BATS | XVNV | nasdaq_trading_system_adds_deletes | manual_rename_vs_delisting_required | backlog |
 | BATS | XVTS | nasdaq_trading_system_adds_deletes | manual_rename_vs_delisting_required | backlog |
+| BIST | BEYAZ | bist_kap_mkk_listed_securities | manual_rename_vs_delisting_required | rotation |
 | BK | DALQANRE | boursa_kuwait_stocks | manual_rename_vs_delisting_required | backlog |
 | BK | EQUIPMENT | boursa_kuwait_stocks | manual_rename_vs_delisting_required | backlog |
 | BK | KPPC | boursa_kuwait_stocks | manual_rename_vs_delisting_required | backlog |
 | BME | ECR | bme_listed_companies | manual_rename_vs_delisting_required | backlog |
+| BME | EZE | bme_security_prices_directory | manual_rename_vs_delisting_required | rotation |
+| BME | OHLA | bme_security_prices_directory | manual_rename_vs_delisting_required | rotation |
 | BME | RBT | bme_security_prices_directory | manual_rename_vs_delisting_required | backlog |
 | BME | RSS | bme_security_prices_directory | manual_rename_vs_delisting_required | backlog |
 | BME | TRG | bme_listed_companies | manual_rename_vs_delisting_required | backlog |
@@ -301,6 +303,7 @@
 | Borsa Italiana | MNL | euronext_equities | manual_rename_vs_delisting_required | backlog |
 | Borsa Italiana | PLC | euronext_equities | manual_rename_vs_delisting_required | backlog |
 | Borsa Italiana | RWY | euronext_equities | manual_rename_vs_delisting_required | backlog |
+| Borsa Italiana | VLT | euronext_equities | manual_rename_vs_delisting_required | rotation |
 | Bursa | 1368 | bursa_equity_isin | manual_rename_vs_delisting_required | backlog |
 | Bursa | 1503 | bursa_equity_isin | manual_rename_vs_delisting_required | backlog |
 | Bursa | 7130 | bursa_equity_isin | manual_rename_vs_delisting_required | backlog |
@@ -315,25 +318,17 @@
 | CSE_LK | CPRT.R0000 | cse_lk_all_security_code | manual_rename_vs_delisting_required | backlog |
 | CSE_LK | CPRT.R0000 | cse_lk_company_info_summary | manual_rename_vs_delisting_required | backlog |
 | Euronext | ALARF | euronext_equities | manual_rename_vs_delisting_required | backlog |
+| Euronext | ALBOU | euronext_equities | manual_rename_vs_delisting_required | rotation |
+| Euronext | ALLEX | euronext_equities | manual_rename_vs_delisting_required | rotation |
 | Euronext | ALLUX | euronext_equities | manual_rename_vs_delisting_required | backlog |
 | Euronext | ALNMR | euronext_equities | manual_rename_vs_delisting_required | backlog |
-| Euronext | AUEM | euronext_etfs | manual_rename_vs_delisting_required | backlog |
+| Euronext | ALQGC | euronext_equities | manual_rename_vs_delisting_required | rotation |
+| Euronext | ALVER | euronext_equities | manual_rename_vs_delisting_required | rotation |
 | Euronext | BTPS | euronext_etfs | manual_rename_vs_delisting_required | backlog |
-| Euronext | BYBU | euronext_etfs | manual_rename_vs_delisting_required | backlog |
-| Euronext | C50U | euronext_etfs | manual_rename_vs_delisting_required | backlog |
-| Euronext | C53D | euronext_etfs | manual_rename_vs_delisting_required | backlog |
-| Euronext | CC1U | euronext_etfs | manual_rename_vs_delisting_required | backlog |
-| Euronext | CI2U | euronext_etfs | manual_rename_vs_delisting_required | backlog |
-| Euronext | CSWC | euronext_etfs | manual_rename_vs_delisting_required | backlog |
-| Euronext | CW8U | euronext_etfs | manual_rename_vs_delisting_required | backlog |
 | Euronext | DSB | euronext_etfs | manual_rename_vs_delisting_required | backlog |
-| Euronext | FTSE | euronext_etfs | manual_rename_vs_delisting_required | backlog |
+| Euronext | FCMC | euronext_equities | manual_rename_vs_delisting_required | rotation |
 | Euronext | HAMO | euronext_etfs | manual_rename_vs_delisting_required | backlog |
-| Euronext | JPHC | euronext_etfs | manual_rename_vs_delisting_required | backlog |
-| Euronext | JPHG | euronext_etfs | manual_rename_vs_delisting_required | backlog |
-| Euronext | JPHU | euronext_etfs | manual_rename_vs_delisting_required | backlog |
 | Euronext | LHYFE | euronext_equities | manual_rename_vs_delisting_required | backlog |
-| Euronext | LUXU | euronext_etfs | manual_rename_vs_delisting_required | backlog |
 | Euronext | MLAIG | euronext_equities | manual_rename_vs_delisting_required | backlog |
 | Euronext | MLALV | euronext_equities | manual_rename_vs_delisting_required | backlog |
 | Euronext | MLIFC | euronext_equities | manual_rename_vs_delisting_required | backlog |
@@ -342,15 +337,13 @@
 | Euronext | PERR | euronext_equities | manual_rename_vs_delisting_required | backlog |
 | Euronext | SACI | euronext_equities | manual_rename_vs_delisting_required | backlog |
 | Euronext | SEQUA | euronext_equities | manual_rename_vs_delisting_required | backlog |
-| Euronext | TPHC | euronext_etfs | manual_rename_vs_delisting_required | backlog |
-| Euronext | TPHG | euronext_etfs | manual_rename_vs_delisting_required | backlog |
-| Euronext | TPHU | euronext_etfs | manual_rename_vs_delisting_required | backlog |
+| Euronext | VANTI | euronext_equities | manual_rename_vs_delisting_required | rotation |
 | FSX | 008 | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
-| FSX | 0EU | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | rotation |
+| FSX | 0EU | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | FSX | 0I10 | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | FSX | 0OH | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | FSX | 0PD0 | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
-| FSX | 0SZ | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | rotation |
+| FSX | 0SZ | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | FSX | 0TB | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | FSX | 0VU0 | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | FSX | 10D | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
@@ -376,13 +369,13 @@
 | FSX | 2RM | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | FSX | 2SE | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | FSX | 2TL | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
-| FSX | 2V8 | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | rotation |
+| FSX | 2V8 | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | FSX | 2XM0 | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | FSX | 2ZT1 | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | FSX | 377A | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | FSX | 37T | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | FSX | 3K4 | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
-| FSX | 3NO0 | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | rotation |
+| FSX | 3NO0 | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | FSX | 3ZM | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | FSX | 471A | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | FSX | 47H | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
@@ -403,7 +396,7 @@
 | FSX | 62U2 | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | FSX | 646 | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | FSX | 6590 | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
-| FSX | 66M | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | rotation |
+| FSX | 66M | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | FSX | 6BA | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | FSX | 6BC0 | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | FSX | 6CL | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
@@ -456,7 +449,7 @@
 | FSX | ANJ | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | FSX | ANJ0 | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | FSX | AOA | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
-| FSX | ATI | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | rotation |
+| FSX | ATI | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | FSX | AU4 | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | FSX | B3H | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | FSX | BBW0 | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
@@ -474,7 +467,7 @@
 | FSX | CRS1 | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | FSX | CS4 | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | FSX | CTM | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
-| FSX | CTNK | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | rotation |
+| FSX | CTNK | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | FSX | CUV | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | FSX | CYY | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | FSX | DC3A | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
@@ -500,10 +493,10 @@
 | FSX | GI0A | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | FSX | GPH | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | FSX | GSZ | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
-| FSX | GUO | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | rotation |
+| FSX | GUO | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | FSX | HHFA | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | FSX | HQE1 | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
-| FSX | HT5 | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | rotation |
+| FSX | HT5 | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | FSX | I5G | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | FSX | IFS | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | FSX | IJA2 | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
@@ -570,7 +563,7 @@
 | FSX | SCP | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | FSX | SS5 | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | FSX | SZ9 | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
-| FSX | T04 | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | rotation |
+| FSX | T04 | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | FSX | T3G | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | FSX | TE1 | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | FSX | TEV | deutsche_boerse_frankfurt_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
@@ -608,10 +601,11 @@
 | HKEX | 00362 | hkex_securities_list | manual_rename_vs_delisting_required | backlog |
 | HKEX | 00468 | hkex_securities_list | manual_rename_vs_delisting_required | backlog |
 | HKEX | 00509 | hkex_securities_list | manual_rename_vs_delisting_required | backlog |
+| HKEX | 00626 | hkex_securities_list | manual_rename_vs_delisting_required | rotation |
+| HKEX | 00708 | hkex_securities_list | manual_rename_vs_delisting_required | rotation |
 | HKEX | 00845 | hkex_securities_list | manual_rename_vs_delisting_required | backlog |
 | HKEX | 00924 | hkex_securities_list | manual_rename_vs_delisting_required | backlog |
 | HKEX | 01101 | hkex_securities_list | manual_rename_vs_delisting_required | backlog |
-| HKEX | 01164 | hkex_securities_list | manual_rename_vs_delisting_required | backlog |
 | HKEX | 01293 | hkex_securities_list | manual_rename_vs_delisting_required | backlog |
 | HKEX | 01570 | hkex_securities_list | manual_rename_vs_delisting_required | backlog |
 | HKEX | 01598 | hkex_securities_list | manual_rename_vs_delisting_required | backlog |
@@ -637,6 +631,7 @@
 | HKEX | 02943 | hkex_securities_list | manual_rename_vs_delisting_required | backlog |
 | HKEX | 02944 | hkex_securities_list | manual_rename_vs_delisting_required | backlog |
 | HKEX | 02945 | hkex_securities_list | manual_rename_vs_delisting_required | backlog |
+| HKEX | 02946 | hkex_securities_list | manual_rename_vs_delisting_required | rotation |
 | HKEX | 02948 | hkex_securities_list | manual_rename_vs_delisting_required | backlog |
 | HKEX | 02949 | hkex_securities_list | manual_rename_vs_delisting_required | backlog |
 | HKEX | 02950 | hkex_securities_list | manual_rename_vs_delisting_required | backlog |
@@ -644,22 +639,27 @@
 | HKEX | 02952 | hkex_securities_list | manual_rename_vs_delisting_required | backlog |
 | HKEX | 02953 | hkex_securities_list | manual_rename_vs_delisting_required | backlog |
 | HKEX | 02956 | hkex_securities_list | manual_rename_vs_delisting_required | backlog |
+| HKEX | 02959 | hkex_securities_list | manual_rename_vs_delisting_required | rotation |
 | HKEX | 02960 | hkex_securities_list | manual_rename_vs_delisting_required | backlog |
 | HKEX | 02962 | hkex_securities_list | manual_rename_vs_delisting_required | backlog |
+| HKEX | 02974 | hkex_securities_list | manual_rename_vs_delisting_required | rotation |
 | HKEX | 02981 | hkex_securities_list | manual_rename_vs_delisting_required | backlog |
 | HKEX | 02982 | hkex_securities_list | manual_rename_vs_delisting_required | backlog |
 | HKEX | 02984 | hkex_securities_list | manual_rename_vs_delisting_required | backlog |
 | HKEX | 02996 | hkex_securities_list | manual_rename_vs_delisting_required | backlog |
 | HKEX | 03011 | hkex_securities_list | manual_rename_vs_delisting_required | backlog |
-| HKEX | 03038 | hkex_securities_list | manual_rename_vs_delisting_required | backlog |
-| HKEX | 03427 | hkex_securities_list | manual_rename_vs_delisting_required | backlog |
 | HKEX | 04621 | hkex_securities_list | manual_rename_vs_delisting_required | backlog |
+| HKEX | 06611 | hkex_securities_list | manual_rename_vs_delisting_required | rotation |
 | HKEX | 06878 | hkex_securities_list | manual_rename_vs_delisting_required | backlog |
 | HKEX | 08039 | hkex_securities_list | manual_rename_vs_delisting_required | backlog |
+| HKEX | 08130 | hkex_securities_list | manual_rename_vs_delisting_required | rotation |
 | HKEX | 08146 | hkex_securities_list | manual_rename_vs_delisting_required | backlog |
+| HKEX | 08172 | hkex_securities_list | manual_rename_vs_delisting_required | rotation |
 | HKEX | 08475 | hkex_securities_list | manual_rename_vs_delisting_required | backlog |
 | HKEX | 08552 | hkex_securities_list | manual_rename_vs_delisting_required | backlog |
 | HKEX | 08556 | hkex_securities_list | manual_rename_vs_delisting_required | backlog |
+| HKEX | 08557 | hkex_securities_list | manual_rename_vs_delisting_required | rotation |
+| HKEX | 08561 | hkex_securities_list | manual_rename_vs_delisting_required | rotation |
 | HKEX | 08567 | hkex_securities_list | manual_rename_vs_delisting_required | backlog |
 | HKEX | 08582 | hkex_securities_list | manual_rename_vs_delisting_required | backlog |
 | HKEX | 08585 | hkex_securities_list | manual_rename_vs_delisting_required | backlog |
@@ -675,20 +675,17 @@
 | HKEX | 09777 | hkex_securities_list | manual_rename_vs_delisting_required | backlog |
 | HKEX | 09788 | hkex_securities_list | manual_rename_vs_delisting_required | backlog |
 | HKEX | 09799 | hkex_securities_list | manual_rename_vs_delisting_required | backlog |
-| HKEX | 09893 | hkex_securities_list | manual_rename_vs_delisting_required | backlog |
-| HKEX | 83038 | hkex_securities_list | manual_rename_vs_delisting_required | backlog |
-| HKEX | 83168 | hkex_securities_list | manual_rename_vs_delisting_required | backlog |
 | HKEX | 83483 | hkex_securities_list | manual_rename_vs_delisting_required | backlog |
 | HKEX | 83489 | hkex_securities_list | manual_rename_vs_delisting_required | backlog |
 | ICE_IS | SIMINN | nasdaq_nordic_iceland_shares | manual_rename_vs_delisting_required | backlog |
 | IDX | BWPT | idx_company_profiles | manual_rename_vs_delisting_required | backlog |
 | IDX | COWL | idx_company_profiles | manual_rename_vs_delisting_required | backlog |
 | IDX | DUCK | idx_company_profiles | manual_rename_vs_delisting_required | backlog |
+| IDX | EDGE | idx_company_profiles | manual_rename_vs_delisting_required | rotation |
 | IDX | ENVY | idx_company_profiles | manual_rename_vs_delisting_required | backlog |
 | IDX | LMAS | idx_company_profiles | manual_rename_vs_delisting_required | backlog |
 | IDX | MABA | idx_company_profiles | manual_rename_vs_delisting_required | backlog |
 | IDX | PLAS | idx_company_profiles | manual_rename_vs_delisting_required | backlog |
-| IDX | PYFA | idx_company_profiles | manual_rename_vs_delisting_required | backlog |
 | IDX | SBAT | idx_company_profiles | manual_rename_vs_delisting_required | backlog |
 | IDX | SKYB | idx_company_profiles | manual_rename_vs_delisting_required | backlog |
 | IDX | SRIL | idx_company_profiles | manual_rename_vs_delisting_required | backlog |
@@ -704,9 +701,11 @@
 | KOSDAQ | 269620 | krx_listed_companies | manual_rename_vs_delisting_required | backlog |
 | KOSDAQ | 471050 | krx_listed_companies | manual_rename_vs_delisting_required | backlog |
 | KOSDAQ | 472220 | krx_listed_companies | manual_rename_vs_delisting_required | backlog |
+| KRX | 0000Y0 | krx_etf_finder | manual_rename_vs_delisting_required | rotation |
 | KRX | 0040S0 | krx_etf_finder | manual_rename_vs_delisting_required | backlog |
 | KRX | 0117L0 | krx_etf_finder | manual_rename_vs_delisting_required | backlog |
 | KRX | 0122W0 | krx_etf_finder | manual_rename_vs_delisting_required | backlog |
+| KRX | 0123S0 | krx_etf_finder | manual_rename_vs_delisting_required | rotation |
 | KRX | 082640 | krx_listed_companies | manual_rename_vs_delisting_required | backlog |
 | KRX | 244660 | krx_etf_finder | manual_rename_vs_delisting_required | backlog |
 | KRX | 261920 | krx_etf_finder | manual_rename_vs_delisting_required | backlog |
@@ -716,6 +715,7 @@
 | KRX | 397420 | krx_etf_finder | manual_rename_vs_delisting_required | backlog |
 | KRX | 465620 | krx_etf_finder | manual_rename_vs_delisting_required | backlog |
 | KRX | 465780 | krx_etf_finder | manual_rename_vs_delisting_required | backlog |
+| KRX | 473290 | krx_etf_finder | manual_rename_vs_delisting_required | rotation |
 | KRX | 488980 | krx_etf_finder | manual_rename_vs_delisting_required | backlog |
 | KRX | 489010 | krx_etf_finder | manual_rename_vs_delisting_required | backlog |
 | LSE | 0A9B | lse_price_explorer | manual_rename_vs_delisting_required | backlog |
@@ -760,7 +760,7 @@
 | NASDAQ | FEED | nasdaq_listed | manual_rename_vs_delisting_required | backlog |
 | NASDAQ | FIBT | nasdaq_trading_system_adds_deletes | manual_rename_vs_delisting_required | backlog |
 | NASDAQ | FII | sec_company_tickers_exchange | manual_rename_vs_delisting_required | backlog |
-| NASDAQ | FTHM | nasdaq_listed | manual_nasdaq_delete_review_required | backlog |
+| NASDAQ | FTHM | nasdaq_listed | manual_rename_vs_delisting_required | backlog |
 | NASDAQ | GBC | nasdaq_trading_system_adds_deletes | manual_rename_vs_delisting_required | backlog |
 | NASDAQ | GCTK | nasdaq_listed | manual_rename_vs_delisting_required | backlog |
 | NASDAQ | IBOC | nasdaq_listed | manual_rename_vs_delisting_required | backlog |
@@ -768,10 +768,9 @@
 | NASDAQ | INM | nasdaq_listed | manual_rename_vs_delisting_required | backlog |
 | NASDAQ | INM | sec_company_tickers_exchange | manual_rename_vs_delisting_required | backlog |
 | NASDAQ | IPFX | sec_company_tickers_exchange | manual_rename_vs_delisting_required | backlog |
-| NASDAQ | JATT | nasdaq_listed | manual_rename_vs_delisting_required | rotation |
+| NASDAQ | JATT | nasdaq_listed | manual_rename_vs_delisting_required | backlog |
 | NASDAQ | KPTI | nasdaq_listed | manual_rename_vs_delisting_required | backlog |
 | NASDAQ | KSMH | nasdaq_trading_system_adds_deletes | manual_rename_vs_delisting_required | backlog |
-| NASDAQ | LAB | nasdaq_listed | manual_rename_vs_delisting_required | rotation |
 | NASDAQ | LNAI | nasdaq_listed | manual_rename_vs_delisting_required | backlog |
 | NASDAQ | LNAI | sec_company_tickers_exchange | manual_rename_vs_delisting_required | backlog |
 | NASDAQ | MAMK | nasdaq_listed | manual_rename_vs_delisting_required | backlog |
@@ -796,9 +795,6 @@
 | NASDAQ | SNYR | nasdaq_listed | manual_rename_vs_delisting_required | backlog |
 | NASDAQ | SOBR | nasdaq_listed | manual_rename_vs_delisting_required | backlog |
 | NASDAQ | ZTEK | sec_company_tickers_exchange | manual_rename_vs_delisting_required | backlog |
-| NEO | CSBG | cboe_canada_listing_directory | manual_rename_vs_delisting_required | backlog |
-| NEO | CSGE | cboe_canada_listing_directory | manual_rename_vs_delisting_required | backlog |
-| NEO | GBFC | cboe_canada_listing_directory | manual_rename_vs_delisting_required | backlog |
 | NEO | LML | cboe_canada_listing_directory | manual_rename_vs_delisting_required | backlog |
 | NEO | MAXQ | cboe_canada_listing_directory | manual_rename_vs_delisting_required | backlog |
 | NEO | RBCY | cboe_canada_listing_directory | manual_rename_vs_delisting_required | backlog |
@@ -829,14 +825,14 @@
 | NSE_IN | KOTARISUG | nse_india_securities_available | manual_rename_vs_delisting_required | backlog |
 | NSE_IN | LAL | nse_india_securities_available | manual_rename_vs_delisting_required | backlog |
 | NSE_IN | LASA | nse_india_securities_available | manual_rename_vs_delisting_required | backlog |
-| NSE_IN | MAHSCOOTER | nse_india_securities_available | manual_rename_vs_delisting_required | rotation |
+| NSE_IN | MAHSCOOTER | nse_india_securities_available | manual_rename_vs_delisting_required | backlog |
 | NSE_IN | MANAKSTEEL | nse_india_securities_available | manual_rename_vs_delisting_required | backlog |
 | NSE_IN | NAGAFERT | nse_india_securities_available | manual_rename_vs_delisting_required | backlog |
 | NSE_IN | NATCAPSUQ | nse_india_securities_available | manual_rename_vs_delisting_required | backlog |
 | NSE_IN | NOVARTIND | nse_india_securities_available | manual_rename_vs_delisting_required | backlog |
 | NSE_IN | PAR | nse_india_securities_available | manual_rename_vs_delisting_required | backlog |
 | NSE_IN | RAJVIR | nse_india_securities_available | manual_rename_vs_delisting_required | backlog |
-| NSE_IN | ROML | nse_india_securities_available | manual_rename_vs_delisting_required | rotation |
+| NSE_IN | ROML | nse_india_securities_available | manual_rename_vs_delisting_required | backlog |
 | NSE_IN | SBIBPB | nse_india_securities_available | manual_rename_vs_delisting_required | backlog |
 | NSE_IN | SBIETFCON | nse_india_securities_available | manual_rename_vs_delisting_required | backlog |
 | NSE_IN | SBIETFIT | nse_india_securities_available | manual_rename_vs_delisting_required | backlog |
@@ -900,14 +896,21 @@
 | NYSE ARCA | TXS | nasdaq_other_listed | manual_rename_vs_delisting_required | backlog |
 | NYSE ARCA | XQBT | nasdaq_trading_system_adds_deletes | manual_rename_vs_delisting_required | backlog |
 | NYSE ARCA | XWNG | nasdaq_trading_system_adds_deletes | manual_rename_vs_delisting_required | backlog |
-| NYSE MKT | MYND | nasdaq_other_listed | manual_nasdaq_delete_review_required | backlog |
+| NYSE MKT | MYND | nasdaq_other_listed | manual_rename_vs_delisting_required | backlog |
+| OSL | 2020 | euronext_equities | manual_rename_vs_delisting_required | rotation |
+| OSL | 5PGT | euronext_equities | manual_rename_vs_delisting_required | rotation |
 | OSL | AKBM | euronext_equities | manual_rename_vs_delisting_required | backlog |
+| OSL | AKVA | euronext_equities | manual_rename_vs_delisting_required | rotation |
 | OSL | ASA | euronext_equities | manual_rename_vs_delisting_required | backlog |
 | OSL | ASAS | euronext_equities | manual_rename_vs_delisting_required | backlog |
+| OSL | BRUT | euronext_equities | manual_rename_vs_delisting_required | rotation |
+| OSL | CADLR | euronext_equities | manual_rename_vs_delisting_required | rotation |
 | OSL | ELIMP | euronext_equities | manual_rename_vs_delisting_required | backlog |
 | OSL | ELMRA | euronext_equities | manual_rename_vs_delisting_required | backlog |
 | OSL | EXTX | euronext_equities | manual_rename_vs_delisting_required | backlog |
 | OSL | HYN | euronext_equities | manual_rename_vs_delisting_required | backlog |
+| OSL | HYPRO | euronext_equities | manual_rename_vs_delisting_required | rotation |
+| OSL | JACK | euronext_equities | manual_rename_vs_delisting_required | rotation |
 | OSL | NEXT | euronext_equities | manual_rename_vs_delisting_required | backlog |
 | OSL | NORSE | euronext_equities | manual_rename_vs_delisting_required | backlog |
 | OSL | PRYME | euronext_equities | manual_rename_vs_delisting_required | backlog |
@@ -963,38 +966,14 @@
 | SET | THRE | set_listed_companies | manual_rename_vs_delisting_required | backlog |
 | SET | THRE | set_stock_search | manual_rename_vs_delisting_required | backlog |
 | SGX | 42S | sgx_securities_prices | manual_rename_vs_delisting_required | backlog |
+| SGX | 5WA | sgx_securities_prices | manual_rename_vs_delisting_required | rotation |
 | SGX | BQF | sgx_securities_prices | manual_rename_vs_delisting_required | backlog |
 | SGX | LIW | sgx_securities_prices | manual_rename_vs_delisting_required | backlog |
 | SGX | SJJR | sgx_securities_prices | manual_rename_vs_delisting_required | backlog |
 | SGX | X5N | sgx_securities_prices | manual_rename_vs_delisting_required | backlog |
 | SGX | ZNIR | sgx_securities_prices | manual_rename_vs_delisting_required | backlog |
-| SIX | AASI | six_etf_products | manual_rename_vs_delisting_required | backlog |
-| SIX | C4DE | six_etf_products | manual_rename_vs_delisting_required | backlog |
-| SIX | C50U | six_etf_products | manual_rename_vs_delisting_required | backlog |
-| SIX | CC1E | six_etf_products | manual_rename_vs_delisting_required | backlog |
-| SIX | CD5E | six_etf_products | manual_rename_vs_delisting_required | backlog |
-| SIX | CI2E | six_etf_products | manual_rename_vs_delisting_required | backlog |
-| SIX | CNYGB | six_etf_products | manual_rename_vs_delisting_required | backlog |
-| SIX | CU2USD | six_etf_products | manual_rename_vs_delisting_required | backlog |
-| SIX | CW8E | six_etf_products | manual_rename_vs_delisting_required | backlog |
-| SIX | CWEE | six_etf_products | manual_rename_vs_delisting_required | backlog |
-| SIX | ESGEMU | six_etf_products | manual_rename_vs_delisting_required | backlog |
 | SIX | HAMO | six_etp_products | manual_rename_vs_delisting_required | backlog |
-| SIX | JPHU | six_etf_products | manual_rename_vs_delisting_required | backlog |
-| SIX | JPNC | six_etf_products | manual_rename_vs_delisting_required | backlog |
-| SIX | JPNY | six_etf_products | manual_rename_vs_delisting_required | backlog |
-| SIX | LYASI | six_etf_products | manual_rename_vs_delisting_required | backlog |
-| SIX | LYDAX | six_etf_products | manual_rename_vs_delisting_required | backlog |
-| SIX | LYINR | six_etf_products | manual_rename_vs_delisting_required | backlog |
-| SIX | LYLEM | six_etf_products | manual_rename_vs_delisting_required | backlog |
-| SIX | LYSMG | six_etf_products | manual_rename_vs_delisting_required | backlog |
-| SIX | LYSP5 | six_etf_products | manual_rename_vs_delisting_required | backlog |
-| SIX | LYWAT | six_etf_products | manual_rename_vs_delisting_required | backlog |
-| SIX | LYWLD | six_etf_products | manual_rename_vs_delisting_required | backlog |
 | SIX | PEDU | six_equity_issuers | manual_rename_vs_delisting_required | backlog |
-| SIX | PXJSRI | six_etf_products | manual_rename_vs_delisting_required | backlog |
-| SIX | TPXY | six_etf_products | manual_rename_vs_delisting_required | backlog |
-| SIX | UEDA | six_etf_products | manual_rename_vs_delisting_required | backlog |
 | SIX | WIHN | six_equity_issuers | manual_rename_vs_delisting_required | backlog |
 | SSE | 512390 | sse_etf_list | manual_rename_vs_delisting_required | backlog |
 | SSE | 560650 | sse_etf_list | manual_rename_vs_delisting_required | backlog |
@@ -1060,29 +1039,11 @@
 | TSX | BGAU | tmx_listed_issuers | manual_rename_vs_delisting_required | backlog |
 | TSX | CCOM.B | tmx_etf_screener | manual_rename_vs_delisting_required | backlog |
 | TSX | CLCH | tmx_listed_issuers | manual_rename_vs_delisting_required | backlog |
-| TSX | COPP | tmx_etf_screener | manual_rename_vs_delisting_required | backlog |
 | TSX | FBT.F | tmx_etf_screener | manual_rename_vs_delisting_required | backlog |
-| TSX | FLOT.B | tmx_etf_screener | manual_rename_vs_delisting_required | backlog |
-| TSX | FLOT.U | tmx_etf_screener | manual_rename_vs_delisting_required | backlog |
-| TSX | GIQG.B | tmx_etf_screener | manual_rename_vs_delisting_required | backlog |
-| TSX | HURA | tmx_etf_screener | manual_rename_vs_delisting_required | backlog |
-| TSX | MCYC | tmx_etf_screener | manual_rename_vs_delisting_required | backlog |
-| TSX | MDEF | tmx_etf_screener | manual_rename_vs_delisting_required | backlog |
-| TSX | MHDC | tmx_etf_screener | manual_rename_vs_delisting_required | backlog |
-| TSX | MHDU | tmx_etf_screener | manual_rename_vs_delisting_required | backlog |
-| TSX | NTGA | tmx_etf_screener | manual_rename_vs_delisting_required | backlog |
 | TSX | OLA | tmx_interlisted_companies | manual_rename_vs_delisting_required | backlog |
-| TSX | RBOT | tmx_etf_screener | manual_rename_vs_delisting_required | backlog |
 | TSX | RBOT.U | tmx_etf_screener | manual_rename_vs_delisting_required | backlog |
 | TSX | RFA | tmx_listed_issuers | manual_rename_vs_delisting_required | backlog |
-| TSX | RGQO | tmx_etf_screener | manual_rename_vs_delisting_required | backlog |
-| TSX | RQO | tmx_etf_screener | manual_rename_vs_delisting_required | backlog |
-| TSX | RUQO | tmx_etf_screener | manual_rename_vs_delisting_required | backlog |
-| TSX | RUQO.U | tmx_etf_screener | manual_rename_vs_delisting_required | backlog |
-| TSX | TBCF | tmx_etf_screener | manual_rename_vs_delisting_required | backlog |
-| TSX | TBUF.U | tmx_etf_screener | manual_rename_vs_delisting_required | backlog |
 | TSX | URC | tmx_interlisted_companies | manual_rename_vs_delisting_required | backlog |
-| TSX | VVO | tmx_etf_screener | manual_rename_vs_delisting_required | backlog |
 | TSXV | AB-H | tmx_listed_issuers | manual_rename_vs_delisting_required | backlog |
 | TSXV | ACL | tmx_listed_issuers | manual_rename_vs_delisting_required | backlog |
 | TSXV | AFCC-H | tmx_listed_issuers | manual_rename_vs_delisting_required | backlog |
@@ -1176,52 +1137,24 @@
 | XETRA | 26TP | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | XETRA | 2OY | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | XETRA | 333 | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
-| XETRA | 5HEE | deutsche_boerse_etfs_etps | manual_rename_vs_delisting_required | backlog |
-| XETRA | 5HEE | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
-| XETRA | 619A | deutsche_boerse_etfs_etps | manual_rename_vs_delisting_required | backlog |
-| XETRA | 619A | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | XETRA | 8OUU | deutsche_boerse_etfs_etps | manual_rename_vs_delisting_required | backlog |
 | XETRA | A1O | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | XETRA | A1OS | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | XETRA | A7A | deutsche_boerse_listed_companies | manual_rename_vs_delisting_required | backlog |
 | XETRA | A7A | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | XETRA | ACT | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
-| XETRA | AHYE | deutsche_boerse_etfs_etps | manual_rename_vs_delisting_required | backlog |
-| XETRA | AHYE | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | XETRA | AHYF | deutsche_boerse_etfs_etps | manual_rename_vs_delisting_required | backlog |
 | XETRA | AHYL | deutsche_boerse_etfs_etps | manual_rename_vs_delisting_required | backlog |
 | XETRA | AHYL | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
-| XETRA | AK8A | deutsche_boerse_etfs_etps | manual_rename_vs_delisting_required | backlog |
-| XETRA | AK8A | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | XETRA | AMI | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
-| XETRA | AVNB | deutsche_boerse_etfs_etps | manual_rename_vs_delisting_required | backlog |
-| XETRA | AVNB | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
-| XETRA | AVNC | deutsche_boerse_etfs_etps | manual_rename_vs_delisting_required | backlog |
-| XETRA | AVNC | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | XETRA | B72 | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
-| XETRA | BCFB | deutsche_boerse_etfs_etps | manual_rename_vs_delisting_required | backlog |
-| XETRA | BCFB | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | XETRA | BCFC | deutsche_boerse_etfs_etps | manual_rename_vs_delisting_required | backlog |
-| XETRA | BCFF | deutsche_boerse_etfs_etps | manual_rename_vs_delisting_required | backlog |
-| XETRA | BCFF | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
-| XETRA | BCFG | deutsche_boerse_etfs_etps | manual_rename_vs_delisting_required | backlog |
-| XETRA | BCFG | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
-| XETRA | BCIX | deutsche_boerse_etfs_etps | manual_rename_vs_delisting_required | backlog |
-| XETRA | BCIX | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | XETRA | CBK0 | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | XETRA | CECV | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | XETRA | CFZ | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
-| XETRA | CHSA | deutsche_boerse_etfs_etps | manual_rename_vs_delisting_required | backlog |
-| XETRA | CHSA | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
-| XETRA | CLWD | deutsche_boerse_etfs_etps | manual_rename_vs_delisting_required | backlog |
-| XETRA | CLWD | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
-| XETRA | CNAA | deutsche_boerse_etfs_etps | manual_rename_vs_delisting_required | backlog |
-| XETRA | CNAA | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | XETRA | CPX | deutsche_boerse_listed_companies | manual_rename_vs_delisting_required | backlog |
 | XETRA | CSTC | deutsche_boerse_etfs_etps | manual_rename_vs_delisting_required | backlog |
 | XETRA | CSTC | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
-| XETRA | DE5A | deutsche_boerse_etfs_etps | manual_rename_vs_delisting_required | backlog |
-| XETRA | DE5A | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | XETRA | DY6 | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | XETRA | E8X | deutsche_boerse_listed_companies | manual_rename_vs_delisting_required | backlog |
 | XETRA | ECK | deutsche_boerse_listed_companies | manual_rename_vs_delisting_required | backlog |
@@ -1229,43 +1162,17 @@
 | XETRA | EGRE | deutsche_boerse_etfs_etps | manual_rename_vs_delisting_required | backlog |
 | XETRA | ERWE | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | XETRA | FNNS | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
-| XETRA | FRNH | deutsche_boerse_etfs_etps | manual_rename_vs_delisting_required | backlog |
-| XETRA | FRNH | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | XETRA | GENY | deutsche_boerse_etfs_etps | manual_rename_vs_delisting_required | backlog |
-| XETRA | HDX1 | deutsche_boerse_etfs_etps | manual_rename_vs_delisting_required | backlog |
-| XETRA | HDX1 | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
-| XETRA | HDXM | deutsche_boerse_etfs_etps | manual_rename_vs_delisting_required | backlog |
-| XETRA | HDXM | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | XETRA | HHFA | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | XETRA | INW | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | XETRA | IS7 | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | XETRA | J4D | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | XETRA | J5A | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
-| XETRA | JARH | deutsche_boerse_etfs_etps | manual_rename_vs_delisting_required | backlog |
-| XETRA | JARH | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | XETRA | JC11 | deutsche_boerse_etfs_etps | manual_rename_vs_delisting_required | backlog |
-| XETRA | JPNE | deutsche_boerse_etfs_etps | manual_rename_vs_delisting_required | backlog |
-| XETRA | JPNE | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
-| XETRA | JPNH | deutsche_boerse_etfs_etps | manual_rename_vs_delisting_required | backlog |
-| XETRA | JPNH | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | XETRA | KA1 | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | XETRA | KCO | deutsche_boerse_listed_companies | manual_rename_vs_delisting_required | backlog |
-| XETRA | LMWE | deutsche_boerse_etfs_etps | manual_rename_vs_delisting_required | backlog |
-| XETRA | LMWE | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
-| XETRA | LSK7 | deutsche_boerse_etfs_etps | manual_rename_vs_delisting_required | backlog |
-| XETRA | LSK7 | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
-| XETRA | LYQS | deutsche_boerse_etfs_etps | manual_rename_vs_delisting_required | backlog |
-| XETRA | LYQS | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
-| XETRA | LYQY | deutsche_boerse_etfs_etps | manual_rename_vs_delisting_required | backlog |
-| XETRA | LYQY | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
-| XETRA | LYX8 | deutsche_boerse_etfs_etps | manual_rename_vs_delisting_required | backlog |
-| XETRA | LYX8 | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
-| XETRA | LYXF | deutsche_boerse_etfs_etps | manual_rename_vs_delisting_required | backlog |
-| XETRA | LYXF | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | XETRA | LYYD | deutsche_boerse_etfs_etps | manual_rename_vs_delisting_required | backlog |
 | XETRA | LYYD | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
-| XETRA | MIVU | deutsche_boerse_etfs_etps | manual_rename_vs_delisting_required | backlog |
-| XETRA | MIVU | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | XETRA | MPCK | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | XETRA | MWOR | deutsche_boerse_etfs_etps | manual_rename_vs_delisting_required | backlog |
 | XETRA | MWOR | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
@@ -1276,17 +1183,11 @@
 | XETRA | MWRD | deutsche_boerse_etfs_etps | manual_rename_vs_delisting_required | backlog |
 | XETRA | MWRD | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | XETRA | NUVA | deutsche_boerse_listed_companies | manual_rename_vs_delisting_required | backlog |
-| XETRA | OP8E | deutsche_boerse_etfs_etps | manual_rename_vs_delisting_required | backlog |
-| XETRA | OP8E | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | XETRA | PABY | deutsche_boerse_etfs_etps | manual_rename_vs_delisting_required | backlog |
 | XETRA | PABY | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | XETRA | PFSE | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | XETRA | PGH | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | XETRA | PGN | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
-| XETRA | PLAN | deutsche_boerse_etfs_etps | manual_rename_vs_delisting_required | backlog |
-| XETRA | PLAN | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
-| XETRA | PR1S | deutsche_boerse_etfs_etps | manual_rename_vs_delisting_required | backlog |
-| XETRA | PR1S | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | XETRA | PSAA | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | XETRA | PSAN | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | XETRA | QUED | deutsche_boerse_etfs_etps | manual_rename_vs_delisting_required | backlog |
@@ -1294,21 +1195,15 @@
 | XETRA | R35 | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | XETRA | RDAN | deutsche_boerse_etfs_etps | manual_rename_vs_delisting_required | backlog |
 | XETRA | RPL | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
-| XETRA | S4RF | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | rotation |
+| XETRA | S4RF | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | XETRA | SWN | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | XETRA | T5O | deutsche_boerse_listed_companies | manual_rename_vs_delisting_required | backlog |
 | XETRA | T9G | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | XETRA | TE1 | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | XETRA | UAL1 | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
-| XETRA | UCT2 | deutsche_boerse_etfs_etps | manual_rename_vs_delisting_required | backlog |
-| XETRA | UCT2 | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | XETRA | UMD | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | XETRA | VEZ | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | XETRA | WDL1 | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
-| XETRA | WDNR | deutsche_boerse_etfs_etps | manual_rename_vs_delisting_required | backlog |
-| XETRA | WDNR | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
-| XETRA | WEB2 | deutsche_boerse_etfs_etps | manual_rename_vs_delisting_required | backlog |
-| XETRA | WEB2 | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | XETRA | WEBJ | deutsche_boerse_etfs_etps | manual_rename_vs_delisting_required | backlog |
 | XETRA | WEBJ | deutsche_boerse_xetra_all_tradable_equities | manual_rename_vs_delisting_required | backlog |
 | XETRA | WEBK | deutsche_boerse_etfs_etps | manual_rename_vs_delisting_required | backlog |
@@ -1334,6 +1229,6 @@
 ## Notes
 
 - Vanished official-reference rows are classified; listings are not dropped from this report.
-- Rotation vanished rows: 25; still-in-database backlog carried: 1296.
-- Still in database: 1311; not in database: 10.
+- Rotation vanished rows: 53; still-in-database backlog carried: 1308.
+- Still in database: 1207; not in database: 154.
 - Applied drops from this classifier: 0.

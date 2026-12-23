@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-23T11:57:19Z",
+    "generated_at": "2026-12-23T13:43:09Z",
     "policy": "ISIN identity collisions are reported for review only. No ISIN, country, name, or scope change is authorized without official listing-keyed evidence.",
     "source_files": {
       "listings_csv": "data/listings.csv",
@@ -2678,6 +2678,53 @@
       "member_tickers": "FWQ | MGX | MTGRF",
       "recommended_next_source": "Official national numbering agency (ISIN registry) or issuer/exchange security master keyed to the exact listing_key.",
       "registered_country": "Australia",
+      "review_gate": "Do not change, blank, or reassign any ISIN, country, or name until official listing-keyed identifier evidence (national numbering agency / issuer / exchange security master) confirms which listing holds the ISIN.",
+      "review_queue": "manual_isin_identity_review",
+      "shared_tickers": ""
+    },
+    {
+      "_members": [
+        {
+          "asset_type": "Stock",
+          "country": "Bermuda",
+          "country_code": "BM",
+          "exchange": "FSX",
+          "listing_key": "FSX::0FF",
+          "name": "2020 Bulkers Ltd.",
+          "ticker": "0FF"
+        },
+        {
+          "asset_type": "Stock",
+          "country": "Bermuda",
+          "country_code": "BM",
+          "exchange": "OSL",
+          "listing_key": "OSL::AHTS",
+          "name": "AHTS GROUP",
+          "ticker": "AHTS"
+        },
+        {
+          "asset_type": "Stock",
+          "country": "Bermuda",
+          "country_code": "BM",
+          "exchange": "OTC",
+          "listing_key": "OTC::TTBKF",
+          "name": "2020 Bulkers Ltd",
+          "ticker": "TTBKF"
+        }
+      ],
+      "closure_status": "open_needs_official_identifier_evidence",
+      "cluster_count": "2",
+      "collision_signals": "name_clusters_disjoint;registered_country_known",
+      "decision_candidate": "isin_shared_by_distinct_issuers",
+      "isin": "BMG9156K1018",
+      "isin_valid": "true",
+      "listing_count": "3",
+      "listing_keys": "FSX::0FF|OSL::AHTS|OTC::TTBKF",
+      "member_exchanges": "FSX | OSL | OTC",
+      "member_names": "2020 Bulkers Ltd. | AHTS GROUP",
+      "member_tickers": "0FF | AHTS | TTBKF",
+      "recommended_next_source": "Official national numbering agency (ISIN registry) or issuer/exchange security master keyed to the exact listing_key.",
+      "registered_country": "Bermuda",
       "review_gate": "Do not change, blank, or reassign any ISIN, country, or name until official listing-keyed identifier evidence (national numbering agency / issuer / exchange security master) confirms which listing holds the ISIN.",
       "review_queue": "manual_isin_identity_review",
       "shared_tickers": ""
@@ -5364,18 +5411,18 @@
     "advisory_policy": {
       "direct_identifier_apply_allowed_rows": 0,
       "identity_change_authorized": false,
-      "review_required_groups": 115,
+      "review_required_groups": 116,
       "source_gate": "ISIN identity collision rows are advisory only; apply no ISIN, country, name, scope, merge, or dedupe change without listing-keyed official identifier evidence and reviewer approval."
     },
     "closed_groups": 93,
-    "collision_groups": 115,
+    "collision_groups": 116,
     "decision_candidate_totals": {
-      "isin_shared_by_distinct_issuers": 86,
+      "isin_shared_by_distinct_issuers": 87,
       "ticker_collision_isin_misassignment_suspected": 29
     },
     "direct_identifier_apply_allowed_rows": 0,
-    "generated_at": "2026-12-23T11:57:19Z",
-    "listings_involved": 339,
+    "generated_at": "2026-12-23T13:43:09Z",
+    "listings_involved": 342,
     "next_review_batches": [
       {
         "collision_groups": 26,
@@ -5425,6 +5472,11 @@
       {
         "collision_groups": 3,
         "decision_candidate": "isin_shared_by_distinct_issuers",
+        "registered_country": "Bermuda"
+      },
+      {
+        "collision_groups": 3,
+        "decision_candidate": "isin_shared_by_distinct_issuers",
         "registered_country": "Canada"
       },
       {
@@ -5446,11 +5498,6 @@
         "collision_groups": 2,
         "decision_candidate": "isin_shared_by_distinct_issuers",
         "registered_country": "Australia"
-      },
-      {
-        "collision_groups": 2,
-        "decision_candidate": "isin_shared_by_distinct_issuers",
-        "registered_country": "Bermuda"
       },
       {
         "collision_groups": 2,
@@ -5523,12 +5570,12 @@
         "registered_country": "Italy"
       }
     ],
-    "open_groups": 22,
+    "open_groups": 23,
     "policy": "An ISIN identifies exactly one issuer; an ISIN shared by distinct issuer names is a provable anomaly. This queue reports and gates the collisions and applies no ISIN, country, or name change without official listing-keyed evidence.",
     "registered_country_totals": {
       "Australia": 3,
       "Belgium": 1,
-      "Bermuda": 2,
+      "Bermuda": 3,
       "Canada": 5,
       "Cayman Islands": 5,
       "China": 3,
