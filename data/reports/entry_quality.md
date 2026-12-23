@@ -1,6 +1,6 @@
 # Entry Quality Report
 
-Generated at: `2026-12-23T14:27:35Z`
+Generated at: `2026-12-23T15:12:27Z`
 
 ## Status Counts
 
@@ -8,18 +8,18 @@ Generated at: `2026-12-23T14:27:35Z`
 |---|---:|
 | notice | 87 |
 | pass | 91,879 |
-| source_gap | 11,338 |
+| source_gap | 11,345 |
 | warn | 49 |
 
 ## Issue Counts
 
 | Issue | Rows |
 |---|---:|
-| official_reference_gap | 6,696 |
+| official_reference_gap | 6,697 |
 | venue_missing_official_source | 3,287 |
-| expected_missing_primary_isin | 969 |
+| expected_missing_primary_isin | 976 |
 | missing_stock_sector | 506 |
-| missing_etf_category | 154 |
+| missing_etf_category | 161 |
 | low_company_name_overlap | 88 |
 | official_isin_mismatch | 25 |
 | official_name_mismatch | 24 |
@@ -33,12 +33,12 @@ Generated at: `2026-12-23T14:27:35Z`
 | XSTU | 0 | 0 | 2,773 | 0 | 0 |
 | FSX | 7,609 | 0 | 534 | 0 | 0 |
 | BATS | 1,308 | 0 | 402 | 0 | 0 |
-| NASDAQ | 4,491 | 6 | 339 | 2 | 0 |
+| NASDAQ | 4,491 | 6 | 341 | 2 | 0 |
 | AMS | 579 | 0 | 288 | 0 | 0 |
 | BMV | 91 | 0 | 253 | 0 | 0 |
 | Munich | 0 | 0 | 223 | 0 | 0 |
+| NYSE ARCA | 2,606 | 2 | 202 | 1 | 0 |
 | XDUS | 0 | 0 | 199 | 0 | 0 |
-| NYSE ARCA | 2,606 | 2 | 197 | 1 | 0 |
 | BVB | 55 | 0 | 192 | 0 | 0 |
 | TSX | 2,402 | 0 | 178 | 1 | 0 |
 | ASX | 2,155 | 2 | 168 | 4 | 0 |
