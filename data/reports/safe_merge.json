@@ -6,64 +6,26 @@
     "large_evidenced_removal_override": false
   },
   "summary": {
-    "before_rows": 103327,
+    "before_rows": 103337,
     "after_rows": 103337,
     "overall_shrink_pct": 0.0,
-    "removed_rows": 2,
-    "evidenced_removed_rows": 2,
+    "removed_rows": 0,
+    "evidenced_removed_rows": 0,
     "unevidenced_removed_rows": 0,
     "critical_field_changes": 0,
     "unevidenced_critical_field_changes": 0,
     "before_duplicate_listing_keys": 0,
     "after_duplicate_listing_keys": 0,
     "generated_official_change_evidence_rows": 0,
-    "generated_reviewed_transition_evidence_rows": 2
+    "generated_reviewed_transition_evidence_rows": 0
   },
   "failures": [],
   "unevidenced_removed_listing_keys": [],
-  "evidenced_removed_listing_keys": [
-    "NASDAQ::SEPQ",
-    "NASDAQ::XPON"
-  ],
+  "evidenced_removed_listing_keys": [],
   "unevidenced_critical_field_changes": [],
   "critical_field_changes": [],
   "generated_official_change_evidence": [],
-  "generated_reviewed_transition_evidence": [
-    {
-      "listing_key": "NASDAQ::SEPQ",
-      "ticker": "SEPQ",
-      "exchange": "NASDAQ",
-      "event_type": "venue_changed",
-      "field_name": "exchange",
-      "old_value": "NASDAQ",
-      "new_value": "NYSE ARCA",
-      "before_row_sha256": "fce06df4a4a173cd1e71f8b5f97e599b6f44452fa8e5aaf56ce57fb4a28ddc7a",
-      "effective_at": "",
-      "observed_at": "2026-12-22T18:24:19Z",
-      "source_key": "nasdaq_other_listed",
-      "source_url": "https://www.nasdaqtrader.com/dynamic/symdir/otherlisted.txt",
-      "source_report": "data/review_overrides/listing_transitions.csv",
-      "observation_id": "8d3d3e93976c22152062ac5e",
-      "evidence_status": "reviewed"
-    },
-    {
-      "listing_key": "NASDAQ::XPON",
-      "ticker": "XPON",
-      "exchange": "NASDAQ",
-      "event_type": "symbol_changed",
-      "field_name": "ticker",
-      "old_value": "XPON",
-      "new_value": "ENGY",
-      "before_row_sha256": "59f69e780968516d8883e9651b81c14ebfbd233ed4e8db51e3dba55df8f9c28c",
-      "effective_at": "",
-      "observed_at": "2026-12-22T18:24:19Z",
-      "source_key": "nasdaq_listed",
-      "source_url": "https://www.nasdaqtrader.com/dynamic/symdir/nasdaqlisted.txt",
-      "source_report": "data/review_overrides/listing_transitions.csv",
-      "observation_id": "dc041af9c2cf02109062a740",
-      "evidence_status": "reviewed"
-    }
-  ],
+  "generated_reviewed_transition_evidence": [],
   "venue_findings": [
     {
       "exchange": "ADX",
@@ -112,7 +74,7 @@
     },
     {
       "exchange": "BATS",
-      "before_rows": 1709,
+      "before_rows": 1710,
       "after_rows": 1710,
       "shrink_pct": 0.0,
       "removed_rows": 0,
@@ -463,10 +425,10 @@
     },
     {
       "exchange": "NASDAQ",
-      "before_rows": 4832,
+      "before_rows": 4838,
       "after_rows": 4838,
       "shrink_pct": 0.0,
-      "removed_rows": 2,
+      "removed_rows": 0,
       "unevidenced_removed_rows": 0,
       "status": "pass"
     },
@@ -526,7 +488,7 @@
     },
     {
       "exchange": "NYSE ARCA",
-      "before_rows": 2803,
+      "before_rows": 2806,
       "after_rows": 2806,
       "shrink_pct": 0.0,
       "removed_rows": 0,
