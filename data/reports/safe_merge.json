@@ -12,7 +12,7 @@
     "removed_rows": 0,
     "evidenced_removed_rows": 0,
     "unevidenced_removed_rows": 0,
-    "critical_field_changes": 0,
+    "critical_field_changes": 10,
     "unevidenced_critical_field_changes": 0,
     "before_duplicate_listing_keys": 0,
     "after_duplicate_listing_keys": 0,
@@ -23,7 +23,68 @@
   "unevidenced_removed_listing_keys": [],
   "evidenced_removed_listing_keys": [],
   "unevidenced_critical_field_changes": [],
-  "critical_field_changes": [],
+  "critical_field_changes": [
+    {
+      "listing_key": "BSE_IN::CREST",
+      "field_name": "stock_sector",
+      "old_value": "Real Estate",
+      "new_value": "Financials"
+    },
+    {
+      "listing_key": "BSE_IN::ISHANCH",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
+      "new_value": "Materials"
+    },
+    {
+      "listing_key": "LSE::CNSL",
+      "field_name": "stock_sector",
+      "old_value": "Communication Services",
+      "new_value": "Health Care"
+    },
+    {
+      "listing_key": "NASDAQ::JCTC",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
+      "new_value": "Materials"
+    },
+    {
+      "listing_key": "NSE_IN::CREST",
+      "field_name": "stock_sector",
+      "old_value": "Real Estate",
+      "new_value": "Financials"
+    },
+    {
+      "listing_key": "NSE_IN::ISHANCH",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
+      "new_value": "Materials"
+    },
+    {
+      "listing_key": "TSXV::EBM",
+      "field_name": "stock_sector",
+      "old_value": "Financials",
+      "new_value": "Health Care"
+    },
+    {
+      "listing_key": "XETRA::N7T",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Materials"
+    },
+    {
+      "listing_key": "XETRA::PO0",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Industrials"
+    },
+    {
+      "listing_key": "XETRA::ZSV",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Materials"
+    }
+  ],
   "generated_official_change_evidence": [],
   "generated_reviewed_transition_evidence": [],
   "venue_findings": [
