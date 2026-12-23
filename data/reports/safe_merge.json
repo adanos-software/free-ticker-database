@@ -12,7 +12,7 @@
     "removed_rows": 0,
     "evidenced_removed_rows": 0,
     "unevidenced_removed_rows": 0,
-    "critical_field_changes": 9,
+    "critical_field_changes": 10,
     "unevidenced_critical_field_changes": 0,
     "before_duplicate_listing_keys": 0,
     "after_duplicate_listing_keys": 0,
@@ -25,9 +25,15 @@
   "unevidenced_critical_field_changes": [],
   "critical_field_changes": [
     {
-      "listing_key": "ASX::DTZ",
+      "listing_key": "BSE_IN::CREST",
       "field_name": "stock_sector",
-      "old_value": "Information Technology",
+      "old_value": "Real Estate",
+      "new_value": "Financials"
+    },
+    {
+      "listing_key": "BSE_IN::ISHANCH",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
       "new_value": "Materials"
     },
     {
