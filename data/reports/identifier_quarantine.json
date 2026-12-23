@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-23T15:09:46Z",
+  "generated_at": "2026-12-23T20:39:44Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
   "conflict_count": 2191,
-  "decision_rows": 7340,
+  "decision_rows": 7341,
   "action_counts": {
-    "kept_listing_keyed_identifier": 1322,
+    "kept_listing_keyed_identifier": 1326,
     "proposed_clear_conflicting_identifier": 1073,
-    "quarantined_unresolved_identifier": 4945
+    "quarantined_unresolved_identifier": 4942
   },
   "cleared_rows": 0,
   "proposed_clear_rows": 1073,
-  "quarantined_rows": 4945,
-  "retained_rows": 1322,
+  "quarantined_rows": 4942,
+  "retained_rows": 1326,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
     {
@@ -76572,6 +76572,71 @@
       "retained_isin": "US3030751057"
     },
     {
+      "conflict_id": "188b7d664fe46726c128",
+      "isin": "US30609A1097",
+      "listing_key": "FSX::ONK",
+      "ticker": "ONK",
+      "exchange": "FSX",
+      "name": "ONEOK Inc",
+      "asset_type": "Stock",
+      "action": "kept_listing_keyed_identifier",
+      "reason": "One coherent identity family has decisive listing-keyed evidence.",
+      "evidence_status": "official_exact_listing_match",
+      "retained_isin": "US30609A1097"
+    },
+    {
+      "conflict_id": "188b7d664fe46726c128",
+      "isin": "US30609A1097",
+      "listing_key": "LSE::0KCI",
+      "ticker": "0KCI",
+      "exchange": "LSE",
+      "name": "ONEOK Inc.",
+      "asset_type": "Stock",
+      "action": "kept_listing_keyed_identifier",
+      "reason": "One coherent identity family has decisive listing-keyed evidence.",
+      "evidence_status": "official_exact_listing_match",
+      "retained_isin": "US30609A1097"
+    },
+    {
+      "conflict_id": "188b7d664fe46726c128",
+      "isin": "US30609A1097",
+      "listing_key": "NYSE::OKE",
+      "ticker": "OKE",
+      "exchange": "NYSE",
+      "name": "ONEOK Inc",
+      "asset_type": "Stock",
+      "action": "kept_listing_keyed_identifier",
+      "reason": "One coherent identity family has decisive listing-keyed evidence.",
+      "evidence_status": "official_exact_listing_match",
+      "retained_isin": "US30609A1097"
+    },
+    {
+      "conflict_id": "188b7d664fe46726c128",
+      "isin": "US30609A1097",
+      "listing_key": "XETRA::ONK",
+      "ticker": "ONK",
+      "exchange": "XETRA",
+      "name": "ONEOK, Inc.",
+      "asset_type": "Stock",
+      "action": "kept_listing_keyed_identifier",
+      "reason": "One coherent identity family has decisive listing-keyed evidence.",
+      "evidence_status": "official_exact_listing_match",
+      "retained_isin": "US30609A1097"
+    },
+    {
+      "conflict_id": "188b7d664fe46726c128",
+      "isin": "US30609A1097",
+      "listing_key": "XSTU::ONK",
+      "ticker": "ONK",
+      "exchange": "XSTU",
+      "name": "ONEOK (ONK.SG)",
+      "asset_type": "Stock",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "The conflicting family lacks a full identity name, so destructive action is not justified.",
+      "evidence_status": "official_exact_listing_match",
+      "retained_isin": "US30609A1097"
+    },
+    {
       "conflict_id": "4925108e45ee60a7ef9f",
       "isin": "US31188V1008",
       "listing_key": "FSX::2Y7",
@@ -85943,58 +86008,6 @@
       "reason": "One coherent identity family has decisive listing-keyed evidence.",
       "evidence_status": "official_exact_listing_match",
       "retained_isin": "US68236H2040"
-    },
-    {
-      "conflict_id": "e4127f8121c64e0fb4b4",
-      "isin": "US6826801036",
-      "listing_key": "FSX::ONK",
-      "ticker": "ONK",
-      "exchange": "FSX",
-      "name": "ONEOK Inc",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "US6826801036"
-    },
-    {
-      "conflict_id": "e4127f8121c64e0fb4b4",
-      "isin": "US6826801036",
-      "listing_key": "NYSE::OKE",
-      "ticker": "OKE",
-      "exchange": "NYSE",
-      "name": "ONEOK Inc",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "US6826801036"
-    },
-    {
-      "conflict_id": "e4127f8121c64e0fb4b4",
-      "isin": "US6826801036",
-      "listing_key": "XETRA::ONK",
-      "ticker": "ONK",
-      "exchange": "XETRA",
-      "name": "ONEOK, Inc.",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "US6826801036"
-    },
-    {
-      "conflict_id": "e4127f8121c64e0fb4b4",
-      "isin": "US6826801036",
-      "listing_key": "XSTU::ONK",
-      "ticker": "ONK",
-      "exchange": "XSTU",
-      "name": "ONEOK (ONK.SG)",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "US6826801036"
     },
     {
       "conflict_id": "b40369273279d68630ba",
