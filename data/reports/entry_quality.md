@@ -1,24 +1,24 @@
 # Entry Quality Report
 
-Generated at: `2026-12-23T13:04:14Z`
+Generated at: `2026-12-23T13:44:21Z`
 
 ## Status Counts
 
 | Status | Rows |
 |---|---:|
 | notice | 87 |
-| pass | 91,883 |
-| source_gap | 11,318 |
+| pass | 91,878 |
+| source_gap | 11,339 |
 | warn | 49 |
 
 ## Issue Counts
 
 | Issue | Rows |
 |---|---:|
-| official_reference_gap | 6,680 |
+| official_reference_gap | 6,696 |
 | venue_missing_official_source | 3,287 |
 | expected_missing_primary_isin | 969 |
-| missing_stock_sector | 496 |
+| missing_stock_sector | 507 |
 | missing_etf_category | 154 |
 | low_company_name_overlap | 88 |
 | official_isin_mismatch | 25 |
@@ -42,11 +42,11 @@ Generated at: `2026-12-23T13:04:14Z`
 | BVB | 55 | 0 | 192 | 0 | 0 |
 | TSX | 2,402 | 0 | 178 | 1 | 0 |
 | ASX | 2,155 | 2 | 168 | 4 | 0 |
-| XETRA | 5,549 | 0 | 159 | 1 | 0 |
+| XETRA | 5,550 | 0 | 159 | 1 | 0 |
 | LSE | 7,982 | 0 | 150 | 3 | 0 |
+| Euronext | 1,777 | 0 | 139 | 1 | 0 |
 | TSXV | 1,284 | 0 | 134 | 4 | 0 |
-| Euronext | 1,783 | 0 | 133 | 1 | 0 |
-| HKEX | 3,083 | 68 | 130 | 2 | 0 |
+| HKEX | 3,088 | 68 | 133 | 2 | 0 |
 | NYSE | 1,914 | 0 | 105 | 0 | 0 |
 | TASE | 711 | 0 | 90 | 0 | 0 |
 
