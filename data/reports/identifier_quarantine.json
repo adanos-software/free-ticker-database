@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-23T11:56:35Z",
+  "generated_at": "2026-12-23T13:39:10Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
-  "conflict_count": 2189,
-  "decision_rows": 7334,
+  "conflict_count": 2191,
+  "decision_rows": 7340,
   "action_counts": {
     "kept_listing_keyed_identifier": 1322,
-    "proposed_clear_conflicting_identifier": 1072,
-    "quarantined_unresolved_identifier": 4940
+    "proposed_clear_conflicting_identifier": 1073,
+    "quarantined_unresolved_identifier": 4945
   },
   "cleared_rows": 0,
-  "proposed_clear_rows": 1072,
-  "quarantined_rows": 4940,
+  "proposed_clear_rows": 1073,
+  "quarantined_rows": 4945,
   "retained_rows": 1322,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
@@ -4329,6 +4329,58 @@
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
       "evidence_status": "conflicting_official_exact_matches",
       "retained_isin": "BMG8667Z1023"
+    },
+    {
+      "conflict_id": "8569f5c80a391abe5bf7",
+      "isin": "BMG9156K1018",
+      "listing_key": "FSX::0FF",
+      "ticker": "0FF",
+      "exchange": "FSX",
+      "name": "2020 Bulkers Ltd.",
+      "asset_type": "Stock",
+      "action": "proposed_clear_conflicting_identifier",
+      "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
+      "evidence_status": "official_exact_listing_match",
+      "retained_isin": "BMG9156K1018"
+    },
+    {
+      "conflict_id": "8569f5c80a391abe5bf7",
+      "isin": "BMG9156K1018",
+      "listing_key": "OSL::2020",
+      "ticker": "2020",
+      "exchange": "OSL",
+      "name": "2020 BULKERS",
+      "asset_type": "Stock",
+      "action": "proposed_clear_conflicting_identifier",
+      "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
+      "evidence_status": "official_exact_listing_match",
+      "retained_isin": "BMG9156K1018"
+    },
+    {
+      "conflict_id": "8569f5c80a391abe5bf7",
+      "isin": "BMG9156K1018",
+      "listing_key": "OSL::AHTS",
+      "ticker": "AHTS",
+      "exchange": "OSL",
+      "name": "AHTS GROUP",
+      "asset_type": "Stock",
+      "action": "kept_listing_keyed_identifier",
+      "reason": "One coherent identity family has decisive listing-keyed evidence.",
+      "evidence_status": "official_exact_listing_match",
+      "retained_isin": "BMG9156K1018"
+    },
+    {
+      "conflict_id": "8569f5c80a391abe5bf7",
+      "isin": "BMG9156K1018",
+      "listing_key": "OTC::TTBKF",
+      "ticker": "TTBKF",
+      "exchange": "OTC",
+      "name": "2020 Bulkers Ltd",
+      "asset_type": "Stock",
+      "action": "proposed_clear_conflicting_identifier",
+      "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
+      "evidence_status": "official_exact_listing_match",
+      "retained_isin": "BMG9156K1018"
     },
     {
       "conflict_id": "da156151b09152ba95c8",
@@ -27166,9 +27218,9 @@
       "exchange": "HKEX",
       "name": "EVERG VEHICLE",
       "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "no_decisive_listing_keyed_evidence",
       "retained_isin": "HK0000264595"
     },
     {
@@ -27179,9 +27231,9 @@
       "exchange": "OTC",
       "name": "China Evergrande New Energy Vehicle Group Limited",
       "asset_type": "Stock",
-      "action": "proposed_clear_conflicting_identifier",
-      "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
-      "evidence_status": "official_exact_listing_match",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "no_decisive_listing_keyed_evidence",
       "retained_isin": "HK0000264595"
     },
     {
@@ -27192,9 +27244,9 @@
       "exchange": "XSTU",
       "name": "China Evergrande New Energy Vehicle Group Ltd",
       "asset_type": "Stock",
-      "action": "proposed_clear_conflicting_identifier",
-      "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
-      "evidence_status": "official_exact_listing_match",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "no_decisive_listing_keyed_evidence",
       "retained_isin": "HK0000264595"
     },
     {
@@ -66755,6 +66807,32 @@
       "reason": "One coherent identity family has decisive listing-keyed evidence.",
       "evidence_status": "official_exact_listing_match",
       "retained_isin": "SGXE96528042"
+    },
+    {
+      "conflict_id": "8dc448180390b505212a",
+      "isin": "SGXN44076614",
+      "listing_key": "SGX::PWPR",
+      "ticker": "PWPR",
+      "exchange": "SGX",
+      "name": "Koh EcoR",
+      "asset_type": "Stock",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "SGXN44076614"
+    },
+    {
+      "conflict_id": "8dc448180390b505212a",
+      "isin": "SGXN44076614",
+      "listing_key": "SGX::Q96R",
+      "ticker": "Q96R",
+      "exchange": "SGX",
+      "name": "Koh EcoR1",
+      "asset_type": "Stock",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "SGXN44076614"
     },
     {
       "conflict_id": "e1703a6a8f9bf0262f4b",

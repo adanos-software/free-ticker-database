@@ -1,15 +1,15 @@
 {
   "global": {
-    "official_symbols": 101148,
-    "matched": 75108,
-    "collisions": 9376,
+    "official_symbols": 101149,
+    "matched": 75106,
+    "collisions": 9379,
     "missing": 16664
   },
   "exchanges": [
     {
       "exchange": "ADX",
-      "official_symbols": 128,
-      "matched": 97,
+      "official_symbols": 127,
+      "matched": 96,
       "collisions": 31,
       "missing": 0,
       "collision_examples": [
@@ -511,9 +511,9 @@
     {
       "exchange": "BK",
       "official_symbols": 140,
-      "matched": 112,
+      "matched": 113,
       "collisions": 27,
-      "missing": 1,
+      "missing": 0,
       "collision_examples": [
         {
           "ticker": "ABK",
@@ -609,18 +609,12 @@
           ]
         }
       ],
-      "missing_examples": [
-        {
-          "ticker": "PCEM",
-          "name": "Kuwait Portland Cement",
-          "exchange": "BK"
-        }
-      ]
+      "missing_examples": []
     },
     {
       "exchange": "BME",
-      "official_symbols": 267,
-      "matched": 242,
+      "official_symbols": 265,
+      "matched": 240,
       "collisions": 0,
       "missing": 25,
       "collision_examples": [],
@@ -661,18 +655,18 @@
           "exchange": "BME"
         },
         {
+          "ticker": "S0084",
+          "name": "ALAVA INVERSIONES",
+          "exchange": "BME"
+        },
+        {
+          "ticker": "S0127",
+          "name": "ALLOCATION",
+          "exchange": "BME"
+        },
+        {
           "ticker": "S0203",
           "name": "1948 INVERSIONS",
-          "exchange": "BME"
-        },
-        {
-          "ticker": "S0245",
-          "name": "ADAIA INVERSIONES",
-          "exchange": "BME"
-        },
-        {
-          "ticker": "S0568",
-          "name": "AF CRECIMIENTO I",
           "exchange": "BME"
         }
       ]
@@ -936,10 +930,10 @@
     },
     {
       "exchange": "Borsa Italiana",
-      "official_symbols": 2976,
-      "matched": 2137,
-      "collisions": 638,
-      "missing": 201,
+      "official_symbols": 2968,
+      "matched": 2136,
+      "collisions": 637,
+      "missing": 195,
       "collision_examples": [
         {
           "ticker": "1PAS",
@@ -1082,8 +1076,8 @@
     },
     {
       "exchange": "CSE_LK",
-      "official_symbols": 326,
-      "matched": 323,
+      "official_symbols": 327,
+      "matched": 324,
       "collisions": 0,
       "missing": 3,
       "collision_examples": [],
@@ -1308,10 +1302,10 @@
     },
     {
       "exchange": "Euronext",
-      "official_symbols": 2020,
-      "matched": 1722,
+      "official_symbols": 2013,
+      "matched": 1716,
       "collisions": 141,
-      "missing": 157,
+      "missing": 156,
       "collision_examples": [
         {
           "ticker": "3EUL",
@@ -1594,8 +1588,8 @@
     },
     {
       "exchange": "HKEX",
-      "official_symbols": 3244,
-      "matched": 3176,
+      "official_symbols": 3252,
+      "matched": 3184,
       "collisions": 67,
       "missing": 1,
       "collision_examples": [
@@ -1801,10 +1795,10 @@
     },
     {
       "exchange": "IDX",
-      "official_symbols": 942,
+      "official_symbols": 944,
       "matched": 743,
       "collisions": 183,
-      "missing": 16,
+      "missing": 18,
       "collision_examples": [
         {
           "ticker": "ABBA",
@@ -1895,6 +1889,11 @@
       ],
       "missing_examples": [
         {
+          "ticker": "ANDA",
+          "name": "PT Andalan Artha Primanusa Tbk",
+          "exchange": "IDX"
+        },
+        {
           "ticker": "AREA",
           "name": "PT Dunia Virtual Online Tbk",
           "exchange": "IDX"
@@ -1907,6 +1906,11 @@
         {
           "ticker": "BTEL",
           "name": "Bakrie Telecom Tbk",
+          "exchange": "IDX"
+        },
+        {
+          "ticker": "BUAT",
+          "name": "PT Bumi Atsiri Prima Tbk",
           "exchange": "IDX"
         },
         {
@@ -1932,16 +1936,6 @@
         {
           "ticker": "JECX",
           "name": "PT Nitrasanata Dharma Tbk",
-          "exchange": "IDX"
-        },
-        {
-          "ticker": "JELI",
-          "name": "PT Niramas Utama Tbk",
-          "exchange": "IDX"
-        },
-        {
-          "ticker": "KBRI",
-          "name": "Kertas Basuki Rachmat Indonesia Tbk",
           "exchange": "IDX"
         }
       ]
@@ -2103,10 +2097,10 @@
     },
     {
       "exchange": "KRX",
-      "official_symbols": 2135,
-      "matched": 2085,
+      "official_symbols": 2144,
+      "matched": 2086,
       "collisions": 13,
-      "missing": 37,
+      "missing": 45,
       "collision_examples": [
         {
           "ticker": "000850",
@@ -2488,8 +2482,8 @@
       "exchange": "NASDAQ",
       "official_symbols": 5600,
       "matched": 4661,
-      "collisions": 37,
-      "missing": 902,
+      "collisions": 38,
+      "missing": 901,
       "collision_examples": [
         {
           "ticker": "BID",
@@ -2638,9 +2632,9 @@
     },
     {
       "exchange": "NEO",
-      "official_symbols": 442,
+      "official_symbols": 444,
       "matched": 331,
-      "collisions": 31,
+      "collisions": 33,
       "missing": 80,
       "collision_examples": [
         {
@@ -2664,6 +2658,19 @@
           "target_exchange": "NEO",
           "existing_exchanges": [
             "NASDAQ"
+          ]
+        },
+        {
+          "ticker": "ADV",
+          "name": "ANALOG DEVICES (ADI) BMO CDR (CAD HEDGED)",
+          "target_exchange": "NEO",
+          "existing_exchanges": [
+            "ASX",
+            "FSX",
+            "NASDAQ",
+            "WSE",
+            "XETRA",
+            "XSTU"
           ]
         },
         {
@@ -2727,14 +2734,6 @@
           "existing_exchanges": [
             "XETRA",
             "XHAN"
-          ]
-        },
-        {
-          "ticker": "DTEL",
-          "name": "DEUTSCHE TELEKOM CDR (CAD HEDGED)",
-          "target_exchange": "NEO",
-          "existing_exchanges": [
-            "PSE"
           ]
         }
       ],
@@ -3454,8 +3453,8 @@
     },
     {
       "exchange": "OSL",
-      "official_symbols": 294,
-      "matched": 285,
+      "official_symbols": 288,
+      "matched": 279,
       "collisions": 8,
       "missing": 1,
       "collision_examples": [
@@ -4176,9 +4175,9 @@
     },
     {
       "exchange": "SGX",
-      "official_symbols": 769,
-      "matched": 689,
-      "collisions": 80,
+      "official_symbols": 772,
+      "matched": 691,
+      "collisions": 81,
       "missing": 0,
       "collision_examples": [
         {
@@ -5119,9 +5118,9 @@
     {
       "exchange": "XETRA",
       "official_symbols": 5589,
-      "matched": 5464,
+      "matched": 5465,
       "collisions": 122,
-      "missing": 3,
+      "missing": 2,
       "collision_examples": [
         {
           "ticker": "0GZK",
@@ -5214,11 +5213,6 @@
         {
           "ticker": "M5S",
           "name": "H2 CORE AG INH O.N.",
-          "exchange": "XETRA"
-        },
-        {
-          "ticker": "NXTC",
-          "name": "NXTASSETS ETP OPEN END",
           "exchange": "XETRA"
         },
         {
