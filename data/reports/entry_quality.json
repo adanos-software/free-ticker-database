@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-24T16:19:09Z",
+    "generated_at": "2026-12-24T17:23:37Z",
     "rows": 103360,
     "csv_out": "data/reports/entry_quality.csv",
     "source_files": {
@@ -15,9 +15,9 @@
   "summary": {
     "status_counts": {
       "notice": 87,
-      "pass": 92006,
+      "pass": 92005,
       "source_gap": 11215,
-      "warn": 52
+      "warn": 53
     },
     "evidence_level_counts": {
       "identifier_enriched": 4495,
@@ -28,7 +28,7 @@
     "severity_counts": {
       "high": 28,
       "low": 88,
-      "medium": 26,
+      "medium": 27,
       "source_gap": 11495
     },
     "issue_counts": {
@@ -39,7 +39,7 @@
       "low_company_name_overlap": 88,
       "missing_etf_category": 37,
       "official_isin_mismatch": 27,
-      "official_name_mismatch": 26,
+      "official_name_mismatch": 27,
       "country_isin_mismatch": 1
     },
     "top_flagged_exchanges": [
@@ -96,9 +96,9 @@
       },
       {
         "exchange": "TSX",
-        "pass": 2407,
+        "pass": 2406,
         "source_gap": 173,
-        "warn": 1
+        "warn": 2
       },
       {
         "exchange": "ASX",
