@@ -1,11 +1,11 @@
 {
   "summary": {
-    "generated_at": "2026-12-24T11:52:06Z",
-    "rows": 8235,
+    "generated_at": "2026-12-24T12:47:27Z",
+    "rows": 8232,
     "field_totals": {
       "missing_etf_category": 31,
       "missing_isin_primary": 974,
-      "missing_sector_stock": 533,
+      "missing_sector_stock": 530,
       "official_reference_gap": 6697
     },
     "class_totals": {
@@ -18,17 +18,17 @@
       "exchange_industry_source_gap": 29,
       "fixed_income_etf_category_gap": 2,
       "fund_or_trust_identifier_gap": 671,
-      "fundlike_stock_sector_gap": 30,
+      "fundlike_stock_sector_gap": 29,
       "inactive_or_legacy_identifier_gap": 17,
       "official_current_directory_absent_identifier_gap": 2,
       "official_identifier_not_exposed_source_gap": 122,
       "official_identifier_reference_unmatched_gap": 13,
       "official_identifier_source_gap": 1,
-      "official_industry_taxonomy_unavailable_gap": 378,
+      "official_industry_taxonomy_unavailable_gap": 377,
       "official_product_taxonomy_unavailable_gap": 20,
       "official_reference_symbol_collision_gap": 1300,
       "official_reference_unmatched_source_gap": 5397,
-      "otc_sector_source_gap": 83,
+      "otc_sector_source_gap": 82,
       "shell_or_cpc_sector_gap": 7
     },
     "class_by_field": {
@@ -47,9 +47,9 @@
       "missing_isin_primary:official_identifier_source_gap": 1,
       "missing_sector_stock:adr_cdr_or_depositary_sector_gap": 6,
       "missing_sector_stock:exchange_industry_source_gap": 29,
-      "missing_sector_stock:fundlike_stock_sector_gap": 30,
-      "missing_sector_stock:official_industry_taxonomy_unavailable_gap": 378,
-      "missing_sector_stock:otc_sector_source_gap": 83,
+      "missing_sector_stock:fundlike_stock_sector_gap": 29,
+      "missing_sector_stock:official_industry_taxonomy_unavailable_gap": 377,
+      "missing_sector_stock:otc_sector_source_gap": 82,
       "missing_sector_stock:shell_or_cpc_sector_gap": 7,
       "official_reference_gap:official_reference_symbol_collision_gap": 1300,
       "official_reference_gap:official_reference_unmatched_source_gap": 5397
@@ -122,11 +122,11 @@
       "missing_sector_stock": [
         {
           "exchange": "FSX",
-          "rows": 182
+          "rows": 181
         },
         {
           "exchange": "OTC",
-          "rows": 83
+          "rows": 82
         },
         {
           "exchange": "HKEX",
@@ -241,7 +241,7 @@
         "field": "missing_sector_stock",
         "gap_class": "official_industry_taxonomy_unavailable_gap",
         "exchange": "FSX",
-        "rows": 177,
+        "rows": 176,
         "recommended_next_source": "Implemented official venue source layer; residual row needs a stronger official taxonomy/detail source.",
         "source_gate": "Keep stock_sector blank until an official taxonomy source exposes a canonical mappable industry value."
       },
@@ -337,7 +337,7 @@
         "field": "missing_sector_stock",
         "gap_class": "otc_sector_source_gap",
         "exchange": "OTC",
-        "rows": 83,
+        "rows": 82,
         "recommended_next_source": "SEC SIC, issuer filings, OTCMarkets profile, or reviewed secondary company profile.",
         "source_gate": "Canonical stock sector only after exchange/name gate; no ticker/name-only inference."
       },
@@ -17528,23 +17528,6 @@
     {
       "field": "missing_sector_stock",
       "target_field": "stock_sector",
-      "listing_key": "ASX::MA1",
-      "ticker": "MA1",
-      "exchange": "ASX",
-      "asset_type": "Stock",
-      "name": "MA CREDIT INCOME TRUST",
-      "gap_class": "fundlike_stock_sector_gap",
-      "review_needed": "true",
-      "confidence_policy": "Require issuer classification; do not map fund/trust-like stock rows from product-name tokens alone.",
-      "recommended_next_source": "Issuer classification from official exchange or reviewed profile source.",
-      "source_gate": "Canonical stock sector only with issuer-level classification evidence.",
-      "source_gap_context": "listing_key=ASX::MA1;exchange=ASX;ticker=MA1;asset_type=Stock;field=missing_sector_stock;target_field=stock_sector",
-      "classification_context": "gap_class=fundlike_stock_sector_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=stock_sector;gap_class=fundlike_stock_sector_gap"
-    },
-    {
-      "field": "missing_sector_stock",
-      "target_field": "stock_sector",
       "listing_key": "ASX::QRI",
       "ticker": "QRI",
       "exchange": "ASX",
@@ -20395,23 +20378,6 @@
       "recommended_next_source": "Implemented official venue source layer; residual row needs a stronger official taxonomy/detail source.",
       "source_gate": "Keep stock_sector blank until an official taxonomy source exposes a canonical mappable industry value.",
       "source_gap_context": "listing_key=FSX::BBW0;exchange=FSX;ticker=BBW0;asset_type=Stock;field=missing_sector_stock;target_field=stock_sector",
-      "classification_context": "gap_class=official_industry_taxonomy_unavailable_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=stock_sector;gap_class=official_industry_taxonomy_unavailable_gap"
-    },
-    {
-      "field": "missing_sector_stock",
-      "target_field": "stock_sector",
-      "listing_key": "FSX::BZG2",
-      "ticker": "BZG2",
-      "exchange": "FSX",
-      "asset_type": "Stock",
-      "name": "PT Bank Central Asia Tbk",
-      "gap_class": "official_industry_taxonomy_unavailable_gap",
-      "review_needed": "true",
-      "confidence_policy": "An implemented official venue source already covers the listing, but the residual row has no canonical stock-sector value exposed or safely mappable; keep blank until a stronger official taxonomy source appears.",
-      "recommended_next_source": "Implemented official venue source layer; residual row needs a stronger official taxonomy/detail source.",
-      "source_gate": "Keep stock_sector blank until an official taxonomy source exposes a canonical mappable industry value.",
-      "source_gap_context": "listing_key=FSX::BZG2;exchange=FSX;ticker=BZG2;asset_type=Stock;field=missing_sector_stock;target_field=stock_sector",
       "classification_context": "gap_class=official_industry_taxonomy_unavailable_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=stock_sector;gap_class=official_industry_taxonomy_unavailable_gap"
     },
@@ -24373,23 +24339,6 @@
       "recommended_next_source": "SEC SIC, issuer filings, OTCMarkets profile, or reviewed secondary company profile.",
       "source_gate": "Canonical stock sector only after exchange/name gate; no ticker/name-only inference.",
       "source_gap_context": "listing_key=OTC::AVHNY;exchange=OTC;ticker=AVHNY;asset_type=Stock;field=missing_sector_stock;target_field=stock_sector",
-      "classification_context": "gap_class=otc_sector_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=stock_sector;gap_class=otc_sector_source_gap"
-    },
-    {
-      "field": "missing_sector_stock",
-      "target_field": "stock_sector",
-      "listing_key": "OTC::BDUUF",
-      "ticker": "BDUUF",
-      "exchange": "OTC",
-      "asset_type": "Stock",
-      "name": "Bangkok Dusit Medical Services Public Company Limited",
-      "gap_class": "otc_sector_source_gap",
-      "review_needed": "true",
-      "confidence_policy": "Require SEC SIC, issuer filing, OTCMarkets profile, or reviewed secondary profile data; no name-only sector guesses.",
-      "recommended_next_source": "SEC SIC, issuer filings, OTCMarkets profile, or reviewed secondary company profile.",
-      "source_gate": "Canonical stock sector only after exchange/name gate; no ticker/name-only inference.",
-      "source_gap_context": "listing_key=OTC::BDUUF;exchange=OTC;ticker=BDUUF;asset_type=Stock;field=missing_sector_stock;target_field=stock_sector",
       "classification_context": "gap_class=otc_sector_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=stock_sector;gap_class=otc_sector_source_gap"
     },
