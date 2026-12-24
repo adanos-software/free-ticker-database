@@ -1,9 +1,9 @@
 {
   "summary": {
-    "generated_at": "2026-12-24T14:11:18Z",
-    "rows": 8232,
+    "generated_at": "2026-12-24T14:56:26Z",
+    "rows": 8231,
     "outcome_totals": {
-      "accepted_source_gap": 5017,
+      "accepted_source_gap": 5016,
       "core_exclusion_candidate": 878,
       "official_fill_required": 2337
     },
@@ -27,7 +27,7 @@
       "official_product_taxonomy_unavailable_gap": 20,
       "official_reference_symbol_collision_gap": 1300,
       "official_reference_unmatched_source_gap": 5397,
-      "otc_sector_source_gap": 82,
+      "otc_sector_source_gap": 81,
       "shell_or_cpc_sector_gap": 7
     },
     "field_outcomes": {
@@ -35,7 +35,7 @@
       "missing_isin_primary:accepted_source_gap": 137,
       "missing_isin_primary:core_exclusion_candidate": 836,
       "missing_isin_primary:official_fill_required": 1,
-      "missing_sector_stock:accepted_source_gap": 459,
+      "missing_sector_stock:accepted_source_gap": 458,
       "missing_sector_stock:core_exclusion_candidate": 42,
       "missing_sector_stock:official_fill_required": 29,
       "official_reference_gap:accepted_source_gap": 4390,
@@ -9797,23 +9797,6 @@
       "exchange": "OTC",
       "asset_type": "Stock",
       "name": "Aneka Tambang Persero Tbk Perusahaan Perseroan PT ADR",
-      "gap_class": "otc_sector_source_gap",
-      "source_of_truth_outcome": "accepted_source_gap",
-      "core_action": "keep_in_current_scope",
-      "fill_action": "leave_blank_until_source_available",
-      "review_needed": "true",
-      "decision_policy": "Keep the row as an explicit, review-gated source gap until the named source becomes available.",
-      "next_action": "Leave metadata blank, preserve the classification, and revisit only when a stronger source is found.",
-      "source_gate": "Canonical stock sector only after exchange/name gate; no ticker/name-only inference."
-    },
-    {
-      "field": "missing_sector_stock",
-      "target_field": "stock_sector",
-      "listing_key": "OTC::PHDWY",
-      "ticker": "PHDWY",
-      "exchange": "OTC",
-      "asset_type": "Stock",
-      "name": "PT Aspirasi Hidup Indonesia TBK",
       "gap_class": "otc_sector_source_gap",
       "source_of_truth_outcome": "accepted_source_gap",
       "core_action": "keep_in_current_scope",
