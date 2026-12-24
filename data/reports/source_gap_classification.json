@@ -1,11 +1,11 @@
 {
   "summary": {
-    "generated_at": "2026-12-24T19:28:59Z",
-    "rows": 8230,
+    "generated_at": "2026-12-24T20:11:58Z",
+    "rows": 8226,
     "field_totals": {
       "missing_etf_category": 31,
-      "missing_isin_primary": 974,
-      "missing_sector_stock": 528,
+      "missing_isin_primary": 973,
+      "missing_sector_stock": 525,
       "official_reference_gap": 6697
     },
     "class_totals": {
@@ -15,16 +15,16 @@
       "commodity_etf_category_gap": 4,
       "debt_or_securitized_identifier_gap": 114,
       "equity_etf_category_gap": 5,
-      "exchange_industry_source_gap": 29,
+      "exchange_industry_source_gap": 28,
       "fixed_income_etf_category_gap": 2,
       "fund_or_trust_identifier_gap": 671,
       "fundlike_stock_sector_gap": 29,
       "inactive_or_legacy_identifier_gap": 17,
       "official_current_directory_absent_identifier_gap": 2,
-      "official_identifier_not_exposed_source_gap": 122,
+      "official_identifier_not_exposed_source_gap": 121,
       "official_identifier_reference_unmatched_gap": 13,
       "official_identifier_source_gap": 1,
-      "official_industry_taxonomy_unavailable_gap": 376,
+      "official_industry_taxonomy_unavailable_gap": 374,
       "official_product_taxonomy_unavailable_gap": 20,
       "official_reference_symbol_collision_gap": 1300,
       "official_reference_unmatched_source_gap": 5397,
@@ -42,13 +42,13 @@
       "missing_isin_primary:fund_or_trust_identifier_gap": 671,
       "missing_isin_primary:inactive_or_legacy_identifier_gap": 17,
       "missing_isin_primary:official_current_directory_absent_identifier_gap": 2,
-      "missing_isin_primary:official_identifier_not_exposed_source_gap": 122,
+      "missing_isin_primary:official_identifier_not_exposed_source_gap": 121,
       "missing_isin_primary:official_identifier_reference_unmatched_gap": 13,
       "missing_isin_primary:official_identifier_source_gap": 1,
       "missing_sector_stock:adr_cdr_or_depositary_sector_gap": 6,
-      "missing_sector_stock:exchange_industry_source_gap": 29,
+      "missing_sector_stock:exchange_industry_source_gap": 28,
       "missing_sector_stock:fundlike_stock_sector_gap": 29,
-      "missing_sector_stock:official_industry_taxonomy_unavailable_gap": 376,
+      "missing_sector_stock:official_industry_taxonomy_unavailable_gap": 374,
       "missing_sector_stock:otc_sector_source_gap": 81,
       "missing_sector_stock:shell_or_cpc_sector_gap": 7,
       "official_reference_gap:official_reference_symbol_collision_gap": 1300,
@@ -112,7 +112,7 @@
         },
         {
           "exchange": "NYSE",
-          "rows": 15
+          "rows": 14
         },
         {
           "exchange": "SSE",
@@ -122,7 +122,7 @@
       "missing_sector_stock": [
         {
           "exchange": "FSX",
-          "rows": 180
+          "rows": 179
         },
         {
           "exchange": "OTC",
@@ -142,7 +142,7 @@
         },
         {
           "exchange": "XSTU",
-          "rows": 22
+          "rows": 21
         },
         {
           "exchange": "CSE_LK",
@@ -241,7 +241,7 @@
         "field": "missing_sector_stock",
         "gap_class": "official_industry_taxonomy_unavailable_gap",
         "exchange": "FSX",
-        "rows": 175,
+        "rows": 174,
         "recommended_next_source": "Implemented official venue source layer; residual row needs a stronger official taxonomy/detail source.",
         "source_gate": "Keep stock_sector blank until an official taxonomy source exposes a canonical mappable industry value."
       },
@@ -11629,23 +11629,6 @@
     {
       "field": "missing_isin_primary",
       "target_field": "isin",
-      "listing_key": "NYSE::ATI",
-      "ticker": "ATI",
-      "exchange": "NYSE",
-      "asset_type": "Stock",
-      "name": "ATI Inc.",
-      "gap_class": "official_identifier_not_exposed_source_gap",
-      "review_needed": "true",
-      "confidence_policy": "An implemented official venue source covers the listing universe but does not expose ISIN for this residual identifier class; require a separate CSD/security registry before filling.",
-      "recommended_next_source": "Separate official CSD/security registry or exchange detail feed with ISIN.",
-      "source_gate": "Exact symbol/name and direct ISIN evidence; do not infer from issuer name or exchange membership.",
-      "source_gap_context": "listing_key=NYSE::ATI;exchange=NYSE;ticker=ATI;asset_type=Stock;field=missing_isin_primary;target_field=isin",
-      "classification_context": "gap_class=official_identifier_not_exposed_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=official_identifier_not_exposed_source_gap"
-    },
-    {
-      "field": "missing_isin_primary",
-      "target_field": "isin",
       "listing_key": "NYSE::DPC",
       "ticker": "DPC",
       "exchange": "NYSE",
@@ -21574,23 +21557,6 @@
     {
       "field": "missing_sector_stock",
       "target_field": "stock_sector",
-      "listing_key": "FSX::T9Q",
-      "ticker": "T9Q",
-      "exchange": "FSX",
-      "asset_type": "Stock",
-      "name": "PT Total Bangun Persada Tbk",
-      "gap_class": "official_industry_taxonomy_unavailable_gap",
-      "review_needed": "true",
-      "confidence_policy": "An implemented official venue source already covers the listing, but the residual row has no canonical stock-sector value exposed or safely mappable; keep blank until a stronger official taxonomy source appears.",
-      "recommended_next_source": "Implemented official venue source layer; residual row needs a stronger official taxonomy/detail source.",
-      "source_gate": "Keep stock_sector blank until an official taxonomy source exposes a canonical mappable industry value.",
-      "source_gap_context": "listing_key=FSX::T9Q;exchange=FSX;ticker=T9Q;asset_type=Stock;field=missing_sector_stock;target_field=stock_sector",
-      "classification_context": "gap_class=official_industry_taxonomy_unavailable_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=stock_sector;gap_class=official_industry_taxonomy_unavailable_gap"
-    },
-    {
-      "field": "missing_sector_stock",
-      "target_field": "stock_sector",
       "listing_key": "FSX::TED",
       "ticker": "TED",
       "exchange": "FSX",
@@ -25926,23 +25892,6 @@
     {
       "field": "missing_sector_stock",
       "target_field": "stock_sector",
-      "listing_key": "XETRA::1XJ",
-      "ticker": "1XJ",
-      "exchange": "XETRA",
-      "asset_type": "Stock",
-      "name": "VIPER ENERGY DL-,000001",
-      "gap_class": "official_industry_taxonomy_unavailable_gap",
-      "review_needed": "true",
-      "confidence_policy": "An implemented official venue source already covers the listing, but the residual row has no canonical stock-sector value exposed or safely mappable; keep blank until a stronger official taxonomy source appears.",
-      "recommended_next_source": "Implemented official venue source layer; residual row needs a stronger official taxonomy/detail source.",
-      "source_gate": "Keep stock_sector blank until an official taxonomy source exposes a canonical mappable industry value.",
-      "source_gap_context": "listing_key=XETRA::1XJ;exchange=XETRA;ticker=1XJ;asset_type=Stock;field=missing_sector_stock;target_field=stock_sector",
-      "classification_context": "gap_class=official_industry_taxonomy_unavailable_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=stock_sector;gap_class=official_industry_taxonomy_unavailable_gap"
-    },
-    {
-      "field": "missing_sector_stock",
-      "target_field": "stock_sector",
       "listing_key": "XETRA::ALFB",
       "ticker": "ALFB",
       "exchange": "XETRA",
@@ -26073,23 +26022,6 @@
       "recommended_next_source": "Official exchange industry feed or reviewed secondary company profile.",
       "source_gate": "Exact exchange/symbol/name mapped to canonical stock sector.",
       "source_gap_context": "listing_key=XSTU::0PV2;exchange=XSTU;ticker=0PV2;asset_type=Stock;field=missing_sector_stock;target_field=stock_sector",
-      "classification_context": "gap_class=exchange_industry_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=stock_sector;gap_class=exchange_industry_source_gap"
-    },
-    {
-      "field": "missing_sector_stock",
-      "target_field": "stock_sector",
-      "listing_key": "XSTU::0U31",
-      "ticker": "0U31",
-      "exchange": "XSTU",
-      "asset_type": "Stock",
-      "name": "Jaxon Mining Inc",
-      "gap_class": "exchange_industry_source_gap",
-      "review_needed": "true",
-      "confidence_policy": "Require official exchange industry classification or reviewed secondary profile data mapped to canonical stock sectors.",
-      "recommended_next_source": "Official exchange industry feed or reviewed secondary company profile.",
-      "source_gate": "Exact exchange/symbol/name mapped to canonical stock sector.",
-      "source_gap_context": "listing_key=XSTU::0U31;exchange=XSTU;ticker=0U31;asset_type=Stock;field=missing_sector_stock;target_field=stock_sector",
       "classification_context": "gap_class=exchange_industry_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=stock_sector;gap_class=exchange_industry_source_gap"
     },
