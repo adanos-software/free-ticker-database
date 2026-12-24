@@ -7,7 +7,7 @@ Rows: `21`
 
 | Rank | Exchange | Collision-adjusted recall | True missing | Collision-hidden | Supplement lane |
 |---|---|---:|---:|---:|---|
-| 1 | FSX | 56.27 | 6026 | 4480 | refresh_only |
+| 1 | FSX | 55.9 | 6094 | 4527 | refresh_only |
 | 2 | OTC | 69.47 | 3632 | 27 | not_in_supplement_allowlist |
 | 3 | LSE | 73.54 | 2849 | 415 | not_in_supplement_allowlist |
 | 4 | NYSE | 60.22 | 1276 | 563 | not_in_supplement_allowlist |
@@ -15,9 +15,9 @@ Rows: `21`
 | 6 | B3 | 75.6 | 488 | 0 | collision_free_supplement |
 | 7 | UPCOM | 0.67 | 295 | 521 | not_in_supplement_allowlist |
 | 8 | KOSDAQ | 87.34 | 230 | 3 | not_in_supplement_allowlist |
-| 9 | Borsa Italiana | 91.63 | 195 | 637 | not_in_supplement_allowlist |
+| 9 | Borsa Italiana | 91.28 | 206 | 644 | not_in_supplement_allowlist |
 | 10 | PSX | 67.13 | 191 | 143 | not_in_supplement_allowlist |
-| 11 | Euronext | 91.67 | 156 | 141 | not_in_supplement_allowlist |
+| 11 | Euronext | 90.55 | 178 | 156 | not_in_supplement_allowlist |
 | 12 | PSE | 64.26 | 94 | 121 | collision_free_supplement |
 | 13 | NEO | 80.54 | 80 | 33 | not_in_supplement_allowlist |
 | 14 | NYSE MKT | 81.68 | 50 | 34 | not_in_supplement_allowlist |
