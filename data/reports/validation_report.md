@@ -1,6 +1,6 @@
 # Database Validation Report
 
-Generated at: `2026-12-23T19:17:14Z`
+Generated at: `2026-12-24T13:38:20Z`
 
 Status: `PASS`
 
@@ -8,9 +8,9 @@ Status: `PASS`
 
 | Metric | Value |
 |---|---:|
-| ticker_rows | 67,008 |
+| ticker_rows | 67,002 |
 | listing_rows | 103,360 |
-| adanos_reference_rows | 67,008 |
+| adanos_reference_rows | 67,002 |
 | entry_quality_rows | 103,360 |
 | error_gates | 88 |
 | failed_error_gates | 0 |
@@ -94,11 +94,11 @@ Status: `PASS`
 | adanos_alias_parse_errors | error | PASS | 0 | 0 |
 | adanos_alias_common_word_count | error | PASS | 0 | 0 |
 | review_alias_removals_open_count | error | PASS | 0 | 0 |
-| expected_missing_primary_isin | info | PASS | 976 |  |
-| missing_stock_sector | info | PASS | 505 |  |
-| missing_etf_category | info | PASS | 161 |  |
-| source_gap_rows | info | PASS | 11344 |  |
-| allowed_warn_rows | info | PASS | 50 |  |
+| expected_missing_primary_isin | info | PASS | 974 |  |
+| missing_stock_sector | info | PASS | 501 |  |
+| missing_etf_category | info | PASS | 37 |  |
+| source_gap_rows | info | PASS | 11215 |  |
+| allowed_warn_rows | info | PASS | 52 |  |
 | duplicate_core_listing_key_count | error | PASS | 0 | 0 |
 | core_listing_key_format_mismatch_count | error | PASS | 0 | 0 |
 | core_listing_rows_missing_listing | error | PASS | 0 | 0 |
