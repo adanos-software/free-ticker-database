@@ -1,15 +1,15 @@
 # Entry Quality Report
 
-Generated at: `2026-12-24T20:47:47Z`
+Generated at: `2026-12-24T21:46:49Z`
 
 ## Status Counts
 
 | Status | Rows |
 |---|---:|
 | notice | 87 |
-| pass | 92,008 |
-| source_gap | 11,211 |
-| warn | 54 |
+| pass | 92,010 |
+| source_gap | 11,210 |
+| warn | 53 |
 
 ## Issue Counts
 
@@ -18,11 +18,11 @@ Generated at: `2026-12-24T20:47:47Z`
 | official_reference_gap | 6,697 |
 | venue_missing_official_source | 3,287 |
 | expected_missing_primary_isin | 973 |
-| missing_stock_sector | 496 |
+| missing_stock_sector | 494 |
 | low_company_name_overlap | 88 |
 | missing_etf_category | 37 |
 | official_isin_mismatch | 28 |
-| official_name_mismatch | 27 |
+| official_name_mismatch | 26 |
 | country_isin_mismatch | 1 |
 
 ## Top Flagged Exchanges
@@ -33,7 +33,7 @@ Generated at: `2026-12-24T20:47:47Z`
 | XSTU | 0 | 0 | 2,773 | 0 | 0 |
 | FSX | 7,614 | 0 | 529 | 0 | 0 |
 | BATS | 1,366 | 0 | 344 | 0 | 0 |
-| NASDAQ | 4,517 | 6 | 315 | 2 | 0 |
+| NASDAQ | 4,518 | 6 | 315 | 1 | 0 |
 | AMS | 579 | 0 | 288 | 0 | 0 |
 | BMV | 91 | 0 | 253 | 0 | 0 |
 | Munich | 0 | 0 | 223 | 0 | 0 |
