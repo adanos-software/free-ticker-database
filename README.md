@@ -10,9 +10,9 @@ Free stock and ETF ticker reference data with collision-safe core listings, lega
 | Metric | Value | Meaning |
 |---|---:|---|
 | Core listings | 65,671 | Rows in `data/core_listings.csv`; one collision-safe core row per security keyed by `listing_key`. |
-| Primary tickers | 67,004 | Rows in `data/tickers.csv`; one primary row per security. |
+| Primary tickers | 67,003 | Rows in `data/tickers.csv`; one primary row per security. |
 | Full listing rows | 103,360 | Rows in `data/listings.csv`; venue-level rows keyed by `listing_key`, including cross/secondary listings. |
-| Stocks | 48,796 | Primary ticker rows where `asset_type=Stock`. |
+| Stocks | 48,795 | Primary ticker rows where `asset_type=Stock`. |
 | ETFs | 18,208 | Primary ticker rows where `asset_type=ETF`. |
 | Exchanges | 86 | Distinct primary-listing exchange codes in `data/tickers.csv`. |
 | Countries | 97 | Distinct non-empty `country` values in `data/tickers.csv`. |
@@ -203,7 +203,7 @@ Top exchanges by primary ticker count:
 
 | Exchange | Tickers |
 |---|---:|
-| OTC | 6,857 |
+| OTC | 6,856 |
 | NASDAQ | 4,640 |
 | LSE | 4,052 |
 | TSE | 3,306 |

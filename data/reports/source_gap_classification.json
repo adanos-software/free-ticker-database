@@ -1,11 +1,11 @@
 {
   "summary": {
-    "generated_at": "2026-12-24T17:23:45Z",
-    "rows": 8231,
+    "generated_at": "2026-12-24T19:38:35Z",
+    "rows": 8230,
     "field_totals": {
       "missing_etf_category": 31,
       "missing_isin_primary": 974,
-      "missing_sector_stock": 529,
+      "missing_sector_stock": 528,
       "official_reference_gap": 6697
     },
     "class_totals": {
@@ -28,7 +28,7 @@
       "official_product_taxonomy_unavailable_gap": 20,
       "official_reference_symbol_collision_gap": 1300,
       "official_reference_unmatched_source_gap": 5397,
-      "otc_sector_source_gap": 82,
+      "otc_sector_source_gap": 81,
       "shell_or_cpc_sector_gap": 7
     },
     "class_by_field": {
@@ -49,7 +49,7 @@
       "missing_sector_stock:exchange_industry_source_gap": 29,
       "missing_sector_stock:fundlike_stock_sector_gap": 29,
       "missing_sector_stock:official_industry_taxonomy_unavailable_gap": 376,
-      "missing_sector_stock:otc_sector_source_gap": 82,
+      "missing_sector_stock:otc_sector_source_gap": 81,
       "missing_sector_stock:shell_or_cpc_sector_gap": 7,
       "official_reference_gap:official_reference_symbol_collision_gap": 1300,
       "official_reference_gap:official_reference_unmatched_source_gap": 5397
@@ -126,7 +126,7 @@
         },
         {
           "exchange": "OTC",
-          "rows": 82
+          "rows": 81
         },
         {
           "exchange": "HKEX",
@@ -334,20 +334,20 @@
         "source_gate": "Require an active official reference match for the listing key, or a documented blocker/out-of-scope decision."
       },
       {
-        "field": "missing_sector_stock",
-        "gap_class": "otc_sector_source_gap",
-        "exchange": "OTC",
-        "rows": 82,
-        "recommended_next_source": "SEC SIC, issuer filings, OTCMarkets profile, or reviewed secondary company profile.",
-        "source_gate": "Canonical stock sector only after exchange/name gate; no ticker/name-only inference."
-      },
-      {
         "field": "official_reference_gap",
         "gap_class": "official_reference_unmatched_source_gap",
         "exchange": "LSE",
         "rows": 82,
         "recommended_next_source": "Fresh official exchange directory, scoped alias review, or source-of-truth decision.",
         "source_gate": "Require an active official reference match for the listing key, or a documented blocker/out-of-scope decision."
+      },
+      {
+        "field": "missing_sector_stock",
+        "gap_class": "otc_sector_source_gap",
+        "exchange": "OTC",
+        "rows": 81,
+        "recommended_next_source": "SEC SIC, issuer filings, OTCMarkets profile, or reviewed secondary company profile.",
+        "source_gate": "Canonical stock sector only after exchange/name gate; no ticker/name-only inference."
       },
       {
         "field": "official_reference_gap",
@@ -25019,23 +25019,6 @@
       "recommended_next_source": "SEC SIC, issuer filings, OTCMarkets profile, or reviewed secondary company profile.",
       "source_gate": "Canonical stock sector only after exchange/name gate; no ticker/name-only inference.",
       "source_gap_context": "listing_key=OTC::PAEKY;exchange=OTC;ticker=PAEKY;asset_type=Stock;field=missing_sector_stock;target_field=stock_sector",
-      "classification_context": "gap_class=otc_sector_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=stock_sector;gap_class=otc_sector_source_gap"
-    },
-    {
-      "field": "missing_sector_stock",
-      "target_field": "stock_sector",
-      "listing_key": "OTC::PHDWY",
-      "ticker": "PHDWY",
-      "exchange": "OTC",
-      "asset_type": "Stock",
-      "name": "PT Aspirasi Hidup Indonesia TBK",
-      "gap_class": "otc_sector_source_gap",
-      "review_needed": "true",
-      "confidence_policy": "Require SEC SIC, issuer filing, OTCMarkets profile, or reviewed secondary profile data; no name-only sector guesses.",
-      "recommended_next_source": "SEC SIC, issuer filings, OTCMarkets profile, or reviewed secondary company profile.",
-      "source_gate": "Canonical stock sector only after exchange/name gate; no ticker/name-only inference.",
-      "source_gap_context": "listing_key=OTC::PHDWY;exchange=OTC;ticker=PHDWY;asset_type=Stock;field=missing_sector_stock;target_field=stock_sector",
       "classification_context": "gap_class=otc_sector_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=stock_sector;gap_class=otc_sector_source_gap"
     },
