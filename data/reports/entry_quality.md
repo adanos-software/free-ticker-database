@@ -1,15 +1,15 @@
 # Entry Quality Report
 
-Generated at: `2026-12-24T11:39:12Z`
+Generated at: `2026-12-24T12:14:22Z`
 
 ## Status Counts
 
 | Status | Rows |
 |---|---:|
 | notice | 87 |
-| pass | 92,009 |
+| pass | 92,007 |
 | source_gap | 11,215 |
-| warn | 49 |
+| warn | 51 |
 
 ## Issue Counts
 
@@ -21,8 +21,8 @@ Generated at: `2026-12-24T11:39:12Z`
 | missing_stock_sector | 501 |
 | low_company_name_overlap | 88 |
 | missing_etf_category | 37 |
-| official_isin_mismatch | 25 |
-| official_name_mismatch | 24 |
+| official_isin_mismatch | 27 |
+| official_name_mismatch | 25 |
 | country_isin_mismatch | 1 |
 
 ## Top Flagged Exchanges
@@ -43,7 +43,7 @@ Generated at: `2026-12-24T11:39:12Z`
 | ASX | 2,155 | 2 | 168 | 4 | 0 |
 | NYSE ARCA | 2,639 | 2 | 169 | 1 | 0 |
 | XETRA | 5,550 | 0 | 159 | 1 | 0 |
-| LSE | 7,982 | 0 | 150 | 3 | 0 |
+| LSE | 7,980 | 0 | 150 | 5 | 0 |
 | Euronext | 1,777 | 0 | 139 | 1 | 0 |
 | TSXV | 1,284 | 0 | 134 | 4 | 0 |
 | HKEX | 3,088 | 68 | 133 | 2 | 0 |
