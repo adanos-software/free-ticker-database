@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-24T21:46:49Z",
+    "generated_at": "2026-12-24T22:19:07Z",
     "rows": 103360,
     "csv_out": "data/reports/entry_quality.csv",
     "source_files": {
@@ -15,8 +15,8 @@
   "summary": {
     "status_counts": {
       "notice": 87,
-      "pass": 92010,
-      "source_gap": 11210,
+      "pass": 92011,
+      "source_gap": 11209,
       "warn": 53
     },
     "evidence_level_counts": {
@@ -29,13 +29,13 @@
       "high": 29,
       "low": 88,
       "medium": 26,
-      "source_gap": 11488
+      "source_gap": 11487
     },
     "issue_counts": {
       "official_reference_gap": 6697,
       "venue_missing_official_source": 3287,
       "expected_missing_primary_isin": 973,
-      "missing_stock_sector": 494,
+      "missing_stock_sector": 493,
       "low_company_name_overlap": 88,
       "missing_etf_category": 37,
       "official_isin_mismatch": 28,
@@ -56,8 +56,8 @@
       },
       {
         "exchange": "FSX",
-        "source_gap": 529,
-        "pass": 7614
+        "source_gap": 528,
+        "pass": 7615
       },
       {
         "exchange": "BATS",
@@ -5800,24 +5800,6 @@
           "field": "exchange",
           "value": "FSX",
           "message": "Venue has official source coverage, but this row lacks an active official reference match."
-        }
-      ]
-    },
-    {
-      "listing_key": "FSX::0PL",
-      "ticker": "0PL",
-      "exchange": "FSX",
-      "asset_type": "Stock",
-      "quality_status": "source_gap",
-      "quality_score": 90,
-      "recommended_action": "find_source_or_keep_scoped_gap",
-      "issues": [
-        {
-          "issue_type": "missing_stock_sector",
-          "severity": "source_gap",
-          "field": "stock_sector",
-          "value": "",
-          "message": "Core stock listing has no stock_sector."
         }
       ]
     },
@@ -18554,6 +18536,24 @@
           "field": "isin",
           "value": "",
           "message": "Core primary listing is explicitly scoped as missing ISIN."
+        }
+      ]
+    },
+    {
+      "listing_key": "SSE::605081",
+      "ticker": "605081",
+      "exchange": "SSE",
+      "asset_type": "Stock",
+      "quality_status": "source_gap",
+      "quality_score": 90,
+      "recommended_action": "find_source_or_keep_scoped_gap",
+      "issues": [
+        {
+          "issue_type": "official_reference_gap",
+          "severity": "source_gap",
+          "field": "exchange",
+          "value": "SSE",
+          "message": "Venue has official source coverage, but this row lacks an active official reference match."
         }
       ]
     }
