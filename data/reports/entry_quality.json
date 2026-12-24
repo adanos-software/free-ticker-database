@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-24T21:29:15Z",
+    "generated_at": "2026-12-24T21:46:49Z",
     "rows": 103360,
     "csv_out": "data/reports/entry_quality.csv",
     "source_files": {
@@ -29,13 +29,13 @@
       "high": 29,
       "low": 88,
       "medium": 26,
-      "source_gap": 11489
+      "source_gap": 11488
     },
     "issue_counts": {
       "official_reference_gap": 6697,
       "venue_missing_official_source": 3287,
       "expected_missing_primary_isin": 973,
-      "missing_stock_sector": 495,
+      "missing_stock_sector": 494,
       "low_company_name_overlap": 88,
       "missing_etf_category": 37,
       "official_isin_mismatch": 28,
@@ -9634,16 +9634,9 @@
       "exchange": "FSX",
       "asset_type": "Stock",
       "quality_status": "source_gap",
-      "quality_score": 80,
+      "quality_score": 90,
       "recommended_action": "find_source_or_keep_scoped_gap",
       "issues": [
-        {
-          "issue_type": "missing_stock_sector",
-          "severity": "source_gap",
-          "field": "stock_sector",
-          "value": "",
-          "message": "Core stock listing has no stock_sector."
-        },
         {
           "issue_type": "official_reference_gap",
           "severity": "source_gap",
