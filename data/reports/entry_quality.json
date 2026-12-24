@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-24T18:41:30Z",
+    "generated_at": "2026-12-24T19:30:13Z",
     "rows": 103360,
     "csv_out": "data/reports/entry_quality.csv",
     "source_files": {
@@ -15,9 +15,9 @@
   "summary": {
     "status_counts": {
       "notice": 87,
-      "pass": 92006,
+      "pass": 92005,
       "source_gap": 11215,
-      "warn": 52
+      "warn": 53
     },
     "evidence_level_counts": {
       "identifier_enriched": 4495,
@@ -26,7 +26,7 @@
       "valid_isin": 5247
     },
     "severity_counts": {
-      "high": 28,
+      "high": 29,
       "low": 88,
       "medium": 26,
       "source_gap": 11495
@@ -38,7 +38,7 @@
       "missing_stock_sector": 500,
       "low_company_name_overlap": 88,
       "missing_etf_category": 37,
-      "official_isin_mismatch": 27,
+      "official_isin_mismatch": 28,
       "official_name_mismatch": 26,
       "country_isin_mismatch": 1
     },
@@ -122,9 +122,9 @@
       },
       {
         "exchange": "LSE",
-        "pass": 7980,
+        "pass": 7979,
         "source_gap": 150,
-        "warn": 5
+        "warn": 6
       },
       {
         "exchange": "Euronext",
