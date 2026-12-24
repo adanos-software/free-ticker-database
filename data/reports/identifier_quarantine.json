@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-23T20:39:44Z",
+  "generated_at": "2026-12-24T08:08:41Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
-  "conflict_count": 2191,
-  "decision_rows": 7341,
+  "conflict_count": 2190,
+  "decision_rows": 7337,
   "action_counts": {
-    "kept_listing_keyed_identifier": 1326,
-    "proposed_clear_conflicting_identifier": 1073,
+    "kept_listing_keyed_identifier": 1323,
+    "proposed_clear_conflicting_identifier": 1072,
     "quarantined_unresolved_identifier": 4942
   },
   "cleared_rows": 0,
-  "proposed_clear_rows": 1073,
+  "proposed_clear_rows": 1072,
   "quarantined_rows": 4942,
-  "retained_rows": 1326,
+  "retained_rows": 1323,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
     {
@@ -3068,58 +3068,6 @@
       "reason": "One coherent identity family has decisive listing-keyed evidence.",
       "evidence_status": "official_exact_listing_match",
       "retained_isin": "BMG2133H2006"
-    },
-    {
-      "conflict_id": "0736034e4a28c1af2a65",
-      "isin": "BMG2154F1095",
-      "listing_key": "FSX::CFH",
-      "ticker": "CFH",
-      "exchange": "FSX",
-      "name": "China Foods Limited",
-      "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "BMG2154F1095"
-    },
-    {
-      "conflict_id": "0736034e4a28c1af2a65",
-      "isin": "BMG2154F1095",
-      "listing_key": "HKEX::00506",
-      "ticker": "00506",
-      "exchange": "HKEX",
-      "name": "CHINA FOODS",
-      "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "BMG2154F1095"
-    },
-    {
-      "conflict_id": "0736034e4a28c1af2a65",
-      "isin": "BMG2154F1095",
-      "listing_key": "OTC::CHFHF",
-      "ticker": "CHFHF",
-      "exchange": "OTC",
-      "name": "China Art Financial Holdings Ltd",
-      "asset_type": "Stock",
-      "action": "proposed_clear_conflicting_identifier",
-      "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "BMG2154F1095"
-    },
-    {
-      "conflict_id": "0736034e4a28c1af2a65",
-      "isin": "BMG2154F1095",
-      "listing_key": "XSTU::CFH",
-      "ticker": "CFH",
-      "exchange": "XSTU",
-      "name": "China Foods Limited",
-      "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "BMG2154F1095"
     },
     {
       "conflict_id": "f1a4b08d3c0d8ee6f1ae",

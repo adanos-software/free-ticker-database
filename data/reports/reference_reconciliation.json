@@ -5,16 +5,16 @@
     "classification_counts": {
       "alternate_listing_line": 5123,
       "ambiguous_same_venue_identifier": 200,
-      "exact_identity_conflict": 12607,
-      "exact_match": 105851,
+      "exact_identity_conflict": 12608,
+      "exact_match": 105850,
       "missing_from_database": 38271,
       "normalization_candidate": 1835,
       "out_of_scope": 8185
     },
-    "coverage_credited_keys": 105851,
+    "coverage_credited_keys": 105850,
     "unclassified_rows": 0,
     "in_scope_missing_rows": 38271,
-    "identity_conflict_rows": 12607,
+    "identity_conflict_rows": 12608,
     "mapping_candidate_rows": 1835
   },
   "rows": [
@@ -116631,7 +116631,7 @@
     {"reconciliation_key":"otc_markets_stock_screener::OTC::CHEV","source_key":"otc_markets_stock_screener","reference_key":"OTC::CHEV","exchange":"OTC","ticker":"CHEV","asset_types":"Stock","names":"CHARGING ROBOTICS INC","isins":"","reference_scopes":"exchange_directory","source_row_count":1,"classification":"exact_match","coverage_credit":"true","matched_listing_keys":"OTC::CHEV","evidence":"Venue, symbol, and instrument identity match exactly."},
     {"reconciliation_key":"otc_markets_stock_screener::OTC::CHFFF","source_key":"otc_markets_stock_screener","reference_key":"OTC::CHFFF","exchange":"OTC","ticker":"CHFFF","asset_types":"Stock","names":"CHINA EVERBRIGHT ENVRMNT","isins":"","reference_scopes":"exchange_directory","source_row_count":1,"classification":"exact_match","coverage_credit":"true","matched_listing_keys":"OTC::CHFFF","evidence":"Venue, symbol, and instrument identity match exactly."},
     {"reconciliation_key":"otc_markets_stock_screener::OTC::CHFFY","source_key":"otc_markets_stock_screener","reference_key":"OTC::CHFFY","exchange":"OTC","ticker":"CHFFY","asset_types":"Stock","names":"CHINA EVRBRT ENV UNSP ADR","isins":"","reference_scopes":"exchange_directory","source_row_count":1,"classification":"missing_from_database","coverage_credit":"false","matched_listing_keys":"","evidence":"No venue-specific identity-compatible listing was found."},
-    {"reconciliation_key":"otc_markets_stock_screener::OTC::CHFHF","source_key":"otc_markets_stock_screener","reference_key":"OTC::CHFHF","exchange":"OTC","ticker":"CHFHF","asset_types":"Stock","names":"CHINA ART FINL HLDG LTD","isins":"","reference_scopes":"exchange_directory","source_row_count":1,"classification":"exact_match","coverage_credit":"true","matched_listing_keys":"OTC::CHFHF","evidence":"Venue, symbol, and instrument identity match exactly."},
+    {"reconciliation_key":"otc_markets_stock_screener::OTC::CHFHF","source_key":"otc_markets_stock_screener","reference_key":"OTC::CHFHF","exchange":"OTC","ticker":"CHFHF","asset_types":"Stock","names":"CHINA ART FINL HLDG LTD","isins":"","reference_scopes":"exchange_directory","source_row_count":1,"classification":"exact_identity_conflict","coverage_credit":"false","matched_listing_keys":"OTC::CHFHF","evidence":"official and current names do not form one conservative identity family"},
     {"reconciliation_key":"otc_markets_stock_screener::OTC::CHFHY","source_key":"otc_markets_stock_screener","reference_key":"OTC::CHFHY","exchange":"OTC","ticker":"CHFHY","asset_types":"Stock","names":"CHINA FOODS LTD UNSP/ADR","isins":"","reference_scopes":"exchange_directory","source_row_count":1,"classification":"exact_match","coverage_credit":"true","matched_listing_keys":"OTC::CHFHY","evidence":"Venue, symbol, and instrument identity match exactly."},
     {"reconciliation_key":"otc_markets_stock_screener::OTC::CHFLF","source_key":"otc_markets_stock_screener","reference_key":"OTC::CHFLF","exchange":"OTC","ticker":"CHFLF","asset_types":"Stock","names":"CHINA FEIHE LTD","isins":"","reference_scopes":"exchange_directory","source_row_count":1,"classification":"exact_match","coverage_credit":"true","matched_listing_keys":"OTC::CHFLF","evidence":"Venue, symbol, and instrument identity match exactly."},
     {"reconciliation_key":"otc_markets_stock_screener::OTC::CHGCF","source_key":"otc_markets_stock_screener","reference_key":"OTC::CHGCF","exchange":"OTC","ticker":"CHGCF","asset_types":"Stock","names":"CHUGAI PHARMACEUTICAL","isins":"","reference_scopes":"exchange_directory","source_row_count":1,"classification":"exact_match","coverage_credit":"true","matched_listing_keys":"OTC::CHGCF","evidence":"Venue, symbol, and instrument identity match exactly."},
