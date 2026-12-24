@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-24T12:47:19Z",
+    "generated_at": "2026-12-24T16:21:27Z",
     "rows": 103360,
     "csv_out": "data/reports/entry_quality.csv",
     "source_files": {
@@ -15,9 +15,9 @@
   "summary": {
     "status_counts": {
       "notice": 87,
-      "pass": 92009,
+      "pass": 92007,
       "source_gap": 11215,
-      "warn": 49
+      "warn": 51
     },
     "evidence_level_counts": {
       "identifier_enriched": 4495,
@@ -26,9 +26,9 @@
       "valid_isin": 5247
     },
     "severity_counts": {
-      "high": 26,
+      "high": 28,
       "low": 88,
-      "medium": 24,
+      "medium": 25,
       "source_gap": 11496
     },
     "issue_counts": {
@@ -38,8 +38,8 @@
       "missing_stock_sector": 501,
       "low_company_name_overlap": 88,
       "missing_etf_category": 37,
-      "official_isin_mismatch": 25,
-      "official_name_mismatch": 24,
+      "official_isin_mismatch": 27,
+      "official_name_mismatch": 25,
       "country_isin_mismatch": 1
     },
     "top_flagged_exchanges": [
@@ -122,9 +122,9 @@
       },
       {
         "exchange": "LSE",
-        "pass": 7982,
+        "pass": 7980,
         "source_gap": 150,
-        "warn": 3
+        "warn": 5
       },
       {
         "exchange": "Euronext",
@@ -5422,6 +5422,24 @@
           "field": "exchange",
           "value": "LSE",
           "message": "Venue has official source coverage, but this row lacks an active official reference match."
+        }
+      ]
+    },
+    {
+      "listing_key": "LSE::0K2H",
+      "ticker": "0K2H",
+      "exchange": "LSE",
+      "asset_type": "Stock",
+      "quality_status": "warn",
+      "quality_score": 40,
+      "recommended_action": "review_or_backfill",
+      "issues": [
+        {
+          "issue_type": "official_isin_mismatch",
+          "severity": "high",
+          "field": "isin",
+          "value": "US60855D5077",
+          "message": "Listing ISIN disagrees with official active reference ISIN(s): US60855D4088."
         }
       ]
     },
@@ -18550,24 +18568,6 @@
           "field": "exchange",
           "value": "SSE",
           "message": "Venue has official source coverage, but this row lacks an active official reference match."
-        }
-      ]
-    },
-    {
-      "listing_key": "SSE::603091",
-      "ticker": "603091",
-      "exchange": "SSE",
-      "asset_type": "Stock",
-      "quality_status": "source_gap",
-      "quality_score": 90,
-      "recommended_action": "find_source_or_keep_scoped_gap",
-      "issues": [
-        {
-          "issue_type": "expected_missing_primary_isin",
-          "severity": "source_gap",
-          "field": "isin",
-          "value": "",
-          "message": "Core primary listing is explicitly scoped as missing ISIN."
         }
       ]
     }
