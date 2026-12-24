@@ -1,11 +1,11 @@
 {
   "summary": {
-    "generated_at": "2026-12-24T06:19:27Z",
-    "rows": 8352,
+    "generated_at": "2026-12-24T07:42:24Z",
+    "rows": 8350,
     "field_totals": {
       "missing_etf_category": 145,
-      "missing_isin_primary": 975,
-      "missing_sector_stock": 535,
+      "missing_isin_primary": 974,
+      "missing_sector_stock": 534,
       "official_reference_gap": 6697
     },
     "class_totals": {
@@ -22,10 +22,10 @@
       "fundlike_stock_sector_gap": 30,
       "inactive_or_legacy_identifier_gap": 17,
       "official_current_directory_absent_identifier_gap": 2,
-      "official_identifier_not_exposed_source_gap": 123,
+      "official_identifier_not_exposed_source_gap": 122,
       "official_identifier_reference_unmatched_gap": 13,
       "official_identifier_source_gap": 1,
-      "official_industry_taxonomy_unavailable_gap": 380,
+      "official_industry_taxonomy_unavailable_gap": 379,
       "official_product_taxonomy_unavailable_gap": 90,
       "official_reference_symbol_collision_gap": 1300,
       "official_reference_unmatched_source_gap": 5397,
@@ -44,13 +44,13 @@
       "missing_isin_primary:fund_or_trust_identifier_gap": 671,
       "missing_isin_primary:inactive_or_legacy_identifier_gap": 17,
       "missing_isin_primary:official_current_directory_absent_identifier_gap": 2,
-      "missing_isin_primary:official_identifier_not_exposed_source_gap": 123,
+      "missing_isin_primary:official_identifier_not_exposed_source_gap": 122,
       "missing_isin_primary:official_identifier_reference_unmatched_gap": 13,
       "missing_isin_primary:official_identifier_source_gap": 1,
       "missing_sector_stock:adr_cdr_or_depositary_sector_gap": 6,
       "missing_sector_stock:exchange_industry_source_gap": 29,
       "missing_sector_stock:fundlike_stock_sector_gap": 30,
-      "missing_sector_stock:official_industry_taxonomy_unavailable_gap": 380,
+      "missing_sector_stock:official_industry_taxonomy_unavailable_gap": 379,
       "missing_sector_stock:otc_sector_source_gap": 83,
       "missing_sector_stock:shell_or_cpc_sector_gap": 7,
       "official_reference_gap:official_reference_symbol_collision_gap": 1300,
@@ -122,7 +122,7 @@
         },
         {
           "exchange": "SSE",
-          "rows": 12
+          "rows": 11
         }
       ],
       "missing_sector_stock": [
@@ -140,7 +140,7 @@
         },
         {
           "exchange": "NSE_IN",
-          "rows": 33
+          "rows": 32
         },
         {
           "exchange": "NASDAQ",
@@ -16582,23 +16582,6 @@
     {
       "field": "missing_isin_primary",
       "target_field": "isin",
-      "listing_key": "SSE::605068",
-      "ticker": "605068",
-      "exchange": "SSE",
-      "asset_type": "Stock",
-      "name": "Mingxin Automotive Leather Co. Ltd.",
-      "gap_class": "official_identifier_not_exposed_source_gap",
-      "review_needed": "true",
-      "confidence_policy": "An implemented official venue source covers the listing universe but does not expose ISIN for this residual identifier class; require a separate CSD/security registry before filling.",
-      "recommended_next_source": "Separate official CSD/security registry or exchange detail feed with ISIN.",
-      "source_gate": "Exact symbol/name and direct ISIN evidence; do not infer from issuer name or exchange membership.",
-      "source_gap_context": "listing_key=SSE::605068;exchange=SSE;ticker=605068;asset_type=Stock;field=missing_isin_primary;target_field=isin",
-      "classification_context": "gap_class=official_identifier_not_exposed_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=official_identifier_not_exposed_source_gap"
-    },
-    {
-      "field": "missing_isin_primary",
-      "target_field": "isin",
       "listing_key": "SSE::688221",
       "ticker": "688221",
       "exchange": "SSE",
@@ -25943,23 +25926,6 @@
       "recommended_next_source": "Implemented official venue source layer; residual row needs a stronger official taxonomy/detail source.",
       "source_gate": "Keep stock_sector blank until an official taxonomy source exposes a canonical mappable industry value.",
       "source_gap_context": "listing_key=NSE_IN::SFCTECH;exchange=NSE_IN;ticker=SFCTECH;asset_type=Stock;field=missing_sector_stock;target_field=stock_sector",
-      "classification_context": "gap_class=official_industry_taxonomy_unavailable_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=stock_sector;gap_class=official_industry_taxonomy_unavailable_gap"
-    },
-    {
-      "field": "missing_sector_stock",
-      "target_field": "stock_sector",
-      "listing_key": "NSE_IN::SHAHINVEST",
-      "ticker": "SHAHINVEST",
-      "exchange": "NSE_IN",
-      "asset_type": "Stock",
-      "name": "Shah Investor's Home Limited",
-      "gap_class": "official_industry_taxonomy_unavailable_gap",
-      "review_needed": "true",
-      "confidence_policy": "An implemented official venue source already covers the listing, but the residual row has no canonical stock-sector value exposed or safely mappable; keep blank until a stronger official taxonomy source appears.",
-      "recommended_next_source": "Implemented official venue source layer; residual row needs a stronger official taxonomy/detail source.",
-      "source_gate": "Keep stock_sector blank until an official taxonomy source exposes a canonical mappable industry value.",
-      "source_gap_context": "listing_key=NSE_IN::SHAHINVEST;exchange=NSE_IN;ticker=SHAHINVEST;asset_type=Stock;field=missing_sector_stock;target_field=stock_sector",
       "classification_context": "gap_class=official_industry_taxonomy_unavailable_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=stock_sector;gap_class=official_industry_taxonomy_unavailable_gap"
     },
