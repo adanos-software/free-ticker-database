@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-24T20:31:08Z",
+  "generated_at": "2026-12-25T08:08:03Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
-  "conflict_count": 2187,
-  "decision_rows": 7327,
+  "conflict_count": 2185,
+  "decision_rows": 7321,
   "action_counts": {
     "kept_listing_keyed_identifier": 1318,
     "proposed_clear_conflicting_identifier": 1070,
-    "quarantined_unresolved_identifier": 4939
+    "quarantined_unresolved_identifier": 4933
   },
   "cleared_rows": 0,
   "proposed_clear_rows": 1070,
-  "quarantined_rows": 4939,
+  "quarantined_rows": 4933,
   "retained_rows": 1318,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
@@ -10264,7 +10264,7 @@
       "listing_key": "FSX::EXF1",
       "ticker": "EXF1",
       "exchange": "FSX",
-      "name": "Sichuan Expressway Company Limited",
+      "name": "Sichuan Expressway Group Company Limited",
       "asset_type": "Stock",
       "action": "proposed_clear_conflicting_identifier",
       "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
@@ -10290,7 +10290,7 @@
       "listing_key": "OTC::SEXHF",
       "ticker": "SEXHF",
       "exchange": "OTC",
-      "name": "Sichuan Expressway Company Limited",
+      "name": "Sichuan Expressway Group Company Limited",
       "asset_type": "Stock",
       "action": "proposed_clear_conflicting_identifier",
       "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
@@ -21049,45 +21049,6 @@
       "retained_isin": "FR0000121691"
     },
     {
-      "conflict_id": "fe5e52c100cee1911c02",
-      "isin": "FR0000124570",
-      "listing_key": "Euronext::OPM",
-      "ticker": "OPM",
-      "exchange": "Euronext",
-      "name": "OPmobility SE",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "FR0000124570"
-    },
-    {
-      "conflict_id": "fe5e52c100cee1911c02",
-      "isin": "FR0000124570",
-      "listing_key": "LSE::0NW1",
-      "ticker": "0NW1",
-      "exchange": "LSE",
-      "name": "Compagnie Plastic Omnium SE",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "FR0000124570"
-    },
-    {
-      "conflict_id": "fe5e52c100cee1911c02",
-      "isin": "FR0000124570",
-      "listing_key": "OTC::PASTF",
-      "ticker": "PASTF",
-      "exchange": "OTC",
-      "name": "OPmobility SE",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "FR0000124570"
-    },
-    {
       "conflict_id": "98e50fee0be70af03d91",
       "isin": "FR0000130452",
       "listing_key": "Euronext::FGR",
@@ -26184,7 +26145,7 @@
       "retained_isin": "GB00BVMN1558"
     },
     {
-      "conflict_id": "7f6424656636aefe25f3",
+      "conflict_id": "09d141bbbd28d868d155",
       "isin": "GB00BVZK7T90",
       "listing_key": "AMS::UNA",
       "ticker": "UNA",
@@ -26197,7 +26158,7 @@
       "retained_isin": "GB00BVZK7T90"
     },
     {
-      "conflict_id": "7f6424656636aefe25f3",
+      "conflict_id": "09d141bbbd28d868d155",
       "isin": "GB00BVZK7T90",
       "listing_key": "LSE::ULVR",
       "ticker": "ULVR",
@@ -26210,7 +26171,20 @@
       "retained_isin": "GB00BVZK7T90"
     },
     {
-      "conflict_id": "7f6424656636aefe25f3",
+      "conflict_id": "09d141bbbd28d868d155",
+      "isin": "GB00BVZK7T90",
+      "listing_key": "OTC::UNLYF",
+      "ticker": "UNLYF",
+      "exchange": "OTC",
+      "name": "Unilever PLC",
+      "asset_type": "Stock",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "GB00BVZK7T90"
+    },
+    {
+      "conflict_id": "09d141bbbd28d868d155",
       "isin": "GB00BVZK7T90",
       "listing_key": "XETRA::UNV0",
       "ticker": "UNV0",
@@ -87711,58 +87685,6 @@
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
       "evidence_status": "conflicting_official_exact_matches",
       "retained_isin": "US75281A1097"
-    },
-    {
-      "conflict_id": "cdc8f935ab0fa56b356a",
-      "isin": "US75513E1010",
-      "listing_key": "FSX::5UR",
-      "ticker": "5UR",
-      "exchange": "FSX",
-      "name": "RTX Corp",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "US75513E1010"
-    },
-    {
-      "conflict_id": "cdc8f935ab0fa56b356a",
-      "isin": "US75513E1010",
-      "listing_key": "LSE::0R2N",
-      "ticker": "0R2N",
-      "exchange": "LSE",
-      "name": "RTX Corporation",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "US75513E1010"
-    },
-    {
-      "conflict_id": "cdc8f935ab0fa56b356a",
-      "isin": "US75513E1010",
-      "listing_key": "NYSE::RTX",
-      "ticker": "RTX",
-      "exchange": "NYSE",
-      "name": "RTX Corporation",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "US75513E1010"
-    },
-    {
-      "conflict_id": "cdc8f935ab0fa56b356a",
-      "isin": "US75513E1010",
-      "listing_key": "XETRA::5UR",
-      "ticker": "5UR",
-      "exchange": "XETRA",
-      "name": "Raytheon Technologies Corp",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "US75513E1010"
     },
     {
       "conflict_id": "4d79dbea0b86970e99dd",

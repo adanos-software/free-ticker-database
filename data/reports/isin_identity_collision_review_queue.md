@@ -1,6 +1,6 @@
 # ISIN Identity Collision Review Queue
 
-Generated: `2026-12-24T20:36:06Z`
+Generated: `2026-12-25T08:08:57Z`
 
 Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by distinct issuer names (a provable anomaly) and applies no ISIN, country, or name change without official listing-keyed evidence.
 
@@ -8,35 +8,35 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 
 | Metric | Value |
 | --- | ---: |
-| Collision groups | 115 |
-| Listings involved | 339 |
-| Ticker-collision groups | 29 |
+| Collision groups | 113 |
+| Listings involved | 332 |
+| Ticker-collision groups | 28 |
 | Open groups | 23 |
-| Closed same-issuer reviewed | 92 |
+| Closed same-issuer reviewed | 90 |
 | Direct identifier apply allowed rows | 0 |
 
 ## Decision Candidates
 
 | Decision candidate | Groups |
 | --- | ---: |
-| isin_shared_by_distinct_issuers | 86 |
-| ticker_collision_isin_misassignment_suspected | 29 |
+| isin_shared_by_distinct_issuers | 85 |
+| ticker_collision_isin_misassignment_suspected | 28 |
 
 ## Next Review Batches
 
 | Decision candidate | Registered country | Groups |
 | --- | --- | ---: |
 | isin_shared_by_distinct_issuers | United States | 26 |
-| ticker_collision_isin_misassignment_suspected | United States | 12 |
+| ticker_collision_isin_misassignment_suspected | United States | 11 |
 | isin_shared_by_distinct_issuers | Singapore | 8 |
 | isin_shared_by_distinct_issuers | Germany | 6 |
 | isin_shared_by_distinct_issuers | Sweden | 6 |
 | ticker_collision_isin_misassignment_suspected | Germany | 6 |
 | isin_shared_by_distinct_issuers | Cayman Islands | 5 |
-| isin_shared_by_distinct_issuers | France | 4 |
 | isin_shared_by_distinct_issuers | Switzerland | 4 |
 | isin_shared_by_distinct_issuers | Canada | 3 |
 | isin_shared_by_distinct_issuers | China | 3 |
+| isin_shared_by_distinct_issuers | France | 3 |
 | isin_shared_by_distinct_issuers | India | 3 |
 | ticker_collision_isin_misassignment_suspected | India | 3 |
 | isin_shared_by_distinct_issuers | Australia | 2 |
