@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-25T08:23:47Z",
+  "generated_at": "2026-12-25T16:02:11Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
-  "conflict_count": 2186,
-  "decision_rows": 7323,
+  "conflict_count": 2183,
+  "decision_rows": 7312,
   "action_counts": {
-    "kept_listing_keyed_identifier": 1319,
-    "proposed_clear_conflicting_identifier": 1071,
-    "quarantined_unresolved_identifier": 4933
+    "kept_listing_keyed_identifier": 1314,
+    "proposed_clear_conflicting_identifier": 1068,
+    "quarantined_unresolved_identifier": 4930
   },
   "cleared_rows": 0,
-  "proposed_clear_rows": 1071,
-  "quarantined_rows": 4933,
-  "retained_rows": 1319,
+  "proposed_clear_rows": 1068,
+  "quarantined_rows": 4930,
+  "retained_rows": 1314,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
     {
@@ -5395,58 +5395,6 @@
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
       "evidence_status": "no_decisive_listing_keyed_evidence",
       "retained_isin": "CA44861U4063"
-    },
-    {
-      "conflict_id": "dcd829f689881dab29ce",
-      "isin": "CA4509131088",
-      "listing_key": "FSX::IAL",
-      "ticker": "IAL",
-      "exchange": "FSX",
-      "name": "IAMGOLD Corporation",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "CA4509131088"
-    },
-    {
-      "conflict_id": "dcd829f689881dab29ce",
-      "isin": "CA4509131088",
-      "listing_key": "NYSE::IAG",
-      "ticker": "IAG",
-      "exchange": "NYSE",
-      "name": "IAMGold Corporation",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "CA4509131088"
-    },
-    {
-      "conflict_id": "dcd829f689881dab29ce",
-      "isin": "CA4509131088",
-      "listing_key": "TSX::IMG",
-      "ticker": "IMG",
-      "exchange": "TSX",
-      "name": "IAMGold Corporation",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "CA4509131088"
-    },
-    {
-      "conflict_id": "dcd829f689881dab29ce",
-      "isin": "CA4509131088",
-      "listing_key": "XSTU::IAL",
-      "ticker": "IAL",
-      "exchange": "XSTU",
-      "name": "IAMGOLD (IAL.SG)",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "CA4509131088"
     },
     {
       "conflict_id": "5496db08c4f69c7a36c9",
@@ -20841,58 +20789,6 @@
       "retained_isin": "FR0000120966"
     },
     {
-      "conflict_id": "d47b205fe508a23aae67",
-      "isin": "FR0000121147",
-      "listing_key": "Euronext::FRVIA",
-      "ticker": "FRVIA",
-      "exchange": "Euronext",
-      "name": "Forvia SE",
-      "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "FR0000121147"
-    },
-    {
-      "conflict_id": "d47b205fe508a23aae67",
-      "isin": "FR0000121147",
-      "listing_key": "LSE::0MGR",
-      "ticker": "0MGR",
-      "exchange": "LSE",
-      "name": "Faurecia",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "The listing identity is unresolved; the existing assertion is quarantined without mutation.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "FR0000121147"
-    },
-    {
-      "conflict_id": "d47b205fe508a23aae67",
-      "isin": "FR0000121147",
-      "listing_key": "OTC::FURCF",
-      "ticker": "FURCF",
-      "exchange": "OTC",
-      "name": "FORVIA SE/ADR",
-      "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "FR0000121147"
-    },
-    {
-      "conflict_id": "d47b205fe508a23aae67",
-      "isin": "FR0000121147",
-      "listing_key": "XETRA::FAU",
-      "ticker": "FAU",
-      "exchange": "XETRA",
-      "name": "Forvia SE",
-      "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "FR0000121147"
-    },
-    {
       "conflict_id": "9f21031cd3e7f018f1df",
       "isin": "FR0000121329",
       "listing_key": "Euronext::HO",
@@ -23480,7 +23376,7 @@
       "retained_isin": "FR001400IUV6"
     },
     {
-      "conflict_id": "887517600c87da9c68e6",
+      "conflict_id": "67a2fcbf67aa47e4327e",
       "isin": "FR001400NLM4",
       "listing_key": "Euronext::EMEIS",
       "ticker": "EMEIS",
@@ -23493,7 +23389,7 @@
       "retained_isin": "FR001400NLM4"
     },
     {
-      "conflict_id": "887517600c87da9c68e6",
+      "conflict_id": "67a2fcbf67aa47e4327e",
       "isin": "FR001400NLM4",
       "listing_key": "FSX::OPA1",
       "ticker": "OPA1",
@@ -23506,12 +23402,25 @@
       "retained_isin": "FR001400NLM4"
     },
     {
-      "conflict_id": "887517600c87da9c68e6",
+      "conflict_id": "67a2fcbf67aa47e4327e",
       "isin": "FR001400NLM4",
       "listing_key": "LSE::0NEX",
       "ticker": "0NEX",
       "exchange": "LSE",
       "name": "Orpea SA",
+      "asset_type": "Stock",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "FR001400NLM4"
+    },
+    {
+      "conflict_id": "67a2fcbf67aa47e4327e",
+      "isin": "FR001400NLM4",
+      "listing_key": "OTC::ORPEF",
+      "ticker": "ORPEF",
+      "exchange": "OTC",
+      "name": "EMEIS SA",
       "asset_type": "Stock",
       "action": "quarantined_unresolved_identifier",
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
@@ -25064,45 +24973,6 @@
       "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
       "evidence_status": "official_exact_listing_match",
       "retained_isin": "GB00B1Z4ST84"
-    },
-    {
-      "conflict_id": "7c6318447b8467e15602",
-      "isin": "GB00B23JN426",
-      "listing_key": "FSX::9OC",
-      "ticker": "9OC",
-      "exchange": "FSX",
-      "name": "Oracle Power PLC",
-      "asset_type": "Stock",
-      "action": "proposed_clear_conflicting_identifier",
-      "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "GB00B23JN426"
-    },
-    {
-      "conflict_id": "7c6318447b8467e15602",
-      "isin": "GB00B23JN426",
-      "listing_key": "LSE::ORCP",
-      "ticker": "ORCP",
-      "exchange": "LSE",
-      "name": "Oracle Coalfields Plc",
-      "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "GB00B23JN426"
-    },
-    {
-      "conflict_id": "7c6318447b8467e15602",
-      "isin": "GB00B23JN426",
-      "listing_key": "XSTU::9OC",
-      "ticker": "9OC",
-      "exchange": "XSTU",
-      "name": "Oracle Power plc",
-      "asset_type": "Stock",
-      "action": "proposed_clear_conflicting_identifier",
-      "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "GB00B23JN426"
     },
     {
       "conflict_id": "93467d2cc2386a6e0b0f",
@@ -67298,8 +67168,8 @@
       "name": "AECOM",
       "asset_type": "Stock",
       "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
+      "reason": "The listing identity is unresolved; the existing assertion is quarantined without mutation.",
+      "evidence_status": "official_exact_listing_match",
       "retained_isin": "US00766T1007"
     },
     {
@@ -67311,8 +67181,8 @@
       "name": "AECOM",
       "asset_type": "Stock",
       "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
+      "reason": "The listing identity is unresolved; the existing assertion is quarantined without mutation.",
+      "evidence_status": "official_exact_listing_match",
       "retained_isin": "US00766T1007"
     },
     {
@@ -67321,11 +67191,11 @@
       "listing_key": "NYSE::ACM",
       "ticker": "ACM",
       "exchange": "NYSE",
-      "name": "Aecom Technology Corporation",
+      "name": "AECOM",
       "asset_type": "Stock",
       "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
+      "reason": "The listing identity is unresolved; the existing assertion is quarantined without mutation.",
+      "evidence_status": "official_exact_listing_match",
       "retained_isin": "US00766T1007"
     },
     {
@@ -67336,9 +67206,9 @@
       "exchange": "XETRA",
       "name": "AECOM             DL -,01",
       "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
+      "action": "kept_listing_keyed_identifier",
+      "reason": "One coherent identity family has decisive listing-keyed evidence.",
+      "evidence_status": "official_exact_listing_match",
       "retained_isin": "US00766T1007"
     },
     {
@@ -67350,8 +67220,8 @@
       "name": "AECOM",
       "asset_type": "Stock",
       "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
+      "reason": "The listing identity is unresolved; the existing assertion is quarantined without mutation.",
+      "evidence_status": "official_exact_listing_match",
       "retained_isin": "US00766T1007"
     },
     {
@@ -68016,45 +67886,6 @@
       "reason": "One coherent identity family has decisive listing-keyed evidence.",
       "evidence_status": "official_exact_listing_match",
       "retained_isin": "US01626W2008"
-    },
-    {
-      "conflict_id": "1846403a7950ec3a4de9",
-      "isin": "US01675A2087",
-      "listing_key": "FSX::8W80",
-      "ticker": "8W80",
-      "exchange": "FSX",
-      "name": "Allbirds, Inc.",
-      "asset_type": "Stock",
-      "action": "proposed_clear_conflicting_identifier",
-      "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "US01675A2087"
-    },
-    {
-      "conflict_id": "1846403a7950ec3a4de9",
-      "isin": "US01675A2087",
-      "listing_key": "NASDAQ::BIRD",
-      "ticker": "BIRD",
-      "exchange": "NASDAQ",
-      "name": "Smartbird, Inc.",
-      "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "US01675A2087"
-    },
-    {
-      "conflict_id": "1846403a7950ec3a4de9",
-      "isin": "US01675A2087",
-      "listing_key": "XETRA::8W80",
-      "ticker": "8W80",
-      "exchange": "XETRA",
-      "name": "SMARTBIRD INC. CL.A",
-      "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "US01675A2087"
     },
     {
       "conflict_id": "238767c47f9c1947a4ab",
@@ -76362,6 +76193,32 @@
       "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
       "evidence_status": "official_exact_listing_match",
       "retained_isin": "US3030751057"
+    },
+    {
+      "conflict_id": "7f725074d4c476ef816a",
+      "isin": "US30329Y4035",
+      "listing_key": "NASDAQ::FGC",
+      "ticker": "FGC",
+      "exchange": "NASDAQ",
+      "name": "FG Communities Holdings Inc. - Common Stock",
+      "asset_type": "Stock",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "no_decisive_listing_keyed_evidence",
+      "retained_isin": "US30329Y4035"
+    },
+    {
+      "conflict_id": "7f725074d4c476ef816a",
+      "isin": "US30329Y4035",
+      "listing_key": "NASDAQ::FGNX",
+      "ticker": "FGNX",
+      "exchange": "NASDAQ",
+      "name": "FG Nexus Inc.",
+      "asset_type": "Stock",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "no_decisive_listing_keyed_evidence",
+      "retained_isin": "US30329Y4035"
     },
     {
       "conflict_id": "188b7d664fe46726c128",

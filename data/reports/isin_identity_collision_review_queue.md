@@ -1,6 +1,6 @@
 # ISIN Identity Collision Review Queue
 
-Generated: `2026-12-25T08:24:27Z`
+Generated: `2026-12-25T16:02:52Z`
 
 Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by distinct issuer names (a provable anomaly) and applies no ISIN, country, or name change without official listing-keyed evidence.
 
@@ -8,11 +8,11 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 
 | Metric | Value |
 | --- | ---: |
-| Collision groups | 113 |
-| Listings involved | 332 |
-| Ticker-collision groups | 28 |
-| Open groups | 23 |
-| Closed same-issuer reviewed | 90 |
+| Collision groups | 112 |
+| Listings involved | 330 |
+| Ticker-collision groups | 27 |
+| Open groups | 24 |
+| Closed same-issuer reviewed | 88 |
 | Direct identifier apply allowed rows | 0 |
 
 ## Decision Candidates
@@ -20,14 +20,14 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 | Decision candidate | Groups |
 | --- | ---: |
 | isin_shared_by_distinct_issuers | 85 |
-| ticker_collision_isin_misassignment_suspected | 28 |
+| ticker_collision_isin_misassignment_suspected | 27 |
 
 ## Next Review Batches
 
 | Decision candidate | Registered country | Groups |
 | --- | --- | ---: |
 | isin_shared_by_distinct_issuers | United States | 26 |
-| ticker_collision_isin_misassignment_suspected | United States | 11 |
+| ticker_collision_isin_misassignment_suspected | United States | 10 |
 | isin_shared_by_distinct_issuers | Singapore | 8 |
 | isin_shared_by_distinct_issuers | Germany | 6 |
 | isin_shared_by_distinct_issuers | Sweden | 6 |
@@ -70,6 +70,7 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 | SG1T75931496 | Singapore | 4 | - | Singapore Telecommunications Limited \| Singtel 10 |
 | US47759T1007 | United States | 4 | - | Jinko Holdings Limited \| JinkoSolar Holding Co., Ltd. |
 | CA00809Q1054 | Canada | 3 | - | Aetherion Technologies Inc. \| Westport Fuel Systems Inc. |
+| FR001400NLM4 | France | 3 | - | EMEIS SA \| Orpea SA |
 | GRS298343005 | Greece | 3 | - | HELLENiQ ENERGY Holdings S.A. \| Hellenic Petroleum S.A |
 | INE288A01013 | India | 3 | - | Bajaj Nivesh Limited \| Maharashtra Scooters Limited |
 | INE398B01018 | India | 3 | - | MRO-TEK Networks Limited \| UMIYA BUILDCON LIMITED |
