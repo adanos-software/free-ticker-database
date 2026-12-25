@@ -5,16 +5,16 @@
     "classification_counts": {
       "alternate_listing_line": 5132,
       "ambiguous_same_venue_identifier": 200,
-      "exact_identity_conflict": 12607,
-      "exact_match": 105844,
+      "exact_identity_conflict": 12606,
+      "exact_match": 105845,
       "missing_from_database": 38746,
       "normalization_candidate": 1855,
       "out_of_scope": 8215
     },
-    "coverage_credited_keys": 105844,
+    "coverage_credited_keys": 105845,
     "unclassified_rows": 0,
     "in_scope_missing_rows": 38746,
-    "identity_conflict_rows": 12607,
+    "identity_conflict_rows": 12606,
     "mapping_candidate_rows": 1855
   },
   "rows": [
@@ -77650,7 +77650,7 @@
     {"reconciliation_key":"lse_company_reports::LSE::BEL2","source_key":"lse_company_reports","reference_key":"LSE::BEL2","exchange":"LSE","ticker":"BEL2","asset_types":"Stock","names":"RCB BONDS PLC BELONG LTD 7.50% SOC BDS 07/07/30","isins":"","reference_scopes":"listed_companies_subset","source_row_count":1,"classification":"out_of_scope","coverage_credit":"false","matched_listing_keys":"","evidence":"name indicates non-target instrument: bonds"},
     {"reconciliation_key":"lse_company_reports::LSE::BELS","source_key":"lse_company_reports","reference_key":"LSE::BELS","exchange":"LSE","ticker":"BELS","asset_types":"Stock","names":"MORTIMER BTL 2020-1 PLC CLS D MTG BKD FRN 21/06/52","isins":"","reference_scopes":"listed_companies_subset","source_row_count":1,"classification":"missing_from_database","coverage_credit":"false","matched_listing_keys":"","evidence":"No venue-specific identity-compatible listing was found."},
     {"reconciliation_key":"lse_company_reports::LSE::BEM","source_key":"lse_company_reports","reference_key":"LSE::BEM","exchange":"LSE","ticker":"BEM","asset_types":"Stock","names":"BEOWULF MINING PLC ORD 5P","isins":"","reference_scopes":"listed_companies_subset","source_row_count":1,"classification":"exact_match","coverage_credit":"true","matched_listing_keys":"LSE::BEM","evidence":"Venue, symbol, and instrument identity match exactly."},
-    {"reconciliation_key":"lse_company_reports::LSE::BEMO","source_key":"lse_company_reports","reference_key":"LSE::BEMO","exchange":"LSE","ticker":"BEMO","asset_types":"Stock","names":"BARINGS EMERGING EMEA OPPORTUN. PLC ORD 10P","isins":"","reference_scopes":"listed_companies_subset","source_row_count":1,"classification":"exact_identity_conflict","coverage_credit":"false","matched_listing_keys":"LSE::BEMO","evidence":"official and current names do not form one conservative identity family"},
+    {"reconciliation_key":"lse_company_reports::LSE::BEMO","source_key":"lse_company_reports","reference_key":"LSE::BEMO","exchange":"LSE","ticker":"BEMO","asset_types":"Stock","names":"BARINGS EMERGING EMEA OPPORTUN. PLC ORD 10P","isins":"","reference_scopes":"listed_companies_subset","source_row_count":1,"classification":"exact_match","coverage_credit":"true","matched_listing_keys":"LSE::BEMO","evidence":"Venue, symbol, and instrument identity match exactly."},
     {"reconciliation_key":"lse_company_reports::LSE::BENE","source_key":"lse_company_reports","reference_key":"LSE::BENE","exchange":"LSE","ticker":"BENE","asset_types":"Stock","names":"WISDOMTREE MULTI ASSET ISSUER PLC WISDOMTREE ENERGY ENHANCED","isins":"","reference_scopes":"listed_companies_subset","source_row_count":1,"classification":"exact_identity_conflict","coverage_credit":"false","matched_listing_keys":"LSE::BENE","evidence":"asset type conflict: official=Stock, current=ETF"},
     {"reconciliation_key":"lse_company_reports::LSE::BERI","source_key":"lse_company_reports","reference_key":"LSE::BERI","exchange":"LSE","ticker":"BERI","asset_types":"Stock","names":"BLACKROCK ENERGY & RES. INC.TST PLC ORD 1P","isins":"","reference_scopes":"listed_companies_subset","source_row_count":1,"classification":"missing_from_database","coverage_credit":"false","matched_listing_keys":"","evidence":"No venue-specific identity-compatible listing was found."},
     {"reconciliation_key":"lse_company_reports::LSE::BETH","source_key":"lse_company_reports","reference_key":"LSE::BETH","exchange":"LSE","ticker":"BETH","asset_types":"Stock","names":"BITWISE EUROPE GMBH BITWISE PHYSICAL ETHEREUM ETP","isins":"","reference_scopes":"listed_companies_subset","source_row_count":1,"classification":"missing_from_database","coverage_credit":"false","matched_listing_keys":"","evidence":"No venue-specific identity-compatible listing was found."},
