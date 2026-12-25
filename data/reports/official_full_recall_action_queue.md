@@ -10,8 +10,8 @@ Rows: `21`
 | 1 | FSX | 56.27 | 6026 | 4480 | refresh_only |
 | 2 | OTC | 69.47 | 3632 | 27 | not_in_supplement_allowlist |
 | 3 | LSE | 73.54 | 2849 | 415 | not_in_supplement_allowlist |
-| 4 | NYSE | 60.22 | 1276 | 563 | not_in_supplement_allowlist |
-| 5 | NASDAQ | 83.81 | 901 | 38 | not_in_supplement_allowlist |
+| 4 | NYSE | 60.21 | 1277 | 563 | not_in_supplement_allowlist |
+| 5 | NASDAQ | 83.78 | 903 | 38 | not_in_supplement_allowlist |
 | 6 | B3 | 75.6 | 488 | 0 | collision_free_supplement |
 | 7 | UPCOM | 0.67 | 295 | 521 | not_in_supplement_allowlist |
 | 8 | KOSDAQ | 87.34 | 230 | 3 | not_in_supplement_allowlist |
