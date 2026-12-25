@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-24T08:59:16Z",
+    "generated_at": "2026-12-25T08:24:27Z",
     "policy": "ISIN identity collisions are reported for review only. No ISIN, country, name, or scope change is authorized without official listing-keyed evidence.",
     "source_files": {
       "listings_csv": "data/listings.csv",
@@ -744,62 +744,6 @@
       "review_gate": "Do not change, blank, or reassign any ISIN, country, or name until official listing-keyed identifier evidence (national numbering agency / issuer / exchange security master) confirms which listing holds the ISIN.",
       "review_queue": "manual_isin_identity_review",
       "shared_tickers": "6PU"
-    },
-    {
-      "_members": [
-        {
-          "asset_type": "Stock",
-          "country": "United States",
-          "country_code": "US",
-          "exchange": "FSX",
-          "listing_key": "FSX::5UR",
-          "name": "RTX Corp",
-          "ticker": "5UR"
-        },
-        {
-          "asset_type": "Stock",
-          "country": "United States",
-          "country_code": "US",
-          "exchange": "LSE",
-          "listing_key": "LSE::0R2N",
-          "name": "RTX Corporation",
-          "ticker": "0R2N"
-        },
-        {
-          "asset_type": "Stock",
-          "country": "United States",
-          "country_code": "US",
-          "exchange": "NYSE",
-          "listing_key": "NYSE::RTX",
-          "name": "RTX Corporation",
-          "ticker": "RTX"
-        },
-        {
-          "asset_type": "Stock",
-          "country": "United States",
-          "country_code": "US",
-          "exchange": "XETRA",
-          "listing_key": "XETRA::5UR",
-          "name": "Raytheon Technologies Corp",
-          "ticker": "5UR"
-        }
-      ],
-      "closure_status": "closed_same_issuer_reviewed",
-      "cluster_count": "2",
-      "collision_signals": "name_clusters_disjoint;ticker_collision;registered_country_known",
-      "decision_candidate": "ticker_collision_isin_misassignment_suspected",
-      "isin": "US75513E1010",
-      "isin_valid": "true",
-      "listing_count": "4",
-      "listing_keys": "FSX::5UR|LSE::0R2N|NYSE::RTX|XETRA::5UR",
-      "member_exchanges": "FSX | LSE | NYSE | XETRA",
-      "member_names": "RTX Corporation | Raytheon Technologies Corp",
-      "member_tickers": "0R2N | 5UR | RTX",
-      "recommended_next_source": "Official national numbering agency (ISIN registry) or issuer/exchange security master keyed to the exact listing_key.",
-      "registered_country": "United States",
-      "review_gate": "Do not change, blank, or reassign any ISIN, country, or name until official listing-keyed identifier evidence (national numbering agency / issuer / exchange security master) confirms which listing holds the ISIN.",
-      "review_queue": "manual_isin_identity_review",
-      "shared_tickers": "5UR"
     },
     {
       "_members": [
@@ -2686,45 +2630,45 @@
       "_members": [
         {
           "asset_type": "Stock",
-          "country": "Bermuda",
-          "country_code": "BM",
+          "country": "Canada",
+          "country_code": "CA",
           "exchange": "FSX",
-          "listing_key": "FSX::0FF",
-          "name": "2020 Bulkers Ltd.",
-          "ticker": "0FF"
+          "listing_key": "FSX::WPI",
+          "name": "Westport Fuel Systems Inc.",
+          "ticker": "WPI"
         },
         {
           "asset_type": "Stock",
-          "country": "Bermuda",
-          "country_code": "BM",
-          "exchange": "OSL",
-          "listing_key": "OSL::AHTS",
-          "name": "AHTS GROUP",
-          "ticker": "AHTS"
+          "country": "Canada",
+          "country_code": "CA",
+          "exchange": "NASDAQ",
+          "listing_key": "NASDAQ::AETR",
+          "name": "Aetherion Technologies Inc.",
+          "ticker": "AETR"
         },
         {
           "asset_type": "Stock",
-          "country": "Bermuda",
-          "country_code": "BM",
-          "exchange": "OTC",
-          "listing_key": "OTC::TTBKF",
-          "name": "2020 Bulkers Ltd",
-          "ticker": "TTBKF"
+          "country": "Canada",
+          "country_code": "CA",
+          "exchange": "TSX",
+          "listing_key": "TSX::WPRT",
+          "name": "Westport Fuel Systems Inc",
+          "ticker": "WPRT"
         }
       ],
       "closure_status": "open_needs_official_identifier_evidence",
       "cluster_count": "2",
       "collision_signals": "name_clusters_disjoint;registered_country_known",
       "decision_candidate": "isin_shared_by_distinct_issuers",
-      "isin": "BMG9156K1018",
+      "isin": "CA00809Q1054",
       "isin_valid": "true",
       "listing_count": "3",
-      "listing_keys": "FSX::0FF|OSL::AHTS|OTC::TTBKF",
-      "member_exchanges": "FSX | OSL | OTC",
-      "member_names": "2020 Bulkers Ltd. | AHTS GROUP",
-      "member_tickers": "0FF | AHTS | TTBKF",
+      "listing_keys": "FSX::WPI|NASDAQ::AETR|TSX::WPRT",
+      "member_exchanges": "FSX | NASDAQ | TSX",
+      "member_names": "Aetherion Technologies Inc. | Westport Fuel Systems Inc.",
+      "member_tickers": "AETR | WPI | WPRT",
       "recommended_next_source": "Official national numbering agency (ISIN registry) or issuer/exchange security master keyed to the exact listing_key.",
-      "registered_country": "Bermuda",
+      "registered_country": "Canada",
       "review_gate": "Do not change, blank, or reassign any ISIN, country, or name until official listing-keyed identifier evidence (national numbering agency / issuer / exchange security master) confirms which listing holds the ISIN.",
       "review_queue": "manual_isin_identity_review",
       "shared_tickers": ""
@@ -2770,53 +2714,6 @@
       "member_exchanges": "FSX | OTC | TSXV",
       "member_names": "STILLW.CRIT.MINERAL CORP. | Stillwater Critical Minerals Corp",
       "member_tickers": "J0G | PGE | PGEZF",
-      "recommended_next_source": "Official national numbering agency (ISIN registry) or issuer/exchange security master keyed to the exact listing_key.",
-      "registered_country": "Canada",
-      "review_gate": "Do not change, blank, or reassign any ISIN, country, or name until official listing-keyed identifier evidence (national numbering agency / issuer / exchange security master) confirms which listing holds the ISIN.",
-      "review_queue": "manual_isin_identity_review",
-      "shared_tickers": ""
-    },
-    {
-      "_members": [
-        {
-          "asset_type": "Stock",
-          "country": "Canada",
-          "country_code": "CA",
-          "exchange": "FSX",
-          "listing_key": "FSX::WPI",
-          "name": "Westport Fuel Systems Inc.",
-          "ticker": "WPI"
-        },
-        {
-          "asset_type": "Stock",
-          "country": "Canada",
-          "country_code": "CA",
-          "exchange": "NASDAQ",
-          "listing_key": "NASDAQ::AETR",
-          "name": "Aetherion Technologies Inc.",
-          "ticker": "AETR"
-        },
-        {
-          "asset_type": "Stock",
-          "country": "Canada",
-          "country_code": "CA",
-          "exchange": "TSX",
-          "listing_key": "TSX::WPRT",
-          "name": "Westport Fuel Systems Inc",
-          "ticker": "WPRT"
-        }
-      ],
-      "closure_status": "closed_same_issuer_reviewed",
-      "cluster_count": "2",
-      "collision_signals": "name_clusters_disjoint;registered_country_known",
-      "decision_candidate": "isin_shared_by_distinct_issuers",
-      "isin": "CA9609085076",
-      "isin_valid": "true",
-      "listing_count": "3",
-      "listing_keys": "FSX::WPI|NASDAQ::AETR|TSX::WPRT",
-      "member_exchanges": "FSX | NASDAQ | TSX",
-      "member_names": "Aetherion Technologies Inc. | Westport Fuel Systems Inc.",
-      "member_tickers": "AETR | WPI | WPRT",
       "recommended_next_source": "Official national numbering agency (ISIN registry) or issuer/exchange security master keyed to the exact listing_key.",
       "registered_country": "Canada",
       "review_gate": "Do not change, blank, or reassign any ISIN, country, or name until official listing-keyed identifier evidence (national numbering agency / issuer / exchange security master) confirms which listing holds the ISIN.",
@@ -3054,53 +2951,6 @@
       "member_tickers": "0QGG | BRNK | DDCCF",
       "recommended_next_source": "Official national numbering agency (ISIN registry) or issuer/exchange security master keyed to the exact listing_key.",
       "registered_country": "Germany",
-      "review_gate": "Do not change, blank, or reassign any ISIN, country, or name until official listing-keyed identifier evidence (national numbering agency / issuer / exchange security master) confirms which listing holds the ISIN.",
-      "review_queue": "manual_isin_identity_review",
-      "shared_tickers": ""
-    },
-    {
-      "_members": [
-        {
-          "asset_type": "Stock",
-          "country": "France",
-          "country_code": "FR",
-          "exchange": "Euronext",
-          "listing_key": "Euronext::OPM",
-          "name": "OPmobility SE",
-          "ticker": "OPM"
-        },
-        {
-          "asset_type": "Stock",
-          "country": "France",
-          "country_code": "FR",
-          "exchange": "LSE",
-          "listing_key": "LSE::0NW1",
-          "name": "Compagnie Plastic Omnium SE",
-          "ticker": "0NW1"
-        },
-        {
-          "asset_type": "Stock",
-          "country": "France",
-          "country_code": "FR",
-          "exchange": "OTC",
-          "listing_key": "OTC::PASTF",
-          "name": "OPmobility SE",
-          "ticker": "PASTF"
-        }
-      ],
-      "closure_status": "closed_same_issuer_reviewed",
-      "cluster_count": "2",
-      "collision_signals": "name_clusters_disjoint;registered_country_known",
-      "decision_candidate": "isin_shared_by_distinct_issuers",
-      "isin": "FR0000124570",
-      "isin_valid": "true",
-      "listing_count": "3",
-      "listing_keys": "Euronext::OPM|LSE::0NW1|OTC::PASTF",
-      "member_exchanges": "Euronext | LSE | OTC",
-      "member_names": "Compagnie Plastic Omnium SE | OPmobility SE",
-      "member_tickers": "0NW1 | OPM | PASTF",
-      "recommended_next_source": "Official national numbering agency (ISIN registry) or issuer/exchange security master keyed to the exact listing_key.",
-      "registered_country": "France",
       "review_gate": "Do not change, blank, or reassign any ISIN, country, or name until official listing-keyed identifier evidence (national numbering agency / issuer / exchange security master) confirms which listing holds the ISIN.",
       "review_queue": "manual_isin_identity_review",
       "shared_tickers": ""
@@ -5411,18 +5261,18 @@
     "advisory_policy": {
       "direct_identifier_apply_allowed_rows": 0,
       "identity_change_authorized": false,
-      "review_required_groups": 116,
+      "review_required_groups": 113,
       "source_gate": "ISIN identity collision rows are advisory only; apply no ISIN, country, name, scope, merge, or dedupe change without listing-keyed official identifier evidence and reviewer approval."
     },
-    "closed_groups": 93,
-    "collision_groups": 116,
+    "closed_groups": 90,
+    "collision_groups": 113,
     "decision_candidate_totals": {
-      "isin_shared_by_distinct_issuers": 87,
-      "ticker_collision_isin_misassignment_suspected": 29
+      "isin_shared_by_distinct_issuers": 85,
+      "ticker_collision_isin_misassignment_suspected": 28
     },
     "direct_identifier_apply_allowed_rows": 0,
-    "generated_at": "2026-12-24T08:59:16Z",
-    "listings_involved": 342,
+    "generated_at": "2026-12-25T08:24:27Z",
+    "listings_involved": 332,
     "next_review_batches": [
       {
         "collision_groups": 26,
@@ -5430,7 +5280,7 @@
         "registered_country": "United States"
       },
       {
-        "collision_groups": 12,
+        "collision_groups": 11,
         "decision_candidate": "ticker_collision_isin_misassignment_suspected",
         "registered_country": "United States"
       },
@@ -5462,17 +5312,7 @@
       {
         "collision_groups": 4,
         "decision_candidate": "isin_shared_by_distinct_issuers",
-        "registered_country": "France"
-      },
-      {
-        "collision_groups": 4,
-        "decision_candidate": "isin_shared_by_distinct_issuers",
         "registered_country": "Switzerland"
-      },
-      {
-        "collision_groups": 3,
-        "decision_candidate": "isin_shared_by_distinct_issuers",
-        "registered_country": "Bermuda"
       },
       {
         "collision_groups": 3,
@@ -5483,6 +5323,11 @@
         "collision_groups": 3,
         "decision_candidate": "isin_shared_by_distinct_issuers",
         "registered_country": "China"
+      },
+      {
+        "collision_groups": 3,
+        "decision_candidate": "isin_shared_by_distinct_issuers",
+        "registered_country": "France"
       },
       {
         "collision_groups": 3,
@@ -5498,6 +5343,11 @@
         "collision_groups": 2,
         "decision_candidate": "isin_shared_by_distinct_issuers",
         "registered_country": "Australia"
+      },
+      {
+        "collision_groups": 2,
+        "decision_candidate": "isin_shared_by_distinct_issuers",
+        "registered_country": "Bermuda"
       },
       {
         "collision_groups": 2,
@@ -5575,12 +5425,12 @@
     "registered_country_totals": {
       "Australia": 3,
       "Belgium": 1,
-      "Bermuda": 3,
+      "Bermuda": 2,
       "Canada": 5,
       "Cayman Islands": 5,
       "China": 3,
       "Denmark": 1,
-      "France": 4,
+      "France": 3,
       "Germany": 12,
       "Greece": 1,
       "India": 6,
@@ -5593,9 +5443,9 @@
       "Sweden": 6,
       "Switzerland": 4,
       "United Kingdom": 2,
-      "United States": 38,
+      "United States": 37,
       "unknown": 2
     },
-    "ticker_collision_groups": 29
+    "ticker_collision_groups": 28
   }
 }
