@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-25T23:17:12Z",
+    "generated_at": "2026-12-25T23:30:13Z",
     "rows": 103462,
     "csv_out": "data/reports/entry_quality.csv",
     "source_files": {
@@ -15,8 +15,8 @@
   "summary": {
     "status_counts": {
       "notice": 87,
-      "pass": 91983,
-      "source_gap": 11327,
+      "pass": 91987,
+      "source_gap": 11323,
       "warn": 65
     },
     "evidence_level_counts": {
@@ -29,13 +29,13 @@
       "high": 39,
       "low": 88,
       "medium": 28,
-      "source_gap": 11605
+      "source_gap": 11601
     },
     "issue_counts": {
       "official_reference_gap": 6772,
       "venue_missing_official_source": 3287,
       "expected_missing_primary_isin": 973,
-      "missing_stock_sector": 499,
+      "missing_stock_sector": 495,
       "low_company_name_overlap": 88,
       "missing_etf_category": 74,
       "official_isin_mismatch": 29,
@@ -57,8 +57,8 @@
       },
       {
         "exchange": "FSX",
-        "source_gap": 552,
-        "pass": 7590,
+        "source_gap": 551,
+        "pass": 7591,
         "warn": 1
       },
       {
@@ -148,14 +148,14 @@
         "notice": 68
       },
       {
-        "exchange": "NSE_IN",
-        "pass": 3504,
-        "source_gap": 100
-      },
-      {
         "exchange": "NYSE",
         "pass": 1919,
         "source_gap": 100
+      },
+      {
+        "exchange": "NSE_IN",
+        "pass": 3507,
+        "source_gap": 97
       }
     ]
   },
