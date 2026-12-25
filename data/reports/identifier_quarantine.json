@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-25T14:41:24Z",
+  "generated_at": "2026-12-25T15:31:35Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
-  "conflict_count": 2182,
-  "decision_rows": 7310,
+  "conflict_count": 2183,
+  "decision_rows": 7312,
   "action_counts": {
     "kept_listing_keyed_identifier": 1314,
     "proposed_clear_conflicting_identifier": 1068,
-    "quarantined_unresolved_identifier": 4928
+    "quarantined_unresolved_identifier": 4930
   },
   "cleared_rows": 0,
   "proposed_clear_rows": 1068,
-  "quarantined_rows": 4928,
+  "quarantined_rows": 4930,
   "retained_rows": 1314,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
@@ -76193,6 +76193,32 @@
       "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
       "evidence_status": "official_exact_listing_match",
       "retained_isin": "US3030751057"
+    },
+    {
+      "conflict_id": "7f725074d4c476ef816a",
+      "isin": "US30329Y4035",
+      "listing_key": "NASDAQ::FGC",
+      "ticker": "FGC",
+      "exchange": "NASDAQ",
+      "name": "FG Communities Holdings Inc. - Common Stock",
+      "asset_type": "Stock",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "no_decisive_listing_keyed_evidence",
+      "retained_isin": "US30329Y4035"
+    },
+    {
+      "conflict_id": "7f725074d4c476ef816a",
+      "isin": "US30329Y4035",
+      "listing_key": "NASDAQ::FGNX",
+      "ticker": "FGNX",
+      "exchange": "NASDAQ",
+      "name": "FG Nexus Inc.",
+      "asset_type": "Stock",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "no_decisive_listing_keyed_evidence",
+      "retained_isin": "US30329Y4035"
     },
     {
       "conflict_id": "188b7d664fe46726c128",

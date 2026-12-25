@@ -5,16 +5,16 @@
     "classification_counts": {
       "alternate_listing_line": 5133,
       "ambiguous_same_venue_identifier": 200,
-      "exact_identity_conflict": 12606,
-      "exact_match": 105852,
+      "exact_identity_conflict": 12607,
+      "exact_match": 105851,
       "missing_from_database": 38258,
       "normalization_candidate": 1838,
       "out_of_scope": 8185
     },
-    "coverage_credited_keys": 105852,
+    "coverage_credited_keys": 105851,
     "unclassified_rows": 0,
     "in_scope_missing_rows": 38258,
-    "identity_conflict_rows": 12606,
+    "identity_conflict_rows": 12607,
     "mapping_candidate_rows": 1838
   },
   "rows": [
@@ -2113,7 +2113,7 @@
     {"reconciliation_key":"asx_listed_companies::ASX::QUB","source_key":"asx_listed_companies","reference_key":"ASX::QUB","exchange":"ASX","ticker":"QUB","asset_types":"Stock","names":"QUBE HOLDINGS LIMITED","isins":"","reference_scopes":"listed_companies_subset","source_row_count":1,"classification":"exact_match","coverage_credit":"true","matched_listing_keys":"ASX::QUB","evidence":"Venue, symbol, and instrument identity match exactly."},
     {"reconciliation_key":"asx_listed_companies::ASX::QUE","source_key":"asx_listed_companies","reference_key":"ASX::QUE","exchange":"ASX","ticker":"QUE","asset_types":"Stock","names":"QUESTE COMMUNICATIONS LIMITED","isins":"","reference_scopes":"listed_companies_subset","source_row_count":1,"classification":"exact_match","coverage_credit":"true","matched_listing_keys":"ASX::QUE","evidence":"Venue, symbol, and instrument identity match exactly."},
     {"reconciliation_key":"asx_listed_companies::ASX::QXR","source_key":"asx_listed_companies","reference_key":"ASX::QXR","exchange":"ASX","ticker":"QXR","asset_types":"Stock","names":"QX RESOURCES LIMITED","isins":"","reference_scopes":"listed_companies_subset","source_row_count":1,"classification":"exact_match","coverage_credit":"true","matched_listing_keys":"ASX::QXR","evidence":"Venue, symbol, and instrument identity match exactly."},
-    {"reconciliation_key":"asx_listed_companies::ASX::R8R","source_key":"asx_listed_companies","reference_key":"ASX::R8R","exchange":"ASX","ticker":"R8R","asset_types":"Stock","names":"REGENER8 RESOURCES NL","isins":"","reference_scopes":"listed_companies_subset","source_row_count":1,"classification":"exact_match","coverage_credit":"true","matched_listing_keys":"ASX::R8R","evidence":"Venue, symbol, and instrument identity match exactly."},
+    {"reconciliation_key":"asx_listed_companies::ASX::R8R","source_key":"asx_listed_companies","reference_key":"ASX::R8R","exchange":"ASX","ticker":"R8R","asset_types":"Stock","names":"REGENER8 RESOURCES NL","isins":"","reference_scopes":"listed_companies_subset","source_row_count":1,"classification":"exact_identity_conflict","coverage_credit":"false","matched_listing_keys":"ASX::R8R","evidence":"official and current names do not form one conservative identity family"},
     {"reconciliation_key":"asx_listed_companies::ASX::RA3","source_key":"asx_listed_companies","reference_key":"ASX::RA3","exchange":"ASX","ticker":"RA3","asset_types":"Stock","names":"RESIMAC SERIES 2024-1NC","isins":"","reference_scopes":"listed_companies_subset","source_row_count":1,"classification":"exact_match","coverage_credit":"true","matched_listing_keys":"ASX::RA3","evidence":"Venue, symbol, and instrument identity match exactly."},
     {"reconciliation_key":"asx_listed_companies::ASX::RAC","source_key":"asx_listed_companies","reference_key":"ASX::RAC","exchange":"ASX","ticker":"RAC","asset_types":"Stock","names":"RACURA ONCOLOGY LTD","isins":"","reference_scopes":"listed_companies_subset","source_row_count":1,"classification":"exact_identity_conflict","coverage_credit":"false","matched_listing_keys":"ASX::RAC","evidence":"official and current names do not form one conservative identity family"},
     {"reconciliation_key":"asx_listed_companies::ASX::RAD","source_key":"asx_listed_companies","reference_key":"ASX::RAD","exchange":"ASX","ticker":"RAD","asset_types":"Stock","names":"RADIOPHARM THERANOSTICS LIMITED","isins":"","reference_scopes":"listed_companies_subset","source_row_count":1,"classification":"exact_match","coverage_credit":"true","matched_listing_keys":"ASX::RAD","evidence":"Venue, symbol, and instrument identity match exactly."},

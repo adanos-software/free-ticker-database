@@ -1,11 +1,11 @@
 {
   "summary": {
-    "generated_at": "2026-12-25T14:42:24Z",
-    "rows": 8216,
+    "generated_at": "2026-12-25T15:33:45Z",
+    "rows": 8214,
     "field_totals": {
       "missing_etf_category": 31,
-      "missing_isin_primary": 973,
-      "missing_sector_stock": 515,
+      "missing_isin_primary": 972,
+      "missing_sector_stock": 514,
       "official_reference_gap": 6697
     },
     "class_totals": {
@@ -15,13 +15,13 @@
       "commodity_etf_category_gap": 4,
       "debt_or_securitized_identifier_gap": 114,
       "equity_etf_category_gap": 5,
-      "exchange_industry_source_gap": 25,
+      "exchange_industry_source_gap": 24,
       "fixed_income_etf_category_gap": 2,
       "fund_or_trust_identifier_gap": 671,
       "fundlike_stock_sector_gap": 29,
       "inactive_or_legacy_identifier_gap": 17,
       "official_current_directory_absent_identifier_gap": 2,
-      "official_identifier_not_exposed_source_gap": 121,
+      "official_identifier_not_exposed_source_gap": 120,
       "official_identifier_reference_unmatched_gap": 13,
       "official_identifier_source_gap": 1,
       "official_industry_taxonomy_unavailable_gap": 367,
@@ -42,11 +42,11 @@
       "missing_isin_primary:fund_or_trust_identifier_gap": 671,
       "missing_isin_primary:inactive_or_legacy_identifier_gap": 17,
       "missing_isin_primary:official_current_directory_absent_identifier_gap": 2,
-      "missing_isin_primary:official_identifier_not_exposed_source_gap": 121,
+      "missing_isin_primary:official_identifier_not_exposed_source_gap": 120,
       "missing_isin_primary:official_identifier_reference_unmatched_gap": 13,
       "missing_isin_primary:official_identifier_source_gap": 1,
       "missing_sector_stock:adr_cdr_or_depositary_sector_gap": 6,
-      "missing_sector_stock:exchange_industry_source_gap": 25,
+      "missing_sector_stock:exchange_industry_source_gap": 24,
       "missing_sector_stock:fundlike_stock_sector_gap": 29,
       "missing_sector_stock:official_industry_taxonomy_unavailable_gap": 367,
       "missing_sector_stock:otc_sector_source_gap": 81,
@@ -88,7 +88,7 @@
         },
         {
           "exchange": "NASDAQ",
-          "rows": 125
+          "rows": 124
         },
         {
           "exchange": "ASX",
@@ -146,7 +146,7 @@
         },
         {
           "exchange": "XSTU",
-          "rows": 18
+          "rows": 17
         },
         {
           "exchange": "BSE_IN",
@@ -10433,23 +10433,6 @@
       "recommended_next_source": "Separate official CSD/security registry or exchange detail feed with ISIN.",
       "source_gate": "Exact symbol/name and direct ISIN evidence; do not infer from issuer name or exchange membership.",
       "source_gap_context": "listing_key=NASDAQ::FFR;exchange=NASDAQ;ticker=FFR;asset_type=Stock;field=missing_isin_primary;target_field=isin",
-      "classification_context": "gap_class=official_identifier_not_exposed_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=official_identifier_not_exposed_source_gap"
-    },
-    {
-      "field": "missing_isin_primary",
-      "target_field": "isin",
-      "listing_key": "NASDAQ::FGC",
-      "ticker": "FGC",
-      "exchange": "NASDAQ",
-      "asset_type": "Stock",
-      "name": "FG Communities Holdings Inc. - Common Stock",
-      "gap_class": "official_identifier_not_exposed_source_gap",
-      "review_needed": "true",
-      "confidence_policy": "An implemented official venue source covers the listing universe but does not expose ISIN for this residual identifier class; require a separate CSD/security registry before filling.",
-      "recommended_next_source": "Separate official CSD/security registry or exchange detail feed with ISIN.",
-      "source_gate": "Exact symbol/name and direct ISIN evidence; do not infer from issuer name or exchange membership.",
-      "source_gap_context": "listing_key=NASDAQ::FGC;exchange=NASDAQ;ticker=FGC;asset_type=Stock;field=missing_isin_primary;target_field=isin",
       "classification_context": "gap_class=official_identifier_not_exposed_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=official_identifier_not_exposed_source_gap"
     },
@@ -25988,23 +25971,6 @@
       "recommended_next_source": "Official exchange industry feed or reviewed secondary company profile.",
       "source_gate": "Exact exchange/symbol/name mapped to canonical stock sector.",
       "source_gap_context": "listing_key=XSTU::BPU;exchange=XSTU;ticker=BPU;asset_type=Stock;field=missing_sector_stock;target_field=stock_sector",
-      "classification_context": "gap_class=exchange_industry_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=stock_sector;gap_class=exchange_industry_source_gap"
-    },
-    {
-      "field": "missing_sector_stock",
-      "target_field": "stock_sector",
-      "listing_key": "XSTU::C4T",
-      "ticker": "C4T",
-      "exchange": "XSTU",
-      "asset_type": "Stock",
-      "name": "Greenrise Global Brands Inc",
-      "gap_class": "exchange_industry_source_gap",
-      "review_needed": "true",
-      "confidence_policy": "Require official exchange industry classification or reviewed secondary profile data mapped to canonical stock sectors.",
-      "recommended_next_source": "Official exchange industry feed or reviewed secondary company profile.",
-      "source_gate": "Exact exchange/symbol/name mapped to canonical stock sector.",
-      "source_gap_context": "listing_key=XSTU::C4T;exchange=XSTU;ticker=C4T;asset_type=Stock;field=missing_sector_stock;target_field=stock_sector",
       "classification_context": "gap_class=exchange_industry_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=stock_sector;gap_class=exchange_industry_source_gap"
     },
