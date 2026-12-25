@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-25T08:08:03Z",
+  "generated_at": "2026-12-25T08:23:47Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
-  "conflict_count": 2185,
-  "decision_rows": 7321,
+  "conflict_count": 2186,
+  "decision_rows": 7323,
   "action_counts": {
-    "kept_listing_keyed_identifier": 1318,
-    "proposed_clear_conflicting_identifier": 1070,
+    "kept_listing_keyed_identifier": 1319,
+    "proposed_clear_conflicting_identifier": 1071,
     "quarantined_unresolved_identifier": 4933
   },
   "cleared_rows": 0,
-  "proposed_clear_rows": 1070,
+  "proposed_clear_rows": 1071,
   "quarantined_rows": 4933,
-  "retained_rows": 1318,
+  "retained_rows": 1319,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
     {
@@ -84682,6 +84682,32 @@
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
       "evidence_status": "conflicting_official_exact_matches",
       "retained_isin": "US64125C1099"
+    },
+    {
+      "conflict_id": "0e11dff41a71bf5b222f",
+      "isin": "US64361Q1013",
+      "listing_key": "NASDAQ::VNOM",
+      "ticker": "VNOM",
+      "exchange": "NASDAQ",
+      "name": "Viper Energy, Inc.",
+      "asset_type": "Stock",
+      "action": "proposed_clear_conflicting_identifier",
+      "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
+      "evidence_status": "official_exact_listing_match",
+      "retained_isin": "US64361Q1013"
+    },
+    {
+      "conflict_id": "0e11dff41a71bf5b222f",
+      "isin": "US64361Q1013",
+      "listing_key": "XETRA::1XJ",
+      "ticker": "1XJ",
+      "exchange": "XETRA",
+      "name": "VIPER ENERGY DL-,000001",
+      "asset_type": "Stock",
+      "action": "kept_listing_keyed_identifier",
+      "reason": "One coherent identity family has decisive listing-keyed evidence.",
+      "evidence_status": "official_exact_listing_match",
+      "retained_isin": "US64361Q1013"
     },
     {
       "conflict_id": "cf7a9740d0936ad02c96",

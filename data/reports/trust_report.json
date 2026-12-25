@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-25T08:08:59Z",
+    "generated_at": "2026-12-25T08:24:29Z",
     "source_files": {
       "listings_csv": "data/listings.csv",
       "instrument_scopes_csv": "data/instrument_scopes.csv",
@@ -26,30 +26,30 @@
   ],
   "universe": {
     "name": "instrument_scope=core",
-    "rows": 65666,
-    "joined_listings": 65666,
-    "scope_rows": 65666
+    "rows": 65665,
+    "joined_listings": 65665,
+    "scope_rows": 65665
   },
   "completeness": {
     "isin": {
-      "n": 65666,
-      "filled": 64693,
+      "n": 65665,
+      "filled": 64692,
       "missing": 973,
       "pct": 98.52,
       "fills_needed_for_99": 317,
       "pass": false
     },
     "country": {
-      "n": 65666,
-      "filled": 65626,
+      "n": 65665,
+      "filled": 65625,
       "missing": 40,
       "pct": 99.94,
       "fills_needed_for_99": 0,
       "pass": true
     },
     "taxonomy": {
-      "n": 65666,
-      "filled": 65139,
+      "n": 65665,
+      "filled": 65138,
       "missing": 527,
       "pct": 99.2,
       "fills_needed_for_99": 0,
@@ -96,11 +96,11 @@
     "official_name_mismatch": 15,
     "open_collision_groups": 23,
     "quarantine_unresolved": 1342,
-    "quarantine_proposed_clear": 288,
+    "quarantine_proposed_clear": 289,
     "quarantine_kept": 532
   },
   "entry_quality_status": {
-    "pass": 61727,
+    "pass": 61726,
     "source_gap": 3861,
     "warn": 40,
     "notice": 38
@@ -133,8 +133,8 @@
       "name": "core_isin_coverage_99",
       "status": "fail",
       "details": {
-        "n": 65666,
-        "filled": 64693,
+        "n": 65665,
+        "filled": 64692,
         "missing": 973,
         "pct": 98.52,
         "fills_needed_for_99": 317,
@@ -145,8 +145,8 @@
       "name": "core_taxonomy_coverage_99",
       "status": "pass",
       "details": {
-        "n": 65666,
-        "filled": 65139,
+        "n": 65665,
+        "filled": 65138,
         "missing": 527,
         "pct": 99.2,
         "fills_needed_for_99": 0,
@@ -157,8 +157,8 @@
       "name": "core_country_coverage_99",
       "status": "pass",
       "details": {
-        "n": 65666,
-        "filled": 65626,
+        "n": 65665,
+        "filled": 65625,
         "missing": 40,
         "pct": 99.94,
         "fills_needed_for_99": 0,
