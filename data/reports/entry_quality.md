@@ -1,15 +1,15 @@
 # Entry Quality Report
 
-Generated at: `2026-12-25T08:25:51Z`
+Generated at: `2026-12-25T09:33:32Z`
 
 ## Status Counts
 
 | Status | Rows |
 |---|---:|
 | notice | 87 |
-| pass | 92,011 |
+| pass | 92,010 |
 | source_gap | 11,207 |
-| warn | 55 |
+| warn | 56 |
 
 ## Issue Counts
 
@@ -22,7 +22,7 @@ Generated at: `2026-12-25T08:25:51Z`
 | low_company_name_overlap | 88 |
 | missing_etf_category | 37 |
 | official_isin_mismatch | 29 |
-| official_name_mismatch | 27 |
+| official_name_mismatch | 28 |
 | country_isin_mismatch | 1 |
 
 ## Top Flagged Exchanges
@@ -40,7 +40,7 @@ Generated at: `2026-12-25T08:25:51Z`
 | XDUS | 0 | 0 | 199 | 0 | 0 |
 | BVB | 55 | 0 | 192 | 0 | 0 |
 | TSX | 2,406 | 0 | 173 | 2 | 0 |
-| ASX | 2,154 | 2 | 168 | 5 | 0 |
+| ASX | 2,153 | 2 | 168 | 6 | 0 |
 | NYSE ARCA | 2,639 | 2 | 169 | 1 | 0 |
 | XETRA | 5,551 | 0 | 158 | 1 | 0 |
 | LSE | 7,978 | 0 | 150 | 7 | 0 |

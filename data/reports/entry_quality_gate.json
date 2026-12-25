@@ -1,12 +1,12 @@
 {
   "_meta": {
     "entry_quality_csv": "data/reports/entry_quality.csv",
-    "generated_at": "2026-12-25T08:25:52Z",
+    "generated_at": "2026-12-25T09:33:34Z",
     "policy": "Command evidence for the entry-quality release gate. New warn rows or quarantine rows fail the gate.",
     "warn_allowlist_csv": "data/reports/entry_quality_warn_allowlist.csv"
   },
   "allowed_warn_count": 57,
-  "passed": true,
+  "passed": false,
   "quarantine_count": 0,
   "quarantined": [],
   "stale_allowlist": [
@@ -14,7 +14,15 @@
     "NASDAQ::BNC"
   ],
   "stale_allowlist_count": 2,
-  "unexpected_warn_count": 0,
-  "unexpected_warns": [],
-  "warn_count": 55
+  "unexpected_warn_count": 1,
+  "unexpected_warning_subjects": [
+    {
+      "issue_type": "official_name_mismatch",
+      "listing_key": "ASX::HAR"
+    }
+  ],
+  "unexpected_warns": [
+    "ASX::HAR"
+  ],
+  "warn_count": 56
 }
