@@ -1,20 +1,20 @@
 {
   "summary": {
-    "generated_at": "2026-12-23T13:41:20Z",
+    "generated_at": "2026-12-25T13:40:10Z",
     "dry_run": false,
     "changes_csv": "data/corporate_actions/symbol_changes.csv",
     "reference_csv": "data/masterfiles/reference.csv",
     "accepted_rows": 0,
     "dropped_predecessor_rows": 0,
-    "blocked_rows": 436,
+    "blocked_rows": 439,
     "blocked_by_status": {
       "blocked_new_symbol_collision": 5,
       "blocked_new_symbol_not_active_in_official_master": 4,
       "blocked_old_symbol_not_unique_in_us_scope": 332,
       "manual_cross_venue_ticker_reuse": 8,
       "manual_missing_identity_evidence": 2,
-      "manual_non_us_or_unscoped_source": 58,
-      "manual_official_successor_name_mismatch": 1,
+      "manual_non_us_or_unscoped_source": 60,
+      "manual_official_successor_name_mismatch": 2,
       "manual_successor_isin_mismatch": 8,
       "manual_ticker_reuse_name_mismatch": 5,
       "manual_transition_or_shell_name": 13
@@ -24,6 +24,14 @@
   "accepted": [],
   "dropped_predecessors": [],
   "blocked": [
+    {
+      "change_id": "b738c7fe2d6fbb6c",
+      "effective_date": "2026-12-24",
+      "old_symbol": "BCCQ",
+      "new_symbol": "IPXX",
+      "new_company_name": "Inflection Point Mach X Bleichroeder Corp",
+      "status": "manual_non_us_or_unscoped_source"
+    },
     {
       "change_id": "f797b24e5af28de4",
       "effective_date": "2026-12-22",
@@ -87,6 +95,20 @@
       "new_symbol": "AOMC",
       "new_company_name": "American Ocean Minerals Corp",
       "status": "manual_ticker_reuse_name_mismatch"
+    },
+    {
+      "change_id": "4c029f5521d9e81b",
+      "effective_date": "2026-12-09",
+      "old_symbol": "JATT",
+      "new_symbol": "TLWR",
+      "new_company_name": "Talawar Tx Inc",
+      "status": "manual_official_successor_name_mismatch",
+      "exchange": "NASDAQ",
+      "old_listing_key": "NASDAQ::JATT",
+      "new_listing_key": "NASDAQ::TLWR",
+      "isin": "KYG507651092",
+      "official_name": "Talawar Tx Inc. - Common stock",
+      "evidence": "official_successor_name_is_different_issuer"
     },
     {
       "change_id": "9aa1c7fd39505e03",
@@ -842,6 +864,14 @@
       "new_symbol": "CNSY",
       "new_company_name": "Cerenome Inc",
       "status": "blocked_old_symbol_not_unique_in_us_scope"
+    },
+    {
+      "change_id": "b72b3f5729448ba7",
+      "effective_date": "2026-08-03",
+      "old_symbol": "BCCQU",
+      "new_symbol": "IPXX",
+      "new_company_name": "Inflection Point Mach X Bleichroeder Corp",
+      "status": "manual_non_us_or_unscoped_source"
     },
     {
       "change_id": "4b082b3276736a14",
