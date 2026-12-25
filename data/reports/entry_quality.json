@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-25T19:01:07Z",
+    "generated_at": "2026-12-25T19:38:51Z",
     "rows": 103462,
     "csv_out": "data/reports/entry_quality.csv",
     "source_files": {
@@ -15,8 +15,8 @@
   "summary": {
     "status_counts": {
       "notice": 87,
-      "pass": 91972,
-      "source_gap": 11338,
+      "pass": 91978,
+      "source_gap": 11332,
       "warn": 65
     },
     "evidence_level_counts": {
@@ -29,13 +29,13 @@
       "high": 39,
       "low": 88,
       "medium": 28,
-      "source_gap": 11619
+      "source_gap": 11613
     },
     "issue_counts": {
       "official_reference_gap": 6772,
       "venue_missing_official_source": 3287,
       "expected_missing_primary_isin": 974,
-      "missing_stock_sector": 512,
+      "missing_stock_sector": 506,
       "low_company_name_overlap": 88,
       "missing_etf_category": 74,
       "official_isin_mismatch": 29,
@@ -149,8 +149,8 @@
       },
       {
         "exchange": "NSE_IN",
-        "pass": 3494,
-        "source_gap": 110
+        "pass": 3500,
+        "source_gap": 104
       },
       {
         "exchange": "NYSE",
