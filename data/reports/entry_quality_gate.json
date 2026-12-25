@@ -1,7 +1,7 @@
 {
   "_meta": {
     "entry_quality_csv": "data/reports/entry_quality.csv",
-    "generated_at": "2026-12-25T09:47:12Z",
+    "generated_at": "2026-12-25T10:07:04Z",
     "policy": "Command evidence for the entry-quality release gate. New warn rows or quarantine rows fail the gate.",
     "warn_allowlist_csv": "data/reports/entry_quality_warn_allowlist.csv"
   },
@@ -11,11 +11,10 @@
   "quarantined": [],
   "stale_allowlist": [
     "HKEX::01218",
-    "NASDAQ::BNC",
-    "OTC::MONDY"
+    "NASDAQ::BNC"
   ],
-  "stale_allowlist_count": 3,
+  "stale_allowlist_count": 2,
   "unexpected_warn_count": 0,
   "unexpected_warns": [],
-  "warn_count": 62
+  "warn_count": 63
 }
