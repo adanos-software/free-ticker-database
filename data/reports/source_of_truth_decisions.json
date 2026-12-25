@@ -1,11 +1,11 @@
 {
   "summary": {
-    "generated_at": "2026-12-25T09:33:40Z",
-    "rows": 8219,
+    "generated_at": "2026-12-25T09:45:55Z",
+    "rows": 8218,
     "outcome_totals": {
       "accepted_source_gap": 5006,
       "core_exclusion_candidate": 878,
-      "official_fill_required": 2335
+      "official_fill_required": 2334
     },
     "class_totals": {
       "adr_cdr_or_depositary_identifier_gap": 7,
@@ -14,7 +14,7 @@
       "commodity_etf_category_gap": 4,
       "debt_or_securitized_identifier_gap": 114,
       "equity_etf_category_gap": 5,
-      "exchange_industry_source_gap": 27,
+      "exchange_industry_source_gap": 26,
       "fixed_income_etf_category_gap": 2,
       "fund_or_trust_identifier_gap": 671,
       "fundlike_stock_sector_gap": 29,
@@ -37,7 +37,7 @@
       "missing_isin_primary:official_fill_required": 1,
       "missing_sector_stock:accepted_source_gap": 449,
       "missing_sector_stock:core_exclusion_candidate": 42,
-      "missing_sector_stock:official_fill_required": 27,
+      "missing_sector_stock:official_fill_required": 26,
       "official_reference_gap:accepted_source_gap": 4390,
       "official_reference_gap:official_fill_required": 2307
     },
@@ -100509,23 +100509,6 @@
       "exchange": "XSTU",
       "asset_type": "Stock",
       "name": "Vapiano SE",
-      "gap_class": "exchange_industry_source_gap",
-      "source_of_truth_outcome": "official_fill_required",
-      "core_action": "keep_in_current_scope",
-      "fill_action": "fill_from_source",
-      "review_needed": "true",
-      "decision_policy": "Keep the row in scope and fill only from an official or reviewed source that satisfies the source gate.",
-      "next_action": "Prioritize source acquisition or parser work for this class before any manual override.",
-      "source_gate": "Exact exchange/symbol/name mapped to canonical stock sector."
-    },
-    {
-      "field": "missing_sector_stock",
-      "target_field": "stock_sector",
-      "listing_key": "XSTU::VZAB",
-      "ticker": "VZAB",
-      "exchange": "XSTU",
-      "asset_type": "Stock",
-      "name": "Valdor Technology International Inc.",
       "gap_class": "exchange_industry_source_gap",
       "source_of_truth_outcome": "official_fill_required",
       "core_action": "keep_in_current_scope",
