@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-25T10:40:40Z",
+    "generated_at": "2026-12-25T12:06:56Z",
     "rows": 103360,
     "csv_out": "data/reports/entry_quality.csv",
     "source_files": {
@@ -15,18 +15,18 @@
   "summary": {
     "status_counts": {
       "notice": 87,
-      "pass": 92005,
+      "pass": 92002,
       "source_gap": 11206,
-      "warn": 62
+      "warn": 65
     },
     "evidence_level_counts": {
-      "identifier_enriched": 4493,
+      "identifier_enriched": 4494,
       "official_reference": 93376,
       "scoped_source_gap": 242,
-      "valid_isin": 5249
+      "valid_isin": 5248
     },
     "severity_counts": {
-      "high": 36,
+      "high": 39,
       "low": 88,
       "medium": 28,
       "source_gap": 11482
@@ -40,14 +40,14 @@
       "missing_etf_category": 37,
       "official_isin_mismatch": 29,
       "official_name_mismatch": 28,
-      "country_isin_mismatch": 7
+      "country_isin_mismatch": 10
     },
     "top_flagged_exchanges": [
       {
         "exchange": "OTC",
-        "pass": 8493,
+        "pass": 8491,
         "source_gap": 3243,
-        "warn": 13,
+        "warn": 15,
         "notice": 2
       },
       {
@@ -97,17 +97,17 @@
         "pass": 55
       },
       {
+        "exchange": "ASX",
+        "pass": 2152,
+        "warn": 7,
+        "source_gap": 168,
+        "notice": 2
+      },
+      {
         "exchange": "TSX",
         "pass": 2406,
         "source_gap": 173,
         "warn": 2
-      },
-      {
-        "exchange": "ASX",
-        "pass": 2153,
-        "source_gap": 168,
-        "warn": 6,
-        "notice": 2
       },
       {
         "exchange": "NYSE ARCA",
@@ -13565,6 +13565,24 @@
       ]
     },
     {
+      "listing_key": "ASX::3DA",
+      "ticker": "3DA",
+      "exchange": "ASX",
+      "asset_type": "Stock",
+      "quality_status": "warn",
+      "quality_score": 40,
+      "recommended_action": "review_or_backfill",
+      "issues": [
+        {
+          "issue_type": "country_isin_mismatch",
+          "severity": "high",
+          "field": "country",
+          "value": "United States",
+          "message": "Country disagrees with ISIN prefix country Australia."
+        }
+      ]
+    },
+    {
       "listing_key": "XETRA::3DAX",
       "ticker": "3DAX",
       "exchange": "XETRA",
@@ -18531,24 +18549,6 @@
           "field": "stock_sector",
           "value": "",
           "message": "Core stock listing has no stock_sector."
-        }
-      ]
-    },
-    {
-      "listing_key": "SSE::603056",
-      "ticker": "603056",
-      "exchange": "SSE",
-      "asset_type": "Stock",
-      "quality_status": "source_gap",
-      "quality_score": 90,
-      "recommended_action": "find_source_or_keep_scoped_gap",
-      "issues": [
-        {
-          "issue_type": "official_reference_gap",
-          "severity": "source_gap",
-          "field": "exchange",
-          "value": "SSE",
-          "message": "Venue has official source coverage, but this row lacks an active official reference match."
         }
       ]
     }
