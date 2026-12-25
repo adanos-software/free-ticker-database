@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-25T16:42:59Z",
+    "generated_at": "2026-12-25T17:03:40Z",
     "policy": "ISIN identity collisions are reported for review only. No ISIN, country, name, or scope change is authorized without official listing-keyed evidence.",
     "source_files": {
       "listings_csv": "data/listings.csv",
@@ -1310,6 +1310,44 @@
       "review_gate": "Do not change, blank, or reassign any ISIN, country, or name until official listing-keyed identifier evidence (national numbering agency / issuer / exchange security master) confirms which listing holds the ISIN.",
       "review_queue": "manual_isin_identity_review",
       "shared_tickers": "29IT"
+    },
+    {
+      "_members": [
+        {
+          "asset_type": "ETF",
+          "country": "Ireland",
+          "country_code": "IE",
+          "exchange": "Borsa Italiana",
+          "listing_key": "Borsa Italiana::WALL",
+          "name": "WisdomTree All-Weather Commodities Strategy UCITS ETF - USD Acc",
+          "ticker": "WALL"
+        },
+        {
+          "asset_type": "ETF",
+          "country": "Ireland",
+          "country_code": "IE",
+          "exchange": "XETRA",
+          "listing_key": "XETRA::WALL",
+          "name": "WI.IC.-WT AW CO.S.I SYS.H",
+          "ticker": "WALL"
+        }
+      ],
+      "closure_status": "open_needs_official_identifier_evidence",
+      "cluster_count": "2",
+      "collision_signals": "name_clusters_disjoint;ticker_collision;registered_country_known",
+      "decision_candidate": "ticker_collision_isin_misassignment_suspected",
+      "isin": "IE0008HDOD58",
+      "isin_valid": "true",
+      "listing_count": "2",
+      "listing_keys": "Borsa Italiana::WALL|XETRA::WALL",
+      "member_exchanges": "Borsa Italiana | XETRA",
+      "member_names": "WI.IC.-WT AW CO.S.I SYS.H | WisdomTree All-Weather Commodities Strategy UCITS ETF - USD Acc",
+      "member_tickers": "WALL",
+      "recommended_next_source": "Official national numbering agency (ISIN registry) or issuer/exchange security master keyed to the exact listing_key.",
+      "registered_country": "Ireland",
+      "review_gate": "Do not change, blank, or reassign any ISIN, country, or name until official listing-keyed identifier evidence (national numbering agency / issuer / exchange security master) confirms which listing holds the ISIN.",
+      "review_queue": "manual_isin_identity_review",
+      "shared_tickers": "WALL"
     },
     {
       "_members": [
@@ -4084,6 +4122,44 @@
           "asset_type": "Stock",
           "country": "India",
           "country_code": "IN",
+          "exchange": "NSE_IN",
+          "listing_key": "NSE_IN::SINGLON",
+          "name": "Singlon Limited",
+          "ticker": "SINGLON"
+        },
+        {
+          "asset_type": "Stock",
+          "country": "India",
+          "country_code": "IN",
+          "exchange": "NSE_IN",
+          "listing_key": "NSE_IN::SURANI",
+          "name": "Surani Steel Tubes Limited",
+          "ticker": "SURANI"
+        }
+      ],
+      "closure_status": "open_needs_official_identifier_evidence",
+      "cluster_count": "2",
+      "collision_signals": "name_clusters_disjoint;registered_country_known",
+      "decision_candidate": "isin_shared_by_distinct_issuers",
+      "isin": "INE01ZJ01015",
+      "isin_valid": "true",
+      "listing_count": "2",
+      "listing_keys": "NSE_IN::SINGLON|NSE_IN::SURANI",
+      "member_exchanges": "NSE_IN",
+      "member_names": "Singlon Limited | Surani Steel Tubes Limited",
+      "member_tickers": "SINGLON | SURANI",
+      "recommended_next_source": "Official national numbering agency (ISIN registry) or issuer/exchange security master keyed to the exact listing_key.",
+      "registered_country": "India",
+      "review_gate": "Do not change, blank, or reassign any ISIN, country, or name until official listing-keyed identifier evidence (national numbering agency / issuer / exchange security master) confirms which listing holds the ISIN.",
+      "review_queue": "manual_isin_identity_review",
+      "shared_tickers": ""
+    },
+    {
+      "_members": [
+        {
+          "asset_type": "Stock",
+          "country": "India",
+          "country_code": "IN",
           "exchange": "BSE_IN",
           "listing_key": "BSE_IN::GFSTEELS",
           "name": "Grand Foundry Ltd",
@@ -5223,18 +5299,18 @@
     "advisory_policy": {
       "direct_identifier_apply_allowed_rows": 0,
       "identity_change_authorized": false,
-      "review_required_groups": 112,
+      "review_required_groups": 114,
       "source_gate": "ISIN identity collision rows are advisory only; apply no ISIN, country, name, scope, merge, or dedupe change without listing-keyed official identifier evidence and reviewer approval."
     },
     "closed_groups": 88,
-    "collision_groups": 112,
+    "collision_groups": 114,
     "decision_candidate_totals": {
-      "isin_shared_by_distinct_issuers": 85,
-      "ticker_collision_isin_misassignment_suspected": 27
+      "isin_shared_by_distinct_issuers": 86,
+      "ticker_collision_isin_misassignment_suspected": 28
     },
     "direct_identifier_apply_allowed_rows": 0,
-    "generated_at": "2026-12-25T16:42:59Z",
-    "listings_involved": 330,
+    "generated_at": "2026-12-25T17:03:40Z",
+    "listings_involved": 334,
     "next_review_batches": [
       {
         "collision_groups": 26,
@@ -5274,6 +5350,11 @@
       {
         "collision_groups": 4,
         "decision_candidate": "isin_shared_by_distinct_issuers",
+        "registered_country": "India"
+      },
+      {
+        "collision_groups": 4,
+        "decision_candidate": "isin_shared_by_distinct_issuers",
         "registered_country": "Switzerland"
       },
       {
@@ -5293,13 +5374,13 @@
       },
       {
         "collision_groups": 3,
-        "decision_candidate": "isin_shared_by_distinct_issuers",
+        "decision_candidate": "ticker_collision_isin_misassignment_suspected",
         "registered_country": "India"
       },
       {
         "collision_groups": 3,
         "decision_candidate": "ticker_collision_isin_misassignment_suspected",
-        "registered_country": "India"
+        "registered_country": "Ireland"
       },
       {
         "collision_groups": 2,
@@ -5344,11 +5425,6 @@
       {
         "collision_groups": 2,
         "decision_candidate": "ticker_collision_isin_misassignment_suspected",
-        "registered_country": "Ireland"
-      },
-      {
-        "collision_groups": 2,
-        "decision_candidate": "ticker_collision_isin_misassignment_suspected",
         "registered_country": "United Kingdom"
       },
       {
@@ -5382,7 +5458,7 @@
         "registered_country": "Italy"
       }
     ],
-    "open_groups": 24,
+    "open_groups": 26,
     "policy": "An ISIN identifies exactly one issuer; an ISIN shared by distinct issuer names is a provable anomaly. This queue reports and gates the collisions and applies no ISIN, country, or name change without official listing-keyed evidence.",
     "registered_country_totals": {
       "Australia": 3,
@@ -5395,8 +5471,8 @@
       "France": 3,
       "Germany": 12,
       "Greece": 1,
-      "India": 6,
-      "Ireland": 4,
+      "India": 7,
+      "Ireland": 5,
       "Italy": 3,
       "Japan": 2,
       "Mexico": 2,
@@ -5408,6 +5484,6 @@
       "United States": 36,
       "unknown": 2
     },
-    "ticker_collision_groups": 27
+    "ticker_collision_groups": 28
   }
 }

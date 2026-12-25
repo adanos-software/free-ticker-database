@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-25T16:42:12Z",
+  "generated_at": "2026-12-25T16:59:03Z",
   "policy": "canonical names are changed only by active official evidence matching listing_key, asset_type and the current valid ISIN",
-  "reconciled_rows": 2039,
+  "reconciled_rows": 2036,
   "applied_rows": 0,
-  "proposed_rows": 2039,
+  "proposed_rows": 2036,
   "csv": "data/reports/official_name_reconciliation.csv",
   "rows": [
     {
@@ -487,6 +487,21 @@
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
+      "listing_key": "Borsa Italiana::EXVM",
+      "action": "proposed",
+      "ticker": "EXVM",
+      "exchange": "Borsa Italiana",
+      "asset_type": "ETF",
+      "isin": "DE000A0Q4RZ9",
+      "old_name": "iShares eb.rexx Money Market UCITS ETF (DE)",
+      "new_name": "iShares € Germany Govt Bond 0-1yr UCITS ETF (DE)",
+      "source_key": "euronext_etfs",
+      "reference_scope": "exchange_directory",
+      "source_url": "https://live.euronext.com/en/product_directory/data/etf-all-markets/download?mics=ALXA,ALXB,ALXL,ALXP,ATFX,BGEM,ENXB,ENXL,ETFP,ETLX,EXGM,MERK,MIVX,MLXB,MOTX,MTAA,MTAH,MTCH,SEDX,TNLA,TNLB,VPXB,WOMF,XACD,XAMC,XAMS,XATL,XBRU,XDUB,XESM,XLDN,XLIS,XMLI,XMOT,XMSM,XOAM,XOAS,XOBD,XOSL,XPAR,XPMC",
+      "observation_id": "9b7307ad9b08a15b3114a75a",
+      "evidence_status": "active_official_exact_listing_isin_name"
+    },
+    {
       "listing_key": "Borsa Italiana::FEDF",
       "action": "proposed",
       "ticker": "FEDF",
@@ -634,21 +649,6 @@
       "reference_scope": "exchange_directory",
       "source_url": "https://live.euronext.com/en/product_directory/data/etf-all-markets/download?mics=ALXA,ALXB,ALXL,ALXP,ATFX,BGEM,ENXB,ENXL,ETFP,ETLX,EXGM,MERK,MIVX,MLXB,MOTX,MTAA,MTAH,MTCH,SEDX,TNLA,TNLB,VPXB,WOMF,XACD,XAMC,XAMS,XATL,XBRU,XDUB,XESM,XLDN,XLIS,XMLI,XMOT,XMSM,XOAM,XOAS,XOBD,XOSL,XPAR,XPMC",
       "observation_id": "71e607d6c9819eeb8c482388",
-      "evidence_status": "active_official_exact_listing_isin_name"
-    },
-    {
-      "listing_key": "Borsa Italiana::JMBA",
-      "action": "proposed",
-      "ticker": "JMBA",
-      "exchange": "Borsa Italiana",
-      "asset_type": "ETF",
-      "isin": "IE00BJ06C937",
-      "old_name": "JPM USD Em Mark Bond A UCITS ETF USD D",
-      "new_name": "JPM EMERGING SOVEREIGN UCITS ETF USD ACC",
-      "source_key": "euronext_etfs",
-      "reference_scope": "exchange_directory",
-      "source_url": "https://live.euronext.com/en/product_directory/data/etf-all-markets/download?mics=ALXA,ALXB,ALXL,ALXP,ATFX,BGEM,ENXB,ENXL,ETFP,ETLX,EXGM,MERK,MIVX,MLXB,MOTX,MTAA,MTAH,MTCH,SEDX,TNLA,TNLB,VPXB,WOMF,XACD,XAMC,XAMS,XATL,XBRU,XDUB,XESM,XLDN,XLIS,XMLI,XMOT,XMSM,XOAM,XOAS,XOBD,XOSL,XPAR,XPMC",
-      "observation_id": "7b081ec082e1bb3c6f7a849c",
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
@@ -4147,6 +4147,21 @@
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
+      "listing_key": "FSX::5C6",
+      "action": "proposed",
+      "ticker": "5C6",
+      "exchange": "FSX",
+      "asset_type": "Stock",
+      "isin": "SG1EB6000000",
+      "old_name": "CLEARBRIDGE HEALTH LTD",
+      "new_name": "DUVALCO HOLDINGS LTD.",
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "reference_scope": "exchange_directory",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "observation_id": "dff78389a9186ffdeb1eeb8e",
+      "evidence_status": "active_official_exact_listing_isin_name"
+    },
+    {
       "listing_key": "FSX::5G5",
       "action": "proposed",
       "ticker": "5G5",
@@ -4837,21 +4852,6 @@
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
-      "listing_key": "FSX::8PC",
-      "action": "proposed",
-      "ticker": "8PC",
-      "exchange": "FSX",
-      "asset_type": "Stock",
-      "isin": "CA84652L2075",
-      "old_name": "Spark Energy Minerals Inc.",
-      "new_name": "SPARK ENERGY MINER. INC.",
-      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
-      "reference_scope": "exchange_directory",
-      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
-      "observation_id": "f82e4ba6d022f5b057399708",
-      "evidence_status": "active_official_exact_listing_isin_name"
-    },
-    {
       "listing_key": "FSX::8QV0",
       "action": "proposed",
       "ticker": "8QV0",
@@ -4939,21 +4939,6 @@
       "reference_scope": "exchange_directory",
       "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
       "observation_id": "343d774d81aa16d90f3a2d12",
-      "evidence_status": "active_official_exact_listing_isin_name"
-    },
-    {
-      "listing_key": "FSX::9JG",
-      "action": "proposed",
-      "ticker": "9JG",
-      "exchange": "FSX",
-      "asset_type": "Stock",
-      "isin": "BMG174341047",
-      "old_name": "Brookfield Wealth Solutions Ltd.",
-      "new_name": "BROOKFIELD WEAL.SOLU.LTD.",
-      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
-      "reference_scope": "exchange_directory",
-      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
-      "observation_id": "52752b24f03dc78011c5ba54",
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
@@ -10372,21 +10357,6 @@
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
-      "listing_key": "FSX::NBG6",
-      "action": "proposed",
-      "ticker": "NBG6",
-      "exchange": "FSX",
-      "asset_type": "Stock",
-      "isin": "DE0008435967",
-      "old_name": "NÜRNBERGER Beteiligungs-AG",
-      "new_name": "NUERNBERGER BET.AG VNA",
-      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
-      "reference_scope": "exchange_directory",
-      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
-      "observation_id": "61b50c111fbdec1a4a57c43f",
-      "evidence_status": "active_official_exact_listing_isin_name"
-    },
-    {
       "listing_key": "FSX::NC0",
       "action": "proposed",
       "ticker": "NC0",
@@ -11944,21 +11914,6 @@
       "reference_scope": "exchange_directory",
       "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
       "observation_id": "bed6b9b559339076d18138f2",
-      "evidence_status": "active_official_exact_listing_isin_name"
-    },
-    {
-      "listing_key": "FSX::RQ2",
-      "action": "proposed",
-      "ticker": "RQ2",
-      "exchange": "FSX",
-      "asset_type": "Stock",
-      "isin": "SE0001321761",
-      "old_name": "Triona AB",
-      "new_name": "TRIONA AB  SK-,20",
-      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
-      "reference_scope": "exchange_directory",
-      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
-      "observation_id": "6b5e9e9b0504b44710c54cee",
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
@@ -27457,6 +27412,21 @@
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
+      "listing_key": "XETRA::3CBR",
+      "action": "proposed",
+      "ticker": "3CBR",
+      "exchange": "XETRA",
+      "asset_type": "ETF",
+      "isin": "XS3570712912",
+      "old_name": "Leverage Shares 3x Long Cerebras Systems (CBRS) ETP Securities",
+      "new_name": "LEVERAGE SHARES ETP",
+      "source_key": "deutsche_boerse_xetra_all_tradable_equities",
+      "reference_scope": "exchange_directory",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/1528/b52ea43a2edac92e8283d40645d1c076/data/t7-xetr-allTradableInstruments.csv",
+      "observation_id": "490d67e8ee70cf70ae3ac829",
+      "evidence_status": "active_official_exact_listing_isin_name"
+    },
+    {
       "listing_key": "XETRA::3V64",
       "action": "proposed",
       "ticker": "3V64",
@@ -29674,21 +29644,6 @@
       "reference_scope": "listed_companies_subset",
       "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/1553442/2936716b8f6c2d7a0bb85337485bdcdb/data/Master_DataSheet_Download.xls",
       "observation_id": "f7660327127863f309b67a51",
-      "evidence_status": "active_official_exact_listing_isin_name"
-    },
-    {
-      "listing_key": "XETRA::RDAN",
-      "action": "proposed",
-      "ticker": "RDAN",
-      "exchange": "XETRA",
-      "asset_type": "ETF",
-      "isin": "DE000A3GVKY4",
-      "old_name": "ADAetc - ETC Group Physical Cardano EUR",
-      "new_name": "BITWISE EURO O.END ETP",
-      "source_key": "deutsche_boerse_xetra_all_tradable_equities",
-      "reference_scope": "exchange_directory",
-      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/1528/b52ea43a2edac92e8283d40645d1c076/data/t7-xetr-allTradableInstruments.csv",
-      "observation_id": "b31e4007da3a7b782e3a311c",
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
