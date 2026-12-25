@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-25T21:37:00Z",
+    "generated_at": "2026-12-25T22:03:54Z",
     "rows": 10,
     "source_files": {
       "coverage_report": "data/reports/coverage_report.json",
@@ -32,13 +32,13 @@
     "campaigns": 10,
     "complete_campaigns": 0,
     "next_review_batches": 10,
-    "next_review_batch_rows": 34126,
+    "next_review_batch_rows": 34121,
     "closure_ready_campaigns": 9,
     "closure_blocked_campaigns": 1,
     "closure_blockers": 1,
     "validation_failed_error_gates": 0
   },
-  "summary_context": "campaigns=10;complete_campaigns=0;next_review_batches=10;next_review_batch_rows=34126;closure_ready_campaigns=9;closure_blocked_campaigns=1;closure_blockers=1;validation_failed_error_gates=0",
+  "summary_context": "campaigns=10;complete_campaigns=0;next_review_batches=10;next_review_batch_rows=34121;closure_ready_campaigns=9;closure_blocked_campaigns=1;closure_blockers=1;validation_failed_error_gates=0",
   "campaigns": [
     {
       "priority": 1,
@@ -1043,7 +1043,7 @@
       "artifacts": [
         {
           "path": "data/reports/b3_masterfile_gap_review.json",
-          "generated_at": "2026-12-25T21:36:59Z",
+          "generated_at": "2026-12-25T22:03:53Z",
           "rows": 92
         },
         {
@@ -8920,13 +8920,13 @@
       "campaign_key": "freshness",
       "status": "global_and_source_freshness_visible",
       "evidence": {
-        "source_gap_rows": 8348,
+        "source_gap_rows": 8343,
         "coverage_freshness_keys": 32,
         "freshness_snapshot": [
           {
             "key": "identifiers",
             "source_type": "dataset",
-            "generated_at": "2026-12-25T21:34:41Z",
+            "generated_at": "2026-12-25T22:01:37Z",
             "age_hours": 0.03,
             "age_bucket": "age_0_48h",
             "rows": 65562,
@@ -8936,8 +8936,8 @@
           {
             "key": "tickers",
             "source_type": "dataset",
-            "generated_at": "2026-12-25T21:14:41Z",
-            "age_hours": 0.36,
+            "generated_at": "2026-12-25T22:01:29Z",
+            "age_hours": 0.03,
             "age_bucket": "age_0_48h",
             "rows": 67064,
             "recommended_next_source": "Fresh generated_at and row-count evidence for tickers.",
@@ -8946,7 +8946,7 @@
           {
             "key": "entry_quality",
             "source_type": "quality_gate",
-            "generated_at": "2026-12-25T21:35:12Z",
+            "generated_at": "2026-12-25T22:02:08Z",
             "age_hours": 0.02,
             "age_bucket": "age_0_48h",
             "rows": 103462,
@@ -8957,7 +8957,7 @@
             "key": "masterfile_collision_review",
             "source_type": "review_report",
             "generated_at": "2026-06-02T19:18:19Z",
-            "age_hours": 4946.3,
+            "age_hours": 4946.75,
             "age_bucket": "age_over_336h",
             "rows": 11176,
             "recommended_next_source": "Fresh generated_at and row-count evidence for masterfile_collision_review.",
@@ -8966,10 +8966,10 @@
           {
             "key": "source_gap_classification",
             "source_type": "review_report",
-            "generated_at": "2026-12-25T21:35:20Z",
+            "generated_at": "2026-12-25T22:02:16Z",
             "age_hours": 0.02,
             "age_bucket": "age_0_48h",
-            "rows": 8348,
+            "rows": 8343,
             "recommended_next_source": "Fresh generated_at and row-count evidence for source_gap_classification.",
             "source_gate": "Freshness is visibility evidence only; it does not authorize canonical data changes without listing-keyed source review."
           },
@@ -8977,7 +8977,7 @@
             "key": "ohlcv_plausibility",
             "source_type": "sampling_report",
             "generated_at": "2026-08-01T16:53:59Z",
-            "age_hours": 3508.71,
+            "age_hours": 3509.16,
             "age_bucket": "age_over_336h",
             "rows": 143,
             "recommended_next_source": "Fresh generated_at and row-count evidence for ohlcv_plausibility.",
@@ -8987,7 +8987,7 @@
             "key": "masterfiles",
             "source_type": "source_inventory",
             "generated_at": "2026-12-25T16:54:46Z",
-            "age_hours": 4.69,
+            "age_hours": 5.14,
             "age_bucket": "age_0_48h",
             "rows": 101365,
             "recommended_next_source": "Fresh generated_at and row-count evidence for masterfiles.",
@@ -8997,7 +8997,7 @@
             "key": "symbol_changes",
             "source_type": "workflow_report",
             "generated_at": "2026-12-25T13:39:59Z",
-            "age_hours": 7.94,
+            "age_hours": 8.39,
             "age_bucket": "age_0_48h",
             "rows": 439,
             "recommended_next_source": "Fresh generated_at and row-count evidence for symbol_changes.",
@@ -9013,7 +9013,7 @@
             "key": "masterfile_collision_review",
             "source_type": "review_report",
             "generated_at": "2026-06-02T19:18:19Z",
-            "age_hours": 4946.3,
+            "age_hours": 4946.75,
             "age_bucket": "age_over_336h",
             "rows": 11176,
             "recommended_next_source": "Fresh generated_at and row-count evidence for masterfile_collision_review.",
@@ -9023,7 +9023,7 @@
             "key": "ohlcv_plausibility",
             "source_type": "sampling_report",
             "generated_at": "2026-08-01T16:53:59Z",
-            "age_hours": 3508.71,
+            "age_hours": 3509.16,
             "age_bucket": "age_over_336h",
             "rows": 143,
             "recommended_next_source": "Fresh generated_at and row-count evidence for ohlcv_plausibility.",
@@ -9033,7 +9033,7 @@
             "key": "symbol_changes",
             "source_type": "workflow_report",
             "generated_at": "2026-12-25T13:39:59Z",
-            "age_hours": 7.94,
+            "age_hours": 8.39,
             "age_bucket": "age_0_48h",
             "rows": 439,
             "recommended_next_source": "Fresh generated_at and row-count evidence for symbol_changes.",
@@ -9043,26 +9043,16 @@
             "key": "masterfiles",
             "source_type": "source_inventory",
             "generated_at": "2026-12-25T16:54:46Z",
-            "age_hours": 4.69,
+            "age_hours": 5.14,
             "age_bucket": "age_0_48h",
             "rows": 101365,
             "recommended_next_source": "Fresh generated_at and row-count evidence for masterfiles.",
             "source_gate": "Freshness is visibility evidence only; it does not authorize canonical data changes without listing-keyed source review."
           },
           {
-            "key": "tickers",
-            "source_type": "dataset",
-            "generated_at": "2026-12-25T21:14:41Z",
-            "age_hours": 0.36,
-            "age_bucket": "age_0_48h",
-            "rows": 67064,
-            "recommended_next_source": "Fresh generated_at and row-count evidence for tickers.",
-            "source_gate": "Freshness is visibility evidence only; it does not authorize canonical data changes without listing-keyed source review."
-          },
-          {
             "key": "identifiers",
             "source_type": "dataset",
-            "generated_at": "2026-12-25T21:34:41Z",
+            "generated_at": "2026-12-25T22:01:37Z",
             "age_hours": 0.03,
             "age_bucket": "age_0_48h",
             "rows": 65562,
@@ -9070,9 +9060,19 @@
             "source_gate": "Freshness is visibility evidence only; it does not authorize canonical data changes without listing-keyed source review."
           },
           {
+            "key": "tickers",
+            "source_type": "dataset",
+            "generated_at": "2026-12-25T22:01:29Z",
+            "age_hours": 0.03,
+            "age_bucket": "age_0_48h",
+            "rows": 67064,
+            "recommended_next_source": "Fresh generated_at and row-count evidence for tickers.",
+            "source_gate": "Freshness is visibility evidence only; it does not authorize canonical data changes without listing-keyed source review."
+          },
+          {
             "key": "entry_quality",
             "source_type": "quality_gate",
-            "generated_at": "2026-12-25T21:35:12Z",
+            "generated_at": "2026-12-25T22:02:08Z",
             "age_hours": 0.02,
             "age_bucket": "age_0_48h",
             "rows": 103462,
@@ -9082,10 +9082,10 @@
           {
             "key": "source_gap_classification",
             "source_type": "review_report",
-            "generated_at": "2026-12-25T21:35:20Z",
+            "generated_at": "2026-12-25T22:02:16Z",
             "age_hours": 0.02,
             "age_bucket": "age_0_48h",
-            "rows": 8348,
+            "rows": 8343,
             "recommended_next_source": "Fresh generated_at and row-count evidence for source_gap_classification.",
             "source_gate": "Freshness is visibility evidence only; it does not authorize canonical data changes without listing-keyed source review."
           }
@@ -9200,7 +9200,7 @@
             "refresh_priority": "P1",
             "source_count": 14,
             "total_rows": 40640,
-            "max_age_hours": 4945.96,
+            "max_age_hours": 4946.41,
             "review_strategy": "restore_or_replace_unavailable_source_before_data_fill",
             "evidence_required": "source_restored_or_replaced_with_official_or_documented_unavailable_decision",
             "recommended_next_source": "Restore the unavailable official source for scope exchange_directory, or document an official replacement/unavailable decision.",
@@ -9213,7 +9213,7 @@
             "refresh_priority": "P2",
             "source_count": 48,
             "total_rows": 30659,
-            "max_age_hours": 1086.53,
+            "max_age_hours": 1086.98,
             "review_strategy": "refresh_official_subset_before_gap_enrichment",
             "evidence_required": "official_subset_refresh_artifact_with_generated_at_scope_and_row_count",
             "recommended_next_source": "Refresh the official subset source for scope listed_companies_subset before identifier or metadata gap work.",
@@ -9226,7 +9226,7 @@
             "refresh_priority": "P2",
             "source_count": 27,
             "total_rows": 22375,
-            "max_age_hours": 4945.96,
+            "max_age_hours": 4946.41,
             "review_strategy": "restore_or_replace_unavailable_source_before_data_fill",
             "evidence_required": "source_restored_or_replaced_with_official_or_documented_unavailable_decision",
             "recommended_next_source": "Restore the unavailable official source for scope listed_companies_subset, or document an official replacement/unavailable decision.",
@@ -9239,7 +9239,7 @@
             "refresh_priority": "P2",
             "source_count": 18,
             "total_rows": 13341,
-            "max_age_hours": 56.03,
+            "max_age_hours": 56.48,
             "review_strategy": "refresh_official_subset_before_gap_enrichment",
             "evidence_required": "official_subset_refresh_artifact_with_generated_at_scope_and_row_count",
             "recommended_next_source": "Refresh the official subset source for scope exchange_directory before identifier or metadata gap work.",
@@ -9252,7 +9252,7 @@
             "refresh_priority": "P2",
             "source_count": 4,
             "total_rows": 1096,
-            "max_age_hours": 1086.53,
+            "max_age_hours": 1086.98,
             "review_strategy": "refresh_official_subset_before_gap_enrichment",
             "evidence_required": "official_subset_refresh_artifact_with_generated_at_scope_and_row_count",
             "recommended_next_source": "Refresh the official subset source for scope security_lookup_subset before identifier or metadata gap work.",
@@ -9265,7 +9265,7 @@
             "refresh_priority": "P2",
             "source_count": 2,
             "total_rows": 64,
-            "max_age_hours": 4945.96,
+            "max_age_hours": 4946.41,
             "review_strategy": "restore_or_replace_unavailable_source_before_data_fill",
             "evidence_required": "source_restored_or_replaced_with_official_or_documented_unavailable_decision",
             "recommended_next_source": "Restore the unavailable official source for scope security_lookup_subset, or document an official replacement/unavailable decision.",
@@ -9278,7 +9278,7 @@
             "refresh_priority": "P2",
             "source_count": 1,
             "total_rows": 4040,
-            "max_age_hours": 3077.35,
+            "max_age_hours": 3077.8,
             "review_strategy": "restore_or_replace_unavailable_source_before_data_fill",
             "evidence_required": "source_restored_or_replaced_with_official_or_documented_unavailable_decision",
             "recommended_next_source": "Restore the unavailable official source for scope security_identifier_registry_subset, or document an official replacement/unavailable decision.",
@@ -9291,7 +9291,7 @@
             "refresh_priority": "P2",
             "source_count": 1,
             "total_rows": 268,
-            "max_age_hours": 571.57,
+            "max_age_hours": 572.02,
             "review_strategy": "refresh_official_subset_before_gap_enrichment",
             "evidence_required": "official_subset_refresh_artifact_with_generated_at_scope_and_row_count",
             "recommended_next_source": "Refresh the official subset source for scope interlisted_subset before identifier or metadata gap work.",
@@ -9304,7 +9304,7 @@
             "refresh_priority": "P2",
             "source_count": 1,
             "total_rows": 4,
-            "max_age_hours": 654.2,
+            "max_age_hours": 654.64,
             "review_strategy": "refresh_official_subset_before_gap_enrichment",
             "evidence_required": "official_subset_refresh_artifact_with_generated_at_scope_and_row_count",
             "recommended_next_source": "Refresh the official subset source for scope corporate_action_daily_list before identifier or metadata gap work.",
@@ -9317,7 +9317,7 @@
             "refresh_priority": "P2",
             "source_count": 1,
             "total_rows": 0,
-            "max_age_hours": 4945.96,
+            "max_age_hours": 4946.41,
             "review_strategy": "refresh_official_subset_before_gap_enrichment",
             "evidence_required": "official_subset_refresh_artifact_with_generated_at_scope_and_row_count",
             "recommended_next_source": "Refresh the official subset source for scope listed_companies_subset before identifier or metadata gap work.",
@@ -9330,7 +9330,7 @@
             "refresh_priority": "P4",
             "source_count": 11,
             "total_rows": 7842,
-            "max_age_hours": 4.69,
+            "max_age_hours": 5.14,
             "review_strategy": "no_refresh_required",
             "evidence_required": "fresh_source_generated_at_with_age_under_48h",
             "recommended_next_source": "No refresh needed; retain current fresh source evidence for scope listed_companies_subset.",
@@ -9343,7 +9343,7 @@
             "refresh_priority": "P4",
             "source_count": 10,
             "total_rows": 52400,
-            "max_age_hours": 4.93,
+            "max_age_hours": 5.38,
             "review_strategy": "no_refresh_required",
             "evidence_required": "fresh_source_generated_at_with_age_under_48h",
             "recommended_next_source": "No refresh needed; retain current fresh source evidence for scope exchange_directory.",
@@ -9357,98 +9357,98 @@
             "provider": "OTC Markets",
             "mode": "unavailable",
             "rows": 11925,
-            "age_hours": 4945.96
+            "age_hours": 4946.41
           },
           {
             "key": "lse_price_explorer",
             "provider": "LSE",
             "mode": "unavailable",
             "rows": 11184,
-            "age_hours": 1878.46
+            "age_hours": 1878.91
           },
           {
             "key": "bse_india_scrips",
             "provider": "BSE India",
             "mode": "unavailable",
             "rows": 5165,
-            "age_hours": 2288.93
+            "age_hours": 2289.38
           },
           {
             "key": "jpx_listed_issues",
             "provider": "JPX",
             "mode": "unavailable",
             "rows": 4444,
-            "age_hours": 2941.21
+            "age_hours": 2941.66
           },
           {
             "key": "krx_listed_companies",
             "provider": "KRX",
             "mode": "unavailable",
             "rows": 2758,
-            "age_hours": 1878.46
+            "age_hours": 1878.91
           },
           {
             "key": "b3_instruments_equities",
             "provider": "B3",
             "mode": "unavailable",
             "rows": 2000,
-            "age_hours": 456.8
+            "age_hours": 457.25
           },
           {
             "key": "set_stock_search",
             "provider": "SET",
             "mode": "unavailable",
             "rows": 942,
-            "age_hours": 429.79
+            "age_hours": 430.24
           },
           {
             "key": "upcom_registered_securities",
             "provider": "HNX",
             "mode": "unavailable",
             "rows": 818,
-            "age_hours": 2606.89
+            "age_hours": 2607.34
           },
           {
             "key": "psx_dps_symbols",
             "provider": "PSX",
             "mode": "unavailable",
             "rows": 724,
-            "age_hours": 2307.01
+            "age_hours": 2307.46
           },
           {
             "key": "hnx_listed_securities",
             "provider": "HNX",
             "mode": "unavailable",
             "rows": 299,
-            "age_hours": 1352.54
+            "age_hours": 1352.99
           },
           {
             "key": "ngx_company_profile_directory",
             "provider": "NGX",
             "mode": "unavailable",
             "rows": 130,
-            "age_hours": 2307.01
+            "age_hours": 2307.46
           },
           {
             "key": "bolsa_santiago_instruments",
             "provider": "Bolsa de Santiago",
             "mode": "unavailable",
             "rows": 121,
-            "age_hours": 411.5
+            "age_hours": 411.95
           },
           {
             "key": "cse_ma_listed_companies",
             "provider": "Casablanca Stock Exchange",
             "mode": "unavailable",
             "rows": 82,
-            "age_hours": 3635.51
+            "age_hours": 3635.95
           },
           {
             "key": "sem_isin",
             "provider": "SEM",
             "mode": "unavailable",
             "rows": 48,
-            "age_hours": 602.62
+            "age_hours": 603.07
           }
         ],
         "source_gap_class_totals": {
@@ -9458,7 +9458,7 @@
           "commodity_etf_category_gap": 4,
           "debt_or_securitized_identifier_gap": 114,
           "equity_etf_category_gap": 9,
-          "exchange_industry_source_gap": 22,
+          "exchange_industry_source_gap": 21,
           "fixed_income_etf_category_gap": 2,
           "fund_or_trust_identifier_gap": 671,
           "fundlike_stock_sector_gap": 29,
@@ -9467,7 +9467,7 @@
           "official_identifier_not_exposed_source_gap": 122,
           "official_identifier_reference_unmatched_gap": 13,
           "official_identifier_source_gap": 1,
-          "official_industry_taxonomy_unavailable_gap": 389,
+          "official_industry_taxonomy_unavailable_gap": 385,
           "official_product_taxonomy_unavailable_gap": 53,
           "official_reference_symbol_collision_gap": 1349,
           "official_reference_unmatched_source_gap": 5423,
@@ -9809,13 +9809,13 @@
       "artifacts": [
         {
           "path": "data/reports/coverage_report.json",
-          "generated_at": "2026-12-25T21:36:21Z",
+          "generated_at": "2026-12-25T22:03:16Z",
           "rows": 0
         },
         {
           "path": "data/reports/source_gap_classification.json",
-          "generated_at": "2026-12-25T21:36:43Z",
-          "rows": 8348
+          "generated_at": "2026-12-25T22:03:37Z",
+          "rows": 8343
         },
         {
           "path": "data/reports/financialdata_isin_supplements_review.json",
@@ -9826,7 +9826,7 @@
       "acceptance_matrix": {
         "campaign_key": "freshness",
         "exchange_scope": "all",
-        "affected_artifact_rows": 9013,
+        "affected_artifact_rows": 9008,
         "campaign_metric_deltas": {
           "financialdata_apply_eligibility_counts": {
             "children": {
@@ -10226,7 +10226,7 @@
             {
               "key": "identifiers",
               "source_type": "dataset",
-              "generated_at": "2026-12-25T21:34:41Z",
+              "generated_at": "2026-12-25T22:01:37Z",
               "age_hours": 0.03,
               "age_bucket": "age_0_48h",
               "rows": 65562,
@@ -10236,8 +10236,8 @@
             {
               "key": "tickers",
               "source_type": "dataset",
-              "generated_at": "2026-12-25T21:14:41Z",
-              "age_hours": 0.36,
+              "generated_at": "2026-12-25T22:01:29Z",
+              "age_hours": 0.03,
               "age_bucket": "age_0_48h",
               "rows": 67064,
               "recommended_next_source": "Fresh generated_at and row-count evidence for tickers.",
@@ -10246,7 +10246,7 @@
             {
               "key": "entry_quality",
               "source_type": "quality_gate",
-              "generated_at": "2026-12-25T21:35:12Z",
+              "generated_at": "2026-12-25T22:02:08Z",
               "age_hours": 0.02,
               "age_bucket": "age_0_48h",
               "rows": 103462,
@@ -10257,7 +10257,7 @@
               "key": "masterfile_collision_review",
               "source_type": "review_report",
               "generated_at": "2026-06-02T19:18:19Z",
-              "age_hours": 4946.3,
+              "age_hours": 4946.75,
               "age_bucket": "age_over_336h",
               "rows": 11176,
               "recommended_next_source": "Fresh generated_at and row-count evidence for masterfile_collision_review.",
@@ -10266,10 +10266,10 @@
             {
               "key": "source_gap_classification",
               "source_type": "review_report",
-              "generated_at": "2026-12-25T21:35:20Z",
+              "generated_at": "2026-12-25T22:02:16Z",
               "age_hours": 0.02,
               "age_bucket": "age_0_48h",
-              "rows": 8348,
+              "rows": 8343,
               "recommended_next_source": "Fresh generated_at and row-count evidence for source_gap_classification.",
               "source_gate": "Freshness is visibility evidence only; it does not authorize canonical data changes without listing-keyed source review."
             },
@@ -10277,7 +10277,7 @@
               "key": "ohlcv_plausibility",
               "source_type": "sampling_report",
               "generated_at": "2026-08-01T16:53:59Z",
-              "age_hours": 3508.71,
+              "age_hours": 3509.16,
               "age_bucket": "age_over_336h",
               "rows": 143,
               "recommended_next_source": "Fresh generated_at and row-count evidence for ohlcv_plausibility.",
@@ -10287,7 +10287,7 @@
               "key": "masterfiles",
               "source_type": "source_inventory",
               "generated_at": "2026-12-25T16:54:46Z",
-              "age_hours": 4.69,
+              "age_hours": 5.14,
               "age_bucket": "age_0_48h",
               "rows": 101365,
               "recommended_next_source": "Fresh generated_at and row-count evidence for masterfiles.",
@@ -10297,7 +10297,7 @@
               "key": "symbol_changes",
               "source_type": "workflow_report",
               "generated_at": "2026-12-25T13:39:59Z",
-              "age_hours": 7.94,
+              "age_hours": 8.39,
               "age_bucket": "age_0_48h",
               "rows": 439,
               "recommended_next_source": "Fresh generated_at and row-count evidence for symbol_changes.",
@@ -10313,7 +10313,7 @@
               "key": "masterfile_collision_review",
               "source_type": "review_report",
               "generated_at": "2026-06-02T19:18:19Z",
-              "age_hours": 4946.3,
+              "age_hours": 4946.75,
               "age_bucket": "age_over_336h",
               "rows": 11176,
               "recommended_next_source": "Fresh generated_at and row-count evidence for masterfile_collision_review.",
@@ -10323,7 +10323,7 @@
               "key": "ohlcv_plausibility",
               "source_type": "sampling_report",
               "generated_at": "2026-08-01T16:53:59Z",
-              "age_hours": 3508.71,
+              "age_hours": 3509.16,
               "age_bucket": "age_over_336h",
               "rows": 143,
               "recommended_next_source": "Fresh generated_at and row-count evidence for ohlcv_plausibility.",
@@ -10333,7 +10333,7 @@
               "key": "symbol_changes",
               "source_type": "workflow_report",
               "generated_at": "2026-12-25T13:39:59Z",
-              "age_hours": 7.94,
+              "age_hours": 8.39,
               "age_bucket": "age_0_48h",
               "rows": 439,
               "recommended_next_source": "Fresh generated_at and row-count evidence for symbol_changes.",
@@ -10343,26 +10343,16 @@
               "key": "masterfiles",
               "source_type": "source_inventory",
               "generated_at": "2026-12-25T16:54:46Z",
-              "age_hours": 4.69,
+              "age_hours": 5.14,
               "age_bucket": "age_0_48h",
               "rows": 101365,
               "recommended_next_source": "Fresh generated_at and row-count evidence for masterfiles.",
               "source_gate": "Freshness is visibility evidence only; it does not authorize canonical data changes without listing-keyed source review."
             },
             {
-              "key": "tickers",
-              "source_type": "dataset",
-              "generated_at": "2026-12-25T21:14:41Z",
-              "age_hours": 0.36,
-              "age_bucket": "age_0_48h",
-              "rows": 67064,
-              "recommended_next_source": "Fresh generated_at and row-count evidence for tickers.",
-              "source_gate": "Freshness is visibility evidence only; it does not authorize canonical data changes without listing-keyed source review."
-            },
-            {
               "key": "identifiers",
               "source_type": "dataset",
-              "generated_at": "2026-12-25T21:34:41Z",
+              "generated_at": "2026-12-25T22:01:37Z",
               "age_hours": 0.03,
               "age_bucket": "age_0_48h",
               "rows": 65562,
@@ -10370,9 +10360,19 @@
               "source_gate": "Freshness is visibility evidence only; it does not authorize canonical data changes without listing-keyed source review."
             },
             {
+              "key": "tickers",
+              "source_type": "dataset",
+              "generated_at": "2026-12-25T22:01:29Z",
+              "age_hours": 0.03,
+              "age_bucket": "age_0_48h",
+              "rows": 67064,
+              "recommended_next_source": "Fresh generated_at and row-count evidence for tickers.",
+              "source_gate": "Freshness is visibility evidence only; it does not authorize canonical data changes without listing-keyed source review."
+            },
+            {
               "key": "entry_quality",
               "source_type": "quality_gate",
-              "generated_at": "2026-12-25T21:35:12Z",
+              "generated_at": "2026-12-25T22:02:08Z",
               "age_hours": 0.02,
               "age_bucket": "age_0_48h",
               "rows": 103462,
@@ -10382,10 +10382,10 @@
             {
               "key": "source_gap_classification",
               "source_type": "review_report",
-              "generated_at": "2026-12-25T21:35:20Z",
+              "generated_at": "2026-12-25T22:02:16Z",
               "age_hours": 0.02,
               "age_bucket": "age_0_48h",
-              "rows": 8348,
+              "rows": 8343,
               "recommended_next_source": "Fresh generated_at and row-count evidence for source_gap_classification.",
               "source_gate": "Freshness is visibility evidence only; it does not authorize canonical data changes without listing-keyed source review."
             }
@@ -10821,7 +10821,7 @@
       },
       "before_after_summary": {
         "exchange_scope": "all",
-        "affected_artifact_rows": 9013,
+        "affected_artifact_rows": 9008,
         "global_before_after": {
           "isin_delta": {
             "before": 62309,
@@ -10875,12 +10875,12 @@
           }
         },
         "policy": "Before/after values are release evidence only; any non-zero delta still requires listing-keyed source review.",
-        "before_after_context": "exchange_scope=all;affected_artifact_rows=9013;global_delta_count=6;nonzero_global_delta_count=0;nonzero_exchange_scope_delta_count=0;warn_delta=0;quarantine_delta=0"
+        "before_after_context": "exchange_scope=all;affected_artifact_rows=9008;global_delta_count=6;nonzero_global_delta_count=0;nonzero_exchange_scope_delta_count=0;warn_delta=0;quarantine_delta=0"
       },
       "campaign_context": "priority=9;campaign_key=freshness;status=global_and_source_freshness_visible;exchange_scope=all",
-      "artifact_context": "artifact_count=3;affected_artifact_rows=9013;primary_artifact=data/reports/source_gap_classification.json;primary_artifact_rows=8348",
+      "artifact_context": "artifact_count=3;affected_artifact_rows=9008;primary_artifact=data/reports/source_gap_classification.json;primary_artifact_rows=8343",
       "delta_review_context": "delta_status=present_for_report_visibility;missing_delta_count=0;before_after_present=true;next_action_present=true",
-      "closure_context": "closure_gate=review_artifact_rows_must_be_processed_before_campaign_closure;artifact_rows=9013;missing_delta_count=0;closure_status=ready_after_review_artifact_processing"
+      "closure_context": "closure_gate=review_artifact_rows_must_be_processed_before_campaign_closure;artifact_rows=9008;missing_delta_count=0;closure_status=ready_after_review_artifact_processing"
     },
     {
       "priority": 10,
@@ -11204,15 +11204,15 @@
       "campaign_key": "freshness",
       "status": "global_and_source_freshness_visible",
       "delta_status": "present_for_report_visibility",
-      "artifact_rows": 9013,
+      "artifact_rows": 9008,
       "primary_artifact": "data/reports/source_gap_classification.json",
-      "primary_artifact_rows": 8348,
+      "primary_artifact_rows": 8343,
       "missing_delta_evidence": [],
       "closure_gate": "review_artifact_rows_must_be_processed_before_campaign_closure",
       "next_action": "refresh old official masterfile sources and rerun verification reports",
       "recommended_next_source": "Fresh official exchange, registry, issuer, or source-of-truth artifact with generated_at and row-count evidence.",
       "source_gate": "Do not perform stale-source data work until official artifacts are refreshed or a reviewed unavailable/replacement decision exists.",
-      "closure_context": "closure_gate=review_artifact_rows_must_be_processed_before_campaign_closure;artifact_rows=9013;missing_delta_count=0;closure_status=ready_after_review_artifact_processing"
+      "closure_context": "closure_gate=review_artifact_rows_must_be_processed_before_campaign_closure;artifact_rows=9008;missing_delta_count=0;closure_status=ready_after_review_artifact_processing"
     },
     {
       "priority": 10,
@@ -11234,14 +11234,14 @@
   ],
   "next_review_workload": {
     "total_batches": 10,
-    "total_rows": 34126,
+    "total_rows": 34121,
     "blocked_batches": 1,
     "rows_by_campaign_key": {
       "asx": 114,
       "b3": 143,
       "baseline": 0,
       "canada": 525,
-      "freshness": 9013,
+      "freshness": 9008,
       "masterfile_collisions": 11176,
       "ohlcv": 263,
       "otc": 11783,
@@ -11250,7 +11250,7 @@
     },
     "rows_by_closure_gate": {
       "future_campaign_delta_comparison_required_before_release_closure": 0,
-      "review_artifact_rows_must_be_processed_before_campaign_closure": 34126
+      "review_artifact_rows_must_be_processed_before_campaign_closure": 34121
     },
     "largest_batch": {
       "priority": 2,
@@ -11260,7 +11260,7 @@
       "closure_gate": "review_artifact_rows_must_be_processed_before_campaign_closure"
     },
     "policy": "Workload rows are review workload only. They do not authorize data changes or closure without processing the listing-keyed artifacts.",
-    "workload_context": "batches=10;rows=34126;blocked_batches=1;top_campaign=otc;top_rows=11783;top_gate=review_artifact_rows_must_be_processed_before_campaign_closure"
+    "workload_context": "batches=10;rows=34121;blocked_batches=1;top_campaign=otc;top_rows=11783;top_gate=review_artifact_rows_must_be_processed_before_campaign_closure"
   },
   "next_review_execution_plan": [
     {
@@ -11528,7 +11528,7 @@
       "execution_order": 9,
       "priority": 9,
       "campaign_key": "freshness",
-      "artifact_rows": 9013,
+      "artifact_rows": 9008,
       "primary_artifact": "data/reports/source_gap_classification.json",
       "closure_gate": "review_artifact_rows_must_be_processed_before_campaign_closure",
       "evidence_command": "python scripts/fetch_exchange_masterfiles.py && python scripts/build_coverage_report.py && python scripts/build_improvement_delta_report.py",
@@ -11554,8 +11554,8 @@
       "review_required_preflight_checks": [],
       "review_required_preflight_context": "campaign_key=freshness;preflight_check_count=0;manual_review_required_before_run=false;data_change_authorized=false",
       "ranking_reason": "objective_priority_order_with_external_source_refresh_required",
-      "ranking_context": "execution_order=9;priority=9;campaign_key=freshness;artifact_rows=9013;network_required=true;ranking_reason=objective_priority_order_with_external_source_refresh_required",
-      "execution_context": "priority=9;campaign_key=freshness;artifact_rows=9013;command_mode=network_evidence_refresh;network_required=true;data_change_authorized=false"
+      "ranking_context": "execution_order=9;priority=9;campaign_key=freshness;artifact_rows=9008;network_required=true;ranking_reason=objective_priority_order_with_external_source_refresh_required",
+      "execution_context": "priority=9;campaign_key=freshness;artifact_rows=9008;command_mode=network_evidence_refresh;network_required=true;data_change_authorized=false"
     },
     {
       "execution_order": 10,
@@ -11593,11 +11593,11 @@
     "total_actions": 10,
     "local_report_rebuild_actions": 7,
     "network_evidence_refresh_actions": 3,
-    "network_required_rows": 9715,
+    "network_required_rows": 9710,
     "local_report_rebuild_rows": 24411,
     "rows_by_command_mode": {
       "local_report_rebuild": 24411,
-      "network_evidence_refresh": 9715
+      "network_evidence_refresh": 9710
     },
     "network_campaign_keys": [
       "symbol_changes",
@@ -11615,7 +11615,7 @@
     ],
     "data_change_authorized_actions": 0,
     "policy": "Execution summary is planning evidence only. Network refreshes collect source evidence, and no row authorizes data changes.",
-    "execution_summary_context": "actions=10;local_actions=7;network_actions=3;network_rows=9715;data_change_authorized_actions=0"
+    "execution_summary_context": "actions=10;local_actions=7;network_actions=3;network_rows=9710;data_change_authorized_actions=0"
   },
   "next_review_command_safety_summary": {
     "total_actions": 10,
