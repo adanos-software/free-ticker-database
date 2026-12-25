@@ -1,12 +1,12 @@
 {
   "_meta": {
     "entry_quality_csv": "data/reports/entry_quality.csv",
-    "generated_at": "2026-12-25T12:49:56Z",
+    "generated_at": "2026-12-25T13:17:48Z",
     "policy": "Command evidence for the entry-quality release gate. New warn rows or quarantine rows fail the gate.",
     "warn_allowlist_csv": "data/reports/entry_quality_warn_allowlist.csv"
   },
-  "allowed_warn_count": 65,
-  "passed": false,
+  "allowed_warn_count": 68,
+  "passed": true,
   "quarantine_count": 0,
   "quarantined": [],
   "stale_allowlist": [
@@ -15,15 +15,7 @@
     "OTC::MONDY"
   ],
   "stale_allowlist_count": 3,
-  "unexpected_warn_count": 1,
-  "unexpected_warning_subjects": [
-    {
-      "issue_type": "country_isin_mismatch",
-      "listing_key": "OTC::MLCMF"
-    }
-  ],
-  "unexpected_warns": [
-    "OTC::MLCMF"
-  ],
-  "warn_count": 63
+  "unexpected_warn_count": 0,
+  "unexpected_warns": [],
+  "warn_count": 65
 }
