@@ -1,6 +1,6 @@
 # ISIN Identity Collision Review Queue
 
-Generated: `2026-12-25T16:42:59Z`
+Generated: `2026-12-25T18:16:18Z`
 
 Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by distinct issuer names (a provable anomaly) and applies no ISIN, country, or name change without official listing-keyed evidence.
 
@@ -8,10 +8,10 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 
 | Metric | Value |
 | --- | ---: |
-| Collision groups | 112 |
-| Listings involved | 330 |
-| Ticker-collision groups | 27 |
-| Open groups | 24 |
+| Collision groups | 114 |
+| Listings involved | 334 |
+| Ticker-collision groups | 28 |
+| Open groups | 26 |
 | Closed same-issuer reviewed | 88 |
 | Direct identifier apply allowed rows | 0 |
 
@@ -19,8 +19,8 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 
 | Decision candidate | Groups |
 | --- | ---: |
-| isin_shared_by_distinct_issuers | 85 |
-| ticker_collision_isin_misassignment_suspected | 27 |
+| isin_shared_by_distinct_issuers | 86 |
+| ticker_collision_isin_misassignment_suspected | 28 |
 
 ## Next Review Batches
 
@@ -33,12 +33,13 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 | isin_shared_by_distinct_issuers | Sweden | 6 |
 | ticker_collision_isin_misassignment_suspected | Germany | 6 |
 | isin_shared_by_distinct_issuers | Cayman Islands | 5 |
+| isin_shared_by_distinct_issuers | India | 4 |
 | isin_shared_by_distinct_issuers | Switzerland | 4 |
 | isin_shared_by_distinct_issuers | Canada | 3 |
 | isin_shared_by_distinct_issuers | China | 3 |
 | isin_shared_by_distinct_issuers | France | 3 |
-| isin_shared_by_distinct_issuers | India | 3 |
 | ticker_collision_isin_misassignment_suspected | India | 3 |
+| ticker_collision_isin_misassignment_suspected | Ireland | 3 |
 | isin_shared_by_distinct_issuers | Australia | 2 |
 | isin_shared_by_distinct_issuers | Bermuda | 2 |
 | isin_shared_by_distinct_issuers | Ireland | 2 |
@@ -47,7 +48,6 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 | isin_shared_by_distinct_issuers | Mexico | 2 |
 | isin_shared_by_distinct_issuers | unknown | 2 |
 | ticker_collision_isin_misassignment_suspected | Canada | 2 |
-| ticker_collision_isin_misassignment_suspected | Ireland | 2 |
 | ticker_collision_isin_misassignment_suspected | United Kingdom | 2 |
 | isin_shared_by_distinct_issuers | Belgium | 1 |
 | isin_shared_by_distinct_issuers | Denmark | 1 |
@@ -63,6 +63,7 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 | CA5910881096 | Canada | 2 | MERG | Merger Mines Corporation \| Metal Energy Corp |
 | IE0006UGU3X3 | Ireland | 2 | 27IT | iSh iBds Dec27 Trm $ Trs Dst \| iShares iBonds Dec 2027 Term USD Treasury UCITS ETF USD (Dist) |
 | IE00076HZIP3 | Ireland | 2 | 29IT | iSh iBds Dec29 Trm $ Trs Dst \| iShares iBonds Dec 2029 Term USD Treasury UCITS ETF USD (Dist) |
+| IE0008HDOD58 | Ireland | 2 | WALL | WI.IC.-WT AW CO.S.I SYS.H \| WisdomTree All-Weather Commodities Strategy UCITS ETF - USD Acc |
 | IE00BX7RRJ27 | Ireland | 6 | - | UBS (Irl) ETF plc - Factor MSCI USA Quality UCITS ETF (USD) A-dis \| UBSETF MS US QLUSDd |
 | DE000A40ZVU2 | Germany | 5 | - | UMT UTD MOB.TECHN.AG \| WAYDEAR AG |
 | US5049221055 | United States | 5 | - | Labcorp Holdings Inc. \| Laboratory Corp. of America Holdings |
@@ -78,6 +79,7 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 | CA83179X1087 | Canada | 2 | - | Smart REIT \| SmartCentres Real Estate Investment Trust |
 | DE000A12UPJ7 | Germany | 2 | - | SCP Standard Capital Partners AG \| VANEA AG INH O.N. |
 | IE000VXXM2N0 | Ireland | 2 | - | ISH-GL.DEF.SE.A DLA \| iShares Global Defence & Security Active UCITS ETF USD (Acc) |
+| INE01ZJ01015 | India | 2 | - | Singlon Limited \| Surani Steel Tubes Limited |
 | INE534A01028 | India | 2 | - | Grand Foundry Ltd \| Tikona Communication Limited |
 | KW0EQ0501357 | unknown | 2 | - | Equipment Holding \| ZEMAM CAPITAL HOLDING Co. (K.S.C.P) |
 

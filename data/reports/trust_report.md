@@ -1,20 +1,20 @@
 # Core trust report
 
-Generated at: `2026-12-25T16:43:01Z`
+Generated at: `2026-12-25T18:16:20Z`
 
 Trust is measured on instrument_scope=core only. accepted_source_gap does not count as filled. Known identity bugs must be zero; 99% completeness is a fill rate, not a correctness claim. This report does not authorize inferred identifiers, sectors, categories, names, or symbol changes. A failing trust report is not a merge blocker.
 
 Status: **FAIL**. Public 99% claim allowed: **no**.
 
-Universe: `instrument_scope=core` — 65,664 rows.
+Universe: `instrument_scope=core` — 65,740 rows.
 
 ## Completeness
 
 | Field | Filled | n | Pct | Missing | Fills to 99% | Pass |
 |---|---:|---:|---:|---:|---:|---|
-| isin | 64,690 | 65,664 | 98.52% | 974 | 318 | false |
-| country | 65,623 | 65,664 | 99.94% | 41 | 0 | true |
-| taxonomy | 65,142 | 65,664 | 99.21% | 522 | 0 | true |
+| isin | 64,766 | 65,740 | 98.52% | 974 | 317 | false |
+| country | 65,699 | 65,740 | 99.94% | 41 | 0 | true |
+| taxonomy | 65,154 | 65,740 | 99.11% | 586 | 0 | true |
 
 ## Identity
 
@@ -22,8 +22,8 @@ Universe: `instrument_scope=core` — 65,664 rows.
 |---|---:|
 | official_isin_mismatch | 25 |
 | official_name_mismatch | 16 |
-| open_collision_groups | 24 |
-| quarantine_unresolved | 1,342 |
+| open_collision_groups | 26 |
+| quarantine_unresolved | 1,352 |
 | quarantine_proposed_clear | 289 |
 
 ## Checks
