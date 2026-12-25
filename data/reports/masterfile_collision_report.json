@@ -1,9 +1,9 @@
 {
   "global": {
-    "official_symbols": 101155,
-    "matched": 75112,
-    "collisions": 9379,
-    "missing": 16664
+    "official_symbols": 101366,
+    "matched": 75143,
+    "collisions": 9456,
+    "missing": 16767
   },
   "exchanges": [
     {
@@ -108,8 +108,8 @@
     },
     {
       "exchange": "AMS",
-      "official_symbols": 614,
-      "matched": 579,
+      "official_symbols": 627,
+      "matched": 592,
       "collisions": 31,
       "missing": 4,
       "collision_examples": [
@@ -930,10 +930,10 @@
     },
     {
       "exchange": "Borsa Italiana",
-      "official_symbols": 2968,
-      "matched": 2136,
-      "collisions": 637,
-      "missing": 195,
+      "official_symbols": 3006,
+      "matched": 2156,
+      "collisions": 644,
+      "missing": 206,
       "collision_examples": [
         {
           "ticker": "1PAS",
@@ -941,15 +941,6 @@
           "target_exchange": "Borsa Italiana",
           "existing_exchanges": [
             "LSE"
-          ]
-        },
-        {
-          "ticker": "26TP",
-          "name": "iShares iBonds 26 \u20ac Italy Govt UCITS ETF",
-          "target_exchange": "Borsa Italiana",
-          "existing_exchanges": [
-            "Euronext",
-            "XETRA"
           ]
         },
         {
@@ -987,7 +978,7 @@
         },
         {
           "ticker": "2TRV",
-          "name": "WISDOMTREE STOXX EUROPE TRAVEL & LEIS 2X",
+          "name": "WISDOMTREE STOXX EUROPE TRAVEL&LEIS 2X",
           "target_exchange": "Borsa Italiana",
           "existing_exchanges": [
             "LSE"
@@ -1019,17 +1010,21 @@
             "AMS",
             "LSE"
           ]
+        },
+        {
+          "ticker": "3BAB",
+          "name": "LEVERAGE SHARES 3X ALIBABA ETP",
+          "target_exchange": "Borsa Italiana",
+          "existing_exchanges": [
+            "AMS",
+            "LSE"
+          ]
         }
       ],
       "missing_examples": [
         {
           "ticker": "1PUT",
           "name": "WisdomTree 1-Day Equity Put Premium",
-          "exchange": "Borsa Italiana"
-        },
-        {
-          "ticker": "26TA",
-          "name": "iShares iBnds 26 \u20ac Italy Gvt UCITS ETF A",
           "exchange": "Borsa Italiana"
         },
         {
@@ -1070,6 +1065,11 @@
         {
           "ticker": "3LNF",
           "name": "GRANITESHARES 3X LONG NETFLIX DAILY ETP",
+          "exchange": "Borsa Italiana"
+        },
+        {
+          "ticker": "3LPA",
+          "name": "GRANITESHARES 3X LONG PALANTIR DAILY ETP",
           "exchange": "Borsa Italiana"
         }
       ]
@@ -1302,10 +1302,10 @@
     },
     {
       "exchange": "Euronext",
-      "official_symbols": 2013,
-      "matched": 1716,
-      "collisions": 141,
-      "missing": 156,
+      "official_symbols": 2040,
+      "matched": 1706,
+      "collisions": 156,
+      "missing": 178,
       "collision_examples": [
         {
           "ticker": "3EUL",
@@ -1424,6 +1424,11 @@
           "exchange": "Euronext"
         },
         {
+          "ticker": "ACDV",
+          "name": "iShares MSCI All Country World High Dividend UCITS ETF USD (Dist)",
+          "exchange": "Euronext"
+        },
+        {
           "ticker": "ADOBS",
           "name": "ADOCIA BSA",
           "exchange": "Euronext"
@@ -1434,23 +1439,18 @@
           "exchange": "Euronext"
         },
         {
-          "ticker": "AIGCP",
-          "name": "WT All Commodities",
-          "exchange": "Euronext"
-        },
-        {
-          "ticker": "ALAON",
-          "name": "APOLLO MINERALS",
+          "ticker": "ADVI",
+          "name": "iShares MSCI All Country World High Dividend UCITS ETF USD (Acc)",
           "exchange": "Euronext"
         }
       ]
     },
     {
       "exchange": "FSX",
-      "official_symbols": 18260,
-      "matched": 7754,
-      "collisions": 4480,
-      "missing": 6026,
+      "official_symbols": 18349,
+      "matched": 7726,
+      "collisions": 4527,
+      "missing": 6096,
       "collision_examples": [
         {
           "ticker": "0080",
@@ -1565,6 +1565,11 @@
           "exchange": "FSX"
         },
         {
+          "ticker": "03F0",
+          "name": "IDP EDU.  SPON.ADR 2",
+          "exchange": "FSX"
+        },
+        {
           "ticker": "03N1",
           "name": "PLASTIKA KRITIS   EO 1,43",
           "exchange": "FSX"
@@ -1577,11 +1582,6 @@
         {
           "ticker": "04T",
           "name": "TIAN GE INT.HLDGS DL-0001",
-          "exchange": "FSX"
-        },
-        {
-          "ticker": "05B0",
-          "name": "HOPIUM S.A.   EO-,001",
           "exchange": "FSX"
         }
       ]
@@ -2801,14 +2801,23 @@
     },
     {
       "exchange": "NSE_IN",
-      "official_symbols": 3593,
-      "matched": 3521,
-      "collisions": 72,
+      "official_symbols": 3625,
+      "matched": 3552,
+      "collisions": 73,
       "missing": 0,
       "collision_examples": [
         {
           "ticker": "ACL",
           "name": "Andhra Cements Limited",
+          "target_exchange": "NSE_IN",
+          "existing_exchanges": [
+            "ASX",
+            "TSXV"
+          ]
+        },
+        {
+          "ticker": "ADD",
+          "name": "Alps Digital Devices Limited",
           "target_exchange": "NSE_IN",
           "existing_exchanges": [
             "ASX",
@@ -2882,15 +2891,6 @@
           "target_exchange": "NSE_IN",
           "existing_exchanges": [
             "NYSE"
-          ]
-        },
-        {
-          "ticker": "BOSS",
-          "name": "Boss Packaging Solutions Limited",
-          "target_exchange": "NSE_IN",
-          "existing_exchanges": [
-            "FSX",
-            "XETRA"
           ]
         }
       ],
@@ -4721,9 +4721,9 @@
     },
     {
       "exchange": "TWSE",
-      "official_symbols": 1098,
-      "matched": 1063,
-      "collisions": 35,
+      "official_symbols": 1102,
+      "matched": 1064,
+      "collisions": 38,
       "missing": 0,
       "collision_examples": [
         {
@@ -5117,9 +5117,9 @@
     },
     {
       "exchange": "XETRA",
-      "official_symbols": 5589,
-      "matched": 5465,
-      "collisions": 122,
+      "official_symbols": 5597,
+      "matched": 5469,
+      "collisions": 126,
       "missing": 2,
       "collision_examples": [
         {
