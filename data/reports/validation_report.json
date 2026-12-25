@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-25T01:50:33Z",
+    "generated_at": "2026-12-25T08:42:54Z",
     "source_files": {
       "tickers_csv": "data/tickers.csv",
       "listings_csv": "data/listings.csv",
@@ -23,9 +23,9 @@
   },
   "passed": true,
   "summary": {
-    "ticker_rows": 66996,
+    "ticker_rows": 66993,
     "listing_rows": 103360,
-    "adanos_reference_rows": 66996,
+    "adanos_reference_rows": 66993,
     "entry_quality_rows": 103360,
     "error_gates": 88,
     "failed_error_gates": 0,
@@ -561,7 +561,7 @@
       "name": "missing_stock_sector",
       "severity": "info",
       "passed": true,
-      "actual": 493,
+      "actual": 489,
       "limit": null
     },
     {
@@ -575,14 +575,14 @@
       "name": "source_gap_rows",
       "severity": "info",
       "passed": true,
-      "actual": 11209,
+      "actual": 11207,
       "limit": null
     },
     {
       "name": "allowed_warn_rows",
       "severity": "info",
       "passed": true,
-      "actual": 57,
+      "actual": 59,
       "limit": null
     },
     {
