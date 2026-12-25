@@ -1,15 +1,15 @@
 # Entry Quality Report
 
-Generated at: `2026-12-25T11:07:56Z`
+Generated at: `2026-12-25T12:15:03Z`
 
 ## Status Counts
 
 | Status | Rows |
 |---|---:|
 | notice | 87 |
-| pass | 92,006 |
+| pass | 92,004 |
 | source_gap | 11,205 |
-| warn | 62 |
+| warn | 64 |
 
 ## Issue Counts
 
@@ -23,13 +23,13 @@ Generated at: `2026-12-25T11:07:56Z`
 | missing_etf_category | 37 |
 | official_isin_mismatch | 29 |
 | official_name_mismatch | 28 |
-| country_isin_mismatch | 7 |
+| country_isin_mismatch | 9 |
 
 ## Top Flagged Exchanges
 
 | Exchange | Pass | Notice | Source Gap | Warn | Quarantine |
 |---|---:|---:|---:|---:|---:|
-| OTC | 8,493 | 2 | 3,243 | 13 | 0 |
+| OTC | 8,492 | 2 | 3,243 | 14 | 0 |
 | XSTU | 0 | 0 | 2,772 | 1 | 0 |
 | FSX | 7,616 | 0 | 526 | 1 | 0 |
 | BATS | 1,366 | 0 | 344 | 0 | 0 |
@@ -39,8 +39,8 @@ Generated at: `2026-12-25T11:07:56Z`
 | Munich | 0 | 0 | 223 | 0 | 0 |
 | XDUS | 0 | 0 | 199 | 0 | 0 |
 | BVB | 55 | 0 | 192 | 0 | 0 |
+| ASX | 2,152 | 2 | 168 | 7 | 0 |
 | TSX | 2,406 | 0 | 173 | 2 | 0 |
-| ASX | 2,153 | 2 | 168 | 6 | 0 |
 | NYSE ARCA | 2,639 | 2 | 169 | 1 | 0 |
 | XETRA | 5,551 | 0 | 158 | 1 | 0 |
 | LSE | 7,977 | 0 | 150 | 8 | 0 |
