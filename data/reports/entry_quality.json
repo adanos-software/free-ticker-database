@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-25T10:06:58Z",
+    "generated_at": "2026-12-25T10:40:40Z",
     "rows": 103360,
     "csv_out": "data/reports/entry_quality.csv",
     "source_files": {
@@ -15,39 +15,39 @@
   "summary": {
     "status_counts": {
       "notice": 87,
-      "pass": 92004,
+      "pass": 92005,
       "source_gap": 11206,
-      "warn": 63
+      "warn": 62
     },
     "evidence_level_counts": {
-      "identifier_enriched": 4494,
+      "identifier_enriched": 4493,
       "official_reference": 93376,
       "scoped_source_gap": 242,
-      "valid_isin": 5248
+      "valid_isin": 5249
     },
     "severity_counts": {
-      "high": 37,
+      "high": 36,
       "low": 88,
       "medium": 28,
-      "source_gap": 11483
+      "source_gap": 11482
     },
     "issue_counts": {
       "official_reference_gap": 6697,
       "venue_missing_official_source": 3287,
       "expected_missing_primary_isin": 973,
-      "missing_stock_sector": 489,
+      "missing_stock_sector": 488,
       "low_company_name_overlap": 88,
       "missing_etf_category": 37,
       "official_isin_mismatch": 29,
       "official_name_mismatch": 28,
-      "country_isin_mismatch": 8
+      "country_isin_mismatch": 7
     },
     "top_flagged_exchanges": [
       {
         "exchange": "OTC",
-        "pass": 8492,
+        "pass": 8493,
         "source_gap": 3243,
-        "warn": 14,
+        "warn": 13,
         "notice": 2
       },
       {
@@ -5865,16 +5865,9 @@
       "exchange": "XSTU",
       "asset_type": "Stock",
       "quality_status": "source_gap",
-      "quality_score": 80,
+      "quality_score": 90,
       "recommended_action": "find_source_or_keep_scoped_gap",
       "issues": [
-        {
-          "issue_type": "missing_stock_sector",
-          "severity": "source_gap",
-          "field": "stock_sector",
-          "value": "",
-          "message": "Core stock listing has no stock_sector."
-        },
         {
           "issue_type": "venue_missing_official_source",
           "severity": "source_gap",
