@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-25T08:24:27Z",
+    "generated_at": "2026-12-25T14:42:16Z",
     "policy": "ISIN identity collisions are reported for review only. No ISIN, country, name, or scope change is authorized without official listing-keyed evidence.",
     "source_files": {
       "listings_csv": "data/listings.csv",
@@ -1035,53 +1035,6 @@
       "review_gate": "Do not change, blank, or reassign any ISIN, country, or name until official listing-keyed identifier evidence (national numbering agency / issuer / exchange security master) confirms which listing holds the ISIN.",
       "review_queue": "manual_isin_identity_review",
       "shared_tickers": "LAL"
-    },
-    {
-      "_members": [
-        {
-          "asset_type": "Stock",
-          "country": "United States",
-          "country_code": "US",
-          "exchange": "FSX",
-          "listing_key": "FSX::8W80",
-          "name": "Allbirds, Inc.",
-          "ticker": "8W80"
-        },
-        {
-          "asset_type": "Stock",
-          "country": "United States",
-          "country_code": "US",
-          "exchange": "NASDAQ",
-          "listing_key": "NASDAQ::BIRD",
-          "name": "Smartbird, Inc.",
-          "ticker": "BIRD"
-        },
-        {
-          "asset_type": "Stock",
-          "country": "United States",
-          "country_code": "US",
-          "exchange": "XETRA",
-          "listing_key": "XETRA::8W80",
-          "name": "SMARTBIRD INC. CL.A",
-          "ticker": "8W80"
-        }
-      ],
-      "closure_status": "closed_same_issuer_reviewed",
-      "cluster_count": "2",
-      "collision_signals": "name_clusters_disjoint;ticker_collision;registered_country_known",
-      "decision_candidate": "ticker_collision_isin_misassignment_suspected",
-      "isin": "US01675A2087",
-      "isin_valid": "true",
-      "listing_count": "3",
-      "listing_keys": "FSX::8W80|NASDAQ::BIRD|XETRA::8W80",
-      "member_exchanges": "FSX | NASDAQ | XETRA",
-      "member_names": "Allbirds, Inc. | SMARTBIRD INC. CL.A",
-      "member_tickers": "8W80 | BIRD",
-      "recommended_next_source": "Official national numbering agency (ISIN registry) or issuer/exchange security master keyed to the exact listing_key.",
-      "registered_country": "United States",
-      "review_gate": "Do not change, blank, or reassign any ISIN, country, or name until official listing-keyed identifier evidence (national numbering agency / issuer / exchange security master) confirms which listing holds the ISIN.",
-      "review_queue": "manual_isin_identity_review",
-      "shared_tickers": "8W80"
     },
     {
       "_members": [
@@ -3053,6 +3006,53 @@
       "_members": [
         {
           "asset_type": "Stock",
+          "country": "France",
+          "country_code": "FR",
+          "exchange": "Euronext",
+          "listing_key": "Euronext::EMEIS",
+          "name": "EMEIS SA",
+          "ticker": "EMEIS"
+        },
+        {
+          "asset_type": "Stock",
+          "country": "France",
+          "country_code": "FR",
+          "exchange": "LSE",
+          "listing_key": "LSE::0NEX",
+          "name": "Orpea SA",
+          "ticker": "0NEX"
+        },
+        {
+          "asset_type": "Stock",
+          "country": "France",
+          "country_code": "FR",
+          "exchange": "OTC",
+          "listing_key": "OTC::ORPEF",
+          "name": "EMEIS SA",
+          "ticker": "ORPEF"
+        }
+      ],
+      "closure_status": "open_needs_official_identifier_evidence",
+      "cluster_count": "2",
+      "collision_signals": "name_clusters_disjoint;registered_country_known",
+      "decision_candidate": "isin_shared_by_distinct_issuers",
+      "isin": "FR001400NLM4",
+      "isin_valid": "true",
+      "listing_count": "3",
+      "listing_keys": "Euronext::EMEIS|LSE::0NEX|OTC::ORPEF",
+      "member_exchanges": "Euronext | LSE | OTC",
+      "member_names": "EMEIS SA | Orpea SA",
+      "member_tickers": "0NEX | EMEIS | ORPEF",
+      "recommended_next_source": "Official national numbering agency (ISIN registry) or issuer/exchange security master keyed to the exact listing_key.",
+      "registered_country": "France",
+      "review_gate": "Do not change, blank, or reassign any ISIN, country, or name until official listing-keyed identifier evidence (national numbering agency / issuer / exchange security master) confirms which listing holds the ISIN.",
+      "review_queue": "manual_isin_identity_review",
+      "shared_tickers": ""
+    },
+    {
+      "_members": [
+        {
+          "asset_type": "Stock",
           "country": "Greece",
           "country_code": "GR",
           "exchange": "ATHEX",
@@ -4036,44 +4036,6 @@
       "member_tickers": "KBHL | KLH",
       "recommended_next_source": "Official national numbering agency (ISIN registry) or issuer/exchange security master keyed to the exact listing_key.",
       "registered_country": "Denmark",
-      "review_gate": "Do not change, blank, or reassign any ISIN, country, or name until official listing-keyed identifier evidence (national numbering agency / issuer / exchange security master) confirms which listing holds the ISIN.",
-      "review_queue": "manual_isin_identity_review",
-      "shared_tickers": ""
-    },
-    {
-      "_members": [
-        {
-          "asset_type": "Stock",
-          "country": "France",
-          "country_code": "FR",
-          "exchange": "Euronext",
-          "listing_key": "Euronext::EMEIS",
-          "name": "EMEIS SA",
-          "ticker": "EMEIS"
-        },
-        {
-          "asset_type": "Stock",
-          "country": "France",
-          "country_code": "FR",
-          "exchange": "LSE",
-          "listing_key": "LSE::0NEX",
-          "name": "Orpea SA",
-          "ticker": "0NEX"
-        }
-      ],
-      "closure_status": "closed_same_issuer_reviewed",
-      "cluster_count": "2",
-      "collision_signals": "name_clusters_disjoint;registered_country_known",
-      "decision_candidate": "isin_shared_by_distinct_issuers",
-      "isin": "FR001400NLM4",
-      "isin_valid": "true",
-      "listing_count": "2",
-      "listing_keys": "Euronext::EMEIS|LSE::0NEX",
-      "member_exchanges": "Euronext | LSE",
-      "member_names": "EMEIS SA | Orpea SA",
-      "member_tickers": "0NEX | EMEIS",
-      "recommended_next_source": "Official national numbering agency (ISIN registry) or issuer/exchange security master keyed to the exact listing_key.",
-      "registered_country": "France",
       "review_gate": "Do not change, blank, or reassign any ISIN, country, or name until official listing-keyed identifier evidence (national numbering agency / issuer / exchange security master) confirms which listing holds the ISIN.",
       "review_queue": "manual_isin_identity_review",
       "shared_tickers": ""
@@ -5261,18 +5223,18 @@
     "advisory_policy": {
       "direct_identifier_apply_allowed_rows": 0,
       "identity_change_authorized": false,
-      "review_required_groups": 113,
+      "review_required_groups": 112,
       "source_gate": "ISIN identity collision rows are advisory only; apply no ISIN, country, name, scope, merge, or dedupe change without listing-keyed official identifier evidence and reviewer approval."
     },
-    "closed_groups": 90,
-    "collision_groups": 113,
+    "closed_groups": 88,
+    "collision_groups": 112,
     "decision_candidate_totals": {
       "isin_shared_by_distinct_issuers": 85,
-      "ticker_collision_isin_misassignment_suspected": 28
+      "ticker_collision_isin_misassignment_suspected": 27
     },
     "direct_identifier_apply_allowed_rows": 0,
-    "generated_at": "2026-12-25T08:24:27Z",
-    "listings_involved": 332,
+    "generated_at": "2026-12-25T14:42:16Z",
+    "listings_involved": 330,
     "next_review_batches": [
       {
         "collision_groups": 26,
@@ -5280,7 +5242,7 @@
         "registered_country": "United States"
       },
       {
-        "collision_groups": 11,
+        "collision_groups": 10,
         "decision_candidate": "ticker_collision_isin_misassignment_suspected",
         "registered_country": "United States"
       },
@@ -5420,7 +5382,7 @@
         "registered_country": "Italy"
       }
     ],
-    "open_groups": 23,
+    "open_groups": 24,
     "policy": "An ISIN identifies exactly one issuer; an ISIN shared by distinct issuer names is a provable anomaly. This queue reports and gates the collisions and applies no ISIN, country, or name change without official listing-keyed evidence.",
     "registered_country_totals": {
       "Australia": 3,
@@ -5443,9 +5405,9 @@
       "Sweden": 6,
       "Switzerland": 4,
       "United Kingdom": 2,
-      "United States": 37,
+      "United States": 36,
       "unknown": 2
     },
-    "ticker_collision_groups": 28
+    "ticker_collision_groups": 27
   }
 }
