@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-25T11:07:56Z",
+    "generated_at": "2026-12-25T12:49:54Z",
     "rows": 103360,
     "csv_out": "data/reports/entry_quality.csv",
     "source_files": {
@@ -15,9 +15,9 @@
   "summary": {
     "status_counts": {
       "notice": 87,
-      "pass": 92006,
+      "pass": 92005,
       "source_gap": 11205,
-      "warn": 62
+      "warn": 63
     },
     "evidence_level_counts": {
       "identifier_enriched": 4493,
@@ -26,7 +26,7 @@
       "valid_isin": 5249
     },
     "severity_counts": {
-      "high": 36,
+      "high": 37,
       "low": 88,
       "medium": 28,
       "source_gap": 11481
@@ -40,14 +40,14 @@
       "missing_etf_category": 37,
       "official_isin_mismatch": 29,
       "official_name_mismatch": 28,
-      "country_isin_mismatch": 7
+      "country_isin_mismatch": 8
     },
     "top_flagged_exchanges": [
       {
         "exchange": "OTC",
-        "pass": 8493,
+        "pass": 8492,
         "source_gap": 3243,
-        "warn": 13,
+        "warn": 14,
         "notice": 2
       },
       {
