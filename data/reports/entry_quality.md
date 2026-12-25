@@ -1,15 +1,15 @@
 # Entry Quality Report
 
-Generated at: `2026-12-25T00:22:32Z`
+Generated at: `2026-12-25T01:28:37Z`
 
 ## Status Counts
 
 | Status | Rows |
 |---|---:|
 | notice | 87 |
-| pass | 92,011 |
+| pass | 92,010 |
 | source_gap | 11,209 |
-| warn | 53 |
+| warn | 54 |
 
 ## Issue Counts
 
@@ -22,14 +22,14 @@ Generated at: `2026-12-25T00:22:32Z`
 | low_company_name_overlap | 88 |
 | missing_etf_category | 37 |
 | official_isin_mismatch | 28 |
-| official_name_mismatch | 26 |
+| official_name_mismatch | 27 |
 | country_isin_mismatch | 1 |
 
 ## Top Flagged Exchanges
 
 | Exchange | Pass | Notice | Source Gap | Warn | Quarantine |
 |---|---:|---:|---:|---:|---:|
-| OTC | 8,496 | 2 | 3,243 | 10 | 0 |
+| OTC | 8,495 | 2 | 3,243 | 11 | 0 |
 | XSTU | 0 | 0 | 2,773 | 0 | 0 |
 | FSX | 7,615 | 0 | 528 | 0 | 0 |
 | BATS | 1,366 | 0 | 344 | 0 | 0 |
