@@ -1,16 +1,16 @@
 {
   "summary": {
-    "generated_at": "2026-12-26T05:15:40Z",
-    "rows": 8334,
+    "generated_at": "2026-12-26T06:43:00Z",
+    "rows": 8330,
     "field_totals": {
       "missing_etf_category": 68,
-      "missing_isin_primary": 973,
-      "missing_sector_stock": 521,
+      "missing_isin_primary": 972,
+      "missing_sector_stock": 518,
       "official_reference_gap": 6772
     },
     "class_totals": {
       "adr_cdr_or_depositary_identifier_gap": 7,
-      "adr_cdr_or_depositary_sector_gap": 6,
+      "adr_cdr_or_depositary_sector_gap": 5,
       "capital_pool_or_halted_identifier_gap": 27,
       "commodity_etf_category_gap": 4,
       "debt_or_securitized_identifier_gap": 114,
@@ -21,10 +21,10 @@
       "fundlike_stock_sector_gap": 29,
       "inactive_or_legacy_identifier_gap": 17,
       "official_current_directory_absent_identifier_gap": 2,
-      "official_identifier_not_exposed_source_gap": 121,
+      "official_identifier_not_exposed_source_gap": 120,
       "official_identifier_reference_unmatched_gap": 13,
       "official_identifier_source_gap": 1,
-      "official_industry_taxonomy_unavailable_gap": 378,
+      "official_industry_taxonomy_unavailable_gap": 376,
       "official_product_taxonomy_unavailable_gap": 53,
       "official_reference_symbol_collision_gap": 1349,
       "official_reference_unmatched_source_gap": 5423,
@@ -42,13 +42,13 @@
       "missing_isin_primary:fund_or_trust_identifier_gap": 671,
       "missing_isin_primary:inactive_or_legacy_identifier_gap": 17,
       "missing_isin_primary:official_current_directory_absent_identifier_gap": 2,
-      "missing_isin_primary:official_identifier_not_exposed_source_gap": 121,
+      "missing_isin_primary:official_identifier_not_exposed_source_gap": 120,
       "missing_isin_primary:official_identifier_reference_unmatched_gap": 13,
       "missing_isin_primary:official_identifier_source_gap": 1,
-      "missing_sector_stock:adr_cdr_or_depositary_sector_gap": 6,
+      "missing_sector_stock:adr_cdr_or_depositary_sector_gap": 5,
       "missing_sector_stock:exchange_industry_source_gap": 20,
       "missing_sector_stock:fundlike_stock_sector_gap": 29,
-      "missing_sector_stock:official_industry_taxonomy_unavailable_gap": 378,
+      "missing_sector_stock:official_industry_taxonomy_unavailable_gap": 376,
       "missing_sector_stock:otc_sector_source_gap": 81,
       "missing_sector_stock:shell_or_cpc_sector_gap": 7,
       "official_reference_gap:official_reference_symbol_collision_gap": 1349,
@@ -96,7 +96,7 @@
         },
         {
           "exchange": "NASDAQ",
-          "rows": 126
+          "rows": 125
         },
         {
           "exchange": "ASX",
@@ -130,7 +130,7 @@
       "missing_sector_stock": [
         {
           "exchange": "FSX",
-          "rows": 170
+          "rows": 169
         },
         {
           "exchange": "OTC",
@@ -146,7 +146,7 @@
         },
         {
           "exchange": "NASDAQ",
-          "rows": 23
+          "rows": 21
         },
         {
           "exchange": "CSE_LK",
@@ -246,14 +246,6 @@
         "source_gate": "Do not close the gap from a same-symbol match on another exchange; require exact exchange/symbol/name/identifier evidence."
       },
       {
-        "field": "missing_sector_stock",
-        "gap_class": "official_industry_taxonomy_unavailable_gap",
-        "exchange": "FSX",
-        "rows": 165,
-        "recommended_next_source": "Implemented official venue source layer; residual row needs a stronger official taxonomy/detail source.",
-        "source_gate": "Keep stock_sector blank until an official taxonomy source exposes a canonical mappable industry value."
-      },
-      {
         "field": "official_reference_gap",
         "gap_class": "official_reference_symbol_collision_gap",
         "exchange": "BMV",
@@ -268,6 +260,14 @@
         "rows": 165,
         "recommended_next_source": "Fresh official exchange directory, scoped alias review, or source-of-truth decision.",
         "source_gate": "Require an active official reference match for the listing key, or a documented blocker/out-of-scope decision."
+      },
+      {
+        "field": "missing_sector_stock",
+        "gap_class": "official_industry_taxonomy_unavailable_gap",
+        "exchange": "FSX",
+        "rows": 164,
+        "recommended_next_source": "Implemented official venue source layer; residual row needs a stronger official taxonomy/detail source.",
+        "source_gate": "Keep stock_sector blank until an official taxonomy source exposes a canonical mappable industry value."
       },
       {
         "field": "official_reference_gap",
@@ -10766,23 +10766,6 @@
       "source_gap_context": "listing_key=NASDAQ::XSPC;exchange=NASDAQ;ticker=XSPC;asset_type=ETF;field=missing_isin_primary;target_field=isin",
       "classification_context": "gap_class=fund_or_trust_identifier_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=fund_or_trust_identifier_gap"
-    },
-    {
-      "field": "missing_isin_primary",
-      "target_field": "isin",
-      "listing_key": "NASDAQ::AATD",
-      "ticker": "AATD",
-      "exchange": "NASDAQ",
-      "asset_type": "Stock",
-      "name": "Serapha Bio, Inc. - Common Stock",
-      "gap_class": "official_identifier_not_exposed_source_gap",
-      "review_needed": "true",
-      "confidence_policy": "An implemented official venue source covers the listing universe but does not expose ISIN for this residual identifier class; require a separate CSD/security registry before filling.",
-      "recommended_next_source": "Separate official CSD/security registry or exchange detail feed with ISIN.",
-      "source_gate": "Exact symbol/name and direct ISIN evidence; do not infer from issuer name or exchange membership.",
-      "source_gap_context": "listing_key=NASDAQ::AATD;exchange=NASDAQ;ticker=AATD;asset_type=Stock;field=missing_isin_primary;target_field=isin",
-      "classification_context": "gap_class=official_identifier_not_exposed_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=official_identifier_not_exposed_source_gap"
     },
     {
       "field": "missing_isin_primary",
@@ -21378,23 +21361,6 @@
     {
       "field": "missing_sector_stock",
       "target_field": "stock_sector",
-      "listing_key": "FSX::HYI",
-      "ticker": "HYI",
-      "exchange": "FSX",
-      "asset_type": "Stock",
-      "name": "Hyrican Informationssysteme Aktiengesellschaft",
-      "gap_class": "official_industry_taxonomy_unavailable_gap",
-      "review_needed": "true",
-      "confidence_policy": "An implemented official venue source already covers the listing, but the residual row has no canonical stock-sector value exposed or safely mappable; keep blank until a stronger official taxonomy source appears.",
-      "recommended_next_source": "Implemented official venue source layer; residual row needs a stronger official taxonomy/detail source.",
-      "source_gate": "Keep stock_sector blank until an official taxonomy source exposes a canonical mappable industry value.",
-      "source_gap_context": "listing_key=FSX::HYI;exchange=FSX;ticker=HYI;asset_type=Stock;field=missing_sector_stock;target_field=stock_sector",
-      "classification_context": "gap_class=official_industry_taxonomy_unavailable_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=stock_sector;gap_class=official_industry_taxonomy_unavailable_gap"
-    },
-    {
-      "field": "missing_sector_stock",
-      "target_field": "stock_sector",
       "listing_key": "FSX::IQ70",
       "ticker": "IQ70",
       "exchange": "FSX",
@@ -23571,23 +23537,6 @@
     {
       "field": "missing_sector_stock",
       "target_field": "stock_sector",
-      "listing_key": "NASDAQ::AATD",
-      "ticker": "AATD",
-      "exchange": "NASDAQ",
-      "asset_type": "Stock",
-      "name": "Serapha Bio, Inc. - Common Stock",
-      "gap_class": "official_industry_taxonomy_unavailable_gap",
-      "review_needed": "true",
-      "confidence_policy": "An implemented official venue source already covers the listing, but the residual row has no canonical stock-sector value exposed or safely mappable; keep blank until a stronger official taxonomy source appears.",
-      "recommended_next_source": "Implemented official venue source layer; residual row needs a stronger official taxonomy/detail source.",
-      "source_gate": "Keep stock_sector blank until an official taxonomy source exposes a canonical mappable industry value.",
-      "source_gap_context": "listing_key=NASDAQ::AATD;exchange=NASDAQ;ticker=AATD;asset_type=Stock;field=missing_sector_stock;target_field=stock_sector",
-      "classification_context": "gap_class=official_industry_taxonomy_unavailable_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=stock_sector;gap_class=official_industry_taxonomy_unavailable_gap"
-    },
-    {
-      "field": "missing_sector_stock",
-      "target_field": "stock_sector",
       "listing_key": "NASDAQ::AGLT",
       "ticker": "AGLT",
       "exchange": "NASDAQ",
@@ -23703,23 +23652,6 @@
       "source_gap_context": "listing_key=NASDAQ::BFLR;exchange=NASDAQ;ticker=BFLR;asset_type=Stock;field=missing_sector_stock;target_field=stock_sector",
       "classification_context": "gap_class=official_industry_taxonomy_unavailable_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=stock_sector;gap_class=official_industry_taxonomy_unavailable_gap"
-    },
-    {
-      "field": "missing_sector_stock",
-      "target_field": "stock_sector",
-      "listing_key": "NASDAQ::DSC",
-      "ticker": "DSC",
-      "exchange": "NASDAQ",
-      "asset_type": "Stock",
-      "name": "DSC Holdings Ltd. American Depositary Shares",
-      "gap_class": "adr_cdr_or_depositary_sector_gap",
-      "review_needed": "true",
-      "confidence_policy": "Do not infer stock sector from the underlying issuer; require a reviewed decision that the depositary/CDR program belongs in core stock scope before filling.",
-      "recommended_next_source": "Depositary/CDR program scope review, not underlying issuer sector propagation.",
-      "source_gate": "Keep stock_sector blank unless reviewed evidence confirms the program should remain core stock scope.",
-      "source_gap_context": "listing_key=NASDAQ::DSC;exchange=NASDAQ;ticker=DSC;asset_type=Stock;field=missing_sector_stock;target_field=stock_sector",
-      "classification_context": "gap_class=adr_cdr_or_depositary_sector_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=stock_sector;gap_class=adr_cdr_or_depositary_sector_gap"
     },
     {
       "field": "missing_sector_stock",
