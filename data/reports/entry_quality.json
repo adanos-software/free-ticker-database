@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "generated_at": "2026-12-26T11:56:12Z",
-    "rows": 103462,
+    "generated_at": "2026-12-26T15:52:49Z",
+    "rows": 103463,
     "csv_out": "data/reports/entry_quality.csv",
     "source_files": {
       "listings_csv": "data/listings.csv",
@@ -16,14 +16,14 @@
     "status_counts": {
       "notice": 87,
       "pass": 91994,
-      "source_gap": 11315,
+      "source_gap": 11316,
       "warn": 66
     },
     "evidence_level_counts": {
-      "identifier_enriched": 4531,
-      "official_reference": 93403,
+      "identifier_enriched": 4533,
+      "official_reference": 93401,
       "scoped_source_gap": 248,
-      "valid_isin": 5280
+      "valid_isin": 5281
     },
     "severity_counts": {
       "high": 40,
@@ -32,9 +32,9 @@
       "source_gap": 11590
     },
     "issue_counts": {
-      "official_reference_gap": 6772,
+      "official_reference_gap": 6775,
       "venue_missing_official_source": 3287,
-      "expected_missing_primary_isin": 970,
+      "expected_missing_primary_isin": 967,
       "missing_stock_sector": 487,
       "low_company_name_overlap": 88,
       "missing_etf_category": 74,
@@ -130,8 +130,8 @@
       },
       {
         "exchange": "Euronext",
-        "pass": 1766,
-        "source_gap": 149,
+        "pass": 1765,
+        "source_gap": 150,
         "warn": 2
       },
       {
@@ -143,14 +143,14 @@
       {
         "exchange": "HKEX",
         "pass": 3088,
-        "source_gap": 133,
+        "source_gap": 134,
         "warn": 2,
         "notice": 68
       },
       {
         "exchange": "NYSE",
-        "pass": 1920,
-        "source_gap": 99
+        "pass": 1921,
+        "source_gap": 98
       },
       {
         "exchange": "NSE_IN",
@@ -2508,6 +2508,24 @@
     {
       "listing_key": "HKEX::02994",
       "ticker": "02994",
+      "exchange": "HKEX",
+      "asset_type": "Stock",
+      "quality_status": "source_gap",
+      "quality_score": 90,
+      "recommended_action": "find_source_or_keep_scoped_gap",
+      "issues": [
+        {
+          "issue_type": "missing_stock_sector",
+          "severity": "source_gap",
+          "field": "stock_sector",
+          "value": "",
+          "message": "Core stock listing has no stock_sector."
+        }
+      ]
+    },
+    {
+      "listing_key": "HKEX::02995",
+      "ticker": "02995",
       "exchange": "HKEX",
       "asset_type": "Stock",
       "quality_status": "source_gap",
@@ -14805,16 +14823,9 @@
       "exchange": "XSTU",
       "asset_type": "Stock",
       "quality_status": "source_gap",
-      "quality_score": 80,
+      "quality_score": 90,
       "recommended_action": "find_source_or_keep_scoped_gap",
       "issues": [
-        {
-          "issue_type": "missing_stock_sector",
-          "severity": "source_gap",
-          "field": "stock_sector",
-          "value": "",
-          "message": "Core stock listing has no stock_sector."
-        },
         {
           "issue_type": "venue_missing_official_source",
           "severity": "source_gap",
@@ -18512,24 +18523,6 @@
     {
       "listing_key": "SSE::600193",
       "ticker": "600193",
-      "exchange": "SSE",
-      "asset_type": "Stock",
-      "quality_status": "source_gap",
-      "quality_score": 90,
-      "recommended_action": "find_source_or_keep_scoped_gap",
-      "issues": [
-        {
-          "issue_type": "official_reference_gap",
-          "severity": "source_gap",
-          "field": "exchange",
-          "value": "SSE",
-          "message": "Venue has official source coverage, but this row lacks an active official reference match."
-        }
-      ]
-    },
-    {
-      "listing_key": "SSE::600355",
-      "ticker": "600355",
       "exchange": "SSE",
       "asset_type": "Stock",
       "quality_status": "source_gap",

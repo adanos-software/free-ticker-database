@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-26T11:46:45Z",
+  "generated_at": "2026-12-26T15:50:16Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
-  "conflict_count": 2202,
-  "decision_rows": 7358,
+  "conflict_count": 2200,
+  "decision_rows": 7353,
   "action_counts": {
     "kept_listing_keyed_identifier": 1344,
     "proposed_clear_conflicting_identifier": 1081,
-    "quarantined_unresolved_identifier": 4933
+    "quarantined_unresolved_identifier": 4928
   },
   "cleared_rows": 0,
   "proposed_clear_rows": 1081,
-  "quarantined_rows": 4933,
+  "quarantined_rows": 4928,
   "retained_rows": 1344,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
@@ -23348,32 +23348,6 @@
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
       "evidence_status": "conflicting_official_exact_matches",
       "retained_isin": "FR001400AJ45"
-    },
-    {
-      "conflict_id": "ce65a9b5f05c114f512b",
-      "isin": "FR001400IUV6",
-      "listing_key": "Euronext::ALWTR",
-      "ticker": "ALWTR",
-      "exchange": "Euronext",
-      "name": "WATERA",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "The listing identity is unresolved; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "FR001400IUV6"
-    },
-    {
-      "conflict_id": "ce65a9b5f05c114f512b",
-      "isin": "FR001400IUV6",
-      "listing_key": "FSX::V05",
-      "ticker": "V05",
-      "exchange": "FSX",
-      "name": "Osmosun S.A.",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "FR001400IUV6"
     },
     {
       "conflict_id": "67a2fcbf67aa47e4327e",
@@ -82602,45 +82576,6 @@
       "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
       "evidence_status": "official_exact_listing_match",
       "retained_isin": "US55279B3015"
-    },
-    {
-      "conflict_id": "f43f8b4acfd2dda83a64",
-      "isin": "US5528481030",
-      "listing_key": "FSX::MGC",
-      "ticker": "MGC",
-      "exchange": "FSX",
-      "name": "MGIC Investment Corporation",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "US5528481030"
-    },
-    {
-      "conflict_id": "f43f8b4acfd2dda83a64",
-      "isin": "US5528481030",
-      "listing_key": "NYSE::MTG",
-      "ticker": "MTG",
-      "exchange": "NYSE",
-      "name": "MGIC Investment Corp",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "US5528481030"
-    },
-    {
-      "conflict_id": "f43f8b4acfd2dda83a64",
-      "isin": "US5528481030",
-      "listing_key": "XSTU::MGC",
-      "ticker": "MGC",
-      "exchange": "XSTU",
-      "name": "MGIC INVESTMENT (MGC.SG)",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "US5528481030"
     },
     {
       "conflict_id": "e2ec582ecdb5d638bdca",

@@ -17,7 +17,7 @@ Rows: `21`
 | 8 | KOSDAQ | 87.34 | 230 | 3 | not_in_supplement_allowlist |
 | 9 | Borsa Italiana | 91.28 | 206 | 644 | not_in_supplement_allowlist |
 | 10 | PSX | 67.13 | 191 | 143 | not_in_supplement_allowlist |
-| 11 | Euronext | 90.55 | 178 | 156 | not_in_supplement_allowlist |
+| 11 | Euronext | 90.5 | 179 | 156 | not_in_supplement_allowlist |
 | 12 | PSE | 64.26 | 94 | 121 | collision_free_supplement |
 | 13 | NEO | 80.54 | 80 | 33 | not_in_supplement_allowlist |
 | 14 | NYSE MKT | 81.68 | 50 | 34 | not_in_supplement_allowlist |
