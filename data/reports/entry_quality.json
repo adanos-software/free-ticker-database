@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-26T17:15:19Z",
+    "generated_at": "2026-12-26T18:19:19Z",
     "rows": 103463,
     "csv_out": "data/reports/entry_quality.csv",
     "source_files": {
@@ -15,9 +15,9 @@
   "summary": {
     "status_counts": {
       "notice": 87,
-      "pass": 91997,
-      "source_gap": 11313,
-      "warn": 66
+      "pass": 91993,
+      "source_gap": 11309,
+      "warn": 74
     },
     "evidence_level_counts": {
       "identifier_enriched": 4533,
@@ -26,28 +26,28 @@
       "valid_isin": 5281
     },
     "severity_counts": {
-      "high": 40,
+      "high": 48,
       "low": 88,
       "medium": 28,
-      "source_gap": 11585
+      "source_gap": 11584
     },
     "issue_counts": {
       "official_reference_gap": 6775,
       "venue_missing_official_source": 3287,
       "expected_missing_primary_isin": 964,
-      "missing_stock_sector": 485,
+      "missing_stock_sector": 484,
       "low_company_name_overlap": 88,
       "missing_etf_category": 74,
       "official_isin_mismatch": 29,
       "official_name_mismatch": 28,
-      "country_isin_mismatch": 11
+      "country_isin_mismatch": 19
     },
     "top_flagged_exchanges": [
       {
         "exchange": "OTC",
-        "pass": 8491,
+        "pass": 8490,
         "source_gap": 3243,
-        "warn": 15,
+        "warn": 16,
         "notice": 2
       },
       {
@@ -58,8 +58,8 @@
       {
         "exchange": "FSX",
         "source_gap": 548,
-        "pass": 7594,
-        "warn": 1
+        "pass": 7593,
+        "warn": 2
       },
       {
         "exchange": "BATS",
@@ -85,17 +85,19 @@
       },
       {
         "exchange": "XETRA",
-        "pass": 5536,
+        "pass": 5535,
+        "source_gap": 222,
+        "warn": 2
+      },
+      {
+        "exchange": "Munich",
         "source_gap": 222,
         "warn": 1
       },
       {
-        "exchange": "Munich",
-        "source_gap": 223
-      },
-      {
         "exchange": "XDUS",
-        "source_gap": 199
+        "source_gap": 198,
+        "warn": 1
       },
       {
         "exchange": "BVB",
@@ -124,15 +126,15 @@
       },
       {
         "exchange": "LSE",
-        "pass": 7976,
-        "warn": 9,
+        "pass": 7975,
+        "warn": 10,
         "source_gap": 150
       },
       {
         "exchange": "Euronext",
-        "pass": 1765,
+        "pass": 1764,
         "source_gap": 150,
-        "warn": 2
+        "warn": 3
       },
       {
         "exchange": "TSXV",
@@ -154,8 +156,8 @@
       },
       {
         "exchange": "NSE_IN",
-        "pass": 3508,
-        "source_gap": 96
+        "pass": 3509,
+        "source_gap": 95
       }
     ]
   },
@@ -5640,6 +5642,24 @@
           "field": "exchange",
           "value": "XSTU",
           "message": "Venue has no official source coverage in the current masterfile layer."
+        }
+      ]
+    },
+    {
+      "listing_key": "LSE::0MV5",
+      "ticker": "0MV5",
+      "exchange": "LSE",
+      "asset_type": "Stock",
+      "quality_status": "warn",
+      "quality_score": 40,
+      "recommended_action": "review_or_backfill",
+      "issues": [
+        {
+          "issue_type": "country_isin_mismatch",
+          "severity": "high",
+          "field": "country",
+          "value": "Luxembourg",
+          "message": "Country disagrees with ISIN prefix country France."
         }
       ]
     },
@@ -18516,24 +18536,6 @@
           "severity": "source_gap",
           "field": "exchange",
           "value": "FSX",
-          "message": "Venue has official source coverage, but this row lacks an active official reference match."
-        }
-      ]
-    },
-    {
-      "listing_key": "SSE::600193",
-      "ticker": "600193",
-      "exchange": "SSE",
-      "asset_type": "Stock",
-      "quality_status": "source_gap",
-      "quality_score": 90,
-      "recommended_action": "find_source_or_keep_scoped_gap",
-      "issues": [
-        {
-          "issue_type": "official_reference_gap",
-          "severity": "source_gap",
-          "field": "exchange",
-          "value": "SSE",
           "message": "Venue has official source coverage, but this row lacks an active official reference match."
         }
       ]
