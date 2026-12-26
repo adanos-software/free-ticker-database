@@ -1,6 +1,6 @@
 # ISIN Identity Collision Review Queue
 
-Generated: `2026-12-26T08:41:06Z`
+Generated: `2026-12-26T11:54:31Z`
 
 Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by distinct issuer names (a provable anomaly) and applies no ISIN, country, or name change without official listing-keyed evidence.
 
@@ -8,10 +8,10 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 
 | Metric | Value |
 | --- | ---: |
-| Collision groups | 114 |
-| Listings involved | 334 |
+| Collision groups | 113 |
+| Listings involved | 331 |
 | Ticker-collision groups | 28 |
-| Open groups | 26 |
+| Open groups | 25 |
 | Closed same-issuer reviewed | 88 |
 | Direct identifier apply allowed rows | 0 |
 
@@ -19,14 +19,14 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 
 | Decision candidate | Groups |
 | --- | ---: |
-| isin_shared_by_distinct_issuers | 86 |
+| isin_shared_by_distinct_issuers | 85 |
 | ticker_collision_isin_misassignment_suspected | 28 |
 
 ## Next Review Batches
 
 | Decision candidate | Registered country | Groups |
 | --- | --- | ---: |
-| isin_shared_by_distinct_issuers | United States | 26 |
+| isin_shared_by_distinct_issuers | United States | 25 |
 | ticker_collision_isin_misassignment_suspected | United States | 10 |
 | isin_shared_by_distinct_issuers | Singapore | 8 |
 | isin_shared_by_distinct_issuers | Germany | 6 |
@@ -75,7 +75,6 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 | GRS298343005 | Greece | 3 | - | HELLENiQ ENERGY Holdings S.A. \| Hellenic Petroleum S.A |
 | INE288A01013 | India | 3 | - | Bajaj Nivesh Limited \| Maharashtra Scooters Limited |
 | INE398B01018 | India | 3 | - | MRO-TEK Networks Limited \| UMIYA BUILDCON LIMITED |
-| US1307881029 | United States | 3 | - | California Water Service Group \| Watermark Utilities |
 | CA83179X1087 | Canada | 2 | - | Smart REIT \| SmartCentres Real Estate Investment Trust |
 | DE000A12UPJ7 | Germany | 2 | - | SCP Standard Capital Partners AG \| VANEA AG INH O.N. |
 | IE000VXXM2N0 | Ireland | 2 | - | ISH-GL.DEF.SE.A DLA \| iShares Global Defence & Security Active UCITS ETF USD (Acc) |

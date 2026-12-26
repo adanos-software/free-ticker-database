@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-26T08:35:59Z",
+  "generated_at": "2026-12-26T11:46:45Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
   "conflict_count": 2202,
-  "decision_rows": 7356,
+  "decision_rows": 7358,
   "action_counts": {
-    "kept_listing_keyed_identifier": 1343,
-    "proposed_clear_conflicting_identifier": 1077,
-    "quarantined_unresolved_identifier": 4936
+    "kept_listing_keyed_identifier": 1344,
+    "proposed_clear_conflicting_identifier": 1081,
+    "quarantined_unresolved_identifier": 4933
   },
   "cleared_rows": 0,
-  "proposed_clear_rows": 1077,
-  "quarantined_rows": 4936,
-  "retained_rows": 1343,
+  "proposed_clear_rows": 1081,
+  "quarantined_rows": 4933,
+  "retained_rows": 1344,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
     {
@@ -63993,7 +63993,7 @@
       "listing_key": "LSE::0RQ6",
       "ticker": "0RQ6",
       "exchange": "LSE",
-      "name": "Evolution Gaming Group AB",
+      "name": "Evolution AB",
       "asset_type": "Stock",
       "action": "quarantined_unresolved_identifier",
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
@@ -72022,45 +72022,6 @@
       "retained_isin": "US1271903049"
     },
     {
-      "conflict_id": "e1a9d502cf91d1dc6b35",
-      "isin": "US1307881029",
-      "listing_key": "FSX::WT5",
-      "ticker": "WT5",
-      "exchange": "FSX",
-      "name": "California Water Service Group",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "US1307881029"
-    },
-    {
-      "conflict_id": "e1a9d502cf91d1dc6b35",
-      "isin": "US1307881029",
-      "listing_key": "NYSE::CWT",
-      "ticker": "CWT",
-      "exchange": "NYSE",
-      "name": "Watermark Utilities",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "US1307881029"
-    },
-    {
-      "conflict_id": "e1a9d502cf91d1dc6b35",
-      "isin": "US1307881029",
-      "listing_key": "XSTU::WT5",
-      "ticker": "WT5",
-      "exchange": "XSTU",
-      "name": "California Water Service Group",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "US1307881029"
-    },
-    {
       "conflict_id": "1417f343416147f93d8a",
       "isin": "US1330341082",
       "listing_key": "FSX::3LR",
@@ -79105,6 +79066,71 @@
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
       "evidence_status": "conflicting_official_exact_matches",
       "retained_isin": "US43300A2033"
+    },
+    {
+      "conflict_id": "d6c9129d93d07de9b712",
+      "isin": "US4385162056",
+      "listing_key": "FSX::ALD",
+      "ticker": "ALD",
+      "exchange": "FSX",
+      "name": "Honeywell International Inc",
+      "asset_type": "Stock",
+      "action": "proposed_clear_conflicting_identifier",
+      "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
+      "evidence_status": "official_exact_listing_match",
+      "retained_isin": "US4385162056"
+    },
+    {
+      "conflict_id": "d6c9129d93d07de9b712",
+      "isin": "US4385162056",
+      "listing_key": "NASDAQ::HON",
+      "ticker": "HON",
+      "exchange": "NASDAQ",
+      "name": "Honeywell International Inc",
+      "asset_type": "Stock",
+      "action": "proposed_clear_conflicting_identifier",
+      "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
+      "evidence_status": "official_exact_listing_match",
+      "retained_isin": "US4385162056"
+    },
+    {
+      "conflict_id": "d6c9129d93d07de9b712",
+      "isin": "US4385162056",
+      "listing_key": "XETRA::ALD",
+      "ticker": "ALD",
+      "exchange": "XETRA",
+      "name": "Honeywell International Inc",
+      "asset_type": "Stock",
+      "action": "proposed_clear_conflicting_identifier",
+      "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
+      "evidence_status": "official_exact_listing_match",
+      "retained_isin": "US4385162056"
+    },
+    {
+      "conflict_id": "d6c9129d93d07de9b712",
+      "isin": "US4385162056",
+      "listing_key": "XETRA::ALD0",
+      "ticker": "ALD0",
+      "exchange": "XETRA",
+      "name": "HONEYWELL INTL NEW O.N.",
+      "asset_type": "Stock",
+      "action": "kept_listing_keyed_identifier",
+      "reason": "One coherent identity family has decisive listing-keyed evidence.",
+      "evidence_status": "official_exact_listing_match",
+      "retained_isin": "US4385162056"
+    },
+    {
+      "conflict_id": "d6c9129d93d07de9b712",
+      "isin": "US4385162056",
+      "listing_key": "XSTU::ALD",
+      "ticker": "ALD",
+      "exchange": "XSTU",
+      "name": "Honeywell International Inc",
+      "asset_type": "Stock",
+      "action": "proposed_clear_conflicting_identifier",
+      "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
+      "evidence_status": "official_exact_listing_match",
+      "retained_isin": "US4385162056"
     },
     {
       "conflict_id": "16a2796c96ec37f421d7",
