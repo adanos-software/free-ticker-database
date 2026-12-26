@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-26T12:56:14Z",
+  "generated_at": "2026-12-26T17:12:26Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
-  "conflict_count": 2201,
-  "decision_rows": 7355,
+  "conflict_count": 2199,
+  "decision_rows": 7351,
   "action_counts": {
-    "kept_listing_keyed_identifier": 1344,
-    "proposed_clear_conflicting_identifier": 1081,
-    "quarantined_unresolved_identifier": 4930
+    "kept_listing_keyed_identifier": 1343,
+    "proposed_clear_conflicting_identifier": 1080,
+    "quarantined_unresolved_identifier": 4928
   },
   "cleared_rows": 0,
-  "proposed_clear_rows": 1081,
-  "quarantined_rows": 4930,
-  "retained_rows": 1344,
+  "proposed_clear_rows": 1080,
+  "quarantined_rows": 4928,
+  "retained_rows": 1343,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
     {
@@ -15763,7 +15763,7 @@
       "listing_key": "OTC::FUPEF",
       "ticker": "FUPEF",
       "exchange": "OTC",
-      "name": "Fuchs Petrolub SE",
+      "name": "Fuchs SE",
       "asset_type": "Stock",
       "action": "proposed_clear_conflicting_identifier",
       "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
@@ -15808,32 +15808,6 @@
       "reason": "One coherent identity family has decisive listing-keyed evidence.",
       "evidence_status": "official_exact_listing_match",
       "retained_isin": "DE000A3E5D64"
-    },
-    {
-      "conflict_id": "ac3c53836723145ffbfc",
-      "isin": "DE000A3E5ED2",
-      "listing_key": "FSX::VEZ",
-      "ticker": "VEZ",
-      "exchange": "FSX",
-      "name": "Veganz Group AG",
-      "asset_type": "Stock",
-      "action": "proposed_clear_conflicting_identifier",
-      "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "DE000A3E5ED2"
-    },
-    {
-      "conflict_id": "ac3c53836723145ffbfc",
-      "isin": "DE000A3E5ED2",
-      "listing_key": "XETRA::VEZ",
-      "ticker": "VEZ",
-      "exchange": "XETRA",
-      "name": "Planethic Group AG",
-      "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "DE000A3E5ED2"
     },
     {
       "conflict_id": "e510baeeb87f536f163d",
@@ -23348,32 +23322,6 @@
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
       "evidence_status": "conflicting_official_exact_matches",
       "retained_isin": "FR001400AJ45"
-    },
-    {
-      "conflict_id": "ce65a9b5f05c114f512b",
-      "isin": "FR001400IUV6",
-      "listing_key": "Euronext::ALWTR",
-      "ticker": "ALWTR",
-      "exchange": "Euronext",
-      "name": "WATERA",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "The listing identity is unresolved; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "FR001400IUV6"
-    },
-    {
-      "conflict_id": "ce65a9b5f05c114f512b",
-      "isin": "FR001400IUV6",
-      "listing_key": "FSX::V05",
-      "ticker": "V05",
-      "exchange": "FSX",
-      "name": "Osmosun S.A.",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "FR001400IUV6"
     },
     {
       "conflict_id": "67a2fcbf67aa47e4327e",
@@ -69063,7 +69011,7 @@
       "listing_key": "XSTU::RPH1",
       "ticker": "RPH1",
       "exchange": "XSTU",
-      "name": "Anglo American Platinum Ltd",
+      "name": "Valterra Platinum Limited",
       "asset_type": "Stock",
       "action": "quarantined_unresolved_identifier",
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
@@ -74510,7 +74458,7 @@
       "listing_key": "NYSE::DVA",
       "ticker": "DVA",
       "exchange": "NYSE",
-      "name": "DaVita HealthCare Partners Inc",
+      "name": "DaVita Inc.",
       "asset_type": "Stock",
       "action": "quarantined_unresolved_identifier",
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
