@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-25T23:36:43Z",
+  "generated_at": "2026-12-26T08:35:59Z",
   "policy": "canonical names are changed only by active official evidence matching listing_key, asset_type and the current valid ISIN",
-  "reconciled_rows": 2035,
+  "reconciled_rows": 2036,
   "applied_rows": 0,
-  "proposed_rows": 2035,
+  "proposed_rows": 2036,
   "csv": "data/reports/official_name_reconciliation.csv",
   "rows": [
     {
@@ -13717,6 +13717,21 @@
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
+      "listing_key": "FSX::VVU",
+      "action": "proposed",
+      "ticker": "VVU",
+      "exchange": "FSX",
+      "asset_type": "Stock",
+      "isin": "FR0000127771",
+      "old_name": "Vivendi SE",
+      "new_name": "VIVENDI SE   INH. EO 0,55",
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "reference_scope": "exchange_directory",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "observation_id": "441f7d47e6e761dcb5f448b8",
+      "evidence_status": "active_official_exact_listing_isin_name"
+    },
+    {
       "listing_key": "FSX::W7D",
       "action": "proposed",
       "ticker": "W7D",
@@ -18649,21 +18664,6 @@
       "reference_scope": "exchange_directory",
       "source_url": "https://www.londonstockexchange.com/live-markets/market-data-dashboard/price-explorer",
       "observation_id": "f77f1345ebcb05f09ec2a774",
-      "evidence_status": "active_official_exact_listing_isin_name"
-    },
-    {
-      "listing_key": "LSE::0RHM",
-      "action": "proposed",
-      "ticker": "0RHM",
-      "exchange": "LSE",
-      "asset_type": "Stock",
-      "isin": "SE0025666969",
-      "old_name": "TF Bank AB",
-      "new_name": "AVARDA BANK AB",
-      "source_key": "lse_price_explorer",
-      "reference_scope": "exchange_directory",
-      "source_url": "https://www.londonstockexchange.com/live-markets/market-data-dashboard/price-explorer",
-      "observation_id": "543f033fa92c337228ee3b83",
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
@@ -30079,6 +30079,21 @@
       "reference_scope": "listed_companies_subset",
       "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/1553442/2936716b8f6c2d7a0bb85337485bdcdb/data/Master_DataSheet_Download.xls",
       "observation_id": "2c2e26cea61c4153588c8bab",
+      "evidence_status": "active_official_exact_listing_isin_name"
+    },
+    {
+      "listing_key": "XETRA::VVU",
+      "action": "proposed",
+      "ticker": "VVU",
+      "exchange": "XETRA",
+      "asset_type": "Stock",
+      "isin": "FR0000127771",
+      "old_name": "Vivendi SE",
+      "new_name": "VIVENDI SE   INH. EO 0,55",
+      "source_key": "deutsche_boerse_xetra_all_tradable_equities",
+      "reference_scope": "exchange_directory",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/1528/b52ea43a2edac92e8283d40645d1c076/data/t7-xetr-allTradableInstruments.csv",
+      "observation_id": "19d92154f9f960d388ccdcd6",
       "evidence_status": "active_official_exact_listing_isin_name"
     },
     {
