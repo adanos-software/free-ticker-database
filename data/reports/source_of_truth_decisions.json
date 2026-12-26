@@ -1,9 +1,9 @@
 {
   "summary": {
-    "generated_at": "2026-12-26T09:20:20Z",
-    "rows": 8326,
+    "generated_at": "2026-12-26T09:54:26Z",
+    "rows": 8325,
     "outcome_totals": {
-      "accepted_source_gap": 5095,
+      "accepted_source_gap": 5094,
       "core_exclusion_candidate": 876,
       "official_fill_required": 2355
     },
@@ -20,7 +20,7 @@
       "fundlike_stock_sector_gap": 29,
       "inactive_or_legacy_identifier_gap": 17,
       "official_current_directory_absent_identifier_gap": 2,
-      "official_identifier_not_exposed_source_gap": 119,
+      "official_identifier_not_exposed_source_gap": 118,
       "official_identifier_reference_unmatched_gap": 13,
       "official_identifier_source_gap": 1,
       "official_industry_taxonomy_unavailable_gap": 374,
@@ -32,7 +32,7 @@
     },
     "field_outcomes": {
       "missing_etf_category:accepted_source_gap": 68,
-      "missing_isin_primary:accepted_source_gap": 134,
+      "missing_isin_primary:accepted_source_gap": 133,
       "missing_isin_primary:core_exclusion_candidate": 836,
       "missing_isin_primary:official_fill_required": 1,
       "missing_sector_stock:accepted_source_gap": 455,
@@ -2079,23 +2079,6 @@
       "exchange": "NASDAQ",
       "asset_type": "Stock",
       "name": "OFA Group",
-      "gap_class": "official_identifier_not_exposed_source_gap",
-      "source_of_truth_outcome": "accepted_source_gap",
-      "core_action": "keep_in_current_scope",
-      "fill_action": "leave_blank_until_source_available",
-      "review_needed": "true",
-      "decision_policy": "Keep the row as an explicit, review-gated source gap until the named source becomes available.",
-      "next_action": "Leave metadata blank, preserve the classification, and revisit only when a stronger source is found.",
-      "source_gate": "Exact symbol/name and direct ISIN evidence; do not infer from issuer name or exchange membership."
-    },
-    {
-      "field": "missing_isin_primary",
-      "target_field": "isin",
-      "listing_key": "NASDAQ::OIO",
-      "ticker": "OIO",
-      "exchange": "NASDAQ",
-      "asset_type": "Stock",
-      "name": "OIO Group",
       "gap_class": "official_identifier_not_exposed_source_gap",
       "source_of_truth_outcome": "accepted_source_gap",
       "core_action": "keep_in_current_scope",
