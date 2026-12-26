@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-25T23:36:43Z",
+  "generated_at": "2026-12-26T06:49:56Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
-  "conflict_count": 2203,
-  "decision_rows": 7360,
+  "conflict_count": 2202,
+  "decision_rows": 7356,
   "action_counts": {
-    "kept_listing_keyed_identifier": 1346,
-    "proposed_clear_conflicting_identifier": 1076,
-    "quarantined_unresolved_identifier": 4938
+    "kept_listing_keyed_identifier": 1343,
+    "proposed_clear_conflicting_identifier": 1077,
+    "quarantined_unresolved_identifier": 4936
   },
   "cleared_rows": 0,
-  "proposed_clear_rows": 1076,
-  "quarantined_rows": 4938,
-  "retained_rows": 1346,
+  "proposed_clear_rows": 1077,
+  "quarantined_rows": 4936,
+  "retained_rows": 1343,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
     {
@@ -41048,7 +41048,7 @@
       "listing_key": "NSE_IN::ABCOTS",
       "ticker": "ABCOTS",
       "exchange": "NSE_IN",
-      "name": "A B Cotspin India Limited",
+      "name": "ABC Industries India Limited",
       "asset_type": "Stock",
       "action": "quarantined_unresolved_identifier",
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
@@ -63416,6 +63416,32 @@
       "retained_isin": "SE0008321921"
     },
     {
+      "conflict_id": "692bb5ad41dafbc3d8ea",
+      "isin": "SE0008374383",
+      "listing_key": "LSE::0GEA",
+      "ticker": "0GEA",
+      "exchange": "LSE",
+      "name": "Keo Capital AB A",
+      "asset_type": "Stock",
+      "action": "kept_listing_keyed_identifier",
+      "reason": "One coherent identity family has decisive listing-keyed evidence.",
+      "evidence_status": "official_exact_listing_match",
+      "retained_isin": "SE0008374383"
+    },
+    {
+      "conflict_id": "692bb5ad41dafbc3d8ea",
+      "isin": "SE0008374383",
+      "listing_key": "STO::MAHA-A",
+      "ticker": "MAHA-A",
+      "exchange": "STO",
+      "name": "Keo Capital AB (publ)",
+      "asset_type": "Stock",
+      "action": "proposed_clear_conflicting_identifier",
+      "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
+      "evidence_status": "official_exact_listing_match",
+      "retained_isin": "SE0008374383"
+    },
+    {
       "conflict_id": "480baabfc64f2a1d6bf1",
       "isin": "SE0009155518",
       "listing_key": "FSX::GW3",
@@ -65546,32 +65572,6 @@
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
       "evidence_status": "conflicting_official_exact_matches",
       "retained_isin": "SE0023615885"
-    },
-    {
-      "conflict_id": "f9aa671da1bf95628439",
-      "isin": "SE0025666969",
-      "listing_key": "LSE::0RHM",
-      "ticker": "0RHM",
-      "exchange": "LSE",
-      "name": "TF Bank AB",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "SE0025666969"
-    },
-    {
-      "conflict_id": "f9aa671da1bf95628439",
-      "isin": "SE0025666969",
-      "listing_key": "STO::AVARDA",
-      "ticker": "AVARDA",
-      "exchange": "STO",
-      "name": "AVARDA BANK",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "SE0025666969"
     },
     {
       "conflict_id": "f04cd201cc778ec23591",
@@ -73010,71 +73010,6 @@
       "retained_isin": "US1725731079"
     },
     {
-      "conflict_id": "31676318866aeb0c4913",
-      "isin": "US1729081059",
-      "listing_key": "FSX::CIT",
-      "ticker": "CIT",
-      "exchange": "FSX",
-      "name": "Cintas Corporation",
-      "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "US1729081059"
-    },
-    {
-      "conflict_id": "31676318866aeb0c4913",
-      "isin": "US1729081059",
-      "listing_key": "LSE::0HYJ",
-      "ticker": "0HYJ",
-      "exchange": "LSE",
-      "name": "Cintas Corp.",
-      "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "US1729081059"
-    },
-    {
-      "conflict_id": "31676318866aeb0c4913",
-      "isin": "US1729081059",
-      "listing_key": "NASDAQ::CTAS",
-      "ticker": "CTAS",
-      "exchange": "NASDAQ",
-      "name": "Cintas Corporation",
-      "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "US1729081059"
-    },
-    {
-      "conflict_id": "31676318866aeb0c4913",
-      "isin": "US1729081059",
-      "listing_key": "XETRA::CIT",
-      "ticker": "CIT",
-      "exchange": "XETRA",
-      "name": "CINTAS CORP.",
-      "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "US1729081059"
-    },
-    {
-      "conflict_id": "31676318866aeb0c4913",
-      "isin": "US1729081059",
-      "listing_key": "XSTU::CIT",
-      "ticker": "CIT",
-      "exchange": "XSTU",
-      "name": "CINTAS (CIT.SG)",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "The conflicting family lacks a full identity name, so destructive action is not justified.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "US1729081059"
-    },
-    {
       "conflict_id": "bd9de458fc9fe3edc71e",
       "isin": "US1729674242",
       "listing_key": "FSX::TRVC",
@@ -75142,7 +75077,7 @@
       "retained_isin": "US26441C2044"
     },
     {
-      "conflict_id": "67e69dee5964f50bc0d0",
+      "conflict_id": "7199343b34d770a78e99",
       "isin": "US26614N2018",
       "listing_key": "LSE::0A6B",
       "ticker": "0A6B",
@@ -75155,7 +75090,7 @@
       "retained_isin": "US26614N2018"
     },
     {
-      "conflict_id": "67e69dee5964f50bc0d0",
+      "conflict_id": "7199343b34d770a78e99",
       "isin": "US26614N2018",
       "listing_key": "NYSE::DD",
       "ticker": "DD",
@@ -75168,12 +75103,25 @@
       "retained_isin": "US26614N2018"
     },
     {
-      "conflict_id": "67e69dee5964f50bc0d0",
+      "conflict_id": "7199343b34d770a78e99",
       "isin": "US26614N2018",
       "listing_key": "XETRA::6D8",
       "ticker": "6D8",
       "exchange": "XETRA",
       "name": "DUPONT DE NEMO. NEW O.N.",
+      "asset_type": "Stock",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "US26614N2018"
+    },
+    {
+      "conflict_id": "7199343b34d770a78e99",
+      "isin": "US26614N2018",
+      "listing_key": "XSTU::6D81",
+      "ticker": "6D81",
+      "exchange": "XSTU",
+      "name": "DuPont de Nemours Inc",
       "asset_type": "Stock",
       "action": "quarantined_unresolved_identifier",
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
