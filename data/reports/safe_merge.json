@@ -6,13 +6,13 @@
     "large_evidenced_removal_override": false
   },
   "summary": {
-    "before_rows": 103462,
+    "before_rows": 103463,
     "after_rows": 103463,
     "overall_shrink_pct": 0.0,
     "removed_rows": 0,
     "evidenced_removed_rows": 0,
     "unevidenced_removed_rows": 0,
-    "critical_field_changes": 1,
+    "critical_field_changes": 4,
     "unevidenced_critical_field_changes": 0,
     "before_duplicate_listing_keys": 0,
     "after_duplicate_listing_keys": 0,
@@ -25,10 +25,28 @@
   "unevidenced_critical_field_changes": [],
   "critical_field_changes": [
     {
-      "listing_key": "Euronext::ALHPI",
+      "listing_key": "NASDAQ::SUPA",
       "field_name": "isin",
-      "old_value": "FR0014010QE1",
-      "new_value": "FR001401ATE9"
+      "old_value": "",
+      "new_value": "US86804F5098"
+    },
+    {
+      "listing_key": "NSE_IN::TGL",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Industrials"
+    },
+    {
+      "listing_key": "OTC::VWAGY",
+      "field_name": "isin",
+      "old_value": "",
+      "new_value": "US9286626000"
+    },
+    {
+      "listing_key": "SSE::600667",
+      "field_name": "stock_sector",
+      "old_value": "Information Technology",
+      "new_value": "Industrials"
     }
   ],
   "generated_official_change_evidence": [],
@@ -306,7 +324,7 @@
     },
     {
       "exchange": "HKEX",
-      "before_rows": 3291,
+      "before_rows": 3292,
       "after_rows": 3292,
       "shrink_pct": 0.0,
       "removed_rows": 0,
