@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-26T06:07:31Z",
+    "generated_at": "2026-12-26T06:52:28Z",
     "rows": 103462,
     "csv_out": "data/reports/entry_quality.csv",
     "source_files": {
@@ -15,9 +15,9 @@
   "summary": {
     "status_counts": {
       "notice": 87,
-      "pass": 91990,
-      "source_gap": 11320,
-      "warn": 65
+      "pass": 91992,
+      "source_gap": 11317,
+      "warn": 66
     },
     "evidence_level_counts": {
       "identifier_enriched": 4532,
@@ -26,21 +26,21 @@
       "valid_isin": 5279
     },
     "severity_counts": {
-      "high": 39,
+      "high": 40,
       "low": 88,
       "medium": 28,
-      "source_gap": 11597
+      "source_gap": 11593
     },
     "issue_counts": {
       "official_reference_gap": 6772,
       "venue_missing_official_source": 3287,
-      "expected_missing_primary_isin": 973,
-      "missing_stock_sector": 491,
+      "expected_missing_primary_isin": 972,
+      "missing_stock_sector": 488,
       "low_company_name_overlap": 88,
       "missing_etf_category": 74,
       "official_isin_mismatch": 29,
       "official_name_mismatch": 28,
-      "country_isin_mismatch": 10
+      "country_isin_mismatch": 11
     },
     "top_flagged_exchanges": [
       {
@@ -57,8 +57,8 @@
       },
       {
         "exchange": "FSX",
-        "source_gap": 549,
-        "pass": 7593,
+        "source_gap": 548,
+        "pass": 7594,
         "warn": 1
       },
       {
@@ -68,8 +68,8 @@
       },
       {
         "exchange": "NASDAQ",
-        "source_gap": 316,
-        "pass": 4519,
+        "source_gap": 314,
+        "pass": 4521,
         "notice": 6,
         "warn": 1
       },
@@ -124,8 +124,8 @@
       },
       {
         "exchange": "LSE",
-        "pass": 7977,
-        "warn": 8,
+        "pass": 7976,
+        "warn": 9,
         "source_gap": 150
       },
       {
