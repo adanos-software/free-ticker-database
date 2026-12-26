@@ -500,7 +500,7 @@
       "etf_missing_count": 0,
       "exchange": "FSX",
       "field": "missing_sector_stock",
-      "missing_count": 173,
+      "missing_count": 172,
       "notes": "Source research needed before applying.",
       "official_source_count": 1,
       "priority_bucket": "ranked_by_missing_count",
@@ -509,7 +509,7 @@
       "reference_scopes": "exchange_directory",
       "review_needed": true,
       "script": "scripts/fetch_exchange_masterfiles.py; scripts/backfill_financedatabase_metadata.py",
-      "stock_missing_count": 173,
+      "stock_missing_count": 172,
       "target_field": "stock_sector",
       "venue_status": "official_full"
     },
@@ -557,7 +557,7 @@
       "etf_missing_count": 0,
       "exchange": "NSE_IN",
       "field": "missing_sector_stock",
-      "missing_count": 48,
+      "missing_count": 45,
       "notes": "Source research needed before applying.",
       "official_source_count": 1,
       "priority_bucket": "ranked_by_missing_count",
@@ -566,7 +566,7 @@
       "reference_scopes": "exchange_directory",
       "review_needed": true,
       "script": "scripts/fetch_exchange_masterfiles.py; scripts/backfill_financedatabase_metadata.py",
-      "stock_missing_count": 48,
+      "stock_missing_count": 45,
       "target_field": "stock_sector",
       "venue_status": "official_full"
     },
@@ -1245,9 +1245,9 @@
     "field_totals": {
       "missing_etf_category": 68,
       "missing_isin_primary": 974,
-      "missing_sector_stock": 529
+      "missing_sector_stock": 525
     },
-    "generated_at": "2026-12-25T22:03:38Z",
+    "generated_at": "2026-12-25T23:42:26Z",
     "legacy_primary_ticker_collision_rows": 5527,
     "model_notes": {
       "listing_key_first": "The core security model is now listing_key-first. Global ticker uniqueness only remains as a compatibility constraint in tickers.csv.",
@@ -1372,7 +1372,7 @@
         "etf_missing_count": 0,
         "exchange": "FSX",
         "field": "missing_sector_stock",
-        "missing_count": 173,
+        "missing_count": 172,
         "official_source_count": 1,
         "recommended_source": "Implemented official venue source layer; residual row needs a stronger official taxonomy/detail source.",
         "residual_gate": "source_gap_classification_blocks_direct_apply",
@@ -1380,8 +1380,8 @@
         "safe_action": "candidate_for_official_followup",
         "script": "scripts/fetch_exchange_masterfiles.py; scripts/backfill_financedatabase_metadata.py",
         "source_gap_class": "official_industry_taxonomy_unavailable_gap",
-        "source_gap_rows": 168,
-        "stock_missing_count": 173,
+        "source_gap_rows": 167,
+        "stock_missing_count": 172,
         "target_field": "stock_sector",
         "venue_status": "official_full",
         "why_next": "source-gap classification review-gated workflow"
@@ -1450,23 +1450,6 @@
       },
       {
         "action_rank": 9,
-        "confidence_policy": "Accept only canonical stock sectors after source-specific normalization and issuer/name gates.",
-        "etf_missing_count": 0,
-        "exchange": "NSE_IN",
-        "field": "missing_sector_stock",
-        "missing_count": 48,
-        "official_source_count": 1,
-        "recommended_source": "Official industry classification or reviewed FinanceDatabase sector fallback.",
-        "review_needed": true,
-        "safe_action": "candidate_for_official_followup",
-        "script": "scripts/fetch_exchange_masterfiles.py; scripts/backfill_financedatabase_metadata.py",
-        "stock_missing_count": 48,
-        "target_field": "stock_sector",
-        "venue_status": "official_full",
-        "why_next": "highest remaining missing-count workflow"
-      },
-      {
-        "action_rank": 10,
         "canada_identifier_backlog_rows": 380,
         "confidence_policy": "Canadian identifier work remains blocked unless a listing-keyed official CSD, issuer, prospectus, transfer-agent, OpenFIGI-by-ISIN, or reviewed stronger source proves the value; no symbol/name inference.",
         "direct_identifier_apply_allowed_rows": 0,
@@ -1489,6 +1472,23 @@
         "target_field": "isin",
         "venue_status": "official_full",
         "why_next": "top_impact Canada residual review-gated workflow"
+      },
+      {
+        "action_rank": 10,
+        "confidence_policy": "Accept only canonical stock sectors after source-specific normalization and issuer/name gates.",
+        "etf_missing_count": 0,
+        "exchange": "NSE_IN",
+        "field": "missing_sector_stock",
+        "missing_count": 45,
+        "official_source_count": 1,
+        "recommended_source": "Official industry classification or reviewed FinanceDatabase sector fallback.",
+        "review_needed": true,
+        "safe_action": "candidate_for_official_followup",
+        "script": "scripts/fetch_exchange_masterfiles.py; scripts/backfill_financedatabase_metadata.py",
+        "stock_missing_count": 45,
+        "target_field": "stock_sector",
+        "venue_status": "official_full",
+        "why_next": "highest remaining missing-count workflow"
       },
       {
         "action_rank": 11,
