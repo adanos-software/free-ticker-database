@@ -12,7 +12,7 @@
     "removed_rows": 0,
     "evidenced_removed_rows": 0,
     "unevidenced_removed_rows": 0,
-    "critical_field_changes": 0,
+    "critical_field_changes": 9,
     "unevidenced_critical_field_changes": 0,
     "before_duplicate_listing_keys": 0,
     "after_duplicate_listing_keys": 0,
@@ -23,7 +23,62 @@
   "unevidenced_removed_listing_keys": [],
   "evidenced_removed_listing_keys": [],
   "unevidenced_critical_field_changes": [],
-  "critical_field_changes": [],
+  "critical_field_changes": [
+    {
+      "listing_key": "FSX::CQD",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Communication Services"
+    },
+    {
+      "listing_key": "HKEX::08163",
+      "field_name": "stock_sector",
+      "old_value": "Consumer Discretionary",
+      "new_value": "Financials"
+    },
+    {
+      "listing_key": "LSE::0HW4",
+      "field_name": "stock_sector",
+      "old_value": "Information Technology",
+      "new_value": "Communication Services"
+    },
+    {
+      "listing_key": "NASDAQ::JZ",
+      "field_name": "isin",
+      "old_value": "US47737L3024",
+      "new_value": "US47737L4014"
+    },
+    {
+      "listing_key": "NSE_IN::BALAJEE",
+      "field_name": "stock_sector",
+      "old_value": "Consumer Discretionary",
+      "new_value": "Materials"
+    },
+    {
+      "listing_key": "OTC::BRAGF",
+      "field_name": "isin",
+      "old_value": "DE0005168108",
+      "new_value": "DE000A40ETC9"
+    },
+    {
+      "listing_key": "SSE::603060",
+      "field_name": "name",
+      "old_value": "China Building Material",
+      "new_value": "China Testing & Certification International Group Co., Ltd."
+    },
+    {
+      "listing_key": "SZSE::000050",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
+      "new_value": "Information Technology"
+    },
+    {
+      "listing_key": "XSTU::CQD",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Communication Services"
+    }
+  ],
   "generated_official_change_evidence": [],
   "generated_reviewed_transition_evidence": [],
   "venue_findings": [
