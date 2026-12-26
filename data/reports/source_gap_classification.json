@@ -1,11 +1,11 @@
 {
   "summary": {
-    "generated_at": "2026-12-25T23:42:26Z",
-    "rows": 8339,
+    "generated_at": "2026-12-26T00:29:35Z",
+    "rows": 8336,
     "field_totals": {
       "missing_etf_category": 68,
-      "missing_isin_primary": 974,
-      "missing_sector_stock": 525,
+      "missing_isin_primary": 973,
+      "missing_sector_stock": 523,
       "official_reference_gap": 6772
     },
     "class_totals": {
@@ -15,16 +15,16 @@
       "commodity_etf_category_gap": 4,
       "debt_or_securitized_identifier_gap": 114,
       "equity_etf_category_gap": 9,
-      "exchange_industry_source_gap": 21,
+      "exchange_industry_source_gap": 20,
       "fixed_income_etf_category_gap": 2,
       "fund_or_trust_identifier_gap": 671,
       "fundlike_stock_sector_gap": 29,
       "inactive_or_legacy_identifier_gap": 17,
       "official_current_directory_absent_identifier_gap": 2,
-      "official_identifier_not_exposed_source_gap": 122,
+      "official_identifier_not_exposed_source_gap": 121,
       "official_identifier_reference_unmatched_gap": 13,
       "official_identifier_source_gap": 1,
-      "official_industry_taxonomy_unavailable_gap": 381,
+      "official_industry_taxonomy_unavailable_gap": 380,
       "official_product_taxonomy_unavailable_gap": 53,
       "official_reference_symbol_collision_gap": 1349,
       "official_reference_unmatched_source_gap": 5423,
@@ -42,13 +42,13 @@
       "missing_isin_primary:fund_or_trust_identifier_gap": 671,
       "missing_isin_primary:inactive_or_legacy_identifier_gap": 17,
       "missing_isin_primary:official_current_directory_absent_identifier_gap": 2,
-      "missing_isin_primary:official_identifier_not_exposed_source_gap": 122,
+      "missing_isin_primary:official_identifier_not_exposed_source_gap": 121,
       "missing_isin_primary:official_identifier_reference_unmatched_gap": 13,
       "missing_isin_primary:official_identifier_source_gap": 1,
       "missing_sector_stock:adr_cdr_or_depositary_sector_gap": 6,
-      "missing_sector_stock:exchange_industry_source_gap": 21,
+      "missing_sector_stock:exchange_industry_source_gap": 20,
       "missing_sector_stock:fundlike_stock_sector_gap": 29,
-      "missing_sector_stock:official_industry_taxonomy_unavailable_gap": 381,
+      "missing_sector_stock:official_industry_taxonomy_unavailable_gap": 380,
       "missing_sector_stock:otc_sector_source_gap": 81,
       "missing_sector_stock:shell_or_cpc_sector_gap": 7,
       "official_reference_gap:official_reference_symbol_collision_gap": 1349,
@@ -120,7 +120,7 @@
         },
         {
           "exchange": "NYSE",
-          "rows": 14
+          "rows": 13
         },
         {
           "exchange": "SSE",
@@ -162,7 +162,7 @@
         },
         {
           "exchange": "XSTU",
-          "rows": 14
+          "rows": 13
         },
         {
           "exchange": "B3",
@@ -12362,23 +12362,6 @@
       "recommended_next_source": "Separate official CSD/security registry or exchange detail feed with ISIN.",
       "source_gate": "Exact symbol/name and direct ISIN evidence; do not infer from issuer name or exchange membership.",
       "source_gap_context": "listing_key=NYSE::MDA;exchange=NYSE;ticker=MDA;asset_type=Stock;field=missing_isin_primary;target_field=isin",
-      "classification_context": "gap_class=official_identifier_not_exposed_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=official_identifier_not_exposed_source_gap"
-    },
-    {
-      "field": "missing_isin_primary",
-      "target_field": "isin",
-      "listing_key": "NYSE::MSGR",
-      "ticker": "MSGR",
-      "exchange": "NYSE",
-      "asset_type": "Stock",
-      "name": "MSG Rangers Corp. Class A Common Stock",
-      "gap_class": "official_identifier_not_exposed_source_gap",
-      "review_needed": "true",
-      "confidence_policy": "An implemented official venue source covers the listing universe but does not expose ISIN for this residual identifier class; require a separate CSD/security registry before filling.",
-      "recommended_next_source": "Separate official CSD/security registry or exchange detail feed with ISIN.",
-      "source_gate": "Exact symbol/name and direct ISIN evidence; do not infer from issuer name or exchange membership.",
-      "source_gap_context": "listing_key=NYSE::MSGR;exchange=NYSE;ticker=MSGR;asset_type=Stock;field=missing_isin_primary;target_field=isin",
       "classification_context": "gap_class=official_identifier_not_exposed_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=official_identifier_not_exposed_source_gap"
     },
@@ -24829,23 +24812,6 @@
     {
       "field": "missing_sector_stock",
       "target_field": "stock_sector",
-      "listing_key": "NYSE::MSGR",
-      "ticker": "MSGR",
-      "exchange": "NYSE",
-      "asset_type": "Stock",
-      "name": "MSG Rangers Corp. Class A Common Stock",
-      "gap_class": "official_industry_taxonomy_unavailable_gap",
-      "review_needed": "true",
-      "confidence_policy": "An implemented official venue source already covers the listing, but the residual row has no canonical stock-sector value exposed or safely mappable; keep blank until a stronger official taxonomy source appears.",
-      "recommended_next_source": "Implemented official venue source layer; residual row needs a stronger official taxonomy/detail source.",
-      "source_gate": "Keep stock_sector blank until an official taxonomy source exposes a canonical mappable industry value.",
-      "source_gap_context": "listing_key=NYSE::MSGR;exchange=NYSE;ticker=MSGR;asset_type=Stock;field=missing_sector_stock;target_field=stock_sector",
-      "classification_context": "gap_class=official_industry_taxonomy_unavailable_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=stock_sector;gap_class=official_industry_taxonomy_unavailable_gap"
-    },
-    {
-      "field": "missing_sector_stock",
-      "target_field": "stock_sector",
       "listing_key": "NYSE::OPAY",
       "ticker": "OPAY",
       "exchange": "NYSE",
@@ -26914,23 +26880,6 @@
       "recommended_next_source": "Official exchange industry feed or reviewed secondary company profile.",
       "source_gate": "Exact exchange/symbol/name mapped to canonical stock sector.",
       "source_gap_context": "listing_key=XSTU::MHN2;exchange=XSTU;ticker=MHN2;asset_type=Stock;field=missing_sector_stock;target_field=stock_sector",
-      "classification_context": "gap_class=exchange_industry_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=stock_sector;gap_class=exchange_industry_source_gap"
-    },
-    {
-      "field": "missing_sector_stock",
-      "target_field": "stock_sector",
-      "listing_key": "XSTU::NMVA",
-      "ticker": "NMVA",
-      "exchange": "XSTU",
-      "asset_type": "Stock",
-      "name": "Captor Capital Corp",
-      "gap_class": "exchange_industry_source_gap",
-      "review_needed": "true",
-      "confidence_policy": "Require official exchange industry classification or reviewed secondary profile data mapped to canonical stock sectors.",
-      "recommended_next_source": "Official exchange industry feed or reviewed secondary company profile.",
-      "source_gate": "Exact exchange/symbol/name mapped to canonical stock sector.",
-      "source_gap_context": "listing_key=XSTU::NMVA;exchange=XSTU;ticker=NMVA;asset_type=Stock;field=missing_sector_stock;target_field=stock_sector",
       "classification_context": "gap_class=exchange_industry_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=stock_sector;gap_class=exchange_industry_source_gap"
     },
