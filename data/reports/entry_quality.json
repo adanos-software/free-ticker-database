@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-26T19:12:42Z",
+    "generated_at": "2026-12-26T19:30:05Z",
     "rows": 103463,
     "csv_out": "data/reports/entry_quality.csv",
     "source_files": {
@@ -16,8 +16,8 @@
     "status_counts": {
       "notice": 87,
       "pass": 91993,
-      "source_gap": 11309,
-      "warn": 74
+      "source_gap": 11308,
+      "warn": 75
     },
     "evidence_level_counts": {
       "identifier_enriched": 4533,
@@ -26,28 +26,28 @@
       "valid_isin": 5281
     },
     "severity_counts": {
-      "high": 48,
+      "high": 49,
       "low": 88,
       "medium": 28,
-      "source_gap": 11584
+      "source_gap": 11582
     },
     "issue_counts": {
       "official_reference_gap": 6775,
       "venue_missing_official_source": 3287,
-      "expected_missing_primary_isin": 964,
-      "missing_stock_sector": 484,
+      "expected_missing_primary_isin": 963,
+      "missing_stock_sector": 483,
       "low_company_name_overlap": 88,
       "missing_etf_category": 74,
       "official_isin_mismatch": 29,
       "official_name_mismatch": 28,
-      "country_isin_mismatch": 19
+      "country_isin_mismatch": 20
     },
     "top_flagged_exchanges": [
       {
         "exchange": "OTC",
-        "pass": 8490,
+        "pass": 8489,
         "source_gap": 3243,
-        "warn": 16,
+        "warn": 17,
         "notice": 2
       },
       {
@@ -156,8 +156,8 @@
       },
       {
         "exchange": "NSE_IN",
-        "pass": 3509,
-        "source_gap": 95
+        "pass": 3510,
+        "source_gap": 94
       }
     ]
   },
