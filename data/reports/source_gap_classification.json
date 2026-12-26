@@ -1,11 +1,11 @@
 {
   "summary": {
-    "generated_at": "2026-12-26T15:51:14Z",
-    "rows": 8325,
+    "generated_at": "2026-12-26T17:13:36Z",
+    "rows": 8320,
     "field_totals": {
       "missing_etf_category": 68,
-      "missing_isin_primary": 967,
-      "missing_sector_stock": 515,
+      "missing_isin_primary": 964,
+      "missing_sector_stock": 513,
       "official_reference_gap": 6775
     },
     "class_totals": {
@@ -21,10 +21,10 @@
       "fundlike_stock_sector_gap": 29,
       "inactive_or_legacy_identifier_gap": 17,
       "official_current_directory_absent_identifier_gap": 2,
-      "official_identifier_not_exposed_source_gap": 115,
+      "official_identifier_not_exposed_source_gap": 112,
       "official_identifier_reference_unmatched_gap": 13,
       "official_identifier_source_gap": 1,
-      "official_industry_taxonomy_unavailable_gap": 375,
+      "official_industry_taxonomy_unavailable_gap": 373,
       "official_product_taxonomy_unavailable_gap": 53,
       "official_reference_symbol_collision_gap": 1349,
       "official_reference_unmatched_source_gap": 5426,
@@ -42,13 +42,13 @@
       "missing_isin_primary:fund_or_trust_identifier_gap": 671,
       "missing_isin_primary:inactive_or_legacy_identifier_gap": 17,
       "missing_isin_primary:official_current_directory_absent_identifier_gap": 2,
-      "missing_isin_primary:official_identifier_not_exposed_source_gap": 115,
+      "missing_isin_primary:official_identifier_not_exposed_source_gap": 112,
       "missing_isin_primary:official_identifier_reference_unmatched_gap": 13,
       "missing_isin_primary:official_identifier_source_gap": 1,
       "missing_sector_stock:adr_cdr_or_depositary_sector_gap": 5,
       "missing_sector_stock:exchange_industry_source_gap": 19,
       "missing_sector_stock:fundlike_stock_sector_gap": 29,
-      "missing_sector_stock:official_industry_taxonomy_unavailable_gap": 375,
+      "missing_sector_stock:official_industry_taxonomy_unavailable_gap": 373,
       "missing_sector_stock:otc_sector_source_gap": 81,
       "missing_sector_stock:shell_or_cpc_sector_gap": 6,
       "official_reference_gap:official_reference_symbol_collision_gap": 1349,
@@ -96,7 +96,7 @@
         },
         {
           "exchange": "NASDAQ",
-          "rows": 124
+          "rows": 122
         },
         {
           "exchange": "ASX",
@@ -142,14 +142,14 @@
         },
         {
           "exchange": "NSE_IN",
-          "rows": 45
-        },
-        {
-          "exchange": "NASDAQ",
-          "rows": 21
+          "rows": 44
         },
         {
           "exchange": "CSE_LK",
+          "rows": 20
+        },
+        {
+          "exchange": "NASDAQ",
           "rows": 20
         },
         {
@@ -10770,23 +10770,6 @@
     {
       "field": "missing_isin_primary",
       "target_field": "isin",
-      "listing_key": "NASDAQ::AGXI",
-      "ticker": "AGXI",
-      "exchange": "NASDAQ",
-      "asset_type": "Stock",
-      "name": "Ace Green Holdings, Inc. - Common stock",
-      "gap_class": "official_identifier_not_exposed_source_gap",
-      "review_needed": "true",
-      "confidence_policy": "An implemented official venue source covers the listing universe but does not expose ISIN for this residual identifier class; require a separate CSD/security registry before filling.",
-      "recommended_next_source": "Separate official CSD/security registry or exchange detail feed with ISIN.",
-      "source_gate": "Exact symbol/name and direct ISIN evidence; do not infer from issuer name or exchange membership.",
-      "source_gap_context": "listing_key=NASDAQ::AGXI;exchange=NASDAQ;ticker=AGXI;asset_type=Stock;field=missing_isin_primary;target_field=isin",
-      "classification_context": "gap_class=official_identifier_not_exposed_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=official_identifier_not_exposed_source_gap"
-    },
-    {
-      "field": "missing_isin_primary",
-      "target_field": "isin",
       "listing_key": "NASDAQ::AIXI",
       "ticker": "AIXI",
       "exchange": "NASDAQ",
@@ -10985,23 +10968,6 @@
       "recommended_next_source": "Separate official CSD/security registry or exchange detail feed with ISIN.",
       "source_gate": "Exact symbol/name and direct ISIN evidence; do not infer from issuer name or exchange membership.",
       "source_gap_context": "listing_key=NASDAQ::CZZL;exchange=NASDAQ;ticker=CZZL;asset_type=Stock;field=missing_isin_primary;target_field=isin",
-      "classification_context": "gap_class=official_identifier_not_exposed_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=official_identifier_not_exposed_source_gap"
-    },
-    {
-      "field": "missing_isin_primary",
-      "target_field": "isin",
-      "listing_key": "NASDAQ::ELRY",
-      "ticker": "ELRY",
-      "exchange": "NASDAQ",
-      "asset_type": "Stock",
-      "name": "Elroy Air, Inc. - Common Stock",
-      "gap_class": "official_identifier_not_exposed_source_gap",
-      "review_needed": "true",
-      "confidence_policy": "An implemented official venue source covers the listing universe but does not expose ISIN for this residual identifier class; require a separate CSD/security registry before filling.",
-      "recommended_next_source": "Separate official CSD/security registry or exchange detail feed with ISIN.",
-      "source_gate": "Exact symbol/name and direct ISIN evidence; do not infer from issuer name or exchange membership.",
-      "source_gap_context": "listing_key=NASDAQ::ELRY;exchange=NASDAQ;ticker=ELRY;asset_type=Stock;field=missing_isin_primary;target_field=isin",
       "classification_context": "gap_class=official_identifier_not_exposed_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=official_identifier_not_exposed_source_gap"
     },
@@ -15235,23 +15201,6 @@
       "recommended_next_source": "Separate official CSD/security registry or exchange detail feed with ISIN.",
       "source_gate": "Exact symbol/name and direct ISIN evidence; do not infer from issuer name or exchange membership.",
       "source_gap_context": "listing_key=SSE::688610;exchange=SSE;ticker=688610;asset_type=Stock;field=missing_isin_primary;target_field=isin",
-      "classification_context": "gap_class=official_identifier_not_exposed_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=official_identifier_not_exposed_source_gap"
-    },
-    {
-      "field": "missing_isin_primary",
-      "target_field": "isin",
-      "listing_key": "SSE::688651",
-      "ticker": "688651",
-      "exchange": "SSE",
-      "asset_type": "Stock",
-      "name": "WEBRAY ORD A (SHH) EQSW Exp:",
-      "gap_class": "official_identifier_not_exposed_source_gap",
-      "review_needed": "true",
-      "confidence_policy": "An implemented official venue source covers the listing universe but does not expose ISIN for this residual identifier class; require a separate CSD/security registry before filling.",
-      "recommended_next_source": "Separate official CSD/security registry or exchange detail feed with ISIN.",
-      "source_gate": "Exact symbol/name and direct ISIN evidence; do not infer from issuer name or exchange membership.",
-      "source_gap_context": "listing_key=SSE::688651;exchange=SSE;ticker=688651;asset_type=Stock;field=missing_isin_primary;target_field=isin",
       "classification_context": "gap_class=official_identifier_not_exposed_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=official_identifier_not_exposed_source_gap"
     },
@@ -23469,23 +23418,6 @@
     {
       "field": "missing_sector_stock",
       "target_field": "stock_sector",
-      "listing_key": "NASDAQ::AGXI",
-      "ticker": "AGXI",
-      "exchange": "NASDAQ",
-      "asset_type": "Stock",
-      "name": "Ace Green Holdings, Inc. - Common stock",
-      "gap_class": "official_industry_taxonomy_unavailable_gap",
-      "review_needed": "true",
-      "confidence_policy": "An implemented official venue source already covers the listing, but the residual row has no canonical stock-sector value exposed or safely mappable; keep blank until a stronger official taxonomy source appears.",
-      "recommended_next_source": "Implemented official venue source layer; residual row needs a stronger official taxonomy/detail source.",
-      "source_gate": "Keep stock_sector blank until an official taxonomy source exposes a canonical mappable industry value.",
-      "source_gap_context": "listing_key=NASDAQ::AGXI;exchange=NASDAQ;ticker=AGXI;asset_type=Stock;field=missing_sector_stock;target_field=stock_sector",
-      "classification_context": "gap_class=official_industry_taxonomy_unavailable_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=stock_sector;gap_class=official_industry_taxonomy_unavailable_gap"
-    },
-    {
-      "field": "missing_sector_stock",
-      "target_field": "stock_sector",
       "listing_key": "NASDAQ::ANT",
       "ticker": "ANT",
       "exchange": "NASDAQ",
@@ -24143,23 +24075,6 @@
       "recommended_next_source": "Implemented official venue source layer; residual row needs a stronger official taxonomy/detail source.",
       "source_gate": "Keep stock_sector blank until an official taxonomy source exposes a canonical mappable industry value.",
       "source_gap_context": "listing_key=NSE_IN::JPL;exchange=NSE_IN;ticker=JPL;asset_type=Stock;field=missing_sector_stock;target_field=stock_sector",
-      "classification_context": "gap_class=official_industry_taxonomy_unavailable_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=stock_sector;gap_class=official_industry_taxonomy_unavailable_gap"
-    },
-    {
-      "field": "missing_sector_stock",
-      "target_field": "stock_sector",
-      "listing_key": "NSE_IN::KRISHNAGVK",
-      "ticker": "KRISHNAGVK",
-      "exchange": "NSE_IN",
-      "asset_type": "Stock",
-      "name": "KRISHNA GVK LUXURY HOTELS LIMITED",
-      "gap_class": "official_industry_taxonomy_unavailable_gap",
-      "review_needed": "true",
-      "confidence_policy": "An implemented official venue source already covers the listing, but the residual row has no canonical stock-sector value exposed or safely mappable; keep blank until a stronger official taxonomy source appears.",
-      "recommended_next_source": "Implemented official venue source layer; residual row needs a stronger official taxonomy/detail source.",
-      "source_gate": "Keep stock_sector blank until an official taxonomy source exposes a canonical mappable industry value.",
-      "source_gap_context": "listing_key=NSE_IN::KRISHNAGVK;exchange=NSE_IN;ticker=KRISHNAGVK;asset_type=Stock;field=missing_sector_stock;target_field=stock_sector",
       "classification_context": "gap_class=official_industry_taxonomy_unavailable_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=stock_sector;gap_class=official_industry_taxonomy_unavailable_gap"
     },
