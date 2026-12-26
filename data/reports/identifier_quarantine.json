@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-26T19:10:24Z",
+  "generated_at": "2026-12-26T23:13:55Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
-  "conflict_count": 2198,
-  "decision_rows": 7349,
+  "conflict_count": 2197,
+  "decision_rows": 7344,
   "action_counts": {
     "kept_listing_keyed_identifier": 1342,
     "proposed_clear_conflicting_identifier": 1079,
-    "quarantined_unresolved_identifier": 4928
+    "quarantined_unresolved_identifier": 4923
   },
   "cleared_rows": 0,
   "proposed_clear_rows": 1079,
-  "quarantined_rows": 4928,
+  "quarantined_rows": 4923,
   "retained_rows": 1342,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
@@ -13457,71 +13457,6 @@
       "retained_isin": "DE0005936124"
     },
     {
-      "conflict_id": "a8224bfb3ec79635ac6e",
-      "isin": "DE0006047004",
-      "listing_key": "FSX::HEI",
-      "ticker": "HEI",
-      "exchange": "FSX",
-      "name": "Heidelberg Materials AG",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "DE0006047004"
-    },
-    {
-      "conflict_id": "a8224bfb3ec79635ac6e",
-      "isin": "DE0006047004",
-      "listing_key": "LSE::0MG2",
-      "ticker": "0MG2",
-      "exchange": "LSE",
-      "name": "Heidelbergcement AG O.N.",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "DE0006047004"
-    },
-    {
-      "conflict_id": "a8224bfb3ec79635ac6e",
-      "isin": "DE0006047004",
-      "listing_key": "OTC::HLBZF",
-      "ticker": "HLBZF",
-      "exchange": "OTC",
-      "name": "Heidelberg Materials AG",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "DE0006047004"
-    },
-    {
-      "conflict_id": "a8224bfb3ec79635ac6e",
-      "isin": "DE0006047004",
-      "listing_key": "XETRA::HEI",
-      "ticker": "HEI",
-      "exchange": "XETRA",
-      "name": "Heidelberg Materials AG",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "DE0006047004"
-    },
-    {
-      "conflict_id": "a8224bfb3ec79635ac6e",
-      "isin": "DE0006047004",
-      "listing_key": "XSTU::HEI",
-      "ticker": "HEI",
-      "exchange": "XSTU",
-      "name": "Heidelberg Materials AG",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "DE0006047004"
-    },
-    {
       "conflict_id": "2971bf563397d8bb0193",
       "isin": "DE0006200108",
       "listing_key": "FSX::INH",
@@ -13670,7 +13605,7 @@
       "listing_key": "OTC::PRRCF",
       "ticker": "PRRCF",
       "exchange": "OTC",
-      "name": "ProCredit Holding AG & Co. KGaA",
+      "name": "ProCredit Holding AG",
       "asset_type": "Stock",
       "action": "quarantined_unresolved_identifier",
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
