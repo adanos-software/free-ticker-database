@@ -1,11 +1,11 @@
 {
   "summary": {
-    "generated_at": "2026-12-26T16:23:45Z",
-    "rows": 8320,
+    "generated_at": "2026-12-26T17:30:23Z",
+    "rows": 8318,
     "field_totals": {
       "missing_etf_category": 68,
-      "missing_isin_primary": 964,
-      "missing_sector_stock": 513,
+      "missing_isin_primary": 963,
+      "missing_sector_stock": 512,
       "official_reference_gap": 6775
     },
     "class_totals": {
@@ -21,10 +21,10 @@
       "fundlike_stock_sector_gap": 29,
       "inactive_or_legacy_identifier_gap": 17,
       "official_current_directory_absent_identifier_gap": 2,
-      "official_identifier_not_exposed_source_gap": 112,
+      "official_identifier_not_exposed_source_gap": 111,
       "official_identifier_reference_unmatched_gap": 13,
       "official_identifier_source_gap": 1,
-      "official_industry_taxonomy_unavailable_gap": 373,
+      "official_industry_taxonomy_unavailable_gap": 372,
       "official_product_taxonomy_unavailable_gap": 53,
       "official_reference_symbol_collision_gap": 1349,
       "official_reference_unmatched_source_gap": 5426,
@@ -42,13 +42,13 @@
       "missing_isin_primary:fund_or_trust_identifier_gap": 671,
       "missing_isin_primary:inactive_or_legacy_identifier_gap": 17,
       "missing_isin_primary:official_current_directory_absent_identifier_gap": 2,
-      "missing_isin_primary:official_identifier_not_exposed_source_gap": 112,
+      "missing_isin_primary:official_identifier_not_exposed_source_gap": 111,
       "missing_isin_primary:official_identifier_reference_unmatched_gap": 13,
       "missing_isin_primary:official_identifier_source_gap": 1,
       "missing_sector_stock:adr_cdr_or_depositary_sector_gap": 5,
       "missing_sector_stock:exchange_industry_source_gap": 19,
       "missing_sector_stock:fundlike_stock_sector_gap": 29,
-      "missing_sector_stock:official_industry_taxonomy_unavailable_gap": 373,
+      "missing_sector_stock:official_industry_taxonomy_unavailable_gap": 372,
       "missing_sector_stock:otc_sector_source_gap": 81,
       "missing_sector_stock:shell_or_cpc_sector_gap": 6,
       "official_reference_gap:official_reference_symbol_collision_gap": 1349,
@@ -96,7 +96,7 @@
         },
         {
           "exchange": "NASDAQ",
-          "rows": 122
+          "rows": 121
         },
         {
           "exchange": "ASX",
@@ -142,7 +142,7 @@
         },
         {
           "exchange": "NSE_IN",
-          "rows": 44
+          "rows": 43
         },
         {
           "exchange": "CSE_LK",
@@ -11395,23 +11395,6 @@
       "source_gap_context": "listing_key=NASDAQ::STRF;exchange=NASDAQ;ticker=STRF;asset_type=Stock;field=missing_isin_primary;target_field=isin",
       "classification_context": "gap_class=debt_or_securitized_identifier_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=debt_or_securitized_identifier_gap"
-    },
-    {
-      "field": "missing_isin_primary",
-      "target_field": "isin",
-      "listing_key": "NASDAQ::SUPA",
-      "ticker": "SUPA",
-      "exchange": "NASDAQ",
-      "asset_type": "Stock",
-      "name": "Superplanet, Inc. - Common Stock",
-      "gap_class": "official_identifier_not_exposed_source_gap",
-      "review_needed": "true",
-      "confidence_policy": "An implemented official venue source covers the listing universe but does not expose ISIN for this residual identifier class; require a separate CSD/security registry before filling.",
-      "recommended_next_source": "Separate official CSD/security registry or exchange detail feed with ISIN.",
-      "source_gate": "Exact symbol/name and direct ISIN evidence; do not infer from issuer name or exchange membership.",
-      "source_gap_context": "listing_key=NASDAQ::SUPA;exchange=NASDAQ;ticker=SUPA;asset_type=Stock;field=missing_isin_primary;target_field=isin",
-      "classification_context": "gap_class=official_identifier_not_exposed_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=official_identifier_not_exposed_source_gap"
     },
     {
       "field": "missing_isin_primary",
@@ -24364,23 +24347,6 @@
       "recommended_next_source": "Implemented official venue source layer; residual row needs a stronger official taxonomy/detail source.",
       "source_gate": "Keep stock_sector blank until an official taxonomy source exposes a canonical mappable industry value.",
       "source_gap_context": "listing_key=NSE_IN::SWASTIKAIN;exchange=NSE_IN;ticker=SWASTIKAIN;asset_type=Stock;field=missing_sector_stock;target_field=stock_sector",
-      "classification_context": "gap_class=official_industry_taxonomy_unavailable_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=stock_sector;gap_class=official_industry_taxonomy_unavailable_gap"
-    },
-    {
-      "field": "missing_sector_stock",
-      "target_field": "stock_sector",
-      "listing_key": "NSE_IN::TGL",
-      "ticker": "TGL",
-      "exchange": "NSE_IN",
-      "asset_type": "Stock",
-      "name": "Teerth Gopicon Limited",
-      "gap_class": "official_industry_taxonomy_unavailable_gap",
-      "review_needed": "true",
-      "confidence_policy": "An implemented official venue source already covers the listing, but the residual row has no canonical stock-sector value exposed or safely mappable; keep blank until a stronger official taxonomy source appears.",
-      "recommended_next_source": "Implemented official venue source layer; residual row needs a stronger official taxonomy/detail source.",
-      "source_gate": "Keep stock_sector blank until an official taxonomy source exposes a canonical mappable industry value.",
-      "source_gap_context": "listing_key=NSE_IN::TGL;exchange=NSE_IN;ticker=TGL;asset_type=Stock;field=missing_sector_stock;target_field=stock_sector",
       "classification_context": "gap_class=official_industry_taxonomy_unavailable_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=stock_sector;gap_class=official_industry_taxonomy_unavailable_gap"
     },
