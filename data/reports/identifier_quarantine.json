@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-26T17:12:26Z",
+  "generated_at": "2026-12-26T19:21:06Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
-  "conflict_count": 2199,
-  "decision_rows": 7351,
+  "conflict_count": 2198,
+  "decision_rows": 7349,
   "action_counts": {
-    "kept_listing_keyed_identifier": 1343,
-    "proposed_clear_conflicting_identifier": 1080,
+    "kept_listing_keyed_identifier": 1342,
+    "proposed_clear_conflicting_identifier": 1079,
     "quarantined_unresolved_identifier": 4928
   },
   "cleared_rows": 0,
-  "proposed_clear_rows": 1080,
+  "proposed_clear_rows": 1079,
   "quarantined_rows": 4928,
-  "retained_rows": 1343,
+  "retained_rows": 1342,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
     {
@@ -14872,32 +14872,6 @@
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
       "evidence_status": "conflicting_official_exact_matches",
       "retained_isin": "DE000A0JBPG2"
-    },
-    {
-      "conflict_id": "9d54de2e52d482fbb97d",
-      "isin": "DE000A0JL9W6",
-      "listing_key": "LSE::0NLY",
-      "ticker": "0NLY",
-      "exchange": "LSE",
-      "name": "VERBIO Vereinigte BioEnergie AG",
-      "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "DE000A0JL9W6"
-    },
-    {
-      "conflict_id": "9d54de2e52d482fbb97d",
-      "isin": "DE000A0JL9W6",
-      "listing_key": "OTC::VBVBF",
-      "ticker": "VBVBF",
-      "exchange": "OTC",
-      "name": "Verbio SE",
-      "asset_type": "Stock",
-      "action": "proposed_clear_conflicting_identifier",
-      "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "DE000A0JL9W6"
     },
     {
       "conflict_id": "1f9d19af90f315e451c2",
