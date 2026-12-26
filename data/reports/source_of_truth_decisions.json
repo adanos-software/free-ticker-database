@@ -1,9 +1,9 @@
 {
   "summary": {
-    "generated_at": "2026-12-26T22:19:44Z",
-    "rows": 8316,
+    "generated_at": "2026-12-26T23:16:29Z",
+    "rows": 8317,
     "outcome_totals": {
-      "accepted_source_gap": 5083,
+      "accepted_source_gap": 5084,
       "core_exclusion_candidate": 876,
       "official_fill_required": 2357
     },
@@ -25,7 +25,7 @@
       "official_identifier_source_gap": 1,
       "official_industry_taxonomy_unavailable_gap": 370,
       "official_product_taxonomy_unavailable_gap": 53,
-      "official_reference_symbol_collision_gap": 1349,
+      "official_reference_symbol_collision_gap": 1350,
       "official_reference_unmatched_source_gap": 5426,
       "otc_sector_source_gap": 81,
       "shell_or_cpc_sector_gap": 6
@@ -38,7 +38,7 @@
       "missing_sector_stock:accepted_source_gap": 451,
       "missing_sector_stock:core_exclusion_candidate": 40,
       "missing_sector_stock:official_fill_required": 19,
-      "official_reference_gap:accepted_source_gap": 4438,
+      "official_reference_gap:accepted_source_gap": 4439,
       "official_reference_gap:official_fill_required": 2337
     },
     "policy": {
@@ -22117,6 +22117,23 @@
     {
       "field": "official_reference_gap",
       "target_field": "official_reference",
+      "listing_key": "FSX::CB5",
+      "ticker": "CB5",
+      "exchange": "FSX",
+      "asset_type": "ETF",
+      "name": "Amundi ETF MSCI Europe Banks UCITS ETF",
+      "gap_class": "official_reference_symbol_collision_gap",
+      "source_of_truth_outcome": "accepted_source_gap",
+      "core_action": "keep_in_current_scope",
+      "fill_action": "leave_blank_until_source_available",
+      "review_needed": "true",
+      "decision_policy": "Keep the row as an explicit, review-gated source gap until the named source becomes available.",
+      "next_action": "Leave metadata blank, preserve the classification, and revisit only when a stronger source is found.",
+      "source_gate": "Do not close the gap from a same-symbol match on another exchange; require exact exchange/symbol/name/identifier evidence."
+    },
+    {
+      "field": "official_reference_gap",
+      "target_field": "official_reference",
       "listing_key": "FSX::CPX",
       "ticker": "CPX",
       "exchange": "FSX",
@@ -26694,7 +26711,7 @@
       "ticker": "SHUKRAPHAR",
       "exchange": "NSE_IN",
       "asset_type": "Stock",
-      "name": "Shukra Pharmaceuticals Limited",
+      "name": "Shukra Medtech Limited",
       "gap_class": "official_reference_symbol_collision_gap",
       "source_of_truth_outcome": "accepted_source_gap",
       "core_action": "keep_in_current_scope",

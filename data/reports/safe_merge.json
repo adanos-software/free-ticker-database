@@ -1,5 +1,5 @@
 {
-  "status": "pass",
+  "status": "fail",
   "thresholds": {
     "total_shrink_pct": 0.25,
     "venue_shrink_pct": 2.0,
@@ -12,41 +12,74 @@
     "removed_rows": 0,
     "evidenced_removed_rows": 0,
     "unevidenced_removed_rows": 0,
-    "critical_field_changes": 4,
-    "unevidenced_critical_field_changes": 0,
+    "critical_field_changes": 7,
+    "unevidenced_critical_field_changes": 2,
     "before_duplicate_listing_keys": 0,
     "after_duplicate_listing_keys": 0,
     "generated_official_change_evidence_rows": 0,
     "generated_reviewed_transition_evidence_rows": 0
   },
-  "failures": [],
+  "failures": [
+    "2 critical field changes lack exact evidence"
+  ],
   "unevidenced_removed_listing_keys": [],
   "evidenced_removed_listing_keys": [],
-  "unevidenced_critical_field_changes": [],
+  "unevidenced_critical_field_changes": [
+    {
+      "listing_key": "FSX::CB5",
+      "field_name": "asset_type",
+      "old_value": "Stock",
+      "new_value": "ETF"
+    },
+    {
+      "listing_key": "FSX::CB5",
+      "field_name": "stock_sector",
+      "old_value": "Financials",
+      "new_value": ""
+    }
+  ],
   "critical_field_changes": [
     {
-      "listing_key": "NASDAQ::SUPA",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "US86804F5098"
-    },
-    {
-      "listing_key": "NSE_IN::TGL",
+      "listing_key": "BSE_IN::ESHAMEDIA",
       "field_name": "stock_sector",
-      "old_value": "",
-      "new_value": "Industrials"
+      "old_value": "Industrials",
+      "new_value": "Communication Services"
     },
     {
-      "listing_key": "OTC::VWAGY",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "US9286626000"
+      "listing_key": "FSX::CB5",
+      "field_name": "name",
+      "old_value": "Commerce Bancshares Inc",
+      "new_value": "Amundi ETF MSCI Europe Banks UCITS ETF"
     },
     {
-      "listing_key": "SSE::600667",
+      "listing_key": "FSX::CB5",
+      "field_name": "asset_type",
+      "old_value": "Stock",
+      "new_value": "ETF"
+    },
+    {
+      "listing_key": "FSX::CB5",
       "field_name": "stock_sector",
-      "old_value": "Information Technology",
-      "new_value": "Industrials"
+      "old_value": "Financials",
+      "new_value": ""
+    },
+    {
+      "listing_key": "NASDAQ::SWAG",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
+      "new_value": "Communication Services"
+    },
+    {
+      "listing_key": "NSE_IN::SHUKRAPHAR",
+      "field_name": "name",
+      "old_value": "Shukra Pharmaceuticals Limited",
+      "new_value": "Shukra Medtech Limited"
+    },
+    {
+      "listing_key": "NYSE::NRDY",
+      "field_name": "isin",
+      "old_value": "US64081V1098",
+      "new_value": "US64081V2088"
     }
   ],
   "generated_official_change_evidence": [],
