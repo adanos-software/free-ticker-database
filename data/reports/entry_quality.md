@@ -1,24 +1,24 @@
 # Entry Quality Report
 
-Generated at: `2026-12-26T12:05:27Z`
+Generated at: `2026-12-26T13:03:31Z`
 
 ## Status Counts
 
 | Status | Rows |
 |---|---:|
 | notice | 87 |
-| pass | 91,995 |
-| source_gap | 11,314 |
+| pass | 91,992 |
+| source_gap | 11,318 |
 | warn | 66 |
 
 ## Issue Counts
 
 | Issue | Rows |
 |---|---:|
-| official_reference_gap | 6,772 |
+| official_reference_gap | 6,775 |
 | venue_missing_official_source | 3,287 |
 | expected_missing_primary_isin | 969 |
-| missing_stock_sector | 487 |
+| missing_stock_sector | 488 |
 | low_company_name_overlap | 88 |
 | missing_etf_category | 74 |
 | official_isin_mismatch | 29 |
@@ -44,9 +44,9 @@ Generated at: `2026-12-26T12:05:27Z`
 | TSX | 2,406 | 0 | 173 | 2 | 0 |
 | NYSE ARCA | 2,639 | 2 | 169 | 1 | 0 |
 | LSE | 7,976 | 0 | 150 | 9 | 0 |
-| Euronext | 1,766 | 0 | 149 | 2 | 0 |
+| Euronext | 1,765 | 0 | 150 | 2 | 0 |
 | TSXV | 1,284 | 0 | 134 | 4 | 0 |
-| HKEX | 3,088 | 68 | 133 | 2 | 0 |
+| HKEX | 3,088 | 68 | 134 | 2 | 0 |
 | NYSE | 1,920 | 0 | 99 | 0 | 0 |
 | NSE_IN | 3,507 | 0 | 97 | 0 | 0 |
 
