@@ -1,10 +1,10 @@
 {
   "summary": {
-    "generated_at": "2026-12-26T08:43:14Z",
-    "rows": 8328,
+    "generated_at": "2026-12-26T09:20:20Z",
+    "rows": 8326,
     "outcome_totals": {
-      "accepted_source_gap": 5096,
-      "core_exclusion_candidate": 877,
+      "accepted_source_gap": 5095,
+      "core_exclusion_candidate": 876,
       "official_fill_required": 2355
     },
     "class_totals": {
@@ -20,7 +20,7 @@
       "fundlike_stock_sector_gap": 29,
       "inactive_or_legacy_identifier_gap": 17,
       "official_current_directory_absent_identifier_gap": 2,
-      "official_identifier_not_exposed_source_gap": 120,
+      "official_identifier_not_exposed_source_gap": 119,
       "official_identifier_reference_unmatched_gap": 13,
       "official_identifier_source_gap": 1,
       "official_industry_taxonomy_unavailable_gap": 374,
@@ -28,15 +28,15 @@
       "official_reference_symbol_collision_gap": 1349,
       "official_reference_unmatched_source_gap": 5423,
       "otc_sector_source_gap": 81,
-      "shell_or_cpc_sector_gap": 7
+      "shell_or_cpc_sector_gap": 6
     },
     "field_outcomes": {
       "missing_etf_category:accepted_source_gap": 68,
-      "missing_isin_primary:accepted_source_gap": 135,
+      "missing_isin_primary:accepted_source_gap": 134,
       "missing_isin_primary:core_exclusion_candidate": 836,
       "missing_isin_primary:official_fill_required": 1,
       "missing_sector_stock:accepted_source_gap": 455,
-      "missing_sector_stock:core_exclusion_candidate": 41,
+      "missing_sector_stock:core_exclusion_candidate": 40,
       "missing_sector_stock:official_fill_required": 20,
       "official_reference_gap:accepted_source_gap": 4438,
       "official_reference_gap:official_fill_required": 2334
@@ -2402,23 +2402,6 @@
       "exchange": "NYSE",
       "asset_type": "Stock",
       "name": "Phoenix Energy One, LLC",
-      "gap_class": "official_identifier_not_exposed_source_gap",
-      "source_of_truth_outcome": "accepted_source_gap",
-      "core_action": "keep_in_current_scope",
-      "fill_action": "leave_blank_until_source_available",
-      "review_needed": "true",
-      "decision_policy": "Keep the row as an explicit, review-gated source gap until the named source becomes available.",
-      "next_action": "Leave metadata blank, preserve the classification, and revisit only when a stronger source is found.",
-      "source_gate": "Exact symbol/name and direct ISIN evidence; do not infer from issuer name or exchange membership."
-    },
-    {
-      "field": "missing_isin_primary",
-      "target_field": "isin",
-      "listing_key": "NYSE::QSPC",
-      "ticker": "QSPC",
-      "exchange": "NYSE",
-      "asset_type": "Stock",
-      "name": "Quantum Space, Inc. Class A-1 Common Stock",
       "gap_class": "official_identifier_not_exposed_source_gap",
       "source_of_truth_outcome": "accepted_source_gap",
       "core_action": "keep_in_current_scope",
@@ -101435,23 +101418,6 @@
       "decision_policy": "Do not remove automatically; create a reviewed drop/scope decision only after official status or instrument-kind evidence confirms it is outside core stock/ETF scope.",
       "next_action": "Review official listing status/instrument type; if confirmed non-core, add a reviewed drop entry or future scope override.",
       "source_gate": "Keep stock_sector blank unless reviewed evidence confirms the program should remain core stock scope."
-    },
-    {
-      "field": "missing_sector_stock",
-      "target_field": "stock_sector",
-      "listing_key": "NYSE::QSPC",
-      "ticker": "QSPC",
-      "exchange": "NYSE",
-      "asset_type": "Stock",
-      "name": "Quantum Space, Inc. Class A-1 Common Stock",
-      "gap_class": "shell_or_cpc_sector_gap",
-      "source_of_truth_outcome": "core_exclusion_candidate",
-      "core_action": "review_for_core_exclusion",
-      "fill_action": "do_not_fill_until_scope_review",
-      "review_needed": "true",
-      "decision_policy": "Do not remove automatically; create a reviewed drop/scope decision only after official status or instrument-kind evidence confirms it is outside core stock/ETF scope.",
-      "next_action": "Review official listing status/instrument type; if confirmed non-core, add a reviewed drop entry or future scope override.",
-      "source_gate": "Canonical sector requires active operating-business evidence."
     },
     {
       "field": "missing_sector_stock",
