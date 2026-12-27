@@ -5,16 +5,16 @@
     "classification_counts": {
       "alternate_listing_line": 5135,
       "ambiguous_same_venue_identifier": 200,
-      "exact_identity_conflict": 12601,
-      "exact_match": 105849,
+      "exact_identity_conflict": 12600,
+      "exact_match": 105850,
       "missing_from_database": 38741,
       "normalization_candidate": 1858,
       "out_of_scope": 8215
     },
-    "coverage_credited_keys": 105849,
+    "coverage_credited_keys": 105850,
     "unclassified_rows": 0,
     "in_scope_missing_rows": 38741,
-    "identity_conflict_rows": 12601,
+    "identity_conflict_rows": 12600,
     "mapping_candidate_rows": 1858
   },
   "rows": [
@@ -26416,7 +26416,7 @@
     {"reconciliation_key":"deutsche_boerse_frankfurt_all_tradable_equities::FSX::CB1A","source_key":"deutsche_boerse_frankfurt_all_tradable_equities","reference_key":"FSX::CB1A","exchange":"FSX","ticker":"CB1A","asset_types":"Stock","names":"CONST.BRANDS A     DL-,01","isins":"US21036P1084","reference_scopes":"exchange_directory","source_row_count":1,"classification":"exact_match","coverage_credit":"true","matched_listing_keys":"FSX::CB1A","evidence":"Venue, symbol, and instrument identity match exactly."},
     {"reconciliation_key":"deutsche_boerse_frankfurt_all_tradable_equities::FSX::CB3G","source_key":"deutsche_boerse_frankfurt_all_tradable_equities","reference_key":"FSX::CB3G","exchange":"FSX","ticker":"CB3G","asset_types":"ETF","names":"AIS-A.EO GV.TLT.GR.BD EOC","isins":"LU1681046261","reference_scopes":"exchange_directory","source_row_count":1,"classification":"missing_from_database","coverage_credit":"false","matched_listing_keys":"","evidence":"No venue-specific identity-compatible listing was found."},
     {"reconciliation_key":"deutsche_boerse_frankfurt_all_tradable_equities::FSX::CB4","source_key":"deutsche_boerse_frankfurt_all_tradable_equities","reference_key":"FSX::CB4","exchange":"FSX","ticker":"CB4","asset_types":"Stock","names":"CAC HOLDINGS CORP.","isins":"JP3346300001","reference_scopes":"exchange_directory","source_row_count":1,"classification":"exact_match","coverage_credit":"true","matched_listing_keys":"FSX::CB4","evidence":"Venue, symbol, and instrument identity match exactly."},
-    {"reconciliation_key":"deutsche_boerse_frankfurt_all_tradable_equities::FSX::CB5","source_key":"deutsche_boerse_frankfurt_all_tradable_equities","reference_key":"FSX::CB5","exchange":"FSX","ticker":"CB5","asset_types":"Stock","names":"COMMERCE BANCSHS INC. DL5","isins":"US2005251036","reference_scopes":"exchange_directory","source_row_count":1,"classification":"exact_identity_conflict","coverage_credit":"false","matched_listing_keys":"FSX::CB5","evidence":"ISIN conflict: official=US2005251036, current=FR0010688176"},
+    {"reconciliation_key":"deutsche_boerse_frankfurt_all_tradable_equities::FSX::CB5","source_key":"deutsche_boerse_frankfurt_all_tradable_equities","reference_key":"FSX::CB5","exchange":"FSX","ticker":"CB5","asset_types":"Stock","names":"COMMERCE BANCSHS INC. DL5","isins":"US2005251036","reference_scopes":"exchange_directory","source_row_count":1,"classification":"exact_match","coverage_credit":"true","matched_listing_keys":"FSX::CB5","evidence":"Venue, symbol, and instrument identity match exactly."},
     {"reconciliation_key":"deutsche_boerse_frankfurt_all_tradable_equities::FSX::CBA","source_key":"deutsche_boerse_frankfurt_all_tradable_equities","reference_key":"FSX::CBA","exchange":"FSX","ticker":"CBA","asset_types":"Stock","names":"BRILL. CHINA AUT.  DL-,01","isins":"BMG1368B1028","reference_scopes":"exchange_directory","source_row_count":1,"classification":"exact_match","coverage_credit":"true","matched_listing_keys":"FSX::CBA","evidence":"Venue, symbol, and instrument identity match exactly."},
     {"reconciliation_key":"deutsche_boerse_frankfurt_all_tradable_equities::FSX::CBDE","source_key":"deutsche_boerse_frankfurt_all_tradable_equities","reference_key":"FSX::CBDE","exchange":"FSX","ticker":"CBDE","asset_types":"ETF","names":"AIS-AM.C.USD CO.BD HGDEOA","isins":"LU2977997381","reference_scopes":"exchange_directory","source_row_count":1,"classification":"missing_from_database","coverage_credit":"false","matched_listing_keys":"","evidence":"No venue-specific identity-compatible listing was found."},
     {"reconciliation_key":"deutsche_boerse_frankfurt_all_tradable_equities::FSX::CBE","source_key":"deutsche_boerse_frankfurt_all_tradable_equities","reference_key":"FSX::CBE","exchange":"FSX","ticker":"CBE","asset_types":"Stock","names":"MERSEN S.A. INH.     EO 2","isins":"FR0000039620","reference_scopes":"exchange_directory","source_row_count":1,"classification":"exact_match","coverage_credit":"true","matched_listing_keys":"FSX::CBE","evidence":"Venue, symbol, and instrument identity match exactly."},

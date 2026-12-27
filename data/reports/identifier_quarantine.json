@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-26T23:13:55Z",
+  "generated_at": "2026-12-27T01:23:50Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
-  "conflict_count": 2197,
-  "decision_rows": 7344,
+  "conflict_count": 2194,
+  "decision_rows": 7334,
   "action_counts": {
-    "kept_listing_keyed_identifier": 1342,
-    "proposed_clear_conflicting_identifier": 1079,
-    "quarantined_unresolved_identifier": 4923
+    "kept_listing_keyed_identifier": 1341,
+    "proposed_clear_conflicting_identifier": 1076,
+    "quarantined_unresolved_identifier": 4917
   },
   "cleared_rows": 0,
-  "proposed_clear_rows": 1079,
-  "quarantined_rows": 4923,
-  "retained_rows": 1342,
+  "proposed_clear_rows": 1076,
+  "quarantined_rows": 4917,
+  "retained_rows": 1341,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
     {
@@ -13592,7 +13592,7 @@
       "listing_key": "LSE::0RL9",
       "ticker": "0RL9",
       "exchange": "LSE",
-      "name": "ProCredit Holding AG & Co. KGaA",
+      "name": "ProCredit Holding AG",
       "asset_type": "Stock",
       "action": "quarantined_unresolved_identifier",
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
@@ -15665,58 +15665,6 @@
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
       "evidence_status": "conflicting_official_exact_matches",
       "retained_isin": "DE000A2QP4D2"
-    },
-    {
-      "conflict_id": "9c51ccc7e119edb2ac9f",
-      "isin": "DE000A3E5D64",
-      "listing_key": "OTC::FUPEF",
-      "ticker": "FUPEF",
-      "exchange": "OTC",
-      "name": "Fuchs SE",
-      "asset_type": "Stock",
-      "action": "proposed_clear_conflicting_identifier",
-      "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "DE000A3E5D64"
-    },
-    {
-      "conflict_id": "9c51ccc7e119edb2ac9f",
-      "isin": "DE000A3E5D64",
-      "listing_key": "OTC::FUPPF",
-      "ticker": "FUPPF",
-      "exchange": "OTC",
-      "name": "Fuchs Petrolub SE",
-      "asset_type": "Stock",
-      "action": "proposed_clear_conflicting_identifier",
-      "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "DE000A3E5D64"
-    },
-    {
-      "conflict_id": "9c51ccc7e119edb2ac9f",
-      "isin": "DE000A3E5D64",
-      "listing_key": "VSE::FPE4",
-      "ticker": "FPE4",
-      "exchange": "VSE",
-      "name": "Fuchs Petrolub SE",
-      "asset_type": "Stock",
-      "action": "proposed_clear_conflicting_identifier",
-      "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "DE000A3E5D64"
-    },
-    {
-      "conflict_id": "9c51ccc7e119edb2ac9f",
-      "isin": "DE000A3E5D64",
-      "listing_key": "XETRA::FPE3",
-      "ticker": "FPE3",
-      "exchange": "XETRA",
-      "name": "FUCHS SE VZO O.N.",
-      "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "DE000A3E5D64"
     },
     {
       "conflict_id": "e510baeeb87f536f163d",
@@ -41275,45 +41223,6 @@
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
       "evidence_status": "conflicting_official_exact_matches",
       "retained_isin": "INE534A01028"
-    },
-    {
-      "conflict_id": "7ce84ce10c920d158c12",
-      "isin": "INE551C01044",
-      "listing_key": "BSE_IN::SHUKRAPHAR",
-      "ticker": "SHUKRAPHAR",
-      "exchange": "BSE_IN",
-      "name": "Shukra Pharmaceuticals Ltd",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "INE551C01044"
-    },
-    {
-      "conflict_id": "7ce84ce10c920d158c12",
-      "isin": "INE551C01044",
-      "listing_key": "NSE_IN::SHUKRAMED",
-      "ticker": "SHUKRAMED",
-      "exchange": "NSE_IN",
-      "name": "Shukra Medtech Limited",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "INE551C01044"
-    },
-    {
-      "conflict_id": "7ce84ce10c920d158c12",
-      "isin": "INE551C01044",
-      "listing_key": "NSE_IN::SHUKRAPHAR",
-      "ticker": "SHUKRAPHAR",
-      "exchange": "NSE_IN",
-      "name": "Shukra Pharmaceuticals Limited",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "INE551C01044"
     },
     {
       "conflict_id": "b106d8e34e6a9237c939",
@@ -68887,45 +68796,6 @@
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
       "evidence_status": "no_decisive_listing_keyed_evidence",
       "retained_isin": "US0341641035"
-    },
-    {
-      "conflict_id": "be22334c6b14e136b519",
-      "isin": "US03486T2024",
-      "listing_key": "FSX::RPH1",
-      "ticker": "RPH1",
-      "exchange": "FSX",
-      "name": "Anglo American Platinum Limited",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "US03486T2024"
-    },
-    {
-      "conflict_id": "be22334c6b14e136b519",
-      "isin": "US03486T2024",
-      "listing_key": "OTC::ANGPY",
-      "ticker": "ANGPY",
-      "exchange": "OTC",
-      "name": "Valterra Platinum Limited",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "US03486T2024"
-    },
-    {
-      "conflict_id": "be22334c6b14e136b519",
-      "isin": "US03486T2024",
-      "listing_key": "XSTU::RPH1",
-      "ticker": "RPH1",
-      "exchange": "XSTU",
-      "name": "Valterra Platinum Limited",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "US03486T2024"
     },
     {
       "conflict_id": "4952f67e43247c13d672",
