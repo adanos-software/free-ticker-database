@@ -1,6 +1,6 @@
 # Database Validation Report
 
-Generated at: `2026-12-27T08:08:40Z`
+Generated at: `2026-12-27T08:38:51Z`
 
 Status: `PASS`
 
@@ -95,7 +95,7 @@ Status: `PASS`
 | adanos_alias_common_word_count | error | PASS | 0 | 0 |
 | review_alias_removals_open_count | error | PASS | 0 | 0 |
 | expected_missing_primary_isin | info | PASS | 963 |  |
-| missing_stock_sector | info | PASS | 480 |  |
+| missing_stock_sector | info | PASS | 479 |  |
 | missing_etf_category | info | PASS | 74 |  |
 | source_gap_rows | info | PASS | 11305 |  |
 | allowed_warn_rows | info | PASS | 75 |  |
