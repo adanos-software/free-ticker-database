@@ -4,9 +4,9 @@
   "merge_status": "pass",
   "stable_status": "fail",
   "complete_status": "fail",
-  "dataset_sha256": "9abb32109ac1a5a1faa2399716d9e23366ad1f1c74b26cdbf91e416d1ceda266",
+  "dataset_sha256": "6686c952aeb551d3e24d3f2fc841801807cd38fb2c359752b6b43f956aa01aa5",
   "source_manifest_sha256": "b7d6982094a0f74f09e405315f28a78adb24a71e59491cc18ba6ced8d9c81fda",
-  "git_commit": "a555372226a935a0320ce16c52b3cbf0ec3fe461",
+  "git_commit": "72b0c304f544416bb9aa3ab8c7e5ccab68acde71",
   "summary": {
     "checks": 20,
     "merge_failures": 0,
@@ -48,15 +48,15 @@
         "error": "",
         "counts": {
           "sources": 147,
-          "source_observations": 200093,
+          "source_observations": 200115,
           "venues": 87,
-          "issuers": 77723,
-          "instruments": 77723,
+          "issuers": 77715,
+          "instruments": 77715,
           "listings": 103470,
-          "identifier_assertions": 169845,
-          "field_assertions": 236423,
-          "provenance_gaps": 308071,
-          "listing_events": 106179,
+          "identifier_assertions": 169835,
+          "field_assertions": 236435,
+          "provenance_gaps": 308064,
+          "listing_events": 106203,
           "coverage_contracts": 136
         }
       }
@@ -101,8 +101,8 @@
       "scope": "merge",
       "status": "pass",
       "details": {
-        "decisions": 7344,
-        "current_conflict_groups": 2197,
+        "decisions": 7334,
+        "current_conflict_groups": 2194,
         "failure_count": 0,
         "sample": []
       }
@@ -131,7 +131,7 @@
       "scope": "stable",
       "status": "fail",
       "details": {
-        "conflict_groups": 2197,
+        "conflict_groups": 2194,
         "sample": [
           "AEE000401019",
           "AN8068571086",
@@ -191,7 +191,7 @@
       "scope": "stable",
       "status": "fail",
       "details": {
-        "proposed_rows": 2033,
+        "proposed_rows": 2032,
         "sample": [
           "ADX::GRMNY",
           "ADX::JPANI",
@@ -523,7 +523,7 @@
       "scope": "stable",
       "status": "fail",
       "details": {
-        "gap_rows": 308071
+        "gap_rows": 308064
       }
     },
     {
@@ -556,7 +556,7 @@
       "scope": "complete",
       "status": "fail",
       "details": {
-        "missing_rows": 928
+        "missing_rows": 927
       }
     },
     {
