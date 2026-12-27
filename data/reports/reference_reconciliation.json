@@ -3,19 +3,19 @@
     "active_official_reference_rows": 172600,
     "source_specific_reference_keys": 172599,
     "classification_counts": {
-      "alternate_listing_line": 5136,
+      "alternate_listing_line": 5137,
       "ambiguous_same_venue_identifier": 200,
       "exact_identity_conflict": 12598,
       "exact_match": 105852,
       "missing_from_database": 38740,
-      "normalization_candidate": 1858,
+      "normalization_candidate": 1857,
       "out_of_scope": 8215
     },
     "coverage_credited_keys": 105852,
     "unclassified_rows": 0,
     "in_scope_missing_rows": 38740,
     "identity_conflict_rows": 12598,
-    "mapping_candidate_rows": 1858
+    "mapping_candidate_rows": 1857
   },
   "rows": [
     {"reconciliation_key":"adx_market_watch::ADX::2POINTZERO","source_key":"adx_market_watch","reference_key":"ADX::2POINTZERO","exchange":"ADX","ticker":"2POINTZERO","asset_types":"Stock","names":"Two Point Zero Group PJSC","isins":"AEM001001019","reference_scopes":"exchange_directory","source_row_count":1,"classification":"exact_match","coverage_credit":"true","matched_listing_keys":"ADX::2POINTZERO","evidence":"Venue, symbol, and instrument identity match exactly."},
@@ -22595,7 +22595,7 @@
     {"reconciliation_key":"deutsche_boerse_frankfurt_all_tradable_equities::FSX::5IX","source_key":"deutsche_boerse_frankfurt_all_tradable_equities","reference_key":"FSX::5IX","exchange":"FSX","ticker":"5IX","asset_types":"Stock","names":"MPC ENERGY SOLUT. EO 0,66","isins":"NL0015268814","reference_scopes":"exchange_directory","source_row_count":1,"classification":"missing_from_database","coverage_credit":"false","matched_listing_keys":"","evidence":"No venue-specific identity-compatible listing was found."},
     {"reconciliation_key":"deutsche_boerse_frankfurt_all_tradable_equities::FSX::5IY","source_key":"deutsche_boerse_frankfurt_all_tradable_equities","reference_key":"FSX::5IY","exchange":"FSX","ticker":"5IY","asset_types":"Stock","names":"AVENSIA AB        SK -,15","isins":"SE0000671745","reference_scopes":"exchange_directory","source_row_count":1,"classification":"missing_from_database","coverage_credit":"false","matched_listing_keys":"","evidence":"No venue-specific identity-compatible listing was found."},
     {"reconciliation_key":"deutsche_boerse_frankfurt_all_tradable_equities::FSX::5J2","source_key":"deutsche_boerse_frankfurt_all_tradable_equities","reference_key":"FSX::5J2","exchange":"FSX","ticker":"5J2","asset_types":"Stock","names":"GABATHER AB (PUBL) SK-,44","isins":"SE0010869552","reference_scopes":"exchange_directory","source_row_count":1,"classification":"missing_from_database","coverage_credit":"false","matched_listing_keys":"","evidence":"No venue-specific identity-compatible listing was found."},
-    {"reconciliation_key":"deutsche_boerse_frankfurt_all_tradable_equities::FSX::5J30","source_key":"deutsche_boerse_frankfurt_all_tradable_equities","reference_key":"FSX::5J30","exchange":"FSX","ticker":"5J30","asset_types":"Stock","names":"SCIBASE HOLDING AB","isins":"SE0029277631","reference_scopes":"exchange_directory","source_row_count":1,"classification":"normalization_candidate","coverage_credit":"false","matched_listing_keys":"FSX::5J3","evidence":"Discovery-only candidate; requires an explicit reviewed one-to-one mapping before coverage credit."},
+    {"reconciliation_key":"deutsche_boerse_frankfurt_all_tradable_equities::FSX::5J30","source_key":"deutsche_boerse_frankfurt_all_tradable_equities","reference_key":"FSX::5J30","exchange":"FSX","ticker":"5J30","asset_types":"Stock","names":"SCIBASE HOLDING AB","isins":"SE0029277631","reference_scopes":"exchange_directory","source_row_count":1,"classification":"alternate_listing_line","coverage_credit":"false","matched_listing_keys":"FSX::5J3","evidence":"Same venue and ISIN identify one compatible alternate line, but a different venue symbol cannot satisfy this reference without an explicit reviewed mapping."},
     {"reconciliation_key":"deutsche_boerse_frankfurt_all_tradable_equities::FSX::5J40","source_key":"deutsche_boerse_frankfurt_all_tradable_equities","reference_key":"FSX::5J40","exchange":"FSX","ticker":"5J40","asset_types":"Stock","names":"SUMMA DEFENCE OYJ       A","isins":"FI4000592282","reference_scopes":"exchange_directory","source_row_count":1,"classification":"exact_match","coverage_credit":"true","matched_listing_keys":"FSX::5J40","evidence":"Venue, symbol, and instrument identity match exactly."},
     {"reconciliation_key":"deutsche_boerse_frankfurt_all_tradable_equities::FSX::5J50","source_key":"deutsche_boerse_frankfurt_all_tradable_equities","reference_key":"FSX::5J50","exchange":"FSX","ticker":"5J50","asset_types":"ETF","names":"ISHSV-ISHS GL.AER.+D. DLA","isins":"IE000U9ODG19","reference_scopes":"exchange_directory","source_row_count":1,"classification":"missing_from_database","coverage_credit":"false","matched_listing_keys":"","evidence":"No venue-specific identity-compatible listing was found."},
     {"reconciliation_key":"deutsche_boerse_frankfurt_all_tradable_equities::FSX::5J6","source_key":"deutsche_boerse_frankfurt_all_tradable_equities","reference_key":"FSX::5J6","exchange":"FSX","ticker":"5J6","asset_types":"Stock","names":"OSSDSIGN AB","isins":"SE0012570448","reference_scopes":"exchange_directory","source_row_count":1,"classification":"exact_match","coverage_credit":"true","matched_listing_keys":"FSX::5J6","evidence":"Venue, symbol, and instrument identity match exactly."},

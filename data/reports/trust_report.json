@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-27T20:19:17Z",
+    "generated_at": "2026-12-27T21:37:19Z",
     "source_files": {
       "listings_csv": "data/listings.csv",
       "instrument_scopes_csv": "data/instrument_scopes.csv",
@@ -26,30 +26,30 @@
   ],
   "universe": {
     "name": "instrument_scope=core",
-    "rows": 65729,
-    "joined_listings": 65729,
-    "scope_rows": 65729
+    "rows": 65728,
+    "joined_listings": 65728,
+    "scope_rows": 65728
   },
   "completeness": {
     "isin": {
-      "n": 65729,
-      "filled": 64766,
+      "n": 65728,
+      "filled": 64765,
       "missing": 963,
       "pct": 98.53,
       "fills_needed_for_99": 306,
       "pass": false
     },
     "country": {
-      "n": 65729,
-      "filled": 65688,
+      "n": 65728,
+      "filled": 65687,
       "missing": 41,
       "pct": 99.94,
       "fills_needed_for_99": 0,
       "pass": true
     },
     "taxonomy": {
-      "n": 65729,
-      "filled": 65176,
+      "n": 65728,
+      "filled": 65175,
       "missing": 553,
       "pct": 99.16,
       "fills_needed_for_99": 0,
@@ -103,7 +103,7 @@
   },
   "entry_quality_status": {
     "pass": 61747,
-    "source_gap": 3899,
+    "source_gap": 3898,
     "warn": 45,
     "notice": 38
   },
@@ -135,8 +135,8 @@
       "name": "core_isin_coverage_99",
       "status": "fail",
       "details": {
-        "n": 65729,
-        "filled": 64766,
+        "n": 65728,
+        "filled": 64765,
         "missing": 963,
         "pct": 98.53,
         "fills_needed_for_99": 306,
@@ -147,8 +147,8 @@
       "name": "core_taxonomy_coverage_99",
       "status": "pass",
       "details": {
-        "n": 65729,
-        "filled": 65176,
+        "n": 65728,
+        "filled": 65175,
         "missing": 553,
         "pct": 99.16,
         "fills_needed_for_99": 0,
@@ -159,8 +159,8 @@
       "name": "core_country_coverage_99",
       "status": "pass",
       "details": {
-        "n": 65729,
-        "filled": 65688,
+        "n": 65728,
+        "filled": 65687,
         "missing": 41,
         "pct": 99.94,
         "fills_needed_for_99": 0,
