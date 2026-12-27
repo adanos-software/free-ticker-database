@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T12:41:13Z",
+  "generated_at": "2026-12-27T13:12:34Z",
   "summary": {
     "venues": 88,
     "venue_status_counts": {
@@ -8,14 +8,14 @@
       "official_partial": 33
     },
     "audit_outcome_counts": {
-      "denominator_missing": 15,
-      "maintain": 21,
+      "denominator_missing": 13,
+      "maintain": 27,
       "official_source_required": 5,
-      "refresh_required": 14,
-      "refresh_unavailable": 33
+      "refresh_required": 8,
+      "refresh_unavailable": 35
     },
-    "unavailable_venues": 33,
-    "nonfresh_venues": 60,
+    "unavailable_venues": 35,
+    "nonfresh_venues": 54,
     "denominator_missing_venues": 38,
     "promotion_ready_venues": 0
   },
@@ -697,9 +697,9 @@
       "official_active_etf_rows": 2,
       "missing_product_classes": "",
       "official_source_keys": "nasdaq_nordic_helsinki_etfs|nasdaq_nordic_helsinki_shares",
-      "unavailable_source_keys": "",
+      "unavailable_source_keys": "nasdaq_nordic_helsinki_etfs|nasdaq_nordic_helsinki_shares",
       "nonfresh_source_keys": "nasdaq_nordic_helsinki_etfs|nasdaq_nordic_helsinki_shares",
-      "source_blocker_classes": "stale_artifact",
+      "source_blocker_classes": "empty_refresh",
       "official_denominator": 0,
       "official_matches": 0,
       "official_collisions": 0,
@@ -707,8 +707,8 @@
       "official_recall_pct": null,
       "collision_adjusted_recall_pct": null,
       "denominator_status": "denominator_missing",
-      "audit_outcome": "denominator_missing",
-      "promotion_readiness": "blocked_nonfresh_source"
+      "audit_outcome": "refresh_unavailable",
+      "promotion_readiness": "blocked_source_unavailable"
     },
     {
       "exchange": "HKEX",
@@ -789,9 +789,9 @@
       "official_active_etf_rows": 0,
       "missing_product_classes": "",
       "official_source_keys": "nasdaq_nordic_iceland_shares",
-      "unavailable_source_keys": "",
+      "unavailable_source_keys": "nasdaq_nordic_iceland_shares",
       "nonfresh_source_keys": "nasdaq_nordic_iceland_shares",
-      "source_blocker_classes": "stale_artifact",
+      "source_blocker_classes": "empty_refresh",
       "official_denominator": 0,
       "official_matches": 0,
       "official_collisions": 0,
@@ -799,8 +799,8 @@
       "official_recall_pct": null,
       "collision_adjusted_recall_pct": null,
       "denominator_status": "denominator_missing",
-      "audit_outcome": "denominator_missing",
-      "promotion_readiness": "blocked_nonfresh_source"
+      "audit_outcome": "refresh_unavailable",
+      "promotion_readiness": "blocked_source_unavailable"
     },
     {
       "exchange": "IDX",
@@ -813,8 +813,8 @@
       "missing_product_classes": "",
       "official_source_keys": "idx_company_profiles|idx_listed_companies",
       "unavailable_source_keys": "",
-      "nonfresh_source_keys": "idx_company_profiles",
-      "source_blocker_classes": "stale_artifact",
+      "nonfresh_source_keys": "",
+      "source_blocker_classes": "",
       "official_denominator": 944,
       "official_matches": 743,
       "official_collisions": 183,
@@ -822,7 +822,7 @@
       "official_recall_pct": 78.71,
       "collision_adjusted_recall_pct": 97.63,
       "denominator_status": "available",
-      "audit_outcome": "refresh_required",
+      "audit_outcome": "maintain",
       "promotion_readiness": "not_applicable"
     },
     {
@@ -905,8 +905,8 @@
       "missing_product_classes": "",
       "official_source_keys": "krx_etf_finder|krx_listed_companies",
       "unavailable_source_keys": "krx_listed_companies",
-      "nonfresh_source_keys": "krx_etf_finder|krx_listed_companies",
-      "source_blocker_classes": "empty_refresh|stale_artifact",
+      "nonfresh_source_keys": "krx_listed_companies",
+      "source_blocker_classes": "empty_refresh",
       "official_denominator": 2144,
       "official_matches": 2086,
       "official_collisions": 13,
@@ -997,8 +997,8 @@
       "missing_product_classes": "",
       "official_source_keys": "muscat_securities_companies",
       "unavailable_source_keys": "",
-      "nonfresh_source_keys": "muscat_securities_companies",
-      "source_blocker_classes": "stale_artifact",
+      "nonfresh_source_keys": "",
+      "source_blocker_classes": "",
       "official_denominator": 108,
       "official_matches": 93,
       "official_collisions": 13,
@@ -1006,7 +1006,7 @@
       "official_recall_pct": 86.11,
       "collision_adjusted_recall_pct": 97.89,
       "denominator_status": "available",
-      "audit_outcome": "refresh_required",
+      "audit_outcome": "maintain",
       "promotion_readiness": "not_applicable"
     },
     {
@@ -1319,8 +1319,8 @@
       "missing_product_classes": "",
       "official_source_keys": "pse_listed_company_directory",
       "unavailable_source_keys": "",
-      "nonfresh_source_keys": "pse_listed_company_directory",
-      "source_blocker_classes": "stale_artifact",
+      "nonfresh_source_keys": "",
+      "source_blocker_classes": "",
       "official_denominator": 384,
       "official_matches": 169,
       "official_collisions": 121,
@@ -1328,7 +1328,7 @@
       "official_recall_pct": 44.01,
       "collision_adjusted_recall_pct": 64.26,
       "denominator_status": "available",
-      "audit_outcome": "refresh_required",
+      "audit_outcome": "maintain",
       "promotion_readiness": "not_applicable"
     },
     {
@@ -1388,8 +1388,8 @@
       "missing_product_classes": "",
       "official_source_keys": "qse_market_watch",
       "unavailable_source_keys": "",
-      "nonfresh_source_keys": "qse_market_watch",
-      "source_blocker_classes": "stale_artifact",
+      "nonfresh_source_keys": "",
+      "source_blocker_classes": "",
       "official_denominator": 57,
       "official_matches": 55,
       "official_collisions": 2,
@@ -1397,7 +1397,7 @@
       "official_recall_pct": 96.49,
       "collision_adjusted_recall_pct": 100.0,
       "denominator_status": "available",
-      "audit_outcome": "refresh_required",
+      "audit_outcome": "maintain",
       "promotion_readiness": "not_applicable"
     },
     {
@@ -1480,8 +1480,8 @@
       "missing_product_classes": "",
       "official_source_keys": "sgx_securities_prices",
       "unavailable_source_keys": "",
-      "nonfresh_source_keys": "sgx_securities_prices",
-      "source_blocker_classes": "stale_artifact",
+      "nonfresh_source_keys": "",
+      "source_blocker_classes": "",
       "official_denominator": 772,
       "official_matches": 691,
       "official_collisions": 81,
@@ -1489,7 +1489,7 @@
       "official_recall_pct": 89.51,
       "collision_adjusted_recall_pct": 100.0,
       "denominator_status": "available",
-      "audit_outcome": "refresh_required",
+      "audit_outcome": "maintain",
       "promotion_readiness": "not_applicable"
     },
     {
@@ -1571,7 +1571,7 @@
       "official_active_etf_rows": 42,
       "missing_product_classes": "",
       "official_source_keys": "nasdaq_nordic_stockholm_etfs|nasdaq_nordic_stockholm_shares|nasdaq_nordic_stockholm_trackers|ngm_companies_page|ngm_market_data_equities|spotlight_companies_directory",
-      "unavailable_source_keys": "ngm_market_data_equities",
+      "unavailable_source_keys": "nasdaq_nordic_stockholm_etfs|nasdaq_nordic_stockholm_shares|ngm_market_data_equities",
       "nonfresh_source_keys": "nasdaq_nordic_stockholm_etfs|nasdaq_nordic_stockholm_shares|nasdaq_nordic_stockholm_trackers|ngm_companies_page|ngm_market_data_equities|spotlight_companies_directory",
       "source_blocker_classes": "empty_refresh|stale_artifact",
       "official_denominator": 0,
@@ -1618,8 +1618,8 @@
       "missing_product_classes": "",
       "official_source_keys": "tadawul_main_market_watch",
       "unavailable_source_keys": "",
-      "nonfresh_source_keys": "tadawul_main_market_watch",
-      "source_blocker_classes": "stale_artifact",
+      "nonfresh_source_keys": "",
+      "source_blocker_classes": "",
       "official_denominator": 414,
       "official_matches": 203,
       "official_collisions": 211,
@@ -1627,7 +1627,7 @@
       "official_recall_pct": 49.03,
       "collision_adjusted_recall_pct": 100.0,
       "denominator_status": "available",
-      "audit_outcome": "refresh_required",
+      "audit_outcome": "maintain",
       "promotion_readiness": "not_applicable"
     },
     {
