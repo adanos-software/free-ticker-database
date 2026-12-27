@@ -1,9 +1,9 @@
 # Masterfile Vanished Delisting Review
-- Generated at: `2026-12-26T12:53:56Z`
+- Generated at: `2026-12-27T13:03:53Z`
 - Policy: `feed_delisting_classifier_not_direct_deletion`
-- Vanished reference rows: `1327`
-- Rotation vanished rows: `7`
-- Backlog rows: `1320`
+- Vanished reference rows: `1323`
+- Rotation vanished rows: `0`
+- Backlog rows: `1323`
 - Still in database: `1323`
 - Applied drops: `0`
 
@@ -12,7 +12,6 @@
 | Action | Rows |
 |---|---:|
 | manual_rename_vs_delisting_required | 1323 |
-| not_in_database | 4 |
 
 ## Rows still in the database
 
@@ -66,8 +65,8 @@
 | BATS | XVNV | nasdaq_trading_system_adds_deletes | manual_rename_vs_delisting_required | backlog |
 | BATS | XVTS | nasdaq_trading_system_adds_deletes | manual_rename_vs_delisting_required | backlog |
 | BIST | BEYAZ | bist_kap_mkk_listed_securities | manual_rename_vs_delisting_required | backlog |
-| BIST | VAKBN | bist_kap_mkk_listed_securities | manual_rename_vs_delisting_required | rotation |
-| BIST | VANGD | bist_kap_mkk_listed_securities | manual_rename_vs_delisting_required | rotation |
+| BIST | VAKBN | bist_kap_mkk_listed_securities | manual_rename_vs_delisting_required | backlog |
+| BIST | VANGD | bist_kap_mkk_listed_securities | manual_rename_vs_delisting_required | backlog |
 | BK | DALQANRE | boursa_kuwait_stocks | manual_rename_vs_delisting_required | backlog |
 | BK | EQUIPMENT | boursa_kuwait_stocks | manual_rename_vs_delisting_required | backlog |
 | BK | KPPC | boursa_kuwait_stocks | manual_rename_vs_delisting_required | backlog |
@@ -328,7 +327,7 @@
 | Euronext | ALLUX | euronext_equities | manual_rename_vs_delisting_required | backlog |
 | Euronext | ALNMR | euronext_equities | manual_rename_vs_delisting_required | backlog |
 | Euronext | ALQGC | euronext_equities | manual_rename_vs_delisting_required | backlog |
-| Euronext | ALVDM | euronext_equities | manual_rename_vs_delisting_required | rotation |
+| Euronext | ALVDM | euronext_equities | manual_rename_vs_delisting_required | backlog |
 | Euronext | ALVER | euronext_equities | manual_rename_vs_delisting_required | backlog |
 | Euronext | B26A | euronext_etfs | manual_rename_vs_delisting_required | backlog |
 | Euronext | BTPS | euronext_etfs | manual_rename_vs_delisting_required | backlog |
@@ -1345,6 +1344,6 @@
 ## Notes
 
 - Vanished official-reference rows are classified; listings are not dropped from this report.
-- Rotation vanished rows: 7; still-in-database backlog carried: 1320.
-- Still in database: 1323; not in database: 4.
+- Rotation vanished rows: 0; still-in-database backlog carried: 1323.
+- Still in database: 1323; not in database: 0.
 - Applied drops from this classifier: 0.
