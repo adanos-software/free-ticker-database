@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-27T11:03:08Z",
+  "generated_at": "2026-12-27T11:48:25Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
-  "conflict_count": 2192,
-  "decision_rows": 7330,
+  "conflict_count": 2191,
+  "decision_rows": 7325,
   "action_counts": {
     "kept_listing_keyed_identifier": 1339,
     "proposed_clear_conflicting_identifier": 1075,
-    "quarantined_unresolved_identifier": 4916
+    "quarantined_unresolved_identifier": 4911
   },
   "cleared_rows": 0,
   "proposed_clear_rows": 1075,
-  "quarantined_rows": 4916,
+  "quarantined_rows": 4911,
   "retained_rows": 1339,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
@@ -89726,71 +89726,6 @@
       "reason": "One coherent identity family has decisive listing-keyed evidence.",
       "evidence_status": "official_exact_listing_match",
       "retained_isin": "US82982T1060"
-    },
-    {
-      "conflict_id": "dfb4c0f3187d582b250a",
-      "isin": "US83088M1027",
-      "listing_key": "FSX::AWM",
-      "ticker": "AWM",
-      "exchange": "FSX",
-      "name": "Skyworks Solutions Inc",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "US83088M1027"
-    },
-    {
-      "conflict_id": "dfb4c0f3187d582b250a",
-      "isin": "US83088M1027",
-      "listing_key": "LSE::0L77",
-      "ticker": "0L77",
-      "exchange": "LSE",
-      "name": "Skyworks Solutions Inc.",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "US83088M1027"
-    },
-    {
-      "conflict_id": "dfb4c0f3187d582b250a",
-      "isin": "US83088M1027",
-      "listing_key": "NASDAQ::SWKS",
-      "ticker": "SWKS",
-      "exchange": "NASDAQ",
-      "name": "Skyworks Solutions Inc",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "US83088M1027"
-    },
-    {
-      "conflict_id": "dfb4c0f3187d582b250a",
-      "isin": "US83088M1027",
-      "listing_key": "XETRA::AWM",
-      "ticker": "AWM",
-      "exchange": "XETRA",
-      "name": "SKYWORKS SOL.      DL-,25",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "US83088M1027"
-    },
-    {
-      "conflict_id": "dfb4c0f3187d582b250a",
-      "isin": "US83088M1027",
-      "listing_key": "XSTU::AWM",
-      "ticker": "AWM",
-      "exchange": "XSTU",
-      "name": "Skyworks Solutions Inc",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "US83088M1027"
     },
     {
       "conflict_id": "ae0f1afd1bfdd43b88cd",
