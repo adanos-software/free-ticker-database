@@ -12,7 +12,7 @@
     "removed_rows": 0,
     "evidenced_removed_rows": 0,
     "unevidenced_removed_rows": 0,
-    "critical_field_changes": 0,
+    "critical_field_changes": 15,
     "unevidenced_critical_field_changes": 0,
     "before_duplicate_listing_keys": 0,
     "after_duplicate_listing_keys": 0,
@@ -23,7 +23,98 @@
   "unevidenced_removed_listing_keys": [],
   "evidenced_removed_listing_keys": [],
   "unevidenced_critical_field_changes": [],
-  "critical_field_changes": [],
+  "critical_field_changes": [
+    {
+      "listing_key": "FSX::10D",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Financials"
+    },
+    {
+      "listing_key": "FSX::DYC",
+      "field_name": "country",
+      "old_value": "Germany",
+      "new_value": "Estonia"
+    },
+    {
+      "listing_key": "FSX::DYC",
+      "field_name": "country_code",
+      "old_value": "DE",
+      "new_value": "EE"
+    },
+    {
+      "listing_key": "FSX::HQE1",
+      "field_name": "isin",
+      "old_value": "US23283X2062",
+      "new_value": "US23283X3052"
+    },
+    {
+      "listing_key": "LSE::09II",
+      "field_name": "name",
+      "old_value": "DR ING HC F PORSCHE AG DR. ING. H.C. F. PORSCHE AG INHABER-VOR",
+      "new_value": "Dr. Ing. h.c. F. Porsche AG"
+    },
+    {
+      "listing_key": "LSE::FWT",
+      "field_name": "name",
+      "old_value": "Foresight Solar & Techn VCT PLC Foresight Williams Tech Shares",
+      "new_value": "Foresight Technology VCT PLC"
+    },
+    {
+      "listing_key": "NASDAQ::CTSO",
+      "field_name": "isin",
+      "old_value": "US23283X2062",
+      "new_value": "US23283X3052"
+    },
+    {
+      "listing_key": "NASDAQ::ENSC",
+      "field_name": "isin",
+      "old_value": "US2936021086",
+      "new_value": "US2936025046"
+    },
+    {
+      "listing_key": "NASDAQ::PLRX",
+      "field_name": "name",
+      "old_value": "Pliant Therapeutics Inc",
+      "new_value": "Pliant Therapeutics Inc"
+    },
+    {
+      "listing_key": "OTC::MRRDF",
+      "field_name": "name",
+      "old_value": "Meridian Mining UK Societas",
+      "new_value": "Meridian Mining PLC"
+    },
+    {
+      "listing_key": "OTC::MRRDF",
+      "field_name": "isin",
+      "old_value": "GB00BR3SVZ18",
+      "new_value": "GB00BVPND783"
+    },
+    {
+      "listing_key": "XETRA::CUCA",
+      "field_name": "name",
+      "old_value": "AVIS BUDGET GROUP  DL-,01",
+      "new_value": "Avis Budget Group Inc"
+    },
+    {
+      "listing_key": "XSTU::10D",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Financials"
+    },
+    {
+      "listing_key": "XSTU::CUCA",
+      "field_name": "name",
+      "old_value": "AVIS BUDGET GROUP (CUCA.SG)",
+      "new_value": "Avis Budget Group Inc"
+    },
+    {
+      "listing_key": "XSTU::HQE1",
+      "field_name": "isin",
+      "old_value": "US23283X2062",
+      "new_value": "US23283X3052"
+    }
+  ],
   "generated_official_change_evidence": [],
   "generated_reviewed_transition_evidence": [],
   "venue_findings": [
