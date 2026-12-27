@@ -12,7 +12,7 @@
     "removed_rows": 0,
     "evidenced_removed_rows": 0,
     "unevidenced_removed_rows": 0,
-    "critical_field_changes": 15,
+    "critical_field_changes": 20,
     "unevidenced_critical_field_changes": 0,
     "before_duplicate_listing_keys": 0,
     "after_duplicate_listing_keys": 0,
@@ -25,94 +25,124 @@
   "unevidenced_critical_field_changes": [],
   "critical_field_changes": [
     {
-      "listing_key": "FSX::10D",
+      "listing_key": "BSE_IN::CUPID",
+      "field_name": "stock_sector",
+      "old_value": "Health Care",
+      "new_value": "Consumer Staples"
+    },
+    {
+      "listing_key": "BSE_IN::ISFT",
+      "field_name": "stock_sector",
+      "old_value": "Information Technology",
+      "new_value": "Consumer Discretionary"
+    },
+    {
+      "listing_key": "FSX::2F0",
+      "field_name": "name",
+      "old_value": "AB Fagerhult",
+      "new_value": "Fagerhult Group AB"
+    },
+    {
+      "listing_key": "LSE::0MVY",
+      "field_name": "stock_sector",
+      "old_value": "Energy",
+      "new_value": "Industrials"
+    },
+    {
+      "listing_key": "LSE::0RQH",
+      "field_name": "name",
+      "old_value": "Fagerhult AB",
+      "new_value": "Fagerhult Group AB"
+    },
+    {
+      "listing_key": "LSE::0RQH",
+      "field_name": "stock_sector",
+      "old_value": "Consumer Discretionary",
+      "new_value": "Industrials"
+    },
+    {
+      "listing_key": "NASDAQ::UROY",
+      "field_name": "name",
+      "old_value": "Uranium Royalty Corp",
+      "new_value": "Uranium Royalty Corp"
+    },
+    {
+      "listing_key": "NSE_IN::CUPID",
+      "field_name": "stock_sector",
+      "old_value": "Health Care",
+      "new_value": "Consumer Staples"
+    },
+    {
+      "listing_key": "NSE_IN::ISFT",
+      "field_name": "stock_sector",
+      "old_value": "Information Technology",
+      "new_value": "Consumer Discretionary"
+    },
+    {
+      "listing_key": "NSE_IN::RAMBHAJO",
       "field_name": "stock_sector",
       "old_value": "",
-      "new_value": "Financials"
+      "new_value": "Consumer Discretionary"
     },
     {
-      "listing_key": "FSX::DYC",
-      "field_name": "country",
-      "old_value": "Germany",
-      "new_value": "Estonia"
-    },
-    {
-      "listing_key": "FSX::DYC",
-      "field_name": "country_code",
-      "old_value": "DE",
-      "new_value": "EE"
-    },
-    {
-      "listing_key": "FSX::HQE1",
-      "field_name": "isin",
-      "old_value": "US23283X2062",
-      "new_value": "US23283X3052"
-    },
-    {
-      "listing_key": "LSE::09II",
-      "field_name": "name",
-      "old_value": "DR ING HC F PORSCHE AG DR. ING. H.C. F. PORSCHE AG INHABER-VOR",
-      "new_value": "Dr. Ing. h.c. F. Porsche AG"
-    },
-    {
-      "listing_key": "LSE::FWT",
-      "field_name": "name",
-      "old_value": "Foresight Solar & Techn VCT PLC Foresight Williams Tech Shares",
-      "new_value": "Foresight Technology VCT PLC"
-    },
-    {
-      "listing_key": "NASDAQ::CTSO",
-      "field_name": "isin",
-      "old_value": "US23283X2062",
-      "new_value": "US23283X3052"
-    },
-    {
-      "listing_key": "NASDAQ::ENSC",
-      "field_name": "isin",
-      "old_value": "US2936021086",
-      "new_value": "US2936025046"
-    },
-    {
-      "listing_key": "NASDAQ::PLRX",
-      "field_name": "name",
-      "old_value": "Pliant Therapeutics Inc",
-      "new_value": "Pliant Therapeutics Inc"
-    },
-    {
-      "listing_key": "OTC::MRRDF",
-      "field_name": "name",
-      "old_value": "Meridian Mining UK Societas",
-      "new_value": "Meridian Mining PLC"
-    },
-    {
-      "listing_key": "OTC::MRRDF",
-      "field_name": "isin",
-      "old_value": "GB00BR3SVZ18",
-      "new_value": "GB00BVPND783"
-    },
-    {
-      "listing_key": "XETRA::CUCA",
-      "field_name": "name",
-      "old_value": "AVIS BUDGET GROUP  DL-,01",
-      "new_value": "Avis Budget Group Inc"
-    },
-    {
-      "listing_key": "XSTU::10D",
+      "listing_key": "OTC::BTDPF",
       "field_name": "stock_sector",
-      "old_value": "",
-      "new_value": "Financials"
+      "old_value": "Industrials",
+      "new_value": "Consumer Discretionary"
     },
     {
-      "listing_key": "XSTU::CUCA",
+      "listing_key": "OTC::SSMFF",
+      "field_name": "stock_sector",
+      "old_value": "Energy",
+      "new_value": "Industrials"
+    },
+    {
+      "listing_key": "SSE::600310",
       "field_name": "name",
-      "old_value": "AVIS BUDGET GROUP (CUCA.SG)",
-      "new_value": "Avis Budget Group Inc"
+      "old_value": "Guangxi Guidong Eletric Power Co Ltd",
+      "new_value": "Guangxi Energy Co Ltd"
     },
     {
-      "listing_key": "XSTU::HQE1",
-      "field_name": "isin",
-      "old_value": "US23283X2062",
-      "new_value": "US23283X3052"
+      "listing_key": "SSE::601717",
+      "field_name": "name",
+      "old_value": "Zhengzhou Coal Mining Machinery Group Co Ltd",
+      "new_value": "ZCZL Industrial Technology Group Company Limited"
+    },
+    {
+      "listing_key": "SSE::601717",
+      "field_name": "stock_sector",
+      "old_value": "Consumer Discretionary",
+      "new_value": "Industrials"
+    },
+    {
+      "listing_key": "SSE::603008",
+      "field_name": "name",
+      "old_value": "Xilinmen Furniture Co Ltd",
+      "new_value": "Sleemon Healthy Sleep Technology Co Ltd"
+    },
+    {
+      "listing_key": "SSE::603031",
+      "field_name": "name",
+      "old_value": "Anhui Andeli Department Store Co Ltd",
+      "new_value": "Anhui Anfu Battery Technology Co Ltd"
+    },
+    {
+      "listing_key": "STO::FAG",
+      "field_name": "name",
+      "old_value": "Fagerhult AB",
+      "new_value": "Fagerhult Group AB"
+    },
+    {
+      "listing_key": "SZSE::002170",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
+      "new_value": "Materials"
+    },
+    {
+      "listing_key": "SZSE::301188",
+      "field_name": "name",
+      "old_value": "Shandong Linuo Technical Glass Co.Ltd.",
+      "new_value": "Shandong Linuo Pharmaceutical Packaging Co.Ltd."
     }
   ],
   "generated_official_change_evidence": [],
