@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-27T21:37:19Z",
+    "generated_at": "2026-12-27T23:10:35Z",
     "source_files": {
       "listings_csv": "data/listings.csv",
       "instrument_scopes_csv": "data/instrument_scopes.csv",
@@ -26,31 +26,31 @@
   ],
   "universe": {
     "name": "instrument_scope=core",
-    "rows": 65728,
-    "joined_listings": 65728,
-    "scope_rows": 65728
+    "rows": 65727,
+    "joined_listings": 65727,
+    "scope_rows": 65727
   },
   "completeness": {
     "isin": {
-      "n": 65728,
+      "n": 65727,
       "filled": 64765,
-      "missing": 963,
-      "pct": 98.53,
-      "fills_needed_for_99": 306,
+      "missing": 962,
+      "pct": 98.54,
+      "fills_needed_for_99": 305,
       "pass": false
     },
     "country": {
-      "n": 65728,
-      "filled": 65687,
+      "n": 65727,
+      "filled": 65686,
       "missing": 41,
       "pct": 99.94,
       "fills_needed_for_99": 0,
       "pass": true
     },
     "taxonomy": {
-      "n": 65728,
-      "filled": 65175,
-      "missing": 553,
+      "n": 65727,
+      "filled": 65176,
+      "missing": 551,
       "pct": 99.16,
       "fills_needed_for_99": 0,
       "pass": true
@@ -58,7 +58,7 @@
     "missing_isin_by_exchange": {
       "BATS": 335,
       "NYSE ARCA": 142,
-      "NASDAQ": 121,
+      "NASDAQ": 120,
       "ASX": 98,
       "TSX": 82,
       "TSXV": 47,
@@ -72,8 +72,8 @@
     "missing_sector_by_exchange": {
       "FSX": 180,
       "HKEX": 61,
-      "NSE_IN": 40,
-      "NASDAQ": 31,
+      "NSE_IN": 39,
+      "NASDAQ": 30,
       "CSE_LK": 20,
       "BSE_IN": 16,
       "BVB": 15,
@@ -94,7 +94,7 @@
     }
   },
   "identity": {
-    "official_isin_mismatch": 25,
+    "official_isin_mismatch": 26,
     "official_name_mismatch": 16,
     "open_collision_groups": 25,
     "quarantine_unresolved": 1344,
@@ -103,8 +103,8 @@
   },
   "entry_quality_status": {
     "pass": 61747,
-    "source_gap": 3898,
-    "warn": 45,
+    "source_gap": 3896,
+    "warn": 46,
     "notice": 38
   },
   "checks": [
@@ -112,9 +112,9 @@
       "name": "core_identity_known_bugs_zero",
       "status": "fail",
       "details": {
-        "official_isin_mismatch": 25,
+        "official_isin_mismatch": 26,
         "official_isin_mismatch_unexpected": 0,
-        "official_isin_mismatch_reviewed_holds": 25,
+        "official_isin_mismatch_reviewed_holds": 26,
         "open_collision_groups": 25,
         "sample_mismatch": [],
         "sample_collision_isins": [
@@ -135,11 +135,11 @@
       "name": "core_isin_coverage_99",
       "status": "fail",
       "details": {
-        "n": 65728,
+        "n": 65727,
         "filled": 64765,
-        "missing": 963,
-        "pct": 98.53,
-        "fills_needed_for_99": 306,
+        "missing": 962,
+        "pct": 98.54,
+        "fills_needed_for_99": 305,
         "pass": false
       }
     },
@@ -147,9 +147,9 @@
       "name": "core_taxonomy_coverage_99",
       "status": "pass",
       "details": {
-        "n": 65728,
-        "filled": 65175,
-        "missing": 553,
+        "n": 65727,
+        "filled": 65176,
+        "missing": 551,
         "pct": 99.16,
         "fills_needed_for_99": 0,
         "pass": true
@@ -159,8 +159,8 @@
       "name": "core_country_coverage_99",
       "status": "pass",
       "details": {
-        "n": 65728,
-        "filled": 65687,
+        "n": 65727,
+        "filled": 65686,
         "missing": 41,
         "pct": 99.94,
         "fills_needed_for_99": 0,

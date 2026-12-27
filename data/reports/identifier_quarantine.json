@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-27T21:31:24Z",
+  "generated_at": "2026-12-27T23:09:50Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
   "conflict_count": 2191,
-  "decision_rows": 7325,
+  "decision_rows": 7326,
   "action_counts": {
     "kept_listing_keyed_identifier": 1339,
     "proposed_clear_conflicting_identifier": 1075,
-    "quarantined_unresolved_identifier": 4911
+    "quarantined_unresolved_identifier": 4912
   },
   "cleared_rows": 0,
   "proposed_clear_rows": 1075,
-  "quarantined_rows": 4911,
+  "quarantined_rows": 4912,
   "retained_rows": 1339,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
@@ -16140,7 +16140,7 @@
       "listing_key": "LSE::0Q2N",
       "ticker": "0Q2N",
       "exchange": "LSE",
-      "name": "K&S AG",
+      "name": "K+S AG",
       "asset_type": "Stock",
       "action": "quarantined_unresolved_identifier",
       "reason": "The listing identity is unresolved; the existing assertion is quarantined without mutation.",
@@ -16153,7 +16153,7 @@
       "listing_key": "OTC::KPLUF",
       "ticker": "KPLUF",
       "exchange": "OTC",
-      "name": "K&S AG",
+      "name": "K+S AG",
       "asset_type": "Stock",
       "action": "quarantined_unresolved_identifier",
       "reason": "The listing identity is unresolved; the existing assertion is quarantined without mutation.",
@@ -23025,7 +23025,7 @@
       "retained_isin": "FR0014003TT8"
     },
     {
-      "conflict_id": "e55ea8376b556accd4c9",
+      "conflict_id": "a4d96021989ba925b3c9",
       "isin": "FR0014004L86",
       "listing_key": "Euronext::AM",
       "ticker": "AM",
@@ -23038,7 +23038,7 @@
       "retained_isin": "FR0014004L86"
     },
     {
-      "conflict_id": "e55ea8376b556accd4c9",
+      "conflict_id": "a4d96021989ba925b3c9",
       "isin": "FR0014004L86",
       "listing_key": "LSE::0IAX",
       "ticker": "0IAX",
@@ -23051,7 +23051,20 @@
       "retained_isin": "FR0014004L86"
     },
     {
-      "conflict_id": "e55ea8376b556accd4c9",
+      "conflict_id": "a4d96021989ba925b3c9",
+      "isin": "FR0014004L86",
+      "listing_key": "OTC::DUAVF",
+      "ticker": "DUAVF",
+      "exchange": "OTC",
+      "name": "Dassault Aviation SA",
+      "asset_type": "Stock",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "FR0014004L86"
+    },
+    {
+      "conflict_id": "a4d96021989ba925b3c9",
       "isin": "FR0014004L86",
       "listing_key": "XETRA::DAU0",
       "ticker": "DAU0",
