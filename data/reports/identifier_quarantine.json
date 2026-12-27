@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-27T07:06:33Z",
+  "generated_at": "2026-12-27T08:02:23Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
   "conflict_count": 2192,
-  "decision_rows": 7329,
+  "decision_rows": 7330,
   "action_counts": {
     "kept_listing_keyed_identifier": 1339,
     "proposed_clear_conflicting_identifier": 1075,
-    "quarantined_unresolved_identifier": 4915
+    "quarantined_unresolved_identifier": 4916
   },
   "cleared_rows": 0,
   "proposed_clear_rows": 1075,
-  "quarantined_rows": 4915,
+  "quarantined_rows": 4916,
   "retained_rows": 1339,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
@@ -25612,7 +25612,7 @@
       "retained_isin": "GB00BPQY8M80"
     },
     {
-      "conflict_id": "857f57429fd786aca2ad",
+      "conflict_id": "e0ba6329de2d3ca172e0",
       "isin": "GB00BSZBP530",
       "listing_key": "LSE::RKT",
       "ticker": "RKT",
@@ -25625,7 +25625,20 @@
       "retained_isin": "GB00BSZBP530"
     },
     {
-      "conflict_id": "857f57429fd786aca2ad",
+      "conflict_id": "e0ba6329de2d3ca172e0",
+      "isin": "GB00BSZBP530",
+      "listing_key": "OTC::RBGPF",
+      "ticker": "RBGPF",
+      "exchange": "OTC",
+      "name": "Reckitt Benckiser Group PLC",
+      "asset_type": "Stock",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "GB00BSZBP530"
+    },
+    {
+      "conflict_id": "e0ba6329de2d3ca172e0",
       "isin": "GB00BSZBP530",
       "listing_key": "XETRA::3RB0",
       "ticker": "3RB0",
