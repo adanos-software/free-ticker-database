@@ -1,9 +1,9 @@
 {
   "summary": {
-    "generated_at": "2026-12-26T23:16:29Z",
-    "rows": 8317,
+    "generated_at": "2026-12-27T00:49:20Z",
+    "rows": 8316,
     "outcome_totals": {
-      "accepted_source_gap": 5084,
+      "accepted_source_gap": 5083,
       "core_exclusion_candidate": 876,
       "official_fill_required": 2357
     },
@@ -25,7 +25,7 @@
       "official_identifier_source_gap": 1,
       "official_industry_taxonomy_unavailable_gap": 370,
       "official_product_taxonomy_unavailable_gap": 53,
-      "official_reference_symbol_collision_gap": 1350,
+      "official_reference_symbol_collision_gap": 1349,
       "official_reference_unmatched_source_gap": 5426,
       "otc_sector_source_gap": 81,
       "shell_or_cpc_sector_gap": 6
@@ -38,7 +38,7 @@
       "missing_sector_stock:accepted_source_gap": 451,
       "missing_sector_stock:core_exclusion_candidate": 40,
       "missing_sector_stock:official_fill_required": 19,
-      "official_reference_gap:accepted_source_gap": 4439,
+      "official_reference_gap:accepted_source_gap": 4438,
       "official_reference_gap:official_fill_required": 2337
     },
     "policy": {
@@ -22105,23 +22105,6 @@
       "exchange": "FSX",
       "asset_type": "Stock",
       "name": "CHERRY SE O.N.",
-      "gap_class": "official_reference_symbol_collision_gap",
-      "source_of_truth_outcome": "accepted_source_gap",
-      "core_action": "keep_in_current_scope",
-      "fill_action": "leave_blank_until_source_available",
-      "review_needed": "true",
-      "decision_policy": "Keep the row as an explicit, review-gated source gap until the named source becomes available.",
-      "next_action": "Leave metadata blank, preserve the classification, and revisit only when a stronger source is found.",
-      "source_gate": "Do not close the gap from a same-symbol match on another exchange; require exact exchange/symbol/name/identifier evidence."
-    },
-    {
-      "field": "official_reference_gap",
-      "target_field": "official_reference",
-      "listing_key": "FSX::CB5",
-      "ticker": "CB5",
-      "exchange": "FSX",
-      "asset_type": "ETF",
-      "name": "Amundi ETF MSCI Europe Banks UCITS ETF",
       "gap_class": "official_reference_symbol_collision_gap",
       "source_of_truth_outcome": "accepted_source_gap",
       "core_action": "keep_in_current_scope",
@@ -47893,7 +47876,7 @@
       "ticker": "FUPPF",
       "exchange": "OTC",
       "asset_type": "Stock",
-      "name": "Fuchs Petrolub SE",
+      "name": "Fuchs SE",
       "gap_class": "official_reference_unmatched_source_gap",
       "source_of_truth_outcome": "accepted_source_gap",
       "core_action": "keep_in_current_scope",
@@ -84936,7 +84919,7 @@
       "ticker": "FPE4",
       "exchange": "VSE",
       "asset_type": "Stock",
-      "name": "Fuchs Petrolub SE",
+      "name": "Fuchs SE",
       "gap_class": "official_reference_symbol_collision_gap",
       "source_of_truth_outcome": "accepted_source_gap",
       "core_action": "keep_in_current_scope",
