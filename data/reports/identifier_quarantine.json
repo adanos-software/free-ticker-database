@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-27T02:51:26Z",
+  "generated_at": "2026-12-27T03:20:07Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
-  "conflict_count": 2194,
-  "decision_rows": 7335,
+  "conflict_count": 2193,
+  "decision_rows": 7332,
   "action_counts": {
     "kept_listing_keyed_identifier": 1341,
     "proposed_clear_conflicting_identifier": 1076,
-    "quarantined_unresolved_identifier": 4918
+    "quarantined_unresolved_identifier": 4915
   },
   "cleared_rows": 0,
   "proposed_clear_rows": 1076,
-  "quarantined_rows": 4918,
+  "quarantined_rows": 4915,
   "retained_rows": 1341,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
@@ -78325,45 +78325,6 @@
       "reason": "One coherent identity family has decisive listing-keyed evidence.",
       "evidence_status": "official_exact_listing_match",
       "retained_isin": "US40412C1018"
-    },
-    {
-      "conflict_id": "c38940372bcc707f9d43",
-      "isin": "US4046091090",
-      "listing_key": "FSX::AWT",
-      "ticker": "AWT",
-      "exchange": "FSX",
-      "name": "The Hackett Group Inc",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "US4046091090"
-    },
-    {
-      "conflict_id": "c38940372bcc707f9d43",
-      "isin": "US4046091090",
-      "listing_key": "NASDAQ::HCKT",
-      "ticker": "HCKT",
-      "exchange": "NASDAQ",
-      "name": "The Hackett Group Inc",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "US4046091090"
-    },
-    {
-      "conflict_id": "c38940372bcc707f9d43",
-      "isin": "US4046091090",
-      "listing_key": "XSTU::AWT",
-      "ticker": "AWT",
-      "exchange": "XSTU",
-      "name": "HACKETT GROUP (AWT.SG)",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "US4046091090"
     },
     {
       "conflict_id": "696e795e996da2fb9501",
