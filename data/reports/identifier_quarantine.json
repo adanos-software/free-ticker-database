@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-27T01:23:50Z",
+  "generated_at": "2026-12-27T02:08:08Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
   "conflict_count": 2194,
-  "decision_rows": 7334,
+  "decision_rows": 7335,
   "action_counts": {
     "kept_listing_keyed_identifier": 1341,
     "proposed_clear_conflicting_identifier": 1076,
-    "quarantined_unresolved_identifier": 4917
+    "quarantined_unresolved_identifier": 4918
   },
   "cleared_rows": 0,
   "proposed_clear_rows": 1076,
-  "quarantined_rows": 4917,
+  "quarantined_rows": 4918,
   "retained_rows": 1341,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
@@ -15732,7 +15732,7 @@
       "retained_isin": "DE000A40ZVU2"
     },
     {
-      "conflict_id": "81c337d3cdaa19267242",
+      "conflict_id": "7a8571e006a9665a0073",
       "isin": "DE000A41YDG0",
       "listing_key": "LSE::0CHZ",
       "ticker": "0CHZ",
@@ -15745,7 +15745,20 @@
       "retained_isin": "DE000A41YDG0"
     },
     {
-      "conflict_id": "81c337d3cdaa19267242",
+      "conflict_id": "7a8571e006a9665a0073",
+      "isin": "DE000A41YDG0",
+      "listing_key": "OTC::QSCGF",
+      "ticker": "QSCGF",
+      "exchange": "OTC",
+      "name": "q.beyond AG",
+      "asset_type": "Stock",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "DE000A41YDG0"
+    },
+    {
+      "conflict_id": "7a8571e006a9665a0073",
       "isin": "DE000A41YDG0",
       "listing_key": "XETRA::QBY",
       "ticker": "QBY",
@@ -15758,7 +15771,7 @@
       "retained_isin": "DE000A41YDG0"
     },
     {
-      "conflict_id": "81c337d3cdaa19267242",
+      "conflict_id": "7a8571e006a9665a0073",
       "isin": "DE000A41YDG0",
       "listing_key": "XETRA::QBY0",
       "ticker": "QBY0",
@@ -15771,7 +15784,7 @@
       "retained_isin": "DE000A41YDG0"
     },
     {
-      "conflict_id": "81c337d3cdaa19267242",
+      "conflict_id": "7a8571e006a9665a0073",
       "isin": "DE000A41YDG0",
       "listing_key": "XETRA::QSC",
       "ticker": "QSC",

@@ -12,7 +12,7 @@
     "removed_rows": 0,
     "evidenced_removed_rows": 0,
     "unevidenced_removed_rows": 0,
-    "critical_field_changes": 0,
+    "critical_field_changes": 10,
     "unevidenced_critical_field_changes": 0,
     "before_duplicate_listing_keys": 0,
     "after_duplicate_listing_keys": 0,
@@ -23,7 +23,68 @@
   "unevidenced_removed_listing_keys": [],
   "evidenced_removed_listing_keys": [],
   "unevidenced_critical_field_changes": [],
-  "critical_field_changes": [],
+  "critical_field_changes": [
+    {
+      "listing_key": "FSX::AV3",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Materials"
+    },
+    {
+      "listing_key": "LSE::0HJR",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
+      "new_value": "Materials"
+    },
+    {
+      "listing_key": "LSE::0RTC",
+      "field_name": "name",
+      "old_value": "Delivery Hero AG",
+      "new_value": "Delivery Hero SE"
+    },
+    {
+      "listing_key": "LSE::ENRG",
+      "field_name": "stock_sector",
+      "old_value": "Energy",
+      "new_value": "Financials"
+    },
+    {
+      "listing_key": "NASDAQ::ARAI",
+      "field_name": "isin",
+      "old_value": "US04272H2040",
+      "new_value": "US04272H3030"
+    },
+    {
+      "listing_key": "OTC::QSCGF",
+      "field_name": "isin",
+      "old_value": "DE0005137004",
+      "new_value": "DE000A41YDG0"
+    },
+    {
+      "listing_key": "SSE::688280",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
+      "new_value": "Consumer Discretionary"
+    },
+    {
+      "listing_key": "SZSE::301276",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
+      "new_value": "Consumer Discretionary"
+    },
+    {
+      "listing_key": "XETRA::AV3",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Materials"
+    },
+    {
+      "listing_key": "XSTU::AV3",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Materials"
+    }
+  ],
   "generated_official_change_evidence": [],
   "generated_reviewed_transition_evidence": [],
   "venue_findings": [
