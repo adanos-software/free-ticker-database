@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T12:50:37Z",
+  "generated_at": "2026-12-27T13:00:52Z",
   "rows": 172729,
   "exchanges": [
     "ADX",
@@ -710,7 +710,7 @@
       "official": true,
       "mode": "network",
       "rows": 772,
-      "generated_at": "2026-12-23T13:34:24Z"
+      "generated_at": "2026-12-27T13:00:52Z"
     },
     "dfm_listed_securities": {
       "provider": "DFM",
@@ -750,7 +750,7 @@
       "official": true,
       "mode": "network",
       "rows": 414,
-      "generated_at": "2026-12-23T13:34:24Z"
+      "generated_at": "2026-12-27T13:00:52Z"
     },
     "adx_market_watch": {
       "provider": "ADX",
@@ -766,7 +766,7 @@
       "official": true,
       "mode": "network",
       "rows": 57,
-      "generated_at": "2026-12-23T13:34:24Z"
+      "generated_at": "2026-12-27T13:00:52Z"
     },
     "muscat_securities_companies": {
       "provider": "MSX",
@@ -774,7 +774,7 @@
       "official": true,
       "mode": "network",
       "rows": 108,
-      "generated_at": "2026-12-23T13:34:24Z"
+      "generated_at": "2026-12-27T13:00:52Z"
     },
     "rse_listed_companies": {
       "provider": "RSE",
@@ -936,9 +936,10 @@
       "provider": "Nasdaq Nordic",
       "reference_scope": "listed_companies_subset",
       "official": true,
-      "mode": "network",
+      "mode": "unavailable",
       "rows": 738,
-      "generated_at": "2026-11-27T16:31:26Z"
+      "generated_at": "2026-11-27T16:31:26Z",
+      "last_error": "Empty refresh result; preserved 738 existing rows"
     },
     "nasdaq_nordic_stockholm_shares_search": {
       "provider": "Nasdaq Nordic",
@@ -946,15 +947,16 @@
       "official": true,
       "mode": "network",
       "rows": 0,
-      "generated_at": "2026-11-27T16:31:26Z"
+      "generated_at": "2026-12-27T13:00:52Z"
     },
     "nasdaq_nordic_helsinki_shares": {
       "provider": "Nasdaq Nordic",
       "reference_scope": "listed_companies_subset",
       "official": true,
-      "mode": "network",
+      "mode": "unavailable",
       "rows": 198,
-      "generated_at": "2026-11-27T16:31:26Z"
+      "generated_at": "2026-11-27T16:31:26Z",
+      "last_error": "Empty refresh result; preserved 198 existing rows"
     },
     "nasdaq_nordic_helsinki_shares_search": {
       "provider": "Nasdaq Nordic",
@@ -962,15 +964,16 @@
       "official": true,
       "mode": "network",
       "rows": 0,
-      "generated_at": "2026-11-27T16:31:26Z"
+      "generated_at": "2026-12-27T13:00:52Z"
     },
     "nasdaq_nordic_iceland_shares": {
       "provider": "Nasdaq Nordic",
       "reference_scope": "listed_companies_subset",
       "official": true,
-      "mode": "network",
+      "mode": "unavailable",
       "rows": 33,
-      "generated_at": "2026-11-27T16:31:26Z"
+      "generated_at": "2026-11-27T16:31:26Z",
+      "last_error": "Empty refresh result; preserved 33 existing rows"
     },
     "spotlight_companies_directory": {
       "provider": "Spotlight",
@@ -1020,23 +1023,25 @@
       "official": true,
       "mode": "network",
       "rows": 0,
-      "generated_at": "2026-11-27T16:31:26Z"
+      "generated_at": "2026-12-27T13:00:52Z"
     },
     "nasdaq_nordic_stockholm_etfs": {
       "provider": "Nasdaq Nordic",
       "reference_scope": "listed_companies_subset",
       "official": true,
-      "mode": "network",
+      "mode": "unavailable",
       "rows": 36,
-      "generated_at": "2026-11-27T16:31:26Z"
+      "generated_at": "2026-11-27T16:31:26Z",
+      "last_error": "Empty refresh result; preserved 36 existing rows"
     },
     "nasdaq_nordic_helsinki_etfs": {
       "provider": "Nasdaq Nordic",
       "reference_scope": "listed_companies_subset",
       "official": true,
-      "mode": "network",
+      "mode": "unavailable",
       "rows": 2,
-      "generated_at": "2026-11-27T16:31:26Z"
+      "generated_at": "2026-11-27T16:31:26Z",
+      "last_error": "Empty refresh result; preserved 2 existing rows"
     },
     "nasdaq_nordic_copenhagen_etfs": {
       "provider": "Nasdaq Nordic",
@@ -1168,7 +1173,7 @@
       "official": true,
       "mode": "network",
       "rows": 1206,
-      "generated_at": "2026-12-23T13:34:24Z"
+      "generated_at": "2026-12-27T13:00:52Z"
     },
     "psx_listed_companies": {
       "provider": "PSX",
@@ -1202,7 +1207,7 @@
       "official": true,
       "mode": "network",
       "rows": 384,
-      "generated_at": "2026-12-23T13:34:24Z"
+      "generated_at": "2026-12-27T13:00:52Z"
     },
     "pse_cz_shares_directory": {
       "provider": "Prague Stock Exchange",
@@ -1226,7 +1231,7 @@
       "official": true,
       "mode": "network",
       "rows": 944,
-      "generated_at": "2026-12-23T13:34:24Z"
+      "generated_at": "2026-12-27T13:00:52Z"
     },
     "wse_listed_companies": {
       "provider": "GPW",
@@ -1456,19 +1461,19 @@
     "bmv_etf_search": "unavailable",
     "bmv_market_data_securities": "unavailable",
     "bmv_issuer_directory": "unavailable",
-    "nasdaq_nordic_stockholm_shares": "network",
+    "nasdaq_nordic_stockholm_shares": "unavailable",
     "nasdaq_nordic_stockholm_shares_search": "network",
-    "nasdaq_nordic_helsinki_shares": "network",
+    "nasdaq_nordic_helsinki_shares": "unavailable",
     "nasdaq_nordic_helsinki_shares_search": "network",
-    "nasdaq_nordic_iceland_shares": "network",
+    "nasdaq_nordic_iceland_shares": "unavailable",
     "spotlight_companies_directory": "network",
     "spotlight_companies_search": "network",
     "ngm_companies_page": "network",
     "ngm_market_data_equities": "unavailable",
     "nasdaq_nordic_copenhagen_shares": "unavailable",
     "nasdaq_nordic_copenhagen_shares_search": "network",
-    "nasdaq_nordic_stockholm_etfs": "network",
-    "nasdaq_nordic_helsinki_etfs": "network",
+    "nasdaq_nordic_stockholm_etfs": "unavailable",
+    "nasdaq_nordic_helsinki_etfs": "unavailable",
     "nasdaq_nordic_copenhagen_etfs": "unavailable",
     "nasdaq_nordic_copenhagen_etf_search": "network",
     "nasdaq_nordic_stockholm_trackers": "network",
@@ -1638,6 +1643,26 @@
       "error": "Empty refresh result; preserved 144 existing rows"
     },
     {
+      "source_key": "nasdaq_nordic_helsinki_etfs",
+      "error": "Empty refresh result; preserved 2 existing rows"
+    },
+    {
+      "source_key": "nasdaq_nordic_helsinki_shares",
+      "error": "Empty refresh result; preserved 198 existing rows"
+    },
+    {
+      "source_key": "nasdaq_nordic_iceland_shares",
+      "error": "Empty refresh result; preserved 33 existing rows"
+    },
+    {
+      "source_key": "nasdaq_nordic_stockholm_etfs",
+      "error": "Empty refresh result; preserved 36 existing rows"
+    },
+    {
+      "source_key": "nasdaq_nordic_stockholm_shares",
+      "error": "Empty refresh result; preserved 738 existing rows"
+    },
+    {
       "source_key": "ngm_market_data_equities",
       "error": "Empty refresh result; preserved 30 existing rows"
     },
@@ -1703,49 +1728,49 @@
     }
   ],
   "last_refresh": {
-    "generated_at": "2026-12-26T12:50:37Z",
+    "generated_at": "2026-12-27T13:00:52Z",
     "selected_source_keys": [
-      "adx_market_watch",
-      "bahrain_bourse_listed_companies",
-      "bist_kap_mkk_listed_securities",
-      "bme_security_prices_directory",
-      "boursa_kuwait_stocks",
-      "bvb_shares_directory",
-      "cboe_canada_listing_directory",
-      "cse_lk_all_security_code",
-      "cse_lk_company_info_summary",
       "cse_ma_listed_companies",
-      "euronext_equities",
-      "hkex_securities_list",
+      "idx_company_profiles",
       "jpx_listed_issues",
-      "nasdaq_mutual_fund_quotes",
-      "nasdaq_nordic_copenhagen_etf_search",
-      "nasdaq_nordic_copenhagen_etfs",
-      "nasdaq_nordic_copenhagen_shares",
+      "krx_etf_finder",
+      "muscat_securities_companies",
+      "nasdaq_nordic_copenhagen_shares_search",
+      "nasdaq_nordic_helsinki_etfs",
+      "nasdaq_nordic_helsinki_shares",
+      "nasdaq_nordic_helsinki_shares_search",
+      "nasdaq_nordic_iceland_shares",
+      "nasdaq_nordic_stockholm_etfs",
+      "nasdaq_nordic_stockholm_shares",
+      "nasdaq_nordic_stockholm_shares_search",
       "ngx_company_profile_directory",
       "otc_markets_stock_screener",
+      "pse_listed_company_directory",
+      "qse_market_watch",
+      "sgx_securities_prices",
+      "tadawul_main_market_watch",
       "upcom_registered_securities"
     ],
     "source_modes": {
-      "adx_market_watch": "network",
-      "bahrain_bourse_listed_companies": "network",
-      "bist_kap_mkk_listed_securities": "network",
-      "bme_security_prices_directory": "network",
-      "boursa_kuwait_stocks": "network",
-      "bvb_shares_directory": "network",
-      "cboe_canada_listing_directory": "network",
-      "cse_lk_all_security_code": "network",
-      "cse_lk_company_info_summary": "network",
       "cse_ma_listed_companies": "unavailable",
-      "euronext_equities": "network",
-      "hkex_securities_list": "network",
+      "idx_company_profiles": "network",
       "jpx_listed_issues": "unavailable",
-      "nasdaq_mutual_fund_quotes": "unavailable",
-      "nasdaq_nordic_copenhagen_etf_search": "network",
-      "nasdaq_nordic_copenhagen_etfs": "unavailable",
-      "nasdaq_nordic_copenhagen_shares": "unavailable",
+      "krx_etf_finder": "network",
+      "muscat_securities_companies": "network",
+      "nasdaq_nordic_copenhagen_shares_search": "network",
+      "nasdaq_nordic_helsinki_etfs": "unavailable",
+      "nasdaq_nordic_helsinki_shares": "unavailable",
+      "nasdaq_nordic_helsinki_shares_search": "network",
+      "nasdaq_nordic_iceland_shares": "unavailable",
+      "nasdaq_nordic_stockholm_etfs": "unavailable",
+      "nasdaq_nordic_stockholm_shares": "unavailable",
+      "nasdaq_nordic_stockholm_shares_search": "network",
       "ngx_company_profile_directory": "unavailable",
       "otc_markets_stock_screener": "unavailable",
+      "pse_listed_company_directory": "network",
+      "qse_market_watch": "network",
+      "sgx_securities_prices": "network",
+      "tadawul_main_market_watch": "network",
       "upcom_registered_securities": "unavailable"
     }
   }

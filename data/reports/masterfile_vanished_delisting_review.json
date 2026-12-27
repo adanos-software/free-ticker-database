@@ -1,20 +1,19 @@
 {
-  "generated_at": "2026-12-26T12:53:56Z",
+  "generated_at": "2026-12-27T13:03:53Z",
   "policy": "feed_delisting_classifier_not_direct_deletion",
   "rotation_diff_json": "data/reports/masterfile_rotation_diff.json",
-  "vanished_reference_rows": 1327,
-  "rotation_vanished_rows": 7,
-  "backlog_rows": 1320,
+  "vanished_reference_rows": 1323,
+  "rotation_vanished_rows": 0,
+  "backlog_rows": 1323,
   "still_in_database": 1323,
   "classifier_counts": {
-    "manual_rename_vs_delisting_required": 1323,
-    "not_in_database": 4
+    "manual_rename_vs_delisting_required": 1323
   },
   "applied_drops": 0,
   "notes": [
     "Vanished official-reference rows are classified; listings are not dropped from this report.",
-    "Rotation vanished rows: 7; still-in-database backlog carried: 1320.",
-    "Still in database: 1323; not in database: 4.",
+    "Rotation vanished rows: 0; still-in-database backlog carried: 1323.",
+    "Still in database: 1323; not in database: 0.",
     "Applied drops from this classifier: 0."
   ],
   "rows": [
@@ -996,7 +995,7 @@
       "still_in_database": true,
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
-      "origin": "rotation"
+      "origin": "backlog"
     },
     {
       "ticker": "VANGD",
@@ -1016,7 +1015,7 @@
       "still_in_database": true,
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
-      "origin": "rotation"
+      "origin": "backlog"
     },
     {
       "ticker": "DALQANRE",
@@ -1177,86 +1176,6 @@
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
       "origin": "backlog"
-    },
-    {
-      "ticker": "S0127",
-      "exchange": "BME",
-      "name": "ALLOCATION",
-      "isin": "ES0108381031",
-      "classification": "master_absent",
-      "source_key": "bme_security_prices_directory",
-      "source_url": "https://apiweb.bolsasymercados.es/Market/v1/EQ/ListedCompanies",
-      "evidence_source_key": "",
-      "evidence_source_url": "",
-      "evidence_observation_id": "",
-      "evidence_observed_at": "",
-      "official_name": "ALLOCATION",
-      "listing_name": "",
-      "listing_isin": "",
-      "still_in_database": false,
-      "classifier_action": "not_in_database",
-      "would_apply_drop": false,
-      "origin": "rotation"
-    },
-    {
-      "ticker": "S3189",
-      "exchange": "BME",
-      "name": "ALPHA PROTECCION",
-      "isin": "ES0155278031",
-      "classification": "master_absent",
-      "source_key": "bme_security_prices_directory",
-      "source_url": "https://apiweb.bolsasymercados.es/Market/v1/EQ/ListedCompanies",
-      "evidence_source_key": "",
-      "evidence_source_url": "",
-      "evidence_observation_id": "",
-      "evidence_observed_at": "",
-      "official_name": "ALPHA PROTECCION",
-      "listing_name": "",
-      "listing_isin": "",
-      "still_in_database": false,
-      "classifier_action": "not_in_database",
-      "would_apply_drop": false,
-      "origin": "rotation"
-    },
-    {
-      "ticker": "S3832",
-      "exchange": "BME",
-      "name": "ALGEBRA 64 AUREA",
-      "isin": "ES0175472002",
-      "classification": "master_absent",
-      "source_key": "bme_security_prices_directory",
-      "source_url": "https://apiweb.bolsasymercados.es/Market/v1/EQ/ListedCompanies",
-      "evidence_source_key": "",
-      "evidence_source_url": "",
-      "evidence_observation_id": "",
-      "evidence_observed_at": "",
-      "official_name": "ALGEBRA 64 AUREA",
-      "listing_name": "",
-      "listing_isin": "",
-      "still_in_database": false,
-      "classifier_action": "not_in_database",
-      "would_apply_drop": false,
-      "origin": "rotation"
-    },
-    {
-      "ticker": "S4147",
-      "exchange": "BME",
-      "name": "ALORAM INVERSIONES",
-      "isin": "ES0108636004",
-      "classification": "master_absent",
-      "source_key": "bme_security_prices_directory",
-      "source_url": "https://apiweb.bolsasymercados.es/Market/v1/EQ/ListedCompanies",
-      "evidence_source_key": "",
-      "evidence_source_url": "",
-      "evidence_observation_id": "",
-      "evidence_observed_at": "",
-      "official_name": "ALORAM INVERSIONES",
-      "listing_name": "",
-      "listing_isin": "",
-      "still_in_database": false,
-      "classifier_action": "not_in_database",
-      "would_apply_drop": false,
-      "origin": "rotation"
     },
     {
       "ticker": "TRG",
@@ -6316,7 +6235,7 @@
       "still_in_database": true,
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
-      "origin": "rotation"
+      "origin": "backlog"
     },
     {
       "ticker": "ALVER",
@@ -7812,7 +7731,7 @@
       "evidence_observed_at": "",
       "official_name": "SCIENTURE HLDGS INC. O.N.",
       "listing_name": "Scienture Holdings Inc.",
-      "listing_isin": "US80880X1046",
+      "listing_isin": "US80880X2036",
       "still_in_database": true,
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
@@ -10432,7 +10351,7 @@
       "evidence_observed_at": "",
       "official_name": "CYTOSORBENTS CORP. DL-,01",
       "listing_name": "Cytosorbents Corporation",
-      "listing_isin": "US23283X2062",
+      "listing_isin": "US23283X3052",
       "still_in_database": true,
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
@@ -17991,7 +17910,7 @@
       "evidence_observation_id": "",
       "evidence_observed_at": "",
       "official_name": "Shukra Pharmaceuticals Limited",
-      "listing_name": "Shukra Pharmaceuticals Limited",
+      "listing_name": "Shukra Medtech Limited",
       "listing_isin": "INE551C01044",
       "still_in_database": true,
       "classifier_action": "manual_rename_vs_delisting_required",
