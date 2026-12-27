@@ -12,7 +12,7 @@
     "removed_rows": 0,
     "evidenced_removed_rows": 0,
     "unevidenced_removed_rows": 0,
-    "critical_field_changes": 1,
+    "critical_field_changes": 20,
     "unevidenced_critical_field_changes": 0,
     "before_duplicate_listing_keys": 0,
     "after_duplicate_listing_keys": 0,
@@ -25,10 +25,124 @@
   "unevidenced_critical_field_changes": [],
   "critical_field_changes": [
     {
-      "listing_key": "TSX::USCC.U",
+      "listing_key": "Euronext::KOF",
+      "field_name": "stock_sector",
+      "old_value": "Consumer Staples",
+      "new_value": "Consumer Discretionary"
+    },
+    {
+      "listing_key": "FSX::3GH",
+      "field_name": "stock_sector",
+      "old_value": "Consumer Staples",
+      "new_value": "Consumer Discretionary"
+    },
+    {
+      "listing_key": "FSX::CK7",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
+      "new_value": "Utilities"
+    },
+    {
+      "listing_key": "HKEX::01257",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
+      "new_value": "Utilities"
+    },
+    {
+      "listing_key": "LSE::0FT3",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
+      "new_value": "Information Technology"
+    },
+    {
+      "listing_key": "LSE::0MPT",
       "field_name": "name",
-      "old_value": "Global X Enhanced S&P 500 Covered Call ETF (USD)",
-      "new_value": "Global X S&P 500 Covered Call ETF"
+      "old_value": "Brenntag AG",
+      "new_value": "Brenntag SE"
+    },
+    {
+      "listing_key": "NASDAQ::AEI",
+      "field_name": "name",
+      "old_value": "Alset Ehome International Inc",
+      "new_value": "Alset Inc"
+    },
+    {
+      "listing_key": "NASDAQ::AEI",
+      "field_name": "isin",
+      "old_value": "US02116A1043",
+      "new_value": "US02115D3070"
+    },
+    {
+      "listing_key": "NASDAQ::GUER",
+      "field_name": "isin",
+      "old_value": "",
+      "new_value": "US40162G2030"
+    },
+    {
+      "listing_key": "NASDAQ::GUER",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Information Technology"
+    },
+    {
+      "listing_key": "NSE_IN::ACOL",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Consumer Discretionary"
+    },
+    {
+      "listing_key": "OTC::BNTGF",
+      "field_name": "name",
+      "old_value": "Brenntag AG",
+      "new_value": "Brenntag SE"
+    },
+    {
+      "listing_key": "OTC::DUAVF",
+      "field_name": "isin",
+      "old_value": "FR0000121725",
+      "new_value": "FR0014004L86"
+    },
+    {
+      "listing_key": "OTC::VIVE",
+      "field_name": "country",
+      "old_value": "Sweden",
+      "new_value": "United States"
+    },
+    {
+      "listing_key": "OTC::VIVE",
+      "field_name": "country_code",
+      "old_value": "SE",
+      "new_value": "US"
+    },
+    {
+      "listing_key": "SZSE::300688",
+      "field_name": "name",
+      "old_value": "Dark Horse Beijing Technology Co Ltd",
+      "new_value": "Dark Horse Technology Group Co Ltd"
+    },
+    {
+      "listing_key": "SZSE::301132",
+      "field_name": "name",
+      "old_value": "Ji&#39;an Mankun Technology Co. Ltd. A",
+      "new_value": "Ji'an Mankun Technology Co. Ltd. A"
+    },
+    {
+      "listing_key": "TSE::548A",
+      "field_name": "stock_sector",
+      "old_value": "Communication Services",
+      "new_value": "Information Technology"
+    },
+    {
+      "listing_key": "TSE::7561",
+      "field_name": "name",
+      "old_value": "Hurxley Corp",
+      "new_value": "Hurxley Holdings Corporation"
+    },
+    {
+      "listing_key": "TSE::7561",
+      "field_name": "stock_sector",
+      "old_value": "Consumer Staples",
+      "new_value": "Consumer Discretionary"
     }
   ],
   "generated_official_change_evidence": [],
