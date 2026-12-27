@@ -4,9 +4,9 @@
   "merge_status": "pass",
   "stable_status": "fail",
   "complete_status": "fail",
-  "dataset_sha256": "85a7c5674c3d089fd631fdd128c01761f7f8168d39f8cee919e799f72e4c6f02",
+  "dataset_sha256": "e3638bbb7bb6710b69bf7f76fced03a29a17428afc8104d2aa395d59eff90a22",
   "source_manifest_sha256": "b7d6982094a0f74f09e405315f28a78adb24a71e59491cc18ba6ced8d9c81fda",
-  "git_commit": "8b74aa1cfbb63d3aa0f9658486bcf0c78422bd29",
+  "git_commit": "45ce7f21d70664e24e637eafa7acfc485924e210",
   "summary": {
     "checks": 20,
     "merge_failures": 0,
@@ -21,9 +21,9 @@
       "status": "pass",
       "details": {
         "summary": {
-          "ticker_rows": 67051,
+          "ticker_rows": 67047,
           "listing_rows": 103463,
-          "adanos_reference_rows": 67051,
+          "adanos_reference_rows": 67047,
           "entry_quality_rows": 103463,
           "error_gates": 88,
           "failed_error_gates": 0,
@@ -48,15 +48,15 @@
         "error": "",
         "counts": {
           "sources": 147,
-          "source_observations": 200190,
+          "source_observations": 200217,
           "venues": 87,
-          "issuers": 77709,
-          "instruments": 77709,
+          "issuers": 77706,
+          "instruments": 77706,
           "listings": 103470,
-          "identifier_assertions": 169821,
-          "field_assertions": 236441,
-          "provenance_gaps": 308079,
-          "listing_events": 106287,
+          "identifier_assertions": 169802,
+          "field_assertions": 236442,
+          "provenance_gaps": 308082,
+          "listing_events": 106330,
           "coverage_contracts": 136
         }
       }
@@ -74,7 +74,7 @@
           "removed_rows": 0,
           "evidenced_removed_rows": 0,
           "unevidenced_removed_rows": 0,
-          "critical_field_changes": 0,
+          "critical_field_changes": 1,
           "unevidenced_critical_field_changes": 0,
           "before_duplicate_listing_keys": 0,
           "after_duplicate_listing_keys": 0,
@@ -101,7 +101,7 @@
       "scope": "merge",
       "status": "pass",
       "details": {
-        "decisions": 7329,
+        "decisions": 7330,
         "current_conflict_groups": 2192,
         "failure_count": 0,
         "sample": []
@@ -191,7 +191,7 @@
       "scope": "stable",
       "status": "fail",
       "details": {
-        "proposed_rows": 2031,
+        "proposed_rows": 2029,
         "sample": [
           "ADX::GRMNY",
           "ADX::JPANI",
@@ -523,7 +523,7 @@
       "scope": "stable",
       "status": "fail",
       "details": {
-        "gap_rows": 308079
+        "gap_rows": 308082
       }
     },
     {
@@ -556,7 +556,7 @@
       "scope": "complete",
       "status": "fail",
       "details": {
-        "missing_rows": 908
+        "missing_rows": 904
       }
     },
     {
@@ -572,7 +572,7 @@
       "scope": "complete",
       "status": "fail",
       "details": {
-        "missing_rows": 38741
+        "missing_rows": 38740
       }
     },
     {
