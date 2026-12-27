@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-27T05:52:53Z",
+    "generated_at": "2026-12-27T06:47:03Z",
     "rows": 103463,
     "csv_out": "data/reports/entry_quality.csv",
     "source_files": {
@@ -15,8 +15,8 @@
   "summary": {
     "status_counts": {
       "notice": 87,
-      "pass": 91995,
-      "source_gap": 11306,
+      "pass": 91996,
+      "source_gap": 11305,
       "warn": 75
     },
     "evidence_level_counts": {
@@ -29,13 +29,13 @@
       "high": 49,
       "low": 88,
       "medium": 28,
-      "source_gap": 11580
+      "source_gap": 11579
     },
     "issue_counts": {
       "official_reference_gap": 6775,
       "venue_missing_official_source": 3287,
       "expected_missing_primary_isin": 963,
-      "missing_stock_sector": 481,
+      "missing_stock_sector": 480,
       "low_company_name_overlap": 88,
       "missing_etf_category": 74,
       "official_isin_mismatch": 29,
@@ -144,8 +144,8 @@
       },
       {
         "exchange": "HKEX",
-        "pass": 3088,
-        "source_gap": 134,
+        "pass": 3089,
+        "source_gap": 133,
         "warn": 2,
         "notice": 68
       },
@@ -2456,24 +2456,6 @@
     {
       "listing_key": "HKEX::02986",
       "ticker": "02986",
-      "exchange": "HKEX",
-      "asset_type": "Stock",
-      "quality_status": "source_gap",
-      "quality_score": 90,
-      "recommended_action": "find_source_or_keep_scoped_gap",
-      "issues": [
-        {
-          "issue_type": "missing_stock_sector",
-          "severity": "source_gap",
-          "field": "stock_sector",
-          "value": "",
-          "message": "Core stock listing has no stock_sector."
-        }
-      ]
-    },
-    {
-      "listing_key": "HKEX::02988",
-      "ticker": "02988",
       "exchange": "HKEX",
       "asset_type": "Stock",
       "quality_status": "source_gap",
@@ -18536,6 +18518,24 @@
           "severity": "source_gap",
           "field": "exchange",
           "value": "FSX",
+          "message": "Venue has official source coverage, but this row lacks an active official reference match."
+        }
+      ]
+    },
+    {
+      "listing_key": "SSE::600193",
+      "ticker": "600193",
+      "exchange": "SSE",
+      "asset_type": "Stock",
+      "quality_status": "source_gap",
+      "quality_score": 90,
+      "recommended_action": "find_source_or_keep_scoped_gap",
+      "issues": [
+        {
+          "issue_type": "official_reference_gap",
+          "severity": "source_gap",
+          "field": "exchange",
+          "value": "SSE",
           "message": "Venue has official source coverage, but this row lacks an active official reference match."
         }
       ]
