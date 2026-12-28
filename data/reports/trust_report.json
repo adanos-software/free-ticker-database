@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-28T12:01:59Z",
+    "generated_at": "2026-12-28T14:38:33Z",
     "source_files": {
       "listings_csv": "data/listings.csv",
       "instrument_scopes_csv": "data/instrument_scopes.csv",
@@ -26,30 +26,30 @@
   ],
   "universe": {
     "name": "instrument_scope=core",
-    "rows": 65727,
-    "joined_listings": 65727,
-    "scope_rows": 65727
+    "rows": 65725,
+    "joined_listings": 65725,
+    "scope_rows": 65725
   },
   "completeness": {
     "isin": {
-      "n": 65727,
-      "filled": 64766,
+      "n": 65725,
+      "filled": 64764,
       "missing": 961,
       "pct": 98.54,
       "fills_needed_for_99": 304,
       "pass": false
     },
     "country": {
-      "n": 65727,
-      "filled": 65686,
+      "n": 65725,
+      "filled": 65684,
       "missing": 41,
       "pct": 99.94,
       "fills_needed_for_99": 0,
       "pass": true
     },
     "taxonomy": {
-      "n": 65727,
-      "filled": 65178,
+      "n": 65725,
+      "filled": 65176,
       "missing": 549,
       "pct": 99.16,
       "fills_needed_for_99": 0,
@@ -94,17 +94,17 @@
     }
   },
   "identity": {
-    "official_isin_mismatch": 25,
+    "official_isin_mismatch": 26,
     "official_name_mismatch": 16,
     "open_collision_groups": 25,
-    "quarantine_unresolved": 1343,
+    "quarantine_unresolved": 1341,
     "quarantine_proposed_clear": 291,
     "quarantine_kept": 533
   },
   "entry_quality_status": {
-    "pass": 61751,
+    "pass": 61748,
     "source_gap": 3893,
-    "warn": 45,
+    "warn": 46,
     "notice": 38
   },
   "checks": [
@@ -112,9 +112,9 @@
       "name": "core_identity_known_bugs_zero",
       "status": "fail",
       "details": {
-        "official_isin_mismatch": 25,
+        "official_isin_mismatch": 26,
         "official_isin_mismatch_unexpected": 0,
-        "official_isin_mismatch_reviewed_holds": 25,
+        "official_isin_mismatch_reviewed_holds": 26,
         "open_collision_groups": 25,
         "sample_mismatch": [],
         "sample_collision_isins": [
@@ -135,8 +135,8 @@
       "name": "core_isin_coverage_99",
       "status": "fail",
       "details": {
-        "n": 65727,
-        "filled": 64766,
+        "n": 65725,
+        "filled": 64764,
         "missing": 961,
         "pct": 98.54,
         "fills_needed_for_99": 304,
@@ -147,8 +147,8 @@
       "name": "core_taxonomy_coverage_99",
       "status": "pass",
       "details": {
-        "n": 65727,
-        "filled": 65178,
+        "n": 65725,
+        "filled": 65176,
         "missing": 549,
         "pct": 99.16,
         "fills_needed_for_99": 0,
@@ -159,8 +159,8 @@
       "name": "core_country_coverage_99",
       "status": "pass",
       "details": {
-        "n": 65727,
-        "filled": 65686,
+        "n": 65725,
+        "filled": 65684,
         "missing": 41,
         "pct": 99.94,
         "fills_needed_for_99": 0,
