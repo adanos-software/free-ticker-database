@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-27T22:33:19Z",
+    "generated_at": "2026-12-28T12:36:42Z",
     "policy": "ISIN identity collisions are reported for review only. No ISIN, country, name, or scope change is authorized without official listing-keyed evidence.",
     "source_files": {
       "listings_csv": "data/listings.csv",
@@ -1310,44 +1310,6 @@
       "review_gate": "Do not change, blank, or reassign any ISIN, country, or name until official listing-keyed identifier evidence (national numbering agency / issuer / exchange security master) confirms which listing holds the ISIN.",
       "review_queue": "manual_isin_identity_review",
       "shared_tickers": "WALL"
-    },
-    {
-      "_members": [
-        {
-          "asset_type": "Stock",
-          "country": "India",
-          "country_code": "IN",
-          "exchange": "BSE_IN",
-          "listing_key": "BSE_IN::OBCL",
-          "name": "OBCL Ltd",
-          "ticker": "OBCL"
-        },
-        {
-          "asset_type": "Stock",
-          "country": "India",
-          "country_code": "IN",
-          "exchange": "NSE_IN",
-          "listing_key": "NSE_IN::OBCL",
-          "name": "Orissa Bengal Carrier Limited",
-          "ticker": "OBCL"
-        }
-      ],
-      "closure_status": "closed_same_issuer_reviewed",
-      "cluster_count": "2",
-      "collision_signals": "name_clusters_disjoint;ticker_collision;registered_country_known",
-      "decision_candidate": "ticker_collision_isin_misassignment_suspected",
-      "isin": "INE426Z01016",
-      "isin_valid": "true",
-      "listing_count": "2",
-      "listing_keys": "BSE_IN::OBCL|NSE_IN::OBCL",
-      "member_exchanges": "BSE_IN | NSE_IN",
-      "member_names": "OBCL Ltd | Orissa Bengal Carrier Limited",
-      "member_tickers": "OBCL",
-      "recommended_next_source": "Official national numbering agency (ISIN registry) or issuer/exchange security master keyed to the exact listing_key.",
-      "registered_country": "India",
-      "review_gate": "Do not change, blank, or reassign any ISIN, country, or name until official listing-keyed identifier evidence (national numbering agency / issuer / exchange security master) confirms which listing holds the ISIN.",
-      "review_queue": "manual_isin_identity_review",
-      "shared_tickers": "OBCL"
     },
     {
       "_members": [
@@ -4314,44 +4276,6 @@
           "asset_type": "Stock",
           "country": "Sweden",
           "country_code": "SE",
-          "exchange": "FSX",
-          "listing_key": "FSX::79T",
-          "name": "MEDIMI AB AK",
-          "ticker": "79T"
-        },
-        {
-          "asset_type": "Stock",
-          "country": "Sweden",
-          "country_code": "SE",
-          "exchange": "STO",
-          "listing_key": "STO::SERV",
-          "name": "Servana Ab",
-          "ticker": "SERV"
-        }
-      ],
-      "closure_status": "closed_same_issuer_reviewed",
-      "cluster_count": "2",
-      "collision_signals": "name_clusters_disjoint;registered_country_known",
-      "decision_candidate": "isin_shared_by_distinct_issuers",
-      "isin": "SE0001860511",
-      "isin_valid": "true",
-      "listing_count": "2",
-      "listing_keys": "FSX::79T|STO::SERV",
-      "member_exchanges": "FSX | STO",
-      "member_names": "MEDIMI AB AK | Servana Ab",
-      "member_tickers": "79T | SERV",
-      "recommended_next_source": "Official national numbering agency (ISIN registry) or issuer/exchange security master keyed to the exact listing_key.",
-      "registered_country": "Sweden",
-      "review_gate": "Do not change, blank, or reassign any ISIN, country, or name until official listing-keyed identifier evidence (national numbering agency / issuer / exchange security master) confirms which listing holds the ISIN.",
-      "review_queue": "manual_isin_identity_review",
-      "shared_tickers": ""
-    },
-    {
-      "_members": [
-        {
-          "asset_type": "Stock",
-          "country": "Sweden",
-          "country_code": "SE",
           "exchange": "LSE",
           "listing_key": "LSE::0HDJ",
           "name": "Mekonomen AB",
@@ -5149,18 +5073,18 @@
     "advisory_policy": {
       "direct_identifier_apply_allowed_rows": 0,
       "identity_change_authorized": false,
-      "review_required_groups": 111,
+      "review_required_groups": 109,
       "source_gate": "ISIN identity collision rows are advisory only; apply no ISIN, country, name, scope, merge, or dedupe change without listing-keyed official identifier evidence and reviewer approval."
     },
-    "closed_groups": 86,
-    "collision_groups": 111,
+    "closed_groups": 84,
+    "collision_groups": 109,
     "decision_candidate_totals": {
-      "isin_shared_by_distinct_issuers": 84,
-      "ticker_collision_isin_misassignment_suspected": 27
+      "isin_shared_by_distinct_issuers": 83,
+      "ticker_collision_isin_misassignment_suspected": 26
     },
     "direct_identifier_apply_allowed_rows": 0,
-    "generated_at": "2026-12-27T22:33:19Z",
-    "listings_involved": 324,
+    "generated_at": "2026-12-28T12:36:42Z",
+    "listings_involved": 320,
     "next_review_batches": [
       {
         "collision_groups": 25,
@@ -5178,11 +5102,6 @@
         "registered_country": "Singapore"
       },
       {
-        "collision_groups": 6,
-        "decision_candidate": "isin_shared_by_distinct_issuers",
-        "registered_country": "Sweden"
-      },
-      {
         "collision_groups": 5,
         "decision_candidate": "isin_shared_by_distinct_issuers",
         "registered_country": "Cayman Islands"
@@ -5191,6 +5110,11 @@
         "collision_groups": 5,
         "decision_candidate": "isin_shared_by_distinct_issuers",
         "registered_country": "Germany"
+      },
+      {
+        "collision_groups": 5,
+        "decision_candidate": "isin_shared_by_distinct_issuers",
+        "registered_country": "Sweden"
       },
       {
         "collision_groups": 5,
@@ -5221,11 +5145,6 @@
         "collision_groups": 3,
         "decision_candidate": "isin_shared_by_distinct_issuers",
         "registered_country": "France"
-      },
-      {
-        "collision_groups": 3,
-        "decision_candidate": "ticker_collision_isin_misassignment_suspected",
-        "registered_country": "India"
       },
       {
         "collision_groups": 3,
@@ -5271,6 +5190,11 @@
         "collision_groups": 2,
         "decision_candidate": "ticker_collision_isin_misassignment_suspected",
         "registered_country": "Canada"
+      },
+      {
+        "collision_groups": 2,
+        "decision_candidate": "ticker_collision_isin_misassignment_suspected",
+        "registered_country": "India"
       },
       {
         "collision_groups": 2,
@@ -5321,19 +5245,19 @@
       "France": 3,
       "Germany": 10,
       "Greece": 1,
-      "India": 7,
+      "India": 6,
       "Ireland": 5,
       "Italy": 3,
       "Japan": 2,
       "Mexico": 2,
       "Norway": 1,
       "Singapore": 8,
-      "Sweden": 6,
+      "Sweden": 5,
       "Switzerland": 4,
       "United Kingdom": 2,
       "United States": 35,
       "unknown": 2
     },
-    "ticker_collision_groups": 27
+    "ticker_collision_groups": 26
   }
 }
