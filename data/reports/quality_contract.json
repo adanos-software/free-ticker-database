@@ -1,18 +1,18 @@
 {
   "profile": "merge",
-  "status": "pass",
-  "merge_status": "pass",
+  "status": "fail",
+  "merge_status": "fail",
   "stable_status": "fail",
   "complete_status": "fail",
-  "dataset_sha256": "e3638bbb7bb6710b69bf7f76fced03a29a17428afc8104d2aa395d59eff90a22",
+  "dataset_sha256": "7372036b447a166e53bde9fb28aade3d24187a5ac59b40cf51fb0d5e7b5f5e2c",
   "source_manifest_sha256": "b7d6982094a0f74f09e405315f28a78adb24a71e59491cc18ba6ced8d9c81fda",
-  "git_commit": "45ce7f21d70664e24e637eafa7acfc485924e210",
+  "git_commit": "11803146a56937b7382fa7d288962ffa328fe955",
   "summary": {
     "checks": 20,
-    "merge_failures": 0,
-    "stable_failures": 5,
-    "complete_failures": 11,
-    "selected_failures": 0
+    "merge_failures": 1,
+    "stable_failures": 6,
+    "complete_failures": 12,
+    "selected_failures": 1
   },
   "checks": [
     {
@@ -21,9 +21,9 @@
       "status": "pass",
       "details": {
         "summary": {
-          "ticker_rows": 67047,
+          "ticker_rows": 67042,
           "listing_rows": 103463,
-          "adanos_reference_rows": 67047,
+          "adanos_reference_rows": 67042,
           "entry_quality_rows": 103463,
           "error_gates": 88,
           "failed_error_gates": 0,
@@ -43,22 +43,10 @@
     {
       "name": "canonical_v4_exports_and_schema",
       "scope": "merge",
-      "status": "pass",
+      "status": "fail",
       "details": {
-        "error": "",
-        "counts": {
-          "sources": 147,
-          "source_observations": 200217,
-          "venues": 87,
-          "issuers": 77706,
-          "instruments": 77706,
-          "listings": 103470,
-          "identifier_assertions": 169802,
-          "field_assertions": 236442,
-          "provenance_gaps": 308082,
-          "listing_events": 106330,
-          "coverage_contracts": 136
-        }
+        "error": "canonical-v4 validation failed:\nmanifest git_commit 562003af12a147d0e69fb0fc9825b5715f58907b != expected 11803146a56937b7382fa7d288962ffa328fe955\nmanifest source_dataset_sha256 does not match compatibility listings",
+        "counts": {}
       }
     },
     {
@@ -74,7 +62,7 @@
           "removed_rows": 0,
           "evidenced_removed_rows": 0,
           "unevidenced_removed_rows": 0,
-          "critical_field_changes": 1,
+          "critical_field_changes": 0,
           "unevidenced_critical_field_changes": 0,
           "before_duplicate_listing_keys": 0,
           "after_duplicate_listing_keys": 0,
@@ -101,8 +89,8 @@
       "scope": "merge",
       "status": "pass",
       "details": {
-        "decisions": 7330,
-        "current_conflict_groups": 2192,
+        "decisions": 7326,
+        "current_conflict_groups": 2190,
         "failure_count": 0,
         "sample": []
       }
@@ -131,7 +119,7 @@
       "scope": "stable",
       "status": "fail",
       "details": {
-        "conflict_groups": 2192,
+        "conflict_groups": 2190,
         "sample": [
           "AEE000401019",
           "AN8068571086",
@@ -523,7 +511,7 @@
       "scope": "stable",
       "status": "fail",
       "details": {
-        "gap_rows": 308082
+        "gap_rows": 308083
       }
     },
     {
@@ -540,7 +528,7 @@
       "scope": "complete",
       "status": "fail",
       "details": {
-        "missing_rows": 1639
+        "missing_rows": 1637
       }
     },
     {
@@ -556,7 +544,7 @@
       "scope": "complete",
       "status": "fail",
       "details": {
-        "missing_rows": 904
+        "missing_rows": 895
       }
     },
     {
@@ -572,7 +560,7 @@
       "scope": "complete",
       "status": "fail",
       "details": {
-        "missing_rows": 38740
+        "missing_rows": 38738
       }
     },
     {
