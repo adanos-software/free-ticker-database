@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-27T13:03:56Z",
-    "previous_reference_csv": "/tmp/reference-before-masterfile-rotation.csv",
+    "generated_at": "2026-12-28T19:56:30Z",
+    "previous_reference_csv": "/tmp/reference-before-nasdaq-us.csv",
     "current_reference_csv": "data/masterfiles/reference.csv",
     "supplement_csv": "data/masterfiles/supplemental_listings.csv",
     "coverage_expansion_csv": "data/coverage_expansion_listings.csv",
@@ -11,16 +11,55 @@
       "ETF",
       "Stock"
     ],
-    "new_supported_rows": 0,
-    "accepted_rows": 0,
-    "skipped_rows": 0,
+    "new_supported_rows": 3,
+    "accepted_rows": 1,
+    "skipped_rows": 2,
     "detected_symbol_changes": 0,
     "detected_venue_changes": 0,
     "review_override_files_rekeyed": [],
-    "accepted_by_exchange": {},
-    "accepted_by_target": {},
-    "skipped_by_reason": {}
+    "accepted_by_exchange": {
+      "NASDAQ": 1
+    },
+    "accepted_by_target": {
+      "supplement": 1
+    },
+    "skipped_by_reason": {
+      "temporary_when_issued_line": 2
+    }
   },
-  "accepted": [],
-  "skipped": []
+  "accepted": [
+    {
+      "ticker": "MTXL",
+      "name": "Eos SENOLYTIX, Inc.  - Common Stock",
+      "exchange": "NASDAQ",
+      "asset_type": "Stock",
+      "sector": "",
+      "country": "United States",
+      "country_code": "US",
+      "isin": "",
+      "aliases": "",
+      "source_key": "nasdaq_listed",
+      "source_url": "https://www.nasdaqtrader.com/dynamic/symdir/nasdaqlisted.txt",
+      "reference_scope": "exchange_directory",
+      "apply_target": "supplement"
+    }
+  ],
+  "skipped": [
+    {
+      "ticker": "AXMVV",
+      "exchange": "NASDAQ",
+      "name": "Axiom Solutions International, Inc. - Common Stock When Issued",
+      "asset_type": "Stock",
+      "source_key": "nasdaq_listed",
+      "skip_reason": "temporary_when_issued_line"
+    },
+    {
+      "ticker": "FLEXV",
+      "exchange": "NASDAQ",
+      "name": "Flex Ltd. - Ex Distribution When Issued Ordinary Shares",
+      "asset_type": "Stock",
+      "source_key": "nasdaq_listed",
+      "skip_reason": "temporary_when_issued_line"
+    }
+  ]
 }

@@ -12,7 +12,7 @@
     "removed_rows": 0,
     "evidenced_removed_rows": 0,
     "unevidenced_removed_rows": 0,
-    "critical_field_changes": 12,
+    "critical_field_changes": 9,
     "unevidenced_critical_field_changes": 0,
     "before_duplicate_listing_keys": 0,
     "after_duplicate_listing_keys": 0,
@@ -25,76 +25,58 @@
   "unevidenced_critical_field_changes": [],
   "critical_field_changes": [
     {
-      "listing_key": "BSE_IN::BOSCHLTD",
-      "field_name": "isin",
-      "old_value": "INE323A01026",
-      "new_value": "INE323A01034"
+      "listing_key": "FSX::PH6",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Communication Services"
     },
     {
-      "listing_key": "HKEX::08448",
+      "listing_key": "LSE::GMS",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
+      "new_value": "Energy"
+    },
+    {
+      "listing_key": "LSE::PMP",
       "field_name": "name",
-      "old_value": "UNI PRINTSHOP",
-      "new_value": "PREMIER INTEL"
+      "old_value": "Portmeirion Group PLC",
+      "new_value": "Spode Group PLC"
     },
     {
-      "listing_key": "LSE::0Q2N",
+      "listing_key": "NSE_IN::KANOHAR",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Industrials"
+    },
+    {
+      "listing_key": "NSE_IN::VAML",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Materials"
+    },
+    {
+      "listing_key": "OTC::POTMF",
       "field_name": "name",
-      "old_value": "K&S AG",
-      "new_value": "K+S AG"
+      "old_value": "Portmeirion Group PLC",
+      "new_value": "Spode Group PLC"
     },
     {
-      "listing_key": "NASDAQ::AMPH",
-      "field_name": "name",
-      "old_value": "Amphastar P",
-      "new_value": "Amphastar Pharmaceuticals Inc"
+      "listing_key": "SZSE::002536",
+      "field_name": "stock_sector",
+      "old_value": "Financials",
+      "new_value": "Consumer Discretionary"
     },
     {
-      "listing_key": "NASDAQ::MBIO",
-      "field_name": "isin",
-      "old_value": "US62818Q1040",
-      "new_value": "US62818Q3020"
+      "listing_key": "SZSE::003000",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
+      "new_value": "Consumer Staples"
     },
     {
-      "listing_key": "OTC::KPLUF",
-      "field_name": "name",
-      "old_value": "K&S AG",
-      "new_value": "K+S AG"
-    },
-    {
-      "listing_key": "OTC::ORXOF",
-      "field_name": "isin",
-      "old_value": "SE0015193958",
-      "new_value": "SE0000736415"
-    },
-    {
-      "listing_key": "OTC::TMVWF",
-      "field_name": "name",
-      "old_value": "TeamViewer AG",
-      "new_value": "TeamViewer SE"
-    },
-    {
-      "listing_key": "OTC::TMVWY",
-      "field_name": "name",
-      "old_value": "TeamViewer AG",
-      "new_value": "TeamViewer SE"
-    },
-    {
-      "listing_key": "SSE::603602",
-      "field_name": "name",
-      "old_value": "Hangzhou Zongheng Commun",
-      "new_value": "Hangzhou Freely Communication Co Ltd"
-    },
-    {
-      "listing_key": "SSE::603609",
-      "field_name": "name",
-      "old_value": "LiaonWellhope Agri-Tech Co Ltd",
-      "new_value": "Wellhope Foods Co Ltd"
-    },
-    {
-      "listing_key": "TSE::2108",
-      "field_name": "name",
-      "old_value": "Nippon Beet Sugar Mfg Co Ltd",
-      "new_value": "Nitten Co., Ltd."
+      "listing_key": "TSE::3323",
+      "field_name": "stock_sector",
+      "old_value": "Information Technology",
+      "new_value": "Industrials"
     }
   ],
   "generated_official_change_evidence": [],
@@ -498,8 +480,8 @@
     },
     {
       "exchange": "NASDAQ",
-      "before_rows": 4842,
-      "after_rows": 4842,
+      "before_rows": 4843,
+      "after_rows": 4843,
       "shrink_pct": 0.0,
       "removed_rows": 0,
       "unevidenced_removed_rows": 0,
@@ -552,8 +534,8 @@
     },
     {
       "exchange": "NYSE",
-      "before_rows": 2019,
-      "after_rows": 2019,
+      "before_rows": 2018,
+      "after_rows": 2018,
       "shrink_pct": 0.0,
       "removed_rows": 0,
       "unevidenced_removed_rows": 0,
