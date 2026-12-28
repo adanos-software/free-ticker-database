@@ -1,15 +1,15 @@
 # Entry Quality Report
 
-Generated at: `2026-12-28T00:12:50Z`
+Generated at: `2026-12-28T13:49:04Z`
 
 ## Status Counts
 
 | Status | Rows |
 |---|---:|
 | notice | 87 |
-| pass | 91,997 |
-| source_gap | 11,303 |
-| warn | 76 |
+| pass | 91,998 |
+| source_gap | 11,301 |
+| warn | 77 |
 
 ## Issue Counts
 
@@ -17,11 +17,11 @@ Generated at: `2026-12-28T00:12:50Z`
 |---|---:|
 | official_reference_gap | 6,775 |
 | venue_missing_official_source | 3,287 |
-| expected_missing_primary_isin | 962 |
-| missing_stock_sector | 477 |
+| expected_missing_primary_isin | 961 |
+| missing_stock_sector | 475 |
 | low_company_name_overlap | 88 |
 | missing_etf_category | 74 |
-| official_isin_mismatch | 30 |
+| official_isin_mismatch | 31 |
 | official_name_mismatch | 28 |
 | country_isin_mismatch | 20 |
 
@@ -43,7 +43,7 @@ Generated at: `2026-12-28T00:12:50Z`
 | ASX | 2,152 | 2 | 168 | 7 | 0 |
 | TSX | 2,406 | 0 | 173 | 2 | 0 |
 | NYSE ARCA | 2,639 | 2 | 169 | 1 | 0 |
-| LSE | 7,975 | 0 | 150 | 10 | 0 |
+| LSE | 7,974 | 0 | 150 | 11 | 0 |
 | Euronext | 1,764 | 0 | 150 | 3 | 0 |
 | TSXV | 1,284 | 0 | 134 | 4 | 0 |
 | HKEX | 3,089 | 68 | 133 | 2 | 0 |
