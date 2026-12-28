@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-28T16:01:12Z",
+  "generated_at": "2026-12-28T17:12:53Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
   "conflict_count": 2185,
   "decision_rows": 7312,
   "action_counts": {
-    "kept_listing_keyed_identifier": 1331,
+    "kept_listing_keyed_identifier": 1334,
     "proposed_clear_conflicting_identifier": 1077,
-    "quarantined_unresolved_identifier": 4904
+    "quarantined_unresolved_identifier": 4901
   },
   "cleared_rows": 0,
   "proposed_clear_rows": 1077,
-  "quarantined_rows": 4904,
-  "retained_rows": 1331,
+  "quarantined_rows": 4901,
+  "retained_rows": 1334,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
     {
@@ -29701,9 +29701,9 @@
       "exchange": "BSE_HU",
       "name": "Waberer's International Nyrt.",
       "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
+      "action": "kept_listing_keyed_identifier",
+      "reason": "One coherent identity family has decisive listing-keyed evidence.",
+      "evidence_status": "official_exact_listing_match",
       "retained_isin": "HU0000120720"
     },
     {
@@ -29716,7 +29716,7 @@
       "asset_type": "Stock",
       "action": "quarantined_unresolved_identifier",
       "reason": "The listing identity is unresolved; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
+      "evidence_status": "official_exact_listing_match",
       "retained_isin": "HU0000120720"
     },
     {
@@ -29727,9 +29727,9 @@
       "exchange": "FSX",
       "name": "Waberer's International Nyrt",
       "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
+      "action": "kept_listing_keyed_identifier",
+      "reason": "One coherent identity family has decisive listing-keyed evidence.",
+      "evidence_status": "official_exact_listing_match",
       "retained_isin": "HU0000120720"
     },
     {
@@ -29740,9 +29740,9 @@
       "exchange": "XSTU",
       "name": "Waberer's International Nyrt",
       "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
+      "action": "kept_listing_keyed_identifier",
+      "reason": "One coherent identity family has decisive listing-keyed evidence.",
+      "evidence_status": "official_exact_listing_match",
       "retained_isin": "HU0000120720"
     },
     {
