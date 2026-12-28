@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-28T00:23:32Z",
+    "generated_at": "2026-12-28T09:52:42Z",
     "rows": 103463,
     "csv_out": "data/reports/entry_quality.csv",
     "source_files": {
@@ -16,29 +16,29 @@
     "status_counts": {
       "notice": 87,
       "pass": 91999,
-      "source_gap": 11303,
-      "warn": 74
+      "source_gap": 11302,
+      "warn": 75
     },
     "evidence_level_counts": {
-      "identifier_enriched": 4532,
+      "identifier_enriched": 4530,
       "official_reference": 93401,
       "scoped_source_gap": 248,
-      "valid_isin": 5282
+      "valid_isin": 5284
     },
     "severity_counts": {
-      "high": 48,
+      "high": 49,
       "low": 88,
       "medium": 28,
-      "source_gap": 11575
+      "source_gap": 11574
     },
     "issue_counts": {
       "official_reference_gap": 6775,
       "venue_missing_official_source": 3287,
-      "expected_missing_primary_isin": 962,
+      "expected_missing_primary_isin": 961,
       "missing_stock_sector": 477,
       "low_company_name_overlap": 88,
       "missing_etf_category": 74,
-      "official_isin_mismatch": 28,
+      "official_isin_mismatch": 29,
       "official_name_mismatch": 28,
       "country_isin_mismatch": 20
     },
@@ -126,8 +126,8 @@
       },
       {
         "exchange": "LSE",
-        "pass": 7975,
-        "warn": 10,
+        "pass": 7974,
+        "warn": 11,
         "source_gap": 150
       },
       {
@@ -5534,6 +5534,24 @@
           "field": "exchange",
           "value": "XSTU",
           "message": "Venue has no official source coverage in the current masterfile layer."
+        }
+      ]
+    },
+    {
+      "listing_key": "LSE::0LC6",
+      "ticker": "0LC6",
+      "exchange": "LSE",
+      "asset_type": "Stock",
+      "quality_status": "warn",
+      "quality_score": 40,
+      "recommended_action": "review_or_backfill",
+      "issues": [
+        {
+          "issue_type": "official_isin_mismatch",
+          "severity": "high",
+          "field": "isin",
+          "value": "US87184T1016",
+          "message": "Listing ISIN disagrees with official active reference ISIN(s): US8718291078."
         }
       ]
     },
@@ -18507,24 +18525,6 @@
     {
       "listing_key": "SSE::600193",
       "ticker": "600193",
-      "exchange": "SSE",
-      "asset_type": "Stock",
-      "quality_status": "source_gap",
-      "quality_score": 90,
-      "recommended_action": "find_source_or_keep_scoped_gap",
-      "issues": [
-        {
-          "issue_type": "official_reference_gap",
-          "severity": "source_gap",
-          "field": "exchange",
-          "value": "SSE",
-          "message": "Venue has official source coverage, but this row lacks an active official reference match."
-        }
-      ]
-    },
-    {
-      "listing_key": "SSE::600355",
-      "ticker": "600355",
       "exchange": "SSE",
       "asset_type": "Stock",
       "quality_status": "source_gap",
