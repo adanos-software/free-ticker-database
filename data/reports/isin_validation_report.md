@@ -1,40 +1,39 @@
 # ISIN identity validation (OpenFIGI)
 
-Generated: 2026-12-21T17:26:26Z
+Generated: 2026-12-28T18:27:26Z
 
 **isin_issues_detected: True**
 
-ISINs validated: 64773 | match=63095 mismatch=130 no_data=1548
+ISINs validated: 65554 | match=63899 mismatch=132 no_data=1523
 
 Detection only. `mismatch` = OpenFIGI resolves the ISIN to a security whose ticker AND name differ from ours (likely wrong/stale ISIN) — verify before correcting via the override pipeline. `no_data` = OpenFIGI has no record (coverage gap, not an error).
 
 ## Residual triage
 
-- Mismatch residuals: `130` (review_required_openfigi_resolves_different_security)
-- OpenFIGI no-data residuals: `1548` (provider coverage gap)
+- Mismatch residuals: `132` (review_required_openfigi_resolves_different_security)
+- OpenFIGI no-data residuals: `1523` (provider coverage gap)
 - Remaining unclassified residuals: `0`
 
 ### Mismatch residuals by exchange
 
 | Exchange | Rows |
 |---|---:|
-| NSE_IN | 38 |
-| OTC | 26 |
-| BSE_IN | 17 |
+| NSE_IN | 42 |
+| OTC | 27 |
+| BSE_IN | 18 |
 | Bursa | 6 |
-| NASDAQ | 6 |
 | LSE | 4 |
+| NASDAQ | 4 |
 | SGX | 4 |
 | CSE_LK | 3 |
 | Euronext | 3 |
-| FSX | 3 |
 | B3 | 2 |
+| FSX | 2 |
 | NSE_KE | 2 |
 | TADAWUL | 2 |
 | TSXV | 2 |
 | WSE | 2 |
 | AMS | 1 |
-| ASX | 1 |
 | BIST | 1 |
 | BMV | 1 |
 | CSE_MA | 1 |
@@ -48,28 +47,29 @@ Detection only. `mismatch` = OpenFIGI resolves the ISIN to a security whose tick
 
 | Exchange | Rows |
 |---|---:|
-| OTC | 583 |
+| OTC | 578 |
 | B3 | 233 |
 | TPEX | 177 |
-| TSX | 84 |
-| NASDAQ | 74 |
-| NYSE ARCA | 63 |
-| ASX | 37 |
-| TSXV | 36 |
-| BATS | 35 |
+| TSX | 75 |
+| NASDAQ | 70 |
+| NYSE ARCA | 64 |
+| ASX | 36 |
+| TSXV | 35 |
+| BATS | 34 |
 | EGX | 28 |
 | BSE_IN | 26 |
-| FSX | 25 |
-| NYSE | 14 |
+| FSX | 24 |
 | JSE | 12 |
 | CSE_LK | 11 |
+| NYSE | 11 |
 | NGX | 9 |
-| SET | 9 |
 | HKEX | 8 |
-| LSE | 7 |
-| SZSE | 7 |
+| LSE | 8 |
+| SET | 8 |
+| SZSE | 6 |
 | NSE_KE | 4 |
 | SGX | 4 |
+| SSE | 4 |
 | SSE_CL | 4 |
 | ATHEX | 3 |
 | BCBA | 3 |
@@ -77,17 +77,16 @@ Detection only. `mismatch` = OpenFIGI resolves the ISIN to a security whose tick
 | KRX | 3 |
 | OSL | 3 |
 | PSX | 3 |
-| SSE | 3 |
 
 ## Mismatch review queue
 
 | ISIN | Our ticker | Our name | OpenFIGI ticker(s) | OpenFIGI name | Triage |
 |---|---|---|---|---|---|
-| AU000000ODM3 | G11 | G11 RESOURCES LIMITED | 09Z | ODIN METALS LTD | review_required_openfigi_resolves_different_security |
 | AU000000PTM6 | PTMGF | L1 Group Limited | PTMAUD | PLATINUM ASSET MANAGEMENT | review_required_openfigi_resolves_different_security |
 | BRPMSPCPA000 | PMSP11B | PREFEITURA MUNICIPAL DE SAO PA | PMSP11BL | CEPAC - AGUA ESPRAIADA | review_required_openfigi_resolves_different_security |
 | BRPMSPCPA018 | PMSP12B | PREFEITURA MUNICIPAL DE SAO PA | PMSP12BL | CEPAC - FARIA LIMA | review_required_openfigi_resolves_different_security |
 | CA04364G1063 | AOTVF | Cambria Gold Mines Inc. | AOT1EUR | ASCOT RESOURCES LTD | review_required_openfigi_resolves_different_security |
+| CA30151G1081 | EXXBF | eXeBlock Technology Corporatio | BIDS,BIDS1EUR | AITENDERS TECHNOLOGIES INC | review_required_openfigi_resolves_different_security |
 | CA30219M1059 | NFLDF | Epic Gold Corp. | NFLDGBP,NFLDUSD | EXPLOITS DISCOVERY CORP | review_required_openfigi_resolves_different_security |
 | CA45168X1006 | ID | Secure Blockchain Development  | IDCAD,IDEUR,IDGBX | IDENTILLECT TECHNOLOGIES COR | review_required_openfigi_resolves_different_security |
 | CA5545151063 | DVX.P | Drummond Ventures Corp. | MACK,MKGSF | MACKAY GOLD & SILVER CORP | review_required_openfigi_resolves_different_security |
@@ -104,7 +103,6 @@ Detection only. `mismatch` = OpenFIGI resolves the ISIN to a security whose tick
 | GB0007655250 | 46IE | S & U PLC 6% CUM PRF #1 | SUSLN 6 PERP | S & U STORES PLC | review_required_openfigi_resolves_different_security |
 | GB0007655474 | 47IE | S&U plc | SUSLN 3.9375 PERP | S & U STORES PLC | review_required_openfigi_resolves_different_security |
 | GB00BJ9MHH56 | CYK | Cykel AI PLC | MUSTGBX | MUSTANG ENERGY PLC | review_required_openfigi_resolves_different_security |
-| HK0000055787 | HIUC | China Taiping Insurance Holdin | JFTHAII | JPMORGAN THAILAND FD-ACC USD | review_required_openfigi_resolves_different_security |
 | INE030P01017 | ALSL | Alacrity Securities Ltd | ALSE | RNIT AI SOLUTIONS LTD | review_required_openfigi_resolves_different_security |
 | INE058F01019 | ALUFLUOR | Alufluoride Ltd | ALFD | ALUFLOURIDE LTD | review_required_openfigi_resolves_different_security |
 | INE110Q01023 | STCORP | S & T Corporation Ltd | STCL | S&T CORP LTD | review_required_openfigi_resolves_different_security |
@@ -114,6 +112,7 @@ Detection only. `mismatch` = OpenFIGI resolves the ISIN to a security whose tick
 | INE312B01027 | SJCORP | S J Corporation Ltd | SJCL | SJ CORP LTD | review_required_openfigi_resolves_different_security |
 | INE360C01024 | DPSCLTD | India Power Corporation Limite | DPSC | DPSC LTD | review_required_openfigi_resolves_different_security |
 | INE524N01014 | JUPITERIN | Arix Energix Limited | JUIL | JUPITER INFOMEDIA LTD | review_required_openfigi_resolves_different_security |
+| INE594R01018 | KUBERJI | Golden Ikon Mobility Limited | KUL | KUBER UDYOG LTD | review_required_openfigi_resolves_different_security |
 | INE626H01019 | ZBINTXPP | Binayak Tex Processors Ltd | BYT | BINAYAKA TEXTILE PROC LTD | review_required_openfigi_resolves_different_security |
 | INE644K01016 | BMBMUMG | BMB Music & Magnetics Ltd | BOKA | BOKADIA FILMS LTD | review_required_openfigi_resolves_different_security |
 | INE695C01015 | SOURCEIND | Arka Defence & Locomotives Ltd | SOUL | SOURCE INDUSTRIES INDIA LTD | review_required_openfigi_resolves_different_security |
@@ -131,11 +130,14 @@ Detection only. `mismatch` = OpenFIGI resolves the ISIN to a security whose tick
 | INF200KB1282 | SBIEQLWT50 | SBIAMC-SBIEQLWT50 | SBIEQLWT | SBI NIFTY50 EQUAL WEIGHT ETF | review_required_openfigi_resolves_different_security |
 | INF200KB1AK8 | SBIMID150 | SBIAMC-SBIMID150 | SBIMID | SBI NIFTY MIDCAP 150 ETF-RG | review_required_openfigi_resolves_different_security |
 | INF200KB1CJ6 | SBIDEFETF | SBIAMC - SBIDEFETF | SBIBSRG | SBI BSE INDIA DEFENCE ETF RG | review_required_openfigi_resolves_different_security |
+| INF200KB1CQ1 | SBIMSCIETF | SBIAMC - SBIMSCIETF | SBIMSCIE | SBI MSCI INDIA ETF RG | review_required_openfigi_resolves_different_security |
 | INF204KC1HS1 | FARBEES | NIPPONAMC - FARBEES | NICRFRG | NPN IN CRSL IBX FAR ETF RG | review_required_openfigi_resolves_different_security |
+| INF204KC1IB5 | DEFENCBEES | NIPPONAMC - DEFENCBEES | DEFENCBE | NIPPON INDIA NFTY DEF ETF RG | review_required_openfigi_resolves_different_security |
 | INF205KA1CB9 | IVZBANKNF | RELIGARAMC - IVZBANKNF | INIFBRG | INV IND NIF BK ETF RG | review_required_openfigi_resolves_different_security |
 | INF205KA1CP9 | IVZSILVER | RELIGARAMC - IVZSILVER | ISETFRG | INVESCO INDIA SILVER ETFRG | review_required_openfigi_resolves_different_security |
 | INF209KC1134 | ABGSEC | Aditya Birla Sun Life CRISIL B | ACBRGLT | AB CRSL BRD GLT ETF | review_required_openfigi_resolves_different_security |
 | INF209KC1746 | BIRLATOTAL | BIRLASLAMC - BIRLATOTAL | ABSLTRG | ADITYA BIRLA SUN BSE ETF RG | review_required_openfigi_resolves_different_security |
+| INF209KC1AB7 | BIRLALIQID | BIRLASLAMC - BIRLALIQID | BIRLALIQ | ADTYA BRL SL CRISL LO ETF RG | review_required_openfigi_resolves_different_security |
 | INF247L01EV3 | MOCAPITAL | Motilal Oswal Nifty Capital Ma | MONCARG | MOTI OSW NIF CAP MAR ETF-RG | review_required_openfigi_resolves_different_security |
 | INF247L01FC0 | MON50EQUAL | Motilal Oswal Nifty 50 Equal W | MONEWRG | MOT OSW NI 50 EQ WE ETF-RG | review_required_openfigi_resolves_different_security |
 | INF247L01FK3 | MOMGF | Motilal Oswal Nifty India Manu | MONIMRG | MOT OSW NIF IND MAN ETF-RG | review_required_openfigi_resolves_different_security |
@@ -159,11 +161,10 @@ Detection only. `mismatch` = OpenFIGI resolves the ISIN to a security whose tick
 | INF767K01SM1 | LICMFGOLD | LICMF LICGoldETF | LICMFGLD | LIC MF GOLD ETF | review_required_openfigi_resolves_different_security |
 | INF769K01LJ8 | MIDSMALL | Mirae Asset Nifty Midsmallcap4 | MS400MQ | MA MS400 MOM QUAL | review_required_openfigi_resolves_different_security |
 | INF769K01RJ5 | HYBRIDETF | MIRAEAMC - HYBRIDETF | MANMPRG | MIRAE AST N200 PLS 8-13 G 50 | review_required_openfigi_resolves_different_security |
+| INF769K01SJ3 | CAPITALMKT | MIRAEAMC - CAPITALMKT | CAPITALM | MIR ASS MSC IND CAP MARK ETF | review_required_openfigi_resolves_different_security |
 | INF789F1AG68 | LIQUIDBETA | UTIAMC - LIQUIDBETA | UTINLRG | UTI NIFTY 1D RATE LQD ETF-RG | review_required_openfigi_resolves_different_security |
 | KE0000000240 | HFCK | HFCB Group Plc | HFCL | HF GROUP PLC | review_required_openfigi_resolves_different_security |
 | KE0000000547 | KEGN | KenGen Ltd Ord. 2.50 | KEGC | KENYA ELECTRICITY GENERATING | review_required_openfigi_resolves_different_security |
-| KYG2296A1094 | SVIA | Silvia, Inc. - Common Stock | CCCMEUR,CCCMUSD | COLUMBUS CIRCLE CAPITAL CO-A | review_required_openfigi_resolves_different_security |
-| KYG8232Y1017 | PENG | Penguin Solutions, Inc. | SGH2EUR,SGH2GBP,SGH2USD | SMART GLOBAL HOLDINGS INC | review_required_openfigi_resolves_different_security |
 | LK0036N00000 | CPRT.N0000 | KERNER HAUS GLOBAL SOLUTIONS P | CPRT | CEYLON PRINTERS PLC | review_required_openfigi_resolves_different_security |
 | LK0113N00007 | LOLC.N0000 | L O L C HOLDINGS PLC | LOLC | LOLC HOLDINGS LTD | review_required_openfigi_resolves_different_security |
 | LK0451N00001 | BPPL.N0000 | B P P L HOLDINGS PLC | BPPL | BPPL HOLDINGS LTD | review_required_openfigi_resolves_different_security |
