@@ -2,17 +2,17 @@
 
 - Active official source rows: **172,600**
 - Source-specific venue/symbol keys: **172,599**
-- Coverage-credited keys: **105,849**
-- Exact identity conflicts: **12,601**
-- In-scope missing listings: **38,736**
+- Coverage-credited keys: **105,852**
+- Exact identity conflicts: **12,598**
+- In-scope missing listings: **38,735**
 
 | Classification | Keys |
 |---|---:|
-| `alternate_listing_line` | 5,140 |
+| `alternate_listing_line` | 5,141 |
 | `ambiguous_same_venue_identifier` | 200 |
-| `exact_identity_conflict` | 12,601 |
-| `exact_match` | 105,849 |
-| `missing_from_database` | 38,736 |
+| `exact_identity_conflict` | 12,598 |
+| `exact_match` | 105,852 |
+| `missing_from_database` | 38,735 |
 | `normalization_candidate` | 1,858 |
 | `out_of_scope` | 8,215 |
 
