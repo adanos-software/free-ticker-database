@@ -5,16 +5,16 @@
     "classification_counts": {
       "alternate_listing_line": 5141,
       "ambiguous_same_venue_identifier": 200,
-      "exact_identity_conflict": 12598,
-      "exact_match": 105931,
+      "exact_identity_conflict": 12599,
+      "exact_match": 105930,
       "missing_from_database": 38746,
       "normalization_candidate": 1859,
       "out_of_scope": 8224
     },
-    "coverage_credited_keys": 105931,
+    "coverage_credited_keys": 105930,
     "unclassified_rows": 0,
     "in_scope_missing_rows": 38746,
-    "identity_conflict_rows": 12598,
+    "identity_conflict_rows": 12599,
     "mapping_candidate_rows": 1859
   },
   "rows": [
@@ -123525,7 +123525,7 @@
     {"reconciliation_key":"otc_markets_stock_screener::OTC::POROF","source_key":"otc_markets_stock_screener","reference_key":"OTC::POROF","exchange":"OTC","ticker":"POROF","asset_types":"Stock","names":"PANORO MINERALS LTD","isins":"","reference_scopes":"exchange_directory","source_row_count":1,"classification":"exact_match","coverage_credit":"true","matched_listing_keys":"OTC::POROF","evidence":"Venue, symbol, and instrument identity match exactly."},
     {"reconciliation_key":"otc_markets_stock_screener::OTC::POSAF","source_key":"otc_markets_stock_screener","reference_key":"OTC::POSAF","exchange":"OTC","ticker":"POSAF","asset_types":"Stock","names":"POSABIT SYSTEMS CORP","isins":"","reference_scopes":"exchange_directory","source_row_count":1,"classification":"exact_match","coverage_credit":"true","matched_listing_keys":"OTC::POSAF","evidence":"Venue, symbol, and instrument identity match exactly."},
     {"reconciliation_key":"otc_markets_stock_screener::OTC::POSC","source_key":"otc_markets_stock_screener","reference_key":"OTC::POSC","exchange":"OTC","ticker":"POSC","asset_types":"Stock","names":"POSITRON CORP","isins":"","reference_scopes":"exchange_directory","source_row_count":1,"classification":"exact_match","coverage_credit":"true","matched_listing_keys":"OTC::POSC","evidence":"Venue, symbol, and instrument identity match exactly."},
-    {"reconciliation_key":"otc_markets_stock_screener::OTC::POTMF","source_key":"otc_markets_stock_screener","reference_key":"OTC::POTMF","exchange":"OTC","ticker":"POTMF","asset_types":"Stock","names":"PORTMEIRION GROUP PLC","isins":"","reference_scopes":"exchange_directory","source_row_count":1,"classification":"exact_match","coverage_credit":"true","matched_listing_keys":"OTC::POTMF","evidence":"Venue, symbol, and instrument identity match exactly."},
+    {"reconciliation_key":"otc_markets_stock_screener::OTC::POTMF","source_key":"otc_markets_stock_screener","reference_key":"OTC::POTMF","exchange":"OTC","ticker":"POTMF","asset_types":"Stock","names":"PORTMEIRION GROUP PLC","isins":"","reference_scopes":"exchange_directory","source_row_count":1,"classification":"exact_identity_conflict","coverage_credit":"false","matched_listing_keys":"OTC::POTMF","evidence":"official and current names do not form one conservative identity family"},
     {"reconciliation_key":"otc_markets_stock_screener::OTC::POWMF","source_key":"otc_markets_stock_screener","reference_key":"OTC::POWMF","exchange":"OTC","ticker":"POWMF","asset_types":"Stock","names":"POWER METAL RES PLC","isins":"","reference_scopes":"exchange_directory","source_row_count":1,"classification":"exact_match","coverage_credit":"true","matched_listing_keys":"OTC::POWMF","evidence":"Venue, symbol, and instrument identity match exactly."},
     {"reconciliation_key":"otc_markets_stock_screener::OTC::PPAAF","source_key":"otc_markets_stock_screener","reference_key":"OTC::PPAAF","exchange":"OTC","ticker":"PPAAF","asset_types":"Stock","names":"PT PERUSAHAAN GAS NEGARA","isins":"","reference_scopes":"exchange_directory","source_row_count":1,"classification":"missing_from_database","coverage_credit":"false","matched_listing_keys":"","evidence":"No venue-specific identity-compatible listing was found."},
     {"reconciliation_key":"otc_markets_stock_screener::OTC::PPAAY","source_key":"otc_markets_stock_screener","reference_key":"OTC::PPAAY","exchange":"OTC","ticker":"PPAAY","asset_types":"Stock","names":"PT PERUSAHAAN GS UNSP/ADR","isins":"","reference_scopes":"exchange_directory","source_row_count":1,"classification":"exact_match","coverage_credit":"true","matched_listing_keys":"OTC::PPAAY","evidence":"Venue, symbol, and instrument identity match exactly."},

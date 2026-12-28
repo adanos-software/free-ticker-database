@@ -1,11 +1,11 @@
 {
   "summary": {
-    "generated_at": "2026-12-28T21:17:27Z",
-    "rows": 8261,
+    "generated_at": "2026-12-28T21:39:25Z",
+    "rows": 8260,
     "field_totals": {
       "missing_etf_category": 68,
       "missing_isin_primary": 926,
-      "missing_sector_stock": 499,
+      "missing_sector_stock": 498,
       "official_reference_gap": 6768
     },
     "class_totals": {
@@ -15,7 +15,7 @@
       "commodity_etf_category_gap": 4,
       "debt_or_securitized_identifier_gap": 106,
       "equity_etf_category_gap": 9,
-      "exchange_industry_source_gap": 16,
+      "exchange_industry_source_gap": 15,
       "fixed_income_etf_category_gap": 2,
       "fund_or_trust_identifier_gap": 644,
       "fundlike_stock_sector_gap": 29,
@@ -46,7 +46,7 @@
       "missing_isin_primary:official_identifier_reference_unmatched_gap": 13,
       "missing_isin_primary:official_identifier_source_gap": 1,
       "missing_sector_stock:adr_cdr_or_depositary_sector_gap": 5,
-      "missing_sector_stock:exchange_industry_source_gap": 16,
+      "missing_sector_stock:exchange_industry_source_gap": 15,
       "missing_sector_stock:fundlike_stock_sector_gap": 29,
       "missing_sector_stock:official_industry_taxonomy_unavailable_gap": 363,
       "missing_sector_stock:otc_sector_source_gap": 81,
@@ -25673,23 +25673,6 @@
       "recommended_next_source": "Official exchange industry feed or reviewed secondary company profile.",
       "source_gate": "Exact exchange/symbol/name mapped to canonical stock sector.",
       "source_gap_context": "listing_key=XSTU::MHN2;exchange=XSTU;ticker=MHN2;asset_type=Stock;field=missing_sector_stock;target_field=stock_sector",
-      "classification_context": "gap_class=exchange_industry_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=stock_sector;gap_class=exchange_industry_source_gap"
-    },
-    {
-      "field": "missing_sector_stock",
-      "target_field": "stock_sector",
-      "listing_key": "XSTU::PTI",
-      "ticker": "PTI",
-      "exchange": "XSTU",
-      "asset_type": "Stock",
-      "name": "PT Telkom Indonesia (Persero) Tbk",
-      "gap_class": "exchange_industry_source_gap",
-      "review_needed": "true",
-      "confidence_policy": "Require official exchange industry classification or reviewed secondary profile data mapped to canonical stock sectors.",
-      "recommended_next_source": "Official exchange industry feed or reviewed secondary company profile.",
-      "source_gate": "Exact exchange/symbol/name mapped to canonical stock sector.",
-      "source_gap_context": "listing_key=XSTU::PTI;exchange=XSTU;ticker=PTI;asset_type=Stock;field=missing_sector_stock;target_field=stock_sector",
       "classification_context": "gap_class=exchange_industry_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=stock_sector;gap_class=exchange_industry_source_gap"
     },

@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-28T20:16:16Z",
+  "generated_at": "2026-12-28T21:37:10Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
   "conflict_count": 2185,
-  "decision_rows": 7312,
+  "decision_rows": 7313,
   "action_counts": {
     "kept_listing_keyed_identifier": 1334,
-    "proposed_clear_conflicting_identifier": 1077,
+    "proposed_clear_conflicting_identifier": 1078,
     "quarantined_unresolved_identifier": 4901
   },
   "cleared_rows": 0,
-  "proposed_clear_rows": 1077,
+  "proposed_clear_rows": 1078,
   "quarantined_rows": 4901,
   "retained_rows": 1334,
   "csv": "data/reports/identifier_quarantine.csv",
@@ -88662,7 +88662,7 @@
       "retained_isin": "US78433H2040"
     },
     {
-      "conflict_id": "7556d03f6065d69f160b",
+      "conflict_id": "e193c67b8bde30bbdcf6",
       "isin": "US78442P1066",
       "listing_key": "FSX::SM1",
       "ticker": "SM1",
@@ -88675,7 +88675,20 @@
       "retained_isin": "US78442P1066"
     },
     {
-      "conflict_id": "7556d03f6065d69f160b",
+      "conflict_id": "e193c67b8bde30bbdcf6",
+      "isin": "US78442P1066",
+      "listing_key": "NASDAQ::SLM",
+      "ticker": "SLM",
+      "exchange": "NASDAQ",
+      "name": "SLM Corp",
+      "asset_type": "Stock",
+      "action": "proposed_clear_conflicting_identifier",
+      "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
+      "evidence_status": "official_exact_listing_match",
+      "retained_isin": "US78442P1066"
+    },
+    {
+      "conflict_id": "e193c67b8bde30bbdcf6",
       "isin": "US78442P1066",
       "listing_key": "XETRA::SM1",
       "ticker": "SM1",
