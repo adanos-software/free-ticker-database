@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-28T11:15:12Z",
+  "generated_at": "2026-12-28T12:01:02Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
-  "conflict_count": 2190,
-  "decision_rows": 7326,
+  "conflict_count": 2189,
+  "decision_rows": 7324,
   "action_counts": {
-    "kept_listing_keyed_identifier": 1337,
-    "proposed_clear_conflicting_identifier": 1077,
+    "kept_listing_keyed_identifier": 1336,
+    "proposed_clear_conflicting_identifier": 1076,
     "quarantined_unresolved_identifier": 4912
   },
   "cleared_rows": 0,
-  "proposed_clear_rows": 1077,
+  "proposed_clear_rows": 1076,
   "quarantined_rows": 4912,
-  "retained_rows": 1337,
+  "retained_rows": 1336,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
     {
@@ -62452,32 +62452,6 @@
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
       "evidence_status": "conflicting_official_exact_matches",
       "retained_isin": "SE0001662230"
-    },
-    {
-      "conflict_id": "e7a189b73b745bcf8ca7",
-      "isin": "SE0001860511",
-      "listing_key": "FSX::79T",
-      "ticker": "79T",
-      "exchange": "FSX",
-      "name": "MEDIMI AB AK",
-      "asset_type": "Stock",
-      "action": "proposed_clear_conflicting_identifier",
-      "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "SE0001860511"
-    },
-    {
-      "conflict_id": "e7a189b73b745bcf8ca7",
-      "isin": "SE0001860511",
-      "listing_key": "STO::SERV",
-      "ticker": "SERV",
-      "exchange": "STO",
-      "name": "Servana Ab",
-      "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "SE0001860511"
     },
     {
       "conflict_id": "604e665cea316e3129e6",
