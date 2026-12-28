@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-27T23:10:35Z",
+    "generated_at": "2026-12-27T22:31:39Z",
     "source_files": {
       "listings_csv": "data/listings.csv",
       "instrument_scopes_csv": "data/instrument_scopes.csv",
@@ -26,30 +26,30 @@
   ],
   "universe": {
     "name": "instrument_scope=core",
-    "rows": 65727,
-    "joined_listings": 65727,
-    "scope_rows": 65727
+    "rows": 65728,
+    "joined_listings": 65728,
+    "scope_rows": 65728
   },
   "completeness": {
     "isin": {
-      "n": 65727,
-      "filled": 64765,
+      "n": 65728,
+      "filled": 64766,
       "missing": 962,
       "pct": 98.54,
       "fills_needed_for_99": 305,
       "pass": false
     },
     "country": {
-      "n": 65727,
-      "filled": 65686,
+      "n": 65728,
+      "filled": 65687,
       "missing": 41,
       "pct": 99.94,
       "fills_needed_for_99": 0,
       "pass": true
     },
     "taxonomy": {
-      "n": 65727,
-      "filled": 65176,
+      "n": 65728,
+      "filled": 65177,
       "missing": 551,
       "pct": 99.16,
       "fills_needed_for_99": 0,
@@ -94,7 +94,7 @@
     }
   },
   "identity": {
-    "official_isin_mismatch": 26,
+    "official_isin_mismatch": 25,
     "official_name_mismatch": 16,
     "open_collision_groups": 25,
     "quarantine_unresolved": 1344,
@@ -102,9 +102,9 @@
     "quarantine_kept": 535
   },
   "entry_quality_status": {
-    "pass": 61747,
+    "pass": 61749,
     "source_gap": 3896,
-    "warn": 46,
+    "warn": 45,
     "notice": 38
   },
   "checks": [
@@ -112,9 +112,9 @@
       "name": "core_identity_known_bugs_zero",
       "status": "fail",
       "details": {
-        "official_isin_mismatch": 26,
+        "official_isin_mismatch": 25,
         "official_isin_mismatch_unexpected": 0,
-        "official_isin_mismatch_reviewed_holds": 26,
+        "official_isin_mismatch_reviewed_holds": 25,
         "open_collision_groups": 25,
         "sample_mismatch": [],
         "sample_collision_isins": [
@@ -135,8 +135,8 @@
       "name": "core_isin_coverage_99",
       "status": "fail",
       "details": {
-        "n": 65727,
-        "filled": 64765,
+        "n": 65728,
+        "filled": 64766,
         "missing": 962,
         "pct": 98.54,
         "fills_needed_for_99": 305,
@@ -147,8 +147,8 @@
       "name": "core_taxonomy_coverage_99",
       "status": "pass",
       "details": {
-        "n": 65727,
-        "filled": 65176,
+        "n": 65728,
+        "filled": 65177,
         "missing": 551,
         "pct": 99.16,
         "fills_needed_for_99": 0,
@@ -159,8 +159,8 @@
       "name": "core_country_coverage_99",
       "status": "pass",
       "details": {
-        "n": 65727,
-        "filled": 65686,
+        "n": 65728,
+        "filled": 65687,
         "missing": 41,
         "pct": 99.94,
         "fills_needed_for_99": 0,

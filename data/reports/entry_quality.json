@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-28T07:46:55Z",
+    "generated_at": "2026-12-28T09:42:20Z",
     "rows": 103463,
     "csv_out": "data/reports/entry_quality.csv",
     "source_files": {
@@ -15,18 +15,18 @@
   "summary": {
     "status_counts": {
       "notice": 87,
-      "pass": 91998,
+      "pass": 91997,
       "source_gap": 11302,
-      "warn": 76
+      "warn": 77
     },
     "evidence_level_counts": {
-      "identifier_enriched": 4532,
+      "identifier_enriched": 4530,
       "official_reference": 93401,
       "scoped_source_gap": 248,
-      "valid_isin": 5282
+      "valid_isin": 5284
     },
     "severity_counts": {
-      "high": 50,
+      "high": 51,
       "low": 88,
       "medium": 28,
       "source_gap": 11574
@@ -38,7 +38,7 @@
       "missing_stock_sector": 477,
       "low_company_name_overlap": 88,
       "missing_etf_category": 74,
-      "official_isin_mismatch": 30,
+      "official_isin_mismatch": 31,
       "official_name_mismatch": 28,
       "country_isin_mismatch": 20
     },
@@ -126,8 +126,8 @@
       },
       {
         "exchange": "LSE",
-        "pass": 7975,
-        "warn": 10,
+        "pass": 7974,
+        "warn": 11,
         "source_gap": 150
       },
       {
@@ -5552,6 +5552,24 @@
           "field": "exchange",
           "value": "XSTU",
           "message": "Venue has no official source coverage in the current masterfile layer."
+        }
+      ]
+    },
+    {
+      "listing_key": "LSE::0LC6",
+      "ticker": "0LC6",
+      "exchange": "LSE",
+      "asset_type": "Stock",
+      "quality_status": "warn",
+      "quality_score": 40,
+      "recommended_action": "review_or_backfill",
+      "issues": [
+        {
+          "issue_type": "official_isin_mismatch",
+          "severity": "high",
+          "field": "isin",
+          "value": "US87184T1016",
+          "message": "Listing ISIN disagrees with official active reference ISIN(s): US8718291078."
         }
       ]
     },
@@ -18518,24 +18536,6 @@
           "severity": "source_gap",
           "field": "exchange",
           "value": "FSX",
-          "message": "Venue has official source coverage, but this row lacks an active official reference match."
-        }
-      ]
-    },
-    {
-      "listing_key": "SSE::600193",
-      "ticker": "600193",
-      "exchange": "SSE",
-      "asset_type": "Stock",
-      "quality_status": "source_gap",
-      "quality_score": 90,
-      "recommended_action": "find_source_or_keep_scoped_gap",
-      "issues": [
-        {
-          "issue_type": "official_reference_gap",
-          "severity": "source_gap",
-          "field": "exchange",
-          "value": "SSE",
           "message": "Venue has official source coverage, but this row lacks an active official reference match."
         }
       ]
