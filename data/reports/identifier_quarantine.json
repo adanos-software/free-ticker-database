@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-28T13:28:50Z",
+  "generated_at": "2026-12-28T14:26:20Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
-  "conflict_count": 2188,
-  "decision_rows": 7320,
+  "conflict_count": 2187,
+  "decision_rows": 7319,
   "action_counts": {
-    "kept_listing_keyed_identifier": 1334,
-    "proposed_clear_conflicting_identifier": 1077,
-    "quarantined_unresolved_identifier": 4909
+    "kept_listing_keyed_identifier": 1333,
+    "proposed_clear_conflicting_identifier": 1078,
+    "quarantined_unresolved_identifier": 4908
   },
   "cleared_rows": 0,
-  "proposed_clear_rows": 1077,
-  "quarantined_rows": 4909,
-  "retained_rows": 1334,
+  "proposed_clear_rows": 1078,
+  "quarantined_rows": 4908,
+  "retained_rows": 1333,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
     {
@@ -23298,32 +23298,6 @@
       "retained_isin": "FR001400PVN6"
     },
     {
-      "conflict_id": "7cd2a069265f30b2f4cd",
-      "isin": "FR001400Q9V2",
-      "listing_key": "Euronext::EXENS",
-      "ticker": "EXENS",
-      "exchange": "Euronext",
-      "name": "Exosens",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "The listing identity is unresolved; the existing assertion is quarantined without mutation.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "FR001400Q9V2"
-    },
-    {
-      "conflict_id": "7cd2a069265f30b2f4cd",
-      "isin": "FR001400Q9V2",
-      "listing_key": "LSE::0EXO",
-      "ticker": "0EXO",
-      "exchange": "LSE",
-      "name": "Exosense Plc",
-      "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "FR001400Q9V2"
-    },
-    {
       "conflict_id": "e790eaa0d6501f8a86a0",
       "isin": "FR001400X2S4",
       "listing_key": "Euronext::ATO",
@@ -25599,7 +25573,7 @@
       "retained_isin": "GB00BPJHV584"
     },
     {
-      "conflict_id": "7629fccfda23f517765e",
+      "conflict_id": "887996b7bd1fb662d936",
       "isin": "GB00BPQY8M80",
       "listing_key": "LSE::AV",
       "ticker": "AV",
@@ -25612,7 +25586,20 @@
       "retained_isin": "GB00BPQY8M80"
     },
     {
-      "conflict_id": "7629fccfda23f517765e",
+      "conflict_id": "887996b7bd1fb662d936",
+      "isin": "GB00BPQY8M80",
+      "listing_key": "OTC::AIVAF",
+      "ticker": "AIVAF",
+      "exchange": "OTC",
+      "name": "Aviva plc",
+      "asset_type": "Stock",
+      "action": "proposed_clear_conflicting_identifier",
+      "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
+      "evidence_status": "official_exact_listing_match",
+      "retained_isin": "GB00BPQY8M80"
+    },
+    {
+      "conflict_id": "887996b7bd1fb662d936",
       "isin": "GB00BPQY8M80",
       "listing_key": "XETRA::GU81",
       "ticker": "GU81",
