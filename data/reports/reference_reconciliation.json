@@ -5,16 +5,16 @@
     "classification_counts": {
       "alternate_listing_line": 5138,
       "ambiguous_same_venue_identifier": 200,
-      "exact_identity_conflict": 12598,
-      "exact_match": 105852,
+      "exact_identity_conflict": 12599,
+      "exact_match": 105851,
       "missing_from_database": 38738,
       "normalization_candidate": 1858,
       "out_of_scope": 8215
     },
-    "coverage_credited_keys": 105852,
+    "coverage_credited_keys": 105851,
     "unclassified_rows": 0,
     "in_scope_missing_rows": 38738,
-    "identity_conflict_rows": 12598,
+    "identity_conflict_rows": 12599,
     "mapping_candidate_rows": 1858
   },
   "rows": [
@@ -86146,7 +86146,7 @@
     {"reconciliation_key":"lse_price_explorer::LSE::0LBP","source_key":"lse_price_explorer","reference_key":"LSE::0LBP","exchange":"LSE","ticker":"0LBP","asset_types":"Stock","names":"SYNOPSYS INC","isins":"US8716071076","reference_scopes":"exchange_directory","source_row_count":1,"classification":"exact_match","coverage_credit":"true","matched_listing_keys":"LSE::0LBP","evidence":"Venue, symbol, and instrument identity match exactly."},
     {"reconciliation_key":"lse_price_explorer::LSE::0LBY","source_key":"lse_price_explorer","reference_key":"LSE::0LBY","exchange":"LSE","ticker":"0LBY","asset_types":"Stock","names":"MONTEA CVA","isins":"BE0003853703","reference_scopes":"exchange_directory","source_row_count":1,"classification":"exact_match","coverage_credit":"true","matched_listing_keys":"LSE::0LBY","evidence":"Venue, symbol, and instrument identity match exactly."},
     {"reconciliation_key":"lse_price_explorer::LSE::0LC3","source_key":"lse_price_explorer","reference_key":"LSE::0LC3","exchange":"LSE","ticker":"0LC3","asset_types":"Stock","names":"SYNCHRONY FINANCIAL","isins":"US87165B1035","reference_scopes":"exchange_directory","source_row_count":1,"classification":"exact_match","coverage_credit":"true","matched_listing_keys":"LSE::0LC3","evidence":"Venue, symbol, and instrument identity match exactly."},
-    {"reconciliation_key":"lse_price_explorer::LSE::0LC6","source_key":"lse_price_explorer","reference_key":"LSE::0LC6","exchange":"LSE","ticker":"0LC6","asset_types":"Stock","names":"SYSCO CORP","isins":"US8718291078","reference_scopes":"exchange_directory","source_row_count":1,"classification":"exact_match","coverage_credit":"true","matched_listing_keys":"LSE::0LC6","evidence":"Venue, symbol, and instrument identity match exactly."},
+    {"reconciliation_key":"lse_price_explorer::LSE::0LC6","source_key":"lse_price_explorer","reference_key":"LSE::0LC6","exchange":"LSE","ticker":"0LC6","asset_types":"Stock","names":"SYSCO CORP","isins":"US8718291078","reference_scopes":"exchange_directory","source_row_count":1,"classification":"exact_identity_conflict","coverage_credit":"false","matched_listing_keys":"LSE::0LC6","evidence":"ISIN conflict: official=US8718291078, current=US87184T1016"},
     {"reconciliation_key":"lse_price_explorer::LSE::0LC7","source_key":"lse_price_explorer","reference_key":"LSE::0LC7","exchange":"LSE","ticker":"0LC7","asset_types":"Stock","names":"SYROS PHARMACEUTICALS INC","isins":"US87184Q2066","reference_scopes":"exchange_directory","source_row_count":1,"classification":"exact_match","coverage_credit":"true","matched_listing_keys":"LSE::0LC7","evidence":"Venue, symbol, and instrument identity match exactly."},
     {"reconciliation_key":"lse_price_explorer::LSE::0LCE","source_key":"lse_price_explorer","reference_key":"LSE::0LCE","exchange":"LSE","ticker":"0LCE","asset_types":"Stock","names":"TJX COMPANIES INC","isins":"US8725401090","reference_scopes":"exchange_directory","source_row_count":1,"classification":"exact_match","coverage_credit":"true","matched_listing_keys":"LSE::0LCE","evidence":"Venue, symbol, and instrument identity match exactly."},
     {"reconciliation_key":"lse_price_explorer::LSE::0LCR","source_key":"lse_price_explorer","reference_key":"LSE::0LCR","exchange":"LSE","ticker":"0LCR","asset_types":"Stock","names":"FUCHS SE","isins":"DE000A3E5D64","reference_scopes":"exchange_directory","source_row_count":1,"classification":"missing_from_database","coverage_credit":"false","matched_listing_keys":"","evidence":"No venue-specific identity-compatible listing was found."},

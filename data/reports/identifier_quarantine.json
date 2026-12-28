@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-28T08:29:19Z",
+  "generated_at": "2026-12-28T09:09:49Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
   "conflict_count": 2190,
-  "decision_rows": 7324,
+  "decision_rows": 7326,
   "action_counts": {
-    "kept_listing_keyed_identifier": 1341,
+    "kept_listing_keyed_identifier": 1337,
     "proposed_clear_conflicting_identifier": 1077,
-    "quarantined_unresolved_identifier": 4906
+    "quarantined_unresolved_identifier": 4912
   },
   "cleared_rows": 0,
   "proposed_clear_rows": 1077,
-  "quarantined_rows": 4906,
-  "retained_rows": 1341,
+  "quarantined_rows": 4912,
+  "retained_rows": 1337,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
     {
@@ -25625,7 +25625,7 @@
       "retained_isin": "GB00BPQY8M80"
     },
     {
-      "conflict_id": "e0ba6329de2d3ca172e0",
+      "conflict_id": "c1d145269ebd37d4c8a4",
       "isin": "GB00BSZBP530",
       "listing_key": "LSE::RKT",
       "ticker": "RKT",
@@ -25638,7 +25638,33 @@
       "retained_isin": "GB00BSZBP530"
     },
     {
-      "conflict_id": "e0ba6329de2d3ca172e0",
+      "conflict_id": "c1d145269ebd37d4c8a4",
+      "isin": "GB00BSZBP530",
+      "listing_key": "OTC::RBGLD",
+      "ticker": "RBGLD",
+      "exchange": "OTC",
+      "name": "Reckitt Benckiser Group plc",
+      "asset_type": "Stock",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "GB00BSZBP530"
+    },
+    {
+      "conflict_id": "c1d145269ebd37d4c8a4",
+      "isin": "GB00BSZBP530",
+      "listing_key": "OTC::RBGPD",
+      "ticker": "RBGPD",
+      "exchange": "OTC",
+      "name": "Reckitt Benckiser Group PLC",
+      "asset_type": "Stock",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "GB00BSZBP530"
+    },
+    {
+      "conflict_id": "c1d145269ebd37d4c8a4",
       "isin": "GB00BSZBP530",
       "listing_key": "OTC::RBGPF",
       "ticker": "RBGPF",
@@ -25651,7 +25677,7 @@
       "retained_isin": "GB00BSZBP530"
     },
     {
-      "conflict_id": "e0ba6329de2d3ca172e0",
+      "conflict_id": "c1d145269ebd37d4c8a4",
       "isin": "GB00BSZBP530",
       "listing_key": "XETRA::3RB0",
       "ticker": "3RB0",
@@ -90729,69 +90755,69 @@
       "retained_isin": "US87165B1035"
     },
     {
-      "conflict_id": "35f3e2d0a25ac60be6bf",
-      "isin": "US8718291078",
+      "conflict_id": "00f3868b9214716b7fbc",
+      "isin": "US87184T1016",
       "listing_key": "FSX::SYY",
       "ticker": "SYY",
       "exchange": "FSX",
       "name": "Sysco Corporation",
       "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "US8718291078"
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "no_decisive_listing_keyed_evidence",
+      "retained_isin": "US87184T1016"
     },
     {
-      "conflict_id": "35f3e2d0a25ac60be6bf",
-      "isin": "US8718291078",
+      "conflict_id": "00f3868b9214716b7fbc",
+      "isin": "US87184T1016",
       "listing_key": "LSE::0LC6",
       "ticker": "0LC6",
       "exchange": "LSE",
       "name": "Sysco Corp.",
       "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "US8718291078"
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "no_decisive_listing_keyed_evidence",
+      "retained_isin": "US87184T1016"
     },
     {
-      "conflict_id": "35f3e2d0a25ac60be6bf",
-      "isin": "US8718291078",
+      "conflict_id": "00f3868b9214716b7fbc",
+      "isin": "US87184T1016",
       "listing_key": "NYSE::SYY",
       "ticker": "SYY",
       "exchange": "NYSE",
       "name": "Sysco Corporation",
       "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "US8718291078"
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "no_decisive_listing_keyed_evidence",
+      "retained_isin": "US87184T1016"
     },
     {
-      "conflict_id": "35f3e2d0a25ac60be6bf",
-      "isin": "US8718291078",
+      "conflict_id": "00f3868b9214716b7fbc",
+      "isin": "US87184T1016",
       "listing_key": "XETRA::SYY",
       "ticker": "SYY",
       "exchange": "XETRA",
       "name": "SYSCO CORP.          DL 1",
       "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "US8718291078"
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "no_decisive_listing_keyed_evidence",
+      "retained_isin": "US87184T1016"
     },
     {
-      "conflict_id": "35f3e2d0a25ac60be6bf",
-      "isin": "US8718291078",
+      "conflict_id": "00f3868b9214716b7fbc",
+      "isin": "US87184T1016",
       "listing_key": "XSTU::SYY",
       "ticker": "SYY",
       "exchange": "XSTU",
       "name": "SYSCO (SYY.SG)",
       "asset_type": "Stock",
       "action": "quarantined_unresolved_identifier",
-      "reason": "The conflicting family lacks a full identity name, so destructive action is not justified.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "US8718291078"
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "no_decisive_listing_keyed_evidence",
+      "retained_isin": "US87184T1016"
     },
     {
       "conflict_id": "c7eea8390fbabe3a390d",
