@@ -1,11 +1,11 @@
 # Completion Backlog
 
-Generated at: `2026-12-28T17:17:47Z`
+Generated at: `2026-12-28T19:30:41Z`
 
 ## Summary
 
 - Missing primary ISIN rows: `961`
-- Missing stock sectors: `502`
+- Missing stock sectors: `500`
 - Missing ETF categories: `68`
 - Official symbol collisions tracked in exchange references: `9456`
 - Core rows hidden only by the legacy global-ticker compatibility export: `5521`
@@ -18,7 +18,7 @@ Generated at: `2026-12-28T17:17:47Z`
 | 2 | NYSE ARCA | missing_isin_primary | 142 | candidate_for_official_followup | Official fund/trust masterfile, prospectus, or reviewed identifier feed. | yes |
 | 3 | NASDAQ | missing_isin_primary | 120 | candidate_for_official_followup | Official US exchange directories where available; EODHD or strict Yahoo for reviewed ETF residuals. | yes |
 | 4 | ASX | missing_isin_primary | 98 | candidate_for_official_followup | asx_listed_companies plus reviewed scope decision for core, extended, or exclude before identifier work. | yes |
-| 5 | FSX | missing_sector_stock | 168 | candidate_for_official_followup | Implemented official venue source layer; residual row needs a stronger official taxonomy/detail source. | yes |
+| 5 | FSX | missing_sector_stock | 167 | candidate_for_official_followup | Implemented official venue source layer; residual row needs a stronger official taxonomy/detail source. | yes |
 | 6 | TSX | missing_isin_primary | 82 | candidate_for_official_followup | Official CSD, issuer, prospectus, transfer-agent, or reviewed identifier source exposing a valid ISIN. | yes |
 | 7 | OTC | missing_sector_stock | 81 | candidate_for_official_followup | SEC SIC, issuer filings, OTCMarkets profile, or reviewed secondary company profile. | yes |
 | 8 | HKEX | missing_sector_stock | 61 | candidate_for_official_followup | Official industry classification or reviewed FinanceDatabase sector fallback. | yes |
@@ -50,7 +50,7 @@ These are orchestration candidates only. They do not authorize direct data chang
 
 | Rank | Exchange | Asset type | Missing | Venue | Source | Review |
 |---|---|---|---:|---|---|---|
-| 1 | FSX | Stock | 168 | official_full | Official industry classification or reviewed FinanceDatabase sector fallback. | yes |
+| 1 | FSX | Stock | 167 | official_full | Official industry classification or reviewed FinanceDatabase sector fallback. | yes |
 | 2 | OTC | Stock | 81 | official_full | SEC SIC, Alpha Vantage OVERVIEW, and FinanceDatabase as reviewed stock-sector signals. | yes |
 | 3 | HKEX | Stock | 61 | official_full | Official industry classification or reviewed FinanceDatabase sector fallback. | yes |
 | 4 | NSE_IN | Stock | 37 | official_full | Official industry classification or reviewed FinanceDatabase sector fallback. | yes |
@@ -79,7 +79,7 @@ These are orchestration candidates only. They do not authorize direct data chang
 
 | Rank | Exchange | Missing total | Missing stock_sector | Missing etf_category | Venue |
 |---|---|---:|---:|---:|---|
-| 1 | FSX | 168 | 168 | 0 | official_full |
+| 1 | FSX | 167 | 167 | 0 | official_full |
 | 2 | OTC | 81 | 81 | 0 | official_full |
 | 3 | HKEX | 61 | 61 | 0 | official_full |
 | 4 | XETRA | 41 | 5 | 36 | official_full |

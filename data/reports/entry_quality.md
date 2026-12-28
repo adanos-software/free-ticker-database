@@ -1,13 +1,13 @@
 # Entry Quality Report
 
-Generated at: `2026-12-28T17:41:09Z`
+Generated at: `2026-12-28T19:26:38Z`
 
 ## Status Counts
 
 | Status | Rows |
 |---|---:|
 | notice | 87 |
-| pass | 92,008 |
+| pass | 92,007 |
 | source_gap | 11,291 |
 | warn | 77 |
 
@@ -47,7 +47,7 @@ Generated at: `2026-12-28T17:41:09Z`
 | Euronext | 1,764 | 0 | 150 | 3 | 0 |
 | TSXV | 1,284 | 0 | 134 | 4 | 0 |
 | HKEX | 3,089 | 68 | 133 | 2 | 0 |
-| NYSE | 1,921 | 0 | 98 | 0 | 0 |
+| NYSE | 1,920 | 0 | 98 | 0 | 0 |
 | TASE | 709 | 0 | 92 | 0 | 0 |
 
 ## Notes

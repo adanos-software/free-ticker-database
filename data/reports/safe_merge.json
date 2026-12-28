@@ -7,25 +7,45 @@
   },
   "summary": {
     "before_rows": 103463,
-    "after_rows": 103463,
-    "overall_shrink_pct": 0.0,
-    "removed_rows": 0,
-    "evidenced_removed_rows": 0,
+    "after_rows": 103462,
+    "overall_shrink_pct": 0.000967,
+    "removed_rows": 1,
+    "evidenced_removed_rows": 1,
     "unevidenced_removed_rows": 0,
     "critical_field_changes": 0,
     "unevidenced_critical_field_changes": 0,
     "before_duplicate_listing_keys": 0,
     "after_duplicate_listing_keys": 0,
     "generated_official_change_evidence_rows": 0,
-    "generated_reviewed_transition_evidence_rows": 0
+    "generated_reviewed_transition_evidence_rows": 1
   },
   "failures": [],
   "unevidenced_removed_listing_keys": [],
-  "evidenced_removed_listing_keys": [],
+  "evidenced_removed_listing_keys": [
+    "NYSE::CPAC"
+  ],
   "unevidenced_critical_field_changes": [],
   "critical_field_changes": [],
   "generated_official_change_evidence": [],
-  "generated_reviewed_transition_evidence": [],
+  "generated_reviewed_transition_evidence": [
+    {
+      "listing_key": "NYSE::CPAC",
+      "ticker": "CPAC",
+      "exchange": "NYSE",
+      "event_type": "delisted",
+      "field_name": "",
+      "old_value": "Cementos Pacasmayo S.A.A.",
+      "new_value": "",
+      "before_row_sha256": "12d89947de75d1b735b037566c337c28f4ef64521e25ed6258339309826429eb",
+      "effective_at": "",
+      "observed_at": "2026-12-28T19:25:52Z",
+      "source_key": "sec_form25",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1221029/000114036126048017/ef20087543_25.htm",
+      "source_report": "data/review_overrides/listing_transitions.csv",
+      "observation_id": "debeb7a636fb721fc5add29b",
+      "evidence_status": "reviewed"
+    }
+  ],
   "venue_findings": [
     {
       "exchange": "ADX",
@@ -480,9 +500,9 @@
     {
       "exchange": "NYSE",
       "before_rows": 2019,
-      "after_rows": 2019,
-      "shrink_pct": 0.0,
-      "removed_rows": 0,
+      "after_rows": 2018,
+      "shrink_pct": 0.049529,
+      "removed_rows": 1,
       "unevidenced_removed_rows": 0,
       "status": "pass"
     },
