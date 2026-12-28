@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-28T15:22:17Z",
+  "generated_at": "2026-12-28T16:01:12Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
-  "conflict_count": 2187,
-  "decision_rows": 7319,
+  "conflict_count": 2185,
+  "decision_rows": 7312,
   "action_counts": {
-    "kept_listing_keyed_identifier": 1333,
-    "proposed_clear_conflicting_identifier": 1078,
-    "quarantined_unresolved_identifier": 4908
+    "kept_listing_keyed_identifier": 1331,
+    "proposed_clear_conflicting_identifier": 1077,
+    "quarantined_unresolved_identifier": 4904
   },
   "cleared_rows": 0,
-  "proposed_clear_rows": 1078,
-  "quarantined_rows": 4908,
-  "retained_rows": 1333,
+  "proposed_clear_rows": 1077,
+  "quarantined_rows": 4904,
+  "retained_rows": 1331,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
     {
@@ -15275,58 +15275,6 @@
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
       "evidence_status": "conflicting_official_exact_matches",
       "retained_isin": "DE000A1TNUT7"
-    },
-    {
-      "conflict_id": "be50f4fc15f69903f818",
-      "isin": "DE000A1TNWJ4",
-      "listing_key": "FSX::MPCK",
-      "ticker": "MPCK",
-      "exchange": "FSX",
-      "name": "MPC Oceanic Group AG",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "DE000A1TNWJ4"
-    },
-    {
-      "conflict_id": "be50f4fc15f69903f818",
-      "isin": "DE000A1TNWJ4",
-      "listing_key": "XETRA::MPCG",
-      "ticker": "MPCG",
-      "exchange": "XETRA",
-      "name": "MPC OCEANIC GROUP AG",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "DE000A1TNWJ4"
-    },
-    {
-      "conflict_id": "be50f4fc15f69903f818",
-      "isin": "DE000A1TNWJ4",
-      "listing_key": "XETRA::MPCK",
-      "ticker": "MPCK",
-      "exchange": "XETRA",
-      "name": "MPC MUENCHMEYER PETERSEN CAPITAL",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "DE000A1TNWJ4"
-    },
-    {
-      "conflict_id": "be50f4fc15f69903f818",
-      "isin": "DE000A1TNWJ4",
-      "listing_key": "XSTU::MPCK",
-      "ticker": "MPCK",
-      "exchange": "XSTU",
-      "name": "MPC CAPITAL (MPCK.SG)",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "DE000A1TNWJ4"
     },
     {
       "conflict_id": "0931269b887c9b35c067",
@@ -71671,45 +71619,6 @@
       "retained_isin": "US1330341082"
     },
     {
-      "conflict_id": "b3e18d8a795ae483a6fc",
-      "isin": "US1344291091",
-      "listing_key": "FSX::CSC",
-      "ticker": "CSC",
-      "exchange": "FSX",
-      "name": "Campbell Soup Company",
-      "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "US1344291091"
-    },
-    {
-      "conflict_id": "b3e18d8a795ae483a6fc",
-      "isin": "US1344291091",
-      "listing_key": "LSE::0HST",
-      "ticker": "0HST",
-      "exchange": "LSE",
-      "name": "Campbell Soup Co.",
-      "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "US1344291091"
-    },
-    {
-      "conflict_id": "b3e18d8a795ae483a6fc",
-      "isin": "US1344291091",
-      "listing_key": "NASDAQ::CPB",
-      "ticker": "CPB",
-      "exchange": "NASDAQ",
-      "name": "The Campbell's Company",
-      "asset_type": "Stock",
-      "action": "proposed_clear_conflicting_identifier",
-      "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "US1344291091"
-    },
-    {
       "conflict_id": "4fa66d08c986c9975d64",
       "isin": "US1405011073",
       "listing_key": "NASDAQ::CSWC",
@@ -73015,7 +72924,7 @@
       "listing_key": "FSX::CM9",
       "ticker": "CM9",
       "exchange": "FSX",
-      "name": "CommScope Holding Company Inc",
+      "name": "Vistance Networks, Inc.",
       "asset_type": "Stock",
       "action": "proposed_clear_conflicting_identifier",
       "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
