@@ -1,6 +1,6 @@
 # ISIN Identity Collision Review Queue
 
-Generated: `2026-12-27T22:33:19Z`
+Generated: `2026-12-28T09:52:18Z`
 
 Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by distinct issuer names (a provable anomaly) and applies no ISIN, country, or name change without official listing-keyed evidence.
 
@@ -8,19 +8,19 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 
 | Metric | Value |
 | --- | ---: |
-| Collision groups | 111 |
-| Listings involved | 324 |
-| Ticker-collision groups | 27 |
-| Open groups | 25 |
-| Closed same-issuer reviewed | 86 |
+| Collision groups | 109 |
+| Listings involved | 319 |
+| Ticker-collision groups | 26 |
+| Open groups | 24 |
+| Closed same-issuer reviewed | 85 |
 | Direct identifier apply allowed rows | 0 |
 
 ## Decision Candidates
 
 | Decision candidate | Groups |
 | --- | ---: |
-| isin_shared_by_distinct_issuers | 84 |
-| ticker_collision_isin_misassignment_suspected | 27 |
+| isin_shared_by_distinct_issuers | 83 |
+| ticker_collision_isin_misassignment_suspected | 26 |
 
 ## Next Review Batches
 
@@ -37,17 +37,17 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 | isin_shared_by_distinct_issuers | Switzerland | 4 |
 | isin_shared_by_distinct_issuers | Canada | 3 |
 | isin_shared_by_distinct_issuers | China | 3 |
-| isin_shared_by_distinct_issuers | France | 3 |
-| ticker_collision_isin_misassignment_suspected | India | 3 |
 | ticker_collision_isin_misassignment_suspected | Ireland | 3 |
 | isin_shared_by_distinct_issuers | Australia | 2 |
 | isin_shared_by_distinct_issuers | Bermuda | 2 |
+| isin_shared_by_distinct_issuers | France | 2 |
 | isin_shared_by_distinct_issuers | Ireland | 2 |
 | isin_shared_by_distinct_issuers | Italy | 2 |
 | isin_shared_by_distinct_issuers | Japan | 2 |
 | isin_shared_by_distinct_issuers | Mexico | 2 |
 | isin_shared_by_distinct_issuers | unknown | 2 |
 | ticker_collision_isin_misassignment_suspected | Canada | 2 |
+| ticker_collision_isin_misassignment_suspected | India | 2 |
 | ticker_collision_isin_misassignment_suspected | United Kingdom | 2 |
 | isin_shared_by_distinct_issuers | Belgium | 1 |
 | isin_shared_by_distinct_issuers | Denmark | 1 |
@@ -71,7 +71,6 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 | SG1T75931496 | Singapore | 4 | - | Singapore Telecommunications Limited \| Singtel 10 |
 | US47759T1007 | United States | 4 | - | Jinko Holdings Limited \| JinkoSolar Holding Co., Ltd. |
 | CA00809Q1054 | Canada | 3 | - | Aetherion Technologies Inc. \| Westport Fuel Systems Inc. |
-| FR001400NLM4 | France | 3 | - | EMEIS SA \| Orpea SA |
 | GRS298343005 | Greece | 3 | - | HELLENiQ ENERGY Holdings S.A. \| Hellenic Petroleum S.A |
 | INE288A01013 | India | 3 | - | Bajaj Nivesh Limited \| Maharashtra Scooters Limited |
 | INE398B01018 | India | 3 | - | MRO-TEK Networks Limited \| UMIYA BUILDCON LIMITED |

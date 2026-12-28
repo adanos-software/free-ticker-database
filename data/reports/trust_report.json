@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-27T22:31:39Z",
+    "generated_at": "2026-12-28T09:52:20Z",
     "source_files": {
       "listings_csv": "data/listings.csv",
       "instrument_scopes_csv": "data/instrument_scopes.csv",
@@ -33,10 +33,10 @@
   "completeness": {
     "isin": {
       "n": 65728,
-      "filled": 64766,
-      "missing": 962,
+      "filled": 64767,
+      "missing": 961,
       "pct": 98.54,
-      "fills_needed_for_99": 305,
+      "fills_needed_for_99": 304,
       "pass": false
     },
     "country": {
@@ -49,8 +49,8 @@
     },
     "taxonomy": {
       "n": 65728,
-      "filled": 65177,
-      "missing": 551,
+      "filled": 65178,
+      "missing": 550,
       "pct": 99.16,
       "fills_needed_for_99": 0,
       "pass": true
@@ -72,7 +72,7 @@
     "missing_sector_by_exchange": {
       "FSX": 180,
       "HKEX": 61,
-      "NSE_IN": 39,
+      "NSE_IN": 38,
       "NASDAQ": 30,
       "CSE_LK": 20,
       "BSE_IN": 16,
@@ -96,14 +96,14 @@
   "identity": {
     "official_isin_mismatch": 25,
     "official_name_mismatch": 16,
-    "open_collision_groups": 25,
-    "quarantine_unresolved": 1344,
-    "quarantine_proposed_clear": 290,
-    "quarantine_kept": 535
+    "open_collision_groups": 24,
+    "quarantine_unresolved": 1342,
+    "quarantine_proposed_clear": 291,
+    "quarantine_kept": 534
   },
   "entry_quality_status": {
-    "pass": 61749,
-    "source_gap": 3896,
+    "pass": 61751,
+    "source_gap": 3894,
     "warn": 45,
     "notice": 38
   },
@@ -115,7 +115,7 @@
         "official_isin_mismatch": 25,
         "official_isin_mismatch_unexpected": 0,
         "official_isin_mismatch_reviewed_holds": 25,
-        "open_collision_groups": 25,
+        "open_collision_groups": 24,
         "sample_mismatch": [],
         "sample_collision_isins": [
           "GB00BNGDN821",
@@ -136,10 +136,10 @@
       "status": "fail",
       "details": {
         "n": 65728,
-        "filled": 64766,
-        "missing": 962,
+        "filled": 64767,
+        "missing": 961,
         "pct": 98.54,
-        "fills_needed_for_99": 305,
+        "fills_needed_for_99": 304,
         "pass": false
       }
     },
@@ -148,8 +148,8 @@
       "status": "pass",
       "details": {
         "n": 65728,
-        "filled": 65177,
-        "missing": 551,
+        "filled": 65178,
+        "missing": 550,
         "pct": 99.16,
         "fills_needed_for_99": 0,
         "pass": true
