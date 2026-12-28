@@ -1,6 +1,6 @@
 # Entry Quality Report
 
-Generated at: `2026-12-28T20:00:23Z`
+Generated at: `2026-12-28T20:20:59Z`
 
 ## Status Counts
 
@@ -18,7 +18,7 @@ Generated at: `2026-12-28T20:00:23Z`
 | official_reference_gap | 6,768 |
 | venue_missing_official_source | 3,287 |
 | expected_missing_primary_isin | 962 |
-| missing_stock_sector | 472 |
+| missing_stock_sector | 471 |
 | low_company_name_overlap | 88 |
 | missing_etf_category | 74 |
 | official_isin_mismatch | 31 |

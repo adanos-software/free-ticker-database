@@ -1,11 +1,11 @@
 {
   "summary": {
-    "generated_at": "2026-12-28T20:00:36Z",
-    "rows": 8299,
+    "generated_at": "2026-12-28T20:21:09Z",
+    "rows": 8298,
     "outcome_totals": {
       "accepted_source_gap": 5077,
       "core_exclusion_candidate": 875,
-      "official_fill_required": 2347
+      "official_fill_required": 2346
     },
     "class_totals": {
       "adr_cdr_or_depositary_identifier_gap": 7,
@@ -14,7 +14,7 @@
       "commodity_etf_category_gap": 4,
       "debt_or_securitized_identifier_gap": 114,
       "equity_etf_category_gap": 9,
-      "exchange_industry_source_gap": 16,
+      "exchange_industry_source_gap": 15,
       "fixed_income_etf_category_gap": 2,
       "fund_or_trust_identifier_gap": 671,
       "fundlike_stock_sector_gap": 29,
@@ -37,7 +37,7 @@
       "missing_isin_primary:official_fill_required": 1,
       "missing_sector_stock:accepted_source_gap": 446,
       "missing_sector_stock:core_exclusion_candidate": 39,
-      "missing_sector_stock:official_fill_required": 16,
+      "missing_sector_stock:official_fill_required": 15,
       "official_reference_gap:accepted_source_gap": 4438,
       "official_reference_gap:official_fill_required": 2330
     },
@@ -101427,23 +101427,6 @@
       "exchange": "XSTU",
       "asset_type": "Stock",
       "name": "Reliq Health Technologies Inc",
-      "gap_class": "exchange_industry_source_gap",
-      "source_of_truth_outcome": "official_fill_required",
-      "core_action": "keep_in_current_scope",
-      "fill_action": "fill_from_source",
-      "review_needed": "true",
-      "decision_policy": "Keep the row in scope and fill only from an official or reviewed source that satisfies the source gate.",
-      "next_action": "Prioritize source acquisition or parser work for this class before any manual override.",
-      "source_gate": "Exact exchange/symbol/name mapped to canonical stock sector."
-    },
-    {
-      "field": "missing_sector_stock",
-      "target_field": "stock_sector",
-      "listing_key": "XSTU::PTI",
-      "ticker": "PTI",
-      "exchange": "XSTU",
-      "asset_type": "Stock",
-      "name": "PT Telkom Indonesia (Persero) Tbk",
       "gap_class": "exchange_industry_source_gap",
       "source_of_truth_outcome": "official_fill_required",
       "core_action": "keep_in_current_scope",
