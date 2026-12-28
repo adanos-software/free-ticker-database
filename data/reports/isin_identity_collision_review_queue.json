@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-28T14:40:27Z",
+    "generated_at": "2026-12-28T15:29:44Z",
     "policy": "ISIN identity collisions are reported for review only. No ISIN, country, name, or scope change is authorized without official listing-keyed evidence.",
     "source_files": {
       "listings_csv": "data/listings.csv",
@@ -352,62 +352,6 @@
       "review_gate": "Do not change, blank, or reassign any ISIN, country, or name until official listing-keyed identifier evidence (national numbering agency / issuer / exchange security master) confirms which listing holds the ISIN.",
       "review_queue": "manual_isin_identity_review",
       "shared_tickers": "AINN"
-    },
-    {
-      "_members": [
-        {
-          "asset_type": "Stock",
-          "country": "United States",
-          "country_code": "US",
-          "exchange": "FSX",
-          "listing_key": "FSX::CM9",
-          "name": "CommScope Holding Company Inc",
-          "ticker": "CM9"
-        },
-        {
-          "asset_type": "Stock",
-          "country": "United States",
-          "country_code": "US",
-          "exchange": "NASDAQ",
-          "listing_key": "NASDAQ::VISN",
-          "name": "Vistance Networks, Inc.",
-          "ticker": "VISN"
-        },
-        {
-          "asset_type": "Stock",
-          "country": "United States",
-          "country_code": "US",
-          "exchange": "XETRA",
-          "listing_key": "XETRA::CM9",
-          "name": "VISTANCE NETW.INC.DL-,01",
-          "ticker": "CM9"
-        },
-        {
-          "asset_type": "Stock",
-          "country": "United States",
-          "country_code": "US",
-          "exchange": "XSTU",
-          "listing_key": "XSTU::CM9",
-          "name": "Vistance Networks, Inc.",
-          "ticker": "CM9"
-        }
-      ],
-      "closure_status": "closed_same_issuer_reviewed",
-      "cluster_count": "2",
-      "collision_signals": "name_clusters_disjoint;ticker_collision;registered_country_known",
-      "decision_candidate": "ticker_collision_isin_misassignment_suspected",
-      "isin": "US20337X1090",
-      "isin_valid": "true",
-      "listing_count": "4",
-      "listing_keys": "FSX::CM9|NASDAQ::VISN|XETRA::CM9|XSTU::CM9",
-      "member_exchanges": "FSX | NASDAQ | XETRA | XSTU",
-      "member_names": "CommScope Holding Company Inc | Vistance Networks, Inc.",
-      "member_tickers": "CM9 | VISN",
-      "recommended_next_source": "Official national numbering agency (ISIN registry) or issuer/exchange security master keyed to the exact listing_key.",
-      "registered_country": "United States",
-      "review_gate": "Do not change, blank, or reassign any ISIN, country, or name until official listing-keyed identifier evidence (national numbering agency / issuer / exchange security master) confirms which listing holds the ISIN.",
-      "review_queue": "manual_isin_identity_review",
-      "shared_tickers": "CM9"
     },
     {
       "_members": [
@@ -5073,18 +5017,18 @@
     "advisory_policy": {
       "direct_identifier_apply_allowed_rows": 0,
       "identity_change_authorized": false,
-      "review_required_groups": 109,
+      "review_required_groups": 108,
       "source_gate": "ISIN identity collision rows are advisory only; apply no ISIN, country, name, scope, merge, or dedupe change without listing-keyed official identifier evidence and reviewer approval."
     },
-    "closed_groups": 84,
-    "collision_groups": 109,
+    "closed_groups": 83,
+    "collision_groups": 108,
     "decision_candidate_totals": {
       "isin_shared_by_distinct_issuers": 83,
-      "ticker_collision_isin_misassignment_suspected": 26
+      "ticker_collision_isin_misassignment_suspected": 25
     },
     "direct_identifier_apply_allowed_rows": 0,
-    "generated_at": "2026-12-28T14:40:27Z",
-    "listings_involved": 320,
+    "generated_at": "2026-12-28T15:29:44Z",
+    "listings_involved": 316,
     "next_review_batches": [
       {
         "collision_groups": 25,
@@ -5092,7 +5036,7 @@
         "registered_country": "United States"
       },
       {
-        "collision_groups": 10,
+        "collision_groups": 9,
         "decision_candidate": "ticker_collision_isin_misassignment_suspected",
         "registered_country": "United States"
       },
@@ -5255,9 +5199,9 @@
       "Sweden": 5,
       "Switzerland": 4,
       "United Kingdom": 2,
-      "United States": 35,
+      "United States": 34,
       "unknown": 2
     },
-    "ticker_collision_groups": 26
+    "ticker_collision_groups": 25
   }
 }
