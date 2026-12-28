@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "generated_at": "2026-12-28T11:17:41Z",
-    "rows": 134290,
+    "generated_at": "2026-12-28T13:31:32Z",
+    "rows": 134295,
     "source_files": {
       "tickers_csv": "data/tickers.csv",
       "aliases_csv": "data/aliases.csv"
@@ -9,20 +9,20 @@
   },
   "summary": {
     "status_counts": {
-      "reject": 69622,
-      "accept": 64180,
+      "reject": 69621,
+      "accept": 64186,
       "review": 488
     },
     "detection_policy_counts": {
-      "identifier_only": 69620,
-      "safe_natural_language": 64180,
+      "identifier_only": 69619,
+      "safe_natural_language": 64186,
       "symbol_alias_only": 487,
       "blocked": 2,
       "context_required": 1
     },
     "reason_counts": {
-      "identifier_alias": 69620,
-      "accepted_name_alias": 64180,
+      "identifier_alias": 69619,
+      "accepted_name_alias": 64186,
       "same_as_ticker": 481,
       "exchange_ticker_alias": 6,
       "generic_fund_or_trust_wrapper": 2,
@@ -36,12 +36,12 @@
         "reject": 65557
       },
       "name": {
-        "accept": 64180,
+        "accept": 64186,
         "review": 482,
         "reject": 2
       },
       "wkn": {
-        "reject": 4063
+        "reject": 4062
       }
     }
   },
@@ -603,7 +603,7 @@
       },
       {
         "ticker": "000007",
-        "alias": "shenzhen zero-seven",
+        "alias": "shenzhen quanxinhao",
         "alias_type": "name",
         "status": "accept",
         "detection_policy": "safe_natural_language",
