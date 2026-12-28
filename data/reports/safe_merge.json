@@ -12,7 +12,7 @@
     "removed_rows": 0,
     "evidenced_removed_rows": 0,
     "unevidenced_removed_rows": 0,
-    "critical_field_changes": 0,
+    "critical_field_changes": 13,
     "unevidenced_critical_field_changes": 0,
     "before_duplicate_listing_keys": 0,
     "after_duplicate_listing_keys": 0,
@@ -23,7 +23,86 @@
   "unevidenced_removed_listing_keys": [],
   "evidenced_removed_listing_keys": [],
   "unevidenced_critical_field_changes": [],
-  "critical_field_changes": [],
+  "critical_field_changes": [
+    {
+      "listing_key": "BSE_IN::KOTHARIPRO",
+      "field_name": "stock_sector",
+      "old_value": "Consumer Staples",
+      "new_value": "Industrials"
+    },
+    {
+      "listing_key": "LSE::BLU",
+      "field_name": "stock_sector",
+      "old_value": "Health Care",
+      "new_value": "Financials"
+    },
+    {
+      "listing_key": "NASDAQ::EDBL",
+      "field_name": "isin",
+      "old_value": "US28059P5017",
+      "new_value": "US28059P7096"
+    },
+    {
+      "listing_key": "NASDAQ::NXL",
+      "field_name": "isin",
+      "old_value": "US65345B2016",
+      "new_value": "US65345B3006"
+    },
+    {
+      "listing_key": "NASDAQ::QVCGP",
+      "field_name": "stock_sector",
+      "old_value": "Financials",
+      "new_value": "Consumer Discretionary"
+    },
+    {
+      "listing_key": "NSE_IN::HEGRAPHITE",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Industrials"
+    },
+    {
+      "listing_key": "NSE_IN::KOTHARIPRO",
+      "field_name": "stock_sector",
+      "old_value": "Consumer Staples",
+      "new_value": "Industrials"
+    },
+    {
+      "listing_key": "OTC::ELRXF",
+      "field_name": "stock_sector",
+      "old_value": "Information Technology",
+      "new_value": "Consumer Discretionary"
+    },
+    {
+      "listing_key": "SSE::600048",
+      "field_name": "name",
+      "old_value": "Poly Real Estate Group Co Ltd",
+      "new_value": "Poly Developments and Holdings Group Co Ltd"
+    },
+    {
+      "listing_key": "SSE::600515",
+      "field_name": "name",
+      "old_value": "Hainan HNA Infrastructure Investment Group Co Ltd",
+      "new_value": "Hainan Airport Infrastructure Co Ltd"
+    },
+    {
+      "listing_key": "SZSE::002565",
+      "field_name": "name",
+      "old_value": "Shanghai Luxin Packing Materials Science&Technology Co Ltd",
+      "new_value": "Shanghai Shunho New Materials Technology Co Ltd"
+    },
+    {
+      "listing_key": "SZSE::002758",
+      "field_name": "stock_sector",
+      "old_value": "Health Care",
+      "new_value": "Consumer Discretionary"
+    },
+    {
+      "listing_key": "XSTU::GX6",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Industrials"
+    }
+  ],
   "generated_official_change_evidence": [],
   "generated_reviewed_transition_evidence": [],
   "venue_findings": [
