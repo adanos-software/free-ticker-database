@@ -1,5 +1,5 @@
 {
-  "status": "pass",
+  "status": "fail",
   "thresholds": {
     "total_shrink_pct": 0.25,
     "venue_shrink_pct": 2.0,
@@ -12,18 +12,94 @@
     "removed_rows": 0,
     "evidenced_removed_rows": 0,
     "unevidenced_removed_rows": 0,
-    "critical_field_changes": 0,
-    "unevidenced_critical_field_changes": 0,
+    "critical_field_changes": 8,
+    "unevidenced_critical_field_changes": 4,
     "before_duplicate_listing_keys": 0,
     "after_duplicate_listing_keys": 0,
     "generated_official_change_evidence_rows": 0,
     "generated_reviewed_transition_evidence_rows": 0
   },
-  "failures": [],
+  "failures": [
+    "4 critical field changes lack exact evidence"
+  ],
   "unevidenced_removed_listing_keys": [],
   "evidenced_removed_listing_keys": [],
-  "unevidenced_critical_field_changes": [],
-  "critical_field_changes": [],
+  "unevidenced_critical_field_changes": [
+    {
+      "listing_key": "FSX::QSV",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
+      "new_value": "Financials"
+    },
+    {
+      "listing_key": "NASDAQ::NSYS",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
+      "new_value": "Health Care"
+    },
+    {
+      "listing_key": "OTC::FRVWY",
+      "field_name": "stock_sector",
+      "old_value": "Energy",
+      "new_value": "Industrials"
+    },
+    {
+      "listing_key": "SZSE::300391",
+      "field_name": "stock_sector",
+      "old_value": "Consumer Discretionary",
+      "new_value": "Health Care"
+    }
+  ],
+  "critical_field_changes": [
+    {
+      "listing_key": "FSX::QSV",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
+      "new_value": "Financials"
+    },
+    {
+      "listing_key": "HKEX::08645",
+      "field_name": "name",
+      "old_value": "BYTE META",
+      "new_value": "MEKONG SCOMPUTE"
+    },
+    {
+      "listing_key": "NASDAQ::NSYS",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
+      "new_value": "Health Care"
+    },
+    {
+      "listing_key": "NASDAQ::SLM",
+      "field_name": "isin",
+      "old_value": "",
+      "new_value": "US78442P1066"
+    },
+    {
+      "listing_key": "NASDAQ::STRD",
+      "field_name": "isin",
+      "old_value": "",
+      "new_value": "US5949728613"
+    },
+    {
+      "listing_key": "OTC::FRVWY",
+      "field_name": "stock_sector",
+      "old_value": "Energy",
+      "new_value": "Industrials"
+    },
+    {
+      "listing_key": "SZSE::300391",
+      "field_name": "name",
+      "old_value": "Kangyue Technology Co Ltd",
+      "new_value": "Changjiang Pharmaceutical Group Co Ltd"
+    },
+    {
+      "listing_key": "SZSE::300391",
+      "field_name": "stock_sector",
+      "old_value": "Consumer Discretionary",
+      "new_value": "Health Care"
+    }
+  ],
   "generated_official_change_evidence": [],
   "generated_reviewed_transition_evidence": [],
   "venue_findings": [
