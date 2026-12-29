@@ -154,25 +154,6 @@
     },
     {
       "asset_type": "All",
-      "confidence_policy": "Official exchange feed can be accepted after exact symbol/share-class and checksum gates; secondary feeds require audit reports and reviewed overrides.",
-      "etf_missing_count": 8,
-      "exchange": "SZSE",
-      "field": "missing_isin_primary",
-      "missing_count": 11,
-      "notes": "China gaps are mixed stocks and ETFs; handle asset types separately.",
-      "official_source_count": 3,
-      "priority_bucket": "ranked_by_missing_count",
-      "priority_rank": 9,
-      "recommended_source": "Official SSE/SZSE share and ETF feeds first; reviewed EODHD/XTB fallback only for unresolved rows.",
-      "reference_scopes": "listed_companies_subset",
-      "review_needed": true,
-      "script": "scripts/fetch_exchange_masterfiles.py --source <sse_or_szse_feed>; scripts/backfill_eodhd_metadata.py",
-      "stock_missing_count": 3,
-      "target_field": "isin",
-      "venue_status": "official_partial"
-    },
-    {
-      "asset_type": "All",
       "confidence_policy": "Broker/API candidates must write audit reports and pass venue, type, name, expected US prefix, numeric-token, and checksum gates before reviewed apply.",
       "etf_missing_count": 3,
       "exchange": "NYSE",
@@ -181,7 +162,7 @@
       "notes": "Residual US gaps are mostly ETF tails; keep in small batches.",
       "official_source_count": 3,
       "priority_bucket": "ranked_by_missing_count",
-      "priority_rank": 10,
+      "priority_rank": 9,
       "recommended_source": "Official US exchange directories where available; EODHD or strict Yahoo for reviewed ETF residuals.",
       "reference_scopes": "corporate_action_daily_list|exchange_directory",
       "review_needed": true,
@@ -189,6 +170,25 @@
       "stock_missing_count": 8,
       "target_field": "isin",
       "venue_status": "official_full"
+    },
+    {
+      "asset_type": "All",
+      "confidence_policy": "Official exchange feed can be accepted after exact symbol/share-class and checksum gates; secondary feeds require audit reports and reviewed overrides.",
+      "etf_missing_count": 8,
+      "exchange": "SZSE",
+      "field": "missing_isin_primary",
+      "missing_count": 10,
+      "notes": "China gaps are mixed stocks and ETFs; handle asset types separately.",
+      "official_source_count": 3,
+      "priority_bucket": "ranked_by_missing_count",
+      "priority_rank": 10,
+      "recommended_source": "Official SSE/SZSE share and ETF feeds first; reviewed EODHD/XTB fallback only for unresolved rows.",
+      "reference_scopes": "listed_companies_subset",
+      "review_needed": true,
+      "script": "scripts/fetch_exchange_masterfiles.py --source <sse_or_szse_feed>; scripts/backfill_eodhd_metadata.py",
+      "stock_missing_count": 2,
+      "target_field": "isin",
+      "venue_status": "official_partial"
     },
     {
       "asset_type": "All",
@@ -1244,10 +1244,10 @@
     },
     "field_totals": {
       "missing_etf_category": 68,
-      "missing_isin_primary": 925,
+      "missing_isin_primary": 924,
       "missing_sector_stock": 498
     },
-    "generated_at": "2026-12-28T22:54:01Z",
+    "generated_at": "2026-12-29T01:33:14Z",
     "legacy_primary_ticker_collision_rows": 5516,
     "model_notes": {
       "listing_key_first": "The core security model is now listing_key-first. Global ticker uniqueness only remains as a compatibility constraint in tickers.csv.",

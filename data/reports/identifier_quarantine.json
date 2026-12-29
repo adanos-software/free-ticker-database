@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-28T22:51:40Z",
+  "generated_at": "2026-12-29T01:30:48Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
-  "conflict_count": 2185,
-  "decision_rows": 7313,
+  "conflict_count": 2184,
+  "decision_rows": 7311,
   "action_counts": {
-    "kept_listing_keyed_identifier": 1334,
+    "kept_listing_keyed_identifier": 1333,
     "proposed_clear_conflicting_identifier": 1078,
-    "quarantined_unresolved_identifier": 4901
+    "quarantined_unresolved_identifier": 4900
   },
   "cleared_rows": 0,
   "proposed_clear_rows": 1078,
-  "quarantined_rows": 4901,
-  "retained_rows": 1334,
+  "quarantined_rows": 4900,
+  "retained_rows": 1333,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
     {
@@ -22386,32 +22386,6 @@
       "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
       "evidence_status": "official_exact_listing_match",
       "retained_isin": "FR0011023621"
-    },
-    {
-      "conflict_id": "4b36f5dba2644207a674",
-      "isin": "FR0011040500",
-      "listing_key": "Euronext::74SW",
-      "ticker": "74SW",
-      "exchange": "Euronext",
-      "name": "74SOFTWARE",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "The listing identity is unresolved; the existing assertion is quarantined without mutation.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "FR0011040500"
-    },
-    {
-      "conflict_id": "4b36f5dba2644207a674",
-      "isin": "FR0011040500",
-      "listing_key": "LSE::0P5L",
-      "ticker": "0P5L",
-      "exchange": "LSE",
-      "name": "Axway Software S.A.",
-      "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "FR0011040500"
     },
     {
       "conflict_id": "824b4dc4fdaca1029974",

@@ -1,10 +1,10 @@
 # Completion Backlog
 
-Generated at: `2026-12-28T22:54:01Z`
+Generated at: `2026-12-29T01:33:14Z`
 
 ## Summary
 
-- Missing primary ISIN rows: `925`
+- Missing primary ISIN rows: `924`
 - Missing stock sectors: `498`
 - Missing ETF categories: `68`
 - Official symbol collisions tracked in exchange references: `9456`
@@ -41,8 +41,8 @@ These are orchestration candidates only. They do not authorize direct data chang
 | 6 | TSXV | All | 47 | official_full | TMX official issuer/ETF feeds first; EODHD and strict Yahoo only as reviewed fallbacks. | yes |
 | 7 | NEO | All | 40 | official_full | TMX official issuer/ETF feeds first; EODHD and strict Yahoo only as reviewed fallbacks. | yes |
 | 8 | SSE_CL | All | 17 | official_full | Official exchange masterfile or reviewed secondary identifier source. | yes |
-| 9 | SZSE | All | 11 | official_partial | Official SSE/SZSE share and ETF feeds first; reviewed EODHD/XTB fallback only for unresolved rows. | yes |
-| 10 | NYSE | All | 11 | official_full | Official US exchange directories where available; EODHD or strict Yahoo for reviewed ETF residuals. | yes |
+| 9 | NYSE | All | 11 | official_full | Official US exchange directories where available; EODHD or strict Yahoo for reviewed ETF residuals. | yes |
+| 10 | SZSE | All | 10 | official_partial | Official SSE/SZSE share and ETF feeds first; reviewed EODHD/XTB fallback only for unresolved rows. | yes |
 | 11 | B3 | All | 10 | official_full | Official B3 InstrumentsEquities first; FinanceDatabase reviewed fallback for residual identifiers. | yes |
 | 12 | SET | All | 10 | official_full | Official exchange masterfile or reviewed secondary identifier source. | yes |
 
