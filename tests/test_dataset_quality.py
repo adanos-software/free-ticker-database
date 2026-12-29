@@ -3204,7 +3204,7 @@ def test_sto_review_overrides_drop_m8g_and_int_and_enrich_ver():
     listings_csv = load_csv("listings.csv")
     listings_by_key = {(row["ticker"], row["exchange"]): row for row in listings_csv}
     ver = listings_by_key[("VER", "STO")]
-    assert ver["name"] == "Verve Group"
+    assert ver["name"] == "Verve Group Media SE"
     assert ver["country"] == "Ireland"
     assert ver["country_code"] == "IE"
     assert ver["isin"] == "IE000ZVY0237"

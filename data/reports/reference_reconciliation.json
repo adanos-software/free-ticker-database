@@ -5,16 +5,16 @@
     "classification_counts": {
       "alternate_listing_line": 5143,
       "ambiguous_same_venue_identifier": 200,
-      "exact_identity_conflict": 12599,
-      "exact_match": 105927,
+      "exact_identity_conflict": 12600,
+      "exact_match": 105926,
       "missing_from_database": 38749,
       "normalization_candidate": 1857,
       "out_of_scope": 8224
     },
-    "coverage_credited_keys": 105927,
+    "coverage_credited_keys": 105926,
     "unclassified_rows": 0,
     "in_scope_missing_rows": 38749,
-    "identity_conflict_rows": 12599,
+    "identity_conflict_rows": 12600,
     "mapping_candidate_rows": 1857
   },
   "rows": [
@@ -121893,7 +121893,7 @@
     {"reconciliation_key":"otc_markets_stock_screener::OTC::MGHCF","source_key":"otc_markets_stock_screener","reference_key":"OTC::MGHCF","exchange":"OTC","ticker":"MGHCF","asset_types":"Stock","names":"MINCO CAP CORP","isins":"","reference_scopes":"exchange_directory","source_row_count":1,"classification":"exact_match","coverage_credit":"true","matched_listing_keys":"OTC::MGHCF","evidence":"Venue, symbol, and instrument identity match exactly."},
     {"reconciliation_key":"otc_markets_stock_screener::OTC::MGHL","source_key":"otc_markets_stock_screener","reference_key":"OTC::MGHL","exchange":"OTC","ticker":"MGHL","asset_types":"Stock","names":"MORGAN GROUP HOLDING CO","isins":"","reference_scopes":"exchange_directory","source_row_count":1,"classification":"exact_match","coverage_credit":"true","matched_listing_keys":"OTC::MGHL","evidence":"Venue, symbol, and instrument identity match exactly."},
     {"reconciliation_key":"otc_markets_stock_screener::OTC::MGHTF","source_key":"otc_markets_stock_screener","reference_key":"OTC::MGHTF","exchange":"OTC","ticker":"MGHTF","asset_types":"Stock","names":"MERCURY NZ LTD ORD","isins":"","reference_scopes":"exchange_directory","source_row_count":1,"classification":"exact_match","coverage_credit":"true","matched_listing_keys":"OTC::MGHTF","evidence":"Venue, symbol, and instrument identity match exactly."},
-    {"reconciliation_key":"otc_markets_stock_screener::OTC::MGIMF","source_key":"otc_markets_stock_screener","reference_key":"OTC::MGIMF","exchange":"OTC","ticker":"MGIMF","asset_types":"Stock","names":"MGI MEDIA & GAMES INVEST","isins":"","reference_scopes":"exchange_directory","source_row_count":1,"classification":"exact_match","coverage_credit":"true","matched_listing_keys":"OTC::MGIMF","evidence":"Venue, symbol, and instrument identity match exactly."},
+    {"reconciliation_key":"otc_markets_stock_screener::OTC::MGIMF","source_key":"otc_markets_stock_screener","reference_key":"OTC::MGIMF","exchange":"OTC","ticker":"MGIMF","asset_types":"Stock","names":"MGI MEDIA & GAMES INVEST","isins":"","reference_scopes":"exchange_directory","source_row_count":1,"classification":"exact_identity_conflict","coverage_credit":"false","matched_listing_keys":"OTC::MGIMF","evidence":"official and current names do not form one conservative identity family"},
     {"reconciliation_key":"otc_markets_stock_screener::OTC::MGLLF","source_key":"otc_markets_stock_screener","reference_key":"OTC::MGLLF","exchange":"OTC","ticker":"MGLLF","asset_types":"Stock","names":"MAGELLAN FINCL GP LTD","isins":"","reference_scopes":"exchange_directory","source_row_count":1,"classification":"exact_identity_conflict","coverage_credit":"false","matched_listing_keys":"OTC::MGLLF","evidence":"official and current names do not form one conservative identity family"},
     {"reconciliation_key":"otc_markets_stock_screener::OTC::MGLUY","source_key":"otc_markets_stock_screener","reference_key":"OTC::MGLUY","exchange":"OTC","ticker":"MGLUY","asset_types":"Stock","names":"MAGAZINE LUIZA U/ADR","isins":"","reference_scopes":"exchange_directory","source_row_count":1,"classification":"exact_match","coverage_credit":"true","matched_listing_keys":"OTC::MGLUY","evidence":"Venue, symbol, and instrument identity match exactly."},
     {"reconciliation_key":"otc_markets_stock_screener::OTC::MGMLF","source_key":"otc_markets_stock_screener","reference_key":"OTC::MGMLF","exchange":"OTC","ticker":"MGMLF","asset_types":"Stock","names":"MAPLE GOLD MINES LTD","isins":"","reference_scopes":"exchange_directory","source_row_count":1,"classification":"exact_match","coverage_credit":"true","matched_listing_keys":"OTC::MGMLF","evidence":"Venue, symbol, and instrument identity match exactly."},
