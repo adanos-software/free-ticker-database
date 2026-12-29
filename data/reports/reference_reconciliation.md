@@ -1,19 +1,19 @@
 # Official reference reconciliation
 
-- Active official source rows: **172,700**
-- Source-specific venue/symbol keys: **172,699**
-- Coverage-credited keys: **105,926**
-- Exact identity conflicts: **12,600**
-- In-scope missing listings: **38,748**
+- Active official source rows: **172,667**
+- Source-specific venue/symbol keys: **172,666**
+- Coverage-credited keys: **105,904**
+- Exact identity conflicts: **12,601**
+- In-scope missing listings: **38,738**
 
 | Classification | Keys |
 |---|---:|
 | `alternate_listing_line` | 5,144 |
 | `ambiguous_same_venue_identifier` | 200 |
-| `exact_identity_conflict` | 12,600 |
-| `exact_match` | 105,926 |
-| `missing_from_database` | 38,748 |
+| `exact_identity_conflict` | 12,601 |
+| `exact_match` | 105,904 |
+| `missing_from_database` | 38,738 |
 | `normalization_candidate` | 1,857 |
-| `out_of_scope` | 8,224 |
+| `out_of_scope` | 8,222 |
 
 Coverage credit is venue-specific and identity-aware. Cross-venue ISIN matches and normalized-symbol/name candidates are review queues, not completeness credit.

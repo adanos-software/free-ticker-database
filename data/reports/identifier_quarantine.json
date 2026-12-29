@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-29T18:16:30Z",
+  "generated_at": "2026-12-29T19:46:37Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
   "conflict_count": 2183,
-  "decision_rows": 7307,
+  "decision_rows": 7308,
   "action_counts": {
     "kept_listing_keyed_identifier": 1330,
     "proposed_clear_conflicting_identifier": 1077,
-    "quarantined_unresolved_identifier": 4900
+    "quarantined_unresolved_identifier": 4901
   },
   "cleared_rows": 0,
   "proposed_clear_rows": 1077,
-  "quarantined_rows": 4900,
+  "quarantined_rows": 4901,
   "retained_rows": 1330,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
@@ -8712,7 +8712,7 @@
       "retained_isin": "CH1134540470"
     },
     {
-      "conflict_id": "95ce9b8210f6a9c15a37",
+      "conflict_id": "e4bec596cd7bedbb6a7f",
       "isin": "CH1146882308",
       "listing_key": "LSE::BOLU",
       "ticker": "BOLU",
@@ -8725,12 +8725,25 @@
       "retained_isin": "CH1146882308"
     },
     {
-      "conflict_id": "95ce9b8210f6a9c15a37",
+      "conflict_id": "e4bec596cd7bedbb6a7f",
       "isin": "CH1146882308",
       "listing_key": "SIX::BOLD-USD",
       "ticker": "BOLD-USD",
       "exchange": "SIX",
       "name": "21Shares Bytetree BOLD ETP",
+      "asset_type": "ETF",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "CH1146882308"
+    },
+    {
+      "conflict_id": "e4bec596cd7bedbb6a7f",
+      "isin": "CH1146882308",
+      "listing_key": "XETRA::BOLD",
+      "ticker": "BOLD",
+      "exchange": "XETRA",
+      "name": "21Shares Bitcoin Gold ETP",
       "asset_type": "ETF",
       "action": "quarantined_unresolved_identifier",
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
