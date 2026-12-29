@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-29T19:07:28Z",
+    "generated_at": "2026-12-29T19:21:39Z",
     "rows": 103468,
     "csv_out": "data/reports/entry_quality.csv",
     "source_files": {
@@ -15,8 +15,8 @@
   "summary": {
     "status_counts": {
       "notice": 87,
-      "pass": 92040,
-      "source_gap": 11263,
+      "pass": 92041,
+      "source_gap": 11262,
       "warn": 78
     },
     "evidence_level_counts": {
@@ -29,13 +29,13 @@
       "high": 52,
       "low": 88,
       "medium": 28,
-      "source_gap": 11531
+      "source_gap": 11528
     },
     "issue_counts": {
       "official_reference_gap": 6785,
       "venue_missing_official_source": 3287,
       "expected_missing_primary_isin": 918,
-      "missing_stock_sector": 467,
+      "missing_stock_sector": 464,
       "low_company_name_overlap": 88,
       "missing_etf_category": 74,
       "official_isin_mismatch": 31,
@@ -57,8 +57,8 @@
       },
       {
         "exchange": "FSX",
-        "source_gap": 552,
-        "pass": 7589,
+        "source_gap": 551,
+        "pass": 7590,
         "warn": 2
       },
       {
@@ -15908,16 +15908,9 @@
       "exchange": "XSTU",
       "asset_type": "Stock",
       "quality_status": "source_gap",
-      "quality_score": 80,
+      "quality_score": 90,
       "recommended_action": "find_source_or_keep_scoped_gap",
       "issues": [
-        {
-          "issue_type": "missing_stock_sector",
-          "severity": "source_gap",
-          "field": "stock_sector",
-          "value": "",
-          "message": "Core stock listing has no stock_sector."
-        },
         {
           "issue_type": "venue_missing_official_source",
           "severity": "source_gap",
