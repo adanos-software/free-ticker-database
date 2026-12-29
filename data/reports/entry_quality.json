@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "generated_at": "2026-12-29T19:21:39Z",
-    "rows": 103468,
+    "generated_at": "2026-12-29T19:49:22Z",
+    "rows": 103472,
     "csv_out": "data/reports/entry_quality.csv",
     "source_files": {
       "listings_csv": "data/listings.csv",
@@ -15,13 +15,13 @@
   "summary": {
     "status_counts": {
       "notice": 87,
-      "pass": 92041,
-      "source_gap": 11262,
+      "pass": 92031,
+      "source_gap": 11276,
       "warn": 78
     },
     "evidence_level_counts": {
-      "identifier_enriched": 4538,
-      "official_reference": 93396,
+      "identifier_enriched": 4548,
+      "official_reference": 93390,
       "scoped_source_gap": 248,
       "valid_isin": 5286
     },
@@ -29,15 +29,15 @@
       "high": 52,
       "low": 88,
       "medium": 28,
-      "source_gap": 11528
+      "source_gap": 11546
     },
     "issue_counts": {
-      "official_reference_gap": 6785,
+      "official_reference_gap": 6795,
       "venue_missing_official_source": 3287,
-      "expected_missing_primary_isin": 918,
-      "missing_stock_sector": 464,
+      "expected_missing_primary_isin": 922,
+      "missing_stock_sector": 465,
       "low_company_name_overlap": 88,
-      "missing_etf_category": 74,
+      "missing_etf_category": 77,
       "official_isin_mismatch": 31,
       "official_name_mismatch": 28,
       "country_isin_mismatch": 21
@@ -63,13 +63,13 @@
       },
       {
         "exchange": "BATS",
-        "pass": 1366,
-        "source_gap": 344
+        "pass": 1365,
+        "source_gap": 345
       },
       {
         "exchange": "NASDAQ",
-        "source_gap": 306,
-        "pass": 4527,
+        "source_gap": 314,
+        "pass": 4520,
         "notice": 6,
         "warn": 1
       },
@@ -107,7 +107,7 @@
       {
         "exchange": "NYSE ARCA",
         "pass": 2638,
-        "source_gap": 170,
+        "source_gap": 173,
         "warn": 1,
         "notice": 2
       },
@@ -151,8 +151,8 @@
       },
       {
         "exchange": "NYSE",
-        "pass": 1920,
-        "source_gap": 98
+        "pass": 1918,
+        "source_gap": 100
       },
       {
         "exchange": "TASE",
