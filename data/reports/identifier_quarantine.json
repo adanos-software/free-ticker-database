@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-29T01:30:48Z",
+  "generated_at": "2026-12-29T06:47:00Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
-  "conflict_count": 2184,
-  "decision_rows": 7311,
+  "conflict_count": 2183,
+  "decision_rows": 7307,
   "action_counts": {
-    "kept_listing_keyed_identifier": 1333,
-    "proposed_clear_conflicting_identifier": 1078,
+    "kept_listing_keyed_identifier": 1330,
+    "proposed_clear_conflicting_identifier": 1077,
     "quarantined_unresolved_identifier": 4900
   },
   "cleared_rows": 0,
-  "proposed_clear_rows": 1078,
+  "proposed_clear_rows": 1077,
   "quarantined_rows": 4900,
-  "retained_rows": 1333,
+  "retained_rows": 1330,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
     {
@@ -19708,58 +19708,6 @@
       "reason": "The conflicting family lacks a full identity name, so destructive action is not justified.",
       "evidence_status": "official_exact_listing_match",
       "retained_isin": "FR0000033243"
-    },
-    {
-      "conflict_id": "cdc6f0959440860a45f8",
-      "isin": "FR0000033904",
-      "listing_key": "Euronext::JCQ",
-      "ticker": "JCQ",
-      "exchange": "Euronext",
-      "name": "Jacquet Metal Service SA",
-      "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "FR0000033904"
-    },
-    {
-      "conflict_id": "cdc6f0959440860a45f8",
-      "isin": "FR0000033904",
-      "listing_key": "FSX::I43",
-      "ticker": "I43",
-      "exchange": "FSX",
-      "name": "Jacquet Metal Service SA",
-      "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "FR0000033904"
-    },
-    {
-      "conflict_id": "cdc6f0959440860a45f8",
-      "isin": "FR0000033904",
-      "listing_key": "LSE::0IN3",
-      "ticker": "0IN3",
-      "exchange": "LSE",
-      "name": "Jacquet Metal Service SA",
-      "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "FR0000033904"
-    },
-    {
-      "conflict_id": "cdc6f0959440860a45f8",
-      "isin": "FR0000033904",
-      "listing_key": "XSTU::I43",
-      "ticker": "I43",
-      "exchange": "XSTU",
-      "name": "Jacquet Metals",
-      "asset_type": "Stock",
-      "action": "proposed_clear_conflicting_identifier",
-      "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "FR0000033904"
     },
     {
       "conflict_id": "78b9c52007db5e4dee6a",
