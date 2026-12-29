@@ -1,28 +1,28 @@
 # Entry Quality Report
 
-Generated at: `2026-12-29T13:34:33Z`
+Generated at: `2026-12-29T15:06:39Z`
 
 ## Status Counts
 
 | Status | Rows |
 |---|---:|
 | notice | 87 |
-| pass | 92,051 |
-| source_gap | 11,247 |
-| warn | 78 |
+| pass | 92,036 |
+| source_gap | 11,268 |
+| warn | 80 |
 
 ## Issue Counts
 
 | Issue | Rows |
 |---|---:|
-| official_reference_gap | 6,768 |
+| official_reference_gap | 6,785 |
 | venue_missing_official_source | 3,287 |
 | expected_missing_primary_isin | 922 |
-| missing_stock_sector | 463 |
+| missing_stock_sector | 471 |
 | low_company_name_overlap | 88 |
 | missing_etf_category | 74 |
-| official_isin_mismatch | 31 |
-| official_name_mismatch | 28 |
+| official_isin_mismatch | 33 |
+| official_name_mismatch | 29 |
 | country_isin_mismatch | 21 |
 
 ## Top Flagged Exchanges
@@ -31,7 +31,7 @@ Generated at: `2026-12-29T13:34:33Z`
 |---|---:|---:|---:|---:|---:|
 | OTC | 8,488 | 2 | 3,243 | 18 | 0 |
 | XSTU | 0 | 0 | 2,772 | 1 | 0 |
-| FSX | 7,594 | 0 | 547 | 2 | 0 |
+| FSX | 7,587 | 0 | 554 | 2 | 0 |
 | BATS | 1,366 | 0 | 344 | 0 | 0 |
 | NASDAQ | 4,528 | 6 | 308 | 1 | 0 |
 | AMS | 591 | 0 | 287 | 0 | 0 |
@@ -44,9 +44,9 @@ Generated at: `2026-12-29T13:34:33Z`
 | ASX | 2,164 | 2 | 156 | 7 | 0 |
 | LSE | 7,975 | 0 | 149 | 11 | 0 |
 | Euronext | 1,764 | 0 | 150 | 3 | 0 |
+| HKEX | 3,082 | 68 | 145 | 3 | 0 |
 | TSX | 2,440 | 0 | 139 | 2 | 0 |
 | TSXV | 1,284 | 0 | 134 | 4 | 0 |
-| HKEX | 3,090 | 68 | 132 | 2 | 0 |
 | NYSE | 1,920 | 0 | 98 | 0 | 0 |
 | TASE | 709 | 0 | 92 | 0 | 0 |
 

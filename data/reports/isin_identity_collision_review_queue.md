@@ -1,6 +1,6 @@
 # ISIN Identity Collision Review Queue
 
-Generated: `2026-12-29T11:07:26Z`
+Generated: `2026-12-29T15:05:01Z`
 
 Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by distinct issuer names (a provable anomaly) and applies no ISIN, country, or name change without official listing-keyed evidence.
 
@@ -8,10 +8,10 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 
 | Metric | Value |
 | --- | ---: |
-| Collision groups | 108 |
-| Listings involved | 316 |
+| Collision groups | 107 |
+| Listings involved | 314 |
 | Ticker-collision groups | 25 |
-| Open groups | 25 |
+| Open groups | 24 |
 | Closed same-issuer reviewed | 83 |
 | Direct identifier apply allowed rows | 0 |
 
@@ -19,7 +19,7 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 
 | Decision candidate | Groups |
 | --- | ---: |
-| isin_shared_by_distinct_issuers | 83 |
+| isin_shared_by_distinct_issuers | 82 |
 | ticker_collision_isin_misassignment_suspected | 25 |
 
 ## Next Review Batches
@@ -33,11 +33,11 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 | isin_shared_by_distinct_issuers | Germany | 5 |
 | isin_shared_by_distinct_issuers | Sweden | 5 |
 | ticker_collision_isin_misassignment_suspected | Germany | 5 |
-| isin_shared_by_distinct_issuers | India | 4 |
 | isin_shared_by_distinct_issuers | Switzerland | 4 |
 | isin_shared_by_distinct_issuers | Canada | 3 |
 | isin_shared_by_distinct_issuers | China | 3 |
 | isin_shared_by_distinct_issuers | France | 3 |
+| isin_shared_by_distinct_issuers | India | 3 |
 | ticker_collision_isin_misassignment_suspected | Ireland | 3 |
 | isin_shared_by_distinct_issuers | Australia | 2 |
 | isin_shared_by_distinct_issuers | Bermuda | 2 |
@@ -79,7 +79,6 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 | DE000A12UPJ7 | Germany | 2 | - | SCP Standard Capital Partners AG \| VANEA AG INH O.N. |
 | IE000VXXM2N0 | Ireland | 2 | - | ISH-GL.DEF.SE.A DLA \| iShares Global Defence & Security Active UCITS ETF USD (Acc) |
 | INE01ZJ01015 | India | 2 | - | Singlon Limited \| Surani Steel Tubes Limited |
-| INE534A01028 | India | 2 | - | Grand Foundry Ltd \| Tikona Communication Limited |
 | KW0EQ0501357 | unknown | 2 | - | Equipment Holding \| ZEMAM CAPITAL HOLDING Co. (K.S.C.P) |
 
 ## Gate

@@ -1,18 +1,18 @@
 # Official reference reconciliation
 
-- Active official source rows: **172,700**
-- Source-specific venue/symbol keys: **172,699**
-- Coverage-credited keys: **105,930**
-- Exact identity conflicts: **12,599**
-- In-scope missing listings: **38,746**
+- Active official source rows: **172,683**
+- Source-specific venue/symbol keys: **172,682**
+- Coverage-credited keys: **105,917**
+- Exact identity conflicts: **12,600**
+- In-scope missing listings: **38,741**
 
 | Classification | Keys |
 |---|---:|
 | `alternate_listing_line` | 5,142 |
 | `ambiguous_same_venue_identifier` | 200 |
-| `exact_identity_conflict` | 12,599 |
-| `exact_match` | 105,930 |
-| `missing_from_database` | 38,746 |
+| `exact_identity_conflict` | 12,600 |
+| `exact_match` | 105,917 |
+| `missing_from_database` | 38,741 |
 | `normalization_candidate` | 1,858 |
 | `out_of_scope` | 8,224 |
 

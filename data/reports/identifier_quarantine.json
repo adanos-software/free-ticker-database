@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-29T11:04:50Z",
+  "generated_at": "2026-12-29T14:59:31Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
-  "conflict_count": 2183,
-  "decision_rows": 7307,
+  "conflict_count": 2182,
+  "decision_rows": 7305,
   "action_counts": {
     "kept_listing_keyed_identifier": 1330,
     "proposed_clear_conflicting_identifier": 1077,
-    "quarantined_unresolved_identifier": 4900
+    "quarantined_unresolved_identifier": 4898
   },
   "cleared_rows": 0,
   "proposed_clear_rows": 1077,
-  "quarantined_rows": 4900,
+  "quarantined_rows": 4898,
   "retained_rows": 1330,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
@@ -41093,32 +41093,6 @@
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
       "evidence_status": "conflicting_official_exact_matches",
       "retained_isin": "INE398B01018"
-    },
-    {
-      "conflict_id": "51285c0143dce5cf707b",
-      "isin": "INE534A01028",
-      "listing_key": "BSE_IN::GFSTEELS",
-      "ticker": "GFSTEELS",
-      "exchange": "BSE_IN",
-      "name": "Grand Foundry Ltd",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "INE534A01028"
-    },
-    {
-      "conflict_id": "51285c0143dce5cf707b",
-      "isin": "INE534A01028",
-      "listing_key": "NSE_IN::TIKONA",
-      "ticker": "TIKONA",
-      "exchange": "NSE_IN",
-      "name": "Tikona Communication Limited",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "INE534A01028"
     },
     {
       "conflict_id": "b106d8e34e6a9237c939",

@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-29T11:05:37Z",
+    "generated_at": "2026-12-29T15:05:04Z",
     "source_files": {
       "listings_csv": "data/listings.csv",
       "instrument_scopes_csv": "data/instrument_scopes.csv",
@@ -26,32 +26,32 @@
   ],
   "universe": {
     "name": "instrument_scope=core",
-    "rows": 65714,
-    "joined_listings": 65714,
-    "scope_rows": 65714
+    "rows": 65723,
+    "joined_listings": 65723,
+    "scope_rows": 65723
   },
   "completeness": {
     "isin": {
-      "n": 65714,
-      "filled": 64791,
-      "missing": 923,
+      "n": 65723,
+      "filled": 64801,
+      "missing": 922,
       "pct": 98.6,
-      "fills_needed_for_99": 266,
+      "fills_needed_for_99": 265,
       "pass": false
     },
     "country": {
-      "n": 65714,
-      "filled": 65673,
+      "n": 65723,
+      "filled": 65682,
       "missing": 41,
       "pct": 99.94,
       "fills_needed_for_99": 0,
       "pass": true
     },
     "taxonomy": {
-      "n": 65714,
-      "filled": 65177,
-      "missing": 537,
-      "pct": 99.18,
+      "n": 65723,
+      "filled": 65178,
+      "missing": 545,
+      "pct": 99.17,
       "fills_needed_for_99": 0,
       "pass": true
     },
@@ -71,8 +71,8 @@
     },
     "missing_sector_by_exchange": {
       "FSX": 177,
-      "HKEX": 60,
-      "NSE_IN": 36,
+      "HKEX": 66,
+      "NSE_IN": 38,
       "NASDAQ": 29,
       "CSE_LK": 20,
       "BSE_IN": 16,
@@ -94,17 +94,17 @@
     }
   },
   "identity": {
-    "official_isin_mismatch": 26,
-    "official_name_mismatch": 16,
-    "open_collision_groups": 25,
-    "quarantine_unresolved": 1338,
+    "official_isin_mismatch": 28,
+    "official_name_mismatch": 17,
+    "open_collision_groups": 24,
+    "quarantine_unresolved": 1337,
     "quarantine_proposed_clear": 291,
     "quarantine_kept": 532
   },
   "entry_quality_status": {
-    "pass": 61801,
-    "source_gap": 3829,
-    "warn": 46,
+    "pass": 61799,
+    "source_gap": 3838,
+    "warn": 48,
     "notice": 38
   },
   "checks": [
@@ -112,11 +112,14 @@
       "name": "core_identity_known_bugs_zero",
       "status": "fail",
       "details": {
-        "official_isin_mismatch": 26,
-        "official_isin_mismatch_unexpected": 0,
+        "official_isin_mismatch": 28,
+        "official_isin_mismatch_unexpected": 2,
         "official_isin_mismatch_reviewed_holds": 26,
-        "open_collision_groups": 25,
-        "sample_mismatch": [],
+        "open_collision_groups": 24,
+        "sample_mismatch": [
+          "HKEX::00348",
+          "NSE_IN::MITTAL"
+        ],
         "sample_collision_isins": [
           "GB00BNGDN821",
           "INE234A01025",
@@ -135,11 +138,11 @@
       "name": "core_isin_coverage_99",
       "status": "fail",
       "details": {
-        "n": 65714,
-        "filled": 64791,
-        "missing": 923,
+        "n": 65723,
+        "filled": 64801,
+        "missing": 922,
         "pct": 98.6,
-        "fills_needed_for_99": 266,
+        "fills_needed_for_99": 265,
         "pass": false
       }
     },
@@ -147,10 +150,10 @@
       "name": "core_taxonomy_coverage_99",
       "status": "pass",
       "details": {
-        "n": 65714,
-        "filled": 65177,
-        "missing": 537,
-        "pct": 99.18,
+        "n": 65723,
+        "filled": 65178,
+        "missing": 545,
+        "pct": 99.17,
         "fills_needed_for_99": 0,
         "pass": true
       }
@@ -159,8 +162,8 @@
       "name": "core_country_coverage_99",
       "status": "pass",
       "details": {
-        "n": 65714,
-        "filled": 65673,
+        "n": 65723,
+        "filled": 65682,
         "missing": 41,
         "pct": 99.94,
         "fills_needed_for_99": 0,
@@ -171,8 +174,9 @@
       "name": "core_official_name_hard_mismatches_zero",
       "status": "fail",
       "details": {
-        "official_name_mismatch": 16,
+        "official_name_mismatch": 17,
         "sample": [
+          "HKEX::00348",
           "TSXV::AXO",
           "ASX::C1X",
           "NYSE ARCA::CTWO",
@@ -181,8 +185,7 @@
           "TSX::FSY",
           "LSE::GFIN",
           "ASX::GIB",
-          "ASX::HAR",
-          "ASX::MFG"
+          "ASX::HAR"
         ]
       }
     },
