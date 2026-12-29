@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-28T22:31:02Z",
+  "generated_at": "2026-12-29T09:07:52Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
-  "conflict_count": 2185,
-  "decision_rows": 7313,
+  "conflict_count": 2183,
+  "decision_rows": 7307,
   "action_counts": {
-    "kept_listing_keyed_identifier": 1334,
-    "proposed_clear_conflicting_identifier": 1078,
-    "quarantined_unresolved_identifier": 4901
+    "kept_listing_keyed_identifier": 1330,
+    "proposed_clear_conflicting_identifier": 1077,
+    "quarantined_unresolved_identifier": 4900
   },
   "cleared_rows": 0,
-  "proposed_clear_rows": 1078,
-  "quarantined_rows": 4901,
-  "retained_rows": 1334,
+  "proposed_clear_rows": 1077,
+  "quarantined_rows": 4900,
+  "retained_rows": 1330,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
     {
@@ -16088,7 +16088,7 @@
       "listing_key": "LSE::0Q2N",
       "ticker": "0Q2N",
       "exchange": "LSE",
-      "name": "K+S AG",
+      "name": "K&S AG",
       "asset_type": "Stock",
       "action": "quarantined_unresolved_identifier",
       "reason": "The listing identity is unresolved; the existing assertion is quarantined without mutation.",
@@ -16101,7 +16101,7 @@
       "listing_key": "OTC::KPLUF",
       "ticker": "KPLUF",
       "exchange": "OTC",
-      "name": "K+S AG",
+      "name": "K&S AG",
       "asset_type": "Stock",
       "action": "quarantined_unresolved_identifier",
       "reason": "The listing identity is unresolved; the existing assertion is quarantined without mutation.",
@@ -19710,58 +19710,6 @@
       "retained_isin": "FR0000033243"
     },
     {
-      "conflict_id": "cdc6f0959440860a45f8",
-      "isin": "FR0000033904",
-      "listing_key": "Euronext::JCQ",
-      "ticker": "JCQ",
-      "exchange": "Euronext",
-      "name": "Jacquet Metal Service SA",
-      "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "FR0000033904"
-    },
-    {
-      "conflict_id": "cdc6f0959440860a45f8",
-      "isin": "FR0000033904",
-      "listing_key": "FSX::I43",
-      "ticker": "I43",
-      "exchange": "FSX",
-      "name": "Jacquet Metal Service SA",
-      "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "FR0000033904"
-    },
-    {
-      "conflict_id": "cdc6f0959440860a45f8",
-      "isin": "FR0000033904",
-      "listing_key": "LSE::0IN3",
-      "ticker": "0IN3",
-      "exchange": "LSE",
-      "name": "Jacquet Metal Service SA",
-      "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "FR0000033904"
-    },
-    {
-      "conflict_id": "cdc6f0959440860a45f8",
-      "isin": "FR0000033904",
-      "listing_key": "XSTU::I43",
-      "ticker": "I43",
-      "exchange": "XSTU",
-      "name": "Jacquet Metals",
-      "asset_type": "Stock",
-      "action": "proposed_clear_conflicting_identifier",
-      "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "FR0000033904"
-    },
-    {
       "conflict_id": "78b9c52007db5e4dee6a",
       "isin": "FR0000039109",
       "listing_key": "Euronext::SCHP",
@@ -22386,32 +22334,6 @@
       "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
       "evidence_status": "official_exact_listing_match",
       "retained_isin": "FR0011023621"
-    },
-    {
-      "conflict_id": "4b36f5dba2644207a674",
-      "isin": "FR0011040500",
-      "listing_key": "Euronext::74SW",
-      "ticker": "74SW",
-      "exchange": "Euronext",
-      "name": "74SOFTWARE",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "The listing identity is unresolved; the existing assertion is quarantined without mutation.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "FR0011040500"
-    },
-    {
-      "conflict_id": "4b36f5dba2644207a674",
-      "isin": "FR0011040500",
-      "listing_key": "LSE::0P5L",
-      "ticker": "0P5L",
-      "exchange": "LSE",
-      "name": "Axway Software S.A.",
-      "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "FR0011040500"
     },
     {
       "conflict_id": "824b4dc4fdaca1029974",
