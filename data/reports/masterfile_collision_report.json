@@ -1,9 +1,9 @@
 {
   "global": {
     "official_symbols": 101366,
-    "matched": 75136,
-    "collisions": 9456,
-    "missing": 16774
+    "matched": 75133,
+    "collisions": 9452,
+    "missing": 16781
   },
   "exchanges": [
     {
@@ -932,8 +932,8 @@
       "exchange": "Borsa Italiana",
       "official_symbols": 3006,
       "matched": 2156,
-      "collisions": 644,
-      "missing": 206,
+      "collisions": 643,
+      "missing": 207,
       "collision_examples": [
         {
           "ticker": "1PAS",
@@ -1304,8 +1304,8 @@
       "exchange": "Euronext",
       "official_symbols": 2040,
       "matched": 1705,
-      "collisions": 156,
-      "missing": 179,
+      "collisions": 155,
+      "missing": 180,
       "collision_examples": [
         {
           "ticker": "3EUL",
@@ -1449,8 +1449,8 @@
       "exchange": "FSX",
       "official_symbols": 18349,
       "matched": 7726,
-      "collisions": 4527,
-      "missing": 6096,
+      "collisions": 4526,
+      "missing": 6097,
       "collision_examples": [
         {
           "ticker": "0080",
@@ -2240,8 +2240,8 @@
       "exchange": "LSE",
       "official_symbols": 11184,
       "matched": 7920,
-      "collisions": 415,
-      "missing": 2849,
+      "collisions": 414,
+      "missing": 2850,
       "collision_examples": [
         {
           "ticker": "0GZJ",
@@ -2481,9 +2481,9 @@
     {
       "exchange": "NASDAQ",
       "official_symbols": 5609,
-      "matched": 4666,
-      "collisions": 38,
-      "missing": 905,
+      "matched": 4663,
+      "collisions": 39,
+      "missing": 907,
       "collision_examples": [
         {
           "ticker": "BID",
@@ -5119,8 +5119,8 @@
       "exchange": "XETRA",
       "official_symbols": 5597,
       "matched": 5469,
-      "collisions": 126,
-      "missing": 2,
+      "collisions": 125,
+      "missing": 3,
       "collision_examples": [
         {
           "ticker": "0GZK",
@@ -5210,6 +5210,11 @@
         }
       ],
       "missing_examples": [
+        {
+          "ticker": "BOLD",
+          "name": "21SHARES BITCOIN GOLD ETP",
+          "exchange": "XETRA"
+        },
         {
           "ticker": "M5S",
           "name": "H2 CORE AG INH O.N.",
