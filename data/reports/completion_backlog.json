@@ -44,7 +44,7 @@
       "etf_missing_count": 81,
       "exchange": "NASDAQ",
       "field": "missing_isin_primary",
-      "missing_count": 118,
+      "missing_count": 114,
       "notes": "Residual US gaps are mostly ETF tails; keep in small batches.",
       "official_source_count": 3,
       "priority_bucket": "top_impact",
@@ -53,7 +53,7 @@
       "reference_scopes": "corporate_action_daily_list|exchange_directory",
       "review_needed": true,
       "script": "scripts/backfill_eodhd_metadata.py; scripts/backfill_yahoo_missing_isins.py",
-      "stock_missing_count": 37,
+      "stock_missing_count": 33,
       "target_field": "isin",
       "venue_status": "official_full"
     },
@@ -230,25 +230,6 @@
     },
     {
       "asset_type": "All",
-      "confidence_policy": "Official exchange feed can be accepted after exact symbol/share-class and checksum gates; secondary feeds require audit reports and reviewed overrides.",
-      "etf_missing_count": 1,
-      "exchange": "SSE",
-      "field": "missing_isin_primary",
-      "missing_count": 6,
-      "notes": "China gaps are mixed stocks and ETFs; handle asset types separately.",
-      "official_source_count": 2,
-      "priority_bucket": "ranked_by_missing_count",
-      "priority_rank": 13,
-      "recommended_source": "Official SSE/SZSE share and ETF feeds first; reviewed EODHD/XTB fallback only for unresolved rows.",
-      "reference_scopes": "listed_companies_subset",
-      "review_needed": true,
-      "script": "scripts/fetch_exchange_masterfiles.py --source <sse_or_szse_feed>; scripts/backfill_eodhd_metadata.py",
-      "stock_missing_count": 5,
-      "target_field": "isin",
-      "venue_status": "official_partial"
-    },
-    {
-      "asset_type": "All",
       "confidence_policy": "Prefer official exchange data; secondary identifier candidates require audit report, source label, expected country prefix, name, and checksum gates.",
       "etf_missing_count": 0,
       "exchange": "PSX",
@@ -257,7 +238,7 @@
       "notes": "Source research needed before applying.",
       "official_source_count": 3,
       "priority_bucket": "ranked_by_missing_count",
-      "priority_rank": 14,
+      "priority_rank": 13,
       "recommended_source": "Official exchange masterfile or reviewed secondary identifier source.",
       "reference_scopes": "exchange_directory|listed_companies_subset",
       "review_needed": true,
@@ -265,6 +246,25 @@
       "stock_missing_count": 6,
       "target_field": "isin",
       "venue_status": "official_full"
+    },
+    {
+      "asset_type": "All",
+      "confidence_policy": "Official exchange feed can be accepted after exact symbol/share-class and checksum gates; secondary feeds require audit reports and reviewed overrides.",
+      "etf_missing_count": 1,
+      "exchange": "SSE",
+      "field": "missing_isin_primary",
+      "missing_count": 5,
+      "notes": "China gaps are mixed stocks and ETFs; handle asset types separately.",
+      "official_source_count": 2,
+      "priority_bucket": "ranked_by_missing_count",
+      "priority_rank": 14,
+      "recommended_source": "Official SSE/SZSE share and ETF feeds first; reviewed EODHD/XTB fallback only for unresolved rows.",
+      "reference_scopes": "listed_companies_subset",
+      "review_needed": true,
+      "script": "scripts/fetch_exchange_masterfiles.py --source <sse_or_szse_feed>; scripts/backfill_eodhd_metadata.py",
+      "stock_missing_count": 4,
+      "target_field": "isin",
+      "venue_status": "official_partial"
     },
     {
       "asset_type": "All",
@@ -500,7 +500,7 @@
       "etf_missing_count": 0,
       "exchange": "FSX",
       "field": "missing_sector_stock",
-      "missing_count": 165,
+      "missing_count": 164,
       "notes": "Source research needed before applying.",
       "official_source_count": 1,
       "priority_bucket": "ranked_by_missing_count",
@@ -509,7 +509,7 @@
       "reference_scopes": "exchange_directory",
       "review_needed": true,
       "script": "scripts/fetch_exchange_masterfiles.py; scripts/backfill_financedatabase_metadata.py",
-      "stock_missing_count": 165,
+      "stock_missing_count": 164,
       "target_field": "stock_sector",
       "venue_status": "official_full"
     },
@@ -595,7 +595,7 @@
       "etf_missing_count": 0,
       "exchange": "NASDAQ",
       "field": "missing_sector_stock",
-      "missing_count": 19,
+      "missing_count": 18,
       "notes": "Source research needed before applying.",
       "official_source_count": 3,
       "priority_bucket": "ranked_by_missing_count",
@@ -604,7 +604,7 @@
       "reference_scopes": "corporate_action_daily_list|exchange_directory",
       "review_needed": true,
       "script": "scripts/fetch_exchange_masterfiles.py; scripts/backfill_financedatabase_metadata.py",
-      "stock_missing_count": 19,
+      "stock_missing_count": 18,
       "target_field": "stock_sector",
       "venue_status": "official_full"
     },
@@ -1244,11 +1244,11 @@
     },
     "field_totals": {
       "missing_etf_category": 68,
-      "missing_isin_primary": 923,
-      "missing_sector_stock": 492
+      "missing_isin_primary": 918,
+      "missing_sector_stock": 490
     },
-    "generated_at": "2026-12-29T11:07:14Z",
-    "legacy_primary_ticker_collision_rows": 5515,
+    "generated_at": "2026-12-29T18:25:46Z",
+    "legacy_primary_ticker_collision_rows": 5514,
     "model_notes": {
       "listing_key_first": "The core security model is now listing_key-first. Global ticker uniqueness only remains as a compatibility constraint in tickers.csv.",
       "sector_split": "Use stock_sector for stock rows and etf_category for ETF rows; the legacy sector export has been removed.",
@@ -1334,13 +1334,13 @@
         "etf_missing_count": 81,
         "exchange": "NASDAQ",
         "field": "missing_isin_primary",
-        "missing_count": 118,
+        "missing_count": 114,
         "official_source_count": 3,
         "recommended_source": "Official US exchange directories where available; EODHD or strict Yahoo for reviewed ETF residuals.",
         "review_needed": true,
         "safe_action": "candidate_for_official_followup",
         "script": "scripts/backfill_eodhd_metadata.py; scripts/backfill_yahoo_missing_isins.py",
-        "stock_missing_count": 37,
+        "stock_missing_count": 33,
         "target_field": "isin",
         "venue_status": "official_full",
         "why_next": "top_impact review-gated workflow"
@@ -1372,7 +1372,7 @@
         "etf_missing_count": 0,
         "exchange": "FSX",
         "field": "missing_sector_stock",
-        "missing_count": 165,
+        "missing_count": 164,
         "official_source_count": 1,
         "recommended_source": "Implemented official venue source layer; residual row needs a stronger official taxonomy/detail source.",
         "residual_gate": "source_gap_classification_blocks_direct_apply",
@@ -1380,8 +1380,8 @@
         "safe_action": "candidate_for_official_followup",
         "script": "scripts/fetch_exchange_masterfiles.py; scripts/backfill_financedatabase_metadata.py",
         "source_gap_class": "official_industry_taxonomy_unavailable_gap",
-        "source_gap_rows": 160,
-        "stock_missing_count": 165,
+        "source_gap_rows": 159,
+        "stock_missing_count": 164,
         "target_field": "stock_sector",
         "venue_status": "official_full",
         "why_next": "source-gap classification review-gated workflow"
@@ -1533,7 +1533,7 @@
         "why_next": "highest remaining missing-count workflow"
       }
     ],
-    "official_masterfile_collisions": 9456,
+    "official_masterfile_collisions": 9452,
     "rows": 65
   }
 }

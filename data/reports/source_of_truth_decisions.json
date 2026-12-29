@@ -1,9 +1,9 @@
 {
   "summary": {
-    "generated_at": "2026-12-29T18:31:11Z",
-    "rows": 8244,
+    "generated_at": "2026-12-29T19:02:47Z",
+    "rows": 8242,
     "outcome_totals": {
-      "accepted_source_gap": 5058,
+      "accepted_source_gap": 5056,
       "core_exclusion_candidate": 840,
       "official_fill_required": 2346
     },
@@ -20,7 +20,7 @@
       "fundlike_stock_sector_gap": 29,
       "inactive_or_legacy_identifier_gap": 17,
       "official_current_directory_absent_identifier_gap": 2,
-      "official_identifier_not_exposed_source_gap": 103,
+      "official_identifier_not_exposed_source_gap": 101,
       "official_identifier_reference_unmatched_gap": 13,
       "official_identifier_source_gap": 1,
       "official_industry_taxonomy_unavailable_gap": 353,
@@ -32,7 +32,7 @@
     },
     "field_outcomes": {
       "missing_etf_category:accepted_source_gap": 68,
-      "missing_isin_primary:accepted_source_gap": 118,
+      "missing_isin_primary:accepted_source_gap": 116,
       "missing_isin_primary:core_exclusion_candidate": 801,
       "missing_isin_primary:official_fill_required": 1,
       "missing_sector_stock:accepted_source_gap": 434,
@@ -1836,23 +1836,6 @@
     {
       "field": "missing_isin_primary",
       "target_field": "isin",
-      "listing_key": "NASDAQ::IPXX",
-      "ticker": "IPXX",
-      "exchange": "NASDAQ",
-      "asset_type": "Stock",
-      "name": "Inflection Point Mach X Bleichroeder Corp - Class A Ordinary Shares",
-      "gap_class": "official_identifier_not_exposed_source_gap",
-      "source_of_truth_outcome": "accepted_source_gap",
-      "core_action": "keep_in_current_scope",
-      "fill_action": "leave_blank_until_source_available",
-      "review_needed": "true",
-      "decision_policy": "Keep the row as an explicit, review-gated source gap until the named source becomes available.",
-      "next_action": "Leave metadata blank, preserve the classification, and revisit only when a stronger source is found.",
-      "source_gate": "Exact symbol/name and direct ISIN evidence; do not infer from issuer name or exchange membership."
-    },
-    {
-      "field": "missing_isin_primary",
-      "target_field": "isin",
       "listing_key": "NASDAQ::ITG",
       "ticker": "ITG",
       "exchange": "NASDAQ",
@@ -1977,23 +1960,6 @@
       "exchange": "NASDAQ",
       "asset_type": "Stock",
       "name": "Nordicus Partners Corporation - Common Stock",
-      "gap_class": "official_identifier_not_exposed_source_gap",
-      "source_of_truth_outcome": "accepted_source_gap",
-      "core_action": "keep_in_current_scope",
-      "fill_action": "leave_blank_until_source_available",
-      "review_needed": "true",
-      "decision_policy": "Keep the row as an explicit, review-gated source gap until the named source becomes available.",
-      "next_action": "Leave metadata blank, preserve the classification, and revisit only when a stronger source is found.",
-      "source_gate": "Exact symbol/name and direct ISIN evidence; do not infer from issuer name or exchange membership."
-    },
-    {
-      "field": "missing_isin_primary",
-      "target_field": "isin",
-      "listing_key": "NASDAQ::OAKH",
-      "ticker": "OAKH",
-      "exchange": "NASDAQ",
-      "asset_type": "Stock",
-      "name": "Oak Hill Bio Inc. - Common Stock",
       "gap_class": "official_identifier_not_exposed_source_gap",
       "source_of_truth_outcome": "accepted_source_gap",
       "core_action": "keep_in_current_scope",
