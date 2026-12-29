@@ -6,170 +6,26 @@
     "large_evidenced_removal_override": false
   },
   "summary": {
-    "before_rows": 103463,
-    "after_rows": 103460,
-    "overall_shrink_pct": 0.0029,
-    "removed_rows": 3,
-    "evidenced_removed_rows": 3,
+    "before_rows": 103460,
+    "after_rows": 103468,
+    "overall_shrink_pct": 0.0,
+    "removed_rows": 0,
+    "evidenced_removed_rows": 0,
     "unevidenced_removed_rows": 0,
-    "critical_field_changes": 6,
+    "critical_field_changes": 0,
     "unevidenced_critical_field_changes": 0,
     "before_duplicate_listing_keys": 0,
     "after_duplicate_listing_keys": 0,
     "generated_official_change_evidence_rows": 0,
-    "generated_reviewed_transition_evidence_rows": 6
+    "generated_reviewed_transition_evidence_rows": 0
   },
   "failures": [],
   "unevidenced_removed_listing_keys": [],
-  "evidenced_removed_listing_keys": [
-    "NASDAQ::BCCQ",
-    "NASDAQ::BOLD",
-    "NASDAQ::RACC"
-  ],
+  "evidenced_removed_listing_keys": [],
   "unevidenced_critical_field_changes": [],
-  "critical_field_changes": [
-    {
-      "listing_key": "HKEX::00348",
-      "field_name": "isin",
-      "old_value": "KYG2120E1290",
-      "new_value": "KYG2120E1373"
-    },
-    {
-      "listing_key": "NASDAQ::IPXX",
-      "field_name": "country",
-      "old_value": "",
-      "new_value": "Cayman Islands"
-    },
-    {
-      "listing_key": "NASDAQ::IPXX",
-      "field_name": "country_code",
-      "old_value": "",
-      "new_value": "KY"
-    },
-    {
-      "listing_key": "NASDAQ::IPXX",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "KYG1170M1069"
-    },
-    {
-      "listing_key": "NASDAQ::OAKH",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "US67134D1090"
-    },
-    {
-      "listing_key": "NSE_IN::MITTAL",
-      "field_name": "isin",
-      "old_value": "INE997Y01027",
-      "new_value": "INE997Y01035"
-    }
-  ],
+  "critical_field_changes": [],
   "generated_official_change_evidence": [],
-  "generated_reviewed_transition_evidence": [
-    {
-      "listing_key": "NASDAQ::BCCQ",
-      "ticker": "BCCQ",
-      "exchange": "NASDAQ",
-      "event_type": "symbol_changed",
-      "field_name": "ticker",
-      "old_value": "BCCQ",
-      "new_value": "IPXX",
-      "before_row_sha256": "65af721c216954b75f88d714f2d4742f17d04755ba1c931447c8b8cb3c1ec3d4",
-      "effective_at": "",
-      "observed_at": "2026-12-29T18:16:30Z",
-      "source_key": "sec_8k_name_symbol_change",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/2128045/000121390026131940/ea0316181-8k_inflection.htm",
-      "source_report": "data/review_overrides/listing_transitions.csv",
-      "observation_id": "8f2c53619eb9f60741011cf3",
-      "evidence_status": "reviewed"
-    },
-    {
-      "listing_key": "NASDAQ::IPXX",
-      "ticker": "IPXX",
-      "exchange": "NASDAQ",
-      "event_type": "identifier_changed",
-      "field_name": "isin",
-      "old_value": "",
-      "new_value": "KYG1170M1069",
-      "before_row_sha256": "79c621d2e8d0b1d08f7db7240a97c0fa58897235a5d9bf6b6dfc0620767db0ea",
-      "effective_at": "",
-      "observed_at": "2026-12-29T18:16:30Z",
-      "source_key": "sec_8k_name_symbol_change",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/2128045/000121390026131940/ea0316181-8k_inflection.htm",
-      "source_report": "data/review_overrides/listing_transitions.csv",
-      "observation_id": "9ce4006ec689b34ab71595d8",
-      "evidence_status": "reviewed"
-    },
-    {
-      "listing_key": "NASDAQ::IPXX",
-      "ticker": "IPXX",
-      "exchange": "NASDAQ",
-      "event_type": "country_changed",
-      "field_name": "country",
-      "old_value": "",
-      "new_value": "Cayman Islands",
-      "before_row_sha256": "79c621d2e8d0b1d08f7db7240a97c0fa58897235a5d9bf6b6dfc0620767db0ea",
-      "effective_at": "",
-      "observed_at": "2026-12-29T18:16:30Z",
-      "source_key": "sec_8k_name_symbol_change",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/2128045/000121390026131940/ea0316181-8k_inflection.htm",
-      "source_report": "data/review_overrides/listing_transitions.csv",
-      "observation_id": "120ece238ce8c8e5f4c43292",
-      "evidence_status": "reviewed"
-    },
-    {
-      "listing_key": "NASDAQ::IPXX",
-      "ticker": "IPXX",
-      "exchange": "NASDAQ",
-      "event_type": "country_changed",
-      "field_name": "country_code",
-      "old_value": "",
-      "new_value": "KY",
-      "before_row_sha256": "79c621d2e8d0b1d08f7db7240a97c0fa58897235a5d9bf6b6dfc0620767db0ea",
-      "effective_at": "",
-      "observed_at": "2026-12-29T18:16:30Z",
-      "source_key": "sec_8k_name_symbol_change",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/2128045/000121390026131940/ea0316181-8k_inflection.htm",
-      "source_report": "data/review_overrides/listing_transitions.csv",
-      "observation_id": "6cbd8c5d3e7d6beaf30426ec",
-      "evidence_status": "reviewed"
-    },
-    {
-      "listing_key": "NASDAQ::BOLD",
-      "ticker": "BOLD",
-      "exchange": "NASDAQ",
-      "event_type": "symbol_changed",
-      "field_name": "ticker",
-      "old_value": "BOLD",
-      "new_value": "AATD",
-      "before_row_sha256": "0ed0038a90c117ad0a632a014e786c9f42f7e3b23d2c927b24a117cc40dba025",
-      "effective_at": "",
-      "observed_at": "2026-12-29T18:16:30Z",
-      "source_key": "sec_8k_name_symbol_change",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1782303/000119312526507016/d103009d8k.htm",
-      "source_report": "data/review_overrides/listing_transitions.csv",
-      "observation_id": "36e4858ea45469fbbfe96f8d",
-      "evidence_status": "reviewed"
-    },
-    {
-      "listing_key": "NASDAQ::RACC",
-      "ticker": "RACC",
-      "exchange": "NASDAQ",
-      "event_type": "symbol_changed",
-      "field_name": "ticker",
-      "old_value": "RACC",
-      "new_value": "OAKH",
-      "before_row_sha256": "3150cae465cd551f1da2499a5e1d3167c94dfbac9901ed9a010ae8eb461be7ae",
-      "effective_at": "",
-      "observed_at": "2026-12-29T18:16:30Z",
-      "source_key": "sec_8k_name_symbol_change",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/2118032/000119312526508575/d25705d8k.htm",
-      "source_report": "data/review_overrides/listing_transitions.csv",
-      "observation_id": "11dfc5002f7651731ef11ca4",
-      "evidence_status": "reviewed"
-    }
-  ],
+  "generated_reviewed_transition_evidence": [],
   "venue_findings": [
     {
       "exchange": "ADX",
@@ -444,7 +300,7 @@
     {
       "exchange": "HKEX",
       "before_rows": 3292,
-      "after_rows": 3292,
+      "after_rows": 3297,
       "shrink_pct": 0.0,
       "removed_rows": 0,
       "unevidenced_removed_rows": 0,
@@ -569,10 +425,10 @@
     },
     {
       "exchange": "NASDAQ",
-      "before_rows": 4843,
+      "before_rows": 4840,
       "after_rows": 4840,
-      "shrink_pct": 0.061945,
-      "removed_rows": 3,
+      "shrink_pct": 0.0,
+      "removed_rows": 0,
       "unevidenced_removed_rows": 0,
       "status": "pass"
     },
@@ -606,7 +462,7 @@
     {
       "exchange": "NSE_IN",
       "before_rows": 3604,
-      "after_rows": 3604,
+      "after_rows": 3606,
       "shrink_pct": 0.0,
       "removed_rows": 0,
       "unevidenced_removed_rows": 0,
@@ -903,7 +759,7 @@
     {
       "exchange": "XETRA",
       "before_rows": 5759,
-      "after_rows": 5759,
+      "after_rows": 5760,
       "shrink_pct": 0.0,
       "removed_rows": 0,
       "unevidenced_removed_rows": 0,

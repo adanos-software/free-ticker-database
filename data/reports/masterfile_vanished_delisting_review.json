@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-28T17:11:31Z",
+  "generated_at": "2026-12-29T19:01:06Z",
   "policy": "feed_delisting_classifier_not_direct_deletion",
   "rotation_diff_json": "data/reports/masterfile_rotation_diff.json",
-  "vanished_reference_rows": 1333,
-  "rotation_vanished_rows": 27,
-  "backlog_rows": 1306,
-  "still_in_database": 1331,
+  "vanished_reference_rows": 1369,
+  "rotation_vanished_rows": 39,
+  "backlog_rows": 1330,
+  "still_in_database": 1351,
   "classifier_counts": {
-    "manual_rename_vs_delisting_required": 1331,
-    "not_in_database": 2
+    "manual_rename_vs_delisting_required": 1351,
+    "not_in_database": 18
   },
   "applied_drops": 0,
   "notes": [
     "Vanished official-reference rows are classified; listings are not dropped from this report.",
-    "Rotation vanished rows: 27; still-in-database backlog carried: 1306.",
-    "Still in database: 1331; not in database: 2.",
+    "Rotation vanished rows: 39; still-in-database backlog carried: 1330.",
+    "Still in database: 1351; not in database: 18.",
     "Applied drops from this classifier: 0."
   ],
   "rows": [
@@ -196,7 +196,7 @@
       "still_in_database": true,
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
-      "origin": "rotation"
+      "origin": "backlog"
     },
     {
       "ticker": "APXM11",
@@ -1197,6 +1197,46 @@
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
       "origin": "backlog"
+    },
+    {
+      "ticker": "S2099",
+      "exchange": "BME",
+      "name": "ALMARO",
+      "isin": "ES0163021035",
+      "classification": "master_absent",
+      "source_key": "bme_security_prices_directory",
+      "source_url": "https://apiweb.bolsasymercados.es/Market/v1/EQ/ListedCompanies",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "ALMARO",
+      "listing_name": "",
+      "listing_isin": "",
+      "still_in_database": false,
+      "classifier_action": "not_in_database",
+      "would_apply_drop": false,
+      "origin": "rotation"
+    },
+    {
+      "ticker": "SL028",
+      "exchange": "BME",
+      "name": "ALL YOU NEED",
+      "isin": "ES0108162001",
+      "classification": "master_absent",
+      "source_key": "bme_security_prices_directory",
+      "source_url": "https://apiweb.bolsasymercados.es/Market/v1/EQ/ListedCompanies",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "ALL YOU NEED",
+      "listing_name": "",
+      "listing_isin": "",
+      "still_in_database": false,
+      "classifier_action": "not_in_database",
+      "would_apply_drop": false,
+      "origin": "rotation"
     },
     {
       "ticker": "TRG",
@@ -5739,6 +5779,46 @@
       "origin": "backlog"
     },
     {
+      "ticker": "1PGN",
+      "exchange": "Euronext",
+      "name": "PARAGON",
+      "isin": "DE0005558696",
+      "classification": "master_absent",
+      "source_key": "euronext_equities",
+      "source_url": "https://live.euronext.com/pd_es/data/stocks/download?mics=dm_all_stock",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "PARAGON",
+      "listing_name": "",
+      "listing_isin": "",
+      "still_in_database": false,
+      "classifier_action": "not_in_database",
+      "would_apply_drop": false,
+      "origin": "rotation"
+    },
+    {
+      "ticker": "1VRNS",
+      "exchange": "Euronext",
+      "name": "VARONIS SYSTEMS IN",
+      "isin": "US9222801022",
+      "classification": "master_absent",
+      "source_key": "euronext_equities",
+      "source_url": "https://live.euronext.com/pd_es/data/stocks/download?mics=dm_all_stock",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "VARONIS SYSTEMS IN",
+      "listing_name": "",
+      "listing_isin": "",
+      "still_in_database": false,
+      "classifier_action": "not_in_database",
+      "would_apply_drop": false,
+      "origin": "rotation"
+    },
+    {
       "ticker": "26ID",
       "exchange": "Euronext",
       "name": "iShares iBonds Dec 2026 Term USD Corp UCITS ETF USD (Acc)",
@@ -5777,6 +5857,26 @@
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
       "origin": "backlog"
+    },
+    {
+      "ticker": "2PGN",
+      "exchange": "Euronext",
+      "name": "PARAGON",
+      "isin": "DE0005558696",
+      "classification": "master_absent",
+      "source_key": "euronext_equities",
+      "source_url": "https://live.euronext.com/pd_es/data/stocks/download?mics=dm_all_stock",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "PARAGON",
+      "listing_name": "",
+      "listing_isin": "",
+      "still_in_database": false,
+      "classifier_action": "not_in_database",
+      "would_apply_drop": false,
+      "origin": "rotation"
     },
     {
       "ticker": "ALARF",
@@ -5959,6 +6059,26 @@
       "origin": "backlog"
     },
     {
+      "ticker": "BPBS",
+      "exchange": "Euronext",
+      "name": "BIOPHYTIS BSA",
+      "isin": "FR001400LN79",
+      "classification": "master_absent",
+      "source_key": "euronext_equities",
+      "source_url": "https://live.euronext.com/pd_es/data/stocks/download?mics=dm_all_stock",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "BIOPHYTIS BSA",
+      "listing_name": "",
+      "listing_isin": "",
+      "still_in_database": false,
+      "classifier_action": "not_in_database",
+      "would_apply_drop": false,
+      "origin": "rotation"
+    },
+    {
       "ticker": "BTPS",
       "exchange": "Euronext",
       "name": "Amundi Italy BTP Daily (-2x) Inverse UCITS ETF Acc",
@@ -6079,6 +6199,26 @@
       "origin": "backlog"
     },
     {
+      "ticker": "KLBSO",
+      "exchange": "Euronext",
+      "name": "KLARSEN BSA O",
+      "isin": "FR0014013TD1",
+      "classification": "master_absent",
+      "source_key": "euronext_equities",
+      "source_url": "https://live.euronext.com/pd_es/data/stocks/download?mics=dm_all_stock",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "KLARSEN BSA O",
+      "listing_name": "",
+      "listing_isin": "",
+      "still_in_database": false,
+      "classifier_action": "not_in_database",
+      "would_apply_drop": false,
+      "origin": "rotation"
+    },
+    {
       "ticker": "LHYFE",
       "exchange": "Euronext",
       "name": "LHYFE",
@@ -6177,6 +6317,26 @@
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
       "origin": "backlog"
+    },
+    {
+      "ticker": "MLHPI",
+      "exchange": "Euronext",
+      "name": "HOPIUM",
+      "isin": "FR0014010QE1",
+      "classification": "master_absent",
+      "source_key": "euronext_equities",
+      "source_url": "https://live.euronext.com/pd_es/data/stocks/download?mics=dm_all_stock",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "HOPIUM",
+      "listing_name": "",
+      "listing_isin": "",
+      "still_in_database": false,
+      "classifier_action": "not_in_database",
+      "would_apply_drop": false,
+      "origin": "rotation"
     },
     {
       "ticker": "MLIFC",
@@ -6699,6 +6859,26 @@
       "origin": "backlog"
     },
     {
+      "ticker": "19C",
+      "exchange": "FSX",
+      "name": "CAESARSTONE LTD.  IS -,04",
+      "isin": "IL0011259137",
+      "classification": "master_absent",
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "CAESARSTONE LTD.  IS -,04",
+      "listing_name": "Caesarstone Ltd",
+      "listing_isin": "IL0011259137",
+      "still_in_database": true,
+      "classifier_action": "manual_rename_vs_delisting_required",
+      "would_apply_drop": false,
+      "origin": "rotation"
+    },
+    {
       "ticker": "1AJ2",
       "exchange": "FSX",
       "name": "VISION LITHIUM",
@@ -7077,6 +7257,26 @@
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
       "origin": "backlog"
+    },
+    {
+      "ticker": "2PU",
+      "exchange": "FSX",
+      "name": "PULMATRIX INC.   DL-,0001",
+      "isin": "US74584P3010",
+      "classification": "master_absent",
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "PULMATRIX INC.   DL-,0001",
+      "listing_name": "",
+      "listing_isin": "",
+      "still_in_database": false,
+      "classifier_action": "not_in_database",
+      "would_apply_drop": false,
+      "origin": "rotation"
     },
     {
       "ticker": "2QO",
@@ -7979,6 +8179,26 @@
       "origin": "backlog"
     },
     {
+      "ticker": "6VN",
+      "exchange": "FSX",
+      "name": "GREEN RISE FOODS INC.",
+      "isin": "CA39328G1072",
+      "classification": "master_absent",
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "GREEN RISE FOODS INC.",
+      "listing_name": "Green Rise Foods Inc.",
+      "listing_isin": "CA39328G1072",
+      "still_in_database": true,
+      "classifier_action": "manual_rename_vs_delisting_required",
+      "would_apply_drop": false,
+      "origin": "rotation"
+    },
+    {
       "ticker": "6Z4",
       "exchange": "FSX",
       "name": "CRINETICS PHARM. DL-,001",
@@ -8599,6 +8819,26 @@
       "origin": "backlog"
     },
     {
+      "ticker": "905",
+      "exchange": "FSX",
+      "name": "IMPERO A/S        DK -,10",
+      "isin": "DK0061536828",
+      "classification": "master_absent",
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "IMPERO A/S        DK -,10",
+      "listing_name": "",
+      "listing_isin": "",
+      "still_in_database": false,
+      "classifier_action": "not_in_database",
+      "would_apply_drop": false,
+      "origin": "rotation"
+    },
+    {
       "ticker": "927",
       "exchange": "FSX",
       "name": "KRONA PUBLIC REAL ESTATE",
@@ -8617,6 +8857,26 @@
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
       "origin": "backlog"
+    },
+    {
+      "ticker": "92Y",
+      "exchange": "FSX",
+      "name": "JACKTEL AS",
+      "isin": "NO0012477704",
+      "classification": "master_absent",
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "JACKTEL AS",
+      "listing_name": "",
+      "listing_isin": "",
+      "still_in_database": false,
+      "classifier_action": "not_in_database",
+      "would_apply_drop": false,
+      "origin": "rotation"
     },
     {
       "ticker": "93Z",
@@ -9099,6 +9359,26 @@
       "origin": "backlog"
     },
     {
+      "ticker": "BEZ0",
+      "exchange": "FSX",
+      "name": "BERENTZEN-GRP.AG Z.VK.",
+      "isin": "DE000A41YGJ7",
+      "classification": "master_absent",
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "BERENTZEN-GRP.AG Z.VK.",
+      "listing_name": "",
+      "listing_isin": "",
+      "still_in_database": false,
+      "classifier_action": "not_in_database",
+      "would_apply_drop": false,
+      "origin": "rotation"
+    },
+    {
       "ticker": "BJX1",
       "exchange": "FSX",
       "name": "BIOLIFE SOLUTIONS DL-,001",
@@ -9439,6 +9719,26 @@
       "origin": "backlog"
     },
     {
+      "ticker": "D09",
+      "exchange": "FSX",
+      "name": "BROOKFIELD RENEW.CL.A SV",
+      "isin": "CA11285B1085",
+      "classification": "master_absent",
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "BROOKFIELD RENEW.CL.A SV",
+      "listing_name": "",
+      "listing_isin": "",
+      "still_in_database": false,
+      "classifier_action": "not_in_database",
+      "would_apply_drop": false,
+      "origin": "rotation"
+    },
+    {
       "ticker": "DC3A",
       "exchange": "FSX",
       "name": "DIAMCOR MINING INC.",
@@ -9737,6 +10037,26 @@
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
       "origin": "backlog"
+    },
+    {
+      "ticker": "EPCC",
+      "exchange": "FSX",
+      "name": "CEMENTOS PACASM. ADR/1,5",
+      "isin": "US15126Q2084",
+      "classification": "master_absent",
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "CEMENTOS PACASM. ADR/1,5",
+      "listing_name": "Cementos Pacasmayo S.A.A",
+      "listing_isin": "US15126Q2084",
+      "still_in_database": true,
+      "classifier_action": "manual_rename_vs_delisting_required",
+      "would_apply_drop": false,
+      "origin": "rotation"
     },
     {
       "ticker": "ERV2",
@@ -10339,6 +10659,26 @@
       "origin": "backlog"
     },
     {
+      "ticker": "K6S",
+      "exchange": "FSX",
+      "name": "MIRA PHARMACEUTICALS INC.",
+      "isin": "US60458C1045",
+      "classification": "master_absent",
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "MIRA PHARMACEUTICALS INC.",
+      "listing_name": "MIRA Pharmaceuticals, Inc.",
+      "listing_isin": "US60458C1045",
+      "still_in_database": true,
+      "classifier_action": "manual_rename_vs_delisting_required",
+      "would_apply_drop": false,
+      "origin": "rotation"
+    },
+    {
       "ticker": "K7X",
       "exchange": "FSX",
       "name": "BROOKFIELD CORP. CL.A",
@@ -10357,6 +10697,26 @@
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
       "origin": "backlog"
+    },
+    {
+      "ticker": "K89",
+      "exchange": "FSX",
+      "name": "PACIFIC BOOKER MINERALS",
+      "isin": "CA69403R1082",
+      "classification": "master_absent",
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "PACIFIC BOOKER MINERALS",
+      "listing_name": "",
+      "listing_isin": "",
+      "still_in_database": false,
+      "classifier_action": "not_in_database",
+      "would_apply_drop": false,
+      "origin": "rotation"
     },
     {
       "ticker": "K9A",
@@ -11419,6 +11779,26 @@
       "origin": "backlog"
     },
     {
+      "ticker": "S3Q",
+      "exchange": "FSX",
+      "name": "ROXMORE RESOURCES INC.",
+      "isin": "CA7800171091",
+      "classification": "master_absent",
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "ROXMORE RESOURCES INC.",
+      "listing_name": "",
+      "listing_isin": "",
+      "still_in_database": false,
+      "classifier_action": "not_in_database",
+      "would_apply_drop": false,
+      "origin": "rotation"
+    },
+    {
       "ticker": "S49",
       "exchange": "FSX",
       "name": "SUPERNUS PHARMAC.DL -,001",
@@ -11559,6 +11939,26 @@
       "origin": "backlog"
     },
     {
+      "ticker": "T5D",
+      "exchange": "FSX",
+      "name": "SES AI CORP. A   DL-,0001",
+      "isin": "US78397Q1094",
+      "classification": "master_absent",
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "SES AI CORP. A   DL-,0001",
+      "listing_name": "",
+      "listing_isin": "",
+      "still_in_database": false,
+      "classifier_action": "not_in_database",
+      "would_apply_drop": false,
+      "origin": "rotation"
+    },
+    {
       "ticker": "TE1",
       "exchange": "FSX",
       "name": "BIO-TECHNE CORP.   DL-,01",
@@ -11697,6 +12097,46 @@
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
       "origin": "backlog"
+    },
+    {
+      "ticker": "VS2",
+      "exchange": "FSX",
+      "name": "VARONIS SYSTEMS   DL-,001",
+      "isin": "US9222801022",
+      "classification": "master_absent",
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "VARONIS SYSTEMS   DL-,001",
+      "listing_name": "Varonis Systems Inc",
+      "listing_isin": "US9222801022",
+      "still_in_database": true,
+      "classifier_action": "manual_rename_vs_delisting_required",
+      "would_apply_drop": false,
+      "origin": "rotation"
+    },
+    {
+      "ticker": "VX9",
+      "exchange": "FSX",
+      "name": "FADEL PART.REGS  DL -,001",
+      "isin": "USU3033R1024",
+      "classification": "master_absent",
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "FADEL PART.REGS  DL -,001",
+      "listing_name": "Fadel Partners, Inc.",
+      "listing_isin": "USU3033R1024",
+      "still_in_database": true,
+      "classifier_action": "manual_rename_vs_delisting_required",
+      "would_apply_drop": false,
+      "origin": "rotation"
     },
     {
       "ticker": "W2U1",
@@ -11877,6 +12317,26 @@
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
       "origin": "backlog"
+    },
+    {
+      "ticker": "XC1",
+      "exchange": "FSX",
+      "name": "CABLE ONE          DL-,01",
+      "isin": "US12685J1051",
+      "classification": "master_absent",
+      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "CABLE ONE          DL-,01",
+      "listing_name": "Cable One Inc",
+      "listing_isin": "US12685J1051",
+      "still_in_database": true,
+      "classifier_action": "manual_rename_vs_delisting_required",
+      "would_apply_drop": false,
+      "origin": "rotation"
     },
     {
       "ticker": "XC4",
@@ -12439,6 +12899,26 @@
       "origin": "backlog"
     },
     {
+      "ticker": "01543",
+      "exchange": "HKEX",
+      "name": "JOIN-SHARE",
+      "isin": "CNE1000023L9",
+      "classification": "master_absent",
+      "source_key": "hkex_securities_list",
+      "source_url": "https://www.hkex.com.hk/eng/services/trading/securities/securitieslists/ListOfSecurities.xlsx",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "JOIN-SHARE",
+      "listing_name": "JOIN-SHARE",
+      "listing_isin": "CNE1000023L9",
+      "still_in_database": true,
+      "classifier_action": "manual_rename_vs_delisting_required",
+      "would_apply_drop": false,
+      "origin": "rotation"
+    },
+    {
       "ticker": "01570",
       "exchange": "HKEX",
       "name": "WEIYE HOLDINGS",
@@ -12557,6 +13037,26 @@
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
       "origin": "backlog"
+    },
+    {
+      "ticker": "02848",
+      "exchange": "HKEX",
+      "name": "TRMSCIKOREA",
+      "isin": "LU0292100046",
+      "classification": "master_absent",
+      "source_key": "hkex_securities_list",
+      "source_url": "https://www.hkex.com.hk/eng/services/trading/securities/securitieslists/ListOfSecurities.xlsx",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "TRMSCIKOREA",
+      "listing_name": "TRMSCIKOREA",
+      "listing_isin": "LU0292100046",
+      "still_in_database": true,
+      "classifier_action": "manual_rename_vs_delisting_required",
+      "would_apply_drop": false,
+      "origin": "rotation"
     },
     {
       "ticker": "02912",
@@ -13139,6 +13639,26 @@
       "origin": "backlog"
     },
     {
+      "ticker": "02963",
+      "exchange": "HKEX",
+      "name": "STAR SHINE-OLD",
+      "isin": "KYG2751J1168",
+      "classification": "master_absent",
+      "source_key": "hkex_securities_list",
+      "source_url": "https://www.hkex.com.hk/eng/services/trading/securities/securitieslists/ListOfSecurities.xlsx",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "STAR SHINE-OLD",
+      "listing_name": "STAR SHINE HLDG",
+      "listing_isin": "KYG2751J1168",
+      "still_in_database": true,
+      "classifier_action": "manual_rename_vs_delisting_required",
+      "would_apply_drop": false,
+      "origin": "rotation"
+    },
+    {
       "ticker": "02974",
       "exchange": "HKEX",
       "name": "FAR INTL RTS",
@@ -13157,6 +13677,26 @@
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
       "origin": "backlog"
+    },
+    {
+      "ticker": "02976",
+      "exchange": "HKEX",
+      "name": "GUOCO GP-1000",
+      "isin": "BMG420981489",
+      "classification": "master_absent",
+      "source_key": "hkex_securities_list",
+      "source_url": "https://www.hkex.com.hk/eng/services/trading/securities/securitieslists/ListOfSecurities.xlsx",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "GUOCO GP-1000",
+      "listing_name": "GUOCO GP-1000",
+      "listing_isin": "BMG420981489",
+      "still_in_database": true,
+      "classifier_action": "manual_rename_vs_delisting_required",
+      "would_apply_drop": false,
+      "origin": "rotation"
     },
     {
       "ticker": "02981",
@@ -13219,6 +13759,26 @@
       "origin": "backlog"
     },
     {
+      "ticker": "02990",
+      "exchange": "HKEX",
+      "name": "ARTGO HOLD RTS",
+      "isin": "KYG0509A1711",
+      "classification": "master_absent",
+      "source_key": "hkex_securities_list",
+      "source_url": "https://www.hkex.com.hk/eng/services/trading/securities/securitieslists/ListOfSecurities.xlsx",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "ARTGO HOLD RTS",
+      "listing_name": "ARTGO HOLD RTS",
+      "listing_isin": "KYG0509A1711",
+      "still_in_database": true,
+      "classifier_action": "manual_rename_vs_delisting_required",
+      "would_apply_drop": false,
+      "origin": "rotation"
+    },
+    {
       "ticker": "02996",
       "exchange": "HKEX",
       "name": "GOLDENPOWER RTS",
@@ -13239,6 +13799,26 @@
       "origin": "backlog"
     },
     {
+      "ticker": "03007",
+      "exchange": "HKEX",
+      "name": "TR MSCI CHINA A",
+      "isin": "LU0292109856",
+      "classification": "master_absent",
+      "source_key": "hkex_securities_list",
+      "source_url": "https://www.hkex.com.hk/eng/services/trading/securities/securitieslists/ListOfSecurities.xlsx",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "TR MSCI CHINA A",
+      "listing_name": "TR MSCI CHINA A",
+      "listing_isin": "LU0292109856",
+      "still_in_database": true,
+      "classifier_action": "manual_rename_vs_delisting_required",
+      "would_apply_drop": false,
+      "origin": "rotation"
+    },
+    {
       "ticker": "03011",
       "exchange": "HKEX",
       "name": "A CICC USD",
@@ -13257,6 +13837,86 @@
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
       "origin": "backlog"
+    },
+    {
+      "ticker": "03015",
+      "exchange": "HKEX",
+      "name": "X TRNIFTY50",
+      "isin": "LU0292109690",
+      "classification": "master_absent",
+      "source_key": "hkex_securities_list",
+      "source_url": "https://www.hkex.com.hk/eng/services/trading/securities/securitieslists/ListOfSecurities.xlsx",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "X TRNIFTY50",
+      "listing_name": "X TRNIFTY50",
+      "listing_isin": "LU0292109690",
+      "still_in_database": true,
+      "classifier_action": "manual_rename_vs_delisting_required",
+      "would_apply_drop": false,
+      "origin": "rotation"
+    },
+    {
+      "ticker": "03020",
+      "exchange": "HKEX",
+      "name": "X TRMSCIUSA",
+      "isin": "LU0274210672",
+      "classification": "master_absent",
+      "source_key": "hkex_securities_list",
+      "source_url": "https://www.hkex.com.hk/eng/services/trading/securities/securitieslists/ListOfSecurities.xlsx",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "X TRMSCIUSA",
+      "listing_name": "X TRMSCIUSA",
+      "listing_isin": "LU0274210672",
+      "still_in_database": true,
+      "classifier_action": "manual_rename_vs_delisting_required",
+      "would_apply_drop": false,
+      "origin": "rotation"
+    },
+    {
+      "ticker": "03036",
+      "exchange": "HKEX",
+      "name": "TRMSCITAIWAN",
+      "isin": "LU0292109187",
+      "classification": "master_absent",
+      "source_key": "hkex_securities_list",
+      "source_url": "https://www.hkex.com.hk/eng/services/trading/securities/securitieslists/ListOfSecurities.xlsx",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "TRMSCITAIWAN",
+      "listing_name": "TRMSCITAIWAN",
+      "listing_isin": "LU0292109187",
+      "still_in_database": true,
+      "classifier_action": "manual_rename_vs_delisting_required",
+      "would_apply_drop": false,
+      "origin": "rotation"
+    },
+    {
+      "ticker": "03087",
+      "exchange": "HKEX",
+      "name": "X TRVIET",
+      "isin": "LU0322252924",
+      "classification": "master_absent",
+      "source_key": "hkex_securities_list",
+      "source_url": "https://www.hkex.com.hk/eng/services/trading/securities/securitieslists/ListOfSecurities.xlsx",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "X TRVIET",
+      "listing_name": "X TRVIET",
+      "listing_isin": "LU0322252924",
+      "still_in_database": true,
+      "classifier_action": "manual_rename_vs_delisting_required",
+      "would_apply_drop": false,
+      "origin": "rotation"
     },
     {
       "ticker": "04621",
@@ -15519,26 +16179,6 @@
       "origin": "backlog"
     },
     {
-      "ticker": "ATLCL",
-      "exchange": "NASDAQ",
-      "name": "Atlanticus Holdings Corporation",
-      "isin": "",
-      "classification": "master_absent",
-      "source_key": "nasdaq_trading_system_adds_deletes",
-      "source_url": "https://www.nasdaqtrader.com/dynamic/SymDir/TradingSystemAddsDeletes.txt",
-      "evidence_source_key": "",
-      "evidence_source_url": "",
-      "evidence_observation_id": "",
-      "evidence_observed_at": "",
-      "official_name": "Atlanticus Holdings Corporation",
-      "listing_name": "",
-      "listing_isin": "",
-      "still_in_database": false,
-      "classifier_action": "not_in_database",
-      "would_apply_drop": false,
-      "origin": "rotation"
-    },
-    {
       "ticker": "BRNS",
       "exchange": "NASDAQ",
       "name": "Barinthus Biotherapeutics plc - American Depositary Shares",
@@ -15597,26 +16237,6 @@
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
       "origin": "backlog"
-    },
-    {
-      "ticker": "CDROW",
-      "exchange": "NASDAQ",
-      "name": "Codere Online Luxembourg, S.A.",
-      "isin": "",
-      "classification": "master_absent",
-      "source_key": "nasdaq_trading_system_adds_deletes",
-      "source_url": "https://www.nasdaqtrader.com/dynamic/SymDir/TradingSystemAddsDeletes.txt",
-      "evidence_source_key": "",
-      "evidence_source_url": "",
-      "evidence_observation_id": "",
-      "evidence_observed_at": "",
-      "official_name": "Codere Online Luxembourg, S.A.",
-      "listing_name": "",
-      "listing_isin": "",
-      "still_in_database": false,
-      "classifier_action": "not_in_database",
-      "would_apply_drop": false,
-      "origin": "rotation"
     },
     {
       "ticker": "CECO",
@@ -16616,7 +17236,7 @@
       "still_in_database": true,
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
-      "origin": "rotation"
+      "origin": "backlog"
     },
     {
       "ticker": "AARNAV",
@@ -17173,26 +17793,6 @@
       "official_name": "Manaksia Steels Limited",
       "listing_name": "Manaksia Steels Limited",
       "listing_isin": "INE824Q01011",
-      "still_in_database": true,
-      "classifier_action": "manual_rename_vs_delisting_required",
-      "would_apply_drop": false,
-      "origin": "backlog"
-    },
-    {
-      "ticker": "MITTAL",
-      "exchange": "NSE_IN",
-      "name": "Mittal Life Style Limited",
-      "isin": "INE997Y01027",
-      "classification": "master_absent",
-      "source_key": "nse_india_securities_available",
-      "source_url": "https://nsearchives.nseindia.com/content/equities/EQUITY_L.csv",
-      "evidence_source_key": "",
-      "evidence_source_url": "",
-      "evidence_observation_id": "",
-      "evidence_observed_at": "",
-      "official_name": "Mittal Life Style Limited",
-      "listing_name": "Mittal Life Style Limited",
-      "listing_isin": "INE997Y01027",
       "still_in_database": true,
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
@@ -18016,7 +18616,7 @@
       "still_in_database": true,
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
-      "origin": "rotation"
+      "origin": "backlog"
     },
     {
       "ticker": "BZH",
@@ -18136,7 +18736,7 @@
       "still_in_database": true,
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
-      "origin": "rotation"
+      "origin": "backlog"
     },
     {
       "ticker": "ELME",
@@ -19819,6 +20419,106 @@
       "origin": "backlog"
     },
     {
+      "ticker": "ACPL",
+      "exchange": "PSX",
+      "name": "Attock Cement",
+      "isin": "",
+      "classification": "master_absent",
+      "source_key": "psx_listed_companies",
+      "source_url": "https://www.psx.com.pk/psx/resources-and-tools/listings/listed-companies",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "Attock Cement",
+      "listing_name": "Attock Cement Pakistan Ltd",
+      "listing_isin": "PK0078501019",
+      "still_in_database": true,
+      "classifier_action": "manual_rename_vs_delisting_required",
+      "would_apply_drop": false,
+      "origin": "rotation"
+    },
+    {
+      "ticker": "BAPLR1",
+      "exchange": "PSX",
+      "name": "Bawany Air(R)",
+      "isin": "",
+      "classification": "master_absent",
+      "source_key": "psx_listed_companies",
+      "source_url": "https://www.psx.com.pk/psx/resources-and-tools/listings/listed-companies",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "Bawany Air(R)",
+      "listing_name": "",
+      "listing_isin": "",
+      "still_in_database": false,
+      "classifier_action": "not_in_database",
+      "would_apply_drop": false,
+      "origin": "rotation"
+    },
+    {
+      "ticker": "LOTCHEM",
+      "exchange": "PSX",
+      "name": "Lotte Chemical",
+      "isin": "",
+      "classification": "master_absent",
+      "source_key": "psx_listed_companies",
+      "source_url": "https://www.psx.com.pk/psx/resources-and-tools/listings/listed-companies",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "Lotte Chemical",
+      "listing_name": "Lotte Chemical Pakistan Ltd",
+      "listing_isin": "PK0077901012",
+      "still_in_database": true,
+      "classifier_action": "manual_rename_vs_delisting_required",
+      "would_apply_drop": false,
+      "origin": "rotation"
+    },
+    {
+      "ticker": "LSEVL",
+      "exchange": "PSX",
+      "name": "LSE Ventures Ltd",
+      "isin": "",
+      "classification": "master_absent",
+      "source_key": "psx_listed_companies",
+      "source_url": "https://www.psx.com.pk/psx/resources-and-tools/listings/listed-companies",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "LSE Ventures Ltd",
+      "listing_name": "LSE Ventures Limited",
+      "listing_isin": "PK0138901019",
+      "still_in_database": true,
+      "classifier_action": "manual_rename_vs_delisting_required",
+      "would_apply_drop": false,
+      "origin": "rotation"
+    },
+    {
+      "ticker": "PINLR",
+      "exchange": "PSX",
+      "name": "Premier Insurance(R)",
+      "isin": "",
+      "classification": "master_absent",
+      "source_key": "psx_listed_companies",
+      "source_url": "https://www.psx.com.pk/psx/resources-and-tools/listings/listed-companies",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "Premier Insurance(R)",
+      "listing_name": "",
+      "listing_isin": "",
+      "still_in_database": false,
+      "classifier_action": "not_in_database",
+      "would_apply_drop": false,
+      "origin": "rotation"
+    },
+    {
       "ticker": "SGPL",
       "exchange": "PSX",
       "name": "S.G.Power",
@@ -20491,7 +21191,7 @@
       "evidence_observation_id": "",
       "evidence_observed_at": "",
       "official_name": "Guard Therapeutics Intl.",
-      "listing_name": "Guard Therapeutics International Ab",
+      "listing_name": "Disruptive Pharma AB (publ)",
       "listing_isin": "SE0021181559",
       "still_in_database": true,
       "classifier_action": "manual_rename_vs_delisting_required",
@@ -23556,7 +24256,7 @@
       "still_in_database": true,
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
-      "origin": "rotation"
+      "origin": "backlog"
     },
     {
       "ticker": "1COV",
@@ -23996,7 +24696,7 @@
       "still_in_database": true,
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
-      "origin": "rotation"
+      "origin": "backlog"
     },
     {
       "ticker": "BE26",
@@ -24019,6 +24719,26 @@
       "origin": "backlog"
     },
     {
+      "ticker": "BEZ0",
+      "exchange": "XETRA",
+      "name": "BERENTZEN-GRP.AG Z.VK.",
+      "isin": "DE000A41YGJ7",
+      "classification": "master_absent",
+      "source_key": "deutsche_boerse_xetra_all_tradable_equities",
+      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/1528/b52ea43a2edac92e8283d40645d1c076/data/t7-xetr-allTradableInstruments.csv",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "BERENTZEN-GRP.AG Z.VK.",
+      "listing_name": "BERENTZEN-GRP.AG Z.VK.",
+      "listing_isin": "DE000A41YGJ7",
+      "still_in_database": true,
+      "classifier_action": "manual_rename_vs_delisting_required",
+      "would_apply_drop": false,
+      "origin": "rotation"
+    },
+    {
       "ticker": "BS26",
       "exchange": "XETRA",
       "name": "Invesco BulletShares 2026 USD Corporate Bond UCITS ETF - Dist",
@@ -24036,7 +24756,7 @@
       "still_in_database": true,
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
-      "origin": "rotation"
+      "origin": "backlog"
     },
     {
       "ticker": "BS26",
@@ -24076,7 +24796,7 @@
       "still_in_database": true,
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
-      "origin": "rotation"
+      "origin": "backlog"
     },
     {
       "ticker": "BSE6",
@@ -24156,7 +24876,7 @@
       "still_in_database": true,
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
-      "origin": "rotation"
+      "origin": "backlog"
     },
     {
       "ticker": "CDOU",
@@ -24316,7 +25036,7 @@
       "still_in_database": true,
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
-      "origin": "rotation"
+      "origin": "backlog"
     },
     {
       "ticker": "CTBA",
@@ -24516,7 +25236,7 @@
       "still_in_database": true,
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
-      "origin": "rotation"
+      "origin": "backlog"
     },
     {
       "ticker": "EGVA",
@@ -24556,7 +25276,7 @@
       "still_in_database": true,
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
-      "origin": "rotation"
+      "origin": "backlog"
     },
     {
       "ticker": "EGVD",
@@ -24636,7 +25356,7 @@
       "still_in_database": true,
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
-      "origin": "rotation"
+      "origin": "backlog"
     },
     {
       "ticker": "ESOM",
@@ -24696,7 +25416,7 @@
       "still_in_database": true,
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
-      "origin": "rotation"
+      "origin": "backlog"
     },
     {
       "ticker": "FNNS",
@@ -24776,7 +25496,7 @@
       "still_in_database": true,
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
-      "origin": "rotation"
+      "origin": "backlog"
     },
     {
       "ticker": "HHFA",
@@ -24816,7 +25536,7 @@
       "still_in_database": true,
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
-      "origin": "rotation"
+      "origin": "backlog"
     },
     {
       "ticker": "INW",
@@ -24856,7 +25576,7 @@
       "still_in_database": true,
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
-      "origin": "rotation"
+      "origin": "backlog"
     },
     {
       "ticker": "IPAB",
@@ -25516,7 +26236,7 @@
       "still_in_database": true,
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
-      "origin": "rotation"
+      "origin": "backlog"
     },
     {
       "ticker": "PSAN",
@@ -25756,7 +26476,7 @@
       "still_in_database": true,
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
-      "origin": "rotation"
+      "origin": "backlog"
     },
     {
       "ticker": "S4RF",
@@ -25796,7 +26516,7 @@
       "still_in_database": true,
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
-      "origin": "rotation"
+      "origin": "backlog"
     },
     {
       "ticker": "SC02",
@@ -25836,7 +26556,7 @@
       "still_in_database": true,
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
-      "origin": "rotation"
+      "origin": "backlog"
     },
     {
       "ticker": "SC04",
@@ -25876,7 +26596,7 @@
       "still_in_database": true,
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
-      "origin": "rotation"
+      "origin": "backlog"
     },
     {
       "ticker": "SC05",
@@ -25916,7 +26636,7 @@
       "still_in_database": true,
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
-      "origin": "rotation"
+      "origin": "backlog"
     },
     {
       "ticker": "SC06",
@@ -25956,7 +26676,7 @@
       "still_in_database": true,
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
-      "origin": "rotation"
+      "origin": "backlog"
     },
     {
       "ticker": "SC0R",
@@ -26556,7 +27276,7 @@
       "still_in_database": true,
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
-      "origin": "rotation"
+      "origin": "backlog"
     },
     {
       "ticker": "XTZT",
