@@ -1,21 +1,17 @@
 # Nasdaq US New Listings Apply
 
-- Generated at: `2026-12-28T19:56:30Z`
-- New supported rows: `3`
-- Accepted rows: `1`
-- Skipped rows: `2`
+- Generated at: `2026-12-29T19:01:09Z`
+- New supported rows: `0`
+- Accepted rows: `0`
+- Skipped rows: `0`
 - Detected symbol changes: `0`
 - Detected venue changes: `0`
 - Supported asset types: `ETF, Stock`
 
 ## Accepted
 
-| Ticker | Exchange | Name | Asset type | Target | Source |
-|---|---|---|---|---|---|
-| MTXL | NASDAQ | Eos SENOLYTIX, Inc.  - Common Stock | Stock | supplement | nasdaq_listed |
+No new listings were accepted.
 
 ## Skipped
 
-| Reason | Rows |
-|---|---:|
-| temporary_when_issued_line | 2 |
+No supported new rows were skipped.
