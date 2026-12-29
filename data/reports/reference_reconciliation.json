@@ -5,16 +5,16 @@
     "classification_counts": {
       "alternate_listing_line": 5142,
       "ambiguous_same_venue_identifier": 200,
-      "exact_identity_conflict": 12600,
-      "exact_match": 105929,
+      "exact_identity_conflict": 12599,
+      "exact_match": 105930,
       "missing_from_database": 38746,
       "normalization_candidate": 1858,
       "out_of_scope": 8224
     },
-    "coverage_credited_keys": 105929,
+    "coverage_credited_keys": 105930,
     "unclassified_rows": 0,
     "in_scope_missing_rows": 38746,
-    "identity_conflict_rows": 12600,
+    "identity_conflict_rows": 12599,
     "mapping_candidate_rows": 1858
   },
   "rows": [
@@ -26713,7 +26713,7 @@
     {"reconciliation_key":"deutsche_boerse_frankfurt_all_tradable_equities::FSX::CGZ","source_key":"deutsche_boerse_frankfurt_all_tradable_equities","reference_key":"FSX::CGZ","exchange":"FSX","ticker":"CGZ","asset_types":"Stock","names":"COGNEX CORP.      DL-,002","isins":"US1924221039","reference_scopes":"exchange_directory","source_row_count":1,"classification":"exact_match","coverage_credit":"true","matched_listing_keys":"FSX::CGZ","evidence":"Venue, symbol, and instrument identity match exactly."},
     {"reconciliation_key":"deutsche_boerse_frankfurt_all_tradable_equities::FSX::CH1A","source_key":"deutsche_boerse_frankfurt_all_tradable_equities","reference_key":"FSX::CH1A","exchange":"FSX","ticker":"CH1A","asset_types":"Stock","names":"C.H. ROB. WORLDWIDE NEW","isins":"US12541W2098","reference_scopes":"exchange_directory","source_row_count":1,"classification":"exact_match","coverage_credit":"true","matched_listing_keys":"FSX::CH1A","evidence":"Venue, symbol, and instrument identity match exactly."},
     {"reconciliation_key":"deutsche_boerse_frankfurt_all_tradable_equities::FSX::CH2","source_key":"deutsche_boerse_frankfurt_all_tradable_equities","reference_key":"FSX::CH2","exchange":"FSX","ticker":"CH2","asset_types":"Stock","names":"LUCID GROUP INC. NEW O.N.","isins":"US5494982029","reference_scopes":"exchange_directory","source_row_count":1,"classification":"exact_match","coverage_credit":"true","matched_listing_keys":"FSX::CH2","evidence":"Venue, symbol, and instrument identity match exactly."},
-    {"reconciliation_key":"deutsche_boerse_frankfurt_all_tradable_equities::FSX::CH5","source_key":"deutsche_boerse_frankfurt_all_tradable_equities","reference_key":"FSX::CH5","exchange":"FSX","ticker":"CH5","asset_types":"Stock","names":"CHESAPEAKE UTIL. DL-,4867","isins":"US1653031088","reference_scopes":"exchange_directory","source_row_count":1,"classification":"exact_identity_conflict","coverage_credit":"false","matched_listing_keys":"FSX::CH5","evidence":"ISIN conflict: official=US1653031088, current=FR0010688192"},
+    {"reconciliation_key":"deutsche_boerse_frankfurt_all_tradable_equities::FSX::CH5","source_key":"deutsche_boerse_frankfurt_all_tradable_equities","reference_key":"FSX::CH5","exchange":"FSX","ticker":"CH5","asset_types":"Stock","names":"CHESAPEAKE UTIL. DL-,4867","isins":"US1653031088","reference_scopes":"exchange_directory","source_row_count":1,"classification":"exact_match","coverage_credit":"true","matched_listing_keys":"FSX::CH5","evidence":"Venue, symbol, and instrument identity match exactly."},
     {"reconciliation_key":"deutsche_boerse_frankfurt_all_tradable_equities::FSX::CH6","source_key":"deutsche_boerse_frankfurt_all_tradable_equities","reference_key":"FSX::CH6","exchange":"FSX","ticker":"CH6","asset_types":"Stock","names":"CLEAN HARBORS      DL-,01","isins":"US1844961078","reference_scopes":"exchange_directory","source_row_count":1,"classification":"exact_match","coverage_credit":"true","matched_listing_keys":"FSX::CH6","evidence":"Venue, symbol, and instrument identity match exactly."},
     {"reconciliation_key":"deutsche_boerse_frankfurt_all_tradable_equities::FSX::CHA0","source_key":"deutsche_boerse_frankfurt_all_tradable_equities","reference_key":"FSX::CHA0","exchange":"FSX","ticker":"CHA0","asset_types":"Stock","names":"CHAODA MODERN AGR.HD 0,01","isins":"KYG2046Q1156","reference_scopes":"exchange_directory","source_row_count":1,"classification":"missing_from_database","coverage_credit":"false","matched_listing_keys":"","evidence":"No venue-specific identity-compatible listing was found."},
     {"reconciliation_key":"deutsche_boerse_frankfurt_all_tradable_equities::FSX::CHC1","source_key":"deutsche_boerse_frankfurt_all_tradable_equities","reference_key":"FSX::CHC1","exchange":"FSX","ticker":"CHC1","asset_types":"Stock","names":"HOT CHILI LTD","isins":"AU0000HCHAX9","reference_scopes":"exchange_directory","source_row_count":1,"classification":"exact_match","coverage_credit":"true","matched_listing_keys":"FSX::CHC1","evidence":"Venue, symbol, and instrument identity match exactly."},
