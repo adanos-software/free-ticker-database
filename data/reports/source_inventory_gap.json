@@ -234,7 +234,7 @@
       "exchange": "SZSE",
       "expected_format": "szse_report_json",
       "implementation_status": "implemented",
-      "missing_isin": 11,
+      "missing_isin": 10,
       "missing_sector_or_category": 0,
       "notes": "SZSE A/B-share report rows and workbooks expose official \u6240\u5c5e\u884c\u4e1a/sshymc CSRC industry values. The parser now maps those top-level CSRC codes to canonical stock_sector values; ETF category gaps still need a fund taxonomy/name-classifier path.",
       "official_full_upgrade_plan": "expand_subset_to_active_exchange_directory_or_document_scope_exception",
@@ -2090,7 +2090,7 @@
       "official_full": 35,
       "official_partial": 33
     },
-    "generated_at": "2026-12-28T22:53:57Z",
+    "generated_at": "2026-12-29T01:33:11Z",
     "global_expansion_candidates": 0,
     "high_priority_rows": 28,
     "official_full_upgrade_plan_counts": {
