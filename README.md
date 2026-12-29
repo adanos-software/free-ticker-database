@@ -16,15 +16,15 @@ Free stock and ETF ticker reference data with collision-safe core listings, lega
 | ETFs | 18,250 | Primary ticker rows where `asset_type=ETF`. |
 | Exchanges | 86 | Distinct primary-listing exchange codes in `data/tickers.csv`. |
 | Countries | 98 | Distinct non-empty `country` values in `data/tickers.csv`. |
-| Aliases | 134,295 | Rows in `data/aliases.csv`; structured alias/name/identifier lookup rows. |
+| Aliases | 134,298 | Rows in `data/aliases.csv`; structured alias/name/identifier lookup rows. |
 | ISIN coverage | 65,559 (97.8%) | Primary ticker rows with a non-empty `isin`. |
-| FIGI coverage | 64,074 | Listing-keyed rows in `data/identifiers_extended.csv` with OpenFIGI coverage. |
+| FIGI coverage | 64,076 | Listing-keyed rows in `data/identifiers_extended.csv` with OpenFIGI coverage. |
 | Sector/category coverage | 66,468 (99.2%) | Primary ticker rows with either `stock_sector` or `etf_category`. |
 | Stock sector coverage | 48,286 | Primary ticker rows with a non-empty `stock_sector`. |
 | ETF category coverage | 18,182 | Primary ticker rows with a non-empty `etf_category`. |
 | Core listing-scope rows | 65,717 | Rows in `data/instrument_scopes.csv` where `instrument_scope=core`. |
-| Core primary rows with ISIN | 64,793 | Core primary listing rows with an ISIN; tracked as `scope_reason=primary_listing`. |
-| Core primary rows missing ISIN | 924 | Core primary listing rows still missing ISIN; tracked as `scope_reason=primary_listing_missing_isin`. |
+| Core primary rows with ISIN | 64,792 | Core primary listing rows with an ISIN; tracked as `scope_reason=primary_listing`. |
+| Core primary rows missing ISIN | 925 | Core primary listing rows still missing ISIN; tracked as `scope_reason=primary_listing_missing_isin`. |
 | Extended listing-scope rows | 37,746 | Rows in `data/instrument_scopes.csv` where `instrument_scope=extended`. |
 | Official full exchanges | 50 | Exchange codes backed by a complete official exchange directory. |
 | Official partial exchanges | 33 | Exchange codes backed by an official subset or security lookup, but not yet a proven complete directory. |
