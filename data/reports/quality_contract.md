@@ -1,8 +1,8 @@
 # Canonical quality contract
 
 - Selected profile: `merge`
-- Selected status: **FAIL**
-- Merge status: **FAIL**
+- Selected status: **PASS**
+- Merge status: **PASS**
 - Stable-release status: **FAIL**
 - Complete-database status: **FAIL**
 
@@ -10,7 +10,7 @@
 |---|---|---|
 | merge | `legacy_database_validation` | **PASS** |
 | merge | `reviewable_source_and_workflow_policy` | **PASS** |
-| merge | `canonical_v4_exports_and_schema` | **FAIL** |
+| merge | `canonical_v4_exports_and_schema` | **PASS** |
 | merge | `safe_merge_gate` | **PASS** |
 | merge | `current_snapshot_keyset` | **PASS** |
 | merge | `identifier_adjudications_enforced` | **PASS** |
