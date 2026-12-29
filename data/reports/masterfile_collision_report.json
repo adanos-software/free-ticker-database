@@ -1,9 +1,9 @@
 {
   "global": {
-    "official_symbols": 101366,
-    "matched": 75133,
-    "collisions": 9452,
-    "missing": 16781
+    "official_symbols": 101352,
+    "matched": 75124,
+    "collisions": 9456,
+    "missing": 16772
   },
   "exchanges": [
     {
@@ -932,8 +932,8 @@
       "exchange": "Borsa Italiana",
       "official_symbols": 3006,
       "matched": 2156,
-      "collisions": 643,
-      "missing": 207,
+      "collisions": 644,
+      "missing": 206,
       "collision_examples": [
         {
           "ticker": "1PAS",
@@ -1302,10 +1302,10 @@
     },
     {
       "exchange": "Euronext",
-      "official_symbols": 2040,
+      "official_symbols": 2037,
       "matched": 1705,
-      "collisions": 155,
-      "missing": 180,
+      "collisions": 156,
+      "missing": 176,
       "collision_examples": [
         {
           "ticker": "3EUL",
@@ -1447,10 +1447,10 @@
     },
     {
       "exchange": "FSX",
-      "official_symbols": 18349,
-      "matched": 7726,
+      "official_symbols": 18340,
+      "matched": 7719,
       "collisions": 4526,
-      "missing": 6097,
+      "missing": 6095,
       "collision_examples": [
         {
           "ticker": "0080",
@@ -1588,10 +1588,10 @@
     },
     {
       "exchange": "HKEX",
-      "official_symbols": 3253,
-      "matched": 3185,
+      "official_symbols": 3249,
+      "matched": 3180,
       "collisions": 67,
-      "missing": 1,
+      "missing": 2,
       "collision_examples": [
         {
           "ticker": "00636",
@@ -1678,6 +1678,11 @@
         {
           "ticker": "06228",
           "name": "MERDEKAGOLD-DRS",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "08593",
+          "name": "HAO WEN HLDGS",
           "exchange": "HKEX"
         }
       ]
@@ -2240,8 +2245,8 @@
       "exchange": "LSE",
       "official_symbols": 11184,
       "matched": 7920,
-      "collisions": 414,
-      "missing": 2850,
+      "collisions": 415,
+      "missing": 2849,
       "collision_examples": [
         {
           "ticker": "0GZJ",
@@ -2482,8 +2487,8 @@
       "exchange": "NASDAQ",
       "official_symbols": 5609,
       "matched": 4663,
-      "collisions": 39,
-      "missing": 907,
+      "collisions": 40,
+      "missing": 906,
       "collision_examples": [
         {
           "ticker": "BID",
@@ -2503,6 +2508,14 @@
             "Borsa Italiana",
             "LSE",
             "SIX"
+          ]
+        },
+        {
+          "ticker": "BOLD",
+          "name": "Boundless Bio, Inc.",
+          "target_exchange": "NASDAQ",
+          "existing_exchanges": [
+            "XETRA"
           ]
         },
         {
@@ -2566,14 +2579,6 @@
           "target_exchange": "NASDAQ",
           "existing_exchanges": [
             "ASX"
-          ]
-        },
-        {
-          "ticker": "CHY",
-          "name": "Calamos Convertible and High Income Fund - Closed End Fund",
-          "target_exchange": "NASDAQ",
-          "existing_exchanges": [
-            "FSX"
           ]
         }
       ],
@@ -2801,8 +2806,8 @@
     },
     {
       "exchange": "NSE_IN",
-      "official_symbols": 3625,
-      "matched": 3552,
+      "official_symbols": 3628,
+      "matched": 3555,
       "collisions": 73,
       "missing": 0,
       "collision_examples": [
@@ -5117,10 +5122,10 @@
     },
     {
       "exchange": "XETRA",
-      "official_symbols": 5597,
+      "official_symbols": 5596,
       "matched": 5469,
       "collisions": 125,
-      "missing": 3,
+      "missing": 2,
       "collision_examples": [
         {
           "ticker": "0GZK",
@@ -5210,11 +5215,6 @@
         }
       ],
       "missing_examples": [
-        {
-          "ticker": "BOLD",
-          "name": "21SHARES BITCOIN GOLD ETP",
-          "exchange": "XETRA"
-        },
         {
           "ticker": "M5S",
           "name": "H2 CORE AG INH O.N.",
