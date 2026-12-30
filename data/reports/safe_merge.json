@@ -6,13 +6,13 @@
     "large_evidenced_removal_override": false
   },
   "summary": {
-    "before_rows": 103472,
+    "before_rows": 103474,
     "after_rows": 103474,
     "overall_shrink_pct": 0.0,
     "removed_rows": 0,
     "evidenced_removed_rows": 0,
     "unevidenced_removed_rows": 0,
-    "critical_field_changes": 0,
+    "critical_field_changes": 1,
     "unevidenced_critical_field_changes": 0,
     "before_duplicate_listing_keys": 0,
     "after_duplicate_listing_keys": 0,
@@ -23,7 +23,14 @@
   "unevidenced_removed_listing_keys": [],
   "evidenced_removed_listing_keys": [],
   "unevidenced_critical_field_changes": [],
-  "critical_field_changes": [],
+  "critical_field_changes": [
+    {
+      "listing_key": "IDX::MKNT",
+      "field_name": "name",
+      "old_value": "Mitra Komunikasi Nusantara Tbk PT",
+      "new_value": "PT Remitra Global International Tbk"
+    }
+  ],
   "generated_official_change_evidence": [],
   "generated_reviewed_transition_evidence": [],
   "venue_findings": [
@@ -488,7 +495,7 @@
     },
     {
       "exchange": "NYSE ARCA",
-      "before_rows": 2814,
+      "before_rows": 2816,
       "after_rows": 2816,
       "shrink_pct": 0.0,
       "removed_rows": 0,
