@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-30T14:54:46Z",
+    "generated_at": "2026-12-30T15:40:29Z",
     "rows": 103474,
     "csv_out": "data/reports/entry_quality.csv",
     "source_files": {
@@ -14,10 +14,10 @@
   },
   "summary": {
     "status_counts": {
-      "notice": 96,
-      "pass": 92028,
-      "source_gap": 11265,
-      "warn": 85
+      "notice": 100,
+      "pass": 92029,
+      "source_gap": 11262,
+      "warn": 83
     },
     "evidence_level_counts": {
       "identifier_enriched": 4550,
@@ -27,19 +27,19 @@
     },
     "severity_counts": {
       "high": 57,
-      "low": 97,
-      "medium": 30,
-      "source_gap": 11537
+      "low": 101,
+      "medium": 28,
+      "source_gap": 11535
     },
     "issue_counts": {
       "official_reference_gap": 6797,
       "venue_missing_official_source": 3287,
-      "expected_missing_primary_isin": 922,
+      "expected_missing_primary_isin": 920,
       "missing_stock_sector": 452,
-      "low_company_name_overlap": 97,
+      "low_company_name_overlap": 101,
       "missing_etf_category": 79,
       "official_isin_mismatch": 33,
-      "official_name_mismatch": 30,
+      "official_name_mismatch": 28,
       "country_isin_mismatch": 24
     },
     "top_flagged_exchanges": [
@@ -52,16 +52,16 @@
       },
       {
         "exchange": "XSTU",
-        "source_gap": 2768,
+        "source_gap": 2767,
         "warn": 2,
-        "notice": 3
+        "notice": 4
       },
       {
         "exchange": "FSX",
         "source_gap": 549,
-        "pass": 7588,
+        "pass": 7587,
         "warn": 3,
-        "notice": 3
+        "notice": 4
       },
       {
         "exchange": "BATS",
@@ -70,8 +70,8 @@
       },
       {
         "exchange": "NASDAQ",
-        "source_gap": 314,
-        "pass": 4519,
+        "source_gap": 312,
+        "pass": 4521,
         "notice": 6,
         "warn": 2
       },
@@ -114,17 +114,17 @@
         "notice": 2
       },
       {
-        "exchange": "LSE",
-        "pass": 7970,
-        "warn": 14,
-        "source_gap": 149,
-        "notice": 2
-      },
-      {
         "exchange": "ASX",
         "pass": 2164,
         "warn": 7,
         "source_gap": 156,
+        "notice": 2
+      },
+      {
+        "exchange": "LSE",
+        "pass": 7972,
+        "warn": 12,
+        "source_gap": 149,
         "notice": 2
       },
       {
@@ -134,17 +134,17 @@
         "warn": 3
       },
       {
+        "exchange": "HKEX",
+        "pass": 3088,
+        "source_gap": 139,
+        "warn": 2,
+        "notice": 68
+      },
+      {
         "exchange": "TSX",
         "pass": 2440,
         "source_gap": 139,
         "warn": 2
-      },
-      {
-        "exchange": "HKEX",
-        "pass": 3089,
-        "source_gap": 138,
-        "warn": 2,
-        "notice": 68
       },
       {
         "exchange": "TSXV",
@@ -414,6 +414,24 @@
           "field": "isin",
           "value": "BMG0171K1018",
           "message": "Listing ISIN disagrees with official active reference ISIN(s): BMG0171K2008."
+        }
+      ]
+    },
+    {
+      "listing_key": "SZSE::002622",
+      "ticker": "002622",
+      "exchange": "SZSE",
+      "asset_type": "Stock",
+      "quality_status": "notice",
+      "quality_score": 85,
+      "recommended_action": "review_when_tuning_aliases",
+      "issues": [
+        {
+          "issue_type": "low_company_name_overlap",
+          "severity": "low",
+          "field": "aliases",
+          "value": "rongyu group",
+          "message": "Alias has weak lexical overlap with the company or fund name."
         }
       ]
     },
@@ -3133,6 +3151,24 @@
       ]
     },
     {
+      "listing_key": "HKEX::06155",
+      "ticker": "06155",
+      "exchange": "HKEX",
+      "asset_type": "Stock",
+      "quality_status": "source_gap",
+      "quality_score": 90,
+      "recommended_action": "find_source_or_keep_scoped_gap",
+      "issues": [
+        {
+          "issue_type": "missing_stock_sector",
+          "severity": "source_gap",
+          "field": "stock_sector",
+          "value": "",
+          "message": "Core stock listing has no stock_sector."
+        }
+      ]
+    },
+    {
       "listing_key": "HKEX::06608",
       "ticker": "06608",
       "exchange": "HKEX",
@@ -5616,6 +5652,24 @@
       ]
     },
     {
+      "listing_key": "LSE::0JOX",
+      "ticker": "0JOX",
+      "exchange": "LSE",
+      "asset_type": "Stock",
+      "quality_status": "notice",
+      "quality_score": 85,
+      "recommended_action": "review_when_tuning_aliases",
+      "issues": [
+        {
+          "issue_type": "low_company_name_overlap",
+          "severity": "low",
+          "field": "aliases",
+          "value": "jinkosolar holding",
+          "message": "Alias has weak lexical overlap with the company or fund name."
+        }
+      ]
+    },
+    {
       "listing_key": "LSE::0K2H",
       "ticker": "0K2H",
       "exchange": "LSE",
@@ -5828,24 +5882,6 @@
           "field": "exchange",
           "value": "XSTU",
           "message": "Venue has no official source coverage in the current masterfile layer."
-        }
-      ]
-    },
-    {
-      "listing_key": "LSE::0NLV",
-      "ticker": "0NLV",
-      "exchange": "LSE",
-      "asset_type": "Stock",
-      "quality_status": "notice",
-      "quality_score": 85,
-      "recommended_action": "review_when_tuning_aliases",
-      "issues": [
-        {
-          "issue_type": "low_company_name_overlap",
-          "severity": "low",
-          "field": "aliases",
-          "value": "vita 34",
-          "message": "Alias has weak lexical overlap with the company or fund name."
         }
       ]
     },
@@ -12850,6 +12886,24 @@
       ]
     },
     {
+      "listing_key": "SZSE::300501",
+      "ticker": "300501",
+      "exchange": "SZSE",
+      "asset_type": "Stock",
+      "quality_status": "notice",
+      "quality_score": 85,
+      "recommended_action": "review_when_tuning_aliases",
+      "issues": [
+        {
+          "issue_type": "low_company_name_overlap",
+          "severity": "low",
+          "field": "aliases",
+          "value": "shanghai haishun new pharmaceutical packaging",
+          "message": "Alias has weak lexical overlap with the company or fund name."
+        }
+      ]
+    },
+    {
       "listing_key": "KRX::301410",
       "ticker": "301410",
       "exchange": "KRX",
@@ -18481,60 +18535,6 @@
     {
       "listing_key": "XSTU::5PL",
       "ticker": "5PL",
-      "exchange": "XSTU",
-      "asset_type": "Stock",
-      "quality_status": "source_gap",
-      "quality_score": 90,
-      "recommended_action": "find_source_or_keep_scoped_gap",
-      "issues": [
-        {
-          "issue_type": "venue_missing_official_source",
-          "severity": "source_gap",
-          "field": "exchange",
-          "value": "XSTU",
-          "message": "Venue has no official source coverage in the current masterfile layer."
-        }
-      ]
-    },
-    {
-      "listing_key": "XSTU::5Q8",
-      "ticker": "5Q8",
-      "exchange": "XSTU",
-      "asset_type": "Stock",
-      "quality_status": "source_gap",
-      "quality_score": 90,
-      "recommended_action": "find_source_or_keep_scoped_gap",
-      "issues": [
-        {
-          "issue_type": "venue_missing_official_source",
-          "severity": "source_gap",
-          "field": "exchange",
-          "value": "XSTU",
-          "message": "Venue has no official source coverage in the current masterfile layer."
-        }
-      ]
-    },
-    {
-      "listing_key": "FSX::5QJ1",
-      "ticker": "5QJ1",
-      "exchange": "FSX",
-      "asset_type": "Stock",
-      "quality_status": "source_gap",
-      "quality_score": 90,
-      "recommended_action": "find_source_or_keep_scoped_gap",
-      "issues": [
-        {
-          "issue_type": "official_reference_gap",
-          "severity": "source_gap",
-          "field": "exchange",
-          "value": "FSX",
-          "message": "Venue has official source coverage, but this row lacks an active official reference match."
-        }
-      ]
-    },
-    {
-      "listing_key": "XSTU::5TI",
-      "ticker": "5TI",
       "exchange": "XSTU",
       "asset_type": "Stock",
       "quality_status": "source_gap",
