@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-30T16:28:34Z",
+    "generated_at": "2026-12-30T17:07:47Z",
     "source_files": {
       "listings_csv": "data/listings.csv",
       "instrument_scopes_csv": "data/instrument_scopes.csv",
@@ -49,8 +49,8 @@
     },
     "taxonomy": {
       "n": 65717,
-      "filled": 65186,
-      "missing": 531,
+      "filled": 65187,
+      "missing": 530,
       "pct": 99.19,
       "fills_needed_for_99": 0,
       "pass": true
@@ -71,7 +71,7 @@
     },
     "missing_sector_by_exchange": {
       "FSX": 170,
-      "HKEX": 60,
+      "HKEX": 59,
       "NSE_IN": 36,
       "NASDAQ": 28,
       "CSE_LK": 20,
@@ -95,17 +95,17 @@
   },
   "identity": {
     "official_isin_mismatch": 27,
-    "official_name_mismatch": 16,
+    "official_name_mismatch": 18,
     "open_collision_groups": 23,
-    "quarantine_unresolved": 1335,
+    "quarantine_unresolved": 1333,
     "quarantine_proposed_clear": 289,
     "quarantine_kept": 530
   },
   "entry_quality_status": {
-    "pass": 61794,
-    "source_gap": 3834,
+    "pass": 61793,
+    "source_gap": 3833,
     "notice": 41,
-    "warn": 48
+    "warn": 50
   },
   "checks": [
     {
@@ -148,8 +148,8 @@
       "status": "pass",
       "details": {
         "n": 65717,
-        "filled": 65186,
-        "missing": 531,
+        "filled": 65187,
+        "missing": 530,
         "pct": 99.19,
         "fills_needed_for_99": 0,
         "pass": true
@@ -171,7 +171,7 @@
       "name": "core_official_name_hard_mismatches_zero",
       "status": "fail",
       "details": {
-        "official_name_mismatch": 16,
+        "official_name_mismatch": 18,
         "sample": [
           "TSXV::AXO",
           "ASX::C1X",
@@ -181,8 +181,8 @@
           "TSX::FSY",
           "LSE::GFIN",
           "ASX::GIB",
-          "ASX::HAR",
-          "ASX::MFG"
+          "LSE::GV2A",
+          "LSE::GV2O"
         ]
       }
     },

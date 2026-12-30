@@ -1,5 +1,5 @@
 # Masterfile Vanished Delisting Review
-- Generated at: `2026-12-30T16:30:32Z`
+- Generated at: `2026-12-30T17:09:37Z`
 - Policy: `feed_delisting_classifier_not_direct_deletion`
 - Vanished reference rows: `1357`
 - Rotation vanished rows: `6`
