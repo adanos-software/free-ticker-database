@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-30T17:06:58Z",
+  "generated_at": "2026-12-30T18:20:18Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
-  "conflict_count": 2174,
-  "decision_rows": 7282,
+  "conflict_count": 2173,
+  "decision_rows": 7279,
   "action_counts": {
     "kept_listing_keyed_identifier": 1320,
     "proposed_clear_conflicting_identifier": 1074,
-    "quarantined_unresolved_identifier": 4888
+    "quarantined_unresolved_identifier": 4885
   },
   "cleared_rows": 0,
   "proposed_clear_rows": 1074,
-  "quarantined_rows": 4888,
+  "quarantined_rows": 4885,
   "retained_rows": 1320,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
@@ -15249,45 +15249,6 @@
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
       "evidence_status": "conflicting_official_exact_matches",
       "retained_isin": "DE000A1TNUT7"
-    },
-    {
-      "conflict_id": "0931269b887c9b35c067",
-      "isin": "DE000A1X3XX4",
-      "listing_key": "LSE::0QGG",
-      "ticker": "0QGG",
-      "exchange": "LSE",
-      "name": "DIC Asset AG",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "DE000A1X3XX4"
-    },
-    {
-      "conflict_id": "0931269b887c9b35c067",
-      "isin": "DE000A1X3XX4",
-      "listing_key": "OTC::DDCCF",
-      "ticker": "DDCCF",
-      "exchange": "OTC",
-      "name": "BRANICKS Group AG",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "DE000A1X3XX4"
-    },
-    {
-      "conflict_id": "0931269b887c9b35c067",
-      "isin": "DE000A1X3XX4",
-      "listing_key": "XETRA::BRNK",
-      "ticker": "BRNK",
-      "exchange": "XETRA",
-      "name": "BRANICKS Group AG",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "DE000A1X3XX4"
     },
     {
       "conflict_id": "26afb1087f0e16d17c54",
