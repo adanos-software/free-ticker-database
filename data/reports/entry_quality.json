@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-30T15:40:29Z",
+    "generated_at": "2026-12-30T17:28:28Z",
     "rows": 103474,
     "csv_out": "data/reports/entry_quality.csv",
     "source_files": {
@@ -14,9 +14,9 @@
   },
   "summary": {
     "status_counts": {
-      "notice": 101,
+      "notice": 102,
       "pass": 92027,
-      "source_gap": 11261,
+      "source_gap": 11260,
       "warn": 85
     },
     "evidence_level_counts": {
@@ -27,16 +27,16 @@
     },
     "severity_counts": {
       "high": 57,
-      "low": 102,
+      "low": 103,
       "medium": 30,
-      "source_gap": 11534
+      "source_gap": 11533
     },
     "issue_counts": {
       "official_reference_gap": 6797,
       "venue_missing_official_source": 3287,
-      "expected_missing_primary_isin": 920,
+      "expected_missing_primary_isin": 919,
       "missing_stock_sector": 451,
-      "low_company_name_overlap": 102,
+      "low_company_name_overlap": 103,
       "missing_etf_category": 79,
       "official_isin_mismatch": 33,
       "official_name_mismatch": 30,
@@ -70,8 +70,8 @@
       },
       {
         "exchange": "NASDAQ",
-        "source_gap": 312,
-        "pass": 4521,
+        "source_gap": 311,
+        "pass": 4522,
         "notice": 6,
         "warn": 2
       },
@@ -115,10 +115,10 @@
       },
       {
         "exchange": "LSE",
-        "pass": 7969,
+        "pass": 7968,
         "warn": 14,
         "source_gap": 149,
-        "notice": 3
+        "notice": 4
       },
       {
         "exchange": "ASX",
@@ -6242,6 +6242,24 @@
           "field": "exchange",
           "value": "XSTU",
           "message": "Venue has no official source coverage in the current masterfile layer."
+        }
+      ]
+    },
+    {
+      "listing_key": "LSE::0QGG",
+      "ticker": "0QGG",
+      "exchange": "LSE",
+      "asset_type": "Stock",
+      "quality_status": "notice",
+      "quality_score": 85,
+      "recommended_action": "review_when_tuning_aliases",
+      "issues": [
+        {
+          "issue_type": "low_company_name_overlap",
+          "severity": "low",
+          "field": "aliases",
+          "value": "dic asset",
+          "message": "Alias has weak lexical overlap with the company or fund name."
         }
       ]
     },
@@ -18529,24 +18547,6 @@
           "field": "exchange",
           "value": "OSL",
           "message": "Venue has official source coverage, but this row lacks an active official reference match."
-        }
-      ]
-    },
-    {
-      "listing_key": "XSTU::5PL",
-      "ticker": "5PL",
-      "exchange": "XSTU",
-      "asset_type": "Stock",
-      "quality_status": "source_gap",
-      "quality_score": 90,
-      "recommended_action": "find_source_or_keep_scoped_gap",
-      "issues": [
-        {
-          "issue_type": "venue_missing_official_source",
-          "severity": "source_gap",
-          "field": "exchange",
-          "value": "XSTU",
-          "message": "Venue has no official source coverage in the current masterfile layer."
         }
       ]
     }
