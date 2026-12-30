@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-30T14:54:46Z",
+    "generated_at": "2026-12-30T16:13:55Z",
     "rows": 103474,
     "csv_out": "data/reports/entry_quality.csv",
     "source_files": {
@@ -14,10 +14,10 @@
   },
   "summary": {
     "status_counts": {
-      "notice": 95,
-      "pass": 92030,
-      "source_gap": 11266,
-      "warn": 83
+      "notice": 96,
+      "pass": 92028,
+      "source_gap": 11265,
+      "warn": 85
     },
     "evidence_level_counts": {
       "identifier_enriched": 4550,
@@ -27,19 +27,19 @@
     },
     "severity_counts": {
       "high": 57,
-      "low": 96,
-      "medium": 28,
-      "source_gap": 11538
+      "low": 97,
+      "medium": 30,
+      "source_gap": 11537
     },
     "issue_counts": {
       "official_reference_gap": 6797,
       "venue_missing_official_source": 3287,
       "expected_missing_primary_isin": 922,
-      "missing_stock_sector": 453,
-      "low_company_name_overlap": 96,
+      "missing_stock_sector": 452,
+      "low_company_name_overlap": 97,
       "missing_etf_category": 79,
       "official_isin_mismatch": 33,
-      "official_name_mismatch": 28,
+      "official_name_mismatch": 30,
       "country_isin_mismatch": 24
     },
     "top_flagged_exchanges": [
@@ -114,18 +114,18 @@
         "notice": 2
       },
       {
+        "exchange": "LSE",
+        "pass": 7970,
+        "warn": 14,
+        "source_gap": 149,
+        "notice": 2
+      },
+      {
         "exchange": "ASX",
         "pass": 2164,
         "warn": 7,
         "source_gap": 156,
         "notice": 2
-      },
-      {
-        "exchange": "LSE",
-        "pass": 7973,
-        "warn": 12,
-        "source_gap": 149,
-        "notice": 1
       },
       {
         "exchange": "Euronext",
@@ -134,17 +134,17 @@
         "warn": 3
       },
       {
-        "exchange": "HKEX",
-        "pass": 3088,
-        "source_gap": 139,
-        "warn": 2,
-        "notice": 68
-      },
-      {
         "exchange": "TSX",
         "pass": 2440,
         "source_gap": 139,
         "warn": 2
+      },
+      {
+        "exchange": "HKEX",
+        "pass": 3089,
+        "source_gap": 138,
+        "warn": 2,
+        "notice": 68
       },
       {
         "exchange": "TSXV",
@@ -3133,24 +3133,6 @@
       ]
     },
     {
-      "listing_key": "HKEX::06155",
-      "ticker": "06155",
-      "exchange": "HKEX",
-      "asset_type": "Stock",
-      "quality_status": "source_gap",
-      "quality_score": 90,
-      "recommended_action": "find_source_or_keep_scoped_gap",
-      "issues": [
-        {
-          "issue_type": "missing_stock_sector",
-          "severity": "source_gap",
-          "field": "stock_sector",
-          "value": "",
-          "message": "Core stock listing has no stock_sector."
-        }
-      ]
-    },
-    {
       "listing_key": "HKEX::06608",
       "ticker": "06608",
       "exchange": "HKEX",
@@ -5846,6 +5828,24 @@
           "field": "exchange",
           "value": "XSTU",
           "message": "Venue has no official source coverage in the current masterfile layer."
+        }
+      ]
+    },
+    {
+      "listing_key": "LSE::0NLV",
+      "ticker": "0NLV",
+      "exchange": "LSE",
+      "asset_type": "Stock",
+      "quality_status": "notice",
+      "quality_score": 85,
+      "recommended_action": "review_when_tuning_aliases",
+      "issues": [
+        {
+          "issue_type": "low_company_name_overlap",
+          "severity": "low",
+          "field": "aliases",
+          "value": "vita 34",
+          "message": "Alias has weak lexical overlap with the company or fund name."
         }
       ]
     },

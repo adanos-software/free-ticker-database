@@ -1,15 +1,15 @@
 # Entry Quality Report
 
-Generated at: `2026-12-30T14:54:46Z`
+Generated at: `2026-12-30T16:13:55Z`
 
 ## Status Counts
 
 | Status | Rows |
 |---|---:|
-| notice | 95 |
-| pass | 92,030 |
-| source_gap | 11,266 |
-| warn | 83 |
+| notice | 96 |
+| pass | 92,028 |
+| source_gap | 11,265 |
+| warn | 85 |
 
 ## Issue Counts
 
@@ -18,11 +18,11 @@ Generated at: `2026-12-30T14:54:46Z`
 | official_reference_gap | 6,797 |
 | venue_missing_official_source | 3,287 |
 | expected_missing_primary_isin | 922 |
-| missing_stock_sector | 453 |
-| low_company_name_overlap | 96 |
+| missing_stock_sector | 452 |
+| low_company_name_overlap | 97 |
 | missing_etf_category | 79 |
 | official_isin_mismatch | 33 |
-| official_name_mismatch | 28 |
+| official_name_mismatch | 30 |
 | country_isin_mismatch | 24 |
 
 ## Top Flagged Exchanges
@@ -41,11 +41,11 @@ Generated at: `2026-12-30T14:54:46Z`
 | XDUS | 0 | 0 | 198 | 1 | 0 |
 | BVB | 55 | 0 | 192 | 0 | 0 |
 | NYSE ARCA | 2,638 | 2 | 175 | 1 | 0 |
+| LSE | 7,970 | 2 | 149 | 14 | 0 |
 | ASX | 2,164 | 2 | 156 | 7 | 0 |
-| LSE | 7,973 | 1 | 149 | 12 | 0 |
 | Euronext | 1,764 | 0 | 150 | 3 | 0 |
-| HKEX | 3,088 | 68 | 139 | 2 | 0 |
 | TSX | 2,440 | 0 | 139 | 2 | 0 |
+| HKEX | 3,089 | 68 | 138 | 2 | 0 |
 | TSXV | 1,284 | 0 | 134 | 4 | 0 |
 | NYSE | 1,917 | 0 | 101 | 0 | 0 |
 | TASE | 709 | 0 | 92 | 0 | 0 |
