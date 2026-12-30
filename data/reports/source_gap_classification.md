@@ -8,7 +8,7 @@ This report classifies residual metadata gaps after official and reviewed free-s
 
 - Official reference-gap rows classified: `6797`
 - Missing primary ISIN rows classified: `920`
-- Missing stock-sector rows classified: `483`
+- Missing stock-sector rows classified: `482`
 - Missing ETF-category rows classified: `72`
 
 ## Top Classes
@@ -18,7 +18,7 @@ This report classifies residual metadata gaps after official and reviewed free-s
 | official_reference_unmatched_source_gap | 5442 |
 | official_reference_symbol_collision_gap | 1355 |
 | fund_or_trust_identifier_gap | 649 |
-| official_industry_taxonomy_unavailable_gap | 349 |
+| official_industry_taxonomy_unavailable_gap | 348 |
 | debt_or_securitized_identifier_gap | 106 |
 | official_identifier_not_exposed_source_gap | 98 |
 | otc_sector_source_gap | 81 |
