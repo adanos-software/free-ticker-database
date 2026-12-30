@@ -6,9 +6,9 @@ Generated at: `2026-12-30T18:22:40Z`
 
 | Status | Rows |
 |---|---:|
-| notice | 102 |
+| notice | 103 |
 | pass | 92,027 |
-| source_gap | 11,260 |
+| source_gap | 11,259 |
 | warn | 85 |
 
 ## Issue Counts
@@ -17,9 +17,9 @@ Generated at: `2026-12-30T18:22:40Z`
 |---|---:|
 | official_reference_gap | 6,797 |
 | venue_missing_official_source | 3,287 |
-| expected_missing_primary_isin | 919 |
+| expected_missing_primary_isin | 918 |
 | missing_stock_sector | 451 |
-| low_company_name_overlap | 103 |
+| low_company_name_overlap | 104 |
 | missing_etf_category | 79 |
 | official_isin_mismatch | 33 |
 | official_name_mismatch | 30 |
@@ -31,9 +31,9 @@ Generated at: `2026-12-30T18:22:40Z`
 |---|---:|---:|---:|---:|---:|
 | OTC | 8,488 | 2 | 3,243 | 18 | 0 |
 | XSTU | 0 | 4 | 2,767 | 2 | 0 |
-| FSX | 7,587 | 4 | 549 | 3 | 0 |
+| FSX | 7,586 | 5 | 549 | 3 | 0 |
 | BATS | 1,365 | 0 | 345 | 0 | 0 |
-| NASDAQ | 4,522 | 6 | 311 | 2 | 0 |
+| NASDAQ | 4,523 | 6 | 310 | 2 | 0 |
 | AMS | 591 | 0 | 287 | 0 | 0 |
 | BMV | 91 | 0 | 253 | 0 | 0 |
 | XETRA | 5,517 | 0 | 241 | 2 | 0 |

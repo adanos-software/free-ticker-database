@@ -1,9 +1,9 @@
 {
   "summary": {
     "generated_at": "2026-12-30T18:22:52Z",
-    "rows": 8270,
+    "rows": 8269,
     "outcome_totals": {
-      "accepted_source_gap": 5057,
+      "accepted_source_gap": 5056,
       "core_exclusion_candidate": 845,
       "official_fill_required": 2368
     },
@@ -20,7 +20,7 @@
       "fundlike_stock_sector_gap": 29,
       "inactive_or_legacy_identifier_gap": 17,
       "official_current_directory_absent_identifier_gap": 2,
-      "official_identifier_not_exposed_source_gap": 97,
+      "official_identifier_not_exposed_source_gap": 96,
       "official_identifier_reference_unmatched_gap": 13,
       "official_identifier_source_gap": 1,
       "official_industry_taxonomy_unavailable_gap": 348,
@@ -32,7 +32,7 @@
     },
     "field_outcomes": {
       "missing_etf_category:accepted_source_gap": 72,
-      "missing_isin_primary:accepted_source_gap": 112,
+      "missing_isin_primary:accepted_source_gap": 111,
       "missing_isin_primary:core_exclusion_candidate": 806,
       "missing_isin_primary:official_fill_required": 1,
       "missing_sector_stock:accepted_source_gap": 429,
@@ -2087,23 +2087,6 @@
       "decision_policy": "Keep the row as an explicit, review-gated source gap until the named source becomes available.",
       "next_action": "Leave metadata blank, preserve the classification, and revisit only when a stronger source is found.",
       "source_gate": "Require an exact official symbol/alias match or direct registry record before filling ISIN."
-    },
-    {
-      "field": "missing_isin_primary",
-      "target_field": "isin",
-      "listing_key": "NASDAQ::WSE",
-      "ticker": "WSE",
-      "exchange": "NASDAQ",
-      "asset_type": "Stock",
-      "name": "Wise Group plc",
-      "gap_class": "official_identifier_not_exposed_source_gap",
-      "source_of_truth_outcome": "accepted_source_gap",
-      "core_action": "keep_in_current_scope",
-      "fill_action": "leave_blank_until_source_available",
-      "review_needed": "true",
-      "decision_policy": "Keep the row as an explicit, review-gated source gap until the named source becomes available.",
-      "next_action": "Leave metadata blank, preserve the classification, and revisit only when a stronger source is found.",
-      "source_gate": "Exact symbol/name and direct ISIN evidence; do not infer from issuer name or exchange membership."
     },
     {
       "field": "missing_isin_primary",
