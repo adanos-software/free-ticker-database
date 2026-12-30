@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-30T10:31:27Z",
+    "generated_at": "2026-12-30T11:45:43Z",
     "rows": 103472,
     "csv_out": "data/reports/entry_quality.csv",
     "source_files": {
@@ -14,10 +14,10 @@
   },
   "summary": {
     "status_counts": {
-      "notice": 92,
-      "pass": 92033,
-      "source_gap": 11268,
-      "warn": 79
+      "notice": 94,
+      "pass": 92032,
+      "source_gap": 11264,
+      "warn": 82
     },
     "evidence_level_counts": {
       "identifier_enriched": 4548,
@@ -26,21 +26,21 @@
       "valid_isin": 5286
     },
     "severity_counts": {
-      "high": 53,
-      "low": 93,
+      "high": 56,
+      "low": 95,
       "medium": 28,
-      "source_gap": 11537
+      "source_gap": 11534
     },
     "issue_counts": {
       "official_reference_gap": 6795,
       "venue_missing_official_source": 3287,
-      "expected_missing_primary_isin": 921,
-      "missing_stock_sector": 457,
-      "low_company_name_overlap": 93,
+      "expected_missing_primary_isin": 920,
+      "missing_stock_sector": 455,
+      "low_company_name_overlap": 95,
       "missing_etf_category": 77,
       "official_isin_mismatch": 32,
       "official_name_mismatch": 28,
-      "country_isin_mismatch": 21
+      "country_isin_mismatch": 24
     },
     "top_flagged_exchanges": [
       {
@@ -52,16 +52,16 @@
       },
       {
         "exchange": "XSTU",
-        "source_gap": 2771,
-        "warn": 1,
-        "notice": 1
+        "source_gap": 2769,
+        "warn": 2,
+        "notice": 2
       },
       {
         "exchange": "FSX",
         "source_gap": 550,
-        "pass": 7589,
-        "warn": 2,
-        "notice": 2
+        "pass": 7587,
+        "warn": 3,
+        "notice": 3
       },
       {
         "exchange": "BATS",
@@ -71,9 +71,9 @@
       {
         "exchange": "NASDAQ",
         "source_gap": 313,
-        "pass": 4521,
+        "pass": 4520,
         "notice": 6,
-        "warn": 1
+        "warn": 2
       },
       {
         "exchange": "AMS",
@@ -135,8 +135,8 @@
       },
       {
         "exchange": "HKEX",
-        "pass": 3086,
-        "source_gap": 141,
+        "pass": 3088,
+        "source_gap": 139,
         "warn": 2,
         "notice": 68
       },
@@ -4788,24 +4788,6 @@
       ]
     },
     {
-      "listing_key": "HKEX::09621",
-      "ticker": "09621",
-      "exchange": "HKEX",
-      "asset_type": "Stock",
-      "quality_status": "source_gap",
-      "quality_score": 90,
-      "recommended_action": "find_source_or_keep_scoped_gap",
-      "issues": [
-        {
-          "issue_type": "missing_stock_sector",
-          "severity": "source_gap",
-          "field": "stock_sector",
-          "value": "",
-          "message": "Core stock listing has no stock_sector."
-        }
-      ]
-    },
-    {
       "listing_key": "HKEX::09711",
       "ticker": "09711",
       "exchange": "HKEX",
@@ -5006,24 +4988,6 @@
     {
       "listing_key": "HKEX::09917",
       "ticker": "09917",
-      "exchange": "HKEX",
-      "asset_type": "Stock",
-      "quality_status": "source_gap",
-      "quality_score": 90,
-      "recommended_action": "find_source_or_keep_scoped_gap",
-      "issues": [
-        {
-          "issue_type": "missing_stock_sector",
-          "severity": "source_gap",
-          "field": "stock_sector",
-          "value": "",
-          "message": "Core stock listing has no stock_sector."
-        }
-      ]
-    },
-    {
-      "listing_key": "HKEX::09941",
-      "ticker": "09941",
       "exchange": "HKEX",
       "asset_type": "Stock",
       "quality_status": "source_gap",
@@ -18547,6 +18511,42 @@
           "field": "exchange",
           "value": "FSX",
           "message": "Venue has official source coverage, but this row lacks an active official reference match."
+        }
+      ]
+    },
+    {
+      "listing_key": "XSTU::5TI",
+      "ticker": "5TI",
+      "exchange": "XSTU",
+      "asset_type": "Stock",
+      "quality_status": "source_gap",
+      "quality_score": 90,
+      "recommended_action": "find_source_or_keep_scoped_gap",
+      "issues": [
+        {
+          "issue_type": "venue_missing_official_source",
+          "severity": "source_gap",
+          "field": "exchange",
+          "value": "XSTU",
+          "message": "Venue has no official source coverage in the current masterfile layer."
+        }
+      ]
+    },
+    {
+      "listing_key": "FSX::5U9",
+      "ticker": "5U9",
+      "exchange": "FSX",
+      "asset_type": "Stock",
+      "quality_status": "source_gap",
+      "quality_score": 90,
+      "recommended_action": "find_source_or_keep_scoped_gap",
+      "issues": [
+        {
+          "issue_type": "missing_stock_sector",
+          "severity": "source_gap",
+          "field": "stock_sector",
+          "value": "",
+          "message": "Core stock listing has no stock_sector."
         }
       ]
     }

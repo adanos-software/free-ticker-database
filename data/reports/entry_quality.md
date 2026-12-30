@@ -1,15 +1,15 @@
 # Entry Quality Report
 
-Generated at: `2026-12-30T10:31:27Z`
+Generated at: `2026-12-30T11:45:43Z`
 
 ## Status Counts
 
 | Status | Rows |
 |---|---:|
-| notice | 92 |
-| pass | 92,033 |
-| source_gap | 11,268 |
-| warn | 79 |
+| notice | 94 |
+| pass | 92,032 |
+| source_gap | 11,264 |
+| warn | 82 |
 
 ## Issue Counts
 
@@ -17,23 +17,23 @@ Generated at: `2026-12-30T10:31:27Z`
 |---|---:|
 | official_reference_gap | 6,795 |
 | venue_missing_official_source | 3,287 |
-| expected_missing_primary_isin | 921 |
-| missing_stock_sector | 457 |
-| low_company_name_overlap | 93 |
+| expected_missing_primary_isin | 920 |
+| missing_stock_sector | 455 |
+| low_company_name_overlap | 95 |
 | missing_etf_category | 77 |
 | official_isin_mismatch | 32 |
 | official_name_mismatch | 28 |
-| country_isin_mismatch | 21 |
+| country_isin_mismatch | 24 |
 
 ## Top Flagged Exchanges
 
 | Exchange | Pass | Notice | Source Gap | Warn | Quarantine |
 |---|---:|---:|---:|---:|---:|
 | OTC | 8,488 | 2 | 3,243 | 18 | 0 |
-| XSTU | 0 | 1 | 2,771 | 1 | 0 |
-| FSX | 7,589 | 2 | 550 | 2 | 0 |
+| XSTU | 0 | 2 | 2,769 | 2 | 0 |
+| FSX | 7,587 | 3 | 550 | 3 | 0 |
 | BATS | 1,365 | 0 | 345 | 0 | 0 |
-| NASDAQ | 4,521 | 6 | 313 | 1 | 0 |
+| NASDAQ | 4,520 | 6 | 313 | 2 | 0 |
 | AMS | 591 | 0 | 287 | 0 | 0 |
 | BMV | 91 | 0 | 253 | 0 | 0 |
 | XETRA | 5,517 | 0 | 241 | 2 | 0 |
@@ -44,7 +44,7 @@ Generated at: `2026-12-30T10:31:27Z`
 | ASX | 2,164 | 2 | 156 | 7 | 0 |
 | LSE | 7,974 | 1 | 149 | 11 | 0 |
 | Euronext | 1,764 | 0 | 150 | 3 | 0 |
-| HKEX | 3,086 | 68 | 141 | 2 | 0 |
+| HKEX | 3,088 | 68 | 139 | 2 | 0 |
 | TSX | 2,440 | 0 | 139 | 2 | 0 |
 | TSXV | 1,284 | 0 | 134 | 4 | 0 |
 | NYSE | 1,918 | 0 | 100 | 0 | 0 |
