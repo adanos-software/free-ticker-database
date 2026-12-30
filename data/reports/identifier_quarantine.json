@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-30T16:22:48Z",
+  "generated_at": "2026-12-30T16:27:46Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
-  "conflict_count": 2177,
-  "decision_rows": 7290,
+  "conflict_count": 2176,
+  "decision_rows": 7287,
   "action_counts": {
-    "kept_listing_keyed_identifier": 1323,
-    "proposed_clear_conflicting_identifier": 1075,
-    "quarantined_unresolved_identifier": 4892
+    "kept_listing_keyed_identifier": 1320,
+    "proposed_clear_conflicting_identifier": 1074,
+    "quarantined_unresolved_identifier": 4893
   },
   "cleared_rows": 0,
-  "proposed_clear_rows": 1075,
-  "quarantined_rows": 4892,
-  "retained_rows": 1323,
+  "proposed_clear_rows": 1074,
+  "quarantined_rows": 4893,
+  "retained_rows": 1320,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
     {
@@ -80329,58 +80329,6 @@
       "retained_isin": "US47233W1099"
     },
     {
-      "conflict_id": "7d34d39579b82ec4c1a5",
-      "isin": "US47759T1007",
-      "listing_key": "FSX::ZJS1",
-      "ticker": "ZJS1",
-      "exchange": "FSX",
-      "name": "JinkoSolar Holding Co. Ltd",
-      "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "US47759T1007"
-    },
-    {
-      "conflict_id": "7d34d39579b82ec4c1a5",
-      "isin": "US47759T1007",
-      "listing_key": "LSE::0JOX",
-      "ticker": "0JOX",
-      "exchange": "LSE",
-      "name": "JinkoSolar Holding Co., Ltd.",
-      "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "US47759T1007"
-    },
-    {
-      "conflict_id": "7d34d39579b82ec4c1a5",
-      "isin": "US47759T1007",
-      "listing_key": "NYSE::JKS",
-      "ticker": "JKS",
-      "exchange": "NYSE",
-      "name": "Jinko Holdings Limited",
-      "asset_type": "Stock",
-      "action": "proposed_clear_conflicting_identifier",
-      "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "US47759T1007"
-    },
-    {
-      "conflict_id": "7d34d39579b82ec4c1a5",
-      "isin": "US47759T1007",
-      "listing_key": "XSTU::ZJS1",
-      "ticker": "ZJS1",
-      "exchange": "XSTU",
-      "name": "JinkoSolar Holding Co Ltd",
-      "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "US47759T1007"
-    },
-    {
       "conflict_id": "09403031d84639da8b51",
       "isin": "US4824801009",
       "listing_key": "FSX::KLA",
@@ -91808,7 +91756,7 @@
       "retained_isin": "US9038991025"
     },
     {
-      "conflict_id": "6756cc2a54d596b42840",
+      "conflict_id": "0210e496faa25fb9d1bf",
       "isin": "US90400D1081",
       "listing_key": "FSX::UP0",
       "ticker": "UP0",
@@ -91821,7 +91769,7 @@
       "retained_isin": "US90400D1081"
     },
     {
-      "conflict_id": "6756cc2a54d596b42840",
+      "conflict_id": "0210e496faa25fb9d1bf",
       "isin": "US90400D1081",
       "listing_key": "LSE::0LIF",
       "ticker": "0LIF",
@@ -91834,7 +91782,20 @@
       "retained_isin": "US90400D1081"
     },
     {
-      "conflict_id": "6756cc2a54d596b42840",
+      "conflict_id": "0210e496faa25fb9d1bf",
+      "isin": "US90400D1081",
+      "listing_key": "NASDAQ::RARE",
+      "ticker": "RARE",
+      "exchange": "NASDAQ",
+      "name": "Ultragenyx Pharmaceutical Inc.",
+      "asset_type": "Stock",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "US90400D1081"
+    },
+    {
+      "conflict_id": "0210e496faa25fb9d1bf",
       "isin": "US90400D1081",
       "listing_key": "XETRA::UP0",
       "ticker": "UP0",
@@ -91847,7 +91808,7 @@
       "retained_isin": "US90400D1081"
     },
     {
-      "conflict_id": "6756cc2a54d596b42840",
+      "conflict_id": "0210e496faa25fb9d1bf",
       "isin": "US90400D1081",
       "listing_key": "XSTU::UP0",
       "ticker": "UP0",

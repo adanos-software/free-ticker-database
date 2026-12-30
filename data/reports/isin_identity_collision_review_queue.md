@@ -1,6 +1,6 @@
 # ISIN Identity Collision Review Queue
 
-Generated: `2026-12-30T16:23:36Z`
+Generated: `2026-12-30T16:28:32Z`
 
 Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by distinct issuer names (a provable anomaly) and applies no ISIN, country, or name change without official listing-keyed evidence.
 
@@ -8,10 +8,10 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 
 | Metric | Value |
 | --- | ---: |
-| Collision groups | 102 |
-| Listings involved | 301 |
+| Collision groups | 101 |
+| Listings involved | 297 |
 | Ticker-collision groups | 25 |
-| Open groups | 24 |
+| Open groups | 23 |
 | Closed same-issuer reviewed | 78 |
 | Direct identifier apply allowed rows | 0 |
 
@@ -19,14 +19,14 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 
 | Decision candidate | Groups |
 | --- | ---: |
-| isin_shared_by_distinct_issuers | 77 |
+| isin_shared_by_distinct_issuers | 76 |
 | ticker_collision_isin_misassignment_suspected | 25 |
 
 ## Next Review Batches
 
 | Decision candidate | Registered country | Groups |
 | --- | --- | ---: |
-| isin_shared_by_distinct_issuers | United States | 22 |
+| isin_shared_by_distinct_issuers | United States | 21 |
 | ticker_collision_isin_misassignment_suspected | United States | 9 |
 | isin_shared_by_distinct_issuers | Singapore | 8 |
 | isin_shared_by_distinct_issuers | Cayman Islands | 5 |
@@ -69,7 +69,6 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 | US5049221055 | United States | 5 | - | Labcorp Holdings Inc. \| Laboratory Corp. of America Holdings |
 | AN8068571086 | unknown | 4 | - | SLB Limited Common Shares \| Schlumberger Limited |
 | SG1T75931496 | Singapore | 4 | - | Singapore Telecommunications Limited \| Singtel 10 |
-| US47759T1007 | United States | 4 | - | Jinko Holdings Limited \| JinkoSolar Holding Co., Ltd. |
 | CA00809Q1054 | Canada | 3 | - | Aetherion Technologies Inc. \| Westport Fuel Systems Inc. |
 | FR001400NLM4 | France | 3 | - | EMEIS SA \| Orpea SA |
 | GRS298343005 | Greece | 3 | - | HELLENiQ ENERGY Holdings S.A. \| Hellenic Petroleum S.A |
