@@ -1,6 +1,6 @@
 # Entry Quality Report
 
-Generated at: `2026-12-30T01:31:50Z`
+Generated at: `2026-12-30T07:02:16Z`
 
 ## Status Counts
 
@@ -8,8 +8,8 @@ Generated at: `2026-12-30T01:31:50Z`
 |---|---:|
 | notice | 87 |
 | pass | 92,036 |
-| source_gap | 11,271 |
-| warn | 78 |
+| source_gap | 11,270 |
+| warn | 79 |
 
 ## Issue Counts
 
@@ -18,10 +18,10 @@ Generated at: `2026-12-30T01:31:50Z`
 | official_reference_gap | 6,795 |
 | venue_missing_official_source | 3,287 |
 | expected_missing_primary_isin | 921 |
-| missing_stock_sector | 459 |
+| missing_stock_sector | 458 |
 | low_company_name_overlap | 88 |
 | missing_etf_category | 77 |
-| official_isin_mismatch | 31 |
+| official_isin_mismatch | 32 |
 | official_name_mismatch | 28 |
 | country_isin_mismatch | 21 |
 
@@ -36,7 +36,7 @@ Generated at: `2026-12-30T01:31:50Z`
 | NASDAQ | 4,521 | 6 | 313 | 1 | 0 |
 | AMS | 591 | 0 | 287 | 0 | 0 |
 | BMV | 91 | 0 | 253 | 0 | 0 |
-| XETRA | 5,516 | 0 | 242 | 2 | 0 |
+| XETRA | 5,517 | 0 | 241 | 2 | 0 |
 | Munich | 0 | 0 | 222 | 1 | 0 |
 | XDUS | 0 | 0 | 198 | 1 | 0 |
 | BVB | 55 | 0 | 192 | 0 | 0 |
