@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-29T22:21:48Z",
+    "generated_at": "2026-12-30T00:28:56Z",
     "rows": 103472,
     "csv_out": "data/reports/entry_quality.csv",
     "source_files": {
@@ -15,8 +15,8 @@
   "summary": {
     "status_counts": {
       "notice": 87,
-      "pass": 92034,
-      "source_gap": 11273,
+      "pass": 92036,
+      "source_gap": 11271,
       "warn": 78
     },
     "evidence_level_counts": {
@@ -29,13 +29,13 @@
       "high": 52,
       "low": 88,
       "medium": 28,
-      "source_gap": 11543
+      "source_gap": 11539
     },
     "issue_counts": {
       "official_reference_gap": 6795,
       "venue_missing_official_source": 3287,
-      "expected_missing_primary_isin": 922,
-      "missing_stock_sector": 462,
+      "expected_missing_primary_isin": 921,
+      "missing_stock_sector": 459,
       "low_company_name_overlap": 88,
       "missing_etf_category": 77,
       "official_isin_mismatch": 31,
@@ -68,8 +68,8 @@
       },
       {
         "exchange": "NASDAQ",
-        "source_gap": 314,
-        "pass": 4520,
+        "source_gap": 313,
+        "pass": 4521,
         "notice": 6,
         "warn": 1
       },
@@ -132,8 +132,8 @@
       },
       {
         "exchange": "HKEX",
-        "pass": 3085,
-        "source_gap": 142,
+        "pass": 3086,
+        "source_gap": 141,
         "warn": 2,
         "notice": 68
       },
@@ -3414,24 +3414,6 @@
           "field": "aliases",
           "value": "chinaamc nasdaq 100 daily -2x inverse",
           "message": "Alias has weak lexical overlap with the company or fund name."
-        }
-      ]
-    },
-    {
-      "listing_key": "HKEX::07672",
-      "ticker": "07672",
-      "exchange": "HKEX",
-      "asset_type": "Stock",
-      "quality_status": "source_gap",
-      "quality_score": 90,
-      "recommended_action": "find_source_or_keep_scoped_gap",
-      "issues": [
-        {
-          "issue_type": "missing_stock_sector",
-          "severity": "source_gap",
-          "field": "stock_sector",
-          "value": "",
-          "message": "Core stock listing has no stock_sector."
         }
       ]
     },
@@ -18544,6 +18526,24 @@
           "field": "exchange",
           "value": "XSTU",
           "message": "Venue has no official source coverage in the current masterfile layer."
+        }
+      ]
+    },
+    {
+      "listing_key": "FSX::5U9",
+      "ticker": "5U9",
+      "exchange": "FSX",
+      "asset_type": "Stock",
+      "quality_status": "source_gap",
+      "quality_score": 90,
+      "recommended_action": "find_source_or_keep_scoped_gap",
+      "issues": [
+        {
+          "issue_type": "missing_stock_sector",
+          "severity": "source_gap",
+          "field": "stock_sector",
+          "value": "",
+          "message": "Core stock listing has no stock_sector."
         }
       ]
     }
