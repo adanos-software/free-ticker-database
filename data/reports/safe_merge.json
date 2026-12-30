@@ -6,26 +6,82 @@
     "large_evidenced_removal_override": false
   },
   "summary": {
-    "before_rows": 103472,
+    "before_rows": 103468,
     "after_rows": 103472,
     "overall_shrink_pct": 0.0,
-    "removed_rows": 0,
-    "evidenced_removed_rows": 0,
+    "removed_rows": 3,
+    "evidenced_removed_rows": 3,
     "unevidenced_removed_rows": 0,
     "critical_field_changes": 0,
     "unevidenced_critical_field_changes": 0,
     "before_duplicate_listing_keys": 0,
     "after_duplicate_listing_keys": 0,
     "generated_official_change_evidence_rows": 0,
-    "generated_reviewed_transition_evidence_rows": 0
+    "generated_reviewed_transition_evidence_rows": 3
   },
   "failures": [],
   "unevidenced_removed_listing_keys": [],
-  "evidenced_removed_listing_keys": [],
+  "evidenced_removed_listing_keys": [
+    "NASDAQ::HOWL",
+    "NASDAQ::HTCO",
+    "NASDAQ::SVAQ"
+  ],
   "unevidenced_critical_field_changes": [],
   "critical_field_changes": [],
   "generated_official_change_evidence": [],
-  "generated_reviewed_transition_evidence": [],
+  "generated_reviewed_transition_evidence": [
+    {
+      "listing_key": "NASDAQ::HOWL",
+      "ticker": "HOWL",
+      "exchange": "NASDAQ",
+      "event_type": "symbol_changed",
+      "field_name": "ticker",
+      "old_value": "HOWL",
+      "new_value": "AMBX",
+      "before_row_sha256": "3491e760b0d2f9e0b37f861d36ac5f199220d3bc16c8cc240cde8db050c85042",
+      "effective_at": "",
+      "observed_at": "2026-12-29T19:46:37Z",
+      "source_key": "nasdaq_listed",
+      "source_url": "https://www.nasdaqtrader.com/dynamic/symdir/nasdaqlisted.txt",
+      "source_report": "data/review_overrides/listing_transitions.csv",
+      "observation_id": "e67244dd6906c5c5dbc9c1fb",
+      "evidence_status": "reviewed"
+    },
+    {
+      "listing_key": "NASDAQ::HTCO",
+      "ticker": "HTCO",
+      "exchange": "NASDAQ",
+      "event_type": "symbol_changed",
+      "field_name": "ticker",
+      "old_value": "HTCO",
+      "new_value": "HTI",
+      "before_row_sha256": "ebce33e9d8ae15a8ab56f95c52953a1c673550e40b2421c65aa6d9f412796942",
+      "effective_at": "",
+      "observed_at": "2026-12-29T19:46:37Z",
+      "source_key": "nasdaq_listed",
+      "source_url": "https://www.nasdaqtrader.com/dynamic/symdir/nasdaqlisted.txt",
+      "source_report": "data/review_overrides/listing_transitions.csv",
+      "observation_id": "b05b409ac2882f96def21338",
+      "evidence_status": "reviewed"
+    },
+    {
+      "listing_key": "NASDAQ::SVAQ",
+      "ticker": "SVAQ",
+      "exchange": "NASDAQ",
+      "event_type": "symbol_changed",
+      "field_name": "ticker",
+      "old_value": "SVAQ",
+      "new_value": "EIGQ",
+      "before_row_sha256": "f9af5036b89fb6a1dad2a9dd82a14a14bf1c1ff68e282f3152d04b6e8c7891fc",
+      "effective_at": "",
+      "observed_at": "2026-12-29T19:46:37Z",
+      "source_key": "nasdaq_listed",
+      "source_url": "https://www.nasdaqtrader.com/dynamic/symdir/nasdaqlisted.txt",
+      "source_report": "data/review_overrides/listing_transitions.csv",
+      "observation_id": "230ae1f28f1826f238c969ac",
+      "evidence_status": "reviewed"
+    }
+  ],
   "venue_findings": [
     {
       "exchange": "ADX",
@@ -425,10 +481,10 @@
     },
     {
       "exchange": "NASDAQ",
-      "before_rows": 4841,
+      "before_rows": 4840,
       "after_rows": 4841,
       "shrink_pct": 0.0,
-      "removed_rows": 0,
+      "removed_rows": 3,
       "unevidenced_removed_rows": 0,
       "status": "pass"
     },
@@ -488,7 +544,7 @@
     },
     {
       "exchange": "NYSE ARCA",
-      "before_rows": 2814,
+      "before_rows": 2811,
       "after_rows": 2814,
       "shrink_pct": 0.0,
       "removed_rows": 0,
