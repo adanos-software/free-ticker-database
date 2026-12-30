@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-30T15:40:29Z",
+    "generated_at": "2026-12-30T18:23:23Z",
     "rows": 103474,
     "csv_out": "data/reports/entry_quality.csv",
     "source_files": {
@@ -14,9 +14,9 @@
   },
   "summary": {
     "status_counts": {
-      "notice": 102,
+      "notice": 103,
       "pass": 92027,
-      "source_gap": 11260,
+      "source_gap": 11259,
       "warn": 85
     },
     "evidence_level_counts": {
@@ -27,16 +27,16 @@
     },
     "severity_counts": {
       "high": 57,
-      "low": 103,
+      "low": 104,
       "medium": 30,
-      "source_gap": 11533
+      "source_gap": 11532
     },
     "issue_counts": {
       "official_reference_gap": 6797,
       "venue_missing_official_source": 3287,
-      "expected_missing_primary_isin": 919,
+      "expected_missing_primary_isin": 918,
       "missing_stock_sector": 451,
-      "low_company_name_overlap": 103,
+      "low_company_name_overlap": 104,
       "missing_etf_category": 79,
       "official_isin_mismatch": 33,
       "official_name_mismatch": 30,
@@ -59,9 +59,9 @@
       {
         "exchange": "FSX",
         "source_gap": 549,
-        "pass": 7587,
+        "pass": 7586,
         "warn": 3,
-        "notice": 4
+        "notice": 5
       },
       {
         "exchange": "BATS",
@@ -70,8 +70,8 @@
       },
       {
         "exchange": "NASDAQ",
-        "source_gap": 311,
-        "pass": 4522,
+        "source_gap": 310,
+        "pass": 4523,
         "notice": 6,
         "warn": 2
       },
