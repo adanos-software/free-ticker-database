@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-30T16:11:52Z",
+    "generated_at": "2026-12-30T14:42:41Z",
     "source_files": {
       "listings_csv": "data/listings.csv",
       "instrument_scopes_csv": "data/instrument_scopes.csv",
@@ -26,31 +26,31 @@
   ],
   "universe": {
     "name": "instrument_scope=core",
-    "rows": 65718,
-    "joined_listings": 65718,
-    "scope_rows": 65718
+    "rows": 65717,
+    "joined_listings": 65717,
+    "scope_rows": 65717
   },
   "completeness": {
     "isin": {
-      "n": 65718,
-      "filled": 64796,
+      "n": 65717,
+      "filled": 64795,
       "missing": 922,
       "pct": 98.6,
       "fills_needed_for_99": 265,
       "pass": false
     },
     "country": {
-      "n": 65718,
-      "filled": 65678,
+      "n": 65717,
+      "filled": 65677,
       "missing": 40,
       "pct": 99.94,
       "fills_needed_for_99": 0,
       "pass": true
     },
     "taxonomy": {
-      "n": 65718,
-      "filled": 65187,
-      "missing": 531,
+      "n": 65717,
+      "filled": 65185,
+      "missing": 532,
       "pct": 99.19,
       "fills_needed_for_99": 0,
       "pass": true
@@ -71,7 +71,7 @@
     },
     "missing_sector_by_exchange": {
       "FSX": 170,
-      "HKEX": 59,
+      "HKEX": 60,
       "NSE_IN": 37,
       "NASDAQ": 28,
       "CSE_LK": 20,
@@ -95,17 +95,17 @@
   },
   "identity": {
     "official_isin_mismatch": 27,
-    "official_name_mismatch": 18,
+    "official_name_mismatch": 16,
     "open_collision_groups": 24,
-    "quarantine_unresolved": 1333,
+    "quarantine_unresolved": 1335,
     "quarantine_proposed_clear": 290,
-    "quarantine_kept": 530
+    "quarantine_kept": 531
   },
   "entry_quality_status": {
-    "pass": 61793,
+    "pass": 61794,
     "source_gap": 3836,
     "notice": 39,
-    "warn": 50
+    "warn": 48
   },
   "checks": [
     {
@@ -135,8 +135,8 @@
       "name": "core_isin_coverage_99",
       "status": "fail",
       "details": {
-        "n": 65718,
-        "filled": 64796,
+        "n": 65717,
+        "filled": 64795,
         "missing": 922,
         "pct": 98.6,
         "fills_needed_for_99": 265,
@@ -147,9 +147,9 @@
       "name": "core_taxonomy_coverage_99",
       "status": "pass",
       "details": {
-        "n": 65718,
-        "filled": 65187,
-        "missing": 531,
+        "n": 65717,
+        "filled": 65185,
+        "missing": 532,
         "pct": 99.19,
         "fills_needed_for_99": 0,
         "pass": true
@@ -159,8 +159,8 @@
       "name": "core_country_coverage_99",
       "status": "pass",
       "details": {
-        "n": 65718,
-        "filled": 65678,
+        "n": 65717,
+        "filled": 65677,
         "missing": 40,
         "pct": 99.94,
         "fills_needed_for_99": 0,
@@ -171,7 +171,7 @@
       "name": "core_official_name_hard_mismatches_zero",
       "status": "fail",
       "details": {
-        "official_name_mismatch": 18,
+        "official_name_mismatch": 16,
         "sample": [
           "TSXV::AXO",
           "ASX::C1X",
@@ -181,8 +181,8 @@
           "TSX::FSY",
           "LSE::GFIN",
           "ASX::GIB",
-          "LSE::GV2A",
-          "LSE::GV2O"
+          "ASX::HAR",
+          "ASX::MFG"
         ]
       }
     },

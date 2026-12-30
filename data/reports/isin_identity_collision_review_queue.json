@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-30T16:11:50Z",
+    "generated_at": "2026-12-30T14:42:40Z",
     "policy": "ISIN identity collisions are reported for review only. No ISIN, country, name, or scope change is authorized without official listing-keyed evidence.",
     "source_files": {
       "listings_csv": "data/listings.csv",
@@ -2606,6 +2606,53 @@
           "country": "Germany",
           "country_code": "DE",
           "exchange": "LSE",
+          "listing_key": "LSE::0NLV",
+          "name": "VITA 34 AG",
+          "ticker": "0NLV"
+        },
+        {
+          "asset_type": "Stock",
+          "country": "Germany",
+          "country_code": "DE",
+          "exchange": "OTC",
+          "listing_key": "OTC::VTIAF",
+          "name": "FamiCord AG",
+          "ticker": "VTIAF"
+        },
+        {
+          "asset_type": "Stock",
+          "country": "Germany",
+          "country_code": "DE",
+          "exchange": "XETRA",
+          "listing_key": "XETRA::V3V",
+          "name": "FAMICORD AG",
+          "ticker": "V3V"
+        }
+      ],
+      "closure_status": "closed_same_issuer_reviewed",
+      "cluster_count": "2",
+      "collision_signals": "name_clusters_disjoint;registered_country_known",
+      "decision_candidate": "isin_shared_by_distinct_issuers",
+      "isin": "DE000A0BL849",
+      "isin_valid": "true",
+      "listing_count": "3",
+      "listing_keys": "LSE::0NLV|OTC::VTIAF|XETRA::V3V",
+      "member_exchanges": "LSE | OTC | XETRA",
+      "member_names": "FAMICORD AG | VITA 34 AG",
+      "member_tickers": "0NLV | V3V | VTIAF",
+      "recommended_next_source": "Official national numbering agency (ISIN registry) or issuer/exchange security master keyed to the exact listing_key.",
+      "registered_country": "Germany",
+      "review_gate": "Do not change, blank, or reassign any ISIN, country, or name until official listing-keyed identifier evidence (national numbering agency / issuer / exchange security master) confirms which listing holds the ISIN.",
+      "review_queue": "manual_isin_identity_review",
+      "shared_tickers": ""
+    },
+    {
+      "_members": [
+        {
+          "asset_type": "Stock",
+          "country": "Germany",
+          "country_code": "DE",
+          "exchange": "LSE",
           "listing_key": "LSE::0QGG",
           "name": "DIC Asset AG",
           "ticker": "0QGG"
@@ -4715,18 +4762,18 @@
     "advisory_policy": {
       "direct_identifier_apply_allowed_rows": 0,
       "identity_change_authorized": false,
-      "review_required_groups": 101,
+      "review_required_groups": 102,
       "source_gate": "ISIN identity collision rows are advisory only; apply no ISIN, country, name, scope, merge, or dedupe change without listing-keyed official identifier evidence and reviewer approval."
     },
-    "closed_groups": 77,
-    "collision_groups": 101,
+    "closed_groups": 78,
+    "collision_groups": 102,
     "decision_candidate_totals": {
-      "isin_shared_by_distinct_issuers": 76,
+      "isin_shared_by_distinct_issuers": 77,
       "ticker_collision_isin_misassignment_suspected": 25
     },
     "direct_identifier_apply_allowed_rows": 0,
-    "generated_at": "2026-12-30T16:11:50Z",
-    "listings_involved": 298,
+    "generated_at": "2026-12-30T14:42:40Z",
+    "listings_involved": 301,
     "next_review_batches": [
       {
         "collision_groups": 22,
@@ -4750,12 +4797,12 @@
       },
       {
         "collision_groups": 5,
-        "decision_candidate": "ticker_collision_isin_misassignment_suspected",
+        "decision_candidate": "isin_shared_by_distinct_issuers",
         "registered_country": "Germany"
       },
       {
-        "collision_groups": 4,
-        "decision_candidate": "isin_shared_by_distinct_issuers",
+        "collision_groups": 5,
+        "decision_candidate": "ticker_collision_isin_misassignment_suspected",
         "registered_country": "Germany"
       },
       {
@@ -4885,7 +4932,7 @@
       "China": 3,
       "Denmark": 1,
       "France": 3,
-      "Germany": 9,
+      "Germany": 10,
       "Greece": 1,
       "India": 5,
       "Ireland": 5,
