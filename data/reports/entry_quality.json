@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-30T08:37:26Z",
+    "generated_at": "2026-12-30T09:34:55Z",
     "rows": 103472,
     "csv_out": "data/reports/entry_quality.csv",
     "source_files": {
@@ -14,9 +14,9 @@
   },
   "summary": {
     "status_counts": {
-      "notice": 89,
-      "pass": 92034,
-      "source_gap": 11270,
+      "notice": 92,
+      "pass": 92032,
+      "source_gap": 11269,
       "warn": 79
     },
     "evidence_level_counts": {
@@ -27,7 +27,7 @@
     },
     "severity_counts": {
       "high": 53,
-      "low": 90,
+      "low": 93,
       "medium": 28,
       "source_gap": 11538
     },
@@ -36,7 +36,7 @@
       "venue_missing_official_source": 3287,
       "expected_missing_primary_isin": 921,
       "missing_stock_sector": 458,
-      "low_company_name_overlap": 90,
+      "low_company_name_overlap": 93,
       "missing_etf_category": 77,
       "official_isin_mismatch": 32,
       "official_name_mismatch": 28,
@@ -52,15 +52,16 @@
       },
       {
         "exchange": "XSTU",
-        "source_gap": 2772,
-        "warn": 1
+        "source_gap": 2771,
+        "warn": 1,
+        "notice": 1
       },
       {
         "exchange": "FSX",
         "source_gap": 550,
-        "pass": 7590,
+        "pass": 7589,
         "warn": 2,
-        "notice": 1
+        "notice": 2
       },
       {
         "exchange": "BATS",
@@ -121,9 +122,10 @@
       },
       {
         "exchange": "LSE",
-        "pass": 7975,
+        "pass": 7974,
         "warn": 11,
-        "source_gap": 149
+        "source_gap": 149,
+        "notice": 1
       },
       {
         "exchange": "Euronext",
@@ -5538,6 +5540,24 @@
           "field": "exchange",
           "value": "LSE",
           "message": "Venue has official source coverage, but this row lacks an active official reference match."
+        }
+      ]
+    },
+    {
+      "listing_key": "LSE::0HOX",
+      "ticker": "0HOX",
+      "exchange": "LSE",
+      "asset_type": "Stock",
+      "quality_status": "notice",
+      "quality_score": 85,
+      "recommended_action": "review_when_tuning_aliases",
+      "issues": [
+        {
+          "issue_type": "low_company_name_overlap",
+          "severity": "low",
+          "field": "aliases",
+          "value": "boston properties",
+          "message": "Alias has weak lexical overlap with the company or fund name."
         }
       ]
     },
@@ -18527,24 +18547,6 @@
           "field": "exchange",
           "value": "FSX",
           "message": "Venue has official source coverage, but this row lacks an active official reference match."
-        }
-      ]
-    },
-    {
-      "listing_key": "XSTU::5TI",
-      "ticker": "5TI",
-      "exchange": "XSTU",
-      "asset_type": "Stock",
-      "quality_status": "source_gap",
-      "quality_score": 90,
-      "recommended_action": "find_source_or_keep_scoped_gap",
-      "issues": [
-        {
-          "issue_type": "venue_missing_official_source",
-          "severity": "source_gap",
-          "field": "exchange",
-          "value": "XSTU",
-          "message": "Venue has no official source coverage in the current masterfile layer."
         }
       ]
     }
