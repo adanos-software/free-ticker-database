@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "generated_at": "2026-12-30T14:13:55Z",
-    "rows": 103472,
+    "generated_at": "2026-12-30T14:54:46Z",
+    "rows": 103474,
     "csv_out": "data/reports/entry_quality.csv",
     "source_files": {
       "listings_csv": "data/listings.csv",
@@ -15,12 +15,12 @@
   "summary": {
     "status_counts": {
       "notice": 95,
-      "pass": 92032,
-      "source_gap": 11262,
+      "pass": 92030,
+      "source_gap": 11266,
       "warn": 83
     },
     "evidence_level_counts": {
-      "identifier_enriched": 4548,
+      "identifier_enriched": 4550,
       "official_reference": 93390,
       "scoped_source_gap": 248,
       "valid_isin": 5286
@@ -29,15 +29,15 @@
       "high": 57,
       "low": 96,
       "medium": 28,
-      "source_gap": 11532
+      "source_gap": 11538
     },
     "issue_counts": {
-      "official_reference_gap": 6795,
+      "official_reference_gap": 6797,
       "venue_missing_official_source": 3287,
-      "expected_missing_primary_isin": 920,
+      "expected_missing_primary_isin": 922,
       "missing_stock_sector": 453,
       "low_company_name_overlap": 96,
-      "missing_etf_category": 77,
+      "missing_etf_category": 79,
       "official_isin_mismatch": 33,
       "official_name_mismatch": 28,
       "country_isin_mismatch": 24
@@ -70,8 +70,8 @@
       },
       {
         "exchange": "NASDAQ",
-        "source_gap": 313,
-        "pass": 4520,
+        "source_gap": 314,
+        "pass": 4519,
         "notice": 6,
         "warn": 2
       },
@@ -109,7 +109,7 @@
       {
         "exchange": "NYSE ARCA",
         "pass": 2638,
-        "source_gap": 173,
+        "source_gap": 175,
         "warn": 1,
         "notice": 2
       },
@@ -154,8 +154,8 @@
       },
       {
         "exchange": "NYSE",
-        "pass": 1918,
-        "source_gap": 100
+        "pass": 1917,
+        "source_gap": 101
       },
       {
         "exchange": "TASE",
