@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-30T14:43:50Z",
+    "generated_at": "2026-12-30T14:54:46Z",
     "rows": 103474,
     "csv_out": "data/reports/entry_quality.csv",
     "source_files": {
@@ -15,9 +15,9 @@
   "summary": {
     "status_counts": {
       "notice": 95,
-      "pass": 92031,
+      "pass": 92030,
       "source_gap": 11266,
-      "warn": 82
+      "warn": 83
     },
     "evidence_level_counts": {
       "identifier_enriched": 4550,
@@ -26,7 +26,7 @@
       "valid_isin": 5286
     },
     "severity_counts": {
-      "high": 56,
+      "high": 57,
       "low": 96,
       "medium": 28,
       "source_gap": 11538
@@ -38,7 +38,7 @@
       "missing_stock_sector": 453,
       "low_company_name_overlap": 96,
       "missing_etf_category": 79,
-      "official_isin_mismatch": 32,
+      "official_isin_mismatch": 33,
       "official_name_mismatch": 28,
       "country_isin_mismatch": 24
     },
@@ -122,8 +122,8 @@
       },
       {
         "exchange": "LSE",
-        "pass": 7974,
-        "warn": 11,
+        "pass": 7973,
+        "warn": 12,
         "source_gap": 149,
         "notice": 1
       },
@@ -5468,6 +5468,24 @@
           "field": "exchange",
           "value": "XSTU",
           "message": "Venue has no official source coverage in the current masterfile layer."
+        }
+      ]
+    },
+    {
+      "listing_key": "LSE::0H8I",
+      "ticker": "0H8I",
+      "exchange": "LSE",
+      "asset_type": "Stock",
+      "quality_status": "warn",
+      "quality_score": 40,
+      "recommended_action": "review_or_backfill",
+      "issues": [
+        {
+          "issue_type": "official_isin_mismatch",
+          "severity": "high",
+          "field": "isin",
+          "value": "US0043973033",
+          "message": "Listing ISIN disagrees with official active reference ISIN(s): US0043971052."
         }
       ]
     },
@@ -18529,24 +18547,6 @@
           "field": "exchange",
           "value": "XSTU",
           "message": "Venue has no official source coverage in the current masterfile layer."
-        }
-      ]
-    },
-    {
-      "listing_key": "FSX::5U9",
-      "ticker": "5U9",
-      "exchange": "FSX",
-      "asset_type": "Stock",
-      "quality_status": "source_gap",
-      "quality_score": 90,
-      "recommended_action": "find_source_or_keep_scoped_gap",
-      "issues": [
-        {
-          "issue_type": "missing_stock_sector",
-          "severity": "source_gap",
-          "field": "stock_sector",
-          "value": "",
-          "message": "Core stock listing has no stock_sector."
         }
       ]
     }
