@@ -1,19 +1,19 @@
 # Database Validation Report
 
-Generated at: `2026-12-30T09:42:06Z`
+Generated at: `2026-12-30T14:13:52Z`
 
-Status: `PASS`
+Status: `FAIL`
 
 ## Summary
 
 | Metric | Value |
 |---|---:|
-| ticker_rows | 67,029 |
+| ticker_rows | 67,028 |
 | listing_rows | 103,472 |
-| adanos_reference_rows | 67,029 |
+| adanos_reference_rows | 67,028 |
 | entry_quality_rows | 103,472 |
 | error_gates | 88 |
-| failed_error_gates | 0 |
+| failed_error_gates | 1 |
 | info_gates | 5 |
 
 ## Gates
@@ -89,16 +89,16 @@ Status: `PASS`
 | source_of_truth_decision_class_mismatch | error | PASS | 0 | 0 |
 | adanos_reference_row_count_mismatch | error | PASS | 0 | 0 |
 | entry_quality_quarantine_count | error | PASS | 0 | 0 |
-| entry_quality_unexpected_warn_count | error | PASS | 0 | 0 |
+| entry_quality_unexpected_warn_count | error | FAIL | 1 | 0 |
 | adanos_alias_findings | error | PASS | 0 | 0 |
 | adanos_alias_parse_errors | error | PASS | 0 | 0 |
 | adanos_alias_common_word_count | error | PASS | 0 | 0 |
 | review_alias_removals_open_count | error | PASS | 0 | 0 |
-| expected_missing_primary_isin | info | PASS | 921 |  |
-| missing_stock_sector | info | PASS | 458 |  |
+| expected_missing_primary_isin | info | PASS | 920 |  |
+| missing_stock_sector | info | PASS | 453 |  |
 | missing_etf_category | info | PASS | 77 |  |
-| source_gap_rows | info | PASS | 11269 |  |
-| allowed_warn_rows | info | PASS | 79 |  |
+| source_gap_rows | info | PASS | 11262 |  |
+| allowed_warn_rows | info | PASS | 82 |  |
 | duplicate_core_listing_key_count | error | PASS | 0 | 0 |
 | core_listing_key_format_mismatch_count | error | PASS | 0 | 0 |
 | core_listing_rows_missing_listing | error | PASS | 0 | 0 |
@@ -116,4 +116,8 @@ Status: `PASS`
 
 ## Failed Gate Details
 
-_No failed error gates._
+### entry_quality_unexpected_warn_count
+
+- Actual: `1`
+- `IDX::MKNT`
+

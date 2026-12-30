@@ -1,15 +1,15 @@
 # Entry Quality Report
 
-Generated at: `2026-12-30T12:44:53Z`
+Generated at: `2026-12-30T14:10:11Z`
 
 ## Status Counts
 
 | Status | Rows |
 |---|---:|
 | notice | 95 |
-| pass | 92,033 |
+| pass | 92,032 |
 | source_gap | 11,262 |
-| warn | 82 |
+| warn | 83 |
 
 ## Issue Counts
 
@@ -22,7 +22,7 @@ Generated at: `2026-12-30T12:44:53Z`
 | low_company_name_overlap | 96 |
 | missing_etf_category | 77 |
 | official_isin_mismatch | 32 |
-| official_name_mismatch | 28 |
+| official_name_mismatch | 29 |
 | country_isin_mismatch | 24 |
 
 ## Top Flagged Exchanges
