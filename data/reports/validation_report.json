@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-30T14:13:52Z",
+    "generated_at": "2026-12-30T14:47:13Z",
     "source_files": {
       "tickers_csv": "data/tickers.csv",
       "listings_csv": "data/listings.csv",
@@ -21,14 +21,14 @@
       "source_of_truth_decisions_csv": "data/reports/source_of_truth_decisions.csv"
     }
   },
-  "passed": false,
+  "passed": true,
   "summary": {
-    "ticker_rows": 67028,
-    "listing_rows": 103472,
-    "adanos_reference_rows": 67028,
-    "entry_quality_rows": 103472,
+    "ticker_rows": 67030,
+    "listing_rows": 103474,
+    "adanos_reference_rows": 67030,
+    "entry_quality_rows": 103474,
     "error_gates": 88,
-    "failed_error_gates": 1,
+    "failed_error_gates": 0,
     "info_gates": 5
   },
   "gates": [
@@ -518,12 +518,9 @@
     {
       "name": "entry_quality_unexpected_warn_count",
       "severity": "error",
-      "passed": false,
-      "actual": 1,
-      "limit": 0,
-      "details": [
-        "IDX::MKNT"
-      ]
+      "passed": true,
+      "actual": 0,
+      "limit": 0
     },
     {
       "name": "adanos_alias_findings",
@@ -557,7 +554,7 @@
       "name": "expected_missing_primary_isin",
       "severity": "info",
       "passed": true,
-      "actual": 920,
+      "actual": 922,
       "limit": null
     },
     {
@@ -571,14 +568,14 @@
       "name": "missing_etf_category",
       "severity": "info",
       "passed": true,
-      "actual": 77,
+      "actual": 79,
       "limit": null
     },
     {
       "name": "source_gap_rows",
       "severity": "info",
       "passed": true,
-      "actual": 11262,
+      "actual": 11266,
       "limit": null
     },
     {

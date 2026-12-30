@@ -22,10 +22,10 @@
     {
       "asset_type": "All",
       "confidence_policy": "Broker/API candidates must write audit reports and pass venue, type, name, expected US prefix, numeric-token, and checksum gates before reviewed apply.",
-      "etf_missing_count": 145,
+      "etf_missing_count": 147,
       "exchange": "NYSE ARCA",
       "field": "missing_isin_primary",
-      "missing_count": 145,
+      "missing_count": 147,
       "notes": "Residual US gaps are mostly ETF tails; keep in small batches.",
       "official_source_count": 2,
       "priority_bucket": "top_impact",
@@ -1124,10 +1124,10 @@
     {
       "asset_type": "ETF",
       "confidence_policy": "ETF categories must be stored as etf_category after deterministic taxonomy mapping.",
-      "etf_missing_count": 14,
+      "etf_missing_count": 16,
       "exchange": "NYSE ARCA",
       "field": "missing_etf_category",
-      "missing_count": 14,
+      "missing_count": 16,
       "notes": "ETF rows should target etf_category, not stock_sector.",
       "official_source_count": 2,
       "priority_bucket": "ranked_by_missing_count",
@@ -1243,11 +1243,11 @@
       "missing_sector_stock": 32
     },
     "field_totals": {
-      "missing_etf_category": 70,
-      "missing_isin_primary": 920,
+      "missing_etf_category": 72,
+      "missing_isin_primary": 922,
       "missing_sector_stock": 484
     },
-    "generated_at": "2026-12-30T14:10:22Z",
+    "generated_at": "2026-12-30T14:44:00Z",
     "legacy_primary_ticker_collision_rows": 5516,
     "model_notes": {
       "listing_key_first": "The core security model is now listing_key-first. Global ticker uniqueness only remains as a compatibility constraint in tickers.csv.",
@@ -1304,10 +1304,10 @@
       {
         "action_rank": 2,
         "confidence_policy": "Exact fund/trust symbol and product name with checksum.",
-        "etf_missing_count": 145,
+        "etf_missing_count": 147,
         "exchange": "NYSE ARCA",
         "field": "missing_isin_primary",
-        "missing_count": 145,
+        "missing_count": 147,
         "official_source_count": 2,
         "openfigi_probe_accepted_isin_updates": 0,
         "openfigi_probe_candidates": 46,
@@ -1322,7 +1322,7 @@
         "safe_action": "candidate_for_official_followup",
         "script": "scripts/backfill_eodhd_metadata.py; scripts/backfill_yahoo_missing_isins.py",
         "source_gap_class": "fund_or_trust_identifier_gap",
-        "source_gap_rows": 135,
+        "source_gap_rows": 137,
         "stock_missing_count": 0,
         "target_field": "isin",
         "venue_status": "official_full",

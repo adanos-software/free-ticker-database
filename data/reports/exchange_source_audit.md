@@ -1,6 +1,6 @@
 # Exchange Source Audit
 
-Generated at: `2026-12-30T14:10:18Z`
+Generated at: `2026-12-30T16:23:17Z`
 
 - Venues: `88`
 - Venue status: `{"missing": 5, "official_full": 50, "official_partial": 33}`
@@ -52,15 +52,15 @@ Generated at: `2026-12-30T14:10:18Z`
 | MSE_MW | official_partial | mse_mw_listed_companies |  | 0 |  | mse_mw_listed_companies | refresh_unavailable | blocked_source_unavailable |
 | MSX | official_full | muscat_securities_companies |  | 108 | 86.11 |  | maintain | not_applicable |
 | Munich | missing |  | ETF|Stock | 0 |  |  | official_source_required | not_applicable |
-| NASDAQ | official_full | nasdaq_listed|nasdaq_trading_system_adds_deletes|sec_company_tickers_exchange |  | 5599 | 83.18 |  | maintain | not_applicable |
+| NASDAQ | official_full | nasdaq_listed|nasdaq_trading_system_adds_deletes|sec_company_tickers_exchange |  | 5598 | 83.17 |  | maintain | not_applicable |
 | NEO | official_full | cboe_canada_listing_directory |  | 444 | 74.55 |  | maintain | not_applicable |
 | NGX | official_full | ngx_company_profile_directory|ngx_equities_price_list | ETF | 130 | 100.0 | ngx_company_profile_directory | refresh_unavailable | not_applicable |
 | NMFQS | official_partial | nasdaq_mutual_fund_quotes |  | 0 |  | nasdaq_mutual_fund_quotes | refresh_unavailable | blocked_source_unavailable |
 | NSE_IN | official_full | nse_india_securities_available |  | 3628 | 97.99 |  | maintain | not_applicable |
 | NSE_KE | official_full | nse_ke_listed_companies |  | 71 | 66.2 |  | maintain | not_applicable |
-| NYSE | official_full | nasdaq_other_listed|nasdaq_trading_system_adds_deletes|sec_company_tickers_exchange |  | 3772 | 51.14 |  | maintain | not_applicable |
-| NYSE ARCA | official_full | nasdaq_other_listed|nasdaq_trading_system_adds_deletes |  | 2807 | 99.86 |  | maintain | not_applicable |
-| NYSE MKT | official_full | nasdaq_other_listed | ETF | 306 | 72.88 |  | maintain | not_applicable |
+| NYSE | official_full | nasdaq_other_listed|nasdaq_trading_system_adds_deletes|sec_company_tickers_exchange |  | 3771 | 51.13 |  | maintain | not_applicable |
+| NYSE ARCA | official_full | nasdaq_other_listed|nasdaq_trading_system_adds_deletes |  | 2809 | 99.86 |  | maintain | not_applicable |
+| NYSE MKT | official_full | nasdaq_other_listed | ETF | 305 | 73.11 |  | maintain | not_applicable |
 | NZX | official_full | nzx_instruments |  | 172 | 49.42 |  | maintain | not_applicable |
 | OSL | official_full | euronext_equities|euronext_etfs |  | 288 | 96.88 | euronext_etfs | refresh_required | not_applicable |
 | OTC | official_full | otc_markets_security_profile|otc_markets_stock_screener|sec_company_tickers_exchange |  | 11925 | 69.32 | otc_markets_stock_screener | refresh_unavailable | not_applicable |

@@ -1,12 +1,12 @@
 {
   "summary": {
-    "generated_at": "2026-12-30T14:10:21Z",
-    "rows": 8269,
+    "generated_at": "2026-12-30T16:23:43Z",
+    "rows": 8275,
     "field_totals": {
-      "missing_etf_category": 70,
-      "missing_isin_primary": 920,
+      "missing_etf_category": 72,
+      "missing_isin_primary": 922,
       "missing_sector_stock": 484,
-      "official_reference_gap": 6795
+      "official_reference_gap": 6797
     },
     "class_totals": {
       "adr_cdr_or_depositary_identifier_gap": 7,
@@ -17,7 +17,7 @@
       "equity_etf_category_gap": 9,
       "exchange_industry_source_gap": 14,
       "fixed_income_etf_category_gap": 2,
-      "fund_or_trust_identifier_gap": 647,
+      "fund_or_trust_identifier_gap": 649,
       "fundlike_stock_sector_gap": 29,
       "inactive_or_legacy_identifier_gap": 17,
       "official_current_directory_absent_identifier_gap": 2,
@@ -25,9 +25,9 @@
       "official_identifier_reference_unmatched_gap": 13,
       "official_identifier_source_gap": 1,
       "official_industry_taxonomy_unavailable_gap": 350,
-      "official_product_taxonomy_unavailable_gap": 55,
+      "official_product_taxonomy_unavailable_gap": 57,
       "official_reference_symbol_collision_gap": 1355,
-      "official_reference_unmatched_source_gap": 5440,
+      "official_reference_unmatched_source_gap": 5442,
       "otc_sector_source_gap": 81,
       "shell_or_cpc_sector_gap": 5
     },
@@ -35,11 +35,11 @@
       "missing_etf_category:commodity_etf_category_gap": 4,
       "missing_etf_category:equity_etf_category_gap": 9,
       "missing_etf_category:fixed_income_etf_category_gap": 2,
-      "missing_etf_category:official_product_taxonomy_unavailable_gap": 55,
+      "missing_etf_category:official_product_taxonomy_unavailable_gap": 57,
       "missing_isin_primary:adr_cdr_or_depositary_identifier_gap": 7,
       "missing_isin_primary:capital_pool_or_halted_identifier_gap": 27,
       "missing_isin_primary:debt_or_securitized_identifier_gap": 106,
-      "missing_isin_primary:fund_or_trust_identifier_gap": 647,
+      "missing_isin_primary:fund_or_trust_identifier_gap": 649,
       "missing_isin_primary:inactive_or_legacy_identifier_gap": 17,
       "missing_isin_primary:official_current_directory_absent_identifier_gap": 2,
       "missing_isin_primary:official_identifier_not_exposed_source_gap": 100,
@@ -52,7 +52,7 @@
       "missing_sector_stock:otc_sector_source_gap": 81,
       "missing_sector_stock:shell_or_cpc_sector_gap": 5,
       "official_reference_gap:official_reference_symbol_collision_gap": 1355,
-      "official_reference_gap:official_reference_unmatched_source_gap": 5440
+      "official_reference_gap:official_reference_unmatched_source_gap": 5442
     },
     "top_exchanges_by_field": {
       "missing_etf_category": [
@@ -62,7 +62,7 @@
         },
         {
           "exchange": "NYSE ARCA",
-          "rows": 14
+          "rows": 16
         },
         {
           "exchange": "NASDAQ",
@@ -92,7 +92,7 @@
         },
         {
           "exchange": "NYSE ARCA",
-          "rows": 145
+          "rows": 147
         },
         {
           "exchange": "NASDAQ",
@@ -196,7 +196,7 @@
         },
         {
           "exchange": "NASDAQ",
-          "rows": 185
+          "rows": 186
         },
         {
           "exchange": "Euronext",
@@ -281,7 +281,7 @@
         "field": "missing_isin_primary",
         "gap_class": "fund_or_trust_identifier_gap",
         "exchange": "NYSE ARCA",
-        "rows": 135,
+        "rows": 137,
         "recommended_next_source": "Official fund/trust masterfile, prospectus, or reviewed identifier feed.",
         "source_gate": "Exact fund/trust symbol and product name with checksum."
       },
@@ -305,7 +305,7 @@
         "field": "official_reference_gap",
         "gap_class": "official_reference_unmatched_source_gap",
         "exchange": "NASDAQ",
-        "rows": 112,
+        "rows": 113,
         "recommended_next_source": "Fresh official exchange directory, scoped alias review, or source-of-truth decision.",
         "source_gate": "Require an active official reference match for the listing key, or a documented blocker/out-of-scope decision."
       },
@@ -774,6 +774,23 @@
     {
       "field": "missing_etf_category",
       "target_field": "etf_category",
+      "listing_key": "NYSE ARCA::NTEN",
+      "ticker": "NTEN",
+      "exchange": "NYSE ARCA",
+      "asset_type": "ETF",
+      "name": "ALPS N10 Growth Momentum & Profitability ETF",
+      "gap_class": "official_product_taxonomy_unavailable_gap",
+      "review_needed": "true",
+      "confidence_policy": "An official venue/product source validates the ETF row, but the reachable source does not expose a canonical product category; keep blank until a stronger fund taxonomy appears.",
+      "recommended_next_source": "Official fund taxonomy, asset-class feed, or reviewed product provider profile.",
+      "source_gate": "Keep etf_category blank until an official or reviewed source exposes a canonical mappable category.",
+      "source_gap_context": "listing_key=NYSE ARCA::NTEN;exchange=NYSE ARCA;ticker=NTEN;asset_type=ETF;field=missing_etf_category;target_field=etf_category",
+      "classification_context": "gap_class=official_product_taxonomy_unavailable_gap;review_needed=true;confidence_policy_present=true;name_present=true",
+      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=etf_category;gap_class=official_product_taxonomy_unavailable_gap"
+    },
+    {
+      "field": "missing_etf_category",
+      "target_field": "etf_category",
       "listing_key": "NYSE ARCA::POLS",
       "ticker": "POLS",
       "exchange": "NYSE ARCA",
@@ -838,6 +855,23 @@
       "source_gap_context": "listing_key=NYSE ARCA::SPYP;exchange=NYSE ARCA;ticker=SPYP;asset_type=ETF;field=missing_etf_category;target_field=etf_category",
       "classification_context": "gap_class=equity_etf_category_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=etf_category;gap_class=equity_etf_category_gap"
+    },
+    {
+      "field": "missing_etf_category",
+      "target_field": "etf_category",
+      "listing_key": "NYSE ARCA::TBFB",
+      "ticker": "TBFB",
+      "exchange": "NYSE ARCA",
+      "asset_type": "ETF",
+      "name": "The Brinsmere Fund - Balanced ETF",
+      "gap_class": "official_product_taxonomy_unavailable_gap",
+      "review_needed": "true",
+      "confidence_policy": "An official venue/product source validates the ETF row, but the reachable source does not expose a canonical product category; keep blank until a stronger fund taxonomy appears.",
+      "recommended_next_source": "Official fund taxonomy, asset-class feed, or reviewed product provider profile.",
+      "source_gate": "Keep etf_category blank until an official or reviewed source exposes a canonical mappable category.",
+      "source_gap_context": "listing_key=NYSE ARCA::TBFB;exchange=NYSE ARCA;ticker=TBFB;asset_type=ETF;field=missing_etf_category;target_field=etf_category",
+      "classification_context": "gap_class=official_product_taxonomy_unavailable_gap;review_needed=true;confidence_policy_present=true;name_present=true",
+      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=etf_category;gap_class=official_product_taxonomy_unavailable_gap"
     },
     {
       "field": "missing_etf_category",
@@ -13626,6 +13660,23 @@
     {
       "field": "missing_isin_primary",
       "target_field": "isin",
+      "listing_key": "NYSE ARCA::NTEN",
+      "ticker": "NTEN",
+      "exchange": "NYSE ARCA",
+      "asset_type": "ETF",
+      "name": "ALPS N10 Growth Momentum & Profitability ETF",
+      "gap_class": "fund_or_trust_identifier_gap",
+      "review_needed": "true",
+      "confidence_policy": "Require fund/trust prospectus, exchange fund masterfile, or reviewed identifier feed; do not propagate from manager or parent-company ISINs.",
+      "recommended_next_source": "Official fund/trust masterfile, prospectus, or reviewed identifier feed.",
+      "source_gate": "Exact fund/trust symbol and product name with checksum.",
+      "source_gap_context": "listing_key=NYSE ARCA::NTEN;exchange=NYSE ARCA;ticker=NTEN;asset_type=ETF;field=missing_isin_primary;target_field=isin",
+      "classification_context": "gap_class=fund_or_trust_identifier_gap;review_needed=true;confidence_policy_present=true;name_present=true",
+      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=fund_or_trust_identifier_gap"
+    },
+    {
+      "field": "missing_isin_primary",
+      "target_field": "isin",
       "listing_key": "NYSE ARCA::NUDG",
       "ticker": "NUDG",
       "exchange": "NYSE ARCA",
@@ -14113,6 +14164,23 @@
       "recommended_next_source": "Official fund/trust masterfile, prospectus, or reviewed identifier feed.",
       "source_gate": "Exact fund/trust symbol and product name with checksum.",
       "source_gap_context": "listing_key=NYSE ARCA::SSMG;exchange=NYSE ARCA;ticker=SSMG;asset_type=ETF;field=missing_isin_primary;target_field=isin",
+      "classification_context": "gap_class=fund_or_trust_identifier_gap;review_needed=true;confidence_policy_present=true;name_present=true",
+      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=fund_or_trust_identifier_gap"
+    },
+    {
+      "field": "missing_isin_primary",
+      "target_field": "isin",
+      "listing_key": "NYSE ARCA::TBFB",
+      "ticker": "TBFB",
+      "exchange": "NYSE ARCA",
+      "asset_type": "ETF",
+      "name": "The Brinsmere Fund - Balanced ETF",
+      "gap_class": "fund_or_trust_identifier_gap",
+      "review_needed": "true",
+      "confidence_policy": "Require fund/trust prospectus, exchange fund masterfile, or reviewed identifier feed; do not propagate from manager or parent-company ISINs.",
+      "recommended_next_source": "Official fund/trust masterfile, prospectus, or reviewed identifier feed.",
+      "source_gate": "Exact fund/trust symbol and product name with checksum.",
+      "source_gap_context": "listing_key=NYSE ARCA::TBFB;exchange=NYSE ARCA;ticker=TBFB;asset_type=ETF;field=missing_isin_primary;target_field=isin",
       "classification_context": "gap_class=fund_or_trust_identifier_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=fund_or_trust_identifier_gap"
     },
@@ -66326,6 +66394,23 @@
     {
       "field": "official_reference_gap",
       "target_field": "official_reference",
+      "listing_key": "NASDAQ::TRIB",
+      "ticker": "TRIB",
+      "exchange": "NASDAQ",
+      "asset_type": "Stock",
+      "name": "Trinity Biotech plc",
+      "gap_class": "official_reference_unmatched_source_gap",
+      "review_needed": "true",
+      "confidence_policy": "An official venue source exists, but the row has no active exact official reference match; require refreshed official directory evidence, a scoped alias mapping, or a documented out-of-scope decision before changing the row.",
+      "recommended_next_source": "Fresh official exchange directory, scoped alias review, or source-of-truth decision.",
+      "source_gate": "Require an active official reference match for the listing key, or a documented blocker/out-of-scope decision.",
+      "source_gap_context": "listing_key=NASDAQ::TRIB;exchange=NASDAQ;ticker=TRIB;asset_type=Stock;field=official_reference_gap;target_field=official_reference",
+      "classification_context": "gap_class=official_reference_unmatched_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
+      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=official_reference;gap_class=official_reference_unmatched_source_gap"
+    },
+    {
+      "field": "official_reference_gap",
+      "target_field": "official_reference",
       "listing_key": "NASDAQ::TWNP",
       "ticker": "TWNP",
       "exchange": "NASDAQ",
@@ -68921,6 +69006,23 @@
       "recommended_next_source": "Fresh official exchange directory, scoped alias review, or source-of-truth decision.",
       "source_gate": "Require an active official reference match for the listing key, or a documented blocker/out-of-scope decision.",
       "source_gap_context": "listing_key=NSE_KE::WTKL;exchange=NSE_KE;ticker=WTKL;asset_type=Stock;field=official_reference_gap;target_field=official_reference",
+      "classification_context": "gap_class=official_reference_unmatched_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
+      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=official_reference;gap_class=official_reference_unmatched_source_gap"
+    },
+    {
+      "field": "official_reference_gap",
+      "target_field": "official_reference",
+      "listing_key": "NYSE::AKAF",
+      "ticker": "AKAF",
+      "exchange": "NYSE",
+      "asset_type": "ETF",
+      "name": "The Frontier Economic Fund",
+      "gap_class": "official_reference_unmatched_source_gap",
+      "review_needed": "true",
+      "confidence_policy": "An official venue source exists, but the row has no active exact official reference match; require refreshed official directory evidence, a scoped alias mapping, or a documented out-of-scope decision before changing the row.",
+      "recommended_next_source": "Fresh official exchange directory, scoped alias review, or source-of-truth decision.",
+      "source_gate": "Require an active official reference match for the listing key, or a documented blocker/out-of-scope decision.",
+      "source_gap_context": "listing_key=NYSE::AKAF;exchange=NYSE;ticker=AKAF;asset_type=ETF;field=official_reference_gap;target_field=official_reference",
       "classification_context": "gap_class=official_reference_unmatched_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=official_reference;gap_class=official_reference_unmatched_source_gap"
     },

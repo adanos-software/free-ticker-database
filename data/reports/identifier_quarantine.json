@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-30T14:05:20Z",
+  "generated_at": "2026-12-30T16:22:48Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
-  "conflict_count": 2178,
-  "decision_rows": 7294,
+  "conflict_count": 2177,
+  "decision_rows": 7290,
   "action_counts": {
-    "kept_listing_keyed_identifier": 1326,
+    "kept_listing_keyed_identifier": 1323,
     "proposed_clear_conflicting_identifier": 1075,
-    "quarantined_unresolved_identifier": 4893
+    "quarantined_unresolved_identifier": 4892
   },
   "cleared_rows": 0,
   "proposed_clear_rows": 1075,
-  "quarantined_rows": 4893,
-  "retained_rows": 1326,
+  "quarantined_rows": 4892,
+  "retained_rows": 1323,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
     {
@@ -67093,58 +67093,6 @@
       "reason": "One coherent identity family has decisive listing-keyed evidence.",
       "evidence_status": "official_exact_listing_match",
       "retained_isin": "US00402L1070"
-    },
-    {
-      "conflict_id": "5677c1e53e5024dcd232",
-      "isin": "US0043971052",
-      "listing_key": "FSX::XEJ",
-      "ticker": "XEJ",
-      "exchange": "FSX",
-      "name": "Accuray Incorporated",
-      "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "US0043971052"
-    },
-    {
-      "conflict_id": "5677c1e53e5024dcd232",
-      "isin": "US0043971052",
-      "listing_key": "LSE::0H8I",
-      "ticker": "0H8I",
-      "exchange": "LSE",
-      "name": "Accuray Incorporated",
-      "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "US0043971052"
-    },
-    {
-      "conflict_id": "5677c1e53e5024dcd232",
-      "isin": "US0043971052",
-      "listing_key": "NASDAQ::ARAY",
-      "ticker": "ARAY",
-      "exchange": "NASDAQ",
-      "name": "Accuray Incorporated",
-      "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "US0043971052"
-    },
-    {
-      "conflict_id": "5677c1e53e5024dcd232",
-      "isin": "US0043971052",
-      "listing_key": "XSTU::XEJ",
-      "ticker": "XEJ",
-      "exchange": "XSTU",
-      "name": "ACCURAY (XEJ.SG)",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "The conflicting family lacks a full identity name, so destructive action is not justified.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "US0043971052"
     },
     {
       "conflict_id": "65a1df9a705d4251c002",
