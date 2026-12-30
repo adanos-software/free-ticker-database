@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-30T14:42:06Z",
+  "generated_at": "2026-12-30T18:20:18Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
-  "conflict_count": 2178,
-  "decision_rows": 7294,
+  "conflict_count": 2173,
+  "decision_rows": 7279,
   "action_counts": {
-    "kept_listing_keyed_identifier": 1326,
-    "proposed_clear_conflicting_identifier": 1075,
-    "quarantined_unresolved_identifier": 4893
+    "kept_listing_keyed_identifier": 1320,
+    "proposed_clear_conflicting_identifier": 1074,
+    "quarantined_unresolved_identifier": 4885
   },
   "cleared_rows": 0,
-  "proposed_clear_rows": 1075,
-  "quarantined_rows": 4893,
-  "retained_rows": 1326,
+  "proposed_clear_rows": 1074,
+  "quarantined_rows": 4885,
+  "retained_rows": 1320,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
     {
@@ -14705,45 +14705,6 @@
       "retained_isin": "DE000A0B9N37"
     },
     {
-      "conflict_id": "16eb87f4326326e46e5b",
-      "isin": "DE000A0BL849",
-      "listing_key": "LSE::0NLV",
-      "ticker": "0NLV",
-      "exchange": "LSE",
-      "name": "VITA 34 AG",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "DE000A0BL849"
-    },
-    {
-      "conflict_id": "16eb87f4326326e46e5b",
-      "isin": "DE000A0BL849",
-      "listing_key": "OTC::VTIAF",
-      "ticker": "VTIAF",
-      "exchange": "OTC",
-      "name": "FamiCord AG",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "DE000A0BL849"
-    },
-    {
-      "conflict_id": "16eb87f4326326e46e5b",
-      "isin": "DE000A0BL849",
-      "listing_key": "XETRA::V3V",
-      "ticker": "V3V",
-      "exchange": "XETRA",
-      "name": "FAMICORD AG",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "DE000A0BL849"
-    },
-    {
       "conflict_id": "dfc41145f844ce470503",
       "isin": "DE000A0HGQS8",
       "listing_key": "FSX::P4O",
@@ -15288,45 +15249,6 @@
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
       "evidence_status": "conflicting_official_exact_matches",
       "retained_isin": "DE000A1TNUT7"
-    },
-    {
-      "conflict_id": "0931269b887c9b35c067",
-      "isin": "DE000A1X3XX4",
-      "listing_key": "LSE::0QGG",
-      "ticker": "0QGG",
-      "exchange": "LSE",
-      "name": "DIC Asset AG",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "DE000A1X3XX4"
-    },
-    {
-      "conflict_id": "0931269b887c9b35c067",
-      "isin": "DE000A1X3XX4",
-      "listing_key": "OTC::DDCCF",
-      "ticker": "DDCCF",
-      "exchange": "OTC",
-      "name": "BRANICKS Group AG",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "DE000A1X3XX4"
-    },
-    {
-      "conflict_id": "0931269b887c9b35c067",
-      "isin": "DE000A1X3XX4",
-      "listing_key": "XETRA::BRNK",
-      "ticker": "BRNK",
-      "exchange": "XETRA",
-      "name": "BRANICKS Group AG",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "DE000A1X3XX4"
     },
     {
       "conflict_id": "26afb1087f0e16d17c54",
@@ -64196,32 +64118,6 @@
       "retained_isin": "SE0015961909"
     },
     {
-      "conflict_id": "bf6320b1a3665b2db61b",
-      "isin": "SE0015962097",
-      "listing_key": "LSE::0RGW",
-      "ticker": "0RGW",
-      "exchange": "LSE",
-      "name": "ITAB Shop Concept AB Series B",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "SE0015962097"
-    },
-    {
-      "conflict_id": "bf6320b1a3665b2db61b",
-      "isin": "SE0015962097",
-      "listing_key": "STO::ITAB",
-      "ticker": "ITAB",
-      "exchange": "STO",
-      "name": "ITAB Group AB",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
-      "retained_isin": "SE0015962097"
-    },
-    {
       "conflict_id": "2513c959f53a188eaeff",
       "isin": "SE0015962477",
       "listing_key": "FSX::NBF",
@@ -67093,58 +66989,6 @@
       "reason": "One coherent identity family has decisive listing-keyed evidence.",
       "evidence_status": "official_exact_listing_match",
       "retained_isin": "US00402L1070"
-    },
-    {
-      "conflict_id": "5677c1e53e5024dcd232",
-      "isin": "US0043971052",
-      "listing_key": "FSX::XEJ",
-      "ticker": "XEJ",
-      "exchange": "FSX",
-      "name": "Accuray Incorporated",
-      "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "US0043971052"
-    },
-    {
-      "conflict_id": "5677c1e53e5024dcd232",
-      "isin": "US0043971052",
-      "listing_key": "LSE::0H8I",
-      "ticker": "0H8I",
-      "exchange": "LSE",
-      "name": "Accuray Incorporated",
-      "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "US0043971052"
-    },
-    {
-      "conflict_id": "5677c1e53e5024dcd232",
-      "isin": "US0043971052",
-      "listing_key": "NASDAQ::ARAY",
-      "ticker": "ARAY",
-      "exchange": "NASDAQ",
-      "name": "Accuray Incorporated",
-      "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "US0043971052"
-    },
-    {
-      "conflict_id": "5677c1e53e5024dcd232",
-      "isin": "US0043971052",
-      "listing_key": "XSTU::XEJ",
-      "ticker": "XEJ",
-      "exchange": "XSTU",
-      "name": "ACCURAY (XEJ.SG)",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "The conflicting family lacks a full identity name, so destructive action is not justified.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "US0043971052"
     },
     {
       "conflict_id": "65a1df9a705d4251c002",
@@ -80381,58 +80225,6 @@
       "retained_isin": "US47233W1099"
     },
     {
-      "conflict_id": "7d34d39579b82ec4c1a5",
-      "isin": "US47759T1007",
-      "listing_key": "FSX::ZJS1",
-      "ticker": "ZJS1",
-      "exchange": "FSX",
-      "name": "JinkoSolar Holding Co. Ltd",
-      "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "US47759T1007"
-    },
-    {
-      "conflict_id": "7d34d39579b82ec4c1a5",
-      "isin": "US47759T1007",
-      "listing_key": "LSE::0JOX",
-      "ticker": "0JOX",
-      "exchange": "LSE",
-      "name": "JinkoSolar Holding Co., Ltd.",
-      "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "US47759T1007"
-    },
-    {
-      "conflict_id": "7d34d39579b82ec4c1a5",
-      "isin": "US47759T1007",
-      "listing_key": "NYSE::JKS",
-      "ticker": "JKS",
-      "exchange": "NYSE",
-      "name": "Jinko Holdings Limited",
-      "asset_type": "Stock",
-      "action": "proposed_clear_conflicting_identifier",
-      "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "US47759T1007"
-    },
-    {
-      "conflict_id": "7d34d39579b82ec4c1a5",
-      "isin": "US47759T1007",
-      "listing_key": "XSTU::ZJS1",
-      "ticker": "ZJS1",
-      "exchange": "XSTU",
-      "name": "JinkoSolar Holding Co Ltd",
-      "asset_type": "Stock",
-      "action": "kept_listing_keyed_identifier",
-      "reason": "One coherent identity family has decisive listing-keyed evidence.",
-      "evidence_status": "official_exact_listing_match",
-      "retained_isin": "US47759T1007"
-    },
-    {
       "conflict_id": "09403031d84639da8b51",
       "isin": "US4824801009",
       "listing_key": "FSX::KLA",
@@ -91860,7 +91652,7 @@
       "retained_isin": "US9038991025"
     },
     {
-      "conflict_id": "6756cc2a54d596b42840",
+      "conflict_id": "0210e496faa25fb9d1bf",
       "isin": "US90400D1081",
       "listing_key": "FSX::UP0",
       "ticker": "UP0",
@@ -91873,7 +91665,7 @@
       "retained_isin": "US90400D1081"
     },
     {
-      "conflict_id": "6756cc2a54d596b42840",
+      "conflict_id": "0210e496faa25fb9d1bf",
       "isin": "US90400D1081",
       "listing_key": "LSE::0LIF",
       "ticker": "0LIF",
@@ -91886,7 +91678,20 @@
       "retained_isin": "US90400D1081"
     },
     {
-      "conflict_id": "6756cc2a54d596b42840",
+      "conflict_id": "0210e496faa25fb9d1bf",
+      "isin": "US90400D1081",
+      "listing_key": "NASDAQ::RARE",
+      "ticker": "RARE",
+      "exchange": "NASDAQ",
+      "name": "Ultragenyx Pharmaceutical Inc.",
+      "asset_type": "Stock",
+      "action": "quarantined_unresolved_identifier",
+      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
+      "evidence_status": "conflicting_official_exact_matches",
+      "retained_isin": "US90400D1081"
+    },
+    {
+      "conflict_id": "0210e496faa25fb9d1bf",
       "isin": "US90400D1081",
       "listing_key": "XETRA::UP0",
       "ticker": "UP0",
@@ -91899,7 +91704,7 @@
       "retained_isin": "US90400D1081"
     },
     {
-      "conflict_id": "6756cc2a54d596b42840",
+      "conflict_id": "0210e496faa25fb9d1bf",
       "isin": "US90400D1081",
       "listing_key": "XSTU::UP0",
       "ticker": "UP0",
