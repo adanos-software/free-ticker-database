@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-31T14:54:14Z",
+  "generated_at": "2026-12-31T16:33:59Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
-  "conflict_count": 2171,
-  "decision_rows": 7274,
+  "conflict_count": 2170,
+  "decision_rows": 7271,
   "action_counts": {
-    "kept_listing_keyed_identifier": 1319,
-    "proposed_clear_conflicting_identifier": 1073,
-    "quarantined_unresolved_identifier": 4882
+    "kept_listing_keyed_identifier": 1320,
+    "proposed_clear_conflicting_identifier": 1074,
+    "quarantined_unresolved_identifier": 4877
   },
   "cleared_rows": 0,
-  "proposed_clear_rows": 1073,
-  "quarantined_rows": 4882,
-  "retained_rows": 1319,
+  "proposed_clear_rows": 1074,
+  "quarantined_rows": 4877,
+  "retained_rows": 1320,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
     {
@@ -25112,9 +25112,9 @@
       "exchange": "LSE",
       "name": "4BASEBIO UK SOCIETAS",
       "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
+      "action": "kept_listing_keyed_identifier",
+      "reason": "One coherent identity family has decisive listing-keyed evidence.",
+      "evidence_status": "official_exact_listing_match",
       "retained_isin": "GB00BMCLYF79"
     },
     {
@@ -25125,9 +25125,9 @@
       "exchange": "XETRA",
       "name": "4BASEBIO PLC         EO 1",
       "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
+      "action": "proposed_clear_conflicting_identifier",
+      "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
+      "evidence_status": "official_exact_listing_match",
       "retained_isin": "GB00BMCLYF79"
     },
     {
@@ -73957,45 +73957,6 @@
       "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
       "evidence_status": "official_exact_listing_match",
       "retained_isin": "US25754A2015"
-    },
-    {
-      "conflict_id": "5f075bd4421f0e4fb454",
-      "isin": "US2575541055",
-      "listing_key": "FSX::1ON",
-      "ticker": "1ON",
-      "exchange": "FSX",
-      "name": "Domo Inc",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "US2575541055"
-    },
-    {
-      "conflict_id": "5f075bd4421f0e4fb454",
-      "isin": "US2575541055",
-      "listing_key": "NASDAQ::HUCK",
-      "ticker": "HUCK",
-      "exchange": "NASDAQ",
-      "name": "Huckleberry.ai, Inc. - Class B Common Stock",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "US2575541055"
-    },
-    {
-      "conflict_id": "5f075bd4421f0e4fb454",
-      "isin": "US2575541055",
-      "listing_key": "XSTU::1ON",
-      "ticker": "1ON",
-      "exchange": "XSTU",
-      "name": "Domo Inc",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "US2575541055"
     },
     {
       "conflict_id": "a560d86a29792054969c",
