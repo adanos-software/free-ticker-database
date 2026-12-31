@@ -7,104 +7,45 @@
   },
   "summary": {
     "before_rows": 103474,
-    "after_rows": 103474,
+    "after_rows": 103478,
     "overall_shrink_pct": 0.0,
-    "removed_rows": 0,
-    "evidenced_removed_rows": 0,
+    "removed_rows": 1,
+    "evidenced_removed_rows": 1,
     "unevidenced_removed_rows": 0,
-    "critical_field_changes": 13,
+    "critical_field_changes": 0,
     "unevidenced_critical_field_changes": 0,
     "before_duplicate_listing_keys": 0,
     "after_duplicate_listing_keys": 0,
     "generated_official_change_evidence_rows": 0,
-    "generated_reviewed_transition_evidence_rows": 0
+    "generated_reviewed_transition_evidence_rows": 1
   },
   "failures": [],
   "unevidenced_removed_listing_keys": [],
-  "evidenced_removed_listing_keys": [],
+  "evidenced_removed_listing_keys": [
+    "NYSE MKT::LGCY"
+  ],
   "unevidenced_critical_field_changes": [],
-  "critical_field_changes": [
+  "critical_field_changes": [],
+  "generated_official_change_evidence": [],
+  "generated_reviewed_transition_evidence": [
     {
-      "listing_key": "FSX::T3G",
-      "field_name": "name",
-      "old_value": "TRIBAL GROUP PLC",
-      "new_value": "TRB GROUP PLC"
-    },
-    {
-      "listing_key": "HKEX::01171",
-      "field_name": "stock_sector",
-      "old_value": "Materials",
-      "new_value": "Energy"
-    },
-    {
-      "listing_key": "LSE::0HS8",
-      "field_name": "isin",
-      "old_value": "US1280583022",
-      "new_value": "US1280584012"
-    },
-    {
-      "listing_key": "LSE::0OO9",
-      "field_name": "stock_sector",
-      "old_value": "Real Estate",
-      "new_value": "Health Care"
-    },
-    {
-      "listing_key": "LSE::SOHO",
-      "field_name": "name",
-      "old_value": "Triple Point Social Housing REIT PLC",
-      "new_value": "Living REIT PLC"
-    },
-    {
-      "listing_key": "LSE::TRB",
-      "field_name": "name",
-      "old_value": "Tribal Group plc",
-      "new_value": "TRB Group plc"
-    },
-    {
-      "listing_key": "NASDAQ::LSTA",
-      "field_name": "isin",
-      "old_value": "US1280583022",
-      "new_value": "US1280584012"
-    },
-    {
-      "listing_key": "NSE_IN::LEAPIND",
-      "field_name": "stock_sector",
-      "old_value": "",
-      "new_value": "Industrials"
-    },
-    {
-      "listing_key": "OTC::YZCHF",
-      "field_name": "stock_sector",
-      "old_value": "Materials",
-      "new_value": "Energy"
-    },
-    {
-      "listing_key": "SZSE::000981",
-      "field_name": "name",
-      "old_value": "Yinyi Real Estate Co Ltd",
-      "new_value": "Sensteed Hi-Tech Group"
-    },
-    {
-      "listing_key": "SZSE::000981",
-      "field_name": "stock_sector",
-      "old_value": "Real Estate",
-      "new_value": "Consumer Discretionary"
-    },
-    {
-      "listing_key": "SZSE::300786",
-      "field_name": "name",
-      "old_value": "Guolin Environmental Tech Co Ltd",
-      "new_value": "Qingdao Guolin Technology Group Co Ltd"
-    },
-    {
-      "listing_key": "TSE::6848",
-      "field_name": "stock_sector",
-      "old_value": "Industrials",
-      "new_value": "Information Technology"
+      "listing_key": "NYSE MKT::LGCY",
+      "ticker": "LGCY",
+      "exchange": "NYSE MKT",
+      "event_type": "venue_changed",
+      "field_name": "exchange",
+      "old_value": "NYSE MKT",
+      "new_value": "NASDAQ",
+      "before_row_sha256": "49fd5dabf8844f541b96900b998580d8313200fcfd2db9896c572fe572187add",
+      "effective_at": "",
+      "observed_at": "2026-12-31T14:54:14Z",
+      "source_key": "nasdaq_listed",
+      "source_url": "https://www.nasdaqtrader.com/dynamic/symdir/nasdaqlisted.txt",
+      "source_report": "data/review_overrides/listing_transitions.csv",
+      "observation_id": "7db1c527dd4de153609e9a4a",
+      "evidence_status": "reviewed"
     }
   ],
-  "generated_official_change_evidence": [],
-  "generated_reviewed_transition_evidence": [],
   "venue_findings": [
     {
       "exchange": "ADX",
@@ -154,7 +95,7 @@
     {
       "exchange": "BATS",
       "before_rows": 1710,
-      "after_rows": 1710,
+      "after_rows": 1711,
       "shrink_pct": 0.0,
       "removed_rows": 0,
       "unevidenced_removed_rows": 0,
@@ -505,7 +446,7 @@
     {
       "exchange": "NASDAQ",
       "before_rows": 4841,
-      "after_rows": 4841,
+      "after_rows": 4842,
       "shrink_pct": 0.0,
       "removed_rows": 0,
       "unevidenced_removed_rows": 0,
@@ -568,7 +509,7 @@
     {
       "exchange": "NYSE ARCA",
       "before_rows": 2816,
-      "after_rows": 2816,
+      "after_rows": 2819,
       "shrink_pct": 0.0,
       "removed_rows": 0,
       "unevidenced_removed_rows": 0,
@@ -577,9 +518,9 @@
     {
       "exchange": "NYSE MKT",
       "before_rows": 229,
-      "after_rows": 229,
-      "shrink_pct": 0.0,
-      "removed_rows": 0,
+      "after_rows": 228,
+      "shrink_pct": 0.436681,
+      "removed_rows": 1,
       "unevidenced_removed_rows": 0,
       "status": "pass"
     },
