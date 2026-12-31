@@ -15,8 +15,8 @@
   "summary": {
     "status_counts": {
       "notice": 103,
-      "pass": 92030,
-      "source_gap": 11257,
+      "pass": 92031,
+      "source_gap": 11256,
       "warn": 84
     },
     "evidence_level_counts": {
@@ -29,13 +29,13 @@
       "high": 56,
       "low": 104,
       "medium": 30,
-      "source_gap": 11529
+      "source_gap": 11528
     },
     "issue_counts": {
       "official_reference_gap": 6797,
       "venue_missing_official_source": 3287,
       "expected_missing_primary_isin": 917,
-      "missing_stock_sector": 449,
+      "missing_stock_sector": 448,
       "low_company_name_overlap": 104,
       "missing_etf_category": 79,
       "official_isin_mismatch": 32,
@@ -141,8 +141,8 @@
       },
       {
         "exchange": "HKEX",
-        "pass": 3090,
-        "source_gap": 137,
+        "pass": 3091,
+        "source_gap": 136,
         "warn": 2,
         "notice": 68
       },
@@ -4946,24 +4946,6 @@
           "field": "aliases",
           "value": "premia china treasury & policy bank bond usd",
           "message": "Alias has weak lexical overlap with the company or fund name."
-        }
-      ]
-    },
-    {
-      "listing_key": "HKEX::09875",
-      "ticker": "09875",
-      "exchange": "HKEX",
-      "asset_type": "Stock",
-      "quality_status": "source_gap",
-      "quality_score": 90,
-      "recommended_action": "find_source_or_keep_scoped_gap",
-      "issues": [
-        {
-          "issue_type": "missing_stock_sector",
-          "severity": "source_gap",
-          "field": "stock_sector",
-          "value": "",
-          "message": "Core stock listing has no stock_sector."
         }
       ]
     },
@@ -18535,6 +18517,24 @@
     {
       "listing_key": "XSTU::5PL",
       "ticker": "5PL",
+      "exchange": "XSTU",
+      "asset_type": "Stock",
+      "quality_status": "source_gap",
+      "quality_score": 90,
+      "recommended_action": "find_source_or_keep_scoped_gap",
+      "issues": [
+        {
+          "issue_type": "venue_missing_official_source",
+          "severity": "source_gap",
+          "field": "exchange",
+          "value": "XSTU",
+          "message": "Venue has no official source coverage in the current masterfile layer."
+        }
+      ]
+    },
+    {
+      "listing_key": "XSTU::5Q8",
+      "ticker": "5Q8",
       "exchange": "XSTU",
       "asset_type": "Stock",
       "quality_status": "source_gap",
