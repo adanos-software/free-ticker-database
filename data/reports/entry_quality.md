@@ -7,8 +7,8 @@ Generated at: `2026-12-31T14:56:55Z`
 | Status | Rows |
 |---|---:|
 | notice | 114 |
-| pass | 92,018 |
-| source_gap | 11,253 |
+| pass | 92,020 |
+| source_gap | 11,251 |
 | warn | 93 |
 
 ## Issue Counts
@@ -17,8 +17,8 @@ Generated at: `2026-12-31T14:56:55Z`
 |---|---:|
 | official_reference_gap | 6,801 |
 | venue_missing_official_source | 3,287 |
-| expected_missing_primary_isin | 916 |
-| missing_stock_sector | 445 |
+| expected_missing_primary_isin | 915 |
+| missing_stock_sector | 443 |
 | low_company_name_overlap | 119 |
 | missing_etf_category | 80 |
 | official_isin_mismatch | 34 |
@@ -33,7 +33,7 @@ Generated at: `2026-12-31T14:56:55Z`
 | XSTU | 0 | 5 | 2,766 | 2 | 0 |
 | FSX | 7,585 | 7 | 547 | 4 | 0 |
 | BATS | 1,365 | 0 | 346 | 0 | 0 |
-| NASDAQ | 4,526 | 6 | 308 | 2 | 0 |
+| NASDAQ | 4,526 | 6 | 307 | 2 | 0 |
 | AMS | 591 | 0 | 287 | 0 | 0 |
 | BMV | 91 | 0 | 253 | 0 | 0 |
 | XETRA | 5,517 | 0 | 241 | 2 | 0 |
