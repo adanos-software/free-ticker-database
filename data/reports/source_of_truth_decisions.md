@@ -8,7 +8,7 @@ This report converts residual source-gap classes into release-trackable outcomes
 
 | Value | Rows |
 |---|---:|
-| accepted_source_gap | 5051 |
+| accepted_source_gap | 5049 |
 | official_fill_required | 2368 |
 | core_exclusion_candidate | 845 |
 
@@ -19,9 +19,9 @@ This report converts residual source-gap classes into release-trackable outcomes
 | official_reference_unmatched_source_gap | 5442 |
 | official_reference_symbol_collision_gap | 1355 |
 | fund_or_trust_identifier_gap | 649 |
-| official_industry_taxonomy_unavailable_gap | 345 |
+| official_industry_taxonomy_unavailable_gap | 344 |
 | debt_or_securitized_identifier_gap | 106 |
-| official_identifier_not_exposed_source_gap | 94 |
+| official_identifier_not_exposed_source_gap | 93 |
 | otc_sector_source_gap | 81 |
 | official_product_taxonomy_unavailable_gap | 57 |
 | fundlike_stock_sector_gap | 29 |
