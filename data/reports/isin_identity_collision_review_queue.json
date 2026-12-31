@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-30T18:21:06Z",
+    "generated_at": "2026-12-31T06:52:26Z",
     "policy": "ISIN identity collisions are reported for review only. No ISIN, country, name, or scope change is authorized without official listing-keyed evidence.",
     "source_files": {
       "listings_csv": "data/listings.csv",
@@ -3927,44 +3927,6 @@
       "_members": [
         {
           "asset_type": "Stock",
-          "country": "Sweden",
-          "country_code": "SE",
-          "exchange": "FSX",
-          "listing_key": "FSX::G7H0",
-          "name": "oodash Group AB (publ)",
-          "ticker": "G7H0"
-        },
-        {
-          "asset_type": "Stock",
-          "country": "Sweden",
-          "country_code": "SE",
-          "exchange": "STO",
-          "listing_key": "STO::OODA",
-          "name": "OODA AI AB",
-          "ticker": "OODA"
-        }
-      ],
-      "closure_status": "closed_same_issuer_reviewed",
-      "cluster_count": "2",
-      "collision_signals": "name_clusters_disjoint;registered_country_known",
-      "decision_candidate": "isin_shared_by_distinct_issuers",
-      "isin": "SE0020699296",
-      "isin_valid": "true",
-      "listing_count": "2",
-      "listing_keys": "FSX::G7H0|STO::OODA",
-      "member_exchanges": "FSX | STO",
-      "member_names": "OODA AI AB | oodash Group AB (publ)",
-      "member_tickers": "G7H0 | OODA",
-      "recommended_next_source": "Official national numbering agency (ISIN registry) or issuer/exchange security master keyed to the exact listing_key.",
-      "registered_country": "Sweden",
-      "review_gate": "Do not change, blank, or reassign any ISIN, country, or name until official listing-keyed identifier evidence (national numbering agency / issuer / exchange security master) confirms which listing holds the ISIN.",
-      "review_queue": "manual_isin_identity_review",
-      "shared_tickers": ""
-    },
-    {
-      "_members": [
-        {
-          "asset_type": "Stock",
           "country": "Singapore",
           "country_code": "SG",
           "exchange": "OTC",
@@ -4612,18 +4574,18 @@
     "advisory_policy": {
       "direct_identifier_apply_allowed_rows": 0,
       "identity_change_authorized": false,
-      "review_required_groups": 99,
+      "review_required_groups": 98,
       "source_gate": "ISIN identity collision rows are advisory only; apply no ISIN, country, name, scope, merge, or dedupe change without listing-keyed official identifier evidence and reviewer approval."
     },
-    "closed_groups": 76,
-    "collision_groups": 99,
+    "closed_groups": 75,
+    "collision_groups": 98,
     "decision_candidate_totals": {
-      "isin_shared_by_distinct_issuers": 74,
+      "isin_shared_by_distinct_issuers": 73,
       "ticker_collision_isin_misassignment_suspected": 25
     },
     "direct_identifier_apply_allowed_rows": 0,
-    "generated_at": "2026-12-30T18:21:06Z",
-    "listings_involved": 291,
+    "generated_at": "2026-12-31T06:52:26Z",
+    "listings_involved": 289,
     "next_review_batches": [
       {
         "collision_groups": 21,
@@ -4682,11 +4644,6 @@
       },
       {
         "collision_groups": 3,
-        "decision_candidate": "isin_shared_by_distinct_issuers",
-        "registered_country": "Sweden"
-      },
-      {
-        "collision_groups": 3,
         "decision_candidate": "ticker_collision_isin_misassignment_suspected",
         "registered_country": "Ireland"
       },
@@ -4719,6 +4676,11 @@
         "collision_groups": 2,
         "decision_candidate": "isin_shared_by_distinct_issuers",
         "registered_country": "Mexico"
+      },
+      {
+        "collision_groups": 2,
+        "decision_candidate": "isin_shared_by_distinct_issuers",
+        "registered_country": "Sweden"
       },
       {
         "collision_groups": 2,
@@ -4791,7 +4753,7 @@
       "Mexico": 2,
       "Norway": 1,
       "Singapore": 8,
-      "Sweden": 3,
+      "Sweden": 2,
       "Switzerland": 4,
       "United Kingdom": 2,
       "United States": 30,

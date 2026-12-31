@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-30T21:05:03Z",
+    "generated_at": "2026-12-31T06:59:13Z",
     "rows": 103474,
     "csv_out": "data/reports/entry_quality.csv",
     "source_files": {
@@ -14,10 +14,10 @@
   },
   "summary": {
     "status_counts": {
-      "notice": 104,
-      "pass": 92029,
-      "source_gap": 11255,
-      "warn": 86
+      "notice": 107,
+      "pass": 92025,
+      "source_gap": 11254,
+      "warn": 88
     },
     "evidence_level_counts": {
       "identifier_enriched": 4550,
@@ -26,9 +26,9 @@
       "valid_isin": 5286
     },
     "severity_counts": {
-      "high": 57,
-      "low": 106,
-      "medium": 31,
+      "high": 58,
+      "low": 109,
+      "medium": 32,
       "source_gap": 11527
     },
     "issue_counts": {
@@ -36,10 +36,10 @@
       "venue_missing_official_source": 3287,
       "expected_missing_primary_isin": 916,
       "missing_stock_sector": 448,
-      "low_company_name_overlap": 106,
+      "low_company_name_overlap": 109,
       "missing_etf_category": 79,
-      "official_isin_mismatch": 32,
-      "official_name_mismatch": 31,
+      "official_isin_mismatch": 33,
+      "official_name_mismatch": 32,
       "country_isin_mismatch": 25
     },
     "top_flagged_exchanges": [
@@ -58,10 +58,10 @@
       },
       {
         "exchange": "FSX",
-        "source_gap": 549,
+        "source_gap": 548,
         "pass": 7586,
         "warn": 3,
-        "notice": 5
+        "notice": 6
       },
       {
         "exchange": "BATS",
@@ -114,18 +114,18 @@
         "notice": 2
       },
       {
+        "exchange": "LSE",
+        "pass": 7965,
+        "warn": 16,
+        "source_gap": 149,
+        "notice": 5
+      },
+      {
         "exchange": "ASX",
         "pass": 2163,
         "warn": 8,
         "source_gap": 156,
         "notice": 2
-      },
-      {
-        "exchange": "LSE",
-        "pass": 7968,
-        "warn": 14,
-        "source_gap": 149,
-        "notice": 4
       },
       {
         "exchange": "Euronext",
@@ -269,6 +269,24 @@
           "severity": "low",
           "field": "aliases",
           "value": "hubei xinyangfeng fertilizer",
+          "message": "Alias has weak lexical overlap with the company or fund name."
+        }
+      ]
+    },
+    {
+      "listing_key": "SZSE::000981",
+      "ticker": "000981",
+      "exchange": "SZSE",
+      "asset_type": "Stock",
+      "quality_status": "notice",
+      "quality_score": 85,
+      "recommended_action": "review_when_tuning_aliases",
+      "issues": [
+        {
+          "issue_type": "low_company_name_overlap",
+          "severity": "low",
+          "field": "aliases",
+          "value": "yinyi real estate",
           "message": "Alias has weak lexical overlap with the company or fund name."
         }
       ]
@@ -5522,6 +5540,24 @@
           "field": "exchange",
           "value": "LSE",
           "message": "Venue has official source coverage, but this row lacks an active official reference match."
+        }
+      ]
+    },
+    {
+      "listing_key": "LSE::0HS8",
+      "ticker": "0HS8",
+      "exchange": "LSE",
+      "asset_type": "Stock",
+      "quality_status": "warn",
+      "quality_score": 40,
+      "recommended_action": "review_or_backfill",
+      "issues": [
+        {
+          "issue_type": "official_isin_mismatch",
+          "severity": "high",
+          "field": "isin",
+          "value": "US1280584012",
+          "message": "Listing ISIN disagrees with official active reference ISIN(s): US1280583022."
         }
       ]
     },
@@ -18511,42 +18547,6 @@
           "field": "exchange",
           "value": "OSL",
           "message": "Venue has official source coverage, but this row lacks an active official reference match."
-        }
-      ]
-    },
-    {
-      "listing_key": "XSTU::5PL",
-      "ticker": "5PL",
-      "exchange": "XSTU",
-      "asset_type": "Stock",
-      "quality_status": "source_gap",
-      "quality_score": 90,
-      "recommended_action": "find_source_or_keep_scoped_gap",
-      "issues": [
-        {
-          "issue_type": "venue_missing_official_source",
-          "severity": "source_gap",
-          "field": "exchange",
-          "value": "XSTU",
-          "message": "Venue has no official source coverage in the current masterfile layer."
-        }
-      ]
-    },
-    {
-      "listing_key": "XSTU::5Q8",
-      "ticker": "5Q8",
-      "exchange": "XSTU",
-      "asset_type": "Stock",
-      "quality_status": "source_gap",
-      "quality_score": 90,
-      "recommended_action": "find_source_or_keep_scoped_gap",
-      "issues": [
-        {
-          "issue_type": "venue_missing_official_source",
-          "severity": "source_gap",
-          "field": "exchange",
-          "value": "XSTU",
-          "message": "Venue has no official source coverage in the current masterfile layer."
         }
       ]
     }
