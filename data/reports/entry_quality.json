@@ -14,9 +14,9 @@
   },
   "summary": {
     "status_counts": {
-      "notice": 108,
+      "notice": 109,
       "pass": 92025,
-      "source_gap": 11251,
+      "source_gap": 11250,
       "warn": 90
     },
     "evidence_level_counts": {
@@ -27,16 +27,16 @@
     },
     "severity_counts": {
       "high": 59,
-      "low": 112,
+      "low": 113,
       "medium": 33,
-      "source_gap": 11524
+      "source_gap": 11523
     },
     "issue_counts": {
       "official_reference_gap": 6797,
       "venue_missing_official_source": 3287,
       "expected_missing_primary_isin": 915,
-      "missing_stock_sector": 446,
-      "low_company_name_overlap": 112,
+      "missing_stock_sector": 445,
+      "low_company_name_overlap": 113,
       "missing_etf_category": 79,
       "official_isin_mismatch": 34,
       "official_name_mismatch": 33,
@@ -147,8 +147,8 @@
       },
       {
         "exchange": "HKEX",
-        "pass": 3092,
-        "source_gap": 135,
+        "pass": 3093,
+        "source_gap": 134,
         "warn": 2,
         "notice": 68
       },
@@ -846,24 +846,6 @@
           "field": "exchange",
           "value": "HKEX",
           "message": "Venue has official source coverage, but this row lacks an active official reference match."
-        }
-      ]
-    },
-    {
-      "listing_key": "HKEX::00977",
-      "ticker": "00977",
-      "exchange": "HKEX",
-      "asset_type": "Stock",
-      "quality_status": "source_gap",
-      "quality_score": 90,
-      "recommended_action": "find_source_or_keep_scoped_gap",
-      "issues": [
-        {
-          "issue_type": "missing_stock_sector",
-          "severity": "source_gap",
-          "field": "stock_sector",
-          "value": "",
-          "message": "Core stock listing has no stock_sector."
         }
       ]
     },
@@ -12846,6 +12828,24 @@
           "field": "exchange",
           "value": "FSX",
           "message": "Venue has official source coverage, but this row lacks an active official reference match."
+        }
+      ]
+    },
+    {
+      "listing_key": "SZSE::300071",
+      "ticker": "300071",
+      "exchange": "SZSE",
+      "asset_type": "Stock",
+      "quality_status": "notice",
+      "quality_score": 85,
+      "recommended_action": "review_when_tuning_aliases",
+      "issues": [
+        {
+          "issue_type": "low_company_name_overlap",
+          "severity": "low",
+          "field": "aliases",
+          "value": "spearhead integrated marketing",
+          "message": "Alias has weak lexical overlap with the company or fund name."
         }
       ]
     },
