@@ -1,11 +1,11 @@
 {
   "summary": {
-    "generated_at": "2026-12-31T17:08:43Z",
-    "rows": 8261,
+    "generated_at": "2026-12-31T19:07:51Z",
+    "rows": 8260,
     "field_totals": {
       "missing_etf_category": 73,
       "missing_isin_primary": 914,
-      "missing_sector_stock": 473,
+      "missing_sector_stock": 472,
       "official_reference_gap": 6801
     },
     "class_totals": {
@@ -24,7 +24,7 @@
       "official_identifier_not_exposed_source_gap": 91,
       "official_identifier_reference_unmatched_gap": 13,
       "official_identifier_source_gap": 1,
-      "official_industry_taxonomy_unavailable_gap": 339,
+      "official_industry_taxonomy_unavailable_gap": 338,
       "official_product_reference_unmatched_category_gap": 1,
       "official_product_taxonomy_unavailable_gap": 57,
       "official_reference_symbol_collision_gap": 1356,
@@ -50,7 +50,7 @@
       "missing_sector_stock:adr_cdr_or_depositary_sector_gap": 5,
       "missing_sector_stock:exchange_industry_source_gap": 14,
       "missing_sector_stock:fundlike_stock_sector_gap": 29,
-      "missing_sector_stock:official_industry_taxonomy_unavailable_gap": 339,
+      "missing_sector_stock:official_industry_taxonomy_unavailable_gap": 338,
       "missing_sector_stock:otc_sector_source_gap": 81,
       "missing_sector_stock:shell_or_cpc_sector_gap": 5,
       "official_reference_gap:official_reference_symbol_collision_gap": 1356,
@@ -144,7 +144,7 @@
         },
         {
           "exchange": "NSE_IN",
-          "rows": 35
+          "rows": 34
         },
         {
           "exchange": "CSE_LK",
@@ -22938,23 +22938,6 @@
       "recommended_next_source": "Implemented official venue source layer; residual row needs a stronger official taxonomy/detail source.",
       "source_gate": "Keep stock_sector blank until an official taxonomy source exposes a canonical mappable industry value.",
       "source_gap_context": "listing_key=NSE_IN::NITYAS;exchange=NSE_IN;ticker=NITYAS;asset_type=Stock;field=missing_sector_stock;target_field=stock_sector",
-      "classification_context": "gap_class=official_industry_taxonomy_unavailable_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=stock_sector;gap_class=official_industry_taxonomy_unavailable_gap"
-    },
-    {
-      "field": "missing_sector_stock",
-      "target_field": "stock_sector",
-      "listing_key": "NSE_IN::PARASHLTH",
-      "ticker": "PARASHLTH",
-      "exchange": "NSE_IN",
-      "asset_type": "Stock",
-      "name": "Paras Healthcare Limited",
-      "gap_class": "official_industry_taxonomy_unavailable_gap",
-      "review_needed": "true",
-      "confidence_policy": "An implemented official venue source already covers the listing, but the residual row has no canonical stock-sector value exposed or safely mappable; keep blank until a stronger official taxonomy source appears.",
-      "recommended_next_source": "Implemented official venue source layer; residual row needs a stronger official taxonomy/detail source.",
-      "source_gate": "Keep stock_sector blank until an official taxonomy source exposes a canonical mappable industry value.",
-      "source_gap_context": "listing_key=NSE_IN::PARASHLTH;exchange=NSE_IN;ticker=PARASHLTH;asset_type=Stock;field=missing_sector_stock;target_field=stock_sector",
       "classification_context": "gap_class=official_industry_taxonomy_unavailable_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=stock_sector;gap_class=official_industry_taxonomy_unavailable_gap"
     },
