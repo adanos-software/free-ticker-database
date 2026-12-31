@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-31T06:47:43Z",
+  "generated_at": "2026-12-31T14:21:58Z",
   "policy": "retain supported identity families; propose or quarantine every unresolved assertion; destructive clears occur only in explicit apply mode",
-  "conflict_count": 2172,
-  "decision_rows": 7277,
+  "conflict_count": 2171,
+  "decision_rows": 7274,
   "action_counts": {
-    "kept_listing_keyed_identifier": 1319,
-    "proposed_clear_conflicting_identifier": 1073,
-    "quarantined_unresolved_identifier": 4885
+    "kept_listing_keyed_identifier": 1320,
+    "proposed_clear_conflicting_identifier": 1074,
+    "quarantined_unresolved_identifier": 4880
   },
   "cleared_rows": 0,
-  "proposed_clear_rows": 1073,
-  "quarantined_rows": 4885,
-  "retained_rows": 1319,
+  "proposed_clear_rows": 1074,
+  "quarantined_rows": 4880,
+  "retained_rows": 1320,
   "csv": "data/reports/identifier_quarantine.csv",
   "decisions": [
     {
@@ -25112,9 +25112,9 @@
       "exchange": "LSE",
       "name": "4BASEBIO UK SOCIETAS",
       "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
+      "action": "kept_listing_keyed_identifier",
+      "reason": "One coherent identity family has decisive listing-keyed evidence.",
+      "evidence_status": "official_exact_listing_match",
       "retained_isin": "GB00BMCLYF79"
     },
     {
@@ -25125,9 +25125,9 @@
       "exchange": "XETRA",
       "name": "4BASEBIO PLC         EO 1",
       "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "conflicting_official_exact_matches",
+      "action": "proposed_clear_conflicting_identifier",
+      "reason": "A different full-name identity family is detected, but destructive changes require explicit apply mode.",
+      "evidence_status": "official_exact_listing_match",
       "retained_isin": "GB00BMCLYF79"
     },
     {
@@ -55582,7 +55582,7 @@
       "listing_key": "FSX::SELD",
       "ticker": "SELD",
       "exchange": "FSX",
-      "name": "Lyxor Index Fund- Lyxor STOXX Europe Select Dividend 30 UCITS ETF",
+      "name": "Amundi STOXX Europe Select Dividend 30 - UCITS ETF Dist",
       "asset_type": "ETF",
       "action": "quarantined_unresolved_identifier",
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
@@ -66794,45 +66794,6 @@
       "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
       "evidence_status": "no_decisive_listing_keyed_evidence",
       "retained_isin": "US00175J1079"
-    },
-    {
-      "conflict_id": "1d5ba5b90caeec63037b",
-      "isin": "US00191U1025",
-      "listing_key": "FSX::OA2",
-      "ticker": "OA2",
-      "exchange": "FSX",
-      "name": "ASGN Incorporated",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "US00191U1025"
-    },
-    {
-      "conflict_id": "1d5ba5b90caeec63037b",
-      "isin": "US00191U1025",
-      "listing_key": "NYSE::EFOR",
-      "ticker": "EFOR",
-      "exchange": "NYSE",
-      "name": "Everforth, Inc. Common Stock",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "US00191U1025"
-    },
-    {
-      "conflict_id": "1d5ba5b90caeec63037b",
-      "isin": "US00191U1025",
-      "listing_key": "XSTU::OA2",
-      "ticker": "OA2",
-      "exchange": "XSTU",
-      "name": "ASGN Inc",
-      "asset_type": "Stock",
-      "action": "quarantined_unresolved_identifier",
-      "reason": "No single identity family has decisive listing-keyed evidence; the existing assertion is quarantined without mutation.",
-      "evidence_status": "no_decisive_listing_keyed_evidence",
-      "retained_isin": "US00191U1025"
     },
     {
       "conflict_id": "7a431d06022f7c40ea71",

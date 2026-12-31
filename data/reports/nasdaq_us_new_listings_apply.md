@@ -1,8 +1,8 @@
 # Nasdaq US New Listings Apply
 
-- Generated at: `2026-12-30T14:40:42Z`
-- New supported rows: `2`
-- Accepted rows: `2`
+- Generated at: `2026-12-31T14:20:01Z`
+- New supported rows: `4`
+- Accepted rows: `4`
 - Skipped rows: `0`
 - Detected symbol changes: `0`
 - Detected venue changes: `0`
@@ -12,8 +12,10 @@
 
 | Ticker | Exchange | Name | Asset type | Target | Source |
 |---|---|---|---|---|---|
-| NTEN | NYSE ARCA | ALPS N10 Growth Momentum & Profitability ETF | ETF | supplement | nasdaq_other_listed |
-| TBFB | NYSE ARCA | The Brinsmere Fund - Balanced ETF | ETF | supplement | nasdaq_other_listed |
+| ARKH | BATS | ARK Biotech Innovation ETF | ETF | supplement | nasdaq_other_listed |
+| AIDI | NYSE ARCA | Vident International Equity Strategy ETF | ETF | supplement | nasdaq_other_listed |
+| AUSB | NYSE ARCA | Vident U.S. Bond Strategy ETF | ETF | supplement | nasdaq_other_listed |
+| AUSE | NYSE ARCA | Vident U.S. Equity Strategy ETF | ETF | supplement | nasdaq_other_listed |
 
 ## Skipped
 

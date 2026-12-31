@@ -1,9 +1,9 @@
 {
   "global": {
-    "official_symbols": 101341,
-    "matched": 75117,
-    "collisions": 9455,
-    "missing": 16769
+    "official_symbols": 101332,
+    "matched": 75103,
+    "collisions": 9452,
+    "missing": 16777
   },
   "exchanges": [
     {
@@ -284,10 +284,10 @@
     },
     {
       "exchange": "BATS",
-      "official_symbols": 1703,
+      "official_symbols": 1704,
       "matched": 1699,
       "collisions": 3,
-      "missing": 1,
+      "missing": 2,
       "collision_examples": [
         {
           "ticker": "FLXI",
@@ -320,6 +320,11 @@
         }
       ],
       "missing_examples": [
+        {
+          "ticker": "ARKH",
+          "name": "ARK Biotech Innovation ETF",
+          "exchange": "BATS"
+        },
         {
           "ticker": "MSFC",
           "name": "Corgi MSFT 2x Daily ETF",
@@ -655,13 +660,13 @@
           "exchange": "BME"
         },
         {
-          "ticker": "S0083",
-          "name": "ALAR 2.000",
+          "ticker": "S0084",
+          "name": "ALAVA INVERSIONES",
           "exchange": "BME"
         },
         {
-          "ticker": "S0084",
-          "name": "ALAVA INVERSIONES",
+          "ticker": "S0129",
+          "name": "ALMABENI FINANCIERA",
           "exchange": "BME"
         },
         {
@@ -1304,9 +1309,9 @@
     {
       "exchange": "Euronext",
       "official_symbols": 2037,
-      "matched": 1705,
-      "collisions": 156,
-      "missing": 176,
+      "matched": 1702,
+      "collisions": 155,
+      "missing": 180,
       "collision_examples": [
         {
           "ticker": "3EUL",
@@ -1448,9 +1453,9 @@
     },
     {
       "exchange": "FSX",
-      "official_symbols": 18340,
-      "matched": 7719,
-      "collisions": 4526,
+      "official_symbols": 18332,
+      "matched": 7714,
+      "collisions": 4523,
       "missing": 6095,
       "collision_examples": [
         {
@@ -1589,8 +1594,8 @@
     },
     {
       "exchange": "HKEX",
-      "official_symbols": 3249,
-      "matched": 3180,
+      "official_symbols": 3252,
+      "matched": 3183,
       "collisions": 67,
       "missing": 2,
       "collision_examples": [
@@ -2807,9 +2812,9 @@
     },
     {
       "exchange": "NSE_IN",
-      "official_symbols": 3628,
-      "matched": 3555,
-      "collisions": 73,
+      "official_symbols": 3632,
+      "matched": 3558,
+      "collisions": 74,
       "missing": 0,
       "collision_examples": [
         {
@@ -3002,10 +3007,10 @@
     },
     {
       "exchange": "NYSE",
-      "official_symbols": 3771,
+      "official_symbols": 3772,
       "matched": 1928,
       "collisions": 563,
-      "missing": 1280,
+      "missing": 1281,
       "collision_examples": [
         {
           "ticker": "AB",
@@ -3151,10 +3156,10 @@
     },
     {
       "exchange": "NYSE ARCA",
-      "official_symbols": 2809,
-      "matched": 2805,
+      "official_symbols": 2808,
+      "matched": 2801,
       "collisions": 1,
-      "missing": 3,
+      "missing": 6,
       "collision_examples": [
         {
           "ticker": "SCOP",
@@ -3167,6 +3172,21 @@
         }
       ],
       "missing_examples": [
+        {
+          "ticker": "AIDI",
+          "name": "Vident International Equity Strategy ETF",
+          "exchange": "NYSE ARCA"
+        },
+        {
+          "ticker": "AUSB",
+          "name": "Vident U.S. Bond Strategy ETF",
+          "exchange": "NYSE ARCA"
+        },
+        {
+          "ticker": "AUSE",
+          "name": "Vident U.S. Equity Strategy ETF",
+          "exchange": "NYSE ARCA"
+        },
         {
           "ticker": "ESBA",
           "name": "Empire State Realty OP, L.P. Series ES Operating Partnership Units Representing Limited Partnership Interests",
@@ -3186,8 +3206,8 @@
     },
     {
       "exchange": "NYSE MKT",
-      "official_symbols": 305,
-      "matched": 223,
+      "official_symbols": 304,
+      "matched": 222,
       "collisions": 34,
       "missing": 48,
       "collision_examples": [
@@ -5123,10 +5143,10 @@
     },
     {
       "exchange": "XETRA",
-      "official_symbols": 5596,
-      "matched": 5469,
+      "official_symbols": 5588,
+      "matched": 5462,
       "collisions": 125,
-      "missing": 2,
+      "missing": 1,
       "collision_examples": [
         {
           "ticker": "0GZK",
@@ -5216,11 +5236,6 @@
         }
       ],
       "missing_examples": [
-        {
-          "ticker": "M5S",
-          "name": "H2 CORE AG INH O.N.",
-          "exchange": "XETRA"
-        },
         {
           "ticker": "PO1",
           "name": "POB AG NA O.N.",
