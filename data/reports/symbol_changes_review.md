@@ -1,6 +1,6 @@
 # Symbol Changes Review
 
-Generated at: `2026-12-30T14:13:57Z`
+Generated at: `2026-12-31T14:27:09Z`
 
 Daily secondary-source symbol-change feed. Rows are review signals, not automatic canonical ticker updates.
 
@@ -8,7 +8,7 @@ Daily secondary-source symbol-change feed. Rows are review signals, not automati
 
 | Metric | Rows |
 |---|---:|
-| Fetched rows | 259 |
+| Fetched rows | 257 |
 | Merged history rows | 443 |
 | Review rows | 443 |
 | Direct symbol-change apply allowed rows | 0 |

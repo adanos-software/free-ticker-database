@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-30T14:13:57Z",
+    "generated_at": "2026-12-31T14:27:09Z",
     "source_url": "https://stockanalysis.com/actions/changes/",
     "source_files": {
       "listings_csv": "data/listings.csv",
@@ -10,7 +10,7 @@
     "policy": "Secondary symbol-change feed for review only. No ticker, name, listing, or corporate-action data is applied without listing-keyed official exchange or issuer evidence."
   },
   "summary": {
-    "fetched_rows": 259,
+    "fetched_rows": 257,
     "merged_history_rows": 443,
     "review_rows": 443,
     "match_status_counts": {
@@ -208,8 +208,8 @@
       },
       "review_duplicate_or_cross_listing": {
         "feed_name_differs_from_scoped_listing_name": 1,
-        "feed_name_exactly_matches_scoped_listing_name": 7,
-        "feed_name_partially_overlaps_scoped_listing_name": 24
+        "feed_name_exactly_matches_scoped_listing_name": 8,
+        "feed_name_partially_overlaps_scoped_listing_name": 23
       },
       "review_verified_rename_or_delisting": {
         "feed_name_differs_from_scoped_listing_name": 2,
@@ -721,20 +721,20 @@
       "effective_date": "2026-12-28",
       "old_symbol": "PULM",
       "new_symbol": "MTXL",
-      "new_company_name": "Eos Senolytix Inc",
+      "new_company_name": "Pulmatrix Inc",
       "source": "stockanalysis_symbol_changes",
       "source_url": "https://stockanalysis.com/actions/changes/",
       "new_symbol_url": "/stocks/mtxl/",
       "source_exchange_hint": "US_LISTED",
       "source_confidence": "secondary_review",
       "review_needed": "true",
-      "observed_at": "2026-12-29T14:57:37Z",
+      "observed_at": "2026-12-31T14:27:09Z",
       "match_status": "old_and_new_symbols_present",
       "symbol_change_workflow_queue": "review_duplicate_or_cross_listing",
       "review_bucket": "action_required_duplicate_or_cross_listing",
       "review_priority": "P1",
       "review_strategy": "resolve_duplicate_cross_listing_or_transition_before_any_symbol_change",
-      "effective_age_days": 1,
+      "effective_age_days": 3,
       "recency_bucket": "recent_7d",
       "apply_eligibility": "requires_official_venue_confirmation",
       "verification_evidence_required": "official_exchange_directory_plus_listing_key_review_to_distinguish_duplicate_cross_listing_or_transition",
@@ -748,7 +748,7 @@
       "new_scoped_listing_keys": "NASDAQ::MTXL",
       "listing_key_review_status": "old_and_new_scoped_listing_keys_present",
       "scoped_listing_names": "Eos SENOLYTIX, Inc.  - Common Stock|Pulmatrix Inc",
-      "issuer_name_review_status": "feed_name_partially_overlaps_scoped_listing_name",
+      "issuer_name_review_status": "feed_name_exactly_matches_scoped_listing_name",
       "source_review_context": "source=stockanalysis_symbol_changes;source_exchange_hint=US_LISTED;source_confidence=secondary_review;source_url=https://stockanalysis.com/actions/changes/",
       "scope_match_context": "exchange_scope_status=matches_within_source_scope;old_match_count=1;new_match_count=1;old_scoped_match_count=1;new_scoped_match_count=1;old_scoped_listing_keys=NASDAQ::PULM;new_scoped_listing_keys=NASDAQ::MTXL",
       "workflow_review_context": "workflow_queue=review_duplicate_or_cross_listing;review_bucket=action_required_duplicate_or_cross_listing;apply_eligibility=requires_official_venue_confirmation;verification_evidence_required=official_exchange_directory_plus_listing_key_review_to_distinguish_duplicate_cross_listing_or_transition",
