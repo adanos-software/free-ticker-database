@@ -1,28 +1,28 @@
 # Source Gap Classification
 
-Generated at: `2026-12-31T14:28:34Z`
+Generated at: `2026-12-31T16:36:39Z`
 
 This report classifies residual metadata gaps after official and reviewed free-source backfills. It is a guardrail report: values remain empty unless a future source satisfies the listed source gate.
 
 ## Summary
 
-- Official reference-gap rows classified: `6814`
+- Official reference-gap rows classified: `6813`
 - Missing primary ISIN rows classified: `915`
-- Missing stock-sector rows classified: `482`
-- Missing ETF-category rows classified: `72`
+- Missing stock-sector rows classified: `481`
+- Missing ETF-category rows classified: `73`
 
 ## Top Classes
 
 | Class | Rows |
 |---|---:|
 | official_reference_unmatched_source_gap | 5458 |
-| official_reference_symbol_collision_gap | 1356 |
-| fund_or_trust_identifier_gap | 649 |
-| official_industry_taxonomy_unavailable_gap | 348 |
+| official_reference_symbol_collision_gap | 1355 |
+| fund_or_trust_identifier_gap | 650 |
+| official_industry_taxonomy_unavailable_gap | 347 |
 | debt_or_securitized_identifier_gap | 106 |
-| official_identifier_not_exposed_source_gap | 93 |
+| official_identifier_not_exposed_source_gap | 92 |
 | otc_sector_source_gap | 81 |
-| official_product_taxonomy_unavailable_gap | 56 |
+| official_product_taxonomy_unavailable_gap | 57 |
 | fundlike_stock_sector_gap | 29 |
 | capital_pool_or_halted_identifier_gap | 27 |
 | inactive_or_legacy_identifier_gap | 17 |
@@ -42,7 +42,7 @@ This report classifies residual metadata gaps after official and reviewed free-s
 |---|---|---|---:|---|---|
 | official_reference_gap | official_reference_unmatched_source_gap | OTC | 3089 | Fresh official exchange directory, scoped alias review, or source-of-truth decision. | Require an active official reference match for the listing key, or a documented blocker/out-of-scope decision. |
 | official_reference_gap | official_reference_unmatched_source_gap | FSX | 377 | Fresh official exchange directory, scoped alias review, or source-of-truth decision. | Require an active official reference match for the listing key, or a documented blocker/out-of-scope decision. |
-| missing_isin_primary | fund_or_trust_identifier_gap | BATS | 317 | Official fund/trust masterfile, prospectus, or reviewed identifier feed. | Exact fund/trust symbol and product name with checksum. |
+| missing_isin_primary | fund_or_trust_identifier_gap | BATS | 318 | Official fund/trust masterfile, prospectus, or reviewed identifier feed. | Exact fund/trust symbol and product name with checksum. |
 | official_reference_gap | official_reference_symbol_collision_gap | AMS | 279 | Official exchange directory plus listing-key review for the row's exchange/security. | Do not close the gap from a same-symbol match on another exchange; require exact exchange/symbol/name/identifier evidence. |
 | official_reference_gap | official_reference_symbol_collision_gap | BMV | 165 | Official exchange directory plus listing-key review for the row's exchange/security. | Do not close the gap from a same-symbol match on another exchange; require exact exchange/symbol/name/identifier evidence. |
 | official_reference_gap | official_reference_unmatched_source_gap | BVB | 165 | Fresh official exchange directory, scoped alias review, or source-of-truth decision. | Require an active official reference match for the listing key, or a documented blocker/out-of-scope decision. |
