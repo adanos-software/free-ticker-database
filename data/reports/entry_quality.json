@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-31T06:59:13Z",
+    "generated_at": "2026-12-31T09:48:56Z",
     "rows": 103474,
     "csv_out": "data/reports/entry_quality.csv",
     "source_files": {
@@ -14,9 +14,9 @@
   },
   "summary": {
     "status_counts": {
-      "notice": 107,
+      "notice": 108,
       "pass": 92025,
-      "source_gap": 11252,
+      "source_gap": 11251,
       "warn": 90
     },
     "evidence_level_counts": {
@@ -27,16 +27,16 @@
     },
     "severity_counts": {
       "high": 59,
-      "low": 111,
+      "low": 112,
       "medium": 33,
-      "source_gap": 11525
+      "source_gap": 11524
     },
     "issue_counts": {
       "official_reference_gap": 6797,
       "venue_missing_official_source": 3287,
       "expected_missing_primary_isin": 915,
-      "missing_stock_sector": 447,
-      "low_company_name_overlap": 111,
+      "missing_stock_sector": 446,
+      "low_company_name_overlap": 112,
       "missing_etf_category": 79,
       "official_isin_mismatch": 34,
       "official_name_mismatch": 33,
@@ -140,17 +140,17 @@
         "warn": 2
       },
       {
-        "exchange": "HKEX",
-        "pass": 3091,
-        "source_gap": 136,
-        "warn": 2,
-        "notice": 68
-      },
-      {
         "exchange": "TSXV",
         "pass": 1284,
         "source_gap": 134,
         "warn": 4
+      },
+      {
+        "exchange": "HKEX",
+        "pass": 3092,
+        "source_gap": 135,
+        "warn": 2,
+        "notice": 68
       },
       {
         "exchange": "NYSE",
@@ -4964,24 +4964,6 @@
           "field": "aliases",
           "value": "premia china treasury & policy bank bond usd",
           "message": "Alias has weak lexical overlap with the company or fund name."
-        }
-      ]
-    },
-    {
-      "listing_key": "HKEX::09917",
-      "ticker": "09917",
-      "exchange": "HKEX",
-      "asset_type": "Stock",
-      "quality_status": "source_gap",
-      "quality_score": 90,
-      "recommended_action": "find_source_or_keep_scoped_gap",
-      "issues": [
-        {
-          "issue_type": "missing_stock_sector",
-          "severity": "source_gap",
-          "field": "stock_sector",
-          "value": "",
-          "message": "Core stock listing has no stock_sector."
         }
       ]
     },
@@ -18535,6 +18517,24 @@
     {
       "listing_key": "XSTU::5PL",
       "ticker": "5PL",
+      "exchange": "XSTU",
+      "asset_type": "Stock",
+      "quality_status": "source_gap",
+      "quality_score": 90,
+      "recommended_action": "find_source_or_keep_scoped_gap",
+      "issues": [
+        {
+          "issue_type": "venue_missing_official_source",
+          "severity": "source_gap",
+          "field": "exchange",
+          "value": "XSTU",
+          "message": "Venue has no official source coverage in the current masterfile layer."
+        }
+      ]
+    },
+    {
+      "listing_key": "XSTU::5Q8",
+      "ticker": "5Q8",
       "exchange": "XSTU",
       "asset_type": "Stock",
       "quality_status": "source_gap",
