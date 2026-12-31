@@ -7,9 +7,9 @@ Generated at: `2026-12-31T06:59:13Z`
 | Status | Rows |
 |---|---:|
 | notice | 107 |
-| pass | 92,025 |
+| pass | 92,023 |
 | source_gap | 11,254 |
-| warn | 88 |
+| warn | 90 |
 
 ## Issue Counts
 
@@ -19,10 +19,10 @@ Generated at: `2026-12-31T06:59:13Z`
 | venue_missing_official_source | 3,287 |
 | expected_missing_primary_isin | 916 |
 | missing_stock_sector | 448 |
-| low_company_name_overlap | 109 |
+| low_company_name_overlap | 111 |
 | missing_etf_category | 79 |
-| official_isin_mismatch | 33 |
-| official_name_mismatch | 32 |
+| official_isin_mismatch | 34 |
+| official_name_mismatch | 33 |
 | country_isin_mismatch | 25 |
 
 ## Top Flagged Exchanges
@@ -41,7 +41,7 @@ Generated at: `2026-12-31T06:59:13Z`
 | XDUS | 0 | 0 | 198 | 1 | 0 |
 | BVB | 55 | 0 | 192 | 0 | 0 |
 | NYSE ARCA | 2,638 | 2 | 175 | 1 | 0 |
-| LSE | 7,965 | 5 | 149 | 16 | 0 |
+| LSE | 7,964 | 5 | 149 | 17 | 0 |
 | ASX | 2,163 | 2 | 156 | 8 | 0 |
 | Euronext | 1,764 | 0 | 150 | 3 | 0 |
 | TSX | 2,440 | 0 | 139 | 2 | 0 |
