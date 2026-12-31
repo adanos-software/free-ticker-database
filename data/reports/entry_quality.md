@@ -7,8 +7,8 @@ Generated at: `2026-12-30T21:05:03Z`
 | Status | Rows |
 |---|---:|
 | notice | 103 |
-| pass | 92,029 |
-| source_gap | 11,258 |
+| pass | 92,030 |
+| source_gap | 11,257 |
 | warn | 84 |
 
 ## Issue Counts
@@ -18,7 +18,7 @@ Generated at: `2026-12-30T21:05:03Z`
 | official_reference_gap | 6,797 |
 | venue_missing_official_source | 3,287 |
 | expected_missing_primary_isin | 917 |
-| missing_stock_sector | 450 |
+| missing_stock_sector | 449 |
 | low_company_name_overlap | 104 |
 | missing_etf_category | 79 |
 | official_isin_mismatch | 32 |
@@ -45,7 +45,7 @@ Generated at: `2026-12-30T21:05:03Z`
 | ASX | 2,164 | 2 | 156 | 7 | 0 |
 | Euronext | 1,764 | 0 | 150 | 3 | 0 |
 | TSX | 2,440 | 0 | 139 | 2 | 0 |
-| HKEX | 3,089 | 68 | 138 | 2 | 0 |
+| HKEX | 3,090 | 68 | 137 | 2 | 0 |
 | TSXV | 1,284 | 0 | 134 | 4 | 0 |
 | NYSE | 1,917 | 0 | 101 | 0 | 0 |
 | TASE | 709 | 0 | 92 | 0 | 0 |
