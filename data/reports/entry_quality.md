@@ -7,8 +7,8 @@ Generated at: `2026-12-31T19:07:43Z`
 | Status | Rows |
 |---|---:|
 | notice | 115 |
-| pass | 92,011 |
-| source_gap | 11,266 |
+| pass | 92,012 |
+| source_gap | 11,265 |
 | warn | 93 |
 
 ## Issue Counts
@@ -18,7 +18,7 @@ Generated at: `2026-12-31T19:07:43Z`
 | official_reference_gap | 6,813 |
 | venue_missing_official_source | 3,287 |
 | expected_missing_primary_isin | 914 |
-| missing_stock_sector | 446 |
+| missing_stock_sector | 445 |
 | low_company_name_overlap | 120 |
 | missing_etf_category | 80 |
 | official_isin_mismatch | 34 |
