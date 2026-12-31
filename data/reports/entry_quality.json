@@ -14,8 +14,8 @@
   },
   "summary": {
     "status_counts": {
-      "notice": 113,
-      "pass": 92021,
+      "notice": 114,
+      "pass": 92020,
       "source_gap": 11247,
       "warn": 93
     },
@@ -27,7 +27,7 @@
     },
     "severity_counts": {
       "high": 62,
-      "low": 117,
+      "low": 119,
       "medium": 33,
       "source_gap": 11520
     },
@@ -36,7 +36,7 @@
       "venue_missing_official_source": 3287,
       "expected_missing_primary_isin": 914,
       "missing_stock_sector": 443,
-      "low_company_name_overlap": 117,
+      "low_company_name_overlap": 119,
       "missing_etf_category": 79,
       "official_isin_mismatch": 34,
       "official_name_mismatch": 33,
@@ -147,10 +147,10 @@
       },
       {
         "exchange": "HKEX",
-        "pass": 3093,
+        "pass": 3092,
         "source_gap": 134,
         "warn": 2,
-        "notice": 68
+        "notice": 69
       },
       {
         "exchange": "NYSE",
@@ -1422,6 +1422,31 @@
           "field": "exchange",
           "value": "HKEX",
           "message": "Venue has official source coverage, but this row lacks an active official reference match."
+        }
+      ]
+    },
+    {
+      "listing_key": "HKEX::02513",
+      "ticker": "02513",
+      "exchange": "HKEX",
+      "asset_type": "Stock",
+      "quality_status": "notice",
+      "quality_score": 70,
+      "recommended_action": "review_when_tuning_aliases",
+      "issues": [
+        {
+          "issue_type": "low_company_name_overlap",
+          "severity": "low",
+          "field": "aliases",
+          "value": "knowledge atlas",
+          "message": "Alias has weak lexical overlap with the company or fund name."
+        },
+        {
+          "issue_type": "low_company_name_overlap",
+          "severity": "low",
+          "field": "aliases",
+          "value": "knowledge atlas technology joint stock",
+          "message": "Alias has weak lexical overlap with the company or fund name."
         }
       ]
     },
@@ -18529,24 +18554,6 @@
           "field": "exchange",
           "value": "OSL",
           "message": "Venue has official source coverage, but this row lacks an active official reference match."
-        }
-      ]
-    },
-    {
-      "listing_key": "XSTU::5PL",
-      "ticker": "5PL",
-      "exchange": "XSTU",
-      "asset_type": "Stock",
-      "quality_status": "source_gap",
-      "quality_score": 90,
-      "recommended_action": "find_source_or_keep_scoped_gap",
-      "issues": [
-        {
-          "issue_type": "venue_missing_official_source",
-          "severity": "source_gap",
-          "field": "exchange",
-          "value": "XSTU",
-          "message": "Venue has no official source coverage in the current masterfile layer."
         }
       ]
     }
