@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-31T06:59:13Z",
+    "generated_at": "2026-12-31T07:53:10Z",
     "rows": 103474,
     "csv_out": "data/reports/entry_quality.csv",
     "source_files": {
@@ -15,9 +15,9 @@
   "summary": {
     "status_counts": {
       "notice": 107,
-      "pass": 92025,
+      "pass": 92023,
       "source_gap": 11254,
-      "warn": 88
+      "warn": 90
     },
     "evidence_level_counts": {
       "identifier_enriched": 4550,
@@ -26,9 +26,9 @@
       "valid_isin": 5286
     },
     "severity_counts": {
-      "high": 58,
-      "low": 109,
-      "medium": 32,
+      "high": 59,
+      "low": 111,
+      "medium": 33,
       "source_gap": 11527
     },
     "issue_counts": {
@@ -36,10 +36,10 @@
       "venue_missing_official_source": 3287,
       "expected_missing_primary_isin": 916,
       "missing_stock_sector": 448,
-      "low_company_name_overlap": 109,
+      "low_company_name_overlap": 111,
       "missing_etf_category": 79,
-      "official_isin_mismatch": 33,
-      "official_name_mismatch": 32,
+      "official_isin_mismatch": 34,
+      "official_name_mismatch": 33,
       "country_isin_mismatch": 25
     },
     "top_flagged_exchanges": [
@@ -115,8 +115,8 @@
       },
       {
         "exchange": "LSE",
-        "pass": 7965,
-        "warn": 16,
+        "pass": 7964,
+        "warn": 17,
         "source_gap": 149,
         "notice": 5
       },
