@@ -44,7 +44,7 @@
       "etf_missing_count": 81,
       "exchange": "NASDAQ",
       "field": "missing_isin_primary",
-      "missing_count": 107,
+      "missing_count": 106,
       "notes": "Residual US gaps are mostly ETF tails; keep in small batches.",
       "official_source_count": 3,
       "priority_bucket": "top_impact",
@@ -53,7 +53,7 @@
       "reference_scopes": "corporate_action_daily_list|exchange_directory",
       "review_needed": true,
       "script": "scripts/backfill_eodhd_metadata.py; scripts/backfill_yahoo_missing_isins.py",
-      "stock_missing_count": 26,
+      "stock_missing_count": 25,
       "target_field": "isin",
       "venue_status": "official_full"
     },
@@ -538,7 +538,7 @@
       "etf_missing_count": 0,
       "exchange": "HKEX",
       "field": "missing_sector_stock",
-      "missing_count": 55,
+      "missing_count": 58,
       "notes": "Source research needed before applying.",
       "official_source_count": 1,
       "priority_bucket": "ranked_by_missing_count",
@@ -547,7 +547,7 @@
       "reference_scopes": "exchange_directory",
       "review_needed": true,
       "script": "scripts/fetch_exchange_masterfiles.py; scripts/backfill_financedatabase_metadata.py",
-      "stock_missing_count": 55,
+      "stock_missing_count": 58,
       "target_field": "stock_sector",
       "venue_status": "official_full"
     },
@@ -557,7 +557,7 @@
       "etf_missing_count": 0,
       "exchange": "NSE_IN",
       "field": "missing_sector_stock",
-      "missing_count": 36,
+      "missing_count": 38,
       "notes": "Source research needed before applying.",
       "official_source_count": 1,
       "priority_bucket": "ranked_by_missing_count",
@@ -566,7 +566,7 @@
       "reference_scopes": "exchange_directory",
       "review_needed": true,
       "script": "scripts/fetch_exchange_masterfiles.py; scripts/backfill_financedatabase_metadata.py",
-      "stock_missing_count": 36,
+      "stock_missing_count": 38,
       "target_field": "stock_sector",
       "venue_status": "official_full"
     },
@@ -1244,10 +1244,10 @@
     },
     "field_totals": {
       "missing_etf_category": 73,
-      "missing_isin_primary": 916,
-      "missing_sector_stock": 476
+      "missing_isin_primary": 915,
+      "missing_sector_stock": 481
     },
-    "generated_at": "2026-12-31T14:57:10Z",
+    "generated_at": "2026-12-31T16:36:40Z",
     "legacy_primary_ticker_collision_rows": 5513,
     "model_notes": {
       "listing_key_first": "The core security model is now listing_key-first. Global ticker uniqueness only remains as a compatibility constraint in tickers.csv.",
@@ -1334,13 +1334,13 @@
         "etf_missing_count": 81,
         "exchange": "NASDAQ",
         "field": "missing_isin_primary",
-        "missing_count": 107,
+        "missing_count": 106,
         "official_source_count": 3,
         "recommended_source": "Official US exchange directories where available; EODHD or strict Yahoo for reviewed ETF residuals.",
         "review_needed": true,
         "safe_action": "candidate_for_official_followup",
         "script": "scripts/backfill_eodhd_metadata.py; scripts/backfill_yahoo_missing_isins.py",
-        "stock_missing_count": 26,
+        "stock_missing_count": 25,
         "target_field": "isin",
         "venue_status": "official_full",
         "why_next": "top_impact review-gated workflow"
@@ -1412,13 +1412,13 @@
         "etf_missing_count": 0,
         "exchange": "HKEX",
         "field": "missing_sector_stock",
-        "missing_count": 55,
+        "missing_count": 58,
         "official_source_count": 1,
         "recommended_source": "Official industry classification or reviewed FinanceDatabase sector fallback.",
         "review_needed": true,
         "safe_action": "candidate_for_official_followup",
         "script": "scripts/fetch_exchange_masterfiles.py; scripts/backfill_financedatabase_metadata.py",
-        "stock_missing_count": 55,
+        "stock_missing_count": 58,
         "target_field": "stock_sector",
         "venue_status": "official_full",
         "why_next": "highest remaining missing-count workflow"
@@ -1500,6 +1500,23 @@
       },
       {
         "action_rank": 11,
+        "confidence_policy": "Accept only canonical stock sectors after source-specific normalization and issuer/name gates.",
+        "etf_missing_count": 0,
+        "exchange": "NSE_IN",
+        "field": "missing_sector_stock",
+        "missing_count": 38,
+        "official_source_count": 1,
+        "recommended_source": "Official industry classification or reviewed FinanceDatabase sector fallback.",
+        "review_needed": true,
+        "safe_action": "candidate_for_official_followup",
+        "script": "scripts/fetch_exchange_masterfiles.py; scripts/backfill_financedatabase_metadata.py",
+        "stock_missing_count": 38,
+        "target_field": "stock_sector",
+        "venue_status": "official_full",
+        "why_next": "highest remaining missing-count workflow"
+      },
+      {
+        "action_rank": 12,
         "confidence_policy": "ETF categories must be stored as etf_category after deterministic taxonomy mapping.",
         "etf_missing_count": 36,
         "exchange": "XETRA",
@@ -1514,26 +1531,9 @@
         "target_field": "etf_category",
         "venue_status": "official_full",
         "why_next": "highest remaining missing-count workflow"
-      },
-      {
-        "action_rank": 12,
-        "confidence_policy": "Accept only canonical stock sectors after source-specific normalization and issuer/name gates.",
-        "etf_missing_count": 0,
-        "exchange": "NSE_IN",
-        "field": "missing_sector_stock",
-        "missing_count": 36,
-        "official_source_count": 1,
-        "recommended_source": "Official industry classification or reviewed FinanceDatabase sector fallback.",
-        "review_needed": true,
-        "safe_action": "candidate_for_official_followup",
-        "script": "scripts/fetch_exchange_masterfiles.py; scripts/backfill_financedatabase_metadata.py",
-        "stock_missing_count": 36,
-        "target_field": "stock_sector",
-        "venue_status": "official_full",
-        "why_next": "highest remaining missing-count workflow"
       }
     ],
-    "official_masterfile_collisions": 9455,
+    "official_masterfile_collisions": 9452,
     "rows": 65
   }
 }

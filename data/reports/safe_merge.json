@@ -6,46 +6,33 @@
     "large_evidenced_removal_override": false
   },
   "summary": {
-    "before_rows": 103474,
-    "after_rows": 103478,
+    "before_rows": 103478,
+    "after_rows": 103485,
     "overall_shrink_pct": 0.0,
-    "removed_rows": 1,
-    "evidenced_removed_rows": 1,
+    "removed_rows": 0,
+    "evidenced_removed_rows": 0,
     "unevidenced_removed_rows": 0,
-    "critical_field_changes": 0,
+    "critical_field_changes": 1,
     "unevidenced_critical_field_changes": 0,
     "before_duplicate_listing_keys": 0,
     "after_duplicate_listing_keys": 0,
     "generated_official_change_evidence_rows": 0,
-    "generated_reviewed_transition_evidence_rows": 1
+    "generated_reviewed_transition_evidence_rows": 0
   },
   "failures": [],
   "unevidenced_removed_listing_keys": [],
-  "evidenced_removed_listing_keys": [
-    "NYSE MKT::LGCY"
-  ],
+  "evidenced_removed_listing_keys": [],
   "unevidenced_critical_field_changes": [],
-  "critical_field_changes": [],
-  "generated_official_change_evidence": [],
-  "generated_reviewed_transition_evidence": [
+  "critical_field_changes": [
     {
-      "listing_key": "NYSE MKT::LGCY",
-      "ticker": "LGCY",
-      "exchange": "NYSE MKT",
-      "event_type": "venue_changed",
-      "field_name": "exchange",
-      "old_value": "NYSE MKT",
-      "new_value": "NASDAQ",
-      "before_row_sha256": "49fd5dabf8844f541b96900b998580d8313200fcfd2db9896c572fe572187add",
-      "effective_at": "",
-      "observed_at": "2026-12-31T14:54:14Z",
-      "source_key": "nasdaq_listed",
-      "source_url": "https://www.nasdaqtrader.com/dynamic/symdir/nasdaqlisted.txt",
-      "source_report": "data/review_overrides/listing_transitions.csv",
-      "observation_id": "7db1c527dd4de153609e9a4a",
-      "evidence_status": "reviewed"
+      "listing_key": "HKEX::01150",
+      "field_name": "isin",
+      "old_value": "KYG611701171",
+      "new_value": "KYG611701411"
     }
   ],
+  "generated_official_change_evidence": [],
+  "generated_reviewed_transition_evidence": [],
   "venue_findings": [
     {
       "exchange": "ADX",
@@ -94,7 +81,7 @@
     },
     {
       "exchange": "BATS",
-      "before_rows": 1710,
+      "before_rows": 1711,
       "after_rows": 1711,
       "shrink_pct": 0.0,
       "removed_rows": 0,
@@ -320,7 +307,7 @@
     {
       "exchange": "HKEX",
       "before_rows": 3297,
-      "after_rows": 3297,
+      "after_rows": 3300,
       "shrink_pct": 0.0,
       "removed_rows": 0,
       "unevidenced_removed_rows": 0,
@@ -445,7 +432,7 @@
     },
     {
       "exchange": "NASDAQ",
-      "before_rows": 4841,
+      "before_rows": 4842,
       "after_rows": 4842,
       "shrink_pct": 0.0,
       "removed_rows": 0,
@@ -482,7 +469,7 @@
     {
       "exchange": "NSE_IN",
       "before_rows": 3606,
-      "after_rows": 3606,
+      "after_rows": 3610,
       "shrink_pct": 0.0,
       "removed_rows": 0,
       "unevidenced_removed_rows": 0,
@@ -508,7 +495,7 @@
     },
     {
       "exchange": "NYSE ARCA",
-      "before_rows": 2816,
+      "before_rows": 2819,
       "after_rows": 2819,
       "shrink_pct": 0.0,
       "removed_rows": 0,
@@ -517,10 +504,10 @@
     },
     {
       "exchange": "NYSE MKT",
-      "before_rows": 229,
+      "before_rows": 228,
       "after_rows": 228,
-      "shrink_pct": 0.436681,
-      "removed_rows": 1,
+      "shrink_pct": 0.0,
+      "removed_rows": 0,
       "unevidenced_removed_rows": 0,
       "status": "pass"
     },
