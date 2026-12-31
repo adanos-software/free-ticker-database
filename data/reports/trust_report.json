@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-31T06:52:28Z",
+    "generated_at": "2026-12-31T14:55:10Z",
     "source_files": {
       "listings_csv": "data/listings.csv",
       "instrument_scopes_csv": "data/instrument_scopes.csv",
@@ -49,14 +49,14 @@
     },
     "taxonomy": {
       "n": 65716,
-      "filled": 65189,
-      "missing": 527,
+      "filled": 65191,
+      "missing": 525,
       "pct": 99.2,
       "fills_needed_for_99": 0,
       "pass": true
     },
     "missing_isin_by_exchange": {
-      "BATS": 335,
+      "BATS": 336,
       "NYSE ARCA": 147,
       "NASDAQ": 107,
       "ASX": 98,
@@ -67,11 +67,11 @@
       "NYSE": 11,
       "B3": 10,
       "SET": 10,
-      "SZSE": 10
+      "SZSE": 9
     },
     "missing_sector_by_exchange": {
-      "FSX": 170,
-      "HKEX": 57,
+      "FSX": 169,
+      "HKEX": 55,
       "NSE_IN": 36,
       "NASDAQ": 27,
       "CSE_LK": 20,
@@ -87,34 +87,34 @@
       "XETRA": 36,
       "NYSE ARCA": 20,
       "NASDAQ": 15,
-      "BATS": 4,
+      "BATS": 5,
       "TSX": 2,
       "AMS": 1,
       "Euronext": 1
     }
   },
   "identity": {
-    "official_isin_mismatch": 26,
-    "official_name_mismatch": 20,
+    "official_isin_mismatch": 27,
+    "official_name_mismatch": 21,
     "open_collision_groups": 23,
-    "quarantine_unresolved": 1332,
+    "quarantine_unresolved": 1331,
     "quarantine_proposed_clear": 289,
     "quarantine_kept": 529
   },
   "entry_quality_status": {
-    "pass": 61795,
-    "source_gap": 3827,
-    "notice": 43,
-    "warn": 51
+    "pass": 61790,
+    "source_gap": 3824,
+    "notice": 48,
+    "warn": 54
   },
   "checks": [
     {
       "name": "core_identity_known_bugs_zero",
       "status": "fail",
       "details": {
-        "official_isin_mismatch": 26,
+        "official_isin_mismatch": 27,
         "official_isin_mismatch_unexpected": 0,
-        "official_isin_mismatch_reviewed_holds": 26,
+        "official_isin_mismatch_reviewed_holds": 27,
         "open_collision_groups": 23,
         "sample_mismatch": [],
         "sample_collision_isins": [
@@ -148,8 +148,8 @@
       "status": "pass",
       "details": {
         "n": 65716,
-        "filled": 65189,
-        "missing": 527,
+        "filled": 65191,
+        "missing": 525,
         "pct": 99.2,
         "fills_needed_for_99": 0,
         "pass": true
@@ -171,7 +171,7 @@
       "name": "core_official_name_hard_mismatches_zero",
       "status": "fail",
       "details": {
-        "official_name_mismatch": 20,
+        "official_name_mismatch": 21,
         "sample": [
           "TSXV::AXO",
           "ASX::C1X",
