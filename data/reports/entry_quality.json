@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-31T06:59:13Z",
+    "generated_at": "2026-12-31T11:39:30Z",
     "rows": 103474,
     "csv_out": "data/reports/entry_quality.csv",
     "source_files": {
@@ -14,10 +14,10 @@
   },
   "summary": {
     "status_counts": {
-      "notice": 109,
-      "pass": 92025,
-      "source_gap": 11250,
-      "warn": 90
+      "notice": 113,
+      "pass": 92019,
+      "source_gap": 11249,
+      "warn": 93
     },
     "evidence_level_counts": {
       "identifier_enriched": 4550,
@@ -26,8 +26,8 @@
       "valid_isin": 5286
     },
     "severity_counts": {
-      "high": 59,
-      "low": 113,
+      "high": 62,
+      "low": 117,
       "medium": 33,
       "source_gap": 11523
     },
@@ -36,32 +36,32 @@
       "venue_missing_official_source": 3287,
       "expected_missing_primary_isin": 915,
       "missing_stock_sector": 445,
-      "low_company_name_overlap": 113,
+      "low_company_name_overlap": 117,
       "missing_etf_category": 79,
       "official_isin_mismatch": 34,
       "official_name_mismatch": 33,
-      "country_isin_mismatch": 25
+      "country_isin_mismatch": 28
     },
     "top_flagged_exchanges": [
       {
         "exchange": "OTC",
-        "pass": 8486,
+        "pass": 8485,
         "source_gap": 3243,
-        "warn": 19,
+        "warn": 20,
         "notice": 3
       },
       {
         "exchange": "XSTU",
-        "source_gap": 2767,
+        "source_gap": 2766,
         "warn": 2,
-        "notice": 4
+        "notice": 5
       },
       {
         "exchange": "FSX",
         "source_gap": 547,
-        "pass": 7587,
-        "warn": 3,
-        "notice": 6
+        "pass": 7585,
+        "warn": 4,
+        "notice": 7
       },
       {
         "exchange": "BATS",
@@ -115,10 +115,10 @@
       },
       {
         "exchange": "LSE",
-        "pass": 7964,
-        "warn": 17,
+        "pass": 7962,
+        "warn": 18,
         "source_gap": 149,
-        "notice": 5
+        "notice": 6
       },
       {
         "exchange": "ASX",
@@ -12832,6 +12832,24 @@
       ]
     },
     {
+      "listing_key": "SZSE::300051",
+      "ticker": "300051",
+      "exchange": "SZSE",
+      "asset_type": "Stock",
+      "quality_status": "notice",
+      "quality_score": 85,
+      "recommended_action": "review_when_tuning_aliases",
+      "issues": [
+        {
+          "issue_type": "low_company_name_overlap",
+          "severity": "low",
+          "field": "aliases",
+          "value": "xiamen 35com tech",
+          "message": "Alias has weak lexical overlap with the company or fund name."
+        }
+      ]
+    },
+    {
       "listing_key": "SZSE::300071",
       "ticker": "300071",
       "exchange": "SZSE",
@@ -18517,24 +18535,6 @@
     {
       "listing_key": "XSTU::5PL",
       "ticker": "5PL",
-      "exchange": "XSTU",
-      "asset_type": "Stock",
-      "quality_status": "source_gap",
-      "quality_score": 90,
-      "recommended_action": "find_source_or_keep_scoped_gap",
-      "issues": [
-        {
-          "issue_type": "venue_missing_official_source",
-          "severity": "source_gap",
-          "field": "exchange",
-          "value": "XSTU",
-          "message": "Venue has no official source coverage in the current masterfile layer."
-        }
-      ]
-    },
-    {
-      "listing_key": "XSTU::5Q8",
-      "ticker": "5Q8",
       "exchange": "XSTU",
       "asset_type": "Stock",
       "quality_status": "source_gap",
