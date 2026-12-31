@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-30T21:05:03Z",
+    "generated_at": "2026-12-31T01:24:36Z",
     "rows": 103474,
     "csv_out": "data/reports/entry_quality.csv",
     "source_files": {
@@ -14,10 +14,10 @@
   },
   "summary": {
     "status_counts": {
-      "notice": 103,
-      "pass": 92030,
-      "source_gap": 11257,
-      "warn": 84
+      "notice": 104,
+      "pass": 92028,
+      "source_gap": 11256,
+      "warn": 86
     },
     "evidence_level_counts": {
       "identifier_enriched": 4550,
@@ -26,29 +26,29 @@
       "valid_isin": 5286
     },
     "severity_counts": {
-      "high": 56,
-      "low": 104,
-      "medium": 30,
-      "source_gap": 11529
+      "high": 57,
+      "low": 106,
+      "medium": 31,
+      "source_gap": 11528
     },
     "issue_counts": {
       "official_reference_gap": 6797,
       "venue_missing_official_source": 3287,
-      "expected_missing_primary_isin": 917,
+      "expected_missing_primary_isin": 916,
       "missing_stock_sector": 449,
-      "low_company_name_overlap": 104,
+      "low_company_name_overlap": 106,
       "missing_etf_category": 79,
       "official_isin_mismatch": 32,
-      "official_name_mismatch": 30,
-      "country_isin_mismatch": 24
+      "official_name_mismatch": 31,
+      "country_isin_mismatch": 25
     },
     "top_flagged_exchanges": [
       {
         "exchange": "OTC",
-        "pass": 8488,
+        "pass": 8486,
         "source_gap": 3243,
-        "warn": 18,
-        "notice": 2
+        "warn": 19,
+        "notice": 3
       },
       {
         "exchange": "XSTU",
@@ -70,8 +70,8 @@
       },
       {
         "exchange": "NASDAQ",
-        "source_gap": 309,
-        "pass": 4524,
+        "source_gap": 308,
+        "pass": 4525,
         "notice": 6,
         "warn": 2
       },
@@ -114,18 +114,18 @@
         "notice": 2
       },
       {
+        "exchange": "ASX",
+        "pass": 2163,
+        "warn": 8,
+        "source_gap": 156,
+        "notice": 2
+      },
+      {
         "exchange": "LSE",
         "pass": 7968,
         "warn": 14,
         "source_gap": 149,
         "notice": 4
-      },
-      {
-        "exchange": "ASX",
-        "pass": 2164,
-        "warn": 7,
-        "source_gap": 156,
-        "notice": 2
       },
       {
         "exchange": "Euronext",
