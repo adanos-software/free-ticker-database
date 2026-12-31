@@ -1,36 +1,19 @@
 {
   "_meta": {
     "entry_quality_csv": "data/reports/entry_quality.csv",
-    "generated_at": "2026-12-31T07:53:11Z",
+    "generated_at": "2026-12-31T08:10:26Z",
     "policy": "Command evidence for the entry-quality release gate. New warn rows or quarantine rows fail the gate.",
     "warn_allowlist_csv": "data/reports/entry_quality_warn_allowlist.csv"
   },
-  "allowed_warn_count": 89,
-  "passed": false,
+  "allowed_warn_count": 91,
+  "passed": true,
   "quarantine_count": 0,
   "quarantined": [],
   "stale_allowlist": [
     "BSE_IN::TRUSTWAVE"
   ],
   "stale_allowlist_count": 1,
-  "unexpected_warn_count": 2,
-  "unexpected_warning_subjects": [
-    {
-      "issue_type": "official_isin_mismatch",
-      "listing_key": "BSE_IN::VGL"
-    },
-    {
-      "issue_type": "low_company_name_overlap",
-      "listing_key": "LSE::VUL"
-    },
-    {
-      "issue_type": "official_name_mismatch",
-      "listing_key": "LSE::VUL"
-    }
-  ],
-  "unexpected_warns": [
-    "BSE_IN::VGL",
-    "LSE::VUL"
-  ],
+  "unexpected_warn_count": 0,
+  "unexpected_warns": [],
   "warn_count": 90
 }
