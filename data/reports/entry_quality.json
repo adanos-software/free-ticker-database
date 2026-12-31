@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-31T06:59:13Z",
+    "generated_at": "2026-12-31T08:35:57Z",
     "rows": 103474,
     "csv_out": "data/reports/entry_quality.csv",
     "source_files": {
@@ -15,8 +15,8 @@
   "summary": {
     "status_counts": {
       "notice": 107,
-      "pass": 92023,
-      "source_gap": 11254,
+      "pass": 92025,
+      "source_gap": 11252,
       "warn": 90
     },
     "evidence_level_counts": {
@@ -29,13 +29,13 @@
       "high": 59,
       "low": 111,
       "medium": 33,
-      "source_gap": 11527
+      "source_gap": 11525
     },
     "issue_counts": {
       "official_reference_gap": 6797,
       "venue_missing_official_source": 3287,
-      "expected_missing_primary_isin": 916,
-      "missing_stock_sector": 448,
+      "expected_missing_primary_isin": 915,
+      "missing_stock_sector": 447,
       "low_company_name_overlap": 111,
       "missing_etf_category": 79,
       "official_isin_mismatch": 34,
@@ -58,8 +58,8 @@
       },
       {
         "exchange": "FSX",
-        "source_gap": 548,
-        "pass": 7586,
+        "source_gap": 547,
+        "pass": 7587,
         "warn": 3,
         "notice": 6
       },
@@ -12958,24 +12958,6 @@
       ]
     },
     {
-      "listing_key": "SZSE::301589",
-      "ticker": "301589",
-      "exchange": "SZSE",
-      "asset_type": "Stock",
-      "quality_status": "source_gap",
-      "quality_score": 90,
-      "recommended_action": "find_source_or_keep_scoped_gap",
-      "issues": [
-        {
-          "issue_type": "expected_missing_primary_isin",
-          "severity": "source_gap",
-          "field": "isin",
-          "value": "",
-          "message": "Core primary listing is explicitly scoped as missing ISIN."
-        }
-      ]
-    },
-    {
       "listing_key": "XSTU::307",
       "ticker": "307",
       "exchange": "XSTU",
@@ -18547,6 +18529,24 @@
           "field": "exchange",
           "value": "OSL",
           "message": "Venue has official source coverage, but this row lacks an active official reference match."
+        }
+      ]
+    },
+    {
+      "listing_key": "XSTU::5PL",
+      "ticker": "5PL",
+      "exchange": "XSTU",
+      "asset_type": "Stock",
+      "quality_status": "source_gap",
+      "quality_score": 90,
+      "recommended_action": "find_source_or_keep_scoped_gap",
+      "issues": [
+        {
+          "issue_type": "venue_missing_official_source",
+          "severity": "source_gap",
+          "field": "exchange",
+          "value": "XSTU",
+          "message": "Venue has no official source coverage in the current masterfile layer."
         }
       ]
     }
