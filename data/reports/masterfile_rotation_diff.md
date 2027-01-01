@@ -1,38 +1,40 @@
 # Masterfile Rotation Diff
 
-- Generated at: `2026-12-31T14:19:55Z`
-- New rows: `32`
-- Vanished rows: `38`
-- Changed rows: `9`
+- Generated at: `2027-01-01T14:53:01Z`
+- New rows: `53`
+- Vanished rows: `29`
+- Changed rows: `12`
 - Vanished policy: `feed_delisting_classifier_not_direct_deletion`
 
 ## Changed By Type
 
 | Type | Rows |
 |---|---:|
-| isin_change | 1 |
+| field_change | 3 |
+| isin_change | 2 |
 | name_change | 9 |
 
 ## New By Source
 
 | Source | Rows |
 |---|---:|
-| bme_security_prices_directory | 4 |
-| deutsche_boerse_frankfurt_all_tradable_equities | 6 |
-| euronext_equities | 4 |
-| hkex_securities_list | 3 |
-| nasdaq_other_listed | 4 |
-| nse_india_securities_available | 5 |
-| sec_company_tickers_exchange | 6 |
+| bme_listed_companies | 1 |
+| sgx_securities_prices | 1 |
+| tase_securities_marketdata | 4 |
+| tmx_etf_screener | 17 |
+| tmx_interlisted_companies | 8 |
+| tpex_emerging_basic_info | 8 |
+| tpex_etf_filter | 1 |
+| tpex_mainboard_basic_info | 6 |
+| twse_etf_list | 7 |
 
 ## Vanished By Source
 
 | Source | Rows |
 |---|---:|
-| bme_security_prices_directory | 4 |
-| deutsche_boerse_frankfurt_all_tradable_equities | 14 |
-| deutsche_boerse_xetra_all_tradable_equities | 8 |
-| euronext_equities | 4 |
-| nasdaq_other_listed | 5 |
-| nse_india_securities_available | 1 |
-| sec_company_tickers_exchange | 2 |
+| sgx_securities_prices | 1 |
+| tase_securities_marketdata | 4 |
+| tmx_etf_screener | 3 |
+| tmx_interlisted_companies | 7 |
+| tpex_emerging_basic_info | 13 |
+| tpex_etf_filter | 1 |

@@ -1,6 +1,6 @@
 # ISIN Identity Collision Review Queue
 
-Generated: `2026-12-31T16:34:50Z`
+Generated: `2027-01-01T15:38:26Z`
 
 Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by distinct issuer names (a provable anomaly) and applies no ISIN, country, or name change without official listing-keyed evidence.
 
@@ -8,38 +8,38 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 
 | Metric | Value |
 | --- | ---: |
-| Collision groups | 96 |
-| Listings involved | 283 |
-| Ticker-collision groups | 25 |
-| Open groups | 23 |
-| Closed same-issuer reviewed | 73 |
+| Collision groups | 91 |
+| Listings involved | 267 |
+| Ticker-collision groups | 23 |
+| Open groups | 22 |
+| Closed same-issuer reviewed | 69 |
 | Direct identifier apply allowed rows | 0 |
 
 ## Decision Candidates
 
 | Decision candidate | Groups |
 | --- | ---: |
-| isin_shared_by_distinct_issuers | 71 |
-| ticker_collision_isin_misassignment_suspected | 25 |
+| isin_shared_by_distinct_issuers | 68 |
+| ticker_collision_isin_misassignment_suspected | 23 |
 
 ## Next Review Batches
 
 | Decision candidate | Registered country | Groups |
 | --- | --- | ---: |
-| isin_shared_by_distinct_issuers | United States | 19 |
-| ticker_collision_isin_misassignment_suspected | United States | 9 |
+| isin_shared_by_distinct_issuers | United States | 17 |
 | isin_shared_by_distinct_issuers | Singapore | 8 |
+| ticker_collision_isin_misassignment_suspected | United States | 8 |
 | isin_shared_by_distinct_issuers | Cayman Islands | 5 |
-| ticker_collision_isin_misassignment_suspected | Germany | 5 |
 | isin_shared_by_distinct_issuers | Switzerland | 4 |
+| ticker_collision_isin_misassignment_suspected | Germany | 4 |
 | isin_shared_by_distinct_issuers | Canada | 3 |
 | isin_shared_by_distinct_issuers | China | 3 |
-| isin_shared_by_distinct_issuers | France | 3 |
 | isin_shared_by_distinct_issuers | Germany | 3 |
 | isin_shared_by_distinct_issuers | India | 3 |
 | ticker_collision_isin_misassignment_suspected | Ireland | 3 |
 | isin_shared_by_distinct_issuers | Australia | 2 |
 | isin_shared_by_distinct_issuers | Bermuda | 2 |
+| isin_shared_by_distinct_issuers | France | 2 |
 | isin_shared_by_distinct_issuers | Ireland | 2 |
 | isin_shared_by_distinct_issuers | Italy | 2 |
 | isin_shared_by_distinct_issuers | Japan | 2 |
@@ -70,7 +70,6 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 | AN8068571086 | unknown | 4 | - | SLB Limited Common Shares \| Schlumberger Limited |
 | SG1T75931496 | Singapore | 4 | - | Singapore Telecommunications Limited \| Singtel 10 |
 | CA00809Q1054 | Canada | 3 | - | Aetherion Technologies Inc. \| Westport Fuel Systems Inc. |
-| FR001400NLM4 | France | 3 | - | EMEIS SA \| Orpea SA |
 | GRS298343005 | Greece | 3 | - | HELLENiQ ENERGY Holdings S.A. \| Hellenic Petroleum S.A |
 | INE288A01013 | India | 3 | - | Bajaj Nivesh Limited \| Maharashtra Scooters Limited |
 | INE398B01018 | India | 3 | - | MRO-TEK Networks Limited \| UMIYA BUILDCON LIMITED |
