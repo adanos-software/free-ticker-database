@@ -29,6 +29,7 @@ from scripts.rebuild_dataset import (
     REVIEW_METADATA_UPDATES_CSV,
     VALID_ETF_SECTORS,
     VALID_STOCK_SECTORS,
+    alias_identity_isin,
     alias_matches_company,
     build_unique_foreign_issuer_country_lookup,
     country_from_isin,
@@ -161,7 +162,7 @@ def build_same_isin_listing_lookup(
 def alias_entity_key(row: dict[str, str]) -> str:
     isin = row.get("isin", "")
     if isin and is_valid_isin(isin):
-        return f"isin:{isin}"
+        return f"isin:{alias_identity_isin(isin)}"
 
     name_tokens = "-".join(sorted(normalize_tokens(row.get("name", ""))))
     if name_tokens:
