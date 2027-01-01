@@ -1,11 +1,11 @@
 {
   "summary": {
-    "generated_at": "2027-01-01T15:40:23Z",
-    "rows": 8254,
+    "generated_at": "2027-01-01T17:25:35Z",
+    "rows": 8252,
     "field_totals": {
       "missing_etf_category": 73,
-      "missing_isin_primary": 911,
-      "missing_sector_stock": 467,
+      "missing_isin_primary": 910,
+      "missing_sector_stock": 466,
       "official_reference_gap": 6803
     },
     "class_totals": {
@@ -21,10 +21,10 @@
       "fundlike_stock_sector_gap": 29,
       "inactive_or_legacy_identifier_gap": 17,
       "official_current_directory_absent_identifier_gap": 2,
-      "official_identifier_not_exposed_source_gap": 88,
+      "official_identifier_not_exposed_source_gap": 87,
       "official_identifier_reference_unmatched_gap": 13,
       "official_identifier_source_gap": 1,
-      "official_industry_taxonomy_unavailable_gap": 333,
+      "official_industry_taxonomy_unavailable_gap": 332,
       "official_product_reference_unmatched_category_gap": 1,
       "official_product_taxonomy_unavailable_gap": 57,
       "official_reference_symbol_collision_gap": 1350,
@@ -44,13 +44,13 @@
       "missing_isin_primary:fund_or_trust_identifier_gap": 650,
       "missing_isin_primary:inactive_or_legacy_identifier_gap": 17,
       "missing_isin_primary:official_current_directory_absent_identifier_gap": 2,
-      "missing_isin_primary:official_identifier_not_exposed_source_gap": 88,
+      "missing_isin_primary:official_identifier_not_exposed_source_gap": 87,
       "missing_isin_primary:official_identifier_reference_unmatched_gap": 13,
       "missing_isin_primary:official_identifier_source_gap": 1,
       "missing_sector_stock:adr_cdr_or_depositary_sector_gap": 5,
       "missing_sector_stock:exchange_industry_source_gap": 14,
       "missing_sector_stock:fundlike_stock_sector_gap": 29,
-      "missing_sector_stock:official_industry_taxonomy_unavailable_gap": 333,
+      "missing_sector_stock:official_industry_taxonomy_unavailable_gap": 332,
       "missing_sector_stock:otc_sector_source_gap": 81,
       "missing_sector_stock:shell_or_cpc_sector_gap": 5,
       "official_reference_gap:official_reference_symbol_collision_gap": 1350,
@@ -98,7 +98,7 @@
         },
         {
           "exchange": "NASDAQ",
-          "rows": 102
+          "rows": 101
         },
         {
           "exchange": "ASX",
@@ -155,11 +155,11 @@
           "rows": 16
         },
         {
-          "exchange": "NASDAQ",
-          "rows": 15
+          "exchange": "BVB",
+          "rows": 14
         },
         {
-          "exchange": "BVB",
+          "exchange": "NASDAQ",
           "rows": 14
         },
         {
@@ -11108,23 +11108,6 @@
       "source_gap_context": "listing_key=NASDAQ::MLAC;exchange=NASDAQ;ticker=MLAC;asset_type=Stock;field=missing_isin_primary;target_field=isin",
       "classification_context": "gap_class=official_identifier_reference_unmatched_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=official_identifier_reference_unmatched_gap"
-    },
-    {
-      "field": "missing_isin_primary",
-      "target_field": "isin",
-      "listing_key": "NASDAQ::MTXL",
-      "ticker": "MTXL",
-      "exchange": "NASDAQ",
-      "asset_type": "Stock",
-      "name": "Eos SENOLYTIX, Inc. - Common Stock",
-      "gap_class": "official_identifier_not_exposed_source_gap",
-      "review_needed": "true",
-      "confidence_policy": "An implemented official venue source covers the listing universe but does not expose ISIN for this residual identifier class; require a separate CSD/security registry before filling.",
-      "recommended_next_source": "Separate official CSD/security registry or exchange detail feed with ISIN.",
-      "source_gate": "Exact symbol/name and direct ISIN evidence; do not infer from issuer name or exchange membership.",
-      "source_gap_context": "listing_key=NASDAQ::MTXL;exchange=NASDAQ;ticker=MTXL;asset_type=Stock;field=missing_isin_primary;target_field=isin",
-      "classification_context": "gap_class=official_identifier_not_exposed_source_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=isin;gap_class=official_identifier_not_exposed_source_gap"
     },
     {
       "field": "missing_isin_primary",
@@ -22447,23 +22430,6 @@
       "source_gap_context": "listing_key=NASDAQ::LEDR;exchange=NASDAQ;ticker=LEDR;asset_type=Stock;field=missing_sector_stock;target_field=stock_sector",
       "classification_context": "gap_class=shell_or_cpc_sector_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=stock_sector;gap_class=shell_or_cpc_sector_gap"
-    },
-    {
-      "field": "missing_sector_stock",
-      "target_field": "stock_sector",
-      "listing_key": "NASDAQ::MTXL",
-      "ticker": "MTXL",
-      "exchange": "NASDAQ",
-      "asset_type": "Stock",
-      "name": "Eos SENOLYTIX, Inc. - Common Stock",
-      "gap_class": "official_industry_taxonomy_unavailable_gap",
-      "review_needed": "true",
-      "confidence_policy": "An implemented official venue source already covers the listing, but the residual row has no canonical stock-sector value exposed or safely mappable; keep blank until a stronger official taxonomy source appears.",
-      "recommended_next_source": "Implemented official venue source layer; residual row needs a stronger official taxonomy/detail source.",
-      "source_gate": "Keep stock_sector blank until an official taxonomy source exposes a canonical mappable industry value.",
-      "source_gap_context": "listing_key=NASDAQ::MTXL;exchange=NASDAQ;ticker=MTXL;asset_type=Stock;field=missing_sector_stock;target_field=stock_sector",
-      "classification_context": "gap_class=official_industry_taxonomy_unavailable_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=stock_sector;gap_class=official_industry_taxonomy_unavailable_gap"
     },
     {
       "field": "missing_sector_stock",
