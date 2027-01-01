@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2027-01-01T14:59:24Z",
+    "generated_at": "2027-01-01T15:30:07Z",
     "source_files": {
       "listings_csv": "data/listings.csv",
       "instrument_scopes_csv": "data/instrument_scopes.csv",
@@ -33,10 +33,10 @@
   "completeness": {
     "isin": {
       "n": 65720,
-      "filled": 64808,
-      "missing": 912,
+      "filled": 64809,
+      "missing": 911,
       "pct": 98.61,
-      "fills_needed_for_99": 255,
+      "fills_needed_for_99": 254,
       "pass": false
     },
     "country": {
@@ -49,8 +49,8 @@
     },
     "taxonomy": {
       "n": 65720,
-      "filled": 65205,
-      "missing": 515,
+      "filled": 65206,
+      "missing": 514,
       "pct": 99.22,
       "fills_needed_for_99": 0,
       "pass": true
@@ -58,7 +58,7 @@
     "missing_isin_by_exchange": {
       "BATS": 336,
       "NYSE ARCA": 147,
-      "NASDAQ": 103,
+      "NASDAQ": 102,
       "ASX": 98,
       "TSX": 48,
       "TSXV": 47,
@@ -71,7 +71,7 @@
     },
     "missing_sector_by_exchange": {
       "FSX": 168,
-      "HKEX": 56,
+      "HKEX": 55,
       "NSE_IN": 29,
       "NASDAQ": 24,
       "CSE_LK": 20,
@@ -94,7 +94,7 @@
     }
   },
   "identity": {
-    "official_isin_mismatch": 30,
+    "official_isin_mismatch": 27,
     "official_name_mismatch": 21,
     "open_collision_groups": 22,
     "quarantine_unresolved": 1326,
@@ -102,25 +102,21 @@
     "quarantine_kept": 528
   },
   "entry_quality_status": {
-    "pass": 61804,
-    "source_gap": 3809,
-    "notice": 50,
-    "warn": 57
+    "pass": 61808,
+    "source_gap": 3807,
+    "notice": 51,
+    "warn": 54
   },
   "checks": [
     {
       "name": "core_identity_known_bugs_zero",
       "status": "fail",
       "details": {
-        "official_isin_mismatch": 30,
-        "official_isin_mismatch_unexpected": 3,
+        "official_isin_mismatch": 27,
+        "official_isin_mismatch_unexpected": 0,
         "official_isin_mismatch_reviewed_holds": 27,
         "open_collision_groups": 22,
-        "sample_mismatch": [
-          "TPEX::4565",
-          "BME::EZE",
-          "BME::OHLA"
-        ],
+        "sample_mismatch": [],
         "sample_collision_isins": [
           "GB00BNGDN821",
           "INE234A01025",
@@ -140,10 +136,10 @@
       "status": "fail",
       "details": {
         "n": 65720,
-        "filled": 64808,
-        "missing": 912,
+        "filled": 64809,
+        "missing": 911,
         "pct": 98.61,
-        "fills_needed_for_99": 255,
+        "fills_needed_for_99": 254,
         "pass": false
       }
     },
@@ -152,8 +148,8 @@
       "status": "pass",
       "details": {
         "n": 65720,
-        "filled": 65205,
-        "missing": 515,
+        "filled": 65206,
+        "missing": 514,
         "pct": 99.22,
         "fills_needed_for_99": 0,
         "pass": true

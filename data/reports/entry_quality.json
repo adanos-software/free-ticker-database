@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2027-01-01T15:00:44Z",
+    "generated_at": "2027-01-01T15:31:35Z",
     "rows": 103486,
     "csv_out": "data/reports/entry_quality.csv",
     "source_files": {
@@ -14,10 +14,10 @@
   },
   "summary": {
     "status_counts": {
-      "notice": 118,
-      "pass": 92024,
-      "source_gap": 11248,
-      "warn": 96
+      "notice": 119,
+      "pass": 92026,
+      "source_gap": 11246,
+      "warn": 95
     },
     "evidence_level_counts": {
       "identifier_enriched": 4561,
@@ -26,19 +26,19 @@
       "valid_isin": 5283
     },
     "severity_counts": {
-      "high": 65,
-      "low": 123,
+      "high": 64,
+      "low": 125,
       "medium": 33,
-      "source_gap": 11517
+      "source_gap": 11515
     },
     "issue_counts": {
       "official_reference_gap": 6803,
       "venue_missing_official_source": 3287,
-      "expected_missing_primary_isin": 912,
-      "missing_stock_sector": 435,
-      "low_company_name_overlap": 123,
+      "expected_missing_primary_isin": 911,
+      "missing_stock_sector": 434,
+      "low_company_name_overlap": 125,
       "missing_etf_category": 80,
-      "official_isin_mismatch": 37,
+      "official_isin_mismatch": 36,
       "official_name_mismatch": 33,
       "country_isin_mismatch": 28
     },
@@ -70,8 +70,8 @@
       },
       {
         "exchange": "NASDAQ",
-        "source_gap": 305,
-        "pass": 4529,
+        "source_gap": 304,
+        "pass": 4530,
         "notice": 6,
         "warn": 2
       },
@@ -116,10 +116,10 @@
       },
       {
         "exchange": "LSE",
-        "pass": 7962,
-        "warn": 18,
+        "pass": 7959,
+        "warn": 20,
         "source_gap": 149,
-        "notice": 6
+        "notice": 7
       },
       {
         "exchange": "ASX",
@@ -142,8 +142,8 @@
       },
       {
         "exchange": "HKEX",
-        "pass": 3095,
-        "source_gap": 135,
+        "pass": 3096,
+        "source_gap": 134,
         "warn": 1,
         "notice": 69
       },
@@ -1448,24 +1448,6 @@
           "field": "aliases",
           "value": "knowledge atlas technology joint stock",
           "message": "Alias has weak lexical overlap with the company or fund name."
-        }
-      ]
-    },
-    {
-      "listing_key": "HKEX::02636",
-      "ticker": "02636",
-      "exchange": "HKEX",
-      "asset_type": "Stock",
-      "quality_status": "source_gap",
-      "quality_score": 90,
-      "recommended_action": "find_source_or_keep_scoped_gap",
-      "issues": [
-        {
-          "issue_type": "missing_stock_sector",
-          "severity": "source_gap",
-          "field": "stock_sector",
-          "value": "",
-          "message": "Core stock listing has no stock_sector."
         }
       ]
     },
@@ -5840,6 +5822,24 @@
       ]
     },
     {
+      "listing_key": "LSE::0MKG",
+      "ticker": "0MKG",
+      "exchange": "LSE",
+      "asset_type": "Stock",
+      "quality_status": "warn",
+      "quality_score": 40,
+      "recommended_action": "review_or_backfill",
+      "issues": [
+        {
+          "issue_type": "official_isin_mismatch",
+          "severity": "high",
+          "field": "isin",
+          "value": "ES0142090077",
+          "message": "Listing ISIN disagrees with official active reference ISIN(s): ES0142090317."
+        }
+      ]
+    },
+    {
       "listing_key": "XSTU::0MO",
       "ticker": "0MO",
       "exchange": "XSTU",
@@ -6286,6 +6286,24 @@
           "field": "aliases",
           "value": "dic asset",
           "message": "Alias has weak lexical overlap with the company or fund name."
+        }
+      ]
+    },
+    {
+      "listing_key": "LSE::0QIH",
+      "ticker": "0QIH",
+      "exchange": "LSE",
+      "asset_type": "Stock",
+      "quality_status": "warn",
+      "quality_score": 40,
+      "recommended_action": "review_or_backfill",
+      "issues": [
+        {
+          "issue_type": "official_isin_mismatch",
+          "severity": "high",
+          "field": "isin",
+          "value": "ES0172708598",
+          "message": "Listing ISIN disagrees with official active reference ISIN(s): ES0172708234."
         }
       ]
     },
@@ -15622,24 +15640,6 @@
           "field": "exchange",
           "value": "TSE",
           "message": "Venue has official source coverage, but this row lacks an active official reference match."
-        }
-      ]
-    },
-    {
-      "listing_key": "TPEX::4565",
-      "ticker": "4565",
-      "exchange": "TPEX",
-      "asset_type": "Stock",
-      "quality_status": "warn",
-      "quality_score": 40,
-      "recommended_action": "review_or_backfill",
-      "issues": [
-        {
-          "issue_type": "official_isin_mismatch",
-          "severity": "high",
-          "field": "isin",
-          "value": "TW0004565B16",
-          "message": "Listing ISIN disagrees with official active reference ISIN(s): TW0004565007."
         }
       ]
     },
