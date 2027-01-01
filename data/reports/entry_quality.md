@@ -6,9 +6,9 @@ Generated at: `2026-12-31T21:37:16Z`
 
 | Status | Rows |
 |---|---:|
-| notice | 115 |
+| notice | 116 |
 | pass | 92,017 |
-| source_gap | 11,260 |
+| source_gap | 11,259 |
 | warn | 93 |
 
 ## Issue Counts
@@ -18,8 +18,8 @@ Generated at: `2026-12-31T21:37:16Z`
 | official_reference_gap | 6,813 |
 | venue_missing_official_source | 3,287 |
 | expected_missing_primary_isin | 914 |
-| missing_stock_sector | 440 |
-| low_company_name_overlap | 120 |
+| missing_stock_sector | 439 |
+| low_company_name_overlap | 121 |
 | missing_etf_category | 80 |
 | official_isin_mismatch | 34 |
 | official_name_mismatch | 33 |
@@ -36,7 +36,7 @@ Generated at: `2026-12-31T21:37:16Z`
 | NASDAQ | 4,527 | 6 | 307 | 2 | 0 |
 | AMS | 591 | 0 | 287 | 0 | 0 |
 | BMV | 91 | 0 | 253 | 0 | 0 |
-| XETRA | 5,514 | 0 | 244 | 2 | 0 |
+| XETRA | 5,513 | 1 | 244 | 2 | 0 |
 | Munich | 0 | 0 | 222 | 1 | 0 |
 | XDUS | 0 | 0 | 198 | 1 | 0 |
 | BVB | 55 | 0 | 192 | 0 | 0 |
