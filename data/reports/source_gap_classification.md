@@ -1,6 +1,6 @@
 # Source Gap Classification
 
-Generated at: `2027-01-01T22:28:59Z`
+Generated at: `2027-01-01T22:53:52Z`
 
 This report classifies residual metadata gaps after official and reviewed free-source backfills. It is a guardrail report: values remain empty unless a future source satisfies the listed source gate.
 
