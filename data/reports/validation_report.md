@@ -1,8 +1,8 @@
 # Database Validation Report
 
-Generated at: `2027-01-01T15:34:15Z`
+Generated at: `2027-01-01T15:42:27Z`
 
-Status: `FAIL`
+Status: `PASS`
 
 ## Summary
 
@@ -13,7 +13,7 @@ Status: `FAIL`
 | adanos_reference_rows | 67,031 |
 | entry_quality_rows | 103,486 |
 | error_gates | 88 |
-| failed_error_gates | 1 |
+| failed_error_gates | 0 |
 | info_gates | 5 |
 
 ## Gates
@@ -89,7 +89,7 @@ Status: `FAIL`
 | source_of_truth_decision_class_mismatch | error | PASS | 0 | 0 |
 | adanos_reference_row_count_mismatch | error | PASS | 0 | 0 |
 | entry_quality_quarantine_count | error | PASS | 0 | 0 |
-| entry_quality_unexpected_warn_count | error | FAIL | 2 | 0 |
+| entry_quality_unexpected_warn_count | error | PASS | 0 | 0 |
 | adanos_alias_findings | error | PASS | 0 | 0 |
 | adanos_alias_parse_errors | error | PASS | 0 | 0 |
 | adanos_alias_common_word_count | error | PASS | 0 | 0 |
@@ -116,9 +116,4 @@ Status: `FAIL`
 
 ## Failed Gate Details
 
-### entry_quality_unexpected_warn_count
-
-- Actual: `2`
-- `LSE::0MKG`
-- `LSE::0QIH`
-
+_No failed error gates._
