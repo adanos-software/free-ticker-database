@@ -6,8 +6,8 @@ Generated at: `2027-01-01T17:25:24Z`
 
 | Status | Rows |
 |---|---:|
-| notice | 119 |
-| pass | 92,029 |
+| notice | 120 |
+| pass | 92,028 |
 | source_gap | 11,245 |
 | warn | 93 |
 
@@ -19,7 +19,7 @@ Generated at: `2027-01-01T17:25:24Z`
 | venue_missing_official_source | 3,287 |
 | expected_missing_primary_isin | 910 |
 | missing_stock_sector | 433 |
-| low_company_name_overlap | 125 |
+| low_company_name_overlap | 126 |
 | missing_etf_category | 80 |
 | official_isin_mismatch | 34 |
 | official_name_mismatch | 33 |
