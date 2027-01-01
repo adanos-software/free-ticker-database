@@ -1,11 +1,11 @@
 {
   "summary": {
     "generated_at": "2026-12-31T21:37:24Z",
-    "rows": 8271,
+    "rows": 8270,
     "field_totals": {
       "missing_etf_category": 73,
       "missing_isin_primary": 914,
-      "missing_sector_stock": 471,
+      "missing_sector_stock": 470,
       "official_reference_gap": 6813
     },
     "class_totals": {
@@ -24,7 +24,7 @@
       "official_identifier_not_exposed_source_gap": 91,
       "official_identifier_reference_unmatched_gap": 13,
       "official_identifier_source_gap": 1,
-      "official_industry_taxonomy_unavailable_gap": 337,
+      "official_industry_taxonomy_unavailable_gap": 336,
       "official_product_reference_unmatched_category_gap": 1,
       "official_product_taxonomy_unavailable_gap": 57,
       "official_reference_symbol_collision_gap": 1355,
@@ -50,7 +50,7 @@
       "missing_sector_stock:adr_cdr_or_depositary_sector_gap": 5,
       "missing_sector_stock:exchange_industry_source_gap": 14,
       "missing_sector_stock:fundlike_stock_sector_gap": 29,
-      "missing_sector_stock:official_industry_taxonomy_unavailable_gap": 337,
+      "missing_sector_stock:official_industry_taxonomy_unavailable_gap": 336,
       "missing_sector_stock:otc_sector_source_gap": 81,
       "missing_sector_stock:shell_or_cpc_sector_gap": 5,
       "official_reference_gap:official_reference_symbol_collision_gap": 1355,
@@ -144,7 +144,7 @@
         },
         {
           "exchange": "NSE_IN",
-          "rows": 31
+          "rows": 30
         },
         {
           "exchange": "CSE_LK",
@@ -23091,23 +23091,6 @@
       "recommended_next_source": "Implemented official venue source layer; residual row needs a stronger official taxonomy/detail source.",
       "source_gate": "Keep stock_sector blank until an official taxonomy source exposes a canonical mappable industry value.",
       "source_gap_context": "listing_key=NSE_IN::VARMORA;exchange=NSE_IN;ticker=VARMORA;asset_type=Stock;field=missing_sector_stock;target_field=stock_sector",
-      "classification_context": "gap_class=official_industry_taxonomy_unavailable_gap;review_needed=true;confidence_policy_present=true;name_present=true",
-      "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=stock_sector;gap_class=official_industry_taxonomy_unavailable_gap"
-    },
-    {
-      "field": "missing_sector_stock",
-      "target_field": "stock_sector",
-      "listing_key": "NSE_IN::VERITASFIN",
-      "ticker": "VERITASFIN",
-      "exchange": "NSE_IN",
-      "asset_type": "Stock",
-      "name": "Veritas Finance Limited",
-      "gap_class": "official_industry_taxonomy_unavailable_gap",
-      "review_needed": "true",
-      "confidence_policy": "An implemented official venue source already covers the listing, but the residual row has no canonical stock-sector value exposed or safely mappable; keep blank until a stronger official taxonomy source appears.",
-      "recommended_next_source": "Implemented official venue source layer; residual row needs a stronger official taxonomy/detail source.",
-      "source_gate": "Keep stock_sector blank until an official taxonomy source exposes a canonical mappable industry value.",
-      "source_gap_context": "listing_key=NSE_IN::VERITASFIN;exchange=NSE_IN;ticker=VERITASFIN;asset_type=Stock;field=missing_sector_stock;target_field=stock_sector",
       "classification_context": "gap_class=official_industry_taxonomy_unavailable_gap;review_needed=true;confidence_policy_present=true;name_present=true",
       "evidence_gate_context": "recommended_next_source_present=true;source_gate_present=true;target_field=stock_sector;gap_class=official_industry_taxonomy_unavailable_gap"
     },
