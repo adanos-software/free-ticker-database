@@ -1,8 +1,8 @@
 {
   "_meta": {
-    "generated_at": "2027-01-01T12:40:22Z",
+    "generated_at": "2027-01-01T13:36:07Z",
     "rows": 103485,
-    "csv_out": "/tmp/eq1278/entry_quality.csv",
+    "csv_out": "data/reports/entry_quality.csv",
     "source_files": {
       "listings_csv": "data/listings.csv",
       "core_listings_csv": "data/core_listings.csv",
@@ -14,9 +14,9 @@
   },
   "summary": {
     "status_counts": {
-      "notice": 117,
-      "pass": 92017,
-      "source_gap": 11258,
+      "notice": 118,
+      "pass": 92019,
+      "source_gap": 11255,
       "warn": 93
     },
     "evidence_level_counts": {
@@ -27,16 +27,16 @@
     },
     "severity_counts": {
       "high": 62,
-      "low": 122,
+      "low": 124,
       "medium": 33,
-      "source_gap": 11532
+      "source_gap": 11529
     },
     "issue_counts": {
       "official_reference_gap": 6813,
       "venue_missing_official_source": 3287,
-      "expected_missing_primary_isin": 914,
-      "missing_stock_sector": 438,
-      "low_company_name_overlap": 122,
+      "expected_missing_primary_isin": 913,
+      "missing_stock_sector": 436,
+      "low_company_name_overlap": 124,
       "missing_etf_category": 80,
       "official_isin_mismatch": 34,
       "official_name_mismatch": 33,
@@ -70,8 +70,8 @@
       },
       {
         "exchange": "NASDAQ",
-        "source_gap": 307,
-        "pass": 4527,
+        "source_gap": 306,
+        "pass": 4528,
         "notice": 6,
         "warn": 2
       },
@@ -116,10 +116,10 @@
       },
       {
         "exchange": "LSE",
-        "pass": 7962,
+        "pass": 7961,
         "warn": 18,
         "source_gap": 149,
-        "notice": 6
+        "notice": 7
       },
       {
         "exchange": "ASX",
@@ -148,8 +148,8 @@
       },
       {
         "exchange": "HKEX",
-        "pass": 3095,
-        "source_gap": 135,
+        "pass": 3096,
+        "source_gap": 134,
         "warn": 1,
         "notice": 69
       },
@@ -1430,24 +1430,6 @@
           "field": "aliases",
           "value": "knowledge atlas technology joint stock",
           "message": "Alias has weak lexical overlap with the company or fund name."
-        }
-      ]
-    },
-    {
-      "listing_key": "HKEX::02636",
-      "ticker": "02636",
-      "exchange": "HKEX",
-      "asset_type": "Stock",
-      "quality_status": "source_gap",
-      "quality_score": 90,
-      "recommended_action": "find_source_or_keep_scoped_gap",
-      "issues": [
-        {
-          "issue_type": "missing_stock_sector",
-          "severity": "source_gap",
-          "field": "stock_sector",
-          "value": "",
-          "message": "Core stock listing has no stock_sector."
         }
       ]
     },
@@ -18548,6 +18530,24 @@
           "field": "stock_sector",
           "value": "",
           "message": "Core stock listing has no stock_sector."
+        }
+      ]
+    },
+    {
+      "listing_key": "XSTU::5PD",
+      "ticker": "5PD",
+      "exchange": "XSTU",
+      "asset_type": "Stock",
+      "quality_status": "source_gap",
+      "quality_score": 90,
+      "recommended_action": "find_source_or_keep_scoped_gap",
+      "issues": [
+        {
+          "issue_type": "venue_missing_official_source",
+          "severity": "source_gap",
+          "field": "exchange",
+          "value": "XSTU",
+          "message": "Venue has no official source coverage in the current masterfile layer."
         }
       ]
     }
