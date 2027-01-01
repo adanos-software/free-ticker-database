@@ -1,12 +1,12 @@
 {
   "_meta": {
     "entry_quality_csv": "data/reports/entry_quality.csv",
-    "generated_at": "2027-01-01T15:31:37Z",
+    "generated_at": "2027-01-01T15:40:10Z",
     "policy": "Command evidence for the entry-quality release gate. New warn rows or quarantine rows fail the gate.",
     "warn_allowlist_csv": "data/reports/entry_quality_warn_allowlist.csv"
   },
   "allowed_warn_count": 95,
-  "passed": false,
+  "passed": true,
   "quarantine_count": 0,
   "quarantined": [],
   "stale_allowlist": [
@@ -14,20 +14,7 @@
     "HKEX::00653"
   ],
   "stale_allowlist_count": 2,
-  "unexpected_warn_count": 2,
-  "unexpected_warning_subjects": [
-    {
-      "issue_type": "official_isin_mismatch",
-      "listing_key": "LSE::0MKG"
-    },
-    {
-      "issue_type": "official_isin_mismatch",
-      "listing_key": "LSE::0QIH"
-    }
-  ],
-  "unexpected_warns": [
-    "LSE::0MKG",
-    "LSE::0QIH"
-  ],
-  "warn_count": 95
+  "unexpected_warn_count": 0,
+  "unexpected_warns": [],
+  "warn_count": 93
 }

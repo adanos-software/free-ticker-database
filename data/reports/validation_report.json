@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2027-01-01T15:05:17Z",
+    "generated_at": "2027-01-01T15:34:15Z",
     "source_files": {
       "tickers_csv": "data/tickers.csv",
       "listings_csv": "data/listings.csv",
@@ -519,12 +519,11 @@
       "name": "entry_quality_unexpected_warn_count",
       "severity": "error",
       "passed": false,
-      "actual": 3,
+      "actual": 2,
       "limit": 0,
       "details": [
-        "BME::EZE",
-        "BME::OHLA",
-        "TPEX::4565"
+        "LSE::0MKG",
+        "LSE::0QIH"
       ]
     },
     {
@@ -559,14 +558,14 @@
       "name": "expected_missing_primary_isin",
       "severity": "info",
       "passed": true,
-      "actual": 912,
+      "actual": 911,
       "limit": null
     },
     {
       "name": "missing_stock_sector",
       "severity": "info",
       "passed": true,
-      "actual": 435,
+      "actual": 434,
       "limit": null
     },
     {
@@ -580,7 +579,7 @@
       "name": "source_gap_rows",
       "severity": "info",
       "passed": true,
-      "actual": 11248,
+      "actual": 11246,
       "limit": null
     },
     {

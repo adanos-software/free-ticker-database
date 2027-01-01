@@ -1,6 +1,6 @@
 # Database Validation Report
 
-Generated at: `2027-01-01T15:05:17Z`
+Generated at: `2027-01-01T15:34:15Z`
 
 Status: `FAIL`
 
@@ -89,15 +89,15 @@ Status: `FAIL`
 | source_of_truth_decision_class_mismatch | error | PASS | 0 | 0 |
 | adanos_reference_row_count_mismatch | error | PASS | 0 | 0 |
 | entry_quality_quarantine_count | error | PASS | 0 | 0 |
-| entry_quality_unexpected_warn_count | error | FAIL | 3 | 0 |
+| entry_quality_unexpected_warn_count | error | FAIL | 2 | 0 |
 | adanos_alias_findings | error | PASS | 0 | 0 |
 | adanos_alias_parse_errors | error | PASS | 0 | 0 |
 | adanos_alias_common_word_count | error | PASS | 0 | 0 |
 | review_alias_removals_open_count | error | PASS | 0 | 0 |
-| expected_missing_primary_isin | info | PASS | 912 |  |
-| missing_stock_sector | info | PASS | 435 |  |
+| expected_missing_primary_isin | info | PASS | 911 |  |
+| missing_stock_sector | info | PASS | 434 |  |
 | missing_etf_category | info | PASS | 80 |  |
-| source_gap_rows | info | PASS | 11248 |  |
+| source_gap_rows | info | PASS | 11246 |  |
 | allowed_warn_rows | info | PASS | 95 |  |
 | duplicate_core_listing_key_count | error | PASS | 0 | 0 |
 | core_listing_key_format_mismatch_count | error | PASS | 0 | 0 |
@@ -118,8 +118,7 @@ Status: `FAIL`
 
 ### entry_quality_unexpected_warn_count
 
-- Actual: `3`
-- `BME::EZE`
-- `BME::OHLA`
-- `TPEX::4565`
+- Actual: `2`
+- `LSE::0MKG`
+- `LSE::0QIH`
 
