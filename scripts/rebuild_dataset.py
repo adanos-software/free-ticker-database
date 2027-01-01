@@ -3929,10 +3929,23 @@ def build_primary_listing_key_by_isin(rows: list[dict[str, str]]) -> dict[str, s
         if row["isin"]:
             isin_groups[row["isin"]].append(row)
 
-    return {
+    result = {
         isin: row_listing_key(sorted(group, key=lambda candidate: cross_listing_sort_key(isin, candidate))[0])
         for isin, group in isin_groups.items()
     }
+    legacy_path = REVIEW_OVERRIDES_DIR / "legacy_isin_primaries.csv"
+    if legacy_path.exists():
+        with legacy_path.open(newline="", encoding="utf-8") as handle:
+            legacy_rows = list(csv.DictReader(handle))
+        for legacy in legacy_rows:
+            old_isin = legacy["legacy_isin"].strip()
+            if old_isin not in result:
+                continue
+            target = legacy["primary_listing_key"].strip()
+            successor = legacy["successor_isin"].strip()
+            if successor in isin_groups and result.get(successor) == target:
+                result[old_isin] = target
+    return result
 
 
 def build_instrument_scope_rows(
