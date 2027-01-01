@@ -1,34 +1,61 @@
 {
-  "status": "pass",
+  "status": "fail",
   "thresholds": {
     "total_shrink_pct": 0.25,
     "venue_shrink_pct": 2.0,
     "large_evidenced_removal_override": false
   },
   "summary": {
-    "before_rows": 103478,
+    "before_rows": 103485,
     "after_rows": 103485,
     "overall_shrink_pct": 0.0,
     "removed_rows": 0,
     "evidenced_removed_rows": 0,
     "unevidenced_removed_rows": 0,
-    "critical_field_changes": 1,
-    "unevidenced_critical_field_changes": 0,
+    "critical_field_changes": 4,
+    "unevidenced_critical_field_changes": 1,
     "before_duplicate_listing_keys": 0,
     "after_duplicate_listing_keys": 0,
     "generated_official_change_evidence_rows": 0,
     "generated_reviewed_transition_evidence_rows": 0
   },
-  "failures": [],
+  "failures": [
+    "1 critical field changes lack exact evidence"
+  ],
   "unevidenced_removed_listing_keys": [],
   "evidenced_removed_listing_keys": [],
-  "unevidenced_critical_field_changes": [],
+  "unevidenced_critical_field_changes": [
+    {
+      "listing_key": "LSE::PEN",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
+      "new_value": "Information Technology"
+    }
+  ],
   "critical_field_changes": [
     {
-      "listing_key": "HKEX::01150",
-      "field_name": "isin",
-      "old_value": "KYG611701171",
-      "new_value": "KYG611701411"
+      "listing_key": "LSE::PEN",
+      "field_name": "stock_sector",
+      "old_value": "Industrials",
+      "new_value": "Information Technology"
+    },
+    {
+      "listing_key": "NSE_IN::JGCHEM",
+      "field_name": "stock_sector",
+      "old_value": "",
+      "new_value": "Materials"
+    },
+    {
+      "listing_key": "OTC::MGLLF",
+      "field_name": "name",
+      "old_value": "Magellan Financial Group Limited",
+      "new_value": "Barrenjoey Group Limited"
+    },
+    {
+      "listing_key": "SZSE::300808",
+      "field_name": "name",
+      "old_value": "Guangdong Dp Co Ltd",
+      "new_value": "Hubei Dp Co Ltd"
     }
   ],
   "generated_official_change_evidence": [],
@@ -306,7 +333,7 @@
     },
     {
       "exchange": "HKEX",
-      "before_rows": 3297,
+      "before_rows": 3300,
       "after_rows": 3300,
       "shrink_pct": 0.0,
       "removed_rows": 0,
@@ -468,7 +495,7 @@
     },
     {
       "exchange": "NSE_IN",
-      "before_rows": 3606,
+      "before_rows": 3610,
       "after_rows": 3610,
       "shrink_pct": 0.0,
       "removed_rows": 0,
