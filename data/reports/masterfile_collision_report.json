@@ -1,9 +1,9 @@
 {
   "global": {
-    "official_symbols": 101364,
-    "matched": 75137,
-    "collisions": 9456,
-    "missing": 16771
+    "official_symbols": 101333,
+    "matched": 75108,
+    "collisions": 9452,
+    "missing": 16773
   },
   "exchanges": [
     {
@@ -655,13 +655,13 @@
           "exchange": "BME"
         },
         {
-          "ticker": "S0083",
-          "name": "ALAR 2.000",
+          "ticker": "S0084",
+          "name": "ALAVA INVERSIONES",
           "exchange": "BME"
         },
         {
-          "ticker": "S0084",
-          "name": "ALAVA INVERSIONES",
+          "ticker": "S0129",
+          "name": "ALMABENI FINANCIERA",
           "exchange": "BME"
         },
         {
@@ -830,9 +830,9 @@
     },
     {
       "exchange": "BVB",
-      "official_symbols": 88,
+      "official_symbols": 87,
       "matched": 50,
-      "collisions": 38,
+      "collisions": 37,
       "missing": 0,
       "collision_examples": [
         {
@@ -889,15 +889,6 @@
           ]
         },
         {
-          "ticker": "BCM",
-          "name": "CASA DE BUCOVINA-CLUB DE MUNTE",
-          "target_exchange": "BVB",
-          "existing_exchanges": [
-            "ASX",
-            "WSE"
-          ]
-        },
-        {
           "ticker": "BRK",
           "name": "SSIF BRK FINANCIAL GROUP SA",
           "target_exchange": "BVB",
@@ -923,6 +914,16 @@
           "target_exchange": "BVB",
           "existing_exchanges": [
             "NYSE"
+          ]
+        },
+        {
+          "ticker": "CMP",
+          "name": "COMPA S. A.",
+          "target_exchange": "BVB",
+          "existing_exchanges": [
+            "ASX",
+            "NYSE",
+            "WSE"
           ]
         }
       ],
@@ -1302,10 +1303,10 @@
     },
     {
       "exchange": "Euronext",
-      "official_symbols": 2040,
-      "matched": 1705,
-      "collisions": 156,
-      "missing": 179,
+      "official_symbols": 2037,
+      "matched": 1702,
+      "collisions": 155,
+      "missing": 180,
       "collision_examples": [
         {
           "ticker": "3EUL",
@@ -1447,10 +1448,10 @@
     },
     {
       "exchange": "FSX",
-      "official_symbols": 18349,
-      "matched": 7726,
-      "collisions": 4527,
-      "missing": 6096,
+      "official_symbols": 18332,
+      "matched": 7714,
+      "collisions": 4523,
+      "missing": 6095,
       "collision_examples": [
         {
           "ticker": "0080",
@@ -1588,10 +1589,10 @@
     },
     {
       "exchange": "HKEX",
-      "official_symbols": 3253,
-      "matched": 3185,
+      "official_symbols": 3252,
+      "matched": 3183,
       "collisions": 67,
-      "missing": 1,
+      "missing": 2,
       "collision_examples": [
         {
           "ticker": "00636",
@@ -1678,6 +1679,11 @@
         {
           "ticker": "06228",
           "name": "MERDEKAGOLD-DRS",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "08593",
+          "name": "HAO WEN HLDGS",
           "exchange": "HKEX"
         }
       ]
@@ -1795,8 +1801,8 @@
     },
     {
       "exchange": "IDX",
-      "official_symbols": 944,
-      "matched": 743,
+      "official_symbols": 943,
+      "matched": 742,
       "collisions": 183,
       "missing": 18,
       "collision_examples": [
@@ -2480,9 +2486,9 @@
     },
     {
       "exchange": "NASDAQ",
-      "official_symbols": 5606,
-      "matched": 4665,
-      "collisions": 38,
+      "official_symbols": 5599,
+      "matched": 4657,
+      "collisions": 39,
       "missing": 903,
       "collision_examples": [
         {
@@ -2503,6 +2509,14 @@
             "Borsa Italiana",
             "LSE",
             "SIX"
+          ]
+        },
+        {
+          "ticker": "BOLD",
+          "name": "Serapha Bio, Inc.",
+          "target_exchange": "NASDAQ",
+          "existing_exchanges": [
+            "XETRA"
           ]
         },
         {
@@ -2566,14 +2580,6 @@
           "target_exchange": "NASDAQ",
           "existing_exchanges": [
             "ASX"
-          ]
-        },
-        {
-          "ticker": "CHY",
-          "name": "Calamos Convertible and High Income Fund - Closed End Fund",
-          "target_exchange": "NASDAQ",
-          "existing_exchanges": [
-            "FSX"
           ]
         }
       ],
@@ -2801,9 +2807,9 @@
     },
     {
       "exchange": "NSE_IN",
-      "official_symbols": 3625,
-      "matched": 3552,
-      "collisions": 73,
+      "official_symbols": 3632,
+      "matched": 3558,
+      "collisions": 74,
       "missing": 0,
       "collision_examples": [
         {
@@ -2997,9 +3003,9 @@
     {
       "exchange": "NYSE",
       "official_symbols": 3772,
-      "matched": 1932,
+      "matched": 1928,
       "collisions": 563,
-      "missing": 1277,
+      "missing": 1281,
       "collision_examples": [
         {
           "ticker": "AB",
@@ -3145,8 +3151,8 @@
     },
     {
       "exchange": "NYSE ARCA",
-      "official_symbols": 2805,
-      "matched": 2801,
+      "official_symbols": 2808,
+      "matched": 2804,
       "collisions": 1,
       "missing": 3,
       "collision_examples": [
@@ -3180,10 +3186,10 @@
     },
     {
       "exchange": "NYSE MKT",
-      "official_symbols": 307,
-      "matched": 223,
+      "official_symbols": 304,
+      "matched": 222,
       "collisions": 34,
-      "missing": 50,
+      "missing": 48,
       "collision_examples": [
         {
           "ticker": "AEF",
@@ -4175,9 +4181,9 @@
     },
     {
       "exchange": "SGX",
-      "official_symbols": 772,
+      "official_symbols": 773,
       "matched": 691,
-      "collisions": 81,
+      "collisions": 82,
       "missing": 0,
       "collision_examples": [
         {
@@ -5117,10 +5123,10 @@
     },
     {
       "exchange": "XETRA",
-      "official_symbols": 5597,
-      "matched": 5469,
-      "collisions": 126,
-      "missing": 2,
+      "official_symbols": 5588,
+      "matched": 5462,
+      "collisions": 125,
+      "missing": 1,
       "collision_examples": [
         {
           "ticker": "0GZK",
@@ -5210,11 +5216,6 @@
         }
       ],
       "missing_examples": [
-        {
-          "ticker": "M5S",
-          "name": "H2 CORE AG INH O.N.",
-          "exchange": "XETRA"
-        },
         {
           "ticker": "PO1",
           "name": "POB AG NA O.N.",

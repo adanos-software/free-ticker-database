@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-28T12:36:44Z",
+    "generated_at": "2026-12-31T16:34:52Z",
     "source_files": {
       "listings_csv": "data/listings.csv",
       "instrument_scopes_csv": "data/instrument_scopes.csv",
@@ -26,96 +26,96 @@
   ],
   "universe": {
     "name": "instrument_scope=core",
-    "rows": 65727,
-    "joined_listings": 65727,
-    "scope_rows": 65727
+    "rows": 65721,
+    "joined_listings": 65721,
+    "scope_rows": 65721
   },
   "completeness": {
     "isin": {
-      "n": 65727,
-      "filled": 64766,
-      "missing": 961,
-      "pct": 98.54,
-      "fills_needed_for_99": 304,
+      "n": 65721,
+      "filled": 64806,
+      "missing": 915,
+      "pct": 98.61,
+      "fills_needed_for_99": 258,
       "pass": false
     },
     "country": {
-      "n": 65727,
-      "filled": 65686,
-      "missing": 41,
+      "n": 65721,
+      "filled": 65681,
+      "missing": 40,
       "pct": 99.94,
       "fills_needed_for_99": 0,
       "pass": true
     },
     "taxonomy": {
-      "n": 65727,
-      "filled": 65178,
-      "missing": 549,
-      "pct": 99.16,
+      "n": 65721,
+      "filled": 65192,
+      "missing": 529,
+      "pct": 99.2,
       "fills_needed_for_99": 0,
       "pass": true
     },
     "missing_isin_by_exchange": {
-      "BATS": 335,
-      "NYSE ARCA": 142,
-      "NASDAQ": 120,
+      "BATS": 336,
+      "NYSE ARCA": 147,
+      "NASDAQ": 106,
       "ASX": 98,
-      "TSX": 82,
+      "TSX": 48,
       "TSXV": 47,
       "NEO": 40,
       "SSE_CL": 17,
       "NYSE": 11,
-      "SZSE": 11,
       "B3": 10,
-      "SET": 10
+      "SET": 10,
+      "SZSE": 9
     },
     "missing_sector_by_exchange": {
-      "FSX": 180,
-      "HKEX": 61,
+      "FSX": 169,
+      "HKEX": 58,
       "NSE_IN": 38,
-      "NASDAQ": 30,
+      "NASDAQ": 26,
       "CSE_LK": 20,
       "BSE_IN": 16,
       "BVB": 15,
-      "XSTU": 13,
-      "B3": 12,
       "PSE": 12,
+      "B3": 11,
       "HNX": 10,
+      "XSTU": 9,
       "SGX": 7
     },
     "missing_category_by_exchange": {
       "XETRA": 36,
+      "NYSE ARCA": 20,
       "NASDAQ": 15,
-      "NYSE ARCA": 15,
-      "BATS": 4,
+      "BATS": 5,
       "TSX": 2,
       "AMS": 1,
       "Euronext": 1
     }
   },
   "identity": {
-    "official_isin_mismatch": 24,
-    "official_name_mismatch": 16,
-    "open_collision_groups": 25,
-    "quarantine_unresolved": 1343,
-    "quarantine_proposed_clear": 291,
-    "quarantine_kept": 533
+    "official_isin_mismatch": 27,
+    "official_name_mismatch": 21,
+    "open_collision_groups": 23,
+    "quarantine_unresolved": 1329,
+    "quarantine_proposed_clear": 289,
+    "quarantine_kept": 530
   },
   "entry_quality_status": {
-    "pass": 61752,
-    "source_gap": 3893,
-    "warn": 44,
-    "notice": 38
+    "pass": 61788,
+    "source_gap": 3831,
+    "notice": 48,
+    "warn": 54
   },
   "checks": [
     {
       "name": "core_identity_known_bugs_zero",
       "status": "fail",
       "details": {
-        "official_isin_mismatch": 24,
+        "official_isin_mismatch": 27,
         "official_isin_mismatch_unexpected": 0,
-        "official_isin_mismatch_reviewed_holds": 24,
-        "open_collision_groups": 25,
+        "official_isin_mismatch_reviewed_holds": 27,
+        "open_collision_groups": 23,
         "sample_mismatch": [],
         "sample_collision_isins": [
           "GB00BNGDN821",
@@ -135,11 +135,11 @@
       "name": "core_isin_coverage_99",
       "status": "fail",
       "details": {
-        "n": 65727,
-        "filled": 64766,
-        "missing": 961,
-        "pct": 98.54,
-        "fills_needed_for_99": 304,
+        "n": 65721,
+        "filled": 64806,
+        "missing": 915,
+        "pct": 98.61,
+        "fills_needed_for_99": 258,
         "pass": false
       }
     },
@@ -147,10 +147,10 @@
       "name": "core_taxonomy_coverage_99",
       "status": "pass",
       "details": {
-        "n": 65727,
-        "filled": 65178,
-        "missing": 549,
-        "pct": 99.16,
+        "n": 65721,
+        "filled": 65192,
+        "missing": 529,
+        "pct": 99.2,
         "fills_needed_for_99": 0,
         "pass": true
       }
@@ -159,9 +159,9 @@
       "name": "core_country_coverage_99",
       "status": "pass",
       "details": {
-        "n": 65727,
-        "filled": 65686,
-        "missing": 41,
+        "n": 65721,
+        "filled": 65681,
+        "missing": 40,
         "pct": 99.94,
         "fills_needed_for_99": 0,
         "pass": true
@@ -171,7 +171,7 @@
       "name": "core_official_name_hard_mismatches_zero",
       "status": "fail",
       "details": {
-        "official_name_mismatch": 16,
+        "official_name_mismatch": 21,
         "sample": [
           "TSXV::AXO",
           "ASX::C1X",
@@ -181,8 +181,8 @@
           "TSX::FSY",
           "LSE::GFIN",
           "ASX::GIB",
-          "ASX::HAR",
-          "ASX::MFG"
+          "LSE::GV2A",
+          "LSE::GV2O"
         ]
       }
     },
@@ -191,7 +191,7 @@
       "status": "fail",
       "details": {
         "status": "blocked_wrong_denominator",
-        "collision_adjusted_recall_pct": 81.75,
+        "collision_adjusted_recall_pct": 81.74,
         "reason": "Official recall still uses all-tradable directories, not common-stock+ETF."
       }
     },

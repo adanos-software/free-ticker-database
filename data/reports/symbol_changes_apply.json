@@ -1,22 +1,22 @@
 {
   "summary": {
-    "generated_at": "2026-12-25T13:40:10Z",
+    "generated_at": "2026-12-31T14:27:23Z",
     "dry_run": false,
     "changes_csv": "data/corporate_actions/symbol_changes.csv",
     "reference_csv": "data/masterfiles/reference.csv",
     "accepted_rows": 0,
     "dropped_predecessor_rows": 0,
-    "blocked_rows": 439,
+    "blocked_rows": 443,
     "blocked_by_status": {
       "blocked_new_symbol_collision": 5,
       "blocked_new_symbol_not_active_in_official_master": 4,
-      "blocked_old_symbol_not_unique_in_us_scope": 332,
+      "blocked_old_symbol_not_unique_in_us_scope": 337,
       "manual_cross_venue_ticker_reuse": 8,
       "manual_missing_identity_evidence": 2,
-      "manual_non_us_or_unscoped_source": 60,
+      "manual_non_us_or_unscoped_source": 59,
       "manual_official_successor_name_mismatch": 2,
-      "manual_successor_isin_mismatch": 8,
-      "manual_ticker_reuse_name_mismatch": 5,
+      "manual_successor_isin_mismatch": 9,
+      "manual_ticker_reuse_name_mismatch": 4,
       "manual_transition_or_shell_name": 13
     },
     "review_override_files_rekeyed": []
@@ -25,11 +25,43 @@
   "dropped_predecessors": [],
   "blocked": [
     {
+      "change_id": "e200cae6c9219344",
+      "effective_date": "2026-12-29",
+      "old_symbol": "HTCO",
+      "new_symbol": "HTI",
+      "new_company_name": "High-trend International Group",
+      "status": "blocked_old_symbol_not_unique_in_us_scope"
+    },
+    {
+      "change_id": "1d00cda265756486",
+      "effective_date": "2026-12-29",
+      "old_symbol": "HOWL",
+      "new_symbol": "AMBX",
+      "new_company_name": "Ambros Therapeutics Inc",
+      "status": "blocked_old_symbol_not_unique_in_us_scope"
+    },
+    {
+      "change_id": "ee6dd686a4e80429",
+      "effective_date": "2026-12-28",
+      "old_symbol": "PULM",
+      "new_symbol": "MTXL",
+      "new_company_name": "Pulmatrix Inc",
+      "status": "manual_ticker_reuse_name_mismatch"
+    },
+    {
       "change_id": "b738c7fe2d6fbb6c",
       "effective_date": "2026-12-24",
       "old_symbol": "BCCQ",
       "new_symbol": "IPXX",
       "new_company_name": "Inflection Point Mach X Bleichroeder Corp",
+      "status": "blocked_old_symbol_not_unique_in_us_scope"
+    },
+    {
+      "change_id": "20f041c3eb3f457d",
+      "effective_date": "2026-12-23",
+      "old_symbol": "BRAG",
+      "new_symbol": "BRGGF",
+      "new_company_name": "Bragg Gaming Group Inc",
       "status": "manual_non_us_or_unscoped_source"
     },
     {
@@ -38,7 +70,7 @@
       "old_symbol": "BOLD",
       "new_symbol": "AATD",
       "new_company_name": "Serapha Bio Inc",
-      "status": "manual_ticker_reuse_name_mismatch"
+      "status": "blocked_old_symbol_not_unique_in_us_scope"
     },
     {
       "change_id": "e0b07b2b492e3a5d",
@@ -94,7 +126,7 @@
       "old_symbol": "OMEX",
       "new_symbol": "AOMC",
       "new_company_name": "American Ocean Minerals Corp",
-      "status": "manual_ticker_reuse_name_mismatch"
+      "status": "manual_successor_isin_mismatch"
     },
     {
       "change_id": "4c029f5521d9e81b",
@@ -871,7 +903,7 @@
       "old_symbol": "BCCQU",
       "new_symbol": "IPXX",
       "new_company_name": "Inflection Point Mach X Bleichroeder Corp",
-      "status": "manual_non_us_or_unscoped_source"
+      "status": "blocked_old_symbol_not_unique_in_us_scope"
     },
     {
       "change_id": "4b082b3276736a14",
