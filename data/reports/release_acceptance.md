@@ -1,18 +1,18 @@
 # Release Acceptance
 
-Generated: `2027-01-01T21:13:08Z`
+Generated: `2027-01-01T21:22:03Z`
 
-Overall passed: `False`
+Overall passed: `True`
 
-Summary context: `passed=false;criteria=67;passed_criteria=65;failed_criteria=2;validation_failed_error_gates=0`
+Summary context: `passed=true;criteria=67;passed_criteria=67;failed_criteria=0;validation_failed_error_gates=0`
 
 ## Summary
 
 | Metric | Value |
 |---|---:|
 | `criteria` | `67` |
-| `passed_criteria` | `65` |
-| `failed_criteria` | `2` |
+| `passed_criteria` | `67` |
+| `failed_criteria` | `0` |
 | `validation_failed_error_gates` | `0` |
 
 | Criterion | Passed |
@@ -26,7 +26,7 @@ Summary context: `passed=false;criteria=67;passed_criteria=65;failed_criteria=2;
 | `adanos_alias_safety` | True |
 | `source_gap_review_integrity` | True |
 | `entry_quality_release_gate` | True |
-| `release_metadata_consistency` | False |
+| `release_metadata_consistency` | True |
 | `release_source_report_integrity` | True |
 | `deepseek_advisory_integrity` | True |
 | `deepseek_queue_advisory_policies` | True |
@@ -36,7 +36,7 @@ Summary context: `passed=false;criteria=67;passed_criteria=65;failed_criteria=2;
 | `completion_backlog_next_actions` | True |
 | `progress_markdown_traceability` | True |
 | `adanos_detection_simulation` | True |
-| `entry_quality_command_report` | False |
+| `entry_quality_command_report` | True |
 | `coverage_freshness_visibility` | True |
 | `official_recall_exception_decisions` | True |
 | `official_name_mismatch_backfill_gate` | True |
@@ -84,13 +84,6 @@ Summary context: `passed=false;criteria=67;passed_criteria=65;failed_criteria=2;
 | `review_row_evidence` | True |
 | `apply_artifact_traceability` | True |
 | `supplement_artifact_traceability` | True |
-
-## Failed Criteria
-
-| Criterion | Details |
-|---|---|
-| `release_metadata_consistency` | `{"changelog_has_version": false, "changelog_section_pattern": "^##\\s+\\[3\\.43\\.10\\]\\s+-\\s+\\d{4}-\\d{2}-\\d{2}\\s*$", "version": "3.43.10", "version_valid": true}` |
-| `entry_quality_command_report` | `{"command_report": {"allowed_warn_count": 95, "passed": true, "quarantine_count": 0, "stale_allowlist_count": 2, "unexpected_warn_count": 0, "warn_count": 93}, "expected_counts_from_validation": {"quarantine_count": 0, "unexpected_warn_count": 0}, "generated_at": "2027-01-01T21:12:44Z"}` |
 
 ## Acceptance Delta Matrix
 

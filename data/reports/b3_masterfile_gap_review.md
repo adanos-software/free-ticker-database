@@ -1,6 +1,6 @@
 # B3 Masterfile Gap Review
 
-Generated at: `2027-01-01T21:13:03Z`
+Generated at: `2027-01-01T21:21:58Z`
 
 This report tracks B3 listings absent from the active B3 exchange-directory source. It does not fill or delete data.
 

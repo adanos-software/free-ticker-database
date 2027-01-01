@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2027-01-01T21:13:08Z",
+    "generated_at": "2027-01-01T21:22:03Z",
     "policy": "Acceptance summary only. It does not replace pytest or command execution output.",
     "source_reports": {
       "validation_report": "data/reports/validation_report.json",
@@ -74,14 +74,14 @@
       "cfi_code_review": "data/reports/cfi_code_review.json"
     }
   },
-  "passed": false,
+  "passed": true,
   "summary": {
     "criteria": 67,
-    "passed_criteria": 65,
-    "failed_criteria": 2,
+    "passed_criteria": 67,
+    "failed_criteria": 0,
     "validation_failed_error_gates": 0
   },
-  "summary_context": "passed=false;criteria=67;passed_criteria=65;failed_criteria=2;validation_failed_error_gates=0",
+  "summary_context": "passed=true;criteria=67;passed_criteria=67;failed_criteria=0;validation_failed_error_gates=0",
   "criteria": {
     "no_invalid_isins": {
       "passed": true,
@@ -255,15 +255,15 @@
       ]
     },
     "release_metadata_consistency": {
-      "passed": false,
+      "passed": true,
       "version": "3.43.10",
       "version_valid": true,
-      "changelog_has_version": false,
+      "changelog_has_version": true,
       "changelog_section_pattern": "^##\\s+\\[3\\.43\\.10\\]\\s+-\\s+\\d{4}-\\d{2}-\\d{2}\\s*$"
     },
     "release_source_report_integrity": {
       "passed": true,
-      "release_generated_at": "2027-01-01T21:13:08Z",
+      "release_generated_at": "2027-01-01T21:22:03Z",
       "release_generated_at_invalid": false,
       "checked": {
         "validation_report": {
@@ -274,7 +274,7 @@
         "entry_quality_gate": {
           "path": "data/reports/entry_quality_gate.json",
           "exists": true,
-          "generated_at": "2027-01-01T21:12:44Z"
+          "generated_at": "2027-01-01T21:21:39Z"
         },
         "improvement_baseline": {
           "path": "data/reports/improvement_baseline.json",
@@ -289,17 +289,17 @@
         "improvement_campaigns": {
           "path": "data/reports/improvement_campaigns.json",
           "exists": true,
-          "generated_at": "2027-01-01T21:13:04Z"
+          "generated_at": "2027-01-01T21:21:59Z"
         },
         "completion_backlog": {
           "path": "data/reports/completion_backlog.json",
           "exists": true,
-          "generated_at": "2027-01-01T21:12:48Z"
+          "generated_at": "2027-01-01T21:21:43Z"
         },
         "source_inventory_gap": {
           "path": "data/reports/source_inventory_gap.json",
           "exists": true,
-          "generated_at": "2027-01-01T21:12:45Z"
+          "generated_at": "2027-01-01T21:21:40Z"
         },
         "tse_sector_backfill": {
           "path": "data/reports/tse_sector_backfill.json",
@@ -319,7 +319,7 @@
         "source_gap_classification": {
           "path": "data/reports/source_gap_classification.json",
           "exists": true,
-          "generated_at": "2027-01-01T21:12:47Z"
+          "generated_at": "2027-01-01T21:21:42Z"
         },
         "pending_renames_manual_review": {
           "path": "data/reports/pending_renames_manual_review.json",
@@ -434,7 +434,7 @@
         "isin_identity_collision_review_queue": {
           "path": "data/reports/isin_identity_collision_review_queue.json",
           "exists": true,
-          "generated_at": "2027-01-01T21:13:00Z"
+          "generated_at": "2027-01-01T21:21:55Z"
         },
         "isin_identity_issue449_review": {
           "path": "data/reports/isin_identity_issue449_review.json",
@@ -509,7 +509,7 @@
         "b3_masterfile_gap_review": {
           "path": "data/reports/b3_masterfile_gap_review.json",
           "exists": true,
-          "generated_at": "2027-01-01T21:13:03Z"
+          "generated_at": "2027-01-01T21:21:58Z"
         },
         "b3_core_scope_review_queue": {
           "path": "data/reports/b3_core_scope_review_queue.json",
@@ -554,7 +554,7 @@
         "official_full_recall_action_queue": {
           "path": "data/reports/official_full_recall_action_queue.json",
           "exists": true,
-          "generated_at": "2027-01-01T21:11:10Z"
+          "generated_at": "2027-01-01T21:19:58Z"
         },
         "adanos_alias_audit": {
           "path": "data/reports/adanos_alias_audit.json",
@@ -569,32 +569,32 @@
         "m3_correctness_campaigns": {
           "path": "data/reports/m3_correctness_campaigns.json",
           "exists": true,
-          "generated_at": "2027-01-01T21:13:05Z"
+          "generated_at": "2027-01-01T21:21:59Z"
         },
         "m3_sector_category_campaign": {
           "path": "data/reports/m3_sector_category_campaign.json",
           "exists": true,
-          "generated_at": "2027-01-01T21:13:05Z"
+          "generated_at": "2027-01-01T21:21:59Z"
         },
         "m3_name_freshness_campaign": {
           "path": "data/reports/m3_name_freshness_campaign.json",
           "exists": true,
-          "generated_at": "2027-01-01T21:13:05Z"
+          "generated_at": "2027-01-01T21:21:59Z"
         },
         "m3_identity_residual_campaign": {
           "path": "data/reports/m3_identity_residual_campaign.json",
           "exists": true,
-          "generated_at": "2027-01-01T21:13:05Z"
+          "generated_at": "2027-01-01T21:21:59Z"
         },
         "m3_non_equity_leakage_guard": {
           "path": "data/reports/m3_non_equity_leakage_guard.json",
           "exists": true,
-          "generated_at": "2027-01-01T21:13:05Z"
+          "generated_at": "2027-01-01T21:21:59Z"
         },
         "m3_correctness_audit": {
           "path": "data/reports/m3_correctness_audit.json",
           "exists": true,
-          "generated_at": "2027-01-01T21:13:05Z"
+          "generated_at": "2027-01-01T21:21:59Z"
         },
         "primary_isin_completeness": {
           "path": "data/reports/primary_isin_completeness.json",
@@ -811,16 +811,16 @@
       }
     },
     "entry_quality_command_report": {
-      "passed": false,
-      "generated_at": "2027-01-01T21:12:44Z",
+      "passed": true,
+      "generated_at": "2027-01-01T21:21:39Z",
       "missing_meta_keys": [],
       "missing_keys": [],
       "mismatched_counts": {},
       "command_report": {
-        "allowed_warn_count": 95,
+        "allowed_warn_count": 93,
         "passed": true,
         "quarantine_count": 0,
-        "stale_allowlist_count": 2,
+        "stale_allowlist_count": 0,
         "unexpected_warn_count": 0,
         "warn_count": 93
       },
