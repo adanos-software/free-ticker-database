@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2027-01-01T11:52:26Z",
+    "generated_at": "2026-12-31T21:37:16Z",
     "rows": 103485,
     "csv_out": "data/reports/entry_quality.csv",
     "source_files": {
@@ -14,8 +14,8 @@
   },
   "summary": {
     "status_counts": {
-      "notice": 118,
-      "pass": 92016,
+      "notice": 117,
+      "pass": 92017,
       "source_gap": 11258,
       "warn": 93
     },
@@ -27,16 +27,16 @@
     },
     "severity_counts": {
       "high": 62,
-      "low": 123,
+      "low": 122,
       "medium": 33,
-      "source_gap": 11531
+      "source_gap": 11532
     },
     "issue_counts": {
       "official_reference_gap": 6813,
       "venue_missing_official_source": 3287,
-      "expected_missing_primary_isin": 913,
+      "expected_missing_primary_isin": 914,
       "missing_stock_sector": 438,
-      "low_company_name_overlap": 123,
+      "low_company_name_overlap": 122,
       "missing_etf_category": 80,
       "official_isin_mismatch": 34,
       "official_name_mismatch": 33,
@@ -59,9 +59,9 @@
       {
         "exchange": "FSX",
         "source_gap": 551,
-        "pass": 7580,
+        "pass": 7581,
         "warn": 4,
-        "notice": 8
+        "notice": 7
       },
       {
         "exchange": "BATS",
@@ -70,8 +70,8 @@
       },
       {
         "exchange": "NASDAQ",
-        "source_gap": 306,
-        "pass": 4528,
+        "source_gap": 307,
+        "pass": 4527,
         "notice": 6,
         "warn": 2
       },
@@ -397,24 +397,6 @@
           "field": "exchange",
           "value": "KRX",
           "message": "Venue has official source coverage, but this row lacks an active official reference match."
-        }
-      ]
-    },
-    {
-      "listing_key": "SZSE::002291",
-      "ticker": "002291",
-      "exchange": "SZSE",
-      "asset_type": "Stock",
-      "quality_status": "notice",
-      "quality_score": 85,
-      "recommended_action": "review_when_tuning_aliases",
-      "issues": [
-        {
-          "issue_type": "low_company_name_overlap",
-          "severity": "low",
-          "field": "aliases",
-          "value": "foshan saturday shoes",
-          "message": "Alias has weak lexical overlap with the company or fund name."
         }
       ]
     },
@@ -1506,24 +1488,6 @@
       ]
     },
     {
-      "listing_key": "HKEX::02904",
-      "ticker": "02904",
-      "exchange": "HKEX",
-      "asset_type": "Stock",
-      "quality_status": "source_gap",
-      "quality_score": 90,
-      "recommended_action": "find_source_or_keep_scoped_gap",
-      "issues": [
-        {
-          "issue_type": "missing_stock_sector",
-          "severity": "source_gap",
-          "field": "stock_sector",
-          "value": "",
-          "message": "Core stock listing has no stock_sector."
-        }
-      ]
-    },
-    {
       "listing_key": "HKEX::02908",
       "ticker": "02908",
       "exchange": "HKEX",
@@ -1570,6 +1534,24 @@
           "field": "exchange",
           "value": "HKEX",
           "message": "Venue has official source coverage, but this row lacks an active official reference match."
+        }
+      ]
+    },
+    {
+      "listing_key": "HKEX::02904",
+      "ticker": "02904",
+      "exchange": "HKEX",
+      "asset_type": "Stock",
+      "quality_status": "source_gap",
+      "quality_score": 90,
+      "recommended_action": "find_source_or_keep_scoped_gap",
+      "issues": [
+        {
+          "issue_type": "missing_stock_sector",
+          "severity": "source_gap",
+          "field": "stock_sector",
+          "value": "",
+          "message": "Core stock listing has no stock_sector."
         }
       ]
     },
@@ -3735,24 +3717,6 @@
       ]
     },
     {
-      "listing_key": "HKEX::08208",
-      "ticker": "08208",
-      "exchange": "HKEX",
-      "asset_type": "Stock",
-      "quality_status": "source_gap",
-      "quality_score": 90,
-      "recommended_action": "find_source_or_keep_scoped_gap",
-      "issues": [
-        {
-          "issue_type": "missing_stock_sector",
-          "severity": "source_gap",
-          "field": "stock_sector",
-          "value": "",
-          "message": "Core stock listing has no stock_sector."
-        }
-      ]
-    },
-    {
       "listing_key": "KRX::082640",
       "ticker": "082640",
       "exchange": "KRX",
@@ -3785,6 +3749,24 @@
           "field": "exchange",
           "value": "KOSDAQ",
           "message": "Venue has official source coverage, but this row lacks an active official reference match."
+        }
+      ]
+    },
+    {
+      "listing_key": "HKEX::08208",
+      "ticker": "08208",
+      "exchange": "HKEX",
+      "asset_type": "Stock",
+      "quality_status": "source_gap",
+      "quality_score": 90,
+      "recommended_action": "find_source_or_keep_scoped_gap",
+      "issues": [
+        {
+          "issue_type": "missing_stock_sector",
+          "severity": "source_gap",
+          "field": "stock_sector",
+          "value": "",
+          "message": "Core stock listing has no stock_sector."
         }
       ]
     },
@@ -4022,24 +4004,6 @@
       ]
     },
     {
-      "listing_key": "HKEX::08592",
-      "ticker": "08592",
-      "exchange": "HKEX",
-      "asset_type": "Stock",
-      "quality_status": "source_gap",
-      "quality_score": 90,
-      "recommended_action": "find_source_or_keep_scoped_gap",
-      "issues": [
-        {
-          "issue_type": "missing_stock_sector",
-          "severity": "source_gap",
-          "field": "stock_sector",
-          "value": "",
-          "message": "Core stock listing has no stock_sector."
-        }
-      ]
-    },
-    {
       "listing_key": "HKEX::08603",
       "ticker": "08603",
       "exchange": "HKEX",
@@ -4072,6 +4036,24 @@
           "field": "exchange",
           "value": "XSTU",
           "message": "Venue has no official source coverage in the current masterfile layer."
+        }
+      ]
+    },
+    {
+      "listing_key": "HKEX::08592",
+      "ticker": "08592",
+      "exchange": "HKEX",
+      "asset_type": "Stock",
+      "quality_status": "source_gap",
+      "quality_score": 90,
+      "recommended_action": "find_source_or_keep_scoped_gap",
+      "issues": [
+        {
+          "issue_type": "missing_stock_sector",
+          "severity": "source_gap",
+          "field": "stock_sector",
+          "value": "",
+          "message": "Core stock listing has no stock_sector."
         }
       ]
     },
@@ -11109,24 +11091,6 @@
       ]
     },
     {
-      "listing_key": "FSX::2AV",
-      "ticker": "2AV",
-      "exchange": "FSX",
-      "asset_type": "Stock",
-      "quality_status": "source_gap",
-      "quality_score": 90,
-      "recommended_action": "find_source_or_keep_scoped_gap",
-      "issues": [
-        {
-          "issue_type": "official_reference_gap",
-          "severity": "source_gap",
-          "field": "exchange",
-          "value": "FSX",
-          "message": "Venue has official source coverage, but this row lacks an active official reference match."
-        }
-      ]
-    },
-    {
       "listing_key": "XSTU::2B5",
       "ticker": "2B5",
       "exchange": "XSTU",
@@ -11159,6 +11123,24 @@
           "field": "exchange",
           "value": "XDUS",
           "message": "Venue has no official source coverage in the current masterfile layer."
+        }
+      ]
+    },
+    {
+      "listing_key": "FSX::2AV",
+      "ticker": "2AV",
+      "exchange": "FSX",
+      "asset_type": "Stock",
+      "quality_status": "source_gap",
+      "quality_score": 90,
+      "recommended_action": "find_source_or_keep_scoped_gap",
+      "issues": [
+        {
+          "issue_type": "official_reference_gap",
+          "severity": "source_gap",
+          "field": "exchange",
+          "value": "FSX",
+          "message": "Venue has official source coverage, but this row lacks an active official reference match."
         }
       ]
     },
@@ -18548,6 +18530,24 @@
           "field": "exchange",
           "value": "XSTU",
           "message": "Venue has no official source coverage in the current masterfile layer."
+        }
+      ]
+    },
+    {
+      "listing_key": "SZSE::002291",
+      "ticker": "002291",
+      "exchange": "SZSE",
+      "asset_type": "Stock",
+      "quality_status": "notice",
+      "quality_score": 85,
+      "recommended_action": "review_when_tuning_aliases",
+      "issues": [
+        {
+          "issue_type": "low_company_name_overlap",
+          "severity": "low",
+          "field": "aliases",
+          "value": "foshan saturday shoes",
+          "message": "Alias has weak lexical overlap with the company or fund name."
         }
       ]
     }
