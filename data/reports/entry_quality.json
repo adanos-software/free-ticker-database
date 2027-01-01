@@ -14,8 +14,8 @@
   },
   "summary": {
     "status_counts": {
-      "notice": 116,
-      "pass": 92017,
+      "notice": 117,
+      "pass": 92016,
       "source_gap": 11259,
       "warn": 93
     },
@@ -27,7 +27,7 @@
     },
     "severity_counts": {
       "high": 62,
-      "low": 121,
+      "low": 122,
       "medium": 33,
       "source_gap": 11533
     },
@@ -36,7 +36,7 @@
       "venue_missing_official_source": 3287,
       "expected_missing_primary_isin": 914,
       "missing_stock_sector": 439,
-      "low_company_name_overlap": 121,
+      "low_company_name_overlap": 122,
       "missing_etf_category": 80,
       "official_isin_mismatch": 34,
       "official_name_mismatch": 33,
@@ -18534,20 +18534,20 @@
       ]
     },
     {
-      "listing_key": "FSX::5OV0",
-      "ticker": "5OV0",
-      "exchange": "FSX",
+      "listing_key": "SZSE::002291",
+      "ticker": "002291",
+      "exchange": "SZSE",
       "asset_type": "Stock",
-      "quality_status": "source_gap",
-      "quality_score": 90,
-      "recommended_action": "find_source_or_keep_scoped_gap",
+      "quality_status": "notice",
+      "quality_score": 85,
+      "recommended_action": "review_when_tuning_aliases",
       "issues": [
         {
-          "issue_type": "missing_stock_sector",
-          "severity": "source_gap",
-          "field": "stock_sector",
-          "value": "",
-          "message": "Core stock listing has no stock_sector."
+          "issue_type": "low_company_name_overlap",
+          "severity": "low",
+          "field": "aliases",
+          "value": "foshan saturday shoes",
+          "message": "Alias has weak lexical overlap with the company or fund name."
         }
       ]
     }
