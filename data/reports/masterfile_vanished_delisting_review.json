@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-31T14:19:57Z",
+  "generated_at": "2027-01-01T14:53:04Z",
   "policy": "feed_delisting_classifier_not_direct_deletion",
   "rotation_diff_json": "data/reports/masterfile_rotation_diff.json",
-  "vanished_reference_rows": 1390,
-  "rotation_vanished_rows": 38,
-  "backlog_rows": 1352,
-  "still_in_database": 1374,
+  "vanished_reference_rows": 1403,
+  "rotation_vanished_rows": 29,
+  "backlog_rows": 1374,
+  "still_in_database": 1388,
   "classifier_counts": {
-    "manual_rename_vs_delisting_required": 1374,
-    "not_in_database": 16
+    "manual_rename_vs_delisting_required": 1388,
+    "not_in_database": 15
   },
   "applied_drops": 0,
   "notes": [
     "Vanished official-reference rows are classified; listings are not dropped from this report.",
-    "Rotation vanished rows: 38; still-in-database backlog carried: 1352.",
-    "Still in database: 1374; not in database: 16.",
+    "Rotation vanished rows: 29; still-in-database backlog carried: 1374.",
+    "Still in database: 1388; not in database: 15.",
     "Applied drops from this classifier: 0."
   ],
   "rows": [
@@ -1197,86 +1197,6 @@
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
       "origin": "backlog"
-    },
-    {
-      "ticker": "S0083",
-      "exchange": "BME",
-      "name": "ALAR 2.000",
-      "isin": "ES0107601033",
-      "classification": "master_absent",
-      "source_key": "bme_security_prices_directory",
-      "source_url": "https://apiweb.bolsasymercados.es/Market/v1/EQ/ListedCompanies",
-      "evidence_source_key": "",
-      "evidence_source_url": "",
-      "evidence_observation_id": "",
-      "evidence_observed_at": "",
-      "official_name": "ALAR 2.000",
-      "listing_name": "",
-      "listing_isin": "",
-      "still_in_database": false,
-      "classifier_action": "not_in_database",
-      "would_apply_drop": false,
-      "origin": "rotation"
-    },
-    {
-      "ticker": "S3129",
-      "exchange": "BME",
-      "name": "ALKARIKA",
-      "isin": "ES0169092030",
-      "classification": "master_absent",
-      "source_key": "bme_security_prices_directory",
-      "source_url": "https://apiweb.bolsasymercados.es/Market/v1/EQ/ListedCompanies",
-      "evidence_source_key": "",
-      "evidence_source_url": "",
-      "evidence_observation_id": "",
-      "evidence_observed_at": "",
-      "official_name": "ALKARIKA",
-      "listing_name": "",
-      "listing_isin": "",
-      "still_in_database": false,
-      "classifier_action": "not_in_database",
-      "would_apply_drop": false,
-      "origin": "rotation"
-    },
-    {
-      "ticker": "SCALD",
-      "exchange": "BME",
-      "name": "ALDICER",
-      "isin": "ES0105976007",
-      "classification": "master_absent",
-      "source_key": "bme_security_prices_directory",
-      "source_url": "https://apiweb.bolsasymercados.es/Market/v1/EQ/ListedCompanies",
-      "evidence_source_key": "",
-      "evidence_source_url": "",
-      "evidence_observation_id": "",
-      "evidence_observed_at": "",
-      "official_name": "ALDICER",
-      "listing_name": "",
-      "listing_isin": "",
-      "still_in_database": false,
-      "classifier_action": "not_in_database",
-      "would_apply_drop": false,
-      "origin": "rotation"
-    },
-    {
-      "ticker": "SL088",
-      "exchange": "BME",
-      "name": "ALGENID INVERSIONES",
-      "isin": "ES0108015035",
-      "classification": "master_absent",
-      "source_key": "bme_security_prices_directory",
-      "source_url": "https://apiweb.bolsasymercados.es/Market/v1/EQ/ListedCompanies",
-      "evidence_source_key": "",
-      "evidence_source_url": "",
-      "evidence_observation_id": "",
-      "evidence_observed_at": "",
-      "official_name": "ALGENID INVERSIONES",
-      "listing_name": "",
-      "listing_isin": "",
-      "still_in_database": false,
-      "classifier_action": "not_in_database",
-      "would_apply_drop": false,
-      "origin": "rotation"
     },
     {
       "ticker": "TRG",
@@ -5956,7 +5876,7 @@
       "still_in_database": true,
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
-      "origin": "rotation"
+      "origin": "backlog"
     },
     {
       "ticker": "ALNMR",
@@ -6196,7 +6116,7 @@
       "still_in_database": true,
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
-      "origin": "rotation"
+      "origin": "backlog"
     },
     {
       "ticker": "LHYFE",
@@ -6279,26 +6199,6 @@
       "origin": "backlog"
     },
     {
-      "ticker": "MLALE",
-      "exchange": "Euronext",
-      "name": "UCAPITAL GLOBAL",
-      "isin": "GB00BJ9M4V82",
-      "classification": "master_absent",
-      "source_key": "euronext_equities",
-      "source_url": "https://live.euronext.com/pd_es/data/stocks/download?mics=dm_all_stock",
-      "evidence_source_key": "",
-      "evidence_source_url": "",
-      "evidence_observation_id": "",
-      "evidence_observed_at": "",
-      "official_name": "UCAPITAL GLOBAL",
-      "listing_name": "",
-      "listing_isin": "",
-      "still_in_database": false,
-      "classifier_action": "not_in_database",
-      "would_apply_drop": false,
-      "origin": "rotation"
-    },
-    {
       "ticker": "MLALV",
       "exchange": "Euronext",
       "name": "ALVEEN",
@@ -6336,7 +6236,7 @@
       "still_in_database": true,
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
-      "origin": "rotation"
+      "origin": "backlog"
     },
     {
       "ticker": "MLIFC",
@@ -7176,7 +7076,7 @@
       "still_in_database": true,
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
-      "origin": "rotation"
+      "origin": "backlog"
     },
     {
       "ticker": "2BG",
@@ -7857,26 +7757,6 @@
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
       "origin": "backlog"
-    },
-    {
-      "ticker": "5VF0",
-      "exchange": "FSX",
-      "name": "FAR.FUT.IN.A 26  DL-,0001",
-      "isin": "US3073598696",
-      "classification": "master_absent",
-      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
-      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
-      "evidence_source_key": "",
-      "evidence_source_url": "",
-      "evidence_observation_id": "",
-      "evidence_observed_at": "",
-      "official_name": "FAR.FUT.IN.A 26  DL-,0001",
-      "listing_name": "",
-      "listing_isin": "",
-      "still_in_database": false,
-      "classifier_action": "not_in_database",
-      "would_apply_drop": false,
-      "origin": "rotation"
     },
     {
       "ticker": "5ZO0",
@@ -8839,26 +8719,6 @@
       "origin": "backlog"
     },
     {
-      "ticker": "91E3",
-      "exchange": "FSX",
-      "name": "TAYLOR MARITIME LTD.",
-      "isin": "GG00C0G4QJ50",
-      "classification": "master_absent",
-      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
-      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
-      "evidence_source_key": "",
-      "evidence_source_url": "",
-      "evidence_observation_id": "",
-      "evidence_observed_at": "",
-      "official_name": "TAYLOR MARITIME LTD.",
-      "listing_name": "",
-      "listing_isin": "",
-      "still_in_database": false,
-      "classifier_action": "not_in_database",
-      "would_apply_drop": false,
-      "origin": "rotation"
-    },
-    {
       "ticker": "927",
       "exchange": "FSX",
       "name": "KRONA PUBLIC REAL ESTATE",
@@ -9091,7 +8951,7 @@
       "evidence_observation_id": "",
       "evidence_observed_at": "",
       "official_name": "ALL FOR ONE GROUP NA O.N.",
-      "listing_name": "All For One Steeb AG",
+      "listing_name": "All for One Group SE",
       "listing_isin": "DE0005110001",
       "still_in_database": true,
       "classifier_action": "manual_rename_vs_delisting_required",
@@ -9276,7 +9136,7 @@
       "still_in_database": true,
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
-      "origin": "rotation"
+      "origin": "backlog"
     },
     {
       "ticker": "ATI",
@@ -9517,26 +9377,6 @@
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
       "origin": "backlog"
-    },
-    {
-      "ticker": "C8V",
-      "exchange": "FSX",
-      "name": "EVOKE PLC         LS-,005",
-      "isin": "GI000A0F6407",
-      "classification": "master_absent",
-      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
-      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
-      "evidence_source_key": "",
-      "evidence_source_url": "",
-      "evidence_observation_id": "",
-      "evidence_observed_at": "",
-      "official_name": "EVOKE PLC         LS-,005",
-      "listing_name": "",
-      "listing_isin": "",
-      "still_in_database": false,
-      "classifier_action": "not_in_database",
-      "would_apply_drop": false,
-      "origin": "rotation"
     },
     {
       "ticker": "CCY",
@@ -9876,7 +9716,7 @@
       "still_in_database": true,
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
-      "origin": "rotation"
+      "origin": "backlog"
     },
     {
       "ticker": "E3O1",
@@ -10017,46 +9857,6 @@
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
       "origin": "backlog"
-    },
-    {
-      "ticker": "EGRE",
-      "exchange": "FSX",
-      "name": "BNPPE-GROWTH EUROPE EOA",
-      "isin": "LU2244387887",
-      "classification": "master_absent",
-      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
-      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
-      "evidence_source_key": "",
-      "evidence_source_url": "",
-      "evidence_observation_id": "",
-      "evidence_observed_at": "",
-      "official_name": "BNPPE-GROWTH EUROPE EOA",
-      "listing_name": "",
-      "listing_isin": "",
-      "still_in_database": false,
-      "classifier_action": "not_in_database",
-      "would_apply_drop": false,
-      "origin": "rotation"
-    },
-    {
-      "ticker": "ELP1",
-      "exchange": "FSX",
-      "name": "C. PARAN. EN. PREF.ADR 4",
-      "isin": "US20441B6056",
-      "classification": "master_absent",
-      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
-      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
-      "evidence_source_key": "",
-      "evidence_source_url": "",
-      "evidence_observation_id": "",
-      "evidence_observed_at": "",
-      "official_name": "C. PARAN. EN. PREF.ADR 4",
-      "listing_name": "",
-      "listing_isin": "",
-      "still_in_database": false,
-      "classifier_action": "not_in_database",
-      "would_apply_drop": false,
-      "origin": "rotation"
     },
     {
       "ticker": "EN2",
@@ -10659,26 +10459,6 @@
       "origin": "backlog"
     },
     {
-      "ticker": "JC7",
-      "exchange": "FSX",
-      "name": "POWERHOUSE VENTURES LTD",
-      "isin": "NZPVLE0001S6",
-      "classification": "master_absent",
-      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
-      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
-      "evidence_source_key": "",
-      "evidence_source_url": "",
-      "evidence_observation_id": "",
-      "evidence_observed_at": "",
-      "official_name": "POWERHOUSE VENTURES LTD",
-      "listing_name": "",
-      "listing_isin": "",
-      "still_in_database": false,
-      "classifier_action": "not_in_database",
-      "would_apply_drop": false,
-      "origin": "rotation"
-    },
-    {
       "ticker": "JL4",
       "exchange": "FSX",
       "name": "BLENDER BITES LTD.",
@@ -11179,26 +10959,6 @@
       "origin": "backlog"
     },
     {
-      "ticker": "N4G0",
-      "exchange": "FSX",
-      "name": "THE NAGA GROUP AG NA O.N.",
-      "isin": "DE000A41YCM0",
-      "classification": "master_absent",
-      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
-      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
-      "evidence_source_key": "",
-      "evidence_source_url": "",
-      "evidence_observation_id": "",
-      "evidence_observed_at": "",
-      "official_name": "THE NAGA GROUP AG NA O.N.",
-      "listing_name": "",
-      "listing_isin": "",
-      "still_in_database": false,
-      "classifier_action": "not_in_database",
-      "would_apply_drop": false,
-      "origin": "rotation"
-    },
-    {
       "ticker": "N7S0",
       "exchange": "FSX",
       "name": "HYPER BIT TECHNOLOGIES",
@@ -11559,46 +11319,6 @@
       "origin": "backlog"
     },
     {
-      "ticker": "QUED",
-      "exchange": "FSX",
-      "name": "BNPPE-QUALITY EUROPE DEO",
-      "isin": "LU1481201611",
-      "classification": "master_absent",
-      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
-      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
-      "evidence_source_key": "",
-      "evidence_source_url": "",
-      "evidence_observation_id": "",
-      "evidence_observed_at": "",
-      "official_name": "BNPPE-QUALITY EUROPE DEO",
-      "listing_name": "",
-      "listing_isin": "",
-      "still_in_database": false,
-      "classifier_action": "not_in_database",
-      "would_apply_drop": false,
-      "origin": "rotation"
-    },
-    {
-      "ticker": "QUEU",
-      "exchange": "FSX",
-      "name": "BNPPE-QUALITY EUROPE CEO",
-      "isin": "LU1377382103",
-      "classification": "master_absent",
-      "source_key": "deutsche_boerse_frankfurt_all_tradable_equities",
-      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/2289108/3a67eacf4ad3419344f37b88a755943f/data/t7-xfra-BF-allTradableInstruments.csv",
-      "evidence_source_key": "",
-      "evidence_source_url": "",
-      "evidence_observation_id": "",
-      "evidence_observed_at": "",
-      "official_name": "BNPPE-QUALITY EUROPE CEO",
-      "listing_name": "",
-      "listing_isin": "",
-      "still_in_database": false,
-      "classifier_action": "not_in_database",
-      "would_apply_drop": false,
-      "origin": "rotation"
-    },
-    {
       "ticker": "R1EA",
       "exchange": "FSX",
       "name": "EV RESOURCES LTD.",
@@ -11636,7 +11356,7 @@
       "still_in_database": true,
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
-      "origin": "rotation"
+      "origin": "backlog"
     },
     {
       "ticker": "R35",
@@ -12136,7 +11856,7 @@
       "still_in_database": true,
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
-      "origin": "rotation"
+      "origin": "backlog"
     },
     {
       "ticker": "UER0",
@@ -18536,7 +18256,7 @@
       "still_in_database": true,
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
-      "origin": "rotation"
+      "origin": "backlog"
     },
     {
       "ticker": "UCAL",
@@ -19159,26 +18879,6 @@
       "origin": "backlog"
     },
     {
-      "ticker": "SLND-WT",
-      "exchange": "NYSE",
-      "name": "Southland Holdings, Inc.",
-      "isin": "",
-      "classification": "master_absent",
-      "source_key": "sec_company_tickers_exchange",
-      "source_url": "https://www.sec.gov/files/company_tickers_exchange.json",
-      "evidence_source_key": "",
-      "evidence_source_url": "",
-      "evidence_observation_id": "",
-      "evidence_observed_at": "",
-      "official_name": "Southland Holdings, Inc.",
-      "listing_name": "",
-      "listing_isin": "",
-      "still_in_database": false,
-      "classifier_action": "not_in_database",
-      "would_apply_drop": false,
-      "origin": "rotation"
-    },
-    {
       "ticker": "TWO",
       "exchange": "NYSE",
       "name": "TWO HARBORS INVESTMENT CORP.",
@@ -19396,7 +19096,7 @@
       "still_in_database": true,
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
-      "origin": "rotation"
+      "origin": "backlog"
     },
     {
       "ticker": "OILT",
@@ -19476,7 +19176,7 @@
       "still_in_database": true,
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
-      "origin": "rotation"
+      "origin": "backlog"
     },
     {
       "ticker": "VIDI",
@@ -19496,7 +19196,7 @@
       "still_in_database": true,
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
-      "origin": "rotation"
+      "origin": "backlog"
     },
     {
       "ticker": "VUSE",
@@ -19516,7 +19216,7 @@
       "still_in_database": true,
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
-      "origin": "rotation"
+      "origin": "backlog"
     },
     {
       "ticker": "XQBT",
@@ -19571,12 +19271,12 @@
       "evidence_observation_id": "",
       "evidence_observed_at": "",
       "official_name": "Legacy Education Inc. Common Stock",
-      "listing_name": "Legacy Education Inc.",
-      "listing_isin": "US52474R2076",
-      "still_in_database": true,
-      "classifier_action": "manual_rename_vs_delisting_required",
+      "listing_name": "",
+      "listing_isin": "",
+      "still_in_database": false,
+      "classifier_action": "not_in_database",
       "would_apply_drop": false,
-      "origin": "rotation"
+      "origin": "backlog"
     },
     {
       "ticker": "MYND",
@@ -20096,7 +19796,7 @@
       "still_in_database": true,
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
-      "origin": "rotation"
+      "origin": "backlog"
     },
     {
       "ticker": "FMBM",
@@ -21119,6 +20819,26 @@
       "origin": "backlog"
     },
     {
+      "ticker": "LYY",
+      "exchange": "SGX",
+      "name": "SinoCloud Grp",
+      "isin": "BMG8191N2038",
+      "classification": "master_absent",
+      "source_key": "sgx_securities_prices",
+      "source_url": "https://api.sgx.com/securities/v1.1",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "SinoCloud Grp",
+      "listing_name": "SinoCloud Grp",
+      "listing_isin": "BMG8191N2038",
+      "still_in_database": true,
+      "classifier_action": "manual_rename_vs_delisting_required",
+      "would_apply_drop": false,
+      "origin": "rotation"
+    },
+    {
       "ticker": "SJJR",
       "exchange": "SGX",
       "name": "First Sponsor Gp R1",
@@ -21959,6 +21679,26 @@
       "origin": "backlog"
     },
     {
+      "ticker": "MGDO",
+      "exchange": "TASE",
+      "name": "MEGIDO",
+      "isin": "IL0012166059",
+      "classification": "master_absent",
+      "source_key": "tase_securities_marketdata",
+      "source_url": "https://api.tase.co.il/api/security/securitiesmarketdata",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "MEGIDO",
+      "listing_name": "",
+      "listing_isin": "",
+      "still_in_database": false,
+      "classifier_action": "not_in_database",
+      "would_apply_drop": false,
+      "origin": "rotation"
+    },
+    {
       "ticker": "NFTA",
       "exchange": "TASE",
       "name": "NAPHTHA",
@@ -21997,6 +21737,26 @@
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
       "origin": "backlog"
+    },
+    {
+      "ticker": "RAVD",
+      "exchange": "TASE",
+      "name": "RAVAD",
+      "isin": "IL0005260125",
+      "classification": "master_absent",
+      "source_key": "tase_securities_marketdata",
+      "source_url": "https://api.tase.co.il/api/security/securitiesmarketdata",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "RAVAD",
+      "listing_name": "Ravad Ltd",
+      "listing_isin": "IL0005260125",
+      "still_in_database": true,
+      "classifier_action": "manual_rename_vs_delisting_required",
+      "would_apply_drop": false,
+      "origin": "rotation"
     },
     {
       "ticker": "TCH-F108",
@@ -22059,6 +21819,46 @@
       "origin": "backlog"
     },
     {
+      "ticker": "UNVO-M",
+      "exchange": "TASE",
+      "name": "UNIVO-M",
+      "isin": "IL0010935588",
+      "classification": "master_absent",
+      "source_key": "tase_securities_marketdata",
+      "source_url": "https://api.tase.co.il/api/security/securitiesmarketdata",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "UNIVO-M",
+      "listing_name": "",
+      "listing_isin": "",
+      "still_in_database": false,
+      "classifier_action": "not_in_database",
+      "would_apply_drop": false,
+      "origin": "rotation"
+    },
+    {
+      "ticker": "YBRD",
+      "exchange": "TASE",
+      "name": "Y.B RENEWAL",
+      "isin": "IL0001110134",
+      "classification": "master_absent",
+      "source_key": "tase_securities_marketdata",
+      "source_url": "https://api.tase.co.il/api/security/securitiesmarketdata",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "Y.B RENEWAL",
+      "listing_name": "",
+      "listing_isin": "",
+      "still_in_database": false,
+      "classifier_action": "not_in_database",
+      "would_apply_drop": false,
+      "origin": "rotation"
+    },
+    {
       "ticker": "00793B",
       "exchange": "TPEX",
       "name": "CAPITAL ICE 15+ YEAR AAA-A US HEALTHCARE EXCHANGE TRADED FUND",
@@ -22099,6 +21899,26 @@
       "origin": "backlog"
     },
     {
+      "ticker": "00986B",
+      "exchange": "TPEX",
+      "name": "Franklin Templeton SinoAm 10+ Year Investment Grade US Banking Bond ETF",
+      "isin": "TW00000986B9",
+      "classification": "master_absent",
+      "source_key": "tpex_etf_filter",
+      "source_url": "https://info.tpex.org.tw/ETF/en/filter.html",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "Franklin Templeton SinoAm 10+ Year Investment Grade US Banking Bond ETF",
+      "listing_name": "Franklin Templeton SinoAm 10+ Year Investment Grade US Banking Bond ETF",
+      "listing_isin": "TW00000986B9",
+      "still_in_database": true,
+      "classifier_action": "manual_rename_vs_delisting_required",
+      "would_apply_drop": false,
+      "origin": "rotation"
+    },
+    {
       "ticker": "2249",
       "exchange": "TPEX",
       "name": "湧盛電機股份有限公司",
@@ -22137,6 +21957,26 @@
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
       "origin": "backlog"
+    },
+    {
+      "ticker": "2760",
+      "exchange": "TPEX",
+      "name": "巨宇翔股份有限公司",
+      "isin": "TW0002760B13",
+      "classification": "master_absent",
+      "source_key": "tpex_emerging_basic_info",
+      "source_url": "https://mopsfin.twse.com.tw/opendata/t187ap03_R.csv",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "巨宇翔股份有限公司",
+      "listing_name": "Chu Yu Hsiang Co., Ltd",
+      "listing_isin": "TW0002760B13",
+      "still_in_database": true,
+      "classifier_action": "manual_rename_vs_delisting_required",
+      "would_apply_drop": false,
+      "origin": "rotation"
     },
     {
       "ticker": "2938",
@@ -22239,6 +22079,46 @@
       "origin": "backlog"
     },
     {
+      "ticker": "4565",
+      "exchange": "TPEX",
+      "name": "宏偉電機工業股份有限公司",
+      "isin": "TW0004565B16",
+      "classification": "master_absent",
+      "source_key": "tpex_emerging_basic_info",
+      "source_url": "https://mopsfin.twse.com.tw/opendata/t187ap03_R.csv",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "宏偉電機工業股份有限公司",
+      "listing_name": "Hong-Wei Electrical Industry & Co., Ltd.",
+      "listing_isin": "TW0004565B16",
+      "still_in_database": true,
+      "classifier_action": "manual_rename_vs_delisting_required",
+      "would_apply_drop": false,
+      "origin": "rotation"
+    },
+    {
+      "ticker": "6599",
+      "exchange": "TPEX",
+      "name": "普達系統股份有限公司",
+      "isin": "TW0006599B11",
+      "classification": "master_absent",
+      "source_key": "tpex_emerging_basic_info",
+      "source_url": "https://mopsfin.twse.com.tw/opendata/t187ap03_R.csv",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "普達系統股份有限公司",
+      "listing_name": "",
+      "listing_isin": "",
+      "still_in_database": false,
+      "classifier_action": "not_in_database",
+      "would_apply_drop": false,
+      "origin": "rotation"
+    },
+    {
       "ticker": "6618",
       "exchange": "TPEX",
       "name": "永虹先進材料股份有限公司",
@@ -22257,6 +22137,26 @@
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
       "origin": "backlog"
+    },
+    {
+      "ticker": "6639",
+      "exchange": "TPEX",
+      "name": "源大環能股份有限公司",
+      "isin": "TW0006639B13",
+      "classification": "master_absent",
+      "source_key": "tpex_emerging_basic_info",
+      "source_url": "https://mopsfin.twse.com.tw/opendata/t187ap03_R.csv",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "源大環能股份有限公司",
+      "listing_name": "Grand Green Energy Co., LTD.",
+      "listing_isin": "TW0006639B13",
+      "still_in_database": true,
+      "classifier_action": "manual_rename_vs_delisting_required",
+      "would_apply_drop": false,
+      "origin": "rotation"
     },
     {
       "ticker": "6825",
@@ -22317,6 +22217,186 @@
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
       "origin": "backlog"
+    },
+    {
+      "ticker": "7752",
+      "exchange": "TPEX",
+      "name": "世紀樺欣風能股份有限公司",
+      "isin": "TW0007752B12",
+      "classification": "master_absent",
+      "source_key": "tpex_emerging_basic_info",
+      "source_url": "https://mopsfin.twse.com.tw/opendata/t187ap03_R.csv",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "世紀樺欣風能股份有限公司",
+      "listing_name": "世紀樺欣風能股份有限公司",
+      "listing_isin": "TW0007752B12",
+      "still_in_database": true,
+      "classifier_action": "manual_rename_vs_delisting_required",
+      "would_apply_drop": false,
+      "origin": "rotation"
+    },
+    {
+      "ticker": "7762",
+      "exchange": "TPEX",
+      "name": "吉晟生技股份有限公司",
+      "isin": "TW0007762B10",
+      "classification": "master_absent",
+      "source_key": "tpex_emerging_basic_info",
+      "source_url": "https://mopsfin.twse.com.tw/opendata/t187ap03_R.csv",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "吉晟生技股份有限公司",
+      "listing_name": "",
+      "listing_isin": "",
+      "still_in_database": false,
+      "classifier_action": "not_in_database",
+      "would_apply_drop": false,
+      "origin": "rotation"
+    },
+    {
+      "ticker": "7801",
+      "exchange": "TPEX",
+      "name": "華芸科技股份有限公司",
+      "isin": "TW0007801B13",
+      "classification": "master_absent",
+      "source_key": "tpex_emerging_basic_info",
+      "source_url": "https://mopsfin.twse.com.tw/opendata/t187ap03_R.csv",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "華芸科技股份有限公司",
+      "listing_name": "",
+      "listing_isin": "",
+      "still_in_database": false,
+      "classifier_action": "not_in_database",
+      "would_apply_drop": false,
+      "origin": "rotation"
+    },
+    {
+      "ticker": "7843",
+      "exchange": "TPEX",
+      "name": "英柏得科技股份有限公司",
+      "isin": "TW0007843B13",
+      "classification": "master_absent",
+      "source_key": "tpex_emerging_basic_info",
+      "source_url": "https://mopsfin.twse.com.tw/opendata/t187ap03_R.csv",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "英柏得科技股份有限公司",
+      "listing_name": "",
+      "listing_isin": "",
+      "still_in_database": false,
+      "classifier_action": "not_in_database",
+      "would_apply_drop": false,
+      "origin": "rotation"
+    },
+    {
+      "ticker": "7861",
+      "exchange": "TPEX",
+      "name": "貝爾威勒電子股份有限公司",
+      "isin": "TW0007861B10",
+      "classification": "master_absent",
+      "source_key": "tpex_emerging_basic_info",
+      "source_url": "https://mopsfin.twse.com.tw/opendata/t187ap03_R.csv",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "貝爾威勒電子股份有限公司",
+      "listing_name": "",
+      "listing_isin": "",
+      "still_in_database": false,
+      "classifier_action": "not_in_database",
+      "would_apply_drop": false,
+      "origin": "rotation"
+    },
+    {
+      "ticker": "7872",
+      "exchange": "TPEX",
+      "name": "登豐微電子股份有限公司",
+      "isin": "TW0007872B17",
+      "classification": "master_absent",
+      "source_key": "tpex_emerging_basic_info",
+      "source_url": "https://mopsfin.twse.com.tw/opendata/t187ap03_R.csv",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "登豐微電子股份有限公司",
+      "listing_name": "",
+      "listing_isin": "",
+      "still_in_database": false,
+      "classifier_action": "not_in_database",
+      "would_apply_drop": false,
+      "origin": "rotation"
+    },
+    {
+      "ticker": "7881",
+      "exchange": "TPEX",
+      "name": "科明儀器股份有限公司",
+      "isin": "TW0007881B16",
+      "classification": "master_absent",
+      "source_key": "tpex_emerging_basic_info",
+      "source_url": "https://mopsfin.twse.com.tw/opendata/t187ap03_R.csv",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "科明儀器股份有限公司",
+      "listing_name": "",
+      "listing_isin": "",
+      "still_in_database": false,
+      "classifier_action": "not_in_database",
+      "would_apply_drop": false,
+      "origin": "rotation"
+    },
+    {
+      "ticker": "7901",
+      "exchange": "TPEX",
+      "name": "大大寬頻股份有限公司",
+      "isin": "TW0007901B12",
+      "classification": "master_absent",
+      "source_key": "tpex_emerging_basic_info",
+      "source_url": "https://mopsfin.twse.com.tw/opendata/t187ap03_R.csv",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "大大寬頻股份有限公司",
+      "listing_name": "",
+      "listing_isin": "",
+      "still_in_database": false,
+      "classifier_action": "not_in_database",
+      "would_apply_drop": false,
+      "origin": "rotation"
+    },
+    {
+      "ticker": "8058",
+      "exchange": "TPEX",
+      "name": "耐特科技材料股份有限公司",
+      "isin": "TW0008058B11",
+      "classification": "master_absent",
+      "source_key": "tpex_emerging_basic_info",
+      "source_url": "https://mopsfin.twse.com.tw/opendata/t187ap03_R.csv",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "耐特科技材料股份有限公司",
+      "listing_name": "",
+      "listing_isin": "",
+      "still_in_database": false,
+      "classifier_action": "not_in_database",
+      "would_apply_drop": false,
+      "origin": "rotation"
     },
     {
       "ticker": "8183",
@@ -22519,6 +22599,26 @@
       "origin": "backlog"
     },
     {
+      "ticker": "ANTH",
+      "exchange": "TSX",
+      "name": "Anthropic CDR (CAD Hedged)",
+      "isin": "",
+      "classification": "master_absent",
+      "source_key": "tmx_etf_screener",
+      "source_url": "https://app-money.tmx.com/graphql",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "Anthropic CDR (CAD Hedged)",
+      "listing_name": "",
+      "listing_isin": "",
+      "still_in_database": false,
+      "classifier_action": "not_in_database",
+      "would_apply_drop": false,
+      "origin": "rotation"
+    },
+    {
       "ticker": "BGAU",
       "exchange": "TSX",
       "name": "Blossom Gold Inc.",
@@ -22537,6 +22637,26 @@
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
       "origin": "backlog"
+    },
+    {
+      "ticker": "BIPC",
+      "exchange": "TSX",
+      "name": "Brookfield Infrastructure Corporation",
+      "isin": "",
+      "classification": "master_absent",
+      "source_key": "tmx_interlisted_companies",
+      "source_url": "https://www.tsx.com/files/trading/interlisted-companies.txt",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "Brookfield Infrastructure Corporation",
+      "listing_name": "Brookfield Infrastructure Corp",
+      "listing_isin": "CA11275Q1072",
+      "still_in_database": true,
+      "classifier_action": "manual_rename_vs_delisting_required",
+      "would_apply_drop": false,
+      "origin": "rotation"
     },
     {
       "ticker": "CCOM.B",
@@ -22599,6 +22719,26 @@
       "origin": "backlog"
     },
     {
+      "ticker": "INCM.U",
+      "exchange": "TSX",
+      "name": "Accelerate Diversified Credit Income Fund",
+      "isin": "",
+      "classification": "master_absent",
+      "source_key": "tmx_etf_screener",
+      "source_url": "https://dgr53wu9i7rmp.cloudfront.net/etfs/etfs.json",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "Accelerate Diversified Credit Income Fund",
+      "listing_name": "Accelerate Diversified Credit Income Fund",
+      "listing_isin": "CA00436Y1097",
+      "still_in_database": true,
+      "classifier_action": "manual_rename_vs_delisting_required",
+      "would_apply_drop": false,
+      "origin": "rotation"
+    },
+    {
       "ticker": "OLA",
       "exchange": "TSX",
       "name": "Orla Mining Ltd.",
@@ -22617,6 +22757,26 @@
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
       "origin": "backlog"
+    },
+    {
+      "ticker": "PINV",
+      "exchange": "TSX",
+      "name": "Purpose Global Innovators Fund",
+      "isin": "",
+      "classification": "master_absent",
+      "source_key": "tmx_etf_screener",
+      "source_url": "https://dgr53wu9i7rmp.cloudfront.net/etfs/etfs.json",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "Purpose Global Innovators Fund",
+      "listing_name": "Purpose Global Innovators Fund",
+      "listing_isin": "CA74641A1075",
+      "still_in_database": true,
+      "classifier_action": "manual_rename_vs_delisting_required",
+      "would_apply_drop": false,
+      "origin": "rotation"
     },
     {
       "ticker": "RBOT.U",
@@ -22677,6 +22837,26 @@
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
       "origin": "backlog"
+    },
+    {
+      "ticker": "WPRT",
+      "exchange": "TSX",
+      "name": "Westport Fuel Systems Inc.",
+      "isin": "",
+      "classification": "master_absent",
+      "source_key": "tmx_interlisted_companies",
+      "source_url": "https://www.tsx.com/files/trading/interlisted-companies.txt",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "Westport Fuel Systems Inc.",
+      "listing_name": "Westport Fuel Systems Inc",
+      "listing_isin": "CA00809Q1054",
+      "still_in_database": true,
+      "classifier_action": "manual_rename_vs_delisting_required",
+      "would_apply_drop": false,
+      "origin": "rotation"
     },
     {
       "ticker": "AB-H",
@@ -22999,6 +23179,26 @@
       "origin": "backlog"
     },
     {
+      "ticker": "CYG",
+      "exchange": "TSXV",
+      "name": "Cygnus Metals Limited",
+      "isin": "",
+      "classification": "master_absent",
+      "source_key": "tmx_interlisted_companies",
+      "source_url": "https://www.tsx.com/files/trading/interlisted-companies.txt",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "Cygnus Metals Limited",
+      "listing_name": "Cygnus Metals Limited",
+      "listing_isin": "",
+      "still_in_database": true,
+      "classifier_action": "manual_rename_vs_delisting_required",
+      "would_apply_drop": false,
+      "origin": "rotation"
+    },
+    {
       "ticker": "DIG-H",
       "exchange": "TSXV",
       "name": "District Mines Ltd.",
@@ -23079,6 +23279,26 @@
       "origin": "backlog"
     },
     {
+      "ticker": "FORT",
+      "exchange": "TSXV",
+      "name": "Fort Technology Inc.",
+      "isin": "",
+      "classification": "master_absent",
+      "source_key": "tmx_interlisted_companies",
+      "source_url": "https://www.tsx.com/files/trading/interlisted-companies.txt",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "Fort Technology Inc.",
+      "listing_name": "",
+      "listing_isin": "",
+      "still_in_database": false,
+      "classifier_action": "not_in_database",
+      "would_apply_drop": false,
+      "origin": "rotation"
+    },
+    {
       "ticker": "GAR-H",
       "exchange": "TSXV",
       "name": "Green Arrow Resources Inc.",
@@ -23117,6 +23337,46 @@
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
       "origin": "backlog"
+    },
+    {
+      "ticker": "GRZ",
+      "exchange": "TSXV",
+      "name": "Gold Reserve Inc.",
+      "isin": "",
+      "classification": "master_absent",
+      "source_key": "tmx_interlisted_companies",
+      "source_url": "https://www.tsx.com/files/trading/interlisted-companies.txt",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "Gold Reserve Inc.",
+      "listing_name": "Gold Reserve Ltd.",
+      "listing_isin": "BMG4R86G1074",
+      "still_in_database": true,
+      "classifier_action": "manual_rename_vs_delisting_required",
+      "would_apply_drop": false,
+      "origin": "rotation"
+    },
+    {
+      "ticker": "GSP",
+      "exchange": "TSXV",
+      "name": "Gensource Potash Corporation",
+      "isin": "",
+      "classification": "master_absent",
+      "source_key": "tmx_interlisted_companies",
+      "source_url": "https://www.tsx.com/files/trading/interlisted-companies.txt",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "Gensource Potash Corporation",
+      "listing_name": "Gensource Potash Corporation",
+      "listing_isin": "CA37252X1042",
+      "still_in_database": true,
+      "classifier_action": "manual_rename_vs_delisting_required",
+      "would_apply_drop": false,
+      "origin": "rotation"
     },
     {
       "ticker": "IBC-H",
@@ -23979,6 +24239,26 @@
       "origin": "backlog"
     },
     {
+      "ticker": "TK",
+      "exchange": "TSXV",
+      "name": "Tinka Resources Limited",
+      "isin": "",
+      "classification": "master_absent",
+      "source_key": "tmx_interlisted_companies",
+      "source_url": "https://www.tsx.com/files/trading/interlisted-companies.txt",
+      "evidence_source_key": "",
+      "evidence_source_url": "",
+      "evidence_observation_id": "",
+      "evidence_observed_at": "",
+      "official_name": "Tinka Resources Limited",
+      "listing_name": "Tinka Resources Limited",
+      "listing_isin": "CA8875228030",
+      "still_in_database": true,
+      "classifier_action": "manual_rename_vs_delisting_required",
+      "would_apply_drop": false,
+      "origin": "rotation"
+    },
+    {
       "ticker": "TMS-H",
       "exchange": "TSXV",
       "name": "Targeted Microwave Solutions Inc.",
@@ -24676,7 +24956,7 @@
       "still_in_database": true,
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
-      "origin": "rotation"
+      "origin": "backlog"
     },
     {
       "ticker": "8OUU",
@@ -24936,7 +25216,7 @@
       "still_in_database": true,
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
-      "origin": "rotation"
+      "origin": "backlog"
     },
     {
       "ticker": "B72",
@@ -25216,7 +25496,7 @@
       "still_in_database": true,
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
-      "origin": "rotation"
+      "origin": "backlog"
     },
     {
       "ticker": "CECV",
@@ -25476,7 +25756,7 @@
       "still_in_database": true,
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
-      "origin": "rotation"
+      "origin": "backlog"
     },
     {
       "ticker": "ECK",
@@ -26159,26 +26439,6 @@
       "origin": "backlog"
     },
     {
-      "ticker": "M5S",
-      "exchange": "XETRA",
-      "name": "H2 CORE AG INH O.N.",
-      "isin": "DE000A0H1GY2",
-      "classification": "master_absent",
-      "source_key": "deutsche_boerse_xetra_all_tradable_equities",
-      "source_url": "https://www.cashmarket.deutsche-boerse.com/resource/blob/1528/b52ea43a2edac92e8283d40645d1c076/data/t7-xetr-allTradableInstruments.csv",
-      "evidence_source_key": "",
-      "evidence_source_url": "",
-      "evidence_observation_id": "",
-      "evidence_observed_at": "",
-      "official_name": "H2 CORE AG INH O.N.",
-      "listing_name": "",
-      "listing_isin": "",
-      "still_in_database": false,
-      "classifier_action": "not_in_database",
-      "would_apply_drop": false,
-      "origin": "rotation"
-    },
-    {
       "ticker": "MPCK",
       "exchange": "XETRA",
       "name": "MPC MUENCH.PET.CAP.",
@@ -26516,7 +26776,7 @@
       "still_in_database": true,
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
-      "origin": "rotation"
+      "origin": "backlog"
     },
     {
       "ticker": "PGH",
@@ -26896,7 +27156,7 @@
       "still_in_database": true,
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
-      "origin": "rotation"
+      "origin": "backlog"
     },
     {
       "ticker": "SC02",
@@ -27256,7 +27516,7 @@
       "still_in_database": true,
       "classifier_action": "manual_rename_vs_delisting_required",
       "would_apply_drop": false,
-      "origin": "rotation"
+      "origin": "backlog"
     },
     {
       "ticker": "UAL1",
