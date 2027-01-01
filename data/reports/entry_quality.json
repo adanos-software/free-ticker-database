@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2027-01-01T21:21:38Z",
+    "generated_at": "2027-01-01T22:28:51Z",
     "rows": 103486,
     "csv_out": "data/reports/entry_quality.csv",
     "source_files": {
@@ -16,8 +16,8 @@
     "status_counts": {
       "notice": 120,
       "pass": 92028,
-      "source_gap": 11245,
-      "warn": 93
+      "source_gap": 11244,
+      "warn": 94
     },
     "evidence_level_counts": {
       "identifier_enriched": 4561,
@@ -28,18 +28,18 @@
     "severity_counts": {
       "high": 62,
       "low": 126,
-      "medium": 33,
-      "source_gap": 11513
+      "medium": 34,
+      "source_gap": 11510
     },
     "issue_counts": {
       "official_reference_gap": 6803,
       "venue_missing_official_source": 3287,
-      "expected_missing_primary_isin": 910,
-      "missing_stock_sector": 433,
+      "expected_missing_primary_isin": 908,
+      "missing_stock_sector": 432,
       "low_company_name_overlap": 126,
       "missing_etf_category": 80,
       "official_isin_mismatch": 34,
-      "official_name_mismatch": 33,
+      "official_name_mismatch": 34,
       "country_isin_mismatch": 28
     },
     "top_flagged_exchanges": [
@@ -70,8 +70,8 @@
       },
       {
         "exchange": "NASDAQ",
-        "source_gap": 303,
-        "pass": 4531,
+        "source_gap": 302,
+        "pass": 4532,
         "notice": 6,
         "warn": 2
       },
@@ -123,8 +123,8 @@
       },
       {
         "exchange": "ASX",
-        "pass": 2163,
-        "warn": 8,
+        "pass": 2162,
+        "warn": 9,
         "source_gap": 156,
         "notice": 2
       },
