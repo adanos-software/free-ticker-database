@@ -8450,23 +8450,6 @@
     {
       "field": "missing_sector_stock",
       "target_field": "stock_sector",
-      "listing_key": "NSE_IN::VERITASFIN",
-      "ticker": "VERITASFIN",
-      "exchange": "NSE_IN",
-      "asset_type": "Stock",
-      "name": "Veritas Finance Limited",
-      "gap_class": "official_industry_taxonomy_unavailable_gap",
-      "source_of_truth_outcome": "accepted_source_gap",
-      "core_action": "keep_in_current_scope",
-      "fill_action": "leave_blank_until_source_available",
-      "review_needed": "true",
-      "decision_policy": "Keep the row as an explicit, review-gated source gap until the named source becomes available.",
-      "next_action": "Leave metadata blank, preserve the classification, and revisit only when a stronger source is found.",
-      "source_gate": "Keep stock_sector blank until an official taxonomy source exposes a canonical mappable industry value."
-    },
-    {
-      "field": "missing_sector_stock",
-      "target_field": "stock_sector",
       "listing_key": "NSE_IN::VPFL",
       "ticker": "VPFL",
       "exchange": "NSE_IN",
