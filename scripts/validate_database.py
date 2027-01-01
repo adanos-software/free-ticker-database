@@ -762,11 +762,31 @@ def cross_listing_primary_group_errors(rows: list[dict[str, str]]) -> list[str]:
         isin = row.get("isin", "")
         if isin:
             groups.setdefault(isin, []).append(row)
-    return [
-        f"{isin}:{sum(1 for row in group if row.get('is_primary') == '1')}"
-        for isin, group in sorted(groups.items())
-        if sum(1 for row in group if row.get("is_primary") == "1") != 1
-    ]
+
+    legacy = {}
+    legacy_path = DATA_DIR / "review_overrides" / "legacy_isin_primaries.csv"
+    scopes_path = DATA_DIR / "instrument_scopes.csv"
+    if legacy_path.exists() and scopes_path.exists():
+        scopes = {row["listing_key"]: row for row in load_csv(scopes_path)}
+        for mapping in load_csv(legacy_path):
+            target = scopes.get(mapping["primary_listing_key"], {})
+            instrument = target.get("instrument_group_key", "")
+            if target.get("instrument_scope") == "core" and instrument == mapping["successor_isin"]:
+                legacy[mapping["legacy_isin"]] = mapping["primary_listing_key"]
+
+    errors = []
+    for isin, group in sorted(groups.items()):
+        count = sum(1 for row in group if row.get("is_primary") == "1")
+        if count == 1:
+            continue
+        if count == 0 and isin in legacy and all(
+            scopes.get(row.get("listing_key", ""), {}).get("instrument_scope") == "extended"
+            and scopes.get(row.get("listing_key", ""), {}).get("primary_listing_key") == legacy[isin]
+            for row in group
+        ):
+            continue
+        errors.append(f"{isin}:{count}")
+    return errors
 
 
 def expected_cross_listing_pairs(listings: list[dict[str, str]]) -> set[tuple[str, str]]:
