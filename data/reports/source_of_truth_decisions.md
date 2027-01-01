@@ -1,6 +1,6 @@
 # Source-of-Truth Decisions
 
-Generated at: `2026-12-29T10:56:43Z`
+Generated at: `2026-12-31T21:37:24Z`
 
 This report converts residual source-gap classes into release-trackable outcomes. It does not fill fields and does not drop rows automatically.
 
@@ -8,26 +8,26 @@ This report converts residual source-gap classes into release-trackable outcomes
 
 | Value | Rows |
 |---|---:|
-| accepted_source_gap | 5065 |
-| official_fill_required | 2346 |
-| core_exclusion_candidate | 840 |
+| accepted_source_gap | 5041 |
+| official_fill_required | 2384 |
+| core_exclusion_candidate | 846 |
 
 ## Top Classes
 
 | Value | Rows |
 |---|---:|
-| official_reference_unmatched_source_gap | 5419 |
-| official_reference_symbol_collision_gap | 1349 |
-| fund_or_trust_identifier_gap | 644 |
-| official_industry_taxonomy_unavailable_gap | 357 |
+| official_reference_unmatched_source_gap | 5458 |
+| official_reference_symbol_collision_gap | 1355 |
+| fund_or_trust_identifier_gap | 650 |
+| official_industry_taxonomy_unavailable_gap | 337 |
 | debt_or_securitized_identifier_gap | 106 |
-| official_identifier_not_exposed_source_gap | 106 |
+| official_identifier_not_exposed_source_gap | 91 |
 | otc_sector_source_gap | 81 |
-| official_product_taxonomy_unavailable_gap | 53 |
+| official_product_taxonomy_unavailable_gap | 57 |
 | fundlike_stock_sector_gap | 29 |
 | capital_pool_or_halted_identifier_gap | 27 |
 | inactive_or_legacy_identifier_gap | 17 |
-| exchange_industry_source_gap | 15 |
+| exchange_industry_source_gap | 14 |
 | official_identifier_reference_unmatched_gap | 13 |
 | equity_etf_category_gap | 9 |
 | adr_cdr_or_depositary_identifier_gap | 7 |

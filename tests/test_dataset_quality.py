@@ -3204,7 +3204,7 @@ def test_sto_review_overrides_drop_m8g_and_int_and_enrich_ver():
     listings_csv = load_csv("listings.csv")
     listings_by_key = {(row["ticker"], row["exchange"]): row for row in listings_csv}
     ver = listings_by_key[("VER", "STO")]
-    assert ver["name"] == "Verve Group"
+    assert ver["name"] == "Verve Group Media SE"
     assert ver["country"] == "Ireland"
     assert ver["country_code"] == "IE"
     assert ver["isin"] == "IE000ZVY0237"
@@ -3684,6 +3684,24 @@ def test_cross_listings_each_isin_has_exactly_one_primary():
     )
     isins = {r["isin"] for r in rows}
     missing = isins - set(primary_counts)
+    # Reviewed legacy securities may remain only as extended rows linked to a
+    # successor listing. Every such group must still resolve to a core primary.
+    scopes = {r["listing_key"]: r for r in load_csv("instrument_scopes.csv")}
+    legacy = {r["legacy_isin"]: r for r in load_csv("review_overrides/legacy_isin_primaries.csv")}
+    for isin in list(missing):
+        mapping = legacy.get(isin)
+        if not mapping:
+            continue
+        target = scopes[mapping["primary_listing_key"]]
+        assert target["instrument_scope"] == "core"
+        assert target["instrument_group_key"] == mapping["successor_isin"]
+        for row in rows:
+            if row["isin"] == isin:
+                scope = scopes[row["listing_key"]]
+                assert scope["instrument_scope"] == "extended"
+                assert scope["primary_listing_key"] == mapping["primary_listing_key"]
+        missing.remove(isin)
+
     assert not missing, f"ISINs without primary: {list(missing)[:5]}"
     multi = {k: v for k, v in primary_counts.items() if v > 1}
     assert not multi, f"ISINs with multiple primaries: {list(multi)[:5]}"

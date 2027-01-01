@@ -1,6 +1,6 @@
 # ISIN Identity Collision Review Queue
 
-Generated: `2026-12-29T09:10:30Z`
+Generated: `2026-12-31T16:34:50Z`
 
 Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by distinct issuer names (a provable anomaly) and applies no ISIN, country, or name change without official listing-keyed evidence.
 
@@ -8,36 +8,35 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 
 | Metric | Value |
 | --- | ---: |
-| Collision groups | 108 |
-| Listings involved | 316 |
+| Collision groups | 96 |
+| Listings involved | 283 |
 | Ticker-collision groups | 25 |
-| Open groups | 25 |
-| Closed same-issuer reviewed | 83 |
+| Open groups | 23 |
+| Closed same-issuer reviewed | 73 |
 | Direct identifier apply allowed rows | 0 |
 
 ## Decision Candidates
 
 | Decision candidate | Groups |
 | --- | ---: |
-| isin_shared_by_distinct_issuers | 83 |
+| isin_shared_by_distinct_issuers | 71 |
 | ticker_collision_isin_misassignment_suspected | 25 |
 
 ## Next Review Batches
 
 | Decision candidate | Registered country | Groups |
 | --- | --- | ---: |
-| isin_shared_by_distinct_issuers | United States | 25 |
+| isin_shared_by_distinct_issuers | United States | 19 |
 | ticker_collision_isin_misassignment_suspected | United States | 9 |
 | isin_shared_by_distinct_issuers | Singapore | 8 |
 | isin_shared_by_distinct_issuers | Cayman Islands | 5 |
-| isin_shared_by_distinct_issuers | Germany | 5 |
-| isin_shared_by_distinct_issuers | Sweden | 5 |
 | ticker_collision_isin_misassignment_suspected | Germany | 5 |
-| isin_shared_by_distinct_issuers | India | 4 |
 | isin_shared_by_distinct_issuers | Switzerland | 4 |
 | isin_shared_by_distinct_issuers | Canada | 3 |
 | isin_shared_by_distinct_issuers | China | 3 |
 | isin_shared_by_distinct_issuers | France | 3 |
+| isin_shared_by_distinct_issuers | Germany | 3 |
+| isin_shared_by_distinct_issuers | India | 3 |
 | ticker_collision_isin_misassignment_suspected | Ireland | 3 |
 | isin_shared_by_distinct_issuers | Australia | 2 |
 | isin_shared_by_distinct_issuers | Bermuda | 2 |
@@ -45,6 +44,7 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 | isin_shared_by_distinct_issuers | Italy | 2 |
 | isin_shared_by_distinct_issuers | Japan | 2 |
 | isin_shared_by_distinct_issuers | Mexico | 2 |
+| isin_shared_by_distinct_issuers | Sweden | 2 |
 | isin_shared_by_distinct_issuers | unknown | 2 |
 | ticker_collision_isin_misassignment_suspected | Canada | 2 |
 | ticker_collision_isin_misassignment_suspected | India | 2 |
@@ -69,7 +69,6 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 | US5049221055 | United States | 5 | - | Labcorp Holdings Inc. \| Laboratory Corp. of America Holdings |
 | AN8068571086 | unknown | 4 | - | SLB Limited Common Shares \| Schlumberger Limited |
 | SG1T75931496 | Singapore | 4 | - | Singapore Telecommunications Limited \| Singtel 10 |
-| US47759T1007 | United States | 4 | - | Jinko Holdings Limited \| JinkoSolar Holding Co., Ltd. |
 | CA00809Q1054 | Canada | 3 | - | Aetherion Technologies Inc. \| Westport Fuel Systems Inc. |
 | FR001400NLM4 | France | 3 | - | EMEIS SA \| Orpea SA |
 | GRS298343005 | Greece | 3 | - | HELLENiQ ENERGY Holdings S.A. \| Hellenic Petroleum S.A |
@@ -79,7 +78,6 @@ Policy: an ISIN identifies exactly one issuer. This report flags ISINs shared by
 | DE000A12UPJ7 | Germany | 2 | - | SCP Standard Capital Partners AG \| VANEA AG INH O.N. |
 | IE000VXXM2N0 | Ireland | 2 | - | ISH-GL.DEF.SE.A DLA \| iShares Global Defence & Security Active UCITS ETF USD (Acc) |
 | INE01ZJ01015 | India | 2 | - | Singlon Limited \| Surani Steel Tubes Limited |
-| INE534A01028 | India | 2 | - | Grand Foundry Ltd \| Tikona Communication Limited |
 | KW0EQ0501357 | unknown | 2 | - | Equipment Holding \| ZEMAM CAPITAL HOLDING Co. (K.S.C.P) |
 
 ## Gate
