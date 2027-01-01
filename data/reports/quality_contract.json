@@ -4,9 +4,9 @@
   "merge_status": "pass",
   "stable_status": "fail",
   "complete_status": "fail",
-  "dataset_sha256": "46ff078cabe50abaa1d454e733c07f39736b4493b46d8c7bf8d731443edd48e1",
+  "dataset_sha256": "b3baa63d4b878050d70a25787f8283fb4dc26272f6626cdc5bae555c9cdea04c",
   "source_manifest_sha256": "b7d6982094a0f74f09e405315f28a78adb24a71e59491cc18ba6ced8d9c81fda",
-  "git_commit": "acb4074e8598b21f83a03fe3506535b5dd6cbda7",
+  "git_commit": "2fb1d24944e8ba040393608dbac7ab03904c6d6a",
   "summary": {
     "checks": 20,
     "merge_failures": 0,
@@ -21,10 +21,10 @@
       "status": "pass",
       "details": {
         "summary": {
-          "ticker_rows": 67033,
-          "listing_rows": 103463,
-          "adanos_reference_rows": 67033,
-          "entry_quality_rows": 103463,
+          "ticker_rows": 67031,
+          "listing_rows": 103486,
+          "adanos_reference_rows": 67031,
+          "entry_quality_rows": 103486,
           "error_gates": 88,
           "failed_error_gates": 0,
           "info_gates": 5
@@ -48,15 +48,15 @@
         "error": "",
         "counts": {
           "sources": 147,
-          "source_observations": 200519,
+          "source_observations": 201265,
           "venues": 87,
-          "issuers": 77670,
-          "instruments": 77670,
-          "listings": 103470,
-          "identifier_assertions": 169790,
-          "field_assertions": 236639,
-          "provenance_gaps": 308128,
-          "listing_events": 106649,
+          "issuers": 77631,
+          "instruments": 77631,
+          "listings": 103493,
+          "identifier_assertions": 169793,
+          "field_assertions": 236659,
+          "provenance_gaps": 308325,
+          "listing_events": 107371,
           "coverage_contracts": 136
         }
       }
@@ -68,13 +68,13 @@
       "details": {
         "status": "pass",
         "summary": {
-          "before_rows": 103463,
-          "after_rows": 103463,
+          "before_rows": 103485,
+          "after_rows": 103486,
           "overall_shrink_pct": 0.0,
           "removed_rows": 0,
           "evidenced_removed_rows": 0,
           "unevidenced_removed_rows": 0,
-          "critical_field_changes": 0,
+          "critical_field_changes": 9,
           "unevidenced_critical_field_changes": 0,
           "before_duplicate_listing_keys": 0,
           "after_duplicate_listing_keys": 0,
@@ -88,8 +88,8 @@
       "scope": "merge",
       "status": "pass",
       "details": {
-        "listings": 103463,
-        "snapshot": 103463,
+        "listings": 103486,
+        "snapshot": 103486,
         "missing": 0,
         "extra": 0,
         "duplicate_listing_keys": 0,
@@ -101,8 +101,8 @@
       "scope": "merge",
       "status": "pass",
       "details": {
-        "decisions": 7307,
-        "current_conflict_groups": 2183,
+        "decisions": 7254,
+        "current_conflict_groups": 2164,
         "failure_count": 0,
         "sample": []
       }
@@ -112,7 +112,7 @@
       "scope": "merge",
       "status": "pass",
       "details": {
-        "rows": 172699,
+        "rows": 172681,
         "unclassified": 0
       }
     },
@@ -131,7 +131,7 @@
       "scope": "stable",
       "status": "fail",
       "details": {
-        "conflict_groups": 2183,
+        "conflict_groups": 2164,
         "sample": [
           "AEE000401019",
           "AN8068571086",
@@ -153,7 +153,6 @@
           "AU000000DMP0",
           "AU000000ILU1",
           "AU000000IMD5",
-          "AU000000LLC3",
           "AU000000MCP2",
           "AU000000MGX7",
           "AU000000NUF3",
@@ -182,7 +181,8 @@
           "BE0003797140",
           "BE0003823409",
           "BE0003878957",
-          "BE0003898187"
+          "BE0003898187",
+          "BE0165385973"
         ]
       }
     },
@@ -191,7 +191,7 @@
       "scope": "stable",
       "status": "fail",
       "details": {
-        "proposed_rows": 2093,
+        "proposed_rows": 2075,
         "sample": [
           "ADX::GRMNY",
           "ADX::JPANI",
@@ -523,7 +523,7 @@
       "scope": "stable",
       "status": "fail",
       "details": {
-        "gap_rows": 308128
+        "gap_rows": 308325
       }
     },
     {
@@ -540,7 +540,7 @@
       "scope": "complete",
       "status": "fail",
       "details": {
-        "missing_rows": 1597
+        "missing_rows": 1577
       }
     },
     {
@@ -548,7 +548,7 @@
       "scope": "complete",
       "status": "fail",
       "details": {
-        "missing_rows": 71
+        "missing_rows": 70
       }
     },
     {
@@ -556,7 +556,7 @@
       "scope": "complete",
       "status": "fail",
       "details": {
-        "missing_rows": 865
+        "missing_rows": 771
       }
     },
     {
@@ -564,7 +564,7 @@
       "scope": "complete",
       "status": "fail",
       "details": {
-        "missing_rows": 85
+        "missing_rows": 91
       }
     },
     {
@@ -572,7 +572,7 @@
       "scope": "complete",
       "status": "fail",
       "details": {
-        "missing_rows": 38746
+        "missing_rows": 38749
       }
     },
     {
