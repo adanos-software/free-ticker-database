@@ -10,14 +10,14 @@ Free stock and ETF ticker reference data with collision-safe core listings, lega
 | Metric | Value | Meaning |
 |---|---:|---|
 | Core listings | 65,720 | Rows in `data/core_listings.csv`; one collision-safe core row per security keyed by `listing_key`. |
-| Primary tickers | 67,033 | Rows in `data/tickers.csv`; one primary row per security. |
+| Primary tickers | 67,032 | Rows in `data/tickers.csv`; one primary row per security. |
 | Full listing rows | 103,485 | Rows in `data/listings.csv`; venue-level rows keyed by `listing_key`, including cross/secondary listings. |
-| Stocks | 48,777 | Primary ticker rows where `asset_type=Stock`. |
+| Stocks | 48,776 | Primary ticker rows where `asset_type=Stock`. |
 | ETFs | 18,256 | Primary ticker rows where `asset_type=ETF`. |
 | Exchanges | 86 | Distinct primary-listing exchange codes in `data/tickers.csv`. |
 | Countries | 98 | Distinct non-empty `country` values in `data/tickers.csv`. |
-| Aliases | 134,607 | Rows in `data/aliases.csv`; structured alias/name/identifier lookup rows. |
-| ISIN coverage | 65,572 (97.8%) | Primary ticker rows with a non-empty `isin`. |
+| Aliases | 134,606 | Rows in `data/aliases.csv`; structured alias/name/identifier lookup rows. |
+| ISIN coverage | 65,571 (97.8%) | Primary ticker rows with a non-empty `isin`. |
 | FIGI coverage | 64,053 | Listing-keyed rows in `data/identifiers_extended.csv` with OpenFIGI coverage. |
 | Sector/category coverage | 66,490 (99.2%) | Primary ticker rows with either `stock_sector` or `etf_category`. |
 | Stock sector coverage | 48,307 | Primary ticker rows with a non-empty `stock_sector`. |
