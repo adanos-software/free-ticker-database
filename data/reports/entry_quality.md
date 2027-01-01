@@ -1,6 +1,6 @@
 # Entry Quality Report
 
-Generated at: `2026-12-31T21:37:16Z`
+Generated at: `2027-01-01T12:40:22Z`
 
 ## Status Counts
 
@@ -46,7 +46,7 @@ Generated at: `2026-12-31T21:37:16Z`
 | Euronext | 1,761 | 0 | 153 | 3 | 0 |
 | TSX | 2,440 | 0 | 139 | 2 | 0 |
 | TSXV | 1,284 | 0 | 134 | 4 | 0 |
-| HKEX | 3,094 | 69 | 135 | 2 | 0 |
+| HKEX | 3,095 | 69 | 135 | 1 | 0 |
 | NYSE | 1,917 | 0 | 101 | 0 | 0 |
 | TASE | 709 | 0 | 92 | 0 | 0 |
 
