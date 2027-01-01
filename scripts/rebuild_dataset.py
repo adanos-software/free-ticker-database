@@ -1178,6 +1178,23 @@ def is_namespace_collision_row(
     return False
 
 
+@lru_cache(maxsize=1)
+def reviewed_legacy_alias_isins() -> dict[str, str]:
+    path = REVIEW_OVERRIDES_DIR / "legacy_isin_primaries.csv"
+    if not path.exists():
+        return {}
+    with path.open(newline="", encoding="utf-8") as handle:
+        return {
+            row["legacy_isin"].strip(): row["successor_isin"].strip()
+            for row in csv.DictReader(handle)
+            if row.get("legacy_isin", "").strip() and row.get("successor_isin", "").strip()
+        }
+
+
+def alias_identity_isin(isin: str) -> str:
+    return reviewed_legacy_alias_isins().get(isin, isin)
+
+
 def entity_key_for_row(row: dict[str, str]) -> str:
     if row.get("isin"):
         return f"isin:{row['isin']}"
@@ -2258,13 +2275,19 @@ def looks_like_external_symbol_alias(alias: str) -> bool:
     )
 
 
+def alias_context_entity_key(row: dict[str, str]) -> str:
+    if row.get("isin"):
+        return f"isin:{alias_identity_isin(row['isin'])}"
+    return entity_key_for_row(row)
+
+
 def build_alias_context(
     rows: list[dict[str, str]],
     identifier_lookup: dict[tuple[str, str], dict[str, str]],
 ) -> dict[str, dict[str, set[str]]]:
     entity_tickers: dict[str, set[str]] = defaultdict(set)
     for row in rows:
-        entity_tickers[entity_key_for_row(row)].add(row["ticker"].upper())
+        entity_tickers[alias_context_entity_key(row)].add(row["ticker"].upper())
 
     alias_context: dict[str, dict[str, set[str]]] = defaultdict(
         lambda: {
@@ -2275,7 +2298,7 @@ def build_alias_context(
     )
 
     for row in rows:
-        entity_key = entity_key_for_row(row)
+        entity_key = alias_context_entity_key(row)
         identifier = identifier_lookup.get((row["ticker"], row["exchange"]), {"wkn": ""})
         wkns = {identifier["wkn"]} if identifier.get("wkn") else set()
         current_isin = MANUAL_ISIN_CORRECTIONS.get(row["ticker"], row.get("isin", ""))
@@ -2311,7 +2334,7 @@ def should_drop_contextual_alias(
     if alias_matches_company(alias, row["name"]):
         return False
 
-    entity_key = entity_key_for_row(row)
+    entity_key = alias_context_entity_key(row)
     if context["matching_entities"]:
         return entity_key not in context["matching_entities"]
     if context["ticker_owner_entities"]:
@@ -3172,7 +3195,7 @@ def duplicate_alias_owner_score(row: dict[str, str], alias: str) -> int:
 
 def allowed_duplicate_alias_rows(entries: list[tuple[int, dict[str, str]]], alias: str) -> set[int]:
     def entity_key(row: dict[str, str]) -> str:
-        return f"isin:{row['isin']}" if row.get("isin") else f"ticker:{row['ticker']}"
+        return f"isin:{alias_identity_isin(row['isin'])}" if row.get("isin") else f"ticker:{row['ticker']}"
 
     entity_keys = {entity_key(row) for _, row in entries}
     if len(entity_keys) <= 1:
