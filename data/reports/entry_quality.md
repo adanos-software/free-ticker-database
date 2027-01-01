@@ -1,6 +1,6 @@
 # Entry Quality Report
 
-Generated at: `2026-12-31T21:37:16Z`
+Generated at: `2027-01-01T08:15:59Z`
 
 ## Status Counts
 
@@ -8,8 +8,8 @@ Generated at: `2026-12-31T21:37:16Z`
 |---|---:|
 | notice | 115 |
 | pass | 92,016 |
-| source_gap | 11,261 |
-| warn | 93 |
+| source_gap | 11,259 |
+| warn | 95 |
 
 ## Issue Counts
 
@@ -18,19 +18,19 @@ Generated at: `2026-12-31T21:37:16Z`
 | official_reference_gap | 6,813 |
 | venue_missing_official_source | 3,287 |
 | expected_missing_primary_isin | 914 |
-| missing_stock_sector | 441 |
+| missing_stock_sector | 440 |
 | low_company_name_overlap | 120 |
 | missing_etf_category | 80 |
-| official_isin_mismatch | 34 |
+| official_isin_mismatch | 35 |
 | official_name_mismatch | 33 |
-| country_isin_mismatch | 28 |
+| country_isin_mismatch | 29 |
 
 ## Top Flagged Exchanges
 
 | Exchange | Pass | Notice | Source Gap | Warn | Quarantine |
 |---|---:|---:|---:|---:|---:|
 | OTC | 8,485 | 3 | 3,243 | 20 | 0 |
-| XSTU | 0 | 5 | 2,766 | 2 | 0 |
+| XSTU | 0 | 5 | 2,765 | 3 | 0 |
 | FSX | 7,581 | 7 | 551 | 4 | 0 |
 | BATS | 1,365 | 0 | 346 | 0 | 0 |
 | NASDAQ | 4,527 | 6 | 307 | 2 | 0 |
@@ -41,7 +41,7 @@ Generated at: `2026-12-31T21:37:16Z`
 | XDUS | 0 | 0 | 198 | 1 | 0 |
 | BVB | 55 | 0 | 192 | 0 | 0 |
 | NYSE ARCA | 2,638 | 2 | 178 | 1 | 0 |
-| LSE | 7,962 | 6 | 149 | 18 | 0 |
+| LSE | 7,961 | 6 | 149 | 19 | 0 |
 | ASX | 2,163 | 2 | 156 | 8 | 0 |
 | Euronext | 1,761 | 0 | 153 | 3 | 0 |
 | TSX | 2,440 | 0 | 139 | 2 | 0 |
