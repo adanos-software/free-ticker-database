@@ -7,7 +7,7 @@ Rows: `21`
 
 | Rank | Exchange | Collision-adjusted recall | True missing | Collision-hidden | Supplement lane |
 |---|---|---:|---:|---:|---|
-| 1 | FSX | 55.86 | 6095 | 4523 | refresh_only |
+| 1 | FSX | 55.83 | 6102 | 4527 | refresh_only |
 | 2 | OTC | 69.47 | 3632 | 27 | not_in_supplement_allowlist |
 | 3 | LSE | 73.54 | 2849 | 415 | not_in_supplement_allowlist |
 | 4 | NYSE | 60.08 | 1281 | 563 | not_in_supplement_allowlist |
@@ -19,12 +19,12 @@ Rows: `21`
 | 10 | PSX | 67.13 | 191 | 143 | not_in_supplement_allowlist |
 | 11 | Euronext | 90.44 | 180 | 155 | not_in_supplement_allowlist |
 | 12 | PSE | 64.26 | 94 | 121 | collision_free_supplement |
-| 13 | NEO | 80.54 | 80 | 33 | not_in_supplement_allowlist |
+| 13 | NEO | 80.54 | 80 | 32 | not_in_supplement_allowlist |
 | 14 | NYSE MKT | 82.22 | 48 | 34 | not_in_supplement_allowlist |
 | 15 | KRX | 97.89 | 45 | 13 | not_in_supplement_allowlist |
 | 16 | SET | 95.17 | 39 | 134 | not_in_supplement_allowlist |
 | 17 | BSE_IN | 99.35 | 33 | 120 | collision_free_supplement |
-| 18 | BME | 90.57 | 25 | 0 | not_in_supplement_allowlist |
+| 18 | BME | 90.64 | 25 | 0 | not_in_supplement_allowlist |
 | 19 | IDX | 97.63 | 18 | 183 | not_in_supplement_allowlist |
 | 20 | TXSE | 0.0 | 11 | 21 | not_in_supplement_allowlist |
 | 21 | CSE_LK | 99.08 | 3 | 0 | collision_free_supplement |
