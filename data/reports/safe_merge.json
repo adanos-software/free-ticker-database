@@ -6,26 +6,46 @@
     "large_evidenced_removal_override": false
   },
   "summary": {
-    "before_rows": 103486,
+    "before_rows": 103487,
     "after_rows": 103486,
-    "overall_shrink_pct": 0.0,
-    "removed_rows": 0,
-    "evidenced_removed_rows": 0,
+    "overall_shrink_pct": 0.000966,
+    "removed_rows": 1,
+    "evidenced_removed_rows": 1,
     "unevidenced_removed_rows": 0,
     "critical_field_changes": 0,
     "unevidenced_critical_field_changes": 0,
     "before_duplicate_listing_keys": 0,
     "after_duplicate_listing_keys": 0,
     "generated_official_change_evidence_rows": 0,
-    "generated_reviewed_transition_evidence_rows": 0
+    "generated_reviewed_transition_evidence_rows": 1
   },
   "failures": [],
   "unevidenced_removed_listing_keys": [],
-  "evidenced_removed_listing_keys": [],
+  "evidenced_removed_listing_keys": [
+    "NASDAQ::GAMB"
+  ],
   "unevidenced_critical_field_changes": [],
   "critical_field_changes": [],
   "generated_official_change_evidence": [],
-  "generated_reviewed_transition_evidence": [],
+  "generated_reviewed_transition_evidence": [
+    {
+      "listing_key": "NASDAQ::GAMB",
+      "ticker": "GAMB",
+      "exchange": "NASDAQ",
+      "event_type": "delisted",
+      "field_name": "",
+      "old_value": "Grandstand Limited",
+      "new_value": "",
+      "before_row_sha256": "fbccac57bda2901374f8b304552807f811f8a2abf97e54a6cbee453046f71611",
+      "effective_at": "",
+      "observed_at": "2027-01-02T13:39:28Z",
+      "source_key": "nasdaq_listed",
+      "source_url": "https://www.nasdaqtrader.com/dynamic/symdir/nasdaqlisted.txt",
+      "source_report": "data/review_overrides/listing_transitions.csv",
+      "observation_id": "3cc55eb1d9cfc5db9c11277b",
+      "evidence_status": "reviewed"
+    }
+  ],
   "venue_findings": [
     {
       "exchange": "ADX",
@@ -47,8 +67,8 @@
     },
     {
       "exchange": "ASX",
-      "before_rows": 2329,
-      "after_rows": 2329,
+      "before_rows": 2330,
+      "after_rows": 2330,
       "shrink_pct": 0.0,
       "removed_rows": 0,
       "unevidenced_removed_rows": 0,
@@ -426,9 +446,9 @@
     {
       "exchange": "NASDAQ",
       "before_rows": 4842,
-      "after_rows": 4842,
-      "shrink_pct": 0.0,
-      "removed_rows": 0,
+      "after_rows": 4841,
+      "shrink_pct": 0.020653,
+      "removed_rows": 1,
       "unevidenced_removed_rows": 0,
       "status": "pass"
     },

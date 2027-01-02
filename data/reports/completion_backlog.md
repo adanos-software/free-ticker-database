@@ -1,14 +1,14 @@
 # Completion Backlog
 
-Generated at: `2027-01-01T21:21:43Z`
+Generated at: `2027-01-02T13:42:26Z`
 
 ## Summary
 
-- Missing primary ISIN rows: `910`
+- Missing primary ISIN rows: `908`
 - Missing stock sectors: `466`
 - Missing ETF categories: `73`
 - Official symbol collisions tracked in exchange references: `9452`
-- Core rows hidden only by the legacy global-ticker compatibility export: `5512`
+- Core rows hidden only by the legacy global-ticker compatibility export: `5510`
 
 ## Next Safe Batches
 
@@ -16,9 +16,9 @@ Generated at: `2027-01-01T21:21:43Z`
 |---|---|---|---:|---|---|---|
 | 1 | BATS | missing_isin_primary | 336 | candidate_for_official_followup | Official fund/trust masterfile, prospectus, or reviewed identifier feed. | yes |
 | 2 | NYSE ARCA | missing_isin_primary | 147 | candidate_for_official_followup | Official fund/trust masterfile, prospectus, or reviewed identifier feed. | yes |
-| 3 | NASDAQ | missing_isin_primary | 101 | candidate_for_official_followup | Official US exchange directories where available; EODHD or strict Yahoo for reviewed ETF residuals. | yes |
-| 4 | ASX | missing_isin_primary | 98 | candidate_for_official_followup | asx_listed_companies plus reviewed scope decision for core, extended, or exclude before identifier work. | yes |
-| 5 | FSX | missing_sector_stock | 158 | candidate_for_official_followup | Implemented official venue source layer; residual row needs a stronger official taxonomy/detail source. | yes |
+| 3 | ASX | missing_isin_primary | 98 | candidate_for_official_followup | asx_listed_companies plus reviewed scope decision for core, extended, or exclude before identifier work. | yes |
+| 4 | FSX | missing_sector_stock | 158 | candidate_for_official_followup | Implemented official venue source layer; residual row needs a stronger official taxonomy/detail source. | yes |
+| 5 | NASDAQ | missing_isin_primary | 99 | candidate_for_official_followup | Official US exchange directories where available; EODHD or strict Yahoo for reviewed ETF residuals. | yes |
 | 6 | OTC | missing_sector_stock | 81 | candidate_for_official_followup | SEC SIC, issuer filings, OTCMarkets profile, or reviewed secondary company profile. | yes |
 | 7 | HKEX | missing_sector_stock | 55 | candidate_for_official_followup | Official industry classification or reviewed FinanceDatabase sector fallback. | yes |
 | 8 | TSX | missing_isin_primary | 48 | candidate_for_official_followup | Official CSD, issuer, prospectus, transfer-agent, or reviewed identifier source exposing a valid ISIN. | yes |
@@ -35,7 +35,7 @@ These are orchestration candidates only. They do not authorize direct data chang
 |---|---|---|---:|---|---|---|
 | 1 | BATS | All | 336 | official_full | Official US exchange directories where available; EODHD or strict Yahoo for reviewed ETF residuals. | yes |
 | 2 | NYSE ARCA | All | 147 | official_full | Official US exchange directories where available; EODHD or strict Yahoo for reviewed ETF residuals. | yes |
-| 3 | NASDAQ | All | 101 | official_full | Official US exchange directories where available; EODHD or strict Yahoo for reviewed ETF residuals. | yes |
+| 3 | NASDAQ | All | 99 | official_full | Official US exchange directories where available; EODHD or strict Yahoo for reviewed ETF residuals. | yes |
 | 4 | ASX | All | 98 | official_partial | Official ASX ISIN workbook. | no |
 | 5 | TSX | All | 48 | official_full | TMX official issuer/ETF feeds first; EODHD and strict Yahoo only as reviewed fallbacks. | yes |
 | 6 | TSXV | All | 47 | official_full | TMX official issuer/ETF feeds first; EODHD and strict Yahoo only as reviewed fallbacks. | yes |
